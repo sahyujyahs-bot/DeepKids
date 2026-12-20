@@ -7,6 +7,10 @@
   "src": "media/img/sci.weather.climate-change.L4/expl.1.webp",
   "drawn": true
  },
+ "expl.10": {
+  "src": "media/img/sci.weather.climate-change.L4/expl.10.webp",
+  "drawn": true
+ },
  "expl.11": {
   "src": "media/img/sci.weather.climate-change.L4/expl.11.webp",
   "drawn": true
@@ -57,6 +61,10 @@
  },
  "expl.5": {
   "src": "media/img/sci.weather.climate-change.L4/expl.5.webp",
+  "drawn": true
+ },
+ "expl.6": {
+  "src": "media/img/sci.weather.climate-change.L4/expl.6.webp",
   "drawn": true
  },
  "expl.8": {
@@ -115,9 +123,41 @@
   "src": "media/img/sci.weather.climate-change.L4/summary.webp",
   "credit": "NASA / Christy Hansen · Public domain · Wikimedia Commons"
  },
+ "term.10": {
+  "src": "media/img/sci.weather.climate-change.L4/term.10.webp",
+  "drawn": true
+ },
+ "term.14": {
+  "src": "media/img/sci.weather.climate-change.L4/term.14.webp",
+  "drawn": true
+ },
+ "term.16": {
+  "src": "media/img/sci.weather.climate-change.L4/term.16.webp",
+  "drawn": true
+ },
  "term.17": {
   "src": "media/img/sci.weather.climate-change.L4/term.17.webp",
   "credit": "wonker, CC BY, via Openverse (flickr)"
+ },
+ "term.19": {
+  "src": "media/img/sci.weather.climate-change.L4/term.19.webp",
+  "drawn": true
+ },
+ "term.20": {
+  "src": "media/img/sci.weather.climate-change.L4/term.20.webp",
+  "drawn": true
+ },
+ "term.21": {
+  "src": "media/img/sci.weather.climate-change.L4/term.21.webp",
+  "drawn": true
+ },
+ "term.22": {
+  "src": "media/img/sci.weather.climate-change.L4/term.22.webp",
+  "drawn": true
+ },
+ "term.23": {
+  "src": "media/img/sci.weather.climate-change.L4/term.23.webp",
+  "drawn": true
  },
  "term.24": {
   "src": "media/img/sci.weather.climate-change.L4/term.24.webp",
@@ -139,8 +179,24 @@
   "src": "media/img/sci.weather.climate-change.L4/term.48.webp",
   "credit": "NASA Goddard Photo and Video, CC BY, via Openverse (nasa)"
  },
+ "term.5": {
+  "src": "media/img/sci.weather.climate-change.L4/term.5.webp",
+  "drawn": true
+ },
  "term.51": {
   "src": "media/img/sci.weather.climate-change.L4/term.51.webp",
   "credit": "edenpictures, CC BY, via Openverse (flickr)"
+ },
+ "term.6": {
+  "src": "media/img/sci.weather.climate-change.L4/term.6.webp",
+  "drawn": true
+ },
+ "term.7": {
+  "src": "media/img/sci.weather.climate-change.L4/term.7.webp",
+  "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.weather.climate-change.L4/term.8.webp",
+  "drawn": true
  }
 }

@@ -756,7 +756,7 @@
    "term": "Panchangam",
    "meaning": "A yearly almanac of dates, which in many places also prints a rain forecast for the year.",
    "example": "Weather offices do not use a panchangam's rain forecast, because nobody has shown, by keeping score, that it beats chance.",
-   "art": "A simple labelled drawing of this scene: Weather offices do not use a panchangam's rain forecast, because its scores do not beat chance."
+   "art": "An open yearly almanac showing a panchangam page with a column of rain forecasts on the left, and on the right a weather office building with a computer, a large cross over the almanac. Labels: 'panchangam', 'weather office', 'no score kept, no proof'."
   },
   {
    "term": "Forecast",
@@ -840,7 +840,7 @@
    "term": "Weather model",
    "meaning": "A computer program that works out how the air will change, using the laws of motion and heat.",
    "example": "India runs its own models at weather centres in Pune and Noida.",
-   "art": "A simple labelled drawing of this scene: India runs its models at weather centres in Pune and Noida."
+   "art": "A map of India with two points, Pune and Noida, each with a small computer building. Wavy arrows flow from the computers out over the map as swirling air arrows. Labels: 'Pune', 'Noida', 'weather model'."
   },
   {
    "term": "Grid",
@@ -888,7 +888,7 @@
    "term": "Tropics",
    "meaning": "The warm belt of the Earth on both sides of the Equator.",
    "example": "Storms in the tropics grow from small patches of heat and moisture.",
-   "art": "A simple labelled drawing of this scene: storms in the tropics grow from small patches of heat and moisture."
+   "art": "A globe tilted to show a warm belt on both sides of the Equator marked in orange, and small patches of heat and moisture inside it growing into a spiral storm. Labels: 'Equator', 'tropics', 'storm grows from a small patch'."
   },
   {
    "term": "Seasonal forecast",
@@ -900,7 +900,7 @@
    "term": "El Niño",
    "meaning": "A wide stretch of the Pacific Ocean turning warmer than usual, which often goes with a weaker monsoon.",
    "example": "In an El Niño year, forecasters watch the monsoon closely.",
-   "art": "A simple labelled drawing of this scene: In an El Niño year, forecasters watch the monsoon closely."
+   "art": "A map of the Pacific Ocean with a wide stretch of warm water marked in red, and a small forecaster desk watching a map of India with a monsoon arrow. Labels: 'warm Pacific = El Niño', 'India monsoon'."
   },
   {
    "term": "Atom",

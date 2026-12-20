@@ -569,7 +569,7 @@
   ],
   "art": [
    "A girl holding a tiny milk tooth up to a sunlit window in an old house with a courtyard.",
-   "An aunt holding the tooth in her palm under a lamp while two girls and a grandmother lean in to look.",
+   "PERSON: An aunt holding a small tooth in her palm under a lamp, with two girls and a grandmother leaning in to look. A courtyard in Thanjavur at dusk, simple flat scene.",
    "A squirrel on a courtyard wall looking down at a girl with a closed fist."
   ]
  },
@@ -788,7 +788,7 @@
    "term": "Wisdom teeth",
    "meaning": "The last four molars, which come between about 17 and 25 years. Some people never grow them.",
    "example": "A teenager's wisdom teeth come up at the very back of the mouth.",
-   "art": "The back of a jaw with a late tooth just appearing."
+   "art": "A cut view of the back of a jaw with the last molar just appearing through the gum, the tooth only partly out. The other molars already in. Label: 'wisdom tooth'. Pink gum, white teeth."
   },
   {
    "term": "Enamel",
@@ -950,7 +950,7 @@
    "term": "Braces",
    "meaning": "Wires and brackets that push crooked teeth slowly into place.",
    "example": "Braces can move a tooth about a millimetre in a month.",
-   "art": "A smile with a thin wire across the teeth."
+   "art": "A close view of a mouth showing a row of teeth, with a thin metal wire running across the teeth held by small square brackets. A small arrow shows one crooked tooth moving a little. Label: 'braces'."
   },
   {
    "term": "Root canal",

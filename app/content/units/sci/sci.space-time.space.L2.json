@@ -79,13 +79,13 @@
    "term": "Volume",
    "meaning": "Volume is how much space something takes up. A big pumpkin has more volume than a lemon.",
    "example": "A big pumpkin takes up more space on the kitchen shelf than a lemon, so it has more volume.",
-   "art": "A big pumpkin and a small lemon side by side on a shelf."
+   "art": "A big orange pumpkin and a small yellow lemon side by side on a wooden kitchen shelf, the pumpkin clearly several times larger, with a faint dotted outline around each showing the space it takes up."
   },
   {
    "term": "Coordinates",
    "meaning": "Coordinates are a set of numbers that tell you exactly where something is. You give one number for how far across and one for how far up or along.",
    "example": "To find a hidden coin on a floor of tiles, you say it is 3 tiles from the door and 2 tiles from the wall.",
-   "art": "A grid of floor tiles with a coin and arrows labelled 3 across and 2 along."
+   "art": "A floor of square white tiles seen from above with a door at the left edge and a wall at the bottom; a gold coin on one tile, with arrows labelled 3 across and 2 along reaching it."
   }
  ],
  "explanations": [

@@ -587,7 +587,7 @@
   ],
   "art": [
    "A woman in a yard at morning pouring water from a rain gauge into a thin measuring glass, with a boy with wet hair running in at the gate.",
-   "A shelf of thirty brown notebooks, one open on a table to a page of small numbers, and a fisherwoman with a basket leaning in the doorway.",
+   "PERSON: A shelf of thirty brown notebooks, with one open on a table to a page of small numbers, and a fisherwoman with a basket of sardines leaning in the doorway. Warm evening light.",
    "The sawn end of an old teak beam above a door showing wide and thin rings, with the boy looking up at it."
   ]
  },
@@ -751,25 +751,25 @@
    "term": "Weather",
    "meaning": "What the air is doing at one place and time: how hot, how wet, how windy. It can change within a day.",
    "example": "A thundery evening in Pune is weather.",
-   "art": "A single day's weather symbol, a cloud with rain, on one calendar page."
+   "art": "A single square calendar page for one day, showing a large rain cloud with falling drops and a small date number. The page stands alone on a plain background. Label: weather, one day."
   },
   {
    "term": "Climate",
    "meaning": "The usual pattern of weather at a place, worked out from many years of records. Weather offices use 30 years or more.",
    "example": "Pune is usually mild and dry in winter, and that pattern is part of its climate.",
-   "art": "A tall stack of thirty calendars with a bar chart of monthly rain above them."
+   "art": "A tall stack of thirty small calendars, one for each year, with a bar chart of monthly rain drawn above them: twelve upright bars of different heights, one for each month. Labels: climate, 30 years."
   },
   {
    "term": "Average",
    "meaning": "The number you get by adding up many measurements and dividing by how many there are. It is a fair middle value.",
    "example": "If a town's rain over 4 years is 30, 10, 20 and 40 centimetres, the total is 100 and the average is 25 centimetres.",
-   "art": "Four rain tubes at different heights with a dotted line across them at the average."
+   "art": "Four upright rain tubes of different heights, filled to 10, 20, 30 and 40 centimetres, standing in a row. A dotted line across all four at the middle height, 25 centimetres, marks the average. Label: average."
   },
   {
    "term": "Record",
    "meaning": "A written list of measurements kept over time, such as the rain each day. A climate is worked out from records.",
    "example": "A rain gauge reader writes one number in her notebook every morning, and the notebook becomes a record.",
-   "art": "A notebook open to a page of small numbers beside a rain gauge."
+   "art": "A notebook lying open to a page of small handwritten numbers in a column, with a white funnel rain gauge standing on a stand beside it, and a thin measuring glass next to it. Label: record."
   },
   {
    "term": "Rain gauge",
@@ -805,7 +805,7 @@
    "term": "Coast",
    "meaning": "The land beside the sea. A place on the coast is next to the sea.",
    "example": "Kochi, Chennai and Mumbai are on the coast.",
-   "art": "A beach with a town behind and the sea in front."
+   "art": "A beach in the front with a few palm trees and boats, a small town of houses behind it, and the blue sea spreading across the whole front of the picture. Label: coast."
   },
   {
    "term": "Inland",
@@ -817,19 +817,19 @@
    "term": "Height above the sea",
    "meaning": "How high a place stands above the level of the sea, measured in metres. It is also called altitude.",
    "example": "Ooty is about 2,200 metres above the sea.",
-   "art": "A hill beside a sea level line with a height marked in metres."
+   "art": "A green hill rising beside a flat blue sea line at the left, with a vertical measuring arrow from the sea line to the top of the hill, labelled in metres, and a small hill town at the top. Label: height above the sea."
   },
   {
    "term": "Rain shadow",
    "meaning": "The dry land on the far side of a mountain range, where the wet wind has already dropped its rain.",
    "example": "Ladakh lies in the rain shadow of the Himalayas, which is one reason it is dry.",
-   "art": "A mountain with rain on one side and a dry brown land on the other."
+   "art": "A mountain in the middle. On its left side, wet wind arrows and dark rain clouds over green slopes. On its right side, dry brown land with no cloud. Labels: rain, dry land, rain shadow."
   },
   {
    "term": "Plateau",
    "meaning": "A large area of high, fairly flat land.",
    "example": "The Deccan plateau covers much of southern India.",
-   "art": "A high flat land with steep sides."
+   "art": "A high flat-topped land with steep sides standing above the lower plain, drawn as a block-shaped cross-section, with a few small trees on top. A small arrow shows the height. Label: plateau."
   },
   {
    "term": "Monsoon",
@@ -841,7 +841,7 @@
    "term": "Wind direction",
    "meaning": "The way a wind blows from. A wind from the sea is wet, and a wind from a desert is dry.",
    "example": "A loo is a hot, dry wind that blows across the northern plains in May.",
-   "art": "A wind vane pointing into the wind with small arrows."
+   "art": "A wind vane on a pole with its arrow pointing into the wind, with three short wavy arrows coming towards it from the left. A small compass rose beneath. Labels: wind vane, wind from here."
   },
   {
    "term": "El Niño",
@@ -859,7 +859,7 @@
    "term": "Cold desert",
    "meaning": "A desert that is cold for much of the year. It has little rain and snow.",
    "example": "Ladakh is a cold desert, with about 10 centimetres of rain and snow in a year.",
-   "art": "A snowy mountain valley with bare rock and a thin stream."
+   "art": "A snowy mountain valley with bare grey rock, a thin stream running along the bottom, scattered stones and a few patches of snow on the slopes, with a small tent far off. Label: cold desert."
   },
   {
    "term": "Climate region",
@@ -901,7 +901,7 @@
    "term": "Ice sheet",
    "meaning": "A very large, thick cover of ice over land. Greenland and Antarctica have ice sheets.",
    "example": "The ice sheet of Antarctica is thousands of metres thick.",
-   "art": "A cut-through of a thick white ice sheet over dark rock."
+   "art": "A cut-through side view of a thick white ice sheet lying over dark rock, with the thickness shown by a vertical arrow and a label, and a few thin lines running through the ice. Label: ice sheet."
   },
   {
    "term": "Tree ring",
@@ -913,61 +913,61 @@
    "term": "Greenhouse gas",
    "meaning": "A gas that lets sunlight pass but takes in some of the heat that the ground sends back out, and so keeps the Earth warmer.",
    "example": "Water vapour, carbon dioxide and methane are greenhouse gases.",
-   "art": "Sunlight arrows going down, heat arrows going up, and some turned back by gas particles."
+   "art": "A picture of Earth's surface with the Sun above. Yellow arrows come down through a thin layer of air, red heat arrows go up from the ground, and some turn back down off small gas particles. Labels: sunlight, heat, gas."
   },
   {
    "term": "Carbon dioxide",
    "meaning": "A gas in the air that is made when things containing carbon burn, and when living beings breathe out. It holds in heat.",
    "example": "Burning petrol puts carbon dioxide into the air, and plants take it in.",
-   "art": "A chimney giving out a puff labelled carbon dioxide and a leaf taking it in."
+   "art": "A factory chimney giving out a puff of smoke labelled carbon dioxide on the left, and a green leaf on the right with an arrow taking the gas in. A small sun above. Notebook-style clean colours."
   },
   {
    "term": "Methane",
    "meaning": "A gas that holds in heat even more strongly than carbon dioxide, though there is much less of it. It comes from marshes, rice fields, cattle and leaks from fuel.",
    "example": "Methane bubbles up from a marsh.",
-   "art": "Bubbles rising from a marsh beside a rice field."
+   "art": "Bubbles rising from the surface of a marsh in the foreground, with a rice field with young green plants beside it in the middle. A small bird on a post. Label: methane."
   },
   {
    "term": "Water vapour",
    "meaning": "Water that has become an invisible gas in the air. It is a natural greenhouse gas.",
    "example": "Water vapour in the air is why a cloudy winter night is less cold than a clear one.",
-   "art": "A pond with invisible water rising from it shown as a faint haze."
+   "art": "A pond in sunlight with a faint haze rising from the water surface, drawn as fine wavy dotted lines, and a small label: water vapour, invisible. A few reeds and a lotus leaf on the water."
   },
   {
    "term": "Parts per million",
    "meaning": "A way of counting a rare gas: how many particles of the gas there are in every ten lakh particles of air.",
    "example": "Carbon dioxide in the air is now roughly 420 parts per million or a little more.",
-   "art": "A jar of ten lakh dots with 420 of them coloured red."
+   "art": "A clear glass jar full of a very large number of small dots, with about 420 of them coloured red and the rest pale grey, drawn as a tidy block. A label: ten lakh dots, 420 red."
   },
   {
    "term": "Fossil fuel",
    "meaning": "Coal, oil or gas, made from living beings that died many lakhs of years ago. Burning them puts carbon dioxide into the air.",
    "example": "Petrol and diesel come from oil, which is a fossil fuel.",
-   "art": "A layer of old plants and sea beings under rock turning into black oil and coal."
+   "art": "A cut-through of the ground: at the top a layer of rock, below it a layer of dead plants and tiny sea beings drawn in dark colours, and at the bottom black oil and a seam of coal. Labels: rock, old plants, oil and coal."
   },
   {
    "term": "Coal",
    "meaning": "A hard black rock made from plants that died long ago. It is burned for energy.",
    "example": "Many power stations in India burn coal.",
-   "art": "A lump of black coal beside a power station chimney."
+   "art": "A big lump of black coal in the left foreground, with a power station and a tall chimney giving out grey smoke in the distance on the right. Label: coal."
   },
   {
    "term": "Satellite",
    "meaning": "A machine that goes round the Earth in space. Some satellites measure temperature, clouds and the height of the sea.",
    "example": "Satellites have measured the height of the sea surface from space since the 1990s.",
-   "art": "A satellite above the Earth with a beam pointing down."
+   "art": "A satellite with two solar panels high above the curved Earth, with one thin beam pointing down at the sea. A label: satellite. A small ruler mark beside the beam showing it measures height."
   },
   {
    "term": "Sea level",
    "meaning": "The height of the sea's surface, measured against the land. Tide gauges and satellites measure it.",
    "example": "The sea level has risen by about 20 centimetres since 1900.",
-   "art": "A harbour wall with two water marks, an older lower one and a newer higher one."
+   "art": "A harbour wall of stone. On it, two coloured water marks: an older lower mark and a newer higher mark, with the sea level now at the higher one. Labels: older mark, newer mark. A fishing boat tied beside."
   },
   {
    "term": "Climate change",
    "meaning": "A lasting shift in the long-term pattern of weather. The present change includes a hotter Earth, rising seas and shrinking ice.",
    "example": "Many more hot afternoons over thirty years, compared with the thirty years before, is a change of climate.",
-   "art": "Two bar charts of hot days, an older short one and a newer taller one."
+   "art": "Two bar charts side by side for hot days. The left chart, labelled older, has a short bar. The right chart, labelled newer, has a taller bar. Same scale on both, with a small thermometer sign above them."
   },
   {
    "term": "Climate model",
@@ -979,55 +979,55 @@
    "term": "Emissions",
    "meaning": "The greenhouse gases that people's activities put into the air.",
    "example": "A flight adds emissions of carbon dioxide to the air.",
-   "art": "A chimney, a car and an aeroplane each giving out a small cloud."
+   "art": "Three small pictures in a row: a chimney with a puff, a car with a puff from its back, and an aeroplane with a puff behind it. Each puff drawn as a small grey cloud. Label: emissions."
   },
   {
    "term": "Tonne",
    "meaning": "A unit of weight equal to 1,000 kilograms.",
    "example": "An average person in India adds about 2 tonnes of carbon dioxide to the air in a year.",
-   "art": "A set of scales with a small lorry weighing one tonne."
+   "art": "A set of scales with a small lorry on one pan and a heavy block labelled one tonne on the other, level. Beneath it, a note: 1 tonne = 1,000 kilograms. Simple notebook colours."
   },
   {
    "term": "Mitigation",
    "meaning": "Adding less greenhouse gas to the air, or taking some out.",
    "example": "A solar park that makes electricity without burning anything is a kind of mitigation.",
-   "art": "A wide field of solar panels under a bright sky."
+   "art": "A wide field of solar panels in neat rows under a bright blue sky, with the Sun above and a few power cables running to a tall pole at the edge. Label: solar park."
   },
   {
    "term": "Adaptation",
    "meaning": "Changing how we live so that heat, floods and rising seas do less harm.",
    "example": "A city makes a plan for very hot days, with warnings, drinking water and cool shelters.",
-   "art": "A shaded bus stop with a water pot and a bench."
+   "art": "A shaded bus stop with a tin roof, a clay water pot on a stand, and a wooden bench, on a hot day, with the Sun shining above. Label: cool shelter. A small board with the word water."
   },
   {
    "term": "Solar park",
    "meaning": "A large area covered with panels that make electricity from sunlight.",
    "example": "Bhadla in Rajasthan is one of the world's largest solar parks.",
-   "art": "A desert with rows of solar panels reaching to the horizon."
+   "art": "A big flat desert at the horizon with rows and rows of solar panels reaching to the edge, with sand dunes at the front and a small tower in the distance. Label: Bhadla solar park."
   },
   {
    "term": "Mangrove",
    "meaning": "A tree that grows in salt water along coasts. Mangrove forests shield the shore from waves and storms.",
    "example": "Villages in Odisha with wide mangrove forests in front of them lost fewer lives in the great cyclone of 1999.",
-   "art": "A shore with mangrove trees standing in the water and a village behind."
+   "art": "A shore with mangrove trees standing in water on tangled roots in the front, with a small village of huts behind them and a calm sea at the side. Label: mangroves protect the village."
   },
   {
    "term": "Cyanobacteria",
    "meaning": "Tiny living beings that make their food from sunlight and give out oxygen. They began filling the air with oxygen more than 200 crore years ago.",
    "example": "Blue-green slime on a pond is made of cyanobacteria.",
-   "art": "A pond with a blue-green layer and a magnified circle showing small cells."
+   "art": "A pond with a blue-green slimy layer on the surface, with a magnified circle showing tiny round green cells joined in strings. Labels: pond, cyanobacteria. A few reeds at the edge."
   },
   {
    "term": "Oxygen",
    "meaning": "The gas in the air that most living beings need to breathe. Plants and cyanobacteria give it out.",
    "example": "A leaf in sunlight gives out oxygen.",
-   "art": "A leaf with small bubbles of oxygen rising from it."
+   "art": "A single green leaf in the sunlight with small round bubbles rising from its surface, and a label showing they are oxygen. A small Sun above. Draw it as a textbook leaf in water."
   },
   {
    "term": "Evolution",
    "meaning": "The slow change in living beings over many generations, as those that suit their surroundings leave more young.",
    "example": "Over a long time, plants in dry lands came to have deep roots and thick skins.",
-   "art": "A row of plants from a small to a thick-stemmed one with an arrow of time."
+   "art": "A row of five plants from left to right, growing from a small slender plant to a thick-stemmed plant with deep roots and thick skin, with a long arrow of time underneath. Label: many generations."
   },
   {
    "term": "Volcano",
@@ -1045,13 +1045,13 @@
    "term": "Altitude",
    "meaning": "Another word for height above the sea.",
    "example": "A hill town at an altitude of 2,000 metres is cooler than the plain below it.",
-   "art": "A hill town with a height arrow beside it."
+   "art": "A hill town of small houses on a steep hill, with a tall vertical arrow beside it from the plain at the bottom to the top, labelled altitude, and a thermometer showing it is cooler above."
   },
   {
    "term": "Line graph",
    "meaning": "A graph that joins points with a line, to show how something changes over time. Time goes across and the measurement goes up.",
    "example": "A line graph of the temperature each day for a week shows how it rose and fell.",
-   "art": "A graph with days across and temperature up and a joined line."
+   "art": "A line graph on notebook paper: days across the bottom, Monday to Sunday, temperature up the side, points joined by a line that rises and then falls. Labels: days, temperature."
   },
   {
    "term": "Mineral",

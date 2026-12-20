@@ -332,7 +332,7 @@
      "explanation": "In his 'Examination of Time' he argues that past, present and future cannot be found as things standing by themselves. Each has meaning only in relation to the others. On his view, time has no being of its own. It depends on the changes we measure it by."
     }
    ],
-   "art": "A footprint in wet sand with a long arrow labelled 'entropy rises' pointing away from it, and two film strips above: an orbiting planet marked 'either way' and milk in tea marked 'one way'.",
+   "art": "A footprint in wet sand with a long arrow labelled entropy rises pointing away from it, and two film strips above. Top strip: an orbiting planet marked either way. Lower strip: milk swirling into tea marked one way.",
    "context": "This card covers the board point that time has a direction, and gives three different views of why.",
    "tier": "rec"
   },
@@ -566,7 +566,7 @@
   "art": [
    "An old woman bending at dawn to draw a looping rice-flour kolam on a stone threshold, with a phone propped against a gatepost.",
    "Two children crouched over a phone, laughing, with the screen showing sparrows flying tail first.",
-   "A close view at the foot of a wall: a line of ants carrying white grains to a small neat heap under a stone."
+   "A close view at the foot of a stone wall: a line of black ants, each carrying a white rice-flour grain, walking towards a small neat heap of grains under a stone. A few scattered grains lie on the path behind them."
   ]
  },
  "how_we_found_out": {
@@ -722,91 +722,91 @@
    "term": "Irreversible",
    "meaning": "Describes a change that happens by itself in one direction and never by itself in the other.",
    "example": "A broken egg is irreversible, and so is sugar spreading through water.",
-   "art": "An egg breaking, with an arrow pointing one way only."
+   "art": "A cracked egg with yolk and white spilling across a plate on the right, and an unbroken egg on the left. One thick arrow points only from the whole egg to the broken one, with a crossed-out arrow pointing back. Label: one way only."
   },
   {
    "term": "Reversible",
    "meaning": "Describes a motion that could run backwards and still be allowed. The rules for two colliding particles are reversible.",
    "example": "A film of two carrom coins hitting each other looks fine played backwards.",
-   "art": "Two carrom coins colliding, with a two-way arrow."
+   "art": "Two carrom coins, one white and one black, meeting in the middle of a wooden board. A curved arrow shows them bouncing apart, and a matching two-headed arrow beneath shows the same collision played in either direction. Label: both ways."
   },
   {
    "term": "Molecule",
    "meaning": "A group of atoms joined together, far too small to see. Everything you touch is made of atoms and molecules that are always moving.",
    "example": "A drop of tea is made of more than a thousand billion billion molecules.",
-   "art": "A tiny three-ball model of a water molecule beside a speck of dust for scale."
+   "art": "A single water molecule drawn as one large red ball with two small white balls joined to it, drawn big on the left. On the right a tiny dot-sized speck of dust, with a thin line showing the molecule is far smaller still. Label: molecule."
   },
   {
    "term": "Collision",
    "meaning": "A moment when two moving things bump into each other and change direction.",
    "example": "Two carrom coins bounce apart after a collision.",
-   "art": "Two coins hitting each other with small arrows showing their new paths."
+   "art": "Two carrom coins just after touching, in the middle of a board. Each coin has a short arrow pointing away along its new path, in different directions, and a faint dotted line shows where each came from. Label: collision."
   },
   {
    "term": "Arrangement",
    "meaning": "One exact way of setting out a group of things.",
    "example": "HHT, HTH and THH are three different arrangements of three coins.",
-   "art": "Three coins in a row shown in three different arrangements."
+   "art": "Three rows, each holding three coins in a line. Row one shows heads, heads, tails; row two heads, tails, heads; row three tails, heads, heads. Heads are gold-coloured with a number, tails plain grey. Same three coins, three different arrangements. Label: arrangements."
   },
   {
    "term": "Chance",
    "meaning": "How likely something is to happen, when nothing makes it certain.",
    "example": "With a fair coin, the chance of heads on one toss is one in two.",
-   "art": "A coin in the air with a question mark."
+   "art": "A single one-rupee coin spinning in the air above an open hand, with a dotted curve showing its toss. Below it, two equal boxes marked heads and tails side by side, each half shaded. Label: one in two."
   },
   {
    "term": "Likely and unlikely",
    "meaning": "Likely means that something is expected to happen often. Unlikely means that it is expected to happen rarely.",
    "example": "Rain in Kochi in July is likely, and snow in Kochi is very unlikely.",
-   "art": "A scale with two pans, one marked likely and one marked unlikely."
+   "art": "A simple balance scale with two pans. The left pan holds a large pile of rain clouds and drops, tipped low, marked likely. The right pan holds one small snowflake, raised high, marked unlikely. A palm tree stands behind, for Kochi."
   },
   {
    "term": "Entropy",
    "meaning": "A number for how many different hidden arrangements of the tiny particles of something look exactly the same from outside. More arrangements means higher entropy.",
    "example": "A mixed cup of tea and milk has higher entropy than a cup with the milk lying in a neat layer on top.",
-   "art": "A tumbler of tea with a swirl of milk and tiny dots showing hidden arrangements."
+   "art": "A glass tumbler of tea with milk swirled through it, drawn large. Around it, three small circles each show a different tiny pattern of white and brown dots, all looking the same swirled tea from outside. Label: many hidden arrangements, one look."
   },
   {
    "term": "Mixing",
    "meaning": "Two or more things spreading among each other until they are evenly shared.",
    "example": "Milk stirred into tea is mixing.",
-   "art": "Two colours of dots spreading into one another."
+   "art": "Two panels of a glass of water. Left: red dots in one corner and blue dots in the other, separate. Right: the red and blue dots evenly spread through all the water. A wide arrow leads from the left panel to the right. Label: mixing."
   },
   {
    "term": "Heat",
    "meaning": "Energy that passes from a hotter thing to a colder thing.",
    "example": "Heat passes from a hot dosa into the cooler air.",
-   "art": "An arrow of heat going from a hot dosa into the air."
+   "art": "A hot dosa on a tawa on the left, with wavy orange arrows rising from it and drifting to the right into cooler blue air. The tawa is red-orange, the air pale blue. One arrow only, hot to cold. Label: heat."
   },
   {
    "term": "Temperature",
    "meaning": "A measure of how fast the tiny particles of something are moving, on average.",
    "example": "Hot tea has a higher temperature than cool water.",
-   "art": "Two cups with fast and slow arrows on their particles."
+   "art": "Two steel cups side by side. The left cup of hot tea holds tiny dots with long fast arrows; the right cup of cool water holds the same dots with short slow arrows. Steam rises from the left cup only. Labels: hot, cool."
   },
   {
    "term": "Energy",
    "meaning": "A word scientists use for a number they can calculate, which stays the same through every change. Science has no final answer yet to what energy is.",
    "example": "A hot cup of tea, a moving ball and a stretched elastic band all have energy.",
-   "art": "A hot cup, a moving ball and a stretched band joined by the word energy."
+   "art": "Three objects in a row joined by a bracket to one word, energy: a steaming cup of tea, a rolling ball with a motion trail, and a stretched rubber band. Each has a small arrow shape beside it. One plain label: energy."
   },
   {
    "term": "Thermodynamics",
    "meaning": "The science of heat and energy and how they move.",
    "example": "The cooling of a cup of tea is a question for thermodynamics.",
-   "art": "A cup of tea with arrows of heat leaving it."
+   "art": "A cup of tea with steam, and several wavy orange arrows leaving the cup sideways and upward into the air around it. A small thermometer beside the cup shows the heat flowing out. One label: heat leaving."
   },
   {
    "term": "Second law of thermodynamics",
    "meaning": "The law that in any change, the total entropy of everything involved stays the same or rises.",
    "example": "The second law says tea cools in a cool room and does not heat up by itself.",
-   "art": "A cup of tea cooling with a downward arrow of its heat spreading into a room."
+   "art": "Two panels. Left: a steaming hot cup of tea on a table in a room, drawn orange. Right: the same cup now pale and cool, with orange arrows spreading wide through the whole room around it. A downward arrow joins the panels. Label: tea cools, room warms a little."
   },
   {
    "term": "Disorder",
    "meaning": "A word often used for entropy. It can help as a first picture and it can also mislead.",
    "example": "A messy room is a fair picture of disorder, but a neat salt crystal growing from salt water shows how the word can mislead.",
-   "art": "A messy desk beside a neat crystal."
+   "art": "Two items side by side on a table. Left, a messy pile of papers, pens and a cup tipped over. Right, a neat transparent crystal with flat faces and sharp edges, drawn like a salt crystal. Between them a question mark. Label: disorder?"
   },
   {
    "term": "Information",
@@ -818,31 +818,31 @@
    "term": "Crystal",
    "meaning": "A solid with its tiny particles arranged in a neat, repeating pattern. Salt and sugar form crystals with sharp edges.",
    "example": "A grain of salt under a magnifier is a tiny cube.",
-   "art": "A salt crystal drawn as a small cube with sharp edges."
+   "art": "One salt crystal drawn as a small white cube with flat faces and sharp corners, seen at an angle, on a dark background. Beside it a magnified view showing a neat grid of tiny balls in rows. Label: crystal."
   },
   {
    "term": "Surroundings",
    "meaning": "Everything around the thing being talked about, such as the air and objects around a cup.",
    "example": "The kitchen is the surroundings of a fridge.",
-   "art": "A fridge with arrows going out into the kitchen around it."
+   "art": "A fridge in a kitchen seen from the side. Wavy orange arrows leave its back and sides into the kitchen air, a few arrows pointing outwards from all around it. A small cold blue square inside the fridge door. Labels: fridge, surroundings."
   },
   {
    "term": "Photon",
    "meaning": "The smallest packet of light.",
    "example": "Sunlight reaches the Earth as photons.",
-   "art": "A tiny wavy packet of light with an arrow showing its path."
+   "art": "A tiny wave-shaped packet of yellow light, drawn like a short wiggling ribbon with a bright head, travelling along a straight arrow from the Sun on the left to the Earth on the right. Label: photon."
   },
   {
    "term": "Infrared",
    "meaning": "A kind of light with waves longer than visible light, which our eyes cannot see. Warm things give it out.",
    "example": "The Earth sends its heat to space as infrared rays.",
-   "art": "The Earth with long wavy arrows leaving it."
+   "art": "The Earth drawn as a blue-green ball. Several long wavy red-orange arrows leave its surface and run off to the right towards dark space with a few stars. The arrows are labelled infrared. A small eye shape with a cross shows we cannot see it."
   },
   {
    "term": "Maxwell's demon",
    "meaning": "An imagined tiny being at a small door between two boxes of gas. It lets fast molecules through one way and slow ones the other.",
    "example": "Maxwell's demon was imagined in 1867 to test the second law.",
-   "art": "A tiny figure beside a door in a wall between two boxes of dots."
+   "art": "Two boxes side by side with a wall between them and a small door in the wall. Left box has mostly fast red dots, right box slow blue dots. A tiny imagined being, drawn as a small round creature (not a person), stands at the door."
   },
   {
    "term": "Erase",
@@ -854,13 +854,13 @@
    "term": "Arrow of time",
    "meaning": "The difference between the past and the future, the direction in which time seems to run.",
    "example": "You remember yesterday and not tomorrow, which is the arrow of time.",
-   "art": "A line with an arrow going from past to future."
+   "art": "A long horizontal arrow from left to right. At the left a whole egg, in the middle a cracked egg, at the right a broken egg spilled on a plate. Labels: past on the left, future on the right, with the arrow in between."
   },
   {
    "term": "Record",
    "meaning": "Something that keeps a trace of what happened, such as a footprint or a photograph.",
    "example": "A footprint in wet sand is a record of a foot that was there.",
-   "art": "A footprint in wet sand with a small dot of a foot."
+   "art": "A single footprint pressed into wet sand, with a wave edge behind it. Beside it a small dotted outline of a bare foot, ghosted, showing the foot that made it. Label: record."
   },
   {
    "term": "Past Hypothesis",
@@ -872,55 +872,55 @@
    "term": "Gravity",
    "meaning": "The pull between things because of their mass. Science can measure it very exactly, but has no final answer yet to what gravity is.",
    "example": "Gravity pulls a mango to the ground.",
-   "art": "A mango falling with an arrow pointing down."
+   "art": "A ripe mango hanging in mid-air above a patch of ground, with a bold downward arrow from the mango to the earth. A mango tree stands on the left with its fruits. Label: gravity."
   },
   {
    "term": "Black hole",
    "meaning": "A place where gravity is so strong that nothing, not even light, can get out.",
    "example": "A black hole has a very large entropy for its size.",
-   "art": "A dark disc with a ring of light around it."
+   "art": "A solid black disc in the centre of the picture with a bright ring of orange and white light curving around it, bent like a halo. Some stars in the background are stretched near the ring. Label: black hole."
   },
   {
    "term": "Heat engine",
    "meaning": "A machine that turns heat into motion.",
    "example": "A steam engine and a coal power station are heat engines.",
-   "art": "A steam engine with heat going in and waste heat coming out."
+   "art": "A simple steam engine drawn as a boiler with a chimney and a wheel. A thick red arrow of heat enters from the fire at the left, a smaller arrow turns the wheel, and a pale arrow of waste heat leaves at the right. Labels: heat in, waste heat out."
   },
   {
    "term": "Waste heat",
    "meaning": "Heat that an engine passes on to something colder and cannot turn into work.",
    "example": "A scooter's hot exhaust is waste heat.",
-   "art": "A hot exhaust pipe with arrows of heat going out."
+   "art": "The back of a scooter with a hot grey exhaust pipe. Wavy orange arrows and a small cloud rise away from the end of the pipe into the air. A thermometer shape near the pipe. Label: waste heat."
   },
   {
    "term": "Perpetual motion",
    "meaning": "An imagined machine that goes on working for ever without any fuel. No such machine has ever been made.",
    "example": "A wheel that turns for ever without being pushed would be a perpetual motion machine.",
-   "art": "A wheel with a question mark and a cross over it."
+   "art": "A big wheel on a stand with a curved arrow showing it turning. A large red cross is drawn over it, and a question mark above. A small empty fuel can lies beside it with a cross. Label: never made."
   },
   {
    "term": "Impermanence",
    "meaning": "The idea that everything that is made comes apart in time. In Buddhism it is called anicca.",
    "example": "A kolam drawn at dawn is scattered by evening, which is impermanence.",
-   "art": "A kolam at dawn and the same spot scuffed in the evening."
+   "art": "Two panels of the same patch of stone threshold. Left, labelled dawn: a neat white rice-flour kolam of loops round dots. Right, labelled evening: the same spot scuffed, lines broken, a few grains scattered. An arrow between."
   },
   {
    "term": "Boson",
    "meaning": "A kind of particle that is exactly identical to others of its kind. It is named after Satyendra Nath Bose.",
    "example": "Photons, the packets of light, are bosons.",
-   "art": "Two identical glowing dots with the name Bose."
+   "art": "Two perfectly identical glowing yellow dots side by side with an equals sign between them. Under them, the name Bose with a small label: Satyendra Nath Bose. Each dot has the same shape and brightness. Label: bosons."
   },
   {
    "term": "Orbit",
    "meaning": "The curved path of one thing going round another because of gravity.",
    "example": "The Moon goes in an orbit round the Earth.",
-   "art": "The Earth with a ring around it and the Moon on the ring."
+   "art": "The Earth as a blue-green ball in the middle, with a thin ring drawn around it as the Moon's path. A small grey Moon sits on the ring, with a short arrow showing which way it travels. Label: orbit."
   },
   {
    "term": "Quantum physics",
    "meaning": "The physics of the very small, such as atoms and light. It has strange rules and has passed many tests.",
    "example": "Quantum physics explains why atoms are stable and how a phone's chip works.",
-   "art": "An atom with a fuzzy cloud of an electron around it."
+   "art": "One atom drawn as a small dark dot in the centre, surrounded by a soft fuzzy cloud shaded darker nearer the middle and fading outwards. Not a flat orbit ring. Label: electron cloud."
   },
   {
    "term": "Friction",
@@ -932,7 +932,7 @@
    "term": "Pressure",
    "meaning": "The push of something, such as air or water, on a surface.",
    "example": "A pumped-up tyre is hard because the air inside pushes out on the rubber.",
-   "art": "A tyre with arrows pushing out from inside."
+   "art": "A bicycle tyre cut open to show inside. Many arrows in the air pushing outward from the middle against the rubber wall on all sides. A pump with a hose is joined at the valve. Label: air pushes out."
   },
   {
    "term": "Organism",

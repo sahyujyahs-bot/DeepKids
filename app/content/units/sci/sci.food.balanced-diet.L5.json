@@ -39,7 +39,7 @@
    "term": "Deficiency disease",
    "meaning": "An illness caused by too little of one nutrient over a long time. Deficiency means not having enough.",
    "example": "Scurvy is a deficiency disease. It comes from too little vitamin C.",
-   "art": "An outline of a body with one small empty gap shaped like a jigsaw piece."
+   "art": "A plain outline of a child's body in side view, filled with soft colour except for one empty gap shaped like a jigsaw piece in the middle of the chest. Beside it the matching loose piece, labelled with a small question mark. Nothing else."
   },
   {
    "term": "Vitamin",
@@ -63,7 +63,7 @@
    "term": "Microgram",
    "meaning": "One millionth of a gram. One thousand micrograms make one milligram, and one thousand milligrams make one gram.",
    "example": "A speck of chalk dust the size of a full stop weighs very roughly 100 micrograms. Specks differ in size, so this is only a rough figure. We use a speck here only because it is small and easy to picture.",
-   "art": "One grain of salt on a fingertip, drawn very large."
+   "art": "Two views side by side: a fingertip with a speck of dust no bigger than a full stop on it, and beside it the same speck drawn hugely enlarged in a circle with a small arrow between them. Label: 'about 100 micrograms'."
   },
   {
    "term": "Hidden hunger",
@@ -105,7 +105,7 @@
    "term": "Rickets",
    "meaning": "A disease in which a child's bones stay soft and the legs bend. It comes from too little vitamin D, and often too little calcium.",
    "example": "A toddler with rickets may have legs that bow outwards.",
-   "art": "A toddler standing in sunlight with slightly bowed legs, and the leg bones shown as curved lines."
+   "art": "PERSON: A toddler standing in bright sunlight with legs bowed outwards, and beside the figure a plain drawing of two leg bones as curved lines to show the bend. Simple outline scene, a few sun rays, no face detail needed."
   },
   {
    "term": "Goitre",
@@ -535,7 +535,7 @@
    "A school yard on high ground in Kerala with brown flood water below it, and a woman stirring a very wide pot under a blue plastic sheet.",
    "A girl of eleven scraping a ladle level with a spoon, with a long line of people holding steel plates in front of her.",
    "A girl washing plates beside a heavy bucket at night, looking up at a tired woman who sits on the school steps with her head on her knees.",
-   "A notebook page with a line down the middle and names written on both sides, lit by a torch.",
+   "A notebook page with a ruled line down the middle and short names written in two columns, one on each side, held in a small circle of torchlight on a dark table. A steel ladle rests on the page's edge.",
    "A girl ladling a second helping on to the plate of a woman who carries a small baby on her shoulder, while a man in the line watches."
   ]
  },
@@ -1875,7 +1875,7 @@
      "context": "This is the last step of Protein for Ten Rupees. You put the foods in order and compare the order with your guess."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Protein for Ten Rupees: which kitchen food builds the most for the money?\": price of six foods, notebook page. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table: six foods in small bowls, namely cooked dal, groundnuts, two eggs, a glass of milk, raw rice and a packet snack; beside them a shop bill, an open notebook with a pencil, and a small calculator. Bright, clear notebook style, objects only."
   },
   {
    "id": "a5",
@@ -2073,7 +2073,7 @@
      "context": "This is day 3 of the Good Plate for Less. You cook one meal from your plan and say what you would change."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"The Good Plate for Less: plan, cost and cook one day's food\": shop bills, notebook and a pencil, foods, kitchen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table: a few shop bills, an open notebook with a pencil, and the foods for one meal laid out on a plate and in small bowls, namely rice, dal, a vegetable and a banana. A small steel cooking pot at the top edge. Bright, clear notebook style, objects only."
   }
  ],
  "challenges": [

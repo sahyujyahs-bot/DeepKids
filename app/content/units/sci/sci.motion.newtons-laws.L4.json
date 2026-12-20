@@ -32,19 +32,19 @@
    "term": "Mass",
    "meaning": "How much matter a thing has. More mass means the thing is harder to start, stop or turn.",
    "example": "A full water bottle has more mass than an empty one, so it is harder to get moving.",
-   "art": "An empty plastic bottle and a full one side by side on a kitchen counter."
+   "art": "An empty plastic bottle and a full one standing side by side on a kitchen counter, the full one coloured with water up to the top, with a small label 'less mass' and 'more mass'."
   },
   {
    "term": "Weight",
    "meaning": "The pull of the Earth on a thing. Weight is a force. Mass is not a force.",
    "example": "On the Moon, a bottle would weigh about 6 times less than on Earth, but it would still have the same mass.",
-   "art": "A water bottle on the Earth and the same bottle on the Moon, with a short arrow on the Moon and a long arrow on the Earth."
+   "art": "The same water bottle drawn twice: on the Earth with a long downward arrow, and on the Moon with a short downward arrow, both labelled 'same mass', with the Earth and Moon in the background."
   },
   {
    "term": "Kilogram",
    "meaning": "The unit scientists use for mass. A litre of water has a mass of about 1 kilogram.",
    "example": "A 1 litre bottle of water has a mass of about 1 kilogram.",
-   "art": "A 1 litre bottle of water standing next to a kilogram packet of sugar."
+   "art": "A 1 litre bottle of water standing next to a kilogram packet of sugar on a table, both labelled '1 kilogram', with the water level shown and a small balance between them level."
   },
   {
    "term": "Newton",
@@ -62,25 +62,25 @@
    "term": "Acceleration",
    "meaning": "How quickly a thing's speed or direction changes. A cart that goes from 0 to 2 metres per second in 2 seconds gains 1 metre per second every second.",
    "example": "An auto pulling away from a signal has acceleration. So has a bus that is braking.",
-   "art": "A cart at three moments, with speed labels 0, 1 and 2 metres per second under it, one second apart."
+   "art": "A toy cart drawn at three moments in a row on a track, one second apart, with speed labels '0', '1' and '2' metres per second under the three positions and faint dotted arrows between them."
   },
   {
    "term": "Change in motion",
    "meaning": "Any change in a thing's speed or direction. Starting, stopping, speeding up, slowing down and turning are all changes in motion.",
    "example": "A bus that turns a corner changes its motion even if its speed stays the same.",
-   "art": "A bus on a road bending left, with a dotted line showing its path."
+   "art": "A bus seen from above on a road that bends left, a dotted line showing its path, with arrows on the bus showing the direction changing at each point, and a speed label unchanged along the path."
   },
   {
    "term": "Net force",
    "meaning": "All the forces on a thing added together, where a push one way takes away from a push the other way. Only the net force changes motion.",
    "example": "You pull a cart with 5 newtons and friction pulls back with 2 newtons. The net force is 3 newtons forward.",
-   "art": "A cart with a long arrow pulling forward and a short arrow of friction pulling back."
+   "art": "A cart with a long arrow pulling forward labelled '5 newtons' and a short arrow of friction pulling backward labelled '2 newtons', and a bold arrow below labelled '3 newtons net'."
   },
   {
    "term": "Balanced forces",
    "meaning": "Forces on a thing that cancel, so the net force is zero. The thing then keeps the same motion.",
    "example": "A cyclist at a steady speed: the push from the legs matches friction and the push of the air.",
-   "art": "A cyclist on a flat road with two equal arrows, one forward and one backward."
+   "art": "A cyclist on a flat road seen from the side, with two arrows of equal length: one forward from the legs and one backward from friction and air, with a label 'equal, so steady speed'."
   },
   {
    "term": "Newton's second law of motion",
@@ -92,13 +92,13 @@
    "term": "Friction",
    "meaning": "The grip between two surfaces that touch. It works against sliding and rolling.",
    "example": "A cart rolling over a doormat slows down faster than one rolling on a tiled floor.",
-   "art": "A toy cart on a doormat beside a toy cart on shiny tiles."
+   "art": "Two toy carts: one on a rough doormat, stopping soon with a short dotted path, and the other on shiny tiles rolling far with a long dotted path, labelled 'doormat' and 'tiles'."
   },
   {
    "term": "Air resistance",
    "meaning": "The push of the air on a thing that moves through it. It works against the motion.",
    "example": "A flat sheet of paper falls slowly because air resistance pushes up on it.",
-   "art": "A sheet of paper drifting down, with small arrows of air pushing up beneath it."
+   "art": "A sheet of paper drifting down in the air, with small arrows of air pushing up below it and a longer down arrow of gravity, labelled 'air resistance'."
   },
   {
    "term": "Load",
@@ -116,7 +116,7 @@
    "term": "Gravity",
    "meaning": "The pull between things because they have mass. The Earth's gravity pulls everything towards the ground.",
    "example": "When you drop a tumbler, Earth's gravity pulls it down.",
-   "art": "A steel tumbler falling from a table with an arrow pointing down."
+   "art": "A steel tumbler falling from the edge of a table, with a downward arrow from it labelled 'gravity' and the Earth drawn as a curve at the bottom of the picture."
   },
   {
    "term": "Thrust",

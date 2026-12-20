@@ -4837,19 +4837,19 @@
    "term": "Shell",
    "meaning": "A shell is a layer around the centre of an atom where electrons sit. The first shell holds 2, and the next holds 8.",
    "example": "Chlorine has 17 electrons: 2 in the first shell, 8 in the second and 7 in the third.",
-   "art": "A simple labelled picture for the word 'Shell': Chlorine has 17 electrons: 2 in the first shell, 8 in the second and 7 in the third."
+   "art": "A chlorine atom: a small centre with three rings holding 2, 8 and 7 orange dots, drawn clearly on each ring. Labels: first shell 2, second 8, third 7."
   },
   {
    "term": "Ion",
    "meaning": "An ion is an atom or a molecule that has more or fewer electrons than protons, so it has a charge.",
    "example": "Chloride has 17 protons and 18 electrons, so it has a charge of 1 minus.",
-   "art": "A simple labelled picture for the word 'Ion': Chloride has 17 protons and 18 electrons, so it has a charge of 1 minus."
+   "art": "Two circles side by side. Left: chlorine atom with 17 plus signs in the centre and 7 outer dots. Right: chloride with 17 plus signs, 18 dots, and a small 1 minus charge at top right. Labels: atom, ion."
   },
   {
    "term": "Outer shell",
    "meaning": "The outer shell is the last shell of an atom that holds electrons. Its electrons decide how the atom joins with others.",
    "example": "Chlorine has 7 electrons in its outer shell and room for 1 more.",
-   "art": "A simple labelled picture for the word 'Outer shell': Chlorine has 7 electrons in its outer shell and room for 1 more."
+   "art": "A chlorine atom with its outer ring of 7 dots coloured red and one empty dotted place on that ring ready for another. Labels: outer shell, room for 1."
   }
  ],
  "experiments": [

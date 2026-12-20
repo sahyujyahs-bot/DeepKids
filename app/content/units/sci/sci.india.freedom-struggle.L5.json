@@ -753,7 +753,7 @@
    "An old woman raking white salt into heaps in shallow square pans by the sea, a girl running along the bund towards her.",
    "A constable with a lathi talking at a doorway at dusk while a girl peers from behind her grandmother.",
    "A neem tree by a road at dawn, with low branches hung with dozens of banana-leaf parcels, and a row of clay pots beneath.",
-   "A column of dusty marchers reaching up to untie leaf parcels from a tree, while a constable sits facing the other way."
+   "PERSON: A column of dusty marchers reaching up to untie leaf parcels from a tree, while a constable sits facing the other way. Late afternoon sun on a neem tree with small bundles hanging from its branches."
   ]
  },
  "how_we_found_out": {
@@ -922,13 +922,13 @@
    "term": "Sepoy",
    "meaning": "An Indian soldier in the Company's army.",
    "example": "Sepoys at Meerut rose on 10 May 1857.",
-   "art": "A simple labelled drawing that shows sepoy as in the example."
+   "art": "PERSON: A sepoy of the Company's army standing at attention in a red coat and turban, holding a long musket, with a regimental flag behind him. Label: 'sepoy'. Simple full-length figure."
   },
   {
    "term": "Nawab",
    "meaning": "The title of a Muslim ruler of a province under the Mughal emperor.",
    "example": "Siraj-ud-Daulah was the Nawab of Bengal.",
-   "art": "A simple labelled drawing that shows nawab as in the example."
+   "art": "PERSON: A nawab seated on a cushioned throne in a rich robe and jewelled turban, with an attendant holding a fan behind him and a patterned carpet on the floor. Label: 'nawab'."
   },
   {
    "term": "Diwani",
@@ -946,7 +946,7 @@
    "term": "Zamindar",
    "meaning": "A landlord who collected the land tax from farmers.",
    "example": "In Bengal from 1793 zamindars collected the tax.",
-   "art": "A simple labelled drawing that shows zamindar as in the example."
+   "art": "PERSON: A zamindar in a long coat seated at a desk with a ledger, while a farmer stands before him with a sack of grain and coins on the table. Fields in the window. Label: 'zamindar'."
   },
   {
    "term": "Indigo",
@@ -970,7 +970,7 @@
    "term": "Doctrine of lapse",
    "meaning": "A rule that a kingdom whose ruler died without a son born to him passed to the Company.",
    "example": "Jhansi was taken under the doctrine of lapse.",
-   "art": "A simple labelled drawing that shows doctrine of lapse as in the example."
+   "art": "A map-like drawing of a small kingdom palace with a cradle left empty beside the throne, and a company seal stamp coming down from the right over the kingdom. Labels: 'no son', 'kingdom taken'."
   },
   {
    "term": "Annex",
@@ -994,19 +994,19 @@
    "term": "Mutiny",
    "meaning": "A rising by soldiers against their officers.",
    "example": "British writers called 1857 a mutiny.",
-   "art": "A simple labelled drawing that shows mutiny as in the example."
+   "art": "PERSON: A line of sepoys in coats and turbans facing a British officer, with their muskets lowered to the ground and the officer's hand raised. Label: 'mutiny'. Simple parade-ground scene."
   },
   {
    "term": "The Crown",
    "meaning": "The British government ruling in the name of its king or queen.",
    "example": "From 1858 the Crown ruled India directly.",
-   "art": "A simple labelled drawing that shows the crown as in the example."
+   "art": "A tall gold crown on a cushion with the Union flag draped behind it, and a map outline of India under it with the words 'ruled from 1858'. Plain background, clear colours."
   },
   {
    "term": "Viceroy",
    "meaning": "The officer who ruled India in the name of the British Crown.",
    "example": "After 1858 a Viceroy ruled India.",
-   "art": "A simple labelled drawing that shows viceroy as in the example."
+   "art": "PERSON: A viceroy in plumed hat and ceremonial uniform standing in front of a grand building, with a decorated chair behind him and a small Indian flag-like banner. Label: 'viceroy'."
   },
   {
    "term": "Drain of wealth",
@@ -1024,13 +1024,13 @@
    "term": "Adivasi",
    "meaning": "A name many of India's tribal peoples use for themselves, meaning first dwellers.",
    "example": "Birsa Munda led the Munda people.",
-   "art": "A simple labelled drawing that shows adivasi as in the example."
+   "art": "PERSON: A Munda man in a simple dhoti holding a bow and standing before a forest of tall sal trees, with a small hut behind him. Label: 'adivasi'. Warm colours."
   },
   {
    "term": "Social reformer",
    "meaning": "A person who works to change unfair customs within their own society.",
    "example": "Savitribai Phule opened a school for girls in 1848.",
-   "art": "A simple labelled drawing that shows social reformer as in the example."
+   "art": "PERSON: Savitribai Phule in a plain sari standing before a blackboard, teaching a small group of girls sitting on a mat with slates, with a school sign above in simple script."
   },
   {
    "term": "Caste",
@@ -1042,7 +1042,7 @@
    "term": "Congress",
    "meaning": "The Indian National Congress, founded in 1885.",
    "example": "The Congress was founded in Bombay in 1885.",
-   "art": "A simple labelled drawing that shows congress as in the example."
+   "art": "PERSON: A hall in Bombay with a row of delegates seated on chairs, a banner behind them reading 'Congress 1885', and a speaker standing at the front. Simple scene."
   },
   {
    "term": "Swadeshi",
@@ -1066,25 +1066,25 @@
    "term": "Ahimsa",
    "meaning": "Doing no harm to any living being, in action, word or thought.",
    "example": "A person who practises ahimsa does not hit back.",
-   "art": "A simple labelled drawing that shows ahimsa as in the example."
+   "art": "A white dove on an outstretched open palm with a small dropped stick on the ground beside it, and rays of light above. Label: 'ahimsa'. Simple soft colours."
   },
   {
    "term": "Satyagraha",
    "meaning": "Holding firmly to truth, by openly refusing an unjust law, accepting the punishment and never harming the opponent.",
    "example": "The Salt March was a satyagraha.",
-   "art": "A simple labelled drawing that shows satyagraha as in the example."
+   "art": "PERSON: A long line of marchers in white walking on a dusty road towards the sea with sticks, one carrying a flag, with a small pile of salt on the roadside ahead. Label: 'satyagraha'."
   },
   {
    "term": "Non-cooperation",
    "meaning": "Refusing to take part in the government's work.",
    "example": "Students left government colleges in 1920.",
-   "art": "A simple labelled drawing that shows non-cooperation as in the example."
+   "art": "PERSON: A student walking out of the gate of a large government college building with books under his arm, a banner above the door, and other students following. Label: 'non-cooperation'."
   },
   {
    "term": "Civil disobedience",
    "meaning": "Breaking a particular law openly and peacefully because one believes it is unjust.",
    "example": "Making salt in 1930 was civil disobedience.",
-   "art": "A simple labelled drawing that shows civil disobedience as in the example."
+   "art": "PERSON: A group of villagers on a sea shore making salt by boiling it in pans, a sign nearby reading 'salt law'. A pile of white salt in the foreground. Label: 'breaking the law, peacefully'."
   },
   {
    "term": "Salt tax",
@@ -1096,13 +1096,13 @@
    "term": "Revolutionary",
    "meaning": "A person who chose armed action or secret organisation to end British rule.",
    "example": "Bhagat Singh was a revolutionary.",
-   "art": "A simple labelled drawing that shows revolutionary as in the example."
+   "art": "PERSON: A young man in a shirt and cap with a small revolver in his belt and a rolled paper (a poster) in hand, standing in shadows beside a printing press. Label: 'revolutionary'."
   },
   {
    "term": "Indian National Army",
    "meaning": "An army raised in South-East Asia during the war under Subhas Chandra Bose.",
    "example": "Many Tamil plantation workers joined the Indian National Army.",
-   "art": "A simple labelled drawing that shows indian national army as in the example."
+   "art": "PERSON: A group of Indian soldiers in uniform with caps and rifles marching in a jungle clearing, with an army flag carried in front, rubber trees behind. Label: 'Indian National Army'."
   },
   {
    "term": "Partition",
@@ -1114,7 +1114,7 @@
    "term": "Independence",
    "meaning": "A country governs itself and no outside power makes its laws.",
    "example": "India's Independence came on 15 August 1947.",
-   "art": "A simple labelled drawing that shows independence as in the example."
+   "art": "PERSON: A crowd looking up at the Indian tricolour flag rising on a tall pole against a morning sky, with a few hands holding smaller flags. Label: '15 August 1947'."
   },
   {
    "term": "Refugee",

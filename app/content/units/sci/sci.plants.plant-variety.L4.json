@@ -32,13 +32,13 @@
    "term": "Defence chemical",
    "meaning": "A chemical a plant makes to protect themselves from animals, insects, moulds or germs. Many are bitter, smelly, hot or sticky.",
    "example": "Neem leaves taste bitter because of their defence chemicals.",
-   "art": "A caterpillar turning away from a bitter neem leaf towards a hibiscus leaf."
+   "art": "A green caterpillar on a hibiscus leaf turning away from a bitter neem leaf towards a hibiscus leaf. Small bitter-faced mark above the neem leaf. Label: defence chemical."
   },
   {
    "term": "Adaptation",
    "meaning": "A part or a habit that helps a living being live well in its own place.",
    "example": "The breathing roots of a mangrove are an adaptation to mud with little air.",
-   "art": "A mangrove tree in the Sundarbans with pencil-like roots poking up out of the mud."
+   "art": "A mangrove tree standing in the mud of the Sundarbans, with pencil-like roots poking up out of the mud around it and some arching roots below. Water at the base. Label: breathing roots."
   },
   {
    "term": "Traditional knowledge",
@@ -50,31 +50,31 @@
    "term": "Mould",
    "meaning": "A fungus that grows as fuzzy threads on damp food. Moulds digest the food and use it to grow.",
    "example": "Green or white fuzz on an old piece of bread or a forgotten lemon is mould.",
-   "art": "A close-up of white and green fuzzy mould on a piece of bread."
+   "art": "A close-up of white and green fuzzy mould growing on a slice of bread, with threads clearly visible, and a magnified circle showing the fine threads. Label: mould."
   },
   {
    "term": "Spore",
    "meaning": "A tiny cell that a mould or fungus sends out to start a new mould somewhere else. Spores float in the air everywhere.",
    "example": "A puff of green dust from an old orange is millions of mould spores.",
-   "art": "Tiny dots floating in a beam of sunlight from a window, with a few landing on a slice of potato."
+   "art": "Tiny dots floating in a beam of sunlight from a window, with a few landing on a slice of potato on a plate. A magnified circle shows one dot as a tiny cell. Label: spores."
   },
   {
    "term": "Fair test",
    "meaning": "A test where you change only one thing and keep everything else the same, so you know what caused the result.",
    "example": "To test haldi on potato, every potato square is the same size, in the same kind of box, in the same cupboard.",
-   "art": "Four identical boxes in a row, each with a potato square, and only the powder on top different."
+   "art": "Four identical boxes in a row, each holding a square of potato of the same size, sitting in one cupboard. Only the powder on top differs: haldi, clove, rice flour and nothing. Label: same except the powder."
   },
   {
    "term": "Control",
    "meaning": "The part of a test where you add nothing new, so you can compare. It shows what happens anyway.",
    "example": "In the Spice Guard test, the plain potato square is the control.",
-   "art": "A plain potato square in a box labelled A: nothing added."
+   "art": "A plain potato square in a box labelled A, nothing added, with a few spots of mould starting. The box is the same size as the others in the test. Label: control."
   },
   {
    "term": "Placebo",
    "meaning": "Something that looks like a medicine but has nothing in it that should work. People in a trial get it so they cannot tell which group they are in.",
    "example": "A sugar pill that looks just like a real tablet is a placebo.",
-   "art": "Two identical white tablets on a plate, one marked real and one marked placebo."
+   "art": "Two identical white round tablets side by side on a small plate, looking exactly alike, with a small tag under one reading real and a small tag under the other reading placebo. Label: placebo."
   },
   {
    "term": "Dose",
@@ -98,7 +98,7 @@
    "term": "Invasive plant",
    "meaning": "A plant brought from another land who spreads so fast that they crowd out the native plants.",
    "example": "Lantana came from Central and South America and now covers forest floors across India.",
-   "art": "A thick lantana bush spreading over the edge of a forest, with small native plants hidden under it."
+   "art": "A thick lantana bush with pink and yellow flowers spreading over the edge of a forest, and small native plants hidden in its shade underneath. Label: invasive plant."
   },
   {
    "term": "Sacred grove",
@@ -110,31 +110,31 @@
    "term": "Node",
    "meaning": "The place on a stem where a leaf grows out. A node can grow new roots, and it holds a bud for a new shoot.",
    "example": "On a money plant, each node has a leaf and a little brown bump that can become a root.",
-   "art": "A money plant stem with arrows pointing to a leaf and the small root bump at the node."
+   "art": "A money plant stem with an arrow pointing to a leaf and an arrow pointing to the small brown root bump at the node, shown as a magnified circle. Label: node."
   },
   {
    "term": "Cutting",
    "meaning": "A piece cut from a plant that can grow roots and become a whole new plant.",
    "example": "A money plant cutting in a glass of water grows new roots in about two weeks.",
-   "art": "A money plant cutting standing in a glass of water with white roots growing from the node."
+   "art": "A money plant cutting standing in a clear glass of water on a sill, with white roots growing from the node into the water. Label: cutting."
   },
   {
    "term": "Drainage",
    "meaning": "The way extra water flows out of the soil. A pot needs holes at the bottom for drainage.",
    "example": "Water dripping out of the holes under a pot after watering shows good drainage.",
-   "art": "Water dripping out of the holes at the bottom of a clay pot onto a saucer."
+   "art": "Water dripping out of the holes at the bottom of a clay pot onto a saucer, with the pot shown in cross-section and soil inside. Label: drainage."
   },
   {
    "term": "Patent",
    "meaning": "A legal right that lets only the inventor make or sell a new invention for some years.",
    "example": "In 1995 a patent office in America gave a patent for using turmeric on wounds. India showed it was not new.",
-   "art": "A certificate with a seal and the word PATENT, and a spoon of turmeric beside it."
+   "art": "A paper certificate with a gold seal and the word PATENT printed across the top, lying on a table, with a spoon of yellow turmeric powder beside it and a few turmeric roots. Label: patent."
   },
   {
    "term": "Coir",
    "meaning": "The strong brown fibre from the hairy husk of a coconut.",
    "example": "In Kerala, coir is spun into rope and doormats.",
-   "art": "A coconut with its hairy husk beside a coil of brown coir rope."
+   "art": "A coconut with its hairy husk beside a coil of brown coir rope and a coir doormat, the husk fibres leading from one to the other. Label: coir."
   }
  ],
  "explanations": [
@@ -576,12 +576,12 @@
    "Meenakshi wonders what the neem thinks of us. What might a neem think?"
   ],
   "art": [
-   "A small fourth-floor balcony in Madurai crowded with pots: a red hibiscus, a tulsi, a curry leaf plant and a small neem.",
+   "A small fourth-floor balcony in Madurai crowded with pots: a red hibiscus, a tulsi, a curry leaf plant and a small neem, with a railing and a crow on it. Label: balcony.",
    "A girl in a frock staring at a hibiscus leaf full of holes, with a green caterpillar underneath.",
    "The girl's notebook with a table and three bars: hibiscus tall, tulsi short, neem very short.",
    "A grandmother in a cotton sari holding half a neem leaf out to the girl, who is pulling a face.",
    "A small boy holding a full steel tumbler beside a drooping tulsi in a pot with a flooded saucer.",
-   "The grandmother turning the pot upside down to show there is no hole underneath.",
+   "PERSON: A grandmother in a cotton sari turning a clay pot upside down on a balcony to show there is no hole underneath, a small boy watching, a drooping tulsi beside them.",
    "The boy pushing his finger into the soil of a new pot, with three new pairs of tulsi leaves at the top."
   ]
  },
@@ -644,7 +644,7 @@
    "A plant makes medicine without knowing about us. Does that make the medicine less of a gift, or more?",
    "Who taught the first person that a clove helps a toothache?"
   ],
-  "art": "A clove tree branch with pink flower buds, and from the branch faint lines reaching to a rice tin, a dentist's mirror and a small mould spore being turned away."
+  "art": "A clove tree branch with pink flower buds in the centre. From the branch, faint lines reach to a rice tin, a dentist's mirror and a small mould spore, the spore shown being turned away. Label: clove."
  },
  "games": [
   {

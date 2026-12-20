@@ -267,7 +267,7 @@
      "explanation": "The layers of a stalagmite record how much monsoon rain fell. These records rise and fall in step with the wobble. But the rains ended more suddenly in some places than the slow change in sunlight would predict. Why the change was sudden there is still being studied."
     }
    ],
-   "art": "A split scene of the same Saharan landscape: on the left a lake with hippopotamuses, grass and herders with cattle, on the right bare dunes with a faded rock painting of swimmers.",
+   "art": "PERSON: A split scene of the same Saharan landscape: on the left a lake with hippopotamuses, grass and herders with cattle, on the right bare dunes with a faded rock painting of swimmers. Labels: 'about 10,000 years ago', 'now'.",
    "context": "This card shows that the Earth's wobble also changes monsoons, with the green Sahara as the example.",
    "one_view": "That the monsoon strengthens and weakens in step with the Earth's wobble is found in many records, and scientists agree on it. Only the speed of some changes is argued.",
    "tier": "opt"
@@ -288,7 +288,7 @@
      "explanation": "He was the first to measure the two kinds of oxygen in these shells down a deep-sea core. He read the changes as changes in sea temperature. Nicholas Shackleton showed in 1967 that a large part of the signal is the amount of ice on land. Some later work puts ice and temperature at about half each. Emiliani did not fully accept this, and the two disagreed for years."
     }
    ],
-   "art": "A research ship above a cut-away of the sea, with a long tube pushed into layered mud on the sea floor, and a magnified circle showing a tiny coiled shell.",
+   "art": "A research ship above a cut-away of the sea, with a long tube pushed into layered mud on the sea floor, and a magnified circle showing a tiny coiled shell. Labels: 'ship', 'sediment core', 'foraminifera shell'.",
    "context": "This card explains the evidence that tested Milankovitch's idea: the record of ice kept by shells in sea-floor mud.",
    "one_view": "That shells in mud record the amount of ice is measured in many cores round the world, and the rhythms match the sky's. The old disagreement was about how much of the signal is ice and how much is temperature.",
    "tier": "rec"
@@ -305,7 +305,7 @@
    ],
    "perspectives": [],
    "one_view": "How snow becomes ice and seals in air is observed directly in pits and drill holes, and the method is agreed. The debates are about what the record means, and they come in the next cards.",
-   "art": "A cut-away of an ice sheet with a drill tower on top and a core hole going down, with three magnified circles: loose snow near the top, packed grains lower down, and solid ice with sealed bubbles at depth.",
+   "art": "A cut-away of an ice sheet with a drill tower on top and a core hole going down, with three magnified circles: loose snow near the top, packed grains lower down, and solid ice with sealed bubbles at depth. Labels: 'snow', 'packed', 'bubbles'.",
    "context": "This card explains what an ice core is and how snow traps air, which is the lesson's main tool for reading the past.",
    "tier": "rec"
   },
@@ -460,7 +460,7 @@
      "explanation": "Some hold that the changing climate shrank the cold grasslands that mammoths needed. Others hold that human hunters tipped the balance. Many think both worked together, and the question is not settled."
     }
    ],
-   "art": "A timeline with a mammoth on a cold grassland at the left, a retreating ice edge in the middle, and at the right a small field of barley beside mud-brick houses.",
+   "art": "A timeline: on the left a mammoth on a cold grassland, in the middle a retreating ice edge, and on the right a small field of barley beside mud-brick houses. Labels: 'ice age', 'ice retreats', 'farming begins in the mild Holocene'.",
    "context": "This card looks at how living beings, including people, lived through the swings of ice, and what changed when the climate steadied.",
    "tier": "opt"
   },
@@ -916,7 +916,7 @@
    "term": "Monsoon",
    "meaning": "The winds and rains that come to India from the sea in summer.",
    "example": "The wobble of the Earth makes the monsoon stronger or weaker over thousands of years.",
-   "art": "Dark clouds over a green field."
+   "art": "Dark rain clouds over a green paddy field, with a wind arrow coming in from the sea on the left and a small curve beneath showing the monsoon stronger and weaker over thousands of years. Labels: 'sea wind', 'monsoon rain', 'wobble: stronger or weaker'."
   },
   {
    "term": "Sediment core",
@@ -928,7 +928,7 @@
    "term": "Foraminifera",
    "meaning": "Tiny sea beings who build shells. Their shells sink into the mud when they die.",
    "example": "Each shell is about the size of a grain of sand.",
-   "art": "A microscope view of tiny spiral shells."
+   "art": "A microscope view of tiny coiled spiral shells in a circle, with a grain of sand drawn beside them of nearly the same size. Labels: 'foraminifera shells', 'grain of sand'."
   },
   {
    "term": "Ice core",
@@ -946,7 +946,7 @@
    "term": "Atom",
    "meaning": "A tiny building piece of matter. Everything is made of atoms.",
    "example": "A water molecule is made of two hydrogen atoms and one oxygen atom.",
-   "art": "Three small coloured balls."
+   "art": "A water molecule: one red oxygen ball joined to two small white hydrogen balls, drawn as a bent shape, with a label on each ball. Labels: 'oxygen atom', 'hydrogen atom', 'hydrogen atom', 'water molecule'."
   },
   {
    "term": "Molecule",
@@ -964,13 +964,13 @@
    "term": "Carbon dioxide",
    "meaning": "A gas made of one carbon atom and two oxygen atoms. It slows the escape of heat from the Earth.",
    "example": "In ice core bubbles it was about 180 parts per million in cold times and about 280 in mild times.",
-   "art": "A three-ball model with grey in the middle."
+   "art": "A three-ball molecule of carbon dioxide with a grey ball in the middle and a red ball on each side, beside a bubble in an ice core containing such molecules. Labels: 'carbon', 'oxygen', 'oxygen', 'carbon dioxide'."
   },
   {
    "term": "Parts per million",
    "meaning": "A way to say how small a part is. Written ppm, it counts how many in every million.",
    "example": "280 parts per million means 280 of every million molecules of air are carbon dioxide.",
-   "art": "A big square of dots with a few coloured."
+   "art": "A big square of dots standing for a million molecules of air, with a small patch of 280 dots coloured orange for carbon dioxide and the rest grey. Labels: 'a million molecules', '280 are carbon dioxide', '280 ppm'."
   },
   {
    "term": "Volcanic ash",

@@ -319,7 +319,7 @@
      "explanation": "It is unfair to blame poor villagers who gather firewood. Far more forest has gone to mines, dams, plantations and city demand. The question is always who uses how much."
     }
    ],
-   "art": "A forest drawn as a jigsaw with pieces missing and a road cutting through, and four small pictures in the corners for hunting, pollution, an invading shrub and a hot sun.",
+   "art": "A forest drawn as a jigsaw with pieces missing and a road cutting through it. Four small pictures in the corners: a snare for hunting, a drain pipe for pollution, an invading shrub, and a hot sun.",
    "context": "This card gives the causes of decline, with loss of home first, and says fairly who uses the land.",
    "tier": "req"
   },
@@ -864,7 +864,7 @@
    "term": "Species",
    "meaning": "One kind of living being, such as the banyan or the myna. Scientists use it as a working word, and the line between two species is partly drawn by people.",
    "example": "The banyan is one species and the myna is another.",
-   "art": "A banyan and a myna side by side with their names below."
+   "art": "A banyan tree drawn on the left with its name below and a myna bird drawn on the right with her name below, each in its own box, to show two different species. Labels: BANYAN, MYNA."
   },
   {
    "term": "Variety",
@@ -936,13 +936,13 @@
    "term": "Ecosystem service",
    "meaning": "The useful work that living beings do for others and for a place, such as cleaning, pollinating and spreading seeds.",
    "example": "A vulture cleaning a dead animal in a field is giving an ecosystem service.",
-   "art": "Vultures around a carcass, with clean bones nearby."
+   "art": "Vultures standing around a dead animal in a field, with clean white bones lying a short distance away. One vulture pulls at the body. Small arrows show the field being cleaned. Label: CLEANING."
   },
   {
    "term": "Carcass",
    "meaning": "The body of a dead animal.",
    "example": "Vultures once cleaned carcasses from Indian fields within hours.",
-   "art": "A field with vultures gathered round a carcass."
+   "art": "A dry open field in India with a dead animal's body lying on the ground and several vultures gathered round it on the grass. Label: CARCASS, with an arrow to the body."
   },
   {
    "term": "Keystone species",
@@ -1062,7 +1062,7 @@
    "term": "National park",
    "meaning": "A protected area where the law is strict about what people may do inside.",
    "example": "Kaziranga in Assam is a national park.",
-   "art": "A park board at a forest gate with a rhinoceros behind it."
+   "art": "A park board at a forest gate with a one-horned rhinoceros standing behind it in tall grass. The board has a simple picture of a rhinoceros and the words NATIONAL PARK."
   },
   {
    "term": "Sanctuary",
@@ -1074,7 +1074,7 @@
    "term": "Community conservation",
    "meaning": "Care of forests, animals and waters by the people who live among them, through custom, belief and shared rules.",
    "example": "Villages that keep a sacred grove practise community conservation.",
-   "art": "A village meeting under a tree, with the forest behind."
+   "art": "PERSON: a simple scene of villagers sitting in a circle under a big tree for a meeting, with the forest rising behind them and a small shrine at the tree's foot. Label: COMMUNITY."
   },
   {
    "term": "Land sparing",
@@ -1110,7 +1110,7 @@
    "term": "Population",
    "meaning": "All the living beings of one species who live in one place.",
    "example": "All the tigers of one reserve make one population.",
-   "art": "Several tigers drawn together inside a forest outline."
+   "art": "A forest outline drawn as a green shape on a map, with several tigers drawn together inside it, spread among the trees. All the tigers are the same kind. Label: ONE POPULATION."
   },
   {
    "term": "Diclofenac",

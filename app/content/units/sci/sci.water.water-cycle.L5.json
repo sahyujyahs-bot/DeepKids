@@ -354,7 +354,7 @@
      "explanation": "Large dams drown forests and villages and move the costs onto the people who lived there, many of them Adivasi families. They argue that many small local stores can hold the same water with less harm."
     }
    ],
-   "art": "A landscape with a large dam, a pump at a well, a watered field, a city of roofs with drains, and a chain of small tanks, each with an arrow showing which path of the cycle it changes.",
+   "art": "A landscape with a large dam, a pump at a well, a watered field, a city of roofs with drains, and a chain of small tanks, each with an arrow showing which part of the water cycle it changes. Short labels.",
    "context": "This card brings people into the cycle as one of its large movers, with the disagreement about how to do it well.",
    "tier": "opt"
   },
@@ -381,7 +381,7 @@
      "explanation": "Aristotle accepted that the Sun lifts water and that it falls as rain. But he held that rain was not enough for rivers, and that most river water forms from air turning to water in cold caverns inside mountains."
     }
    ],
-   "art": "Three small panels: a palm-leaf with a cloud over the sea, a Chinese ink mountain with mist rising, and a Greek drawing of rivers flowing out of caverns inside a mountain.",
+   "art": "Three small panels: a palm-leaf with a cloud over the sea, a Chinese ink mountain with mist rising, and a Greek drawing of rivers flowing out of caverns inside a mountain. Labels: 'India', 'China', 'West Asia'.",
    "context": "This card gives the old statements of the cycle, and the rival Greek idea that later measurement overturned.",
    "tier": "opt"
   },
@@ -408,7 +408,7 @@
      "explanation": "They measured a kind of meteorite thought to be like the rock the Earth itself was built from. It held more hydrogen than expected. So the Earth may have had most of its water from the start, and needed little delivered later."
     }
    ],
-   "art": "A young glowing Earth with three arrows pointing at it, from a comet, a dark asteroid and a lump of the Earth's own building rock, each with a small bar showing its heavy hydrogen share beside the sea's.",
+   "art": "A young glowing Earth with three arrows pointing at it, from a comet, a dark asteroid and a lump of the Earth's own building rock, each with a small bar showing its heavy hydrogen share beside the sea's. Short labels.",
    "context": "This card asks the question that the cycle cannot answer, and gives the three current answers.",
    "tier": "rec"
   },
@@ -806,7 +806,7 @@
    "term": "Cyclone",
    "meaning": "A huge spinning storm over a warm sea, with strong wind and heavy rain.",
    "example": "A cyclone over the Bay of Bengal weakens quickly after it crosses the coast.",
-   "art": "A simple labelled drawing of this scene: a cyclone over the Bay of Bengal weakens quickly after it crosses the coast."
+   "art": "A cyclone seen from above as a white spiral over the warm Bay of Bengal, with its eye near the coast. Over the land the spiral breaks into thinner swirls. Labels: 'warm sea', 'coast', 'cyclone weakens over land'."
   },
   {
    "term": "Transpiration",
@@ -830,7 +830,7 @@
    "term": "Water budget",
    "meaning": "A sum for one place that says where the rain went: run-off plus water returned to the air plus water stored.",
    "example": "If 1,000 millimetres of rain fall and 300 run off and 600 return to the air, 100 are stored.",
-   "art": "A simple labelled drawing of this scene: if 1,000 millimetres of rain fall and 300 run off and 600 return to the air, 100 are stored."
+   "art": "A hillside with four arrows: 1,000 mm of rain falling, 300 mm running off in a stream, 600 mm going back to the air as vapour, and 100 mm sinking into the ground. Labels: 'rain 1,000', 'run-off 300', 'to air 600', 'stored 100'."
   },
   {
    "term": "Infiltration",
@@ -884,7 +884,7 @@
    "term": "Atom",
    "meaning": "The smallest piece of a simple substance, such as hydrogen or oxygen.",
    "example": "A balloon of hydrogen gas is made of billions of hydrogen atoms.",
-   "art": "A simple labelled drawing of this scene: a balloon of hydrogen gas is made of billions of hydrogen atoms."
+   "art": "A red balloon filled with hydrogen gas, drawn with a zoom circle showing countless small identical atoms, each one a small ball with a tiny dot at the centre. A smaller zoom shows one hydrogen atom. Labels: 'balloon', 'hydrogen atoms'."
   },
   {
    "term": "Hydrogen",
@@ -920,13 +920,13 @@
    "term": "Cave",
    "meaning": "A large hollow in the ground or in a hillside.",
    "example": "Water dissolving limestone for thousands of years can hollow out a cave.",
-   "art": "A simple labelled drawing of this scene: water dissolving limestone for thousands of years can hollow out a cave."
+   "art": "A cut-away of a limestone hill with rainwater seeping in from the top, dissolving the rock and leaving a large hollow cave with dripping stalactites. Labels: 'limestone', 'water dissolves rock', 'cave'."
   },
   {
    "term": "Erosion",
    "meaning": "The carrying away of soil and broken rock by water, wind or ice.",
    "example": "A river in flood carries mud away from its banks.",
-   "art": "A simple labelled drawing of this scene: a river in flood carries mud away from its banks."
+   "art": "A muddy river in flood eating at a bank, with brown water swirling away chunks of soil and a tree leaning over. Arrows show soil carried away downstream. Labels: 'flood', 'bank', 'erosion'."
   },
   {
    "term": "Deposition",
@@ -938,7 +938,7 @@
    "term": "Silt",
    "meaning": "Very fine mud carried by a river.",
    "example": "The brown colour of a river in the monsoon is silt.",
-   "art": "A simple labelled drawing of this scene: the brown colour of a river in the monsoon is silt."
+   "art": "A tall glass of monsoon river water, brown and cloudy, beside a glass of clear water, with a zoom circle showing very fine specks of mud floating in the brown one. Labels: 'silt', 'clear', 'muddy monsoon river'."
   },
   {
    "term": "Delta",

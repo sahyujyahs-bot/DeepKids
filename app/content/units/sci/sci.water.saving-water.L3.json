@@ -62,7 +62,7 @@
    "term": "Filter",
    "meaning": "Something with small gaps that lets water through but catches bits that are too big for the gaps.",
    "example": "A tea strainer is a filter for tea leaves. A cotton cloth is a finer filter.",
-   "art": "Muddy water poured through a cloth tied over a steel tumbler."
+   "art": "Muddy water being poured through a white cloth tied over the mouth of a steel tumbler, with clearer water dripping into the tumbler and brown specks left on the cloth. A tea strainer sits beside it. Short label: FILTER."
   },
   {
    "term": "Sand filter",
@@ -125,7 +125,7 @@
     "After the monsoon, a lake can stay brown for weeks, because the fine clay is still floating in it."
    ],
    "perspectives": [],
-   "art": "A tall glass of water with three layers at the bottom (pebbles, sand, silt) and cloudy water above, with tiny dots labelled clay.",
+   "art": "A tall clear glass of water with three layers at the bottom (pebbles, sand, silt in order) and cloudy water above, with tiny floating dots labelled CLAY. Small arrows show big bits sinking fast, tiny ones slowly.",
    "context": "This card explains why some dirt sinks in seconds and some stays floating for days. It is about what you saw in Shake the Mud, where you shook soil and water in a bottle.",
    "tier": "req"
   },
@@ -182,7 +182,7 @@
     "A faint swimming-pool smell from the tap means a little chlorine is still working in the water."
    ],
    "perspectives": [],
-   "art": "A simple left-to-right picture of a water plant: a river, a mixing tank with alum, a settling tank, a sand filter bed, a chlorine tank, and a pipe going to a city of flats.",
+   "art": "A left-to-right picture of a city water plant: a river, a mixing tank with alum, a settling tank, a sand filter bed, a chlorine tank, and a pipe going to a city of flats. Short labels: ALUM, SETTLE, SAND, CHLORINE.",
    "context": "This card follows river water through the steps a city uses to make it clean.",
    "tier": "rec"
   },
@@ -262,7 +262,7 @@
     "The last rinse water from the washing machine, caught in a bucket and used to wash the balcony."
    ],
    "perspectives": [],
-   "art": "Arrows from a kitchen sink and a bathroom bucket to a potted plant, a mop and a toilet, with a red cross on an arrow from an oily kadai.",
+   "art": "Arrows from a kitchen sink and a bathroom bucket going to a potted plant, a mop and a toilet. A red cross sits on an arrow coming from an oily kadai. Short labels: GREY WATER, PLANT, MOP, TOILET.",
    "context": "This card is about which used water can do a second job, and which must go down the drain.",
    "tier": "rec"
   },
@@ -442,7 +442,7 @@
    "A girl and her father in a small Madurai flat kitchen, the father holding up a steel tumbler of brown water from a tap.",
    "A grandmother in a cotton saree opening an old tin box with a white crystal inside, the girl leaning in to look.",
    "Two steel tumblers on a kitchen floor, side by side, the girl and grandmother sitting cross-legged and watching them.",
-   "A close view of one tumbler with fluffy brown clumps drifting down like slow snow.",
+   "Close-up of one steel tumbler of muddy water with fluffy brown clumps drifting down like slow snow, and a soft brown layer already forming at the bottom, with clearer water above. A second muddy tumbler sits behind it.",
    "A row of buckets on a balcony, each with clear water on top and a brown layer at the bottom, and a girl stirring a little mud into a jasmine pot."
   ]
  },
@@ -1442,7 +1442,7 @@
     }
    ],
    "problem": "A home RO purifier makes drinking water by pushing tap water through a very fine sheet. The sheet holds back salts and germs. The salts left behind are washed away with some of the water. That wasted water is called reject water. In this activity you catch it and measure how much there is.",
-   "art": "A tidy flat-lay on a plain table of everything for \"The RO Bucket (if your home has an RO purifier)\": RO water purifier at home, bucket, 1-litre bottle. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a water purifier outlet with a small tap, a bucket placed below its reject-water pipe, a 1-litre bottle and a ruler beside the bucket."
   },
   {
    "id": "a4",
@@ -1837,7 +1837,7 @@
      "caption": "2. Settle with phitkari first, then filter."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"The Two-Step Water Cleaner\": jug of muddy water made with red soil or multani mitti, little phitkari, plastic bottle cut in half by a grown-up, clean cotton cloth, two clear glasses and a paper with a big word written on it. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a jug of muddy red-soil water, a small lump of phitkari, a plastic bottle cut in half, a clean cotton cloth, two clear glasses and a paper with a big word written on it."
   },
   {
    "id": "c2",
@@ -1915,7 +1915,7 @@
      "caption": "2. Fill it slowly and watch the flag rise before it spills."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"The Tank-Full Alarm\": large plastic bottle with the top cut off by a grown-up, jug of water, tray, bottle cap, straw or a thin stick. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a large plastic bottle with its top cut off, a jug of water, a tray, a bottle cap or cork with a straw or thin stick on it."
   }
  ],
  "videos": [

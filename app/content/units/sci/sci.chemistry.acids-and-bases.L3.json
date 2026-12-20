@@ -80,31 +80,31 @@
    "term": "Atom",
    "meaning": "The tiny piece that everything is built from. It has a centre with protons, and electrons in shells around it.",
    "example": "A water molecule has three atoms: one oxygen and two hydrogen.",
-   "art": "A drawing of a hydrogen atom with one electron in a ring."
+   "art": "A hydrogen atom on notebook paper: a small round centre with a plus sign for its proton, and one ring around it carrying one small dot for its electron. Label: hydrogen."
   },
   {
    "term": "Electron",
    "meaning": "A tiny particle with a minus charge. Electrons sit in shells around the centre of an atom.",
    "example": "A hydrogen atom has one electron. A chlorine atom has 17.",
-   "art": "One small dot on a ring around a larger circle."
+   "art": "A small ring drawn around a larger circle, with a single small blue dot sitting on the ring. The centre circle is marked with a plus sign. Label: electron."
   },
   {
    "term": "Shell",
    "meaning": "A ring around the centre of an atom where electrons sit. The first shell holds 2 electrons, the next holds 8, and the third holds 8 for now.",
    "example": "Chlorine has 17 electrons: 2 in the first shell, 8 in the second and 7 in the third.",
-   "art": "Three rings around a centre with 2, 8 and 7 dots."
+   "art": "A chlorine atom on notebook paper: a centre with three rings. The inner ring has 2 dots, the middle ring 8 dots, the outer ring 7 dots. Label each ring with its number: 2, 8, 7."
   },
   {
    "term": "Ion",
    "meaning": "An atom or a group of atoms with more or fewer electrons than protons, so it has a charge.",
    "example": "Cl− has 18 electrons and 17 protons, so it is minus. H3O+ has one fewer electron than protons, so it is plus.",
-   "art": "A chlorine atom with one extra dot on its outer ring, labelled minus."
+   "art": "A chlorine atom with three rings of dots, 2, 8 and 8 in all, where the outer ring has one extra dot coloured red. A small minus sign sits beside the atom. Label: Cl minus."
   },
   {
    "term": "Molecule",
    "meaning": "Atoms joined by sharing pairs of electrons.",
    "example": "Water, H2O, is one oxygen sharing a pair with each of two hydrogens.",
-   "art": "Three circles joined by shared dots, with the oxygen in the middle."
+   "art": "A water molecule: a big oxygen circle in the middle, two small hydrogen circles on either side. Each small circle overlaps the big one, and a shared pair of dots sits in each overlap. Label: H2O."
   }
  ],
  "explanations": [
@@ -1968,7 +1968,7 @@
    "A kadai of cabbage turning from purple to blue, with greenish edges, and the old man frowning over it with a spoon.",
    "Steel plates of rice, rasam and blue-green poriyal, and a woman squeezing a lemon that leaves pink spots on the blue cabbage.",
    "A girl pouring dark purple cabbage water through a tea strainer into a jug, her mother holding the mixie jar.",
-   "A row of clear glasses on a sunny windowsill, from pink through purple to blue-green, with a lemon at one end and a bar of soap at the other.",
+   "A row of seven clear glasses on a sunny windowsill, filled with liquid that shifts from pink through purple to blue-green, left to right. A cut lemon sits beside the pink glass. A bar of soap sits beside the blue-green glass.",
    "The old man writing in a worn recipe notebook while the girl and boy look over his shoulder."
   ]
  },

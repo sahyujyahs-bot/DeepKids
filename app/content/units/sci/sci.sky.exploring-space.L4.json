@@ -38,13 +38,13 @@
    "term": "Altitude",
    "meaning": "How high something is above the ground or the sea.",
    "example": "The space station flies at an altitude of about 400 kilometres.",
-   "art": "A tall straight ruler beside the Earth with marks for a plane, the space station and a satellite."
+   "art": "A tall vertical ruler beside the round Earth with marks for altitude: a plane at the lowest, the space station higher, and a satellite highest. Labels: plane, space station about 400 km, satellite."
   },
   {
    "term": "Orbital speed",
    "meaning": "The sideways speed a thing needs to keep missing the ground and stay in orbit. Close to the Earth it is about 8 kilometres every second.",
    "example": "A Vande Bharat train runs at about 160 kilometres an hour. A satellite near the Earth is about 170 times faster.",
-   "art": "A train on a track and above it a satellite with a long arrow, the satellite arrow much longer."
+   "art": "A Vande Bharat train on a track with a short arrow, and above it a satellite with a very long arrow in the same direction, about 170 times longer. Labels: train, satellite."
   },
   {
    "term": "Thrust",
@@ -56,67 +56,67 @@
    "term": "Propellant",
    "meaning": "Everything a rocket burns and throws out of its engine, which means the fuel and the oxygen together.",
    "example": "Most of a rocket's weight at lift-off is propellant.",
-   "art": "A cut-away rocket with two big tanks that fill most of its body, one for fuel and one for oxygen."
+   "art": "A cut-away rocket with two big tanks filling most of its body, the upper one for oxygen and the lower one for fuel, a small payload at the tip and an engine below. Labels: fuel, oxygen, payload."
   },
   {
    "term": "Payload",
    "meaning": "The useful thing a rocket carries into space, such as a satellite, a lander or a crew.",
    "example": "The payload of Chandrayaan-3's rocket was the spacecraft that carried Vikram and Pragyan.",
-   "art": "The nose cone of a rocket opened like a shell, with a satellite inside."
+   "art": "The nose cone of a rocket opened like a clamshell into two halves, with a small satellite with solar panels inside. Labels: nose cone, payload."
   },
   {
    "term": "Stage",
    "meaning": "One section of a rocket, with its own tanks and engine. It is dropped when its tanks are empty.",
    "example": "India's PSLV has four stages.",
-   "art": "A rocket in three colours with arrows showing each section falling away in turn."
+   "art": "A tall rocket in three colours, with arrows showing the lowest stage falling away first, then the middle, with the top stage and satellite continuing upwards. Labels: stage 1, 2, 3."
   },
   {
    "term": "Exhaust speed",
    "meaning": "How fast the gas leaves the engine. For the rockets we use now it is about 3 to 4 kilometres a second.",
    "example": "A rocket that throws gas out faster gets more speed from the same amount of propellant.",
-   "art": "A rocket engine with a long jet and a speed arrow of 3 to 4 kilometres a second beside it."
+   "art": "A rocket engine with a long bright jet pointing down and a long arrow beside it labelled 3 to 4 kilometres a second. Label: exhaust speed."
   },
   {
    "term": "Escape speed",
    "meaning": "The speed a thing needs to leave a planet for good, with no more push. For the Earth it is about 11 kilometres every second.",
    "example": "Mangalyaan had to leave the Earth's pull behind before it could travel to Mars.",
-   "art": "A ball thrown up from the Earth at three speeds, with the fastest path leaving the picture."
+   "art": "The Earth at the bottom, with three paths of a ball thrown upwards at three speeds: the slowest falling back, the middle one orbiting, the fastest leaving the picture. Labels: slow, orbit, escape."
   },
   {
    "term": "Geostationary orbit",
    "meaning": "A circle about 36,000 kilometres above the equator. A satellite there takes exactly one day to go round, so it stays above the same spot on the ground.",
    "example": "A TV dish on a rooftop points at a satellite in this orbit.",
-   "art": "The Earth seen from above the North Pole with a satellite always over the same city and a dish pointing at it."
+   "art": "The Earth seen from above the North Pole, with a satellite far out always above the same city marked by a dot, and a rooftop dish pointing to it. Labels: satellite, city, dish, 36,000 km."
   },
   {
    "term": "Weightlessness",
    "meaning": "The floating feeling of having no weight. It happens in free fall, and scientists also call it microgravity.",
    "example": "On the space station, a pen let go in the air just stays there.",
-   "art": "An astronaut floating with a pen and a notebook drifting beside her."
+   "art": "PERSON: An astronaut in a spacesuit floating inside a space station, with a pen and a notebook drifting beside her in the air. A window shows blue Earth behind."
   },
   {
    "term": "Radiation",
    "meaning": "Energy that travels through space as waves or very fast tiny pieces. A lot of the radiation from the Sun and stars can harm living bodies.",
    "example": "The Earth's air and its magnetic field protect us from most space radiation.",
-   "art": "Sun rays arriving at the Earth, with a bubble round the Earth stopping most of them."
+   "art": "Sunrays arriving at the Earth from the left, with a bubble-like layer round the Earth stopping most of them. A few rays are absorbed by the bubble. Labels: air and magnetic field, radiation."
   },
   {
    "term": "Space debris",
    "meaning": "Broken satellites, empty rocket stages and tiny flecks of paint that still circle the Earth. Also called space junk.",
    "example": "A fleck of paint moving at orbital speed can crack a window.",
-   "art": "The Earth with a thin cloud of tiny dots around it and a satellite with a small crack in a panel."
+   "art": "The Earth with a thin cloud of tiny dots around it, and a satellite with a small crack in one solar panel. A magnified circle shows a fleck of paint hitting it. Label: space debris."
   },
   {
    "term": "Light-year",
    "meaning": "The distance light travels in one year, about 9.5 trillion kilometres. It measures distance, not time.",
    "example": "The nearest star after the Sun is a little more than 4 light-years away.",
-   "art": "A ray of light crossing a long line marked in years, from the Sun to a faraway star."
+   "art": "A ray of light crossing a long line marked in years from the Sun on the left to a faraway star on the right. The nearest star is marked about 4 years. Labels: Sun, star, light-year."
   },
   {
    "term": "Radio telescope",
    "meaning": "A telescope that catches radio waves from space with a big dish. Radio waves pass through clouds, so it works day and night.",
    "example": "The Giant Metrewave Radio Telescope near Pune has 30 dishes, each 45 metres wide.",
-   "art": "Several huge white dishes in a field near Pune, all pointing at the same patch of sky."
+   "art": "Several huge white dishes on grassland near Pune, all pointing at the same patch of sky. Soft sunset light, a few clouds behind. Label: radio telescope."
   },
   {
    "term": "Infrared",
@@ -128,19 +128,19 @@
    "term": "Resolution",
    "meaning": "How much fine detail a picture or a telescope can show. A wider telescope opening gives finer detail.",
    "example": "The two headlights of a faraway lorry look like one light, until you look through binoculars.",
-   "art": "Two close dots that look like one blurred dot, and the same two dots clearly apart in a sharper picture."
+   "art": "Two close dots that look like one blurred blob on the left, and the same two dots clearly apart in a sharper picture on the right. Labels: low resolution, high resolution."
   },
   {
    "term": "Launch window",
    "meaning": "The short time when the planets are placed so that a trip needs the least fuel.",
    "example": "Mars launch windows come about every 26 months. Mangalyaan used one in late 2013.",
-   "art": "Earth and Mars on two circles round the Sun, with a curved path joining them at the right moment."
+   "art": "The Sun at the middle with the circles of Earth and Mars round it. A curved path joins them at the right moment, when the planets are lined up well. Labels: Earth, Mars, launch window."
   },
   {
    "term": "Trajectory",
    "meaning": "The planned path of a rocket or spacecraft through space.",
    "example": "Mangalyaan's trajectory curved round the Sun from the Earth to Mars.",
-   "art": "A curved dotted line from the Earth to Mars with small marks for the engine burns."
+   "art": "A curved dotted line from the Earth round the Sun to Mars, with small marks along it for engine burns. Labels: Earth, Mars, engine burn."
   }
  ],
  "explanations": [

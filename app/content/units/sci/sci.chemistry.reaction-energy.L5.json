@@ -3162,7 +3162,7 @@
    "term": "Temperature",
    "meaning": "How hot or cold something is, measured in degrees Celsius.",
    "example": "A cup of tea may be 70 degrees Celsius and a glass of tap water 25.",
-   "art": "A cup and a glass side by side with numbers beside them."
+   "art": "A steel cup of tea with a thermometer reading 70 on the left, and a glass of tap water with a thermometer reading 25 on the right. Labels: 70, 25."
   },
   {
    "term": "Thermometer",
@@ -3384,37 +3384,37 @@
    "term": "Electron",
    "meaning": "A tiny piece with a minus charge that moves around the middle of an atom. Electrons are what atoms share, give or take when they join.",
    "example": "A hydrogen atom has one electron. A carbon atom has six.",
-   "art": "A small dot circling a bigger ball."
+   "art": "A hydrogen atom: a small blue centre with one tiny orange dot circling it on a thin ring, and a larger carbon atom beside it with six dots. Label: electron."
   },
   {
    "term": "Shell",
    "meaning": "A ring around the middle of an atom where its electrons move. The first shell holds 2 electrons. The next two hold 8 each.",
    "example": "Sodium has 11 electrons: 2 in the first shell, 8 in the second and 1 in the third.",
-   "art": "Three rings around a ball with dots on each ring."
+   "art": "A sodium atom drawn as a small blue centre with three rings round it, holding 2, 8 and 1 orange dots, the single outer dot in red. Labels: first shell 2, second 8, third 1."
   },
   {
    "term": "Outer electron",
    "meaning": "An electron in the last shell of an atom. Outer electrons are the ones that join, give or take when atoms make bonds.",
    "example": "Oxygen has 6 outer electrons and room for 2 more, so it shares or takes 2.",
-   "art": "An atom with only its outer ring of dots coloured in."
+   "art": "An oxygen atom with 2 grey inner dots and 6 outer dots in red, with two empty dotted places on the outer ring. Labels: 6 outer, room for 2."
   },
   {
    "term": "Ion",
    "meaning": "An atom that has gained or lost electrons, so that it has a plus or minus charge.",
    "example": "A sodium atom that gives away one electron becomes a sodium ion with a plus charge.",
-   "art": "An atom with a plus sign beside it and one dot missing."
+   "art": "A sodium atom giving away one outer dot by an arrow, then the sodium ion with a plus sign. Labels: Na, Na plus."
   },
   {
    "term": "Shared pair",
    "meaning": "Two electrons that belong to two atoms at once and hold them together. One shared pair is one bond.",
    "example": "In a water molecule, the oxygen shares one pair with each hydrogen.",
-   "art": "Two circles touching, with a dot and a cross between them."
+   "art": "A water molecule: a red oxygen ball with two small white hydrogen balls, each joined to it by a pair of dots. Label: shared pairs."
   },
   {
    "term": "Proton",
    "meaning": "A tiny piece with a plus charge in the middle of an atom. A plain atom has as many protons as electrons.",
    "example": "Carbon has 6 protons in the middle and 6 electrons around them.",
-   "art": "A ball with six plus signs inside it."
+   "art": "A carbon atom: a small centre showing six plus signs, with 2 dots on an inner ring and 4 on an outer ring. Labels: 6 protons, 6 electrons."
   }
  ],
  "games": [

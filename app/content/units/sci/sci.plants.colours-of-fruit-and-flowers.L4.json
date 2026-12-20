@@ -161,7 +161,7 @@
      "explanation": "They measured the sap of single petal cells and worked out the shape of the cornflower's blue. Their results show that plants use both methods, sometimes in the same flower."
     }
    ],
-   "art": "A red rose and a blue cornflower with a line from each to the same small pigment shape, the cornflower's shown clustered with others around four metal dots.",
+   "art": "A red rose and a blue cornflower with a line from each to the same small pigment shape. The cornflower's line leads to six pigment shapes and six helper shapes around four metal dots, one marked iron. Labels: red rose, blue cornflower.",
    "context": "This card shows how one pigment gives many flower colours, and tells a debate that took ninety years to settle.",
    "tier": "opt",
    "quiz": [
@@ -353,7 +353,7 @@
    ],
    "perspectives": [],
    "one_view": "These examples are everyday observations that anyone can check. Why young leaves are red is debated, and has its own card next.",
-   "art": "A basket holding a green Langra mango, a green orange and a guava, each with a small tick and the word 'ripe', beside a mango twig with coppery red new leaves.",
+   "art": "A basket holding a green Langra mango, a green orange and a green guava, each with a small tick and the word ripe, beside a mango twig with coppery red new leaves marked healthy. Labels: ripe, healthy.",
    "context": "This card warns against reading colour as a simple sign of ripe or unripe, healthy or sick.",
    "tier": "rec"
   },
@@ -452,7 +452,7 @@
    ],
    "perspectives": [],
    "one_view": "These uses are recorded history and living practice. What old Indian texts say about changing a plant's colour is given under the challenging views.",
-   "art": "A dyer's courtyard with pots of blue, red and yellow dye, cloth drying on lines, and baskets of indigo leaves, madder roots and turmeric.",
+   "art": "A dyer's courtyard with three big pots of blue, red and yellow dye, cloth drying on lines, and baskets of indigo leaves, madder roots and turmeric. A cart of coloured carrots in purple, yellow and orange. Labels: indigo, madder, turmeric.",
    "context": "This card shows how people in India have used and shaped plant colours for a very long time.",
    "tier": "rec"
   },
@@ -476,7 +476,7 @@
      "explanation": "They ask who owns the new seeds, and what happens to old local varieties. They point out that drumstick leaves, carrots, papaya and red amaranth already supply vitamin A, and that helping families grow these may do more good."
     }
    ],
-   "art": "A laboratory bench with a blue chrysanthemum, a purple tomato cut open, a bowl of golden rice and a milk packet with a small colour-changing label.",
+   "art": "A laboratory bench with a blue chrysanthemum in a vase, a purple tomato cut open, a bowl of golden rice grains, and a milk packet with a small colour-changing label, as four separate objects. Labels: blue, purple, golden, label.",
    "context": "This card shows how knowledge of pigments is used in engineering today, and the questions it raises.",
    "tier": "opt"
   }
@@ -806,37 +806,37 @@
    "term": "Pigment",
    "meaning": "A substance that soaks up some colours of light and sends back the rest. The colour you see is the part sent back.",
    "example": "The green of a palak leaf is the light that the leaf's pigment does not soak up.",
-   "art": "A beam of white light hitting a green leaf, with red and blue arrows going in and a green arrow coming out."
+   "art": "A beam of white light hitting a green palak leaf. Red and blue arrows go into the leaf and are absorbed; one green arrow bounces out towards the viewer. Leaf in the centre, arrows clearly coloured. Label: pigment."
   },
   {
    "term": "Chlorophyll",
    "meaning": "The green pigment in leaves and unripe fruit. It catches light that the plant uses to make sugar.",
    "example": "A raw banana is green because its peel is full of chlorophyll.",
-   "art": "A leaf cut open to show tiny green parcels inside each cell."
+   "art": "A palak leaf cut open in cross-section, with a close-up circle showing one cell full of tiny green oval parcels, and a raw green banana beside it. Label: chlorophyll."
   },
   {
    "term": "Chloroplast",
    "meaning": "A tiny green parcel inside a plant cell that holds the chlorophyll.",
    "example": "A leaf is green because each cell holds many chloroplasts.",
-   "art": "One plant cell with a dozen green oval parcels around the edge."
+   "art": "One plant cell drawn as a rounded box, with about a dozen green oval parcels spread around the edge of the cell inside it, and a bracket pointing to one. Label: chloroplast."
   },
   {
    "term": "Carotenoid",
    "meaning": "A yellow, orange or red pigment that dissolves in oil and not in water.",
    "example": "The orange of carrot, mango and marigold is carotenoid.",
-   "art": "A bowl of carrot, mango and marigold with a drop of orange oil beside it."
+   "art": "A bowl holding a sliced carrot, a mango and a marigold flower, all orange, with a drop of orange oil beside the bowl and a drop of water that stays clear. Label: carotenoid."
   },
   {
    "term": "Beta-carotene",
    "meaning": "The orange carotenoid in carrot and mango. Your body cuts it in two to make vitamin A.",
    "example": "Eating a ripe papaya gives you beta-carotene.",
-   "art": "A carrot with a small arrow splitting it into two halves."
+   "art": "A carrot with a small arrow splitting a drawing of one orange molecule into two equal halves, drawn as two matching shapes. Ripe papaya beside it. Label: beta-carotene."
   },
   {
    "term": "Lycopene",
    "meaning": "The red carotenoid in tomato, watermelon and pink guava.",
    "example": "A red tomato cooked in oil gives the oil an orange tint from its lycopene.",
-   "art": "A sliced tomato with a red glow around the seeds."
+   "art": "A sliced red tomato with a red glow around the seeds, a pink guava and a watermelon slice beside it, all with the same red shade. Label: lycopene."
   },
   {
    "term": "Vitamin A",
@@ -854,55 +854,55 @@
    "term": "Vacuole",
    "meaning": "The big bag of watery sap in the middle of a plant cell.",
    "example": "The purple of a cabbage leaf sits in the vacuoles of its cells.",
-   "art": "A plant cell with a large central bag coloured purple."
+   "art": "A plant cell drawn as a box, with a very large central bag, the vacuole, coloured purple and filling most of the cell, and the rest of the cell thin around it. Label: vacuole."
   },
   {
    "term": "Sap",
    "meaning": "The watery liquid inside plant cells and tubes.",
    "example": "When you squeeze a purple cabbage, the sap that runs out is purple.",
-   "art": "A cabbage leaf being squeezed with purple drops falling."
+   "art": "A purple cabbage leaf being squeezed in a hand-like press, with purple drops falling into a small bowl. A dotted outline of a cell showing the purple sap inside. Label: sap."
   },
   {
    "term": "Betalain",
    "meaning": "A magenta or yellow pigment that dissolves in water. It is found only in one large group of related plants.",
    "example": "Beetroot, red amaranth and bougainvillea are coloured by betalains.",
-   "art": "A beetroot, a red amaranth bunch and a pink bougainvillea side by side."
+   "art": "A beetroot, a bunch of red amaranth leaves and a pink bougainvillea flower laid side by side on a table, all in magenta tones, with the same small molecule shape under each. Label: betalain."
   },
   {
    "term": "Acid",
    "meaning": "A sour substance. Lemon juice, vinegar and tamarind water are acids.",
    "example": "A drop of lemon makes purple cabbage water turn pink.",
-   "art": "A lemon half over a tumbler of pink liquid."
+   "art": "A lemon half held over a clear tumbler of pink liquid; one drop falling from the lemon into it. A small sour face drawn on the lemon. Label: acid."
   },
   {
    "term": "Base",
    "meaning": "The chemical opposite of an acid. Baking soda in water and soap in water are bases.",
    "example": "Baking soda stirred into cabbage water turns it blue-green.",
-   "art": "A spoon of baking soda over a tumbler of blue-green liquid."
+   "art": "A spoon of white baking soda above a clear tumbler of blue-green liquid, powder falling in, with a small soap bar beside the tumbler. Label: base."
   },
   {
    "term": "pH",
    "meaning": "A number from 0 to 14 that says how acid or how base a liquid is. Below 7 is acid, 7 is pure water and above 7 is base.",
    "example": "Lemon juice is about pH 2 and baking soda in water is about pH 8.",
-   "art": "A number line from 0 to 14 with a lemon at 2, water at 7 and baking soda at 8."
+   "art": "A number line from 0 to 14 with a tick mark at each number. A lemon sits at 2, a tumbler of water at 7 and a spoon of baking soda at 8. Left end marked acid, right end marked base."
   },
   {
    "term": "Indicator",
    "meaning": "A substance that shows by its colour whether a liquid is acid or base.",
    "example": "Purple cabbage water is an indicator. It turns pink in acid and blue-green in base.",
-   "art": "Three tumblers of cabbage water: pink, purple and blue-green."
+   "art": "Three tumblers of cabbage water in a row: pink with a lemon beside it, purple with plain water, blue-green with baking soda. Labels: acid, pure water, base."
   },
   {
    "term": "Dissolve",
    "meaning": "To mix into a liquid so completely that the pieces cannot be seen.",
    "example": "Salt dissolves in water, and the red of a chilli dissolves in oil.",
-   "art": "A spoon of salt vanishing into a tumbler of water in three small pictures."
+   "art": "Three small pictures left to right: a spoon of salt over a tumbler of water, the grains getting smaller and fewer in the water, and then a clear tumbler with no grains visible. Arrows between. Label: dissolve."
   },
   {
    "term": "Gene",
    "meaning": "A short piece of instructions inside every cell that tells the cell how to build one protein. Parents pass genes to their young.",
    "example": "One gene helps decide whether a hibiscus makes red pigment or none.",
-   "art": "A strip of coiled thread inside a cell with one section lit up."
+   "art": "A strip of coiled thread inside a cell shown in section, with one short section lit up in yellow to show a single gene, and an arrow from it to a red hibiscus flower. Label: gene."
   },
   {
    "term": "Protein",
@@ -914,7 +914,7 @@
    "term": "Variety",
    "meaning": "One of the different forms of the same kind of plant.",
    "example": "Purple, green and white brinjal are three varieties of one plant.",
-   "art": "Three brinjals, purple, green and white, on one plate."
+   "art": "Three brinjals on one plate, one purple, one green and one white, all the same shape and size, with a stalk and leaves of the same plant behind them. Label: three varieties."
   },
   {
    "term": "Pollen",
@@ -926,7 +926,7 @@
    "term": "Nectar",
    "meaning": "A sweet liquid that flowers make as food for the animals that visit them.",
    "example": "A sunbird pushes her thin beak into a hibiscus to reach nectar.",
-   "art": "A sunbird at a red flower with a drop of nectar at its base."
+   "art": "A sunbird perched at a red hibiscus flower, her thin curved beak pushed into the flower, with a drop of nectar at the base of the petals shown in a magnified circle. Label: nectar."
   },
   {
    "term": "Pollinator",
@@ -938,13 +938,13 @@
    "term": "Ultraviolet light",
    "meaning": "Light with waves too short for human eyes to see. Bees and many other animals can see it.",
    "example": "A sunflower has a dark centre in ultraviolet light, and you cannot see it.",
-   "art": "A yellow flower shown twice, once plain and once with a dark target in the middle."
+   "art": "Two copies of the same yellow sunflower side by side: left plain yellow as we see it, right with a dark target pattern in the middle as a bee sees under ultraviolet. Label: ultraviolet."
   },
   {
    "term": "Nectar guide",
    "meaning": "A mark on a petal, often seen only in ultraviolet light, that points a visitor to the nectar.",
    "example": "The dark centre of a sunflower is a nectar guide for a bee.",
-   "art": "A flower with a dark target in the middle and an arrow pointing in."
+   "art": "A sunflower with a dark target in the middle, a bee on a straight arrow flying towards the centre and a drop of nectar shown at the middle. Label: nectar guide."
   },
   {
    "term": "Colour sensor",
@@ -956,31 +956,31 @@
    "term": "Ripen",
    "meaning": "To go through the changes that make a fruit ready to eat: new colour, sweeter, softer and scented.",
    "example": "A green mango ripens into a soft, sweet, yellow mango in a few days.",
-   "art": "Four mangoes from green to yellow in a row."
+   "art": "Four mangoes in a row on a table, changing from deep green to light green to yellow-green to yellow, with an arrow marked days under them. Label: ripen."
   },
   {
    "term": "Starch",
    "meaning": "A food store that plants make from sugar. It is not sweet. Ripening fruit cuts it back into sugar.",
    "example": "A raw banana is full of starch and tastes chalky. A ripe one tastes sweet.",
-   "art": "A raw banana and a ripe banana with a drawing of starch chains breaking into pieces."
+   "art": "Left: a raw green banana with a magnified circle of long starch chains. Right: a ripe yellow banana with a magnified circle where the chains are broken into small sugar pieces. Arrow between them. Label: starch to sugar."
   },
   {
    "term": "Ethylene",
    "meaning": "A gas with no colour that plants make. A little of it tells fruit to start ripening.",
    "example": "A ripe banana gives off ethylene and hurries the fruit next to her.",
-   "art": "A ripe banana in a bag with small dots drifting to green mangoes."
+   "art": "A ripe banana in a paper bag with small dots drifting out and across to a few green mangoes next to it, with the mangoes turning yellow at the edges. Label: ethylene."
   },
   {
    "term": "Control",
    "meaning": "A set-up where you change nothing, so you can see what the other set-ups did to the result.",
    "example": "The bag of tomatoes with no banana is the control. It shows what the bag alone does.",
-   "art": "Three paper bags side by side, one with a banana, one empty and one open on a plate."
+   "art": "Three paper bags side by side, each holding green tomatoes. Bag 1 also holds a ripe banana, bag 2 holds only tomatoes, bag 3 is open on a plate with tomatoes. Labels under them: banana, control, open."
   },
   {
    "term": "Seed dispersal",
    "meaning": "Seeds being carried away from the parent plant, for example inside an animal that eats the fruit.",
    "example": "A bulbul eats a lantana berry and drops the seed far from the bush.",
-   "art": "A bulbul flying off from a tree with a berry in her beak."
+   "art": "A bulbul flying away from a lantana bush with a small berry in her beak, and a dotted line to the far side of the picture where a seed lands in the ground. Label: seed dispersal."
   },
   {
    "term": "Signal",
@@ -992,7 +992,7 @@
    "term": "Dye",
    "meaning": "A pigment taken from one thing and fixed onto another, such as cloth.",
    "example": "Indigo leaves have been used in India to dye cloth deep blue for over 2,000 years.",
-   "art": "A blue cloth hanging beside an indigo plant."
+   "art": "A length of deep blue cloth hanging on a line beside an indigo plant with its green leaves, and a bowl of crushed leaves. Label: dye."
   },
   {
    "term": "Coevolution",
@@ -1010,31 +1010,31 @@
    "term": "Nutrient",
    "meaning": "A substance that a living being needs from outside to grow and stay healthy.",
    "example": "A plant takes up nutrients such as nitrogen from the soil, and a leaf that lacks them turns yellow.",
-   "art": "Roots in soil with arrows carrying small dots up to a leaf."
+   "art": "A plant drawn with roots in soil and arrows carrying small dots up the stem to a green leaf, with a yellow leaf on the side marked short of nutrients. Label: nutrients."
   },
   {
    "term": "Mineral",
    "meaning": "A solid substance that is not made by living beings. Plants take in tiny amounts from the soil.",
    "example": "Iron and magnesium are minerals that a plant needs, and magnesium sits in the middle of every chlorophyll molecule.",
-   "art": "A handful of soil with a few shining grains and an arrow to a root."
+   "art": "A handful of soil with a few shining grains, an arrow from the grains to a root hair, and a small magnesium dot inside a chlorophyll shape in a magnified circle. Label: mineral."
   },
   {
    "term": "Atom",
    "meaning": "One of the tiny pieces that everything is built from. It is too small to see even with a school microscope.",
    "example": "A metal atom of aluminium joins the pigment in a hydrangea and turns the flower blue.",
-   "art": "A flower petal zoomed in to show dots joined together."
+   "art": "A hydrangea flower petal zoomed in to show tiny round dots joined to each other in a pattern, with one metal dot, aluminium, in the middle of the group. Label: atom."
   },
   {
    "term": "Molecule",
    "meaning": "A group of atoms joined together. A pigment is a molecule.",
    "example": "One chlorophyll molecule catches light, and a leaf holds billions of them.",
-   "art": "A cluster of coloured balls joined by sticks."
+   "art": "A cluster of coloured balls of two kinds joined by sticks, drawn as one pigment molecule, with a leaf in the background showing billions of them as dots. Label: molecule."
   },
   {
    "term": "Fossil",
    "meaning": "The remains or print of a living being from long ago, kept in rock.",
    "example": "A leaf print pressed into old rock is a fossil of a leaf that lived millions of years ago.",
-   "art": "A leaf print in a grey rock."
+   "art": "A leaf print pressed into a flat grey rock, the veins clearly visible in the stone, with a living leaf of the same shape beside it. Label: fossil."
   }
  ],
  "experiments": [

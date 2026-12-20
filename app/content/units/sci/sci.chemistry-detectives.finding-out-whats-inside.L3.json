@@ -109,49 +109,49 @@
    "term": "Atom",
    "meaning": "An atom is a tiny piece of an element. Everything around us is made of atoms.",
    "example": "A water molecule has 3 atoms: one oxygen and two hydrogen.",
-   "art": "One oxygen atom drawn as a ball with two rings of dots around it."
+   "art": "Atom picture on white notebook paper, flat colours. One oxygen atom: a large ball at the centre with two rings around it. Two small dots sit on the inner ring and six on the outer ring. Label: oxygen."
   },
   {
    "term": "Electron",
    "meaning": "An electron is a tiny particle on the outside of an atom. It carries a minus charge.",
    "example": "A sodium atom has 11 electrons, and the flame moves the outer one.",
-   "art": "A sodium atom with 11 dots in three rings."
+   "art": "Atom picture on white notebook paper, flat colours. One sodium atom: a small ball at the centre with three rings around it, holding 11 dots in all. Label: sodium, 11 electrons."
   },
   {
    "term": "Shell",
    "meaning": "A shell is a layer around the centre of an atom where electrons sit. The first shell holds 2 electrons, the next two hold 8 each.",
    "example": "Sodium has 2 electrons, then 8, then 1.",
-   "art": "Three rings round a sodium atom with 2, 8 and 1 dots."
+   "art": "Atom picture on white notebook paper, flat colours. One sodium atom with three rings round a small centre. The inner ring has 2 dots, the middle ring 8 dots, the outer ring 1 dot. Label each ring with its number: 2, 8, 1."
   },
   {
    "term": "Outer electron",
    "meaning": "An outer electron is an electron in the last shell of an atom. It decides how the atom joins with others.",
    "example": "Sodium has 1 outer electron, and chlorine has 7.",
-   "art": "A sodium atom with its last ring and one dot marked."
+   "art": "Atom picture on white notebook paper, flat colours. One sodium atom with three rings: 2 dots, 8 dots, and a single dot on the outermost ring. The outer ring and its one dot are coloured bright orange, the inner dots grey. Label: outer electron."
   },
   {
    "term": "Ion",
    "meaning": "An ion is an atom that has gained or lost electrons, so it has a charge, plus or minus.",
    "example": "In salt, sodium is a plus ion and chlorine is a minus ion.",
-   "art": "A sodium ion with a plus sign next to a chloride ion with a minus sign."
+   "art": "Atom picture on white notebook paper, flat colours. Two balls side by side. On the left a sodium ion with a big plus sign beside it. On the right a larger chloride ion with a big minus sign beside it. Dots drawn on the outer ring of each."
   },
   {
    "term": "Molecule",
    "meaning": "A molecule is two or more atoms joined by sharing electrons.",
    "example": "Water is a molecule of one oxygen and two hydrogen atoms.",
-   "art": "A water molecule: one big ball with two small balls joined to it."
+   "art": "A water molecule on notebook paper: one large red ball for oxygen, joined at an angle to two small white balls for hydrogen by short sticks. The two small balls sit side by side on the same side. Label: H2O."
   },
   {
    "term": "Bond",
    "meaning": "A bond is what holds atoms together. Atoms can share electrons, or give them to each other.",
    "example": "The two oxygen atoms in the air we breathe share two pairs of electrons.",
-   "art": "Two oxygen atoms joined by a double line."
+   "art": "Atom picture on white notebook paper, flat colours. Two oxygen atoms side by side, each a large ball, joined by a double line between them. Four small dots sit along the double line to show shared electrons. Label: bond."
   },
   {
    "term": "Proton",
    "meaning": "A proton is a tiny particle in the centre of an atom. It carries a plus charge. An atom has as many protons as electrons.",
    "example": "A sodium atom has 11 protons in its centre and 11 electrons around it.",
-   "art": "A sodium atom with 11 plus signs in the middle and 11 dots in three rings."
+   "art": "Atom picture on white notebook paper, flat colours. One sodium atom: in the middle a small circle holding 11 plus signs. Around it three rings holding 11 dots in all. Plus signs coloured red, dots blue. Labels: 11 protons, 11 electrons."
   }
  ],
  "explanations": [
@@ -767,7 +767,7 @@
    "What could Revathi do if two pens gave exactly the same pattern?"
   ],
   "art": [
-   "A shopping list on an old calendar page stuck to a fridge with a mango-shaped magnet, with 'TWO BIG PACKETS OF MURUKKU' added at the bottom in thick black letters.",
+   "A small kitchen fridge door in a Chennai-style flat. On it an old calendar page held by a mango-shaped magnet, with a handwritten shopping list. The last line reads TWO BIG PACKETS OF MURUKKU in thick black letters.",
    "A girl of nine drawing pencil lines and black dots on strips of kitchen towel at a dining table, her small brother watching.",
    "Four paper strips hanging from a pencil across a steel tumbler, coloured bands creeping up them, a boy lying on the floor watching with his chin in his hands.",
    "A grandmother coming in from a balcony with a watering can, keeping a straight face, while the family turns to look at her.",

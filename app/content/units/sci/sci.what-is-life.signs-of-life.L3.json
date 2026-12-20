@@ -68,7 +68,7 @@
    "term": "Growth",
    "meaning": "Getting bigger and changing from the inside, by turning food into new parts of the body.",
    "example": "A puppy grows into a dog. A moong seed grows into a plant.",
-   "art": "A row showing a moong seed, a sprout, a seedling and a bushy plant."
+   "art": "A row of four steps left to right: a moong seed, a sprout, a seedling and a bushy plant, each larger than the last, with a small arrow between each. Short label: GROWTH."
   },
   {
    "term": "Movement",
@@ -110,7 +110,7 @@
    "term": "Germinate",
    "meaning": "To start growing. A seed germinates by waking up and growing a root and a shoot.",
    "example": "Moong seeds germinate in a day or two on damp cotton.",
-   "art": "A moong seed splitting open, a white root poking out and curling down."
+   "art": "A moong seed on damp cotton, splitting open, with a white root poking out and curling down and a small shoot coming up. Short label: GERMINATE."
   },
   {
    "term": "Cell",
@@ -122,7 +122,7 @@
    "term": "Yeast",
    "meaning": "A tiny living thing, a kind of fungus, made of just one cell. Bakers use yeast to make bread rise.",
    "example": "Dry yeast from a packet wakes up in warm sugar water.",
-   "art": "A spoon of light brown yeast grains next to a bowl of foamy, bubbling water."
+   "art": "A spoon of light brown yeast grains next to a bowl of warm sugar water, foamy and bubbling. A packet of dry yeast sits behind. Short label: YEAST."
   },
   {
    "term": "Evidence",
@@ -134,7 +134,7 @@
    "term": "Fair test",
    "meaning": "A test where you change only one thing and keep everything else the same.",
    "example": "To test if yeast needs sugar, use the same yeast, water and bottle. Only leave out the sugar.",
-   "art": "Three identical bottles in a row, only one missing a sugar spoon."
+   "art": "Three identical bottles in a row with the same yeast and water. Two have a spoon of sugar placed beside them, and one has no sugar. Short labels: SUGAR, SUGAR, NO SUGAR."
   }
  ],
  "explanations": [
@@ -164,7 +164,7 @@
     "A mushroom on a rotting log is feeding on the dead wood."
    ],
    "perspectives": [],
-   "art": "An arrow chain: the Sun shining on a leaf, the leaf eaten by a goat, a mushroom feeding on a fallen log nearby.",
+   "art": "An arrow chain: the Sun shining on a green leaf, the leaf eaten by a goat, and a mushroom feeding on a fallen log nearby. Short labels: MAKES OWN FOOD, EATS PLANTS, EATS DEAD LOG.",
    "context": "This card is about nutrition, the first sign of life: how living things get their food.",
    "tier": "req"
   },
@@ -254,7 +254,7 @@
     "A cutting of a money plant grows into a whole new plant."
    ],
    "perspectives": [],
-   "art": "An aak pod bursting with fluffy seeds, a hen with a chick, and a money plant cutting growing roots in a glass bottle.",
+   "art": "Three small scenes: an aak pod bursting with fluffy seeds, a hen with a chick, and a money plant cutting growing roots in a glass bottle. Short labels: SEEDS, EGGS, CUTTING.",
    "context": "This card is about reproduction, one of the seven signs of life: how living things make young ones like themselves.",
    "tier": "rec"
   },
@@ -269,7 +269,7 @@
     "A dry moong seed shows almost no signs for now, but does all seven once they get water. So the seed is alive."
    ],
    "perspectives": [],
-   "art": "A big table drawn on paper with three columns headed by pictures of a seed, a cloud and a car, and seven rows of ticks and crosses.",
+   "art": "A big table drawn on paper with three columns headed by pictures of a seed, a cloud and a car, and seven rows of ticks and crosses for the seven signs of life.",
    "context": "This card explains why we test all seven signs of life, not just one, using a seed, a cloud and a car.",
    "tier": "rec"
   },
@@ -1571,7 +1571,7 @@
      "think": "Can you think of something that shows only one or two signs of life right now, but is alive?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"The Seven Signs Trial: a seed, a cloud and a car\": big sheet of paper and a pencil, few dry moong seeds, toy car, window or a doorway where you can see the sky. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a big sheet of paper and a pencil, a few dry and a few sprouted moong seeds in a saucer, a toy car, and a view of sky through a window."
   },
   {
    "id": "a2",
@@ -1667,7 +1667,7 @@
      "kid": "Look at a leaf with a magnifying glass. Can you see the lines? They once carried water."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Nature Museum Box: alive, once alive, never alive\": bag or basket, 3 shoebox lids or trays, small paper labels and a pencil, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a basket, three shoebox lids, small paper labels reading ALIVE, ONCE ALIVE and NEVER ALIVE, a pencil and a magnifying glass."
   },
   {
    "id": "a3",
@@ -1853,7 +1853,7 @@
      "parent": "Strictly, most of this water is not waste. The plant lets the water out as they pull up water and minerals from the soil, and it also cools the leaves. True plant waste includes the oxygen they make in sunlight, carbon dioxide from respiration, and waste stored in old leaves that fall."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Does a plant give out water? The bag on a branch\": 2 clear plastic bags, 2 rubber bands or pieces of string, leafy plant in a pot, dry dead twig of about the same size. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: two clear plastic bags, two rubber bands, a leafy potted plant in the sun and a dry dead twig with a few dry leaves of about the same size."
   },
   {
    "id": "a5",
@@ -1939,7 +1939,7 @@
      "parent": "The answer is reproduction, which means having young. It is fine, because a living thing does all seven signs over a whole life, not all at once."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"All Seven in Me: find the signs of life in your own body\": 30 cm ruler, pencil and a doorframe or wall you are allowed. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a 30 cm ruler, a pencil and a wall with a small lightly marked height line beside a doorframe."
   },
   {
    "id": "a6",
@@ -2340,7 +2340,7 @@
     }
    ],
    "safety": "A glass jar can break. Carry it with both hands.",
-   "art": "A tidy flat-lay on a plain table of everything for \"A World in a Jar: keep life going with the lid shut\": big clear glass jar with a lid, small stones from a plant pot, soil from a plant pot, small plant, spoon and a little water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a big clear glass jar with lid, small stones, soil from a plant pot, a small plant, a spoon and a little water in a cup."
   }
  ],
  "worksheets": [

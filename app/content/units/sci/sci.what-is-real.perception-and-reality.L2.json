@@ -85,19 +85,19 @@
    "term": "Illusion",
    "meaning": "An illusion is when the brain's guess about what it sees or feels is wrong. Your eyes work properly, but the brain fills in the picture in a way that does not match what is really there.",
    "example": "Two lines of the same length can look different when one has arrow tips pointing in and the other has arrow tips pointing out.",
-   "art": "Two lines of the same length, one with arrows pointing in and one with arrows pointing out."
+   "art": "Two horizontal lines of exactly the same length, one above the other: the top with arrow tips pointing in, the bottom with arrow tips pointing out, with a faint ruler beside both."
   },
   {
    "term": "Camouflage",
    "meaning": "Camouflage is when a living thing looks like her background so she is not seen. It helps hunters hide from prey and prey hide from hunters.",
    "example": "A chameleon on a green leaf turns green and almost disappears from the eyes of a hungry bird.",
-   "art": "A green chameleon on a green leaf that is hard to spot."
+   "art": "A green chameleon sitting still on a large green leaf, its skin almost the same green as the leaf, curled tail and one rolled eye, hard to spot against leaves around it."
   },
   {
    "term": "Mimicry",
    "meaning": "Mimicry is when a living thing looks like another animal or thing, often a dangerous one, so that others stay away. The mimic is often harmless.",
    "example": "Some harmless flies have yellow and black stripes like a wasp, so birds leave them alone.",
-   "art": "A wasp and a harmless fly with similar yellow and black stripes side by side."
+   "art": "A wasp on the left and a harmless hoverfly on the right, side by side on a green leaf, both with similar yellow and black stripes, the wasp with a thin waist."
   }
  ],
  "explanations": [
@@ -316,10 +316,10 @@
   "art": [
    "Anju asleep in her bed, with a dream bubble above her showing her crawling under a sofa towards a shining silver anklet.",
    "Anju lying flat on the floor of the hall, looking under the sofa at dust, a marble and a bus ticket.",
-   "Rahul hiding behind a fridge, giggling, holding up a phone, while Anju looks round an empty kitchen.",
+   "PERSON: a kitchen where a boy hides behind the fridge, giggling and holding up a phone, while a girl looks round the empty kitchen; simple cartoon scene.",
    "Anju shaking a bedsheet over a bed piled with dry clothes, with Rahul pointing as he hears the jingle.",
    "Anju pushing a steel tumbler upside down into a bucket of water, with a big bubble bursting up.",
-   "Anju in a dream classroom looking at a wall clock, with the classroom wall turning into coconut palms."
+   "PERSON: a girl in a dream classroom looking at a wall clock, the classroom wall behind her melting into a row of coconut palms; simple scene."
   ]
  },
  "experiments": [
@@ -938,7 +938,7 @@
      "parent": "Some sounds cannot be checked. That is fine. Say so plainly: 'We heard it, so something made it, but we don't know what.'"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Heard, Not Seen: what made that sound?\": window, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a window with a view of a tree outside, a sheet of paper and a pencil, and a small speaker icon with sound lines to show an unseen sound."
   },
   {
    "id": "a4",
@@ -1001,7 +1001,7 @@
      "parent": "This is what people report about their own dreams, not a proven rule. Some people learn to notice their dreams this way. Scientists call that a lucid dream."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Look Twice: am I awake?\": card or paper with one word written on it in big letters, clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a card with one word written in big letters, a round clock, and a pencil; the card and clock shown next to each other."
   },
   {
    "id": "old1",
@@ -1099,7 +1099,7 @@
      ]
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Camouflage Hunt: which paper bits hide best?\": 3 sheets of newspaper, sheet of coloured paper, timer or a phone, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: three sheets of newspaper, a sheet of coloured paper cut into small bits scattered on a newspaper, a phone timer, a pencil and paper."
   }
  ],
  "games": [
@@ -1490,7 +1490,7 @@
      "kid": "Pick a dream. Write one way it was real, and one way it was not."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"My Book of Real Things I Cannot See\": 4 sheets of paper, crayons or colour pencils, balloon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: four sheets of paper, a box of crayons, and a blown-up balloon on the table to show air you cannot see."
   }
  ],
  "challenges": [
@@ -1580,7 +1580,7 @@
      }
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Prove the Bottle Is Not Empty\": empty plastic bottle with its cap, bucket or a big bowl of water, thin strip of tissue or newspaper, balloon, towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: an empty plastic bottle with its cap beside a bucket of water, a strip of tissue paper, a balloon and a towel, set out in order for the test."
   }
  ],
  "worksheets": [

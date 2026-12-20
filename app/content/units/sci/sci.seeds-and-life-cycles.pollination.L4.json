@@ -553,8 +553,8 @@
   ],
   "art": [
    "A hillside of coffee bushes covered in white blossom at dawn, with a girl in a nightdress standing at the edge.",
-   "A close view of a coffee branch thick with white flowers and several large banded bees.",
-   "A very tall forest tree seen from below with dozens of dark half-circle combs hanging from its branches, and two small figures at its foot.",
+   "A close view of a coffee branch thick with white blossom, with several large dark-gold banded rock bees working on the flower clusters. A few petals drift down. Morning light, green leaves.",
+   "PERSON: A very tall forest tree seen from below with more than forty dark half-circle combs hanging from its branches, each as wide as a doorway. At its foot stand two small figures, an older woman and a girl, looking up.",
    "A young woman tying a fine net bag over a flowering coffee branch while a girl holds the notebook.",
    "A girl lying awake beside an open window, with white blossom and a few bees faintly drawn in the dark outside."
   ]
@@ -739,19 +739,19 @@
    "term": "Anther",
    "meaning": "The small bag in a flower where pollen is made.",
    "example": "A hibiscus has many anthers around the stem in the middle.",
-   "art": "A flower cut open to show anthers topped with yellow dust."
+   "art": "A hibiscus flower cut in half lengthways. Many anthers sit on the central stem, each topped with yellow pollen dust. One anther is circled and labelled: anther. Red petals, yellow dust."
   },
   {
    "term": "Stigma",
    "meaning": "The sticky tip in the middle of a flower that catches pollen.",
    "example": "The five red velvety tips of a hibiscus are the stigmas.",
-   "art": "A flower centre with a sticky tip and pollen grains stuck on it."
+   "art": "Close-up of a hibiscus flower centre: five red velvety sticky tips on the stem, each with yellow pollen grains stuck to it. Label: stigma. A small magnified circle shows grains on the sticky surface."
   },
   {
    "term": "Ovule",
    "meaning": "A tiny beginning of a seed, inside the flower below the stigma.",
    "example": "A pea pod holds a row of ovules that grow into peas.",
-   "art": "A flower cut open with small round ovules in a row."
+   "art": "A pea pod cut open lengthways, showing a row of tiny round green ovules attached along the inside. One ovule is circled and labelled: ovule. Beside it a ripe pod with full round peas."
   },
   {
    "term": "Pollination",
@@ -763,31 +763,31 @@
    "term": "Cross-pollination",
    "meaning": "Pollination with pollen from another plant of the same species.",
    "example": "A papaya tree with fruit flowers needs pollen from another tree.",
-   "art": "Two trees with an arrow of pollen going from one to the other."
+   "art": "Two mango trees apart. A curved arrow carries yellow pollen dots from the flowers of one tree to the flowers of the other. Labels: tree 1, tree 2, pollen travels between plants."
   },
   {
    "term": "Self-pollination",
    "meaning": "Pollination with the plant's own pollen.",
    "example": "A groundnut flower pollinates herself, often before the flower opens.",
-   "art": "One flower with an arrow going from her own anther to her own stigma."
+   "art": "One groundnut flower, large. A curved arrow leads from its own anther to its own stigma within the same flower. Yellow pollen dots, small label: own pollen."
   },
   {
    "term": "Species",
    "meaning": "One kind of living being, such as the honeybee or the mango tree.",
    "example": "A brinjal flower needs pollen from a brinjal, not from a mango.",
-   "art": "A brinjal and a mango side by side."
+   "art": "A purple brinjal flower and a mango flower side by side, with the brinjal's pollen arrow reaching a brinjal flower only; a cross over the arrow towards the mango flower. Labels: brinjal, mango."
   },
   {
    "term": "Wind pollination",
    "meaning": "Pollination in which moving air carries the pollen.",
    "example": "Maize, bajra and grasses are pollinated by the wind.",
-   "art": "A maize tassel with pollen drifting in the wind."
+   "art": "A field of maize with feathery tassels on top; yellow pollen dust drifts sideways with the wind towards the silky tips of neighbouring plants. Curved wind lines. Label: wind carries pollen."
   },
   {
    "term": "Tassel",
    "meaning": "The cluster at the top of a maize plant that sheds pollen.",
    "example": "One maize tassel sheds a few million grains.",
-   "art": "A maize plant with a feathery tassel on top."
+   "art": "One tall green maize plant with a feathery tassel at its top, shedding yellow pollen. A cob with silky threads sits lower on the stem. Labels: tassel, cob."
   },
   {
    "term": "Nectar",
@@ -817,7 +817,7 @@
    "term": "Colony",
    "meaning": "A big group of insects of one kind who live and work together in one nest.",
    "example": "A honeybee colony lives in one hive or on one comb.",
-   "art": "A honeycomb crowded with bees."
+   "art": "A honeybee colony on one open comb hanging from a branch: hundreds of golden bees crowded on hexagonal wax cells, a few stored honey cells shining. Label: colony."
   },
   {
    "term": "Comb",
@@ -841,7 +841,7 @@
    "term": "Mutualism",
    "meaning": "A relationship between two species in which each gains. The two do not have to want the same thing.",
    "example": "A fig and a fig wasp are in a mutualism.",
-   "art": "A fig and a tiny wasp with a double arrow between them."
+   "art": "A ripe fig cut open, and a tiny wasp beside it. A double-headed arrow joins them, with words on each side: fig gets pollen carried; wasp gets a place for her eggs. Label: mutualism."
   },
   {
    "term": "Nectar robber",
@@ -865,7 +865,7 @@
    "term": "Ultraviolet",
    "meaning": "Light just beyond blue that people cannot see but bees can.",
    "example": "Lines on a petal that bees see point to the nectar.",
-   "art": "A flower with hidden stripes that only show under ultraviolet."
+   "art": "Two views of the same yellow flower. Left: plain yellow petals as people see them. Right: the same flower with dark stripes pointing to the centre, labelled: seen with ultraviolet by bees."
   },
   {
    "term": "Waggle dance",
@@ -877,7 +877,7 @@
    "term": "Sunbird",
    "meaning": "A small bird with a thin curved beak who drinks nectar from flowers.",
    "example": "A purple sunbird visits the red flowers of the flame of the forest.",
-   "art": "A small shiny sunbird at a red flower."
+   "art": "A small shiny purple sunbird with a thin curved beak hovering at a red flame-of-the-forest flower, drinking nectar. A bit of pollen dusted on its forehead. Label: sunbird."
   },
   {
    "term": "Hawkmoth",
@@ -895,7 +895,7 @@
    "term": "Midge",
    "meaning": "A very small biting fly.",
    "example": "A midge about two millimetres long pollinates cocoa flowers.",
-   "art": "A tiny fly beside a cocoa flower."
+   "art": "A cocoa flower with five pale petals, large, and a tiny midge fly beside it, about two millimetres long; a small scale bar next to the fly. Labels: midge, cocoa flower."
   },
   {
    "term": "Hoverfly",
@@ -907,7 +907,7 @@
    "term": "Fig wasp",
    "meaning": "A wasp only about two millimetres long who pollinates a fig and lays eggs in it.",
    "example": "Each kind of fig has its own kind of fig wasp.",
-   "art": "A tiny wasp pushing into the hole of a fig."
+   "art": "A green fig cut open to show the small hole at its end. A tiny wasp (about 2 mm) pushes her way into the hole, drawn magnified in a circle beside a small scale mark. Label: fig wasp."
   },
   {
    "term": "Fossil",
@@ -919,7 +919,7 @@
    "term": "Amber",
    "meaning": "Hardened tree resin that can keep a trapped animal for millions of years.",
    "example": "A beetle in amber holds the pollen of a cone plant.",
-   "art": "A golden piece of amber with a small beetle inside."
+   "art": "A polished golden piece of amber with a small beetle trapped inside, a few cone-plant pollen grains stuck to its body. A small magnifying circle shows the pollen. Label: amber."
   },
   {
    "term": "Hand pollination",
@@ -931,13 +931,13 @@
    "term": "Vanilla",
    "meaning": "An orchid whose pods are used to flavour food.",
    "example": "Vanilla vines grown outside Mexico need hand pollination.",
-   "art": "A vanilla vine with a pale flower and a green pod."
+   "art": "A vanilla orchid vine climbing a tree trunk, with one pale yellow flower and one long green pod hanging beside it, thick green leaves. Labels: flower, pod. Warm tropical colours."
   },
   {
    "term": "Staple grain",
    "meaning": "A grain, such as rice, wheat, maize or millet, that many people eat every day.",
    "example": "Rice and wheat are staple grains pollinated by themselves or by wind.",
-   "art": "A plate of rice with ears of wheat and maize beside it."
+   "art": "A steel thali with a mound of white rice, with an ear of wheat and a maize cob lying beside it. Labels: rice, wheat, maize. Warm kitchen colours."
   },
   {
    "term": "Protein",
@@ -955,13 +955,13 @@
    "term": "Hive",
    "meaning": "A home for a colony of bees, made by bees or by people.",
    "example": "In some Indian villages the Indian hive bee is kept in a box or a clay pot.",
-   "art": "A wooden box with bees at the entrance."
+   "art": "A wooden box on a stand and a clay pot lying on its side, both with Indian hive bees crowding at the small entrance hole. Labels: box hive, clay pot hive."
   },
   {
    "term": "Greenhouse",
    "meaning": "A closed building of glass or plastic where plants are grown, which keeps insects out.",
    "example": "Tomato growers with greenhouses buy boxes of bumblebees.",
-   "art": "A glass house with tomato plants inside."
+   "art": "A glass greenhouse with tomato plants in rows inside and a box of bumblebees on the floor. Closed glass roof and walls with no insects outside getting in. Labels: greenhouse, bumblebees."
   },
   {
    "term": "Habitat",
@@ -973,7 +973,7 @@
    "term": "Vibration",
    "meaning": "A very fast shaking back and forth.",
    "example": "A buzzing bee makes her flight muscles vibrate and the flower shakes with the vibration.",
-   "art": "A flower drawn with wavy lines around it as it shakes."
+   "art": "A yellow flower held on its stem with short wavy lines on both sides to show fast shaking, and a bee clinging below its anthers. Pollen dust falls out. Label: vibration."
   }
  ],
  "experiments": [

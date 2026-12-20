@@ -736,7 +736,7 @@
    "term": "Community",
    "meaning": "A group of living beings who share a place or a purpose and depend on each other.",
    "example": "The people of one lane, who share a road, a water tap and the same festival drums, are a community.",
-   "art": "A lane of houses with neighbours talking at their doors."
+   "art": "PERSON: a simple scene of a lane of small houses with a shared tap and a festival drum at the end. Neighbours talk at their doors. Label: COMMUNITY."
   },
   {
    "term": "Interdependence",
@@ -766,7 +766,7 @@
    "term": "Panchayat",
    "meaning": "The elected council of a village in India. It looks after shared work in the village.",
    "example": "The panchayat decides where to mend the village road.",
-   "art": "Members of a panchayat meeting at a village office."
+   "art": "PERSON: a simple scene of a panchayat meeting at a village office: a few members seated in a circle on a mat under a tree beside a small building with a flag. Label: PANCHAYAT."
   },
   {
    "term": "Ward",
@@ -790,7 +790,7 @@
    "term": "Ration shop",
    "meaning": "A shop where families can usually buy certain foods, such as rice and wheat, at fixed low prices.",
    "example": "A family may collect rice from the ration shop each month.",
-   "art": "A queue at a ration shop with sacks of grain."
+   "art": "PERSON: a simple scene of a queue of people with bags at a ration shop window, with sacks of rice and wheat stacked inside and a board with prices. Label: RATION SHOP."
   },
   {
    "term": "ASHA",
@@ -832,7 +832,7 @@
    "term": "Debt",
    "meaning": "Money or goods that one person owes another.",
    "example": "A neighbour who borrows rice owes a debt until she gives it back.",
-   "art": "Two neighbours with a bowl of rice passed between them."
+   "art": "PERSON: a simple scene of two neighbours at a doorway, one handing a steel bowl of rice to the other, with a small tally slate beside them. Label: DEBT."
   },
   {
    "term": "Cowrie",
@@ -868,7 +868,7 @@
    "term": "Bank",
    "meaning": "A place that keeps people's money safe, lends part of it to others and keeps a record of each family's account.",
    "example": "Many families put money in a bank so it is safer than at home.",
-   "art": "A bank counter with a teller and a customer."
+   "art": "PERSON: a simple scene of a bank counter with a clerk behind a glass window, a customer on the other side handing over a passbook, and a locked cash box. Label: BANK."
   },
   {
    "term": "Deposit",
@@ -964,7 +964,7 @@
    "term": "Economy",
    "meaning": "All the ways that a community makes, shares, buys and sells what it needs. It has no single agreed definition.",
    "example": "A market, a bank, a farm and a home kitchen are each part of the economy.",
-   "art": "A busy market with farmers, shoppers and a bank."
+   "art": "PERSON: a simple scene of a busy village market: farmers with baskets of vegetables, shoppers, and a small bank building at the market edge. Labels: MARKET, FARM, BANK."
   }
  ],
  "games": [

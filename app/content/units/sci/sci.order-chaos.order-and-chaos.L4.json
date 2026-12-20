@@ -691,67 +691,67 @@
    "term": "Order",
    "meaning": "A pattern or regular way that things happen, which you can describe and often predict.",
    "example": "The Sun rising each morning and the seasons coming round are examples of order.",
-   "art": "A row of sunrises across a year of seasons."
+   "art": "Four small panels in a row, each showing the same hill and a sun at its rising place, one for each season, labelled with the season names. The rising sun sits at a slightly different spot on the hill each time. Label: order."
   },
   {
    "term": "Chaos",
    "meaning": "In science, the behaviour of a system that follows exact rules and is so sensitive to its start that it cannot be predicted far ahead. It does not mean a mess.",
    "example": "A marble let go from the top of an upturned kadai rolls off in a direction nobody can name beforehand.",
-   "art": "A marble on the top of an upturned kadai with arrows going many ways."
+   "art": "An upturned steel kadai in the centre with a marble on its very top. Several short arrows spread from the marble in different directions down the curved sides, with question marks at their tips. Label: chaos."
   },
   {
    "term": "Predictable",
    "meaning": "Describes something whose end you can say from its start.",
    "example": "A swing pushed and left alone will stop at the lowest point, which is predictable.",
-   "art": "A swing coming to rest at the bottom of its path."
+   "art": "A park swing drawn at the bottom of its arc, with a dotted arc showing the earlier higher swings getting smaller. The swing is resting at the lowest point, with an arrow showing where it will stop. Label: predictable."
   },
   {
    "term": "System",
    "meaning": "A group of parts that work together or affect each other, which you choose to study as one thing.",
    "example": "A marble and a bowl form a system. So do the air over the sea and a cyclone.",
-   "art": "A marble inside a bowl with a dotted line around them."
+   "art": "A round steel bowl with a single marble resting inside it, and a dotted line drawn around both together as one group. The line is the edge of the system. Label: system."
   },
   {
    "term": "Rule",
    "meaning": "A fixed way that something behaves, which holds every time.",
    "example": "The rule for a falling marble is that gravity pulls it down the slope.",
-   "art": "A marble on a slope with a downward arrow."
+   "art": "A marble on a gentle slope of wood, with one bold arrow showing the marble pulled downward along the slope and a short arrow pointing straight down for gravity. Label: rule, gravity pulls down."
   },
   {
    "term": "Gravity",
    "meaning": "The pull between things that have mass, which pulls things towards the Earth. Science has a very good description of how it acts and no final account of why.",
    "example": "Gravity pulls a dropped spoon to the floor.",
-   "art": "A spoon falling towards a floor with an arrow."
+   "art": "A steel spoon in mid-air above a tiled floor, with a bold arrow from the spoon straight down to the floor. A small dotted trail shows where it fell from, above. Label: gravity."
   },
   {
    "term": "Dome",
    "meaning": "A shape curved like the top of a ball, or like an upturned bowl.",
    "example": "An upside-down kadai is a dome, and so is the roof of a temple tower.",
-   "art": "An upturned kadai with a marble on top."
+   "art": "An upturned kadai drawn from the side, dome-shaped, with one small marble resting on its very top. The curve of the dome is shown with a thin line. Label: dome."
   },
   {
    "term": "Sensitive to the start",
    "meaning": "Describes a system in which two starts that are almost the same lead to results that are far apart.",
    "example": "On a dome, two starts a hair apart can end far apart.",
-   "art": "Two marbles a hair apart on a dome rolling to opposite sides."
+   "art": "A dome seen from the side with two marbles on its top, a hair apart. Two long arrows show the left marble rolling off left and the right marble rolling off right, far apart. Label: tiny start gap, big difference."
   },
   {
    "term": "Doubling",
    "meaning": "Making something twice as big, again and again.",
    "example": "A 1 millimetre gap that doubles 10 times becomes 1,024 millimetres.",
-   "art": "A strip that gets twice as long in each of ten steps."
+   "art": "A strip drawn ten times in a stack, each strip exactly twice as long as the one above, from a tiny first dot to a very long last bar. Step numbers 1 to 10 in the margin. Label: doubling."
   },
   {
    "term": "Measurement",
    "meaning": "A number found by comparing a thing with a unit, such as a length in centimetres. It is never perfectly exact.",
    "example": "You measure a pencil as 15 centimetres, though it may be a hair more or less.",
-   "art": "A ruler laid beside a pencil."
+   "art": "A wooden ruler laid along a pencil, with the pencil tip lined up near the 15 centimetre mark. A close-up circle shows the tip falling between two tiny marks. Label: never perfectly exact."
   },
   {
    "term": "Decimal place",
    "meaning": "A digit to the right of the point in a number. Each place is ten times smaller than the one before.",
    "example": "In 0.506, the digit 6 is in the third decimal place.",
-   "art": "The number 0.506 with arrows to its three places."
+   "art": "The number 0.506 written large in the centre, with the point marked. Three arrows run from the digits 5, 0 and 6 to boxes beneath labelled first, second and third decimal place. A tiny ruler sketch beside the boxes."
   },
   {
    "term": "Computer model",
@@ -775,43 +775,43 @@
    "term": "Ensemble",
    "meaning": "A group of runs of one model, each with a slightly different start.",
    "example": "A weather office runs the same model 50 times with slightly different air measurements. That set of runs is an ensemble.",
-   "art": "Fifty thin paths fanning out from one point."
+   "art": "Fifty thin curving paths starting together at one point on the left and fanning wider and wider across the page to the right, shaded from blue at the start to orange at the far end. A weather map outline of India is in the corner. Label: ensemble."
   },
   {
    "term": "Weather",
    "meaning": "What the air does at one place on one day, such as rain, wind and heat.",
    "example": "Today's weather in Chennai may be hot and dry.",
-   "art": "A sky with sun and a small cloud above a street."
+   "art": "A sky with a bright sun and one small white cloud over a street with a few houses and a tree. The scene is one day only. A small calendar tile shows a single date. Label: weather."
   },
   {
    "term": "Climate",
    "meaning": "The pattern of weather at a place over thirty years or more.",
    "example": "The climate of Kochi has a wet June and a drier January.",
-   "art": "Two bars for June and January showing rainfall."
+   "art": "A bar chart with two tall bars: a tall blue bar labelled June for heavy rainfall, and a short blue bar labelled January. A small Kochi palm tree sits beside the chart. Axis label: rainfall."
   },
   {
    "term": "Cyclone",
    "meaning": "A huge spinning storm over warm sea, with strong winds and heavy rain.",
    "example": "Cyclones form over the Bay of Bengal and sometimes reach the coast of Tamil Nadu or Odisha.",
-   "art": "A spiral of cloud over a sea with a coast on one side."
+   "art": "A satellite-style view of a huge white spiral of cloud over a blue sea, with a clear dark eye in the middle. A green strip of coast lies on the right side of the picture. Label: cyclone."
   },
   {
    "term": "Monsoon",
    "meaning": "A seasonal wind that brings heavy rain for some months of the year.",
    "example": "In Kerala the monsoon rains usually begin about the start of June.",
-   "art": "Dark clouds arriving over palm trees."
+   "art": "Heavy dark grey clouds rolling in from the sea at the left over a row of coconut palms bending in the wind, with slanted rain streaks falling. A bold arrow shows the wind coming from the sea. Label: monsoon."
   },
   {
    "term": "Viscosity",
    "meaning": "How sticky a liquid or gas is, which makes small motions die out.",
    "example": "Honey has a high viscosity, so a spoon stirred in it stops quickly after you let go.",
-   "art": "A spoon in honey and a spoon in water."
+   "art": "Two glass jars side by side. Left jar holds thick golden honey with a spoon standing stiffly in it. Right jar holds clear water with a spoon swirling in it, with a few circling arrows. Labels: honey, water."
   },
   {
    "term": "Attractor",
    "meaning": "The set of states a system settles towards.",
    "example": "The bottom of a bowl is the attractor of a marble rolling inside it.",
-   "art": "Many marble paths ending at one point."
+   "art": "A round bowl with many marbles, each with a thin path drawn from a different place on the rim, all curving down and ending at one dot at the bottom of the bowl. Label: attractor."
   },
   {
    "term": "Strange attractor",
@@ -823,25 +823,25 @@
    "term": "Three-body problem",
    "meaning": "The problem of finding how three objects move when each pulls on the other two by gravity.",
    "example": "The Sun, the Earth and the Moon make a three-body problem, and it cannot be solved by a neat rule.",
-   "art": "Three round bodies with arrows between them."
+   "art": "The Sun as a large yellow ball, the Earth as a medium blue ball and the Moon as a small grey ball, with pairs of arrows between all three showing each pulling the other two. Label: three bodies."
   },
   {
    "term": "Orbit",
    "meaning": "The curved path of one object around another.",
    "example": "The Moon is in orbit around the Earth.",
-   "art": "The Moon circling the Earth."
+   "art": "The Earth as a blue-green ball in the middle, with a ring drawn around it for the Moon's path and a small grey Moon on the ring. An arrow on the ring shows the direction the Moon moves. Label: orbit."
   },
   {
    "term": "Population",
    "meaning": "All the living beings of one kind in a place.",
    "example": "The population of herons at a lake is the number of herons that live there.",
-   "art": "A lake with a group of herons."
+   "art": "A calm lake with a flock of grey herons standing in the shallows, with reeds behind. A small group of seven or eight herons is drawn clearly. One label: population of herons."
   },
   {
    "term": "Self-organisation",
    "meaning": "The appearing of a pattern in a whole group from the actions of its parts, with nobody directing it.",
    "example": "A shaken jar sorts its big beans to the top with nobody sorting them.",
-   "art": "A jar of rice with three beans at the top."
+   "art": "A tall clear jar filled with rice grains, with three large red beans lying together at the very top and a small arrow showing the jar being shaken. A second small picture shows the beans buried at the start. Label: nobody sorted them."
   },
   {
    "term": "Local rule",
@@ -865,61 +865,61 @@
    "term": "Emergence",
    "meaning": "The appearing, in a whole, of patterns or abilities that its separate parts do not have. Scientists use the word, and they do not agree on what it finally means.",
    "example": "One drop of water is not wet by itself, and wetness appears in a very large number of drops.",
-   "art": "A drop and a pool side by side."
+   "art": "Left, a single drop of water on a dry palm, labelled one drop. Right, a wide pool of water spreading and shining over a stone, labelled many drops: wet. An arrow joins the two."
   },
   {
    "term": "Cell",
    "meaning": "The smallest living piece of a body. Many beings are made of one cell, and others of crores.",
    "example": "A bacterium is one cell, and a human body is made of lakhs of crores of cells.",
-   "art": "A round cell with a dark middle and a thin skin."
+   "art": "One round cell drawn large: a thin skin around the edge, a darker round middle, and clear jelly between them. Three short labels: skin, middle, jelly. The cell is shown as a single living piece, with a small bacterium beside it for comparison."
   },
   {
    "term": "Embryo",
    "meaning": "A very young living being that is just beginning to grow before birth or hatching.",
    "example": "A chick embryo grows inside the egg.",
-   "art": "A tiny curled chick inside an egg shape."
+   "art": "A cracked-open egg shape showing inside it a tiny curled chick embryo, pink and about the size of a bean, curled round a yolk. A dotted ring shows a magnified view. Label: embryo."
   },
   {
    "term": "Chemical",
    "meaning": "A kind of matter with its own make-up, such as salt, sugar or water.",
    "example": "Salt is a chemical, and so is the colour in food colouring.",
-   "art": "Salt crystals beside a drop of colour."
+   "art": "A few white salt crystals shaped like small cubes on the left. On the right, a drop of red food colour spreading in a glass of water. Both are marked as chemicals. Labels: salt, colour."
   },
   {
    "term": "Pattern",
    "meaning": "Something that repeats or follows a rule that you can see.",
    "example": "The spots on a leopard and the lines of a kolam are patterns.",
-   "art": "A row of stripes and a row of dots."
+   "art": "Two horizontal bands. Top band: a row of dark stripes on a pale ground, like on a tiger. Bottom band: a row of dots spaced evenly, like a leopard's spots. Both are drawn simply with the same colours. Label: patterns."
   },
   {
    "term": "Energy",
    "meaning": "A word scientists use for what lets things move, heat up or change. Science has a working meaning and no final definition.",
    "example": "Food gives a body the energy to run, and the Sun gives heat energy to the sea.",
-   "art": "A runner with an arrow from a plate of food."
+   "art": "A plate of rice and banana on the left with a bold arrow leading to a running shoe on a track on the right. A small flame shape above the arrow stands for energy. Labels: food, energy to run."
   },
   {
    "term": "Open system",
    "meaning": "A system that takes in energy or material from outside and passes it on.",
    "example": "A living body is an open system, because food and air flow in and heat flows out.",
-   "art": "A body shape with arrows going in and out."
+   "art": "A body outline drawn as a simple round shape with an arrow of food and an arrow of air entering from the left, and a wavy arrow of heat leaving to the right. The body outline has open gaps. Label: open system."
   },
   {
    "term": "Edge of chaos",
    "meaning": "A name for the narrow border between behaviour that is rigid and repeating and behaviour that is chaotic. Whether living beings sit at that border is an idea, not a settled fact.",
    "example": "A heartbeat that is steady and still changes a little all the time is often given as an example.",
-   "art": "A line between a straight track and a tangled one."
+   "art": "A horizontal line labelled from left to right: on the far left a straight rigid track with identical repeating wheels, on the far right a tangled scribble. A small marker sits in the narrow middle border. Label: edge of chaos."
   },
   {
    "term": "Rta",
    "meaning": "A Vedic word for the order of the world, such as the regular course of the Sun and the seasons.",
    "example": "Rta, said 'rita', is the word the Rig Veda uses for the order of the world.",
-   "art": "A Sun and a ring of seasons in a circle."
+   "art": "A big yellow Sun at the centre and a ring around it with four small circles for seasons, each drawn with a leaf, rain, sun or mist. Arrows round the ring go in one direction. Label: rta."
   },
   {
    "term": "Kolam",
    "meaning": "A pattern drawn each morning at doorsteps in south India, often from a grid of dots with a line that loops around them.",
    "example": "A pulli kolam starts from dots and one rule, and many different designs follow.",
-   "art": "A kolam of looping lines around a grid of dots."
+   "art": "A kolam in white rice flour on a dark stone floor: a grid of dots with a single looping line wound around every dot and returning to its start. The pattern is symmetrical. Label: kolam."
   },
   {
    "term": "Eclipse",
@@ -931,7 +931,7 @@
    "term": "Particle",
    "meaning": "A very small piece of matter, such as an atom or something smaller.",
    "example": "A grain of salt is made of a huge number of particles.",
-   "art": "A grain of salt with tiny dots magnified inside it."
+   "art": "A single grain of salt as a cube on the left, with a circle pulled out from it showing a magnified view with many tiny dots arranged in neat rows. A magnifier shape sits between. Label: particles."
   },
   {
    "term": "Organism",
@@ -943,13 +943,13 @@
    "term": "Pendulum",
    "meaning": "A weight hanging from a string or rod that swings to and fro. A double pendulum hangs another rod from the end of the first.",
    "example": "A swing in a park is a pendulum, with a child as the weight.",
-   "art": "A weight on a string swinging between two dotted positions."
+   "art": "A weight on a string hanging from a hook, swinging between two dotted positions at left and right. A faint arc shows the path. A small double pendulum is drawn in the corner. Label: pendulum."
   },
   {
    "term": "Molecule",
    "meaning": "A group of atoms joined together, too small to see.",
    "example": "A drop of water holds a very large number of water molecules.",
-   "art": "Three joined circles making one water molecule."
+   "art": "Three joined circles forming one water molecule: one large red circle (oxygen) with two smaller white circles (hydrogen) attached at an angle. A small drop of water outline sits beside it. Label: water molecule."
   },
   {
    "term": "Crystal",
@@ -961,7 +961,7 @@
    "term": "Life",
    "meaning": "A word for what living beings have and a stone does not. Science has working tests, such as growing, using energy and having young, and no final definition.",
    "example": "A seed in dry soil and a pebble look alike, yet the seed can sprout.",
-   "art": "A seed sprouting beside a pebble."
+   "art": "Two things side by side on bare brown soil: a dry seed on the left with a tiny green shoot just breaking out, and a grey round pebble on the right. An arrow points from the seed to the shoot only. Labels: seed, pebble."
   }
  ],
  "experiments": [

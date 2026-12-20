@@ -81,7 +81,7 @@
    "term": "Corrosion",
    "meaning": "The slow change of a metal into another substance as it gives away electrons, usually to oxygen.",
    "example": "A green crust on an old copper pot and rust on a gate are both corrosion.",
-   "art": "An old copper pot with a green crust on one side and a rusty iron hinge beside it."
+   "art": "An old copper pot standing on a stone floor with a green crust covering one side of it, and a brown rusty iron hinge lying beside it. A small arrow points to each. Labels: GREEN CRUST, RUST."
   },
   {
    "term": "Rust",
@@ -93,31 +93,31 @@
    "term": "Galvanised",
    "meaning": "Coated with a thin layer of zinc. The zinc corrodes in place of the iron under it.",
    "example": "A galvanised bucket stays grey for years where a plain iron bucket would rust.",
-   "art": "A dull grey galvanised bucket standing next to a plain iron bucket covered in rust."
+   "art": "Two buckets side by side on a stone step: on the left a dull grey galvanised bucket, clean and whole; on the right a plain iron bucket covered in orange rust with a hole starting at the bottom."
   },
   {
    "term": "Fuel cell",
    "meaning": "A cell that joins hydrogen and oxygen into water and gives an electric current as it does so. It is electrolysis of water run backwards.",
    "example": "Some buses run on fuel cells, which run 2 H2 + O2 → 2 H2O. Only water comes out of their exhaust pipes.",
-   "art": "A bus with a tank marked H2 on its roof and drops of water falling from its exhaust pipe."
+   "art": "A side view of a bus with a tank marked H2 on its roof, and drops of water falling from its exhaust pipe onto the road. A small blue arrow from the tank to the engine. No smoke anywhere."
   },
   {
    "term": "Shell",
    "meaning": "A layer around the centre of an atom where electrons sit. The first shell holds 2 electrons, the next 8, and the third 8 for the first 20 elements.",
    "example": "A sodium atom has 11 electrons: 2 in the first shell, 8 in the second and 1 in the third.",
-   "art": "An atom drawn as a small centre with three rings around it, and dots on the rings: 2, 8 and 1."
+   "art": "A sodium atom diagram: a small centre and three circles around it, with 2 dots on the first circle, 8 on the second and 1 on the third. The circles drawn clean and evenly spaced. Labels: 2, 8, 1."
   },
   {
    "term": "Outer electron",
    "meaning": "An electron in the outermost shell of an atom. Outer electrons decide what the atom does, because they are the ones that can leave, arrive or be shared.",
    "example": "Sodium has one outer electron, and it gives it away easily.",
-   "art": "A sodium atom with its single outermost dot ringed in red."
+   "art": "A sodium atom diagram with three circles round a small centre, dots on the first two in grey, and a single dot on the outermost circle ringed in red with an arrow pointing to it. Label: OUTER ELECTRON."
   },
   {
    "term": "Molecule",
    "meaning": "Two or more atoms joined by sharing electrons, which move as one thing.",
    "example": "A water molecule is one oxygen atom sharing electrons with two hydrogen atoms.",
-   "art": "A water molecule drawn as one large circle with two small circles joined to it."
+   "art": "A water molecule model: one large red ball for oxygen with two small white balls joined to it by short sticks, set at an angle like a bent arm. Labels: O, H, H."
   }
  ],
  "explanations": [
@@ -1019,7 +1019,7 @@
     "A stainless steel tumbler holds water every day and does not rust."
    ],
    "perspectives": [],
-   "art": "Four small pictures: a painted gate, a galvanised bucket, a buried pipe joined by a wire to a box, and a shiny steel tumbler.",
+   "art": "Four small pictures in a row: a freshly painted iron gate; a grey galvanised bucket; a buried iron pipe joined by a wire to a block of metal in the soil; a shiny steel tumbler. Each has a very short label.",
    "tier": "rec",
    "more": [
     {
@@ -1534,7 +1534,7 @@
   ],
   "art": [
    "A steel fishing trawler hauled up on a concrete slipway in a harbour, with a girl of nine scraping barnacles off its red hull.",
-   "A close view of a yellow bronze propeller with two pitted grey lumps crusted with white bolted to the hull beside it.",
+   "A close view of a yellow bronze boat propeller, bright and unharmed. Bolted to the hull beside it, two grey lumps with pitted surfaces crusted with white, like worn blocks. Water drips from the hull.",
    "A steel rudder full of pits and holes with daylight showing through, a man standing beside it holding a glass of tea.",
    "A woman in a welding mask pushed up on her head and a girl bolting a smooth new grey block on to a patch of bright bare steel."
   ]
@@ -4708,7 +4708,7 @@
    "A battery is used up as it works. A body rebuilds itself as it works. What makes that difference?",
    "If a battery and rust are one kind of change, why do people have two words for them?"
   ],
-  "art": "A rusty iron gate on the left and a torch with its cells showing on the right, joined by a thin line of small dots that passes through a wire and a glowing bulb."
+  "art": "A rusty iron gate on the left and a torch with its cells showing on the right, joined by a thin line of small dots that passes through a wire and a glowing bulb. The gate's rust is orange-brown, the torch cells silver and gold."
  },
  "playtest": "Every experiment, activity and game was reasoned through step by step for a city flat. None has yet been tried at home. Please treat the expected results as predictions. The Lemon Battery test (core) needs 2 lemons, 4 galvanised nails and 4 pieces of bare copper wire. It also needs wired earphones with a round plug. A cell of zinc and copper gives about 0.9 volts, which makes a clear crackle. Two pieces of the same metal should give silence, or a very faint tick if one piece is dirtier. If you have only wireless earphones, use a red LED with four cells in a dark room, or a multimeter. Indian coins are steel, so they cannot stand in for copper. With foil in place of zinc nails the crackles are fainter and the LED may not glow. The zinc nail should be dull and dark the next day. Rust in Ten Minutes (core) uses four AA cells, which give 6 volts. That is safe to touch, but the bare wire ends must never touch each other. The plus nail should give a green-grey cloud within one or two minutes, turning brown. The nails must be plain steel. A galvanised nail gives a white cloud. Give It Back is the least certain. The crackle after the cells are removed should be clear but short, so test within five seconds. With only two cells it may be too faint. Electric Writing needs paper that is damp, not dripping. The Bodyguard Nail works best with a real galvanised nail. Foil protects less well. In the Kitchen Pile, foil and copper cells are weak, and the LED may not light. No part uses a wall socket, a charger or a 9-volt battery. Facts checked on 17 Nov 2026: the 860 volts of the electric eel (2019 study), the Iron Pillar age and rust explanation, the Mars dust study of 2025, the paper and book citations (the page numbers of Davy 1824 were removed, and Marcet's year was corrected to 1805), and Volta's 1800 pile. The exact day of the first water splitting was softened to May 1800, and the museum gallery claim was softened. The volts given for lemon cells are typical values and will differ from lemon to lemon. The Baghdad jar is marked as a minority view. The Chandogya, Tao Te Ching and Dhammapada lines are paraphrases. The three videos have no address yet.",
  "did_you_know": [

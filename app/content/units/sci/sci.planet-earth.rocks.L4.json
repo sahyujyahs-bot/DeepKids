@@ -772,13 +772,13 @@
    "term": "Rock",
    "meaning": "A solid made of grains or crystals of one or more minerals.",
    "example": "A granite kitchen counter is a rock.",
-   "art": "A speckled stone with a close-up circle of grains."
+   "art": "A speckled grey granite stone with a close-up circle showing its grains of black, pink and clear glassy crystals packed together. A thin line joins the stone to the circle. Label: granite, grains."
   },
   {
    "term": "Mineral",
    "meaning": "A natural solid whose tiny particles are arranged in a regular pattern.",
    "example": "Quartz and salt are minerals.",
-   "art": "A salt crystal drawn as a tiny cube."
+   "art": "A salt crystal drawn as a tiny white cube beside a magnified view showing a neat grid of balls in rows, repeated the same all through. A magnifier sits between. Label: mineral."
   },
   {
    "term": "Crystal",
@@ -790,7 +790,7 @@
    "term": "Grain",
    "meaning": "One small piece of a rock, such as a speck of sand or a crystal.",
    "example": "The grey glassy specks in granite are grains of quartz.",
-   "art": "Grey, pink and black grains magnified."
+   "art": "Three kinds of grain magnified in a circle: grey glassy quartz, pink feldspar and black mica, drawn as small angular chips packed together. Granite's colours labelled. Label: grains."
   },
   {
    "term": "Geologist",
@@ -802,13 +802,13 @@
    "term": "Igneous rock",
    "meaning": "Rock that formed from melted rock that cooled.",
    "example": "Granite and basalt are igneous rocks.",
-   "art": "Molten rock cooling into a speckled stone."
+   "art": "Two panels. Left: glowing red molten rock in a pocket under the ground. Right: the same pocket after cooling, now a speckled grey stone. A wide arrow joins them. Label: igneous rock."
   },
   {
    "term": "Magma",
    "meaning": "Melted rock under the ground.",
    "example": "Magma is lighter than the solid rock around it, so it rises.",
-   "art": "Red melted rock rising under a volcano."
+   "art": "A cross-section of a volcano with red molten rock rising from a chamber beneath, climbing through a pipe towards the crater at the top. Arrows show the rise. Label: magma."
   },
   {
    "term": "Lava",
@@ -826,43 +826,43 @@
    "term": "Basalt",
    "meaning": "A dark igneous rock that cooled quickly from lava, with crystals too small to see.",
    "example": "The hills of the Deccan are made of basalt.",
-   "art": "Dark flat-topped hills of stepped rock."
+   "art": "Dark flat-topped hills of stepped rock on the Deccan, with horizontal layers of black stone like stairs and a pale sky behind. A close-up circle shows tiny fine crystals. Label: basalt."
   },
   {
    "term": "Sediment",
    "meaning": "Loose material such as sand, mud and shells that settles in layers.",
    "example": "A river drops sediment where it slows down.",
-   "art": "A river carrying sand into a sea."
+   "art": "A river carrying sand, mud and a few shells into the sea, with a brown fan of sediment spreading out across the water at the mouth and settling to the bottom. Arrows show the flow. Label: sediment."
   },
   {
    "term": "Sedimentary rock",
    "meaning": "Rock that formed when sediment was buried, pressed and cemented together.",
    "example": "Sandstone and limestone are sedimentary rocks.",
-   "art": "Layers of grains pressed into solid rock."
+   "art": "A cross-section with loose layers of grains at the top, arrows pressing down, and at the bottom the same layers turned to solid banded rock. A wide arrow joins them. Label: sedimentary rock."
   },
   {
    "term": "Layer",
    "meaning": "One flat sheet of material laid down on another.",
    "example": "A road cutting through a hill shows layers as stripes.",
-   "art": "A cliff with coloured stripes."
+   "art": "A road cutting through a hill, with horizontal bands of different colours, red, cream and brown, clearly visible in the cliff face. A white arrow marks one layer. Label: layers."
   },
   {
    "term": "Cement",
    "meaning": "The natural glue of minerals that sticks grains together in a sedimentary rock.",
    "example": "Minerals left by seeping water cement sand grains into sandstone.",
-   "art": "Grains with fine glue between them."
+   "art": "A close-up of sand grains, each a rounded chip, with fine pale glue filling the small spaces between them. Arrows from labels point to a grain and to the glue. Labels: grain, cement."
   },
   {
    "term": "Sandstone",
    "meaning": "A sedimentary rock made of sand grains that have been cemented together.",
    "example": "The Hawa Mahal in Jaipur is built of red and pink sandstone.",
-   "art": "A red sandstone wall with visible grains."
+   "art": "A red sandstone wall with a carved arch like the Hawa Mahal, and a close-up circle showing visible sand grains stuck together. The wall is red and pink. Label: sandstone."
   },
   {
    "term": "Limestone",
    "meaning": "A sedimentary rock made mostly of calcite, much of it from the shells of sea animals.",
    "example": "Cement is made from limestone.",
-   "art": "A hill of white stone with shell shapes."
+   "art": "A hill of white stone with shell shapes visible in the face of it, and a close-up circle showing a spiral shell embedded in the rock. Label: limestone."
   },
   {
    "term": "Coal",
@@ -880,13 +880,13 @@
    "term": "Trace fossil",
    "meaning": "A fossil of what a living being did, such as a track or a burrow, and not the body.",
    "example": "A footprint kept in hardened mud is a trace fossil.",
-   "art": "A row of footprints in stone."
+   "art": "A row of footprints in a slab of hardened grey mud, each showing the print of toes, in a line across the slab. A thin line marks the direction of walking. Label: trace fossil."
   },
   {
    "term": "Mould",
    "meaning": "A hollow of the same shape left in rock after a shell dissolved away.",
    "example": "A shell-shaped hollow in a stone is a mould. It also means a fungus, but here we use the first meaning.",
-   "art": "A hollow in rock shaped like a shell."
+   "art": "A hollow in a piece of rock shaped like a shell, with ridges on its inside surface and no shell inside. A loose real shell of the same shape sits beside it. Label: mould."
   },
   {
    "term": "Amber",
@@ -898,31 +898,31 @@
    "term": "Metamorphic rock",
    "meaning": "Rock that formed when an older rock was heated and squeezed deep in the Earth, without melting.",
    "example": "Marble and slate are metamorphic rocks.",
-   "art": "Banded rock being squeezed and heated."
+   "art": "Banded rock deep underground with big arrows pushing from both sides and a glowing orange region around it, showing heat. The bands bend. The rock is not melted. Label: squeezed and heated."
   },
   {
    "term": "Marble",
    "meaning": "A metamorphic rock made from limestone, with sparkling crystals.",
    "example": "The Taj Mahal is built of white marble from Makrana in Rajasthan.",
-   "art": "A white marble slab with fine veins."
+   "art": "A slab of white marble with fine grey veins running through it, and a small picture of the Taj Mahal's dome beside it. A close-up circle shows sparkling crystals. Label: marble."
   },
   {
    "term": "Slate",
    "meaning": "A metamorphic rock that splits into flat sheets.",
    "example": "Slate covers roofs in the hills of Himachal Pradesh.",
-   "art": "A grey slate splitting into thin sheets."
+   "art": "A grey piece of slate splitting into thin flat sheets, like pages of a book, with a stack of thin sheets beside it. A roof of slate tiles on a small hill house behind. Label: slate."
   },
   {
    "term": "Gneiss",
    "meaning": "A metamorphic rock with its minerals drawn out into bands.",
    "example": "The rock hill in Lalbagh, Bengaluru, is gneiss.",
-   "art": "A banded grey rock with pink and black stripes."
+   "art": "A banded grey rock cut open, with pink and black stripes alternating in neat bands, and a smooth round hill of the same rock in the background. Label: gneiss."
   },
   {
    "term": "Weathering",
    "meaning": "The slow breaking down of rock by rain, heat, cold and plant roots.",
    "example": "A peepal root can split a stone wall.",
-   "art": "A tree root cracking a rock."
+   "art": "A peepal tree root pushing into a crack in a rock and splitting it open, with a gap at the crack and a few broken chips below. Label: weathering."
   },
   {
    "term": "Lichen",
@@ -934,31 +934,31 @@
    "term": "Rock cycle",
    "meaning": "The slow set of changes by which rock is broken down, carried, buried, changed, melted and made again.",
    "example": "Granite can become sand, then sandstone, then quartzite and then granite again.",
-   "art": "A circle of arrows joining three kinds of rock."
+   "art": "A circle of arrows joining three rock pictures: igneous rock, sedimentary rock and metamorphic rock, each with a small label, and arrows between them labelled with steps such as cooling, burying and heating. Label: rock cycle."
   },
   {
    "term": "Plate",
    "meaning": "One of the huge slabs that the Earth's outer shell is broken into, which move a few centimetres a year.",
    "example": "India's plate is pushing into Asia and lifting the Himalaya.",
-   "art": "Two slabs of land pushing together with a mountain rising."
+   "art": "A cross-section of two slabs of land pushing together with a mountain rising at the join, snow on its peak. Big arrows push in from both sides. Label: plates, Himalaya."
   },
   {
    "term": "Hardness",
    "meaning": "How well a mineral resists being scratched.",
    "example": "A steel spoon scratches marble and cannot scratch quartz.",
-   "art": "A spoon scratching a soft white stone."
+   "art": "A steel spoon scratching a soft white stone, leaving a visible line, and then a hard clear quartz crystal, where the spoon leaves no mark. The spoon is drawn twice. Labels: marble scratched, quartz not."
   },
   {
    "term": "Atom",
    "meaning": "A tiny particle, far too small to see, that everything is made of.",
    "example": "Atoms of uranium slowly change into atoms of lead.",
-   "art": "A big dot with a few small dots circling."
+   "art": "A single atom drawn as a big dot in the middle with a few small dots circling it in rings, in blue on a pale ground. Label: atom."
   },
   {
    "term": "Molecule",
    "meaning": "A group of atoms joined together.",
    "example": "Water is a molecule made of two kinds of atom.",
-   "art": "Three balls joined together."
+   "art": "Three balls joined together into one water molecule: one big red ball and two small white balls attached to it at an angle. A droplet outline beside it for scale. Label: molecule."
   },
   {
    "term": "Billion",
@@ -970,49 +970,49 @@
    "term": "Meteorite",
    "meaning": "A rock that fell from space and reached the ground.",
    "example": "Meteorites are about 4.57 billion years old.",
-   "art": "A dark stone with a burnt surface."
+   "art": "A dark stone with a burnt, melted-looking surface, with a few pits on it, lying on grass. A dotted streak above it shows where it fell from the sky. Label: meteorite."
   },
   {
    "term": "Ore",
    "meaning": "Rock that holds enough of a metal to be worth mining.",
    "example": "Iron ore is a red-brown rock.",
-   "art": "A heap of red-brown rock."
+   "art": "A heap of red-brown rock with a few shiny streaks of iron in it, drawn like a pile of chunky stones in front of a mine. A close-up circle shows metallic grains. Label: iron ore."
   },
   {
    "term": "Metal",
    "meaning": "A shiny material that can be hammered, bent and shaped, and that carries heat and electricity well.",
    "example": "Iron, copper and aluminium are metals.",
-   "art": "A steel spoon, a copper wire and an aluminium cooker."
+   "art": "Three metal objects side by side: a steel spoon, a coil of copper wire and a shiny aluminium cooker. Each has a small arrow of heat or a spark to show it conducts. Label: metals."
   },
   {
    "term": "Mining",
    "meaning": "Digging rock or ore out of the Earth.",
    "example": "Iron ore is mined near Ballari in Karnataka.",
-   "art": "Workers and trucks in a deep open pit."
+   "art": "A deep open pit mine seen from the side, stepped terraces going down, with trucks on the ramps and diggers at the bottom. A reddish ore colour on the walls. Label: mining."
   },
   {
    "term": "Quarry",
    "meaning": "A place where stone is cut out of the ground to be used as a building material.",
    "example": "Sandstone is cut from quarries in Rajasthan.",
-   "art": "A stone quarry with cut steps."
+   "art": "A stone quarry with steps cut into the pink sandstone, flat faces and blocks stacked in rows, and a loading truck at the bottom. Label: quarry."
   },
   {
    "term": "Oil",
    "meaning": "A dark liquid that formed from the remains of tiny sea beings, which is made into petrol and diesel.",
    "example": "The first oil well in India was drilled at Digboi in Assam.",
-   "art": "A drill tower over dark oil."
+   "art": "A drilling tower over dark ground, with a pipe going down through layers to a pocket of black oil under a layer of rock. An arrow shows the oil rising. Label: oil well."
   },
   {
    "term": "Natural gas",
    "meaning": "A gas that formed deep in the Earth from old sea beings, used as cooking and vehicle fuel.",
    "example": "CNG in a bus is natural gas squeezed into a tank.",
-   "art": "A gas pipe going into a cooker."
+   "art": "A gas pipe running into a kitchen cooker with a blue flame burning on the burner. A cutaway of the pipe shows an arrow of gas inside. A small tank labelled CNG sits beside. Label: natural gas."
   },
   {
    "term": "Fossil fuel",
    "meaning": "Coal, oil and natural gas, which formed from old living beings buried in rock.",
    "example": "Burning a fossil fuel adds a gas to the air that heats the Earth.",
-   "art": "A lump of coal, a drop of oil and a flame."
+   "art": "Three fossil fuels in a row: a black lump of coal, a drop of dark oil and a flame for gas, joined by a bracket labelled fossil fuel. A small plant and sea animal drawn above show where they came from."
   },
   {
    "term": "Glacier",
@@ -1042,19 +1042,19 @@
    "term": "Energy",
    "meaning": "What makes things happen, such as heat, light and movement. Scientists use it as a working idea. Nobody has a final definition of what energy is, and you can ask what you would test.",
    "example": "Making a metal from ore takes a great deal of heat energy.",
-   "art": "A furnace heating a lump of ore."
+   "art": "A furnace glowing orange with a lump of red-brown ore inside it, and wavy orange arrows showing heat going in. A trickle of molten metal comes from the bottom. Label: much heat energy."
   },
   {
    "term": "Pressure",
    "meaning": "A steady push on something. Deep underground, the weight of the rock above presses on the rock below.",
    "example": "Pressure squeezes buried sand into sandstone.",
-   "art": "Layers of rock with arrows pressing down from above."
+   "art": "A cross-section of layers of grains deep underground with big arrows pressing down from the rock above, squeezing the grains together at the bottom. Labels: weight above, squeezed."
   },
   {
    "term": "Space",
    "meaning": "The huge place beyond the Earth where the Sun, Moon and stars are. Science uses the word in several ways, and nobody has a final answer to what space itself is.",
    "example": "Meteorites are rocks that fell from space.",
-   "art": "The Earth with stars around it and a meteorite falling."
+   "art": "The Earth as a blue ball with stars around it in black space, and a bright streak of a meteorite falling towards it, glowing orange at the head. A dotted line shows its path. Label: from space."
   }
  ],
  "games": [

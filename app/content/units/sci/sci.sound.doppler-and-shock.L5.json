@@ -729,13 +729,13 @@
    "term": "Pressure",
    "meaning": "How hard the air or water pushes on a surface.",
    "example": "A pumped-up bicycle tyre has more pressure inside than the air outside.",
-   "art": "A bicycle tyre being pumped with a small gauge beside it."
+   "art": "A bicycle tyre being pumped, with a small gauge beside it. Inside the tyre, many arrows pushing out on the walls. Arrows outside are fewer. Label: pressure."
   },
   {
    "term": "Frequency",
    "meaning": "The number of waves that pass a place each second.",
    "example": "If a bell makes 440 waves reach your ear each second, its frequency is 440.",
-   "art": "A row of waves passing a ruler mark with a clock beside it."
+   "art": "A row of waves passing a ruler mark, with a clock beside it showing one second, and tick marks counting crests. Label: frequency. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "Hertz",
@@ -801,7 +801,7 @@
    "term": "Radar",
    "meaning": "A way of finding where something is, or how fast it moves, by sending out radio waves and listening for the echo.",
    "example": "A speed gun at a cricket match uses radar to find how fast the ball was bowled.",
-   "art": "A bowler with a speed gun and a ball with echo arrows."
+   "art": "A cricket bowler's hand releasing a ball, a radar speed gun on a tripod beside the pitch, and echo arrows from the ball back to the gun. Label: radar speed gun."
   },
   {
    "term": "Ultrasound",
@@ -867,7 +867,7 @@
    "term": "Hubble tension",
    "meaning": "A disagreement between two careful ways of measuring how fast the universe is expanding. The two give different answers and nobody yet knows why.",
    "example": "One way builds a ladder of distances out from nearby stars, and another starts from the oldest light.",
-   "art": "Two scales showing slightly different numbers."
+   "art": "Two distance ladders: one rising from nearby stars in rungs, the other starting from the oldest light at the sky's edge. Two scales at the top show slightly different numbers. Label: Hubble tension."
   },
   {
    "term": "Mach number",
@@ -939,7 +939,7 @@
    "term": "Relativity",
    "meaning": "The name of Albert Einstein's theory of how motion, time and light fit together. For light, it says that only the motion between two things can be found.",
    "example": "In relativity, a clock that moves very fast ticks a little slower, as seen by a watcher.",
-   "art": "A simple drawing of in relativity, a clock that moves very fast ticks a little slower, as seen by a watcher."
+   "art": "Two clocks, one on the ground and one on a very fast streak labelled very fast, the fast clock with its hand slightly behind. A watcher stands at the side looking at both. Label: relativity."
   },
   {
    "term": "Orbit",

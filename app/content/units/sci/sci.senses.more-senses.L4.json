@@ -57,7 +57,7 @@
    "term": "Nystagmus",
    "meaning": "Fast flicking of the eyes from side to side that happens by itself. It happens after spinning, because the brain thinks the head is still turning.",
    "example": "A grown-up can see your eyes flick for a few seconds after you stop spinning.",
-   "art": "A close-up of two eyes with small arrows beside them, flicking left and then slowly drifting right."
+   "art": "Close-up of two eyes. Beside them, arrows show a quick flick to the left, then a slow drift to the right, repeated. Wavy dizzy lines above the head. Label: nystagmus."
   },
   {
    "term": "Body sensors",
@@ -111,7 +111,7 @@
    "term": "Core temperature",
    "meaning": "The heat of the deep parts of your body. It is kept close to 37 degrees Celsius, whether the day is hot or cold.",
    "example": "A thermometer under your tongue reads close to your core temperature.",
-   "art": "A body outline with a warm glowing centre and cooler edges, and a thermometer reading about 37."
+   "art": "A body outline with a warm glowing red centre and cooler blue edges. Beside it a thermometer reading 37 degrees Celsius. Labels: core, cooler edges."
   },
   {
    "term": "Feedback loop",
@@ -568,7 +568,7 @@
    "A dark passage beside the courtyard lit only by a phone torch, with an older woman standing frozen at the kitchen door with one hand on the frame.",
    "A classroom in which children stand heel to toe with eyes shut, one child touching the wall with a fingertip and a kitchen scale on a shelf nearby.",
    "An older woman walking along a lime-washed wall with one fingertip on it, and a girl holding the torch behind her.",
-   "The same grandmother walking beside the river steps in the morning, holding a stick so lightly that only its rubber foot touches the road."
+   "PERSON: An older woman walking by the river steps in the morning, holding a walking stick so lightly that only its rubber foot touches the road. Ghats, a few flowers and sunlight."
   ]
  },
  "games": [

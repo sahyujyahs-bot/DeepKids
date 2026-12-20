@@ -176,7 +176,7 @@
      "explanation": "They pooled studies of more than ten lakh adults. In people who were active for about 60 to 75 minutes a day, long sitting was linked with no extra risk of early death. They conclude that enough movement seems to cancel the harm, and that comparing sitting to smoking goes too far."
     }
    ],
-   "art": "A double-decker bus cut open to show a driver seated at the wheel and a conductor climbing the stairs with a ticket bag.",
+   "art": "PERSON: A double-decker bus cut open: a driver seated at the wheel below and a conductor climbing the stairs with a ticket bag. A small label for each: 'sits', 'climbs'. Simple figures.",
    "context": "This card tells how a study of bus workers linked sitting with heart disease, and why scientists still argue about the cause.",
    "tier": "opt"
   },
@@ -254,7 +254,7 @@
    ],
    "perspectives": [],
    "one_view": "The hormones and nerves are measured. The often-quoted figure of '20 minutes' for fullness is a rough guide and not a measured constant, so this card says 'many minutes'.",
-   "art": "An outline of a body with a stomach and a brain joined by two arrows, one labelled 'empty: ghrelin' going up and one labelled 'stretched: nerves' going up, with a small clock beside them.",
+   "art": "A body outline with a stomach and a brain joined by two arrows going up: one labelled 'empty: ghrelin' and one labelled 'stretched: nerves'. A small clock beside them to show that fullness arrives late.",
    "context": "This card explains how the body signals hunger and fullness, and why the feeling of fullness comes after a delay.",
    "tier": "rec"
   },
@@ -763,7 +763,7 @@
    "term": "Muscle",
    "meaning": "A part of the body made of fibres that can shorten and pull, so that the body moves.",
    "example": "The muscle at the front of your thigh pulls when you lift your knee to jump.",
-   "art": "A leg drawn in the middle of a jump with the thigh muscle coloured red."
+   "art": "A leg drawn in the middle of a jump seen from the side, with the thigh muscle at the front coloured red and a bold arrow showing it pulling the knee up. Label: 'muscle'."
   },
   {
    "term": "Heart rate recovery",
@@ -811,7 +811,7 @@
    "term": "Physical activity",
    "meaning": "Any movement made by muscles that uses more energy than resting. Sport is only one kind.",
    "example": "Sweeping a floor, carrying water, dancing and climbing stairs are all physical activity.",
-   "art": "Four small pictures: sweeping, dancing, carrying water and climbing stairs."
+   "art": "Four small panels in a grid: a broom sweeping a floor, a pair of dancing feet, a pot of water being carried, and a staircase with climbing steps. Each has a small label below."
   },
   {
    "term": "Play",
@@ -949,7 +949,7 @@
    "term": "Stethoscope",
    "meaning": "A tool with a tube and a small disc that lets a doctor hear the heart. A French doctor, René Laennec, first made one from rolled paper.",
    "example": "A doctor places the disc on a patient's chest and listens for the beats.",
-   "art": "A rolled paper tube held to a chest."
+   "art": "A rolled paper tube on the left and a modern stethoscope with a disc and two tubes on the right, small sound lines flowing into each. Labels: 'paper tube', 'stethoscope'."
   },
   {
    "term": "Sensor",
@@ -979,7 +979,7 @@
    "term": "Conductor",
    "meaning": "On a double-decker bus, the worker who sells tickets and climbs the stairs many times a day.",
    "example": "In the bus study, the conductors climbed hundreds of stairs a day while the drivers sat.",
-   "art": "A bus conductor climbing the stairs of a double-decker bus with a ticket machine."
+   "art": "PERSON: A bus conductor climbing the stairs of a double-decker bus (side cut-away), a ticket machine on his chest and a ticket bag at his side. Simple figure."
   },
   {
    "term": "Molecule",

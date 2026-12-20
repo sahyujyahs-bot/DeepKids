@@ -502,9 +502,9 @@
    "Daphi could not find where the bridge ends. Where would you put the mark, and why there?"
   ],
   "art": [
-   "A living root bridge over a brown, rushing stream between two large fig trees, in mist and rain.",
+   "A living root bridge in the Meghalaya hills: thick rubber fig roots reaching across a brown, rushing stream from two big fig trees on the banks and gripping each other, with flat stones along them. Mist and heavy rain, green forest behind.",
    "A man in a yellow raincoat and a girl standing at the middle of the bridge, the girl placing his hand on a tight root.",
-   "A tablet screen showing a sketch of the bridge covered in arrows that pull along thin roots and push along thick ones.",
+   "A tablet screen in a plastic bag showing a sketch of the root bridge from the side, covered in arrows: arrows pulling along the thin hanging roots and arrows pushing down along the thick roots. Wet rain-spotted background. Labels: 'pull', 'push'.",
    "The roots of the bridge running into the trunks, the trunks into the bank and the bank into the hill."
   ]
  },
@@ -727,7 +727,7 @@
    "term": "Load",
    "meaning": "The weight that a support has to carry.",
    "example": "A bundle hanging from a pole is the load that two people carry.",
-   "art": "A pole on two shoulders with a bundle hanging from it."
+   "art": "PERSON: Two people walking one behind the other, each with the end of a long bamboo pole on one shoulder, and a heavy bundle hanging from the middle of the pole. Label: 'load'. Simple side view on a dusty road."
   },
   {
    "term": "Share",
@@ -793,7 +793,7 @@
    "term": "Tensegrity",
    "meaning": "A way of building in which stiff sticks never touch and are held in place by a net of tight cords.",
    "example": "A sculpture of sticks and wires with no stick touching another is a tensegrity structure.",
-   "art": "Sticks floating in a net of tight wires."
+   "art": "A sculpture of straight sticks that do not touch each other, held floating in a net of tight thin wires, drawn in simple side view against a plain background. Small labels: 'stick', 'tight wire'."
   },
   {
    "term": "Spoke",
@@ -805,7 +805,7 @@
    "term": "Air pressure",
    "meaning": "The push of the air on every surface it touches, about 10 newtons on each square centimetre at sea level.",
    "example": "Air pushes on your palm with about 1,000 newtons from every side.",
-   "art": "A palm with small arrows pointing in from every side."
+   "art": "A flat open palm seen from the side with many short arrows pressing in towards it from above, below and both sides, all the same length. Label: 'air pushes from every side'. Plain background."
   },
   {
    "term": "Square centimetre",
@@ -853,7 +853,7 @@
    "term": "Sensor",
    "meaning": "A part of a body or machine that responds to a push, light or heat.",
    "example": "Sensors in your ankles detect the lean of your body.",
-   "art": "An ankle with small dots on the skin."
+   "art": "A bare ankle and foot seen from the side, with small dots marked on the skin around the joint and tiny arrows from the dots leading up the leg towards a nerve line. Label: 'sensors'. Clean outline drawing."
   },
   {
    "term": "Crust",
@@ -871,7 +871,7 @@
    "term": "Density",
    "meaning": "How much mass a thing has in a given space. A dense thing has more mass in the same size.",
    "example": "A steel spoon is denser than a plastic spoon of the same size.",
-   "art": "A steel and a plastic spoon on a scale."
+   "art": "Two spoons of the same size on a pan balance: a steel spoon pressing its pan lower, a plastic spoon in the other pan rising higher. Labels: 'steel', 'plastic'. Plain table, bright colours."
   },
   {
    "term": "Stable balance",
@@ -883,13 +883,13 @@
    "term": "Inertia",
    "meaning": "The way that a thing keeps its motion, or its stillness, unless a resultant force changes it.",
    "example": "A passenger leans forward when a bus brakes, because of inertia.",
-   "art": "A bus braking with the passengers leaning forward."
+   "art": "PERSON: Side view of a city bus braking, with three passengers inside all leaning forward, and a short arrow on the bus pointing back to show it slowing. Label: 'bus brakes'. Simple scene."
   },
   {
    "term": "Fictitious force",
    "meaning": "A force that we add to our sums only because we describe things from inside a speeding-up or turning vehicle. It has no giver.",
    "example": "The sideways shove you feel in a turning bus is described by a fictitious force.",
-   "art": "A bus turning left with a passenger leaning right."
+   "art": "PERSON: View of a bus turning left from above, with one passenger inside leaning towards the right side. A curved arrow shows the bus turning left and a small dashed arrow shows the shove to the right. Label: 'turning left'."
   },
   {
    "term": "Cyclone",

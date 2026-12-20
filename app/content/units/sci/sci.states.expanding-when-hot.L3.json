@@ -377,7 +377,7 @@
      "explanation": "They put sensors on real boulders in the open. The sensors picked up small cracking events that matched the daily heating by the Sun. They argue that over many years these small events add up."
     }
    ],
-   "art": "A desert boulder with a thin crack, a low Sun on one side, and a small sensor box taped to the rock with a wire to a recorder.",
+   "art": "A desert boulder with a thin crack, a low Sun on one side and a long shadow on the other. A small sensor box is taped to the rock, with a wire to a recorder on the sand. Short labels: HOT SIDE, COOL SIDE.",
    "context": "This card shows a real argument among scientists about expanding and shrinking in nature.",
    "tier": "opt"
   },
@@ -419,7 +419,7 @@
      "explanation": "Firing drives water out of the clay and makes its particles join in new ways. The red comes from iron in the clay joining with part of the air. The particles of modern chemistry are not the same as the smallest parts of the old schools. Still, the question the schools asked was a real one."
     }
    ],
-   "art": "A village kiln with a dark raw pot going in on one side and a red fired pot coming out on the other, and two thinkers seated in discussion beside it.",
+   "art": "A village clay kiln in the middle: a dark raw pot going in on one side and a red fired pot coming out on the other. In front, two question marks float over the pots, one in each of two thought circles, to show two old ideas.",
    "context": "This card gives an old Indian argument about how heat changes matter, set beside what chemists say now.",
    "tier": "opt"
   },
@@ -749,7 +749,7 @@
    "term": "Solid",
    "meaning": "Matter that keeps its own shape, such as a spoon, a rail or an ice cube.",
    "example": "A steel spoon stays spoon-shaped whether it is on the table or in your hand.",
-   "art": "A steel spoon, a rail and an ice cube side by side."
+   "art": "Three solid things side by side on a table, each keeping its own shape: a steel spoon, a short piece of railway rail, and an ice cube on a small plate. Each stands out clearly from the others."
   },
   {
    "term": "Liquid",
@@ -797,7 +797,7 @@
    "term": "Sleeper",
    "meaning": "The heavy beam, made of concrete, wood or steel, that lies under the rails and holds them in place.",
    "example": "On a main line, long rails are clamped firmly to concrete sleepers.",
-   "art": "A rail clamped to a concrete beam with small clips."
+   "art": "A railway rail lying on a heavy concrete beam, held down by small steel clips on both sides, with a second concrete beam next to it. Side view. Short labels: RAIL, SLEEPER, CLIP."
   },
   {
    "term": "Buckling",
@@ -833,13 +833,13 @@
    "term": "Borosilicate glass",
    "meaning": "A special glass that expands only about a third as much as ordinary glass, so it does not crack easily when its heat changes.",
    "example": "Laboratory beakers and many oven dishes are made of borosilicate glass.",
-   "art": "A laboratory beaker next to an ordinary drinking glass."
+   "art": "A tall laboratory beaker next to an ordinary drinking glass on a table, both clear and about the same size. Short labels: BOROSILICATE, ORDINARY. A little hot water is poured into the beaker."
   },
   {
    "term": "Invar",
    "meaning": "A mix of iron and nickel that hardly expands when heated.",
    "example": "Some careful measuring tools and clocks use invar so that their size stays steady.",
-   "art": "A measuring bar labelled invar next to a steel bar that is a little longer after heating."
+   "art": "Two bars lying side by side, one short grey bar labelled INVAR, one steel bar a little longer after heating, with warm orange glow at its ends. A small ruler lies below both to show their lengths."
   },
   {
    "term": "Shrink fit",
@@ -857,7 +857,7 @@
    "term": "Rivet",
    "meaning": "A short metal pin that is hammered in while hot. As it cools and contracts, it pulls two metal plates tightly together.",
    "example": "The steel parts of the Howrah Bridge in Kolkata are joined with rivets.",
-   "art": "Two steel plates held together by a rivet with a rounded head on each side."
+   "art": "Two steel plates laid one over the other, joined by a short metal rivet. The rivet has a rounded head on each side of the plates. Side view with a faint cut-away showing the rivet's shank through both plates."
   },
   {
    "term": "Freeze",
@@ -869,7 +869,7 @@
    "term": "Caloric",
    "meaning": "An old idea of heat as an unseen fluid that soaks into things. Scientists gave up this idea about 200 years ago.",
    "example": "Antoine Lavoisier and many chemists once explained expanding by caloric soaking in and pushing a thing's parts apart.",
-   "art": "A sponge soaking up a fluid labelled caloric, crossed out with a thin line."
+   "art": "An old-fashioned picture: a sponge soaking up a fluid labelled CALORIC, crossed out with a thin line. The sponge sits in a shallow dish. A small tag in the corner reads GAVE UP 200 YEARS AGO."
   },
   {
    "term": "Sea level",
@@ -881,7 +881,7 @@
    "term": "Tide gauge",
    "meaning": "A post or instrument in a harbour that records the height of the sea over time.",
    "example": "Tide gauges in harbours such as Mumbai, Kochi and Chennai have recorded sea level for many years.",
-   "art": "A post with marks standing in harbour water beside a small boat."
+   "art": "A wooden post with painted height marks standing in harbour water beside a small fishing boat, with a calm sea and a distant jetty. Short label: TIDE GAUGE."
   },
   {
    "term": "Pendulum",
@@ -893,7 +893,7 @@
    "term": "Kiln",
    "meaning": "A very hot oven for firing clay pots and tiles.",
    "example": "A potter fires grey river clay pots in a kiln until they turn red.",
-   "art": "A village kiln with a dark raw pot going in and a red fired pot coming out."
+   "art": "A village scene at a clay kiln: on the left a dark raw clay pot being placed into the glowing kiln mouth, on the right a red fired pot being lifted out. Fire glows inside, a thin smoke rises. Short labels: RAW, FIRED."
   },
   {
    "term": "Steam",
@@ -911,7 +911,7 @@
    "term": "Welded rail",
    "meaning": "A railway rail joined end to end by melting the steel together, so that a kilometre or more of rail has no gaps. It is clamped down firmly.",
    "example": "On a main line with welded rails you hear hardly any clack-clack, because there are no gaps for the wheels to cross.",
-   "art": "Two rail ends melted together into one smooth rail, with clamps holding it to a concrete sleeper."
+   "art": "Two rail ends joined by a smooth welded join into one unbroken rail, lying on concrete sleepers with firm steel clamps. A tiny glow marks the weld. A short label: WELD. No gap between the ends."
   },
   {
    "term": "Porous",
@@ -2159,7 +2159,7 @@
      "think": "If the same air can take up different amounts of room, what is it about the air that stays the same?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Bottle, Balloon and Two Bowls: does the same air take up more room when it is hot?\": empty 1-litre plastic water bottle with its cap, balloon that has been blown up once and let down, wide steel bowls or vessels, hot tap or geyser water, ice from the freezer, ruler, clock or phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: empty 1-litre plastic bottle with cap, a blown-up-once balloon, two wide steel bowls, a jug of hot water, ice cubes in a bowl, a ruler, a phone timer, a towel."
   },
   {
    "id": "e2",
@@ -2308,7 +2308,7 @@
      "think": "If you had a trusted thermometer, how would you mark a scale along your straw?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"The Straw Thermometer: does coloured water climb a straw when it is heated?\": small clear plastic bottle with a narrow neck, clear plastic drinking straw, modelling clay or play dough, food colouring, sticky tape and a marker pen, ruler, wide steel bowls. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: small clear plastic bottle with narrow neck, a clear straw, a walnut-sized lump of clay, food colouring, tape and marker pen, a ruler, two wide steel bowls, a jug of hot water, ice."
   }
  ],
  "activities": [
@@ -2411,7 +2411,7 @@
      "think": "If the lid grew and the glass did not, which part of the jar would you heat to open it?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"The Stuck Lid: a grown-up's hot water frees a tight lid\": empty glass jar with a steel lid, hot water from the tap, dry cloth. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: an empty glass jar with a tight steel lid, a steaming jug of hot tap water beside it, and a dry folded cloth."
   },
   {
    "id": "a2",
@@ -2508,7 +2508,7 @@
      "think": "Which parts of the dal model are like a real spoon, and which are not?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Shake the dal: do particles take more room when they move harder?\": steel tray or a large plate with a rim, dry dal or rice, loop of string or a thin strip of paper, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a steel tray with a rim holding a cup of dry dal heaped in the middle, a loop of string beside it for ringing the heap, and a ruler."
   },
   {
    "id": "a3",
@@ -2584,7 +2584,7 @@
      "think": "Where in your own life do you leave room for something to grow?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Gap hunt: find the room that builders left for growing\": paper and a pencil on a clipboard or a book, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a clipboard with a sheet of paper and a pencil on it, drawn with a few simple sketches of gaps, and a small bridge-joint sketch beside them. No people."
   },
   {
    "id": "a4",
@@ -2678,7 +2678,7 @@
      "think": "Why would engineers leave a wire a little loose and not pull it tight?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"The sagging string: a little extra length makes a lot of sag\": piece of thin string or thread, two chairs or two door handles about 1 metre apart, sticky tape, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: two chairs about a metre apart with a thin string stretched between them and sagging slightly, a roll of sticky tape on a seat, and a ruler leaning on one chair."
   }
  ],
  "projects": [
@@ -2802,7 +2802,7 @@
      "think": "What would a lake be like if ice took less room than water, and sank?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Ice that grows: does water take more room when it freezes?\": clear plastic cup with straight sides, marker pen and a ruler, freezer, plate, bowl of cool tap water and an ice cube from the tray. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a clear straight-sided plastic cup with a marker line on its side, a ruler, a plate, a small bowl of cool tap water with an ice cube, and a small freezer compartment door ajar."
   }
  ],
  "challenges": [
@@ -2923,7 +2923,7 @@
     "Join two strips with a tape hinge on one side only, so the other side can open and close."
    ],
    "your_turn": "Invent your own way to give a bridge deck room to grow, using things at home. Draw it, build it, and test it by pushing the stacks together. There is more than one good answer, so tell us what yours costs as well as what it does.",
-   "art": "A tidy flat-lay on a plain table of everything for \"A bridge that can grow: leave room in a model deck\": three strips of stiff cardboard, four or more thick books, three or four pencils, sticky tape, toy car or a small rolling toy, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: three stiff cardboard strips, two stacks of thick books of equal height, three pencils, a roll of tape, a toy car and a ruler."
   }
  ],
  "games": [

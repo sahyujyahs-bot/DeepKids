@@ -2728,7 +2728,7 @@
    "term": "IUPAC",
    "meaning": "The International Union of Pure and Applied Chemistry, a body of chemists from many countries that agrees on the names and symbols of chemistry.",
    "example": "The names on a periodic table are the ones that IUPAC has approved.",
-   "art": "A table of chemists from many countries."
+   "art": "A periodic table grid with element symbols in small boxes and a round badge in the corner reading IUPAC. Label: agreed names."
   },
   {
    "term": "registry number",
@@ -2794,19 +2794,19 @@
    "term": "shell",
    "meaning": "A layer around the nucleus where electrons sit. The first shell holds 2 electrons, the second 8 and the third 8, for the first 20 elements.",
    "example": "Sodium has 11 electrons: 2 in the first shell, 8 in the second and 1 in the third.",
-   "art": "An atom drawn as circles inside circles, with dots on each circle."
+   "art": "A sodium atom drawn as a small centre with three rings holding 2, 8 and 1 orange dots. Labels: 11 electrons, 2 8 1."
   },
   {
    "term": "outer electron",
    "meaning": "An electron in the outermost shell of an atom. These are the electrons that move or are shared when atoms join.",
    "example": "Chlorine has 7 outer electrons and takes 1 to fill its shell.",
-   "art": "A chlorine atom with its outer shell ringed."
+   "art": "A chlorine atom with 2 and 8 inner dots and its 7 outer dots ringed in red, with one empty dotted place left. Label: takes 1 to fill."
   },
   {
    "term": "bond",
    "meaning": "What holds atoms together. In a molecule it is a pair of electrons shared by two atoms.",
    "example": "In water, oxygen shares one pair with each of two hydrogen atoms.",
-   "art": "Two circles with a dot and a cross between them."
+   "art": "A water molecule: a red oxygen ball with two small white hydrogen balls, each joined by a pair of dots. Label: shared pairs."
   }
  ],
  "experiments": [

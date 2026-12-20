@@ -629,7 +629,7 @@
   ],
   "art": [
    "A girl of eleven in a long skirt drawing short charcoal lines on the mud wall at the back of a tiled village house in the hills of Karnataka, with forest behind.",
-   "Two doctors in tall boots holding up a white cloth in a forest of dry leaves, with small dark specks on the cloth and a grey langur watching from a branch."
+   "PERSON: Two doctors in tall boots holding up a white cloth in a forest of dry leaves, with small dark specks on the cloth and a grey langur watching from a branch. Simple scene."
   ]
  },
  "games": [
@@ -2069,7 +2069,7 @@
      "context": "This is the last step of Fact or Fear. Here you read your reply aloud and choose the true and kind answer to a classmate's illness."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Fact or Fear? Answer back kindly\": notebook page and a pencil, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table: an open notebook page with lines of claims and a pencil beside it, a printed sheet of facts, and a small speech bubble card. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only."
   },
   {
    "id": "a6",

@@ -4,7 +4,7 @@
  "level": 5,
  "summary": {
   "text": "A compass needle points north in your hand, and swings away the moment a steel plate comes near. So what is the needle really reading? In this lesson you map the magnetism of one room and watch steel and a coil of wire change it. Then you follow the Earth's own magnetism down to the liquid iron that makes it, and out into space where the Sun shakes it. Last, you meet the robins, turtles and moths who find their way by it, with a sense that nobody has fully explained.",
-  "art": "A compass on a home floor plan with small arrows, and beside it a cut-open Earth with swirling liquid iron and a robin and a sea turtle above."
+  "art": "A compass on a home floor plan with small arrows, and beside it a cut-open Earth with swirling liquid iron and a robin and a sea turtle above. Simple bright drawing, labels: 'compass', 'liquid iron'."
  },
  "intro": {
   "hook": "Put a compass on the floor and wait until the needle settles. Now bring a steel plate near it. The needle swings away from north. Take the plate away and the needle swings back. What did the needle just tell you?",
@@ -694,7 +694,7 @@
    "Ritu wondered what the turtle adds. What do you think she meant?"
   ],
   "art": [
-   "Ritu and Janaki on a night beach with a red torch, watching small dark hatchlings reach the waves.",
+   "PERSON: Two people sitting on a night beach by a low fence of sticks around a turtle nest, one holding a torch wrapped in red cloth, watching small dark hatchlings reach the waves.",
    "A ship being turned in a slow circle in a harbour, with a table of numbers hung beside the wheel."
   ]
  },
@@ -759,7 +759,7 @@
    "How would you know that you had cancelled everything except the thing you want to see?",
    "A robin and you stand in the same field. Do you stand in the same world?"
   ],
-  "art": "A compass on an open palm with faint arrows from a steel plate, a magnet, a coil and the deep Earth all meeting at the needle."
+  "art": "A compass on an open palm with faint arrows from a steel plate, a magnet, a coil and the deep Earth all meeting at the needle. Simple clear colours; labels: 'steel', 'magnet', 'coil', 'Earth'."
  },
  "open_questions": [
   {
@@ -942,7 +942,7 @@
    "term": "Magnetic observatory",
    "meaning": "A quiet building made without iron, where instruments record the Earth's field day and night.",
    "example": "The observatory at Alibag, near Mumbai, has recorded the field for more than a hundred years.",
-   "art": "A simple drawing for: The observatory at Alibag, near Mumbai, has recorded the field for more than a hundred years."
+   "art": "A small plain building made without iron, with a flat roof and thin instruments visible through a door, set in a green field by the sea. Label: 'Alibag observatory'. Simple clear drawing."
   },
   {
    "term": "Magnetometer",
@@ -1008,7 +1008,7 @@
    "term": "Model",
    "meaning": "A simplified copy of something, built to test whether an explanation works.",
    "example": "In 1995 a computer model of hot, spinning, flowing metal made a magnetic field of its own.",
-   "art": "A simple drawing for: In 1995 a computer model of hot, spinning, flowing metal made a magnetic field of its own."
+   "art": "A computer screen showing a swirling ring of hot orange metal with spinning arrows and field lines coming out, beside a calendar page showing '1995'. Label: 'model'."
   },
   {
    "term": "Solar wind",
@@ -1032,7 +1032,7 @@
    "term": "Geomagnetic storm",
    "meaning": "A time when a burst of particles from the Sun shakes the Earth's field for hours or days.",
    "example": "In March 1989 a geomagnetic storm shut down the electric grid of Quebec for about nine hours.",
-   "art": "A simple drawing for: In March 1989 a geomagnetic storm shut down the electric grid of Quebec for about nine hours."
+   "art": "A dark sky with a bright sun burst of particles shaking the Earth's field, and on the ground a line of power pylons with sparks and dark city lights below. Label: 'geomagnetic storm'."
   },
   {
    "term": "True north",
@@ -1056,13 +1056,13 @@
    "term": "Magnetic equator",
    "meaning": "The line round the Earth where the field runs level with the ground, at a dip of zero.",
    "example": "The magnetic equator runs close to the southern tip of India.",
-   "art": "A simple drawing for: The magnetic equator runs close to the southern tip of India."
+   "art": "A drawing of India's southern tip with a thin line passing close to it marked 'magnetic equator', and a small level compass needle beside it. Labels: 'southern tip', 'magnetic equator'."
   },
   {
    "term": "Electrojet",
    "meaning": "A strong electric current that flows in the thin air about 100 kilometres up, above the magnetic equator.",
    "example": "Rockets from Thumba measured the equatorial electrojet in the early 1960s.",
-   "art": "A simple drawing for: Rockets from Thumba measured the equatorial electrojet in the early 1960s."
+   "art": "A tall thin rocket going up from a coastal launch pad at Thumba, with a faint ring of electric current drawn high in the air above it. Labels: 'rocket', 'electrojet', 'about 100 km up'."
   },
   {
    "term": "Fair test",
@@ -1074,7 +1074,7 @@
    "term": "Migration",
    "meaning": "A regular long journey that a group of animals makes between places, once or twice each year.",
    "example": "Amur falcons travel from Nagaland across the sea to Africa each autumn.",
-   "art": "A simple drawing for: Amur falcons travel from Nagaland across the sea to Africa each autumn."
+   "art": "Amur falcons flying in a long line over the sea towards Africa, with a small drawing of Nagaland hills at the left and a dotted line showing the route. Autumn sky, labels: 'Nagaland', 'Africa'."
   },
   {
    "term": "Inclination compass",
@@ -1098,7 +1098,7 @@
    "term": "Cryptochrome",
    "meaning": "A protein in the eye of a bird that is changed by blue light, and that may help to sense the field.",
    "example": "Researchers wonder if cryptochrome in a robin's eye is the field sensor.",
-   "art": "A simple drawing for: Researchers wonder if cryptochrome in a robin's eye is the field sensor."
+   "art": "A robin drawn large with its eye marked, and a magnified circle of the eye showing a tiny protein shape struck by a blue light ray. Labels: 'cryptochrome', 'blue light'."
   },
   {
    "term": "Radical pair",
@@ -1110,13 +1110,13 @@
    "term": "Map sense",
    "meaning": "A sense that tells a being where she is, not only which way to go.",
    "example": "Loggerhead hatchlings swim in different directions when coils copy the field of different places.",
-   "art": "A simple drawing for: Loggerhead hatchlings swim in different directions when coils copy the field of different places."
+   "art": "Three loggerhead hatchlings in a tank each swimming in a different direction, with a ring of copper coils around the tank and small arrows on the coils. Labels: 'coils copy the field'."
   },
   {
    "term": "Hatchling",
    "meaning": "A young animal that has just come out of an egg.",
    "example": "Olive ridley hatchlings crawl from the nest to the sea.",
-   "art": "A simple drawing for: Olive ridley hatchlings crawl from the nest to the sea."
+   "art": "A beach at night with a row of small olive ridley hatchlings crawling in a line from a nest in the sand towards the waves, with a moon over the sea. Label: 'olive ridley'."
   },
   {
    "term": "Lodestone",

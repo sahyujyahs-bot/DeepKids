@@ -27,97 +27,97 @@
    "term": "Organelle",
    "meaning": "A small room inside a cell that does one job. The word means 'little organ'.",
    "example": "The nucleus, the mitochondria and the ribosomes are organelles.",
-   "art": "A cut-open cell with five small rooms, each a different shape and colour."
+   "art": "A cut-open cell showing five small rooms, each a different shape and colour: a round one, a bean, a stack of flat bags, a green oval and a small bag. Each room has a short label. Heading: organelles."
   },
   {
    "term": "Nucleus",
    "meaning": "The round room in many cells where the DNA is kept. It has a skin with tiny doors in it.",
    "example": "Your cheek cells each have one nucleus about 6 micrometres across.",
-   "art": "A cell with a large round nucleus, its double skin with small pores, and threads of DNA inside."
+   "art": "A cell with a large round nucleus, its double skin drawn with small round pores in it, and threads of DNA coiled inside. A label points to a pore: pore. Another label: nucleus."
   },
   {
    "term": "DNA",
    "meaning": "A very long thread of four kinds of chemical letters. The order of the letters is a set of recipes.",
    "example": "The DNA in one human cell is about two metres long when stretched out.",
-   "art": "A long twisted ladder with four colours of rungs, wound into a tiny ball."
+   "art": "A long twisted ladder with rungs of four different colours, drawn wound and folded into a tiny ball inside a small round nucleus. Label: DNA."
   },
   {
    "term": "Gene",
    "meaning": "One recipe on the DNA. Most genes tell the cell how to build one protein.",
    "example": "A gene tells your cells how to make the protein that carries oxygen in red blood.",
-   "art": "A short stretch of a DNA thread marked off in a bright colour."
+   "art": "A short stretch of a DNA thread, drawn as a twisted ladder, with one section marked off in bright orange. A bracket points to it. Label: gene."
   },
   {
    "term": "Protein",
    "meaning": "A chain of small building blocks (amino acids), folded into a shape. Proteins do most of the work in a cell.",
    "example": "The stretchy part of your muscle and the digestive juices in your stomach are proteins.",
-   "art": "A folded ribbon of coloured beads in a lumpy shape."
+   "art": "A long folded ribbon of coloured beads, bent into a lumpy shape with its own particular folds. The beads are in a few colours. Label: protein, and building blocks."
   },
   {
    "term": "Messenger RNA",
    "meaning": "A short working copy of one gene. It leaves the nucleus and carries the recipe to the ribosomes.",
    "example": "Think of a photocopy of one recipe page, taken out of the library while the book stays inside.",
-   "art": "A short strand leaving a nucleus through a pore and travelling to a small ribosome."
+   "art": "A nucleus on the left with one short strand leaving through a pore in its skin, and travelling across the cytoplasm to a small ribosome on the right. Label the strand: messenger RNA."
   },
   {
    "term": "Ribosome",
    "meaning": "A tiny machine that reads a messenger copy and builds a protein from it. A cell has millions.",
    "example": "A ribosome in a bacterium adds about 20 building blocks to a protein every second.",
-   "art": "A two-part tiny machine sliding along a strand while a chain of beads grows out of it."
+   "art": "A two-part tiny machine sliding along a strand, reading it, while a chain of coloured beads grows out of the machine into a folding protein. Label: ribosome."
   },
   {
    "term": "Mitochondrion",
    "meaning": "A bean-shaped room that releases energy from food, using oxygen. More than one are called mitochondria.",
    "example": "A heart muscle cell is packed with thousands of mitochondria.",
-   "art": "A bean-shaped room with a double skin and a wavy folded inner wall."
+   "art": "A bean-shaped mitochondrion cut open, with a smooth double skin outside and a wavy folded inner wall. Small arrows show food and oxygen going in. Label: mitochondrion."
   },
   {
    "term": "ATP",
    "meaning": "A small molecule that carries energy to where a cell needs it. It is used almost as fast as it is made.",
    "example": "Every time a muscle cell pulls, it spends ATP.",
-   "art": "A small battery-shaped molecule moving from a mitochondrion to a muscle thread."
+   "art": "A small battery-shaped molecule drawn moving from a mitochondrion on the left towards a muscle thread on the right, carrying a small yellow spark. Label: ATP."
   },
   {
    "term": "Cell respiration",
    "meaning": "The steps by which a cell uses oxygen to release energy from sugar. It makes carbon dioxide, water and ATP. It is not the same as breathing, but breathing brings the oxygen.",
    "example": "The carbon dioxide you breathe out was made by your cells during respiration.",
-   "art": "Sugar and oxygen going into a mitochondrion, and carbon dioxide, water and small energy packets coming out."
+   "art": "Sugar and oxygen drawn as arrows going into a mitochondrion on the left. On the right, arrows for carbon dioxide, water and small energy packets come out. Label: cell respiration."
   },
   {
    "term": "Chloroplast",
    "meaning": "A green room in plant cells that catches sunlight and uses the light to make sugar. It has its own small piece of DNA.",
    "example": "Each cell of a spinach leaf holds many chloroplasts.",
-   "art": "A green oval room with stacks of flat green discs inside."
+   "art": "A green oval chloroplast cut open, showing stacks of flat green discs inside, with a small sunbeam arrow falling on it. Label: chloroplast."
   },
   {
    "term": "Golgi body",
    "meaning": "A stack of flat bags that sorts, labels and posts finished proteins to where they are needed.",
    "example": "Proteins that your cells send out as digestive juice pass through the Golgi first.",
-   "art": "A stack of flat curved bags with small bubbles leaving one side."
+   "art": "A stack of flat curved bags drawn like folded pillows, with small bubbles leaving one side towards the edge of the cell. Label: Golgi body."
   },
   {
    "term": "Lysosome",
    "meaning": "A small bag of strong digestive juice. It breaks down old parts and swallowed germs.",
    "example": "A white blood cell that swallows a germ breaks the germ down in lysosomes.",
-   "art": "A small round bag with a germ being broken into pieces inside."
+   "art": "A small round bag in a cell, with a germ inside being broken into pieces, drawn with small jagged fragments. Label: lysosome."
   },
   {
    "term": "Vacuole",
    "meaning": "A bag in a cell that stores water and other things. In a plant cell, one big vacuole fills most of the cell.",
    "example": "The red colour in a beetroot is stored in the big vacuoles of its cells.",
-   "art": "A plant cell mostly filled by one big pale-red bag, with the other rooms squeezed to the sides."
+   "art": "A plant cell with one big pale-red vacuole filling most of the inside, and the nucleus and other small rooms squeezed to the sides. Label: vacuole."
   },
   {
    "term": "Chromosome",
    "meaning": "One long piece of DNA wound up with proteins. Humans have 46 in most cells.",
    "example": "You got 23 chromosomes from your mother's egg and 23 from your father's sperm.",
-   "art": "A single X-shaped rod, with a long thread unwinding from one end."
+   "art": "A single X-shaped chromosome, with a long thread of DNA unwinding from one end. A small arrow points to the unwinding thread. Label: chromosome."
   },
   {
    "term": "Endosymbiosis",
    "meaning": "When one living being lives inside another and both of them gain. Mitochondria and chloroplasts began this way.",
    "example": "The bacteria that moved into a larger cell about two billion years ago became mitochondria.",
-   "art": "A large cell with a smaller bacterium inside her, the two joined by a thin line."
+   "art": "A large cell with a smaller bacterium living inside her. Both are drawn with their own skin, joined by a thin line. A small label: endosymbiosis. Colours differ so the two are easy to tell apart."
   }
  ],
  "explanations": [
@@ -415,7 +415,7 @@
   "art": [
    "A long narrow boat on a green backwater with twelve girls paddling and a small girl standing in the middle with a wooden plank.",
    "An old woman on an upturned bucket on the bank with a steel flask, pointing at a girl with her hand on her chest.",
-   "Two boats on the lake, one far ahead with short splashing strokes, one behind with long even strokes.",
+   "Two long boats on a backwater lake from above. The left boat is far ahead, its paddles making short splashes. The right boat is behind, its paddles making long even strokes. Palm trees along the bank.",
    "The crew lying back in the boat after the race, with the winning pole behind them and the crowd on the bank."
   ]
  },
@@ -483,7 +483,7 @@
    "Are the mitochondria in your cells you, or are they guests who have stayed?",
    "Muscle cells and skin cells hold the same recipe book. What makes them different?"
   ],
-  "art": "A cell drawn as a lantern, with the nucleus, mitochondria and ribosomes glowing in different colours and thin threads of light joining every room to every other."
+  "art": "A cell drawn as a lantern, the nucleus, mitochondria and ribosomes glowing in three different colours. Thin threads of light join every room to every other room, with no single room placed above the rest."
  },
  "games": [
   {

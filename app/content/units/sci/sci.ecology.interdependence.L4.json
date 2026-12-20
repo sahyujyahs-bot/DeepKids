@@ -56,7 +56,7 @@
    "term": "Erosion",
    "meaning": "Soil being carried away by water or wind. Erosion makes hillsides thin and fills rivers and ponds with mud.",
    "example": "Red mud washing into a village lane after a heavy rain on a bare slope.",
-   "art": "A bare slope with a gully cut into it and a muddy brown river at the bottom."
+   "art": "A bare slope with no plants, a gully cut deep into it, and a muddy brown river at the bottom where red-brown soil washes in. Arrows show the soil moving. Label: EROSION."
   },
   {
    "term": "Mulch",
@@ -80,7 +80,7 @@
    "term": "Sacred grove",
    "meaning": "A patch of forest that a community protects because it is holy to them. In Kerala it is called a kavu.",
    "example": "The Mawphlang forest near Shillong in Meghalaya, which the Khasi people have protected for centuries.",
-   "art": "A patch of dark old forest standing in the middle of cleared farmland, with a small shrine at its edge."
+   "art": "A patch of dark old forest standing in the middle of cleared farmland, with a small shrine of stone at its edge. Green paddy fields on every side. Label: SACRED GROVE."
   },
   {
    "term": "Sustainable",
@@ -418,10 +418,10 @@
    "How could you find out whether leaves under a tree keep the ground damp, without harming the tree?"
   ],
   "art": [
-   "Devika at a dusty Kerala well in April, looking down at clear water, with cracked paddy fields behind her.",
+   "A dusty Kerala well in April, its round stone wall seen from above, with clear water at the bottom. Cracked dry paddy fields stretch behind it under a pale sky.",
    "Devika kneeling under tall old trees, pushing her hand into a thick layer of dead leaves with white fungus threads and a worm.",
    "A red river of muddy water running down a lane from a neat bare compound, with a girl and her grandmother watching from a verandah.",
-   "A row of coconut palms in a compound, each ringed with a thick brown blanket of dead leaves, and rain soaking in."
+   "A row of coconut palms in a compound, each ringed at the foot with a thick brown blanket of dead leaves, and rain falling and soaking into the ground around them."
   ]
  },
  "roots": {

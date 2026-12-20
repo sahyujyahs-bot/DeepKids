@@ -665,7 +665,7 @@
   ],
   "art": [
    "A girl and her aunt on a bench near a canteen gate, with a mynah walking between students' feet.",
-   "A quiet lake path with a mynah lifting off as a gardener appears far away.",
+   "PERSON: A quiet lake path with a bench near a canteen gate; a common mynah lifts off with wings open as a tiny gardener appears far down the path. A crow stands beside a dropped puri.",
    "A canteen shutter going up and crows waiting on a wall."
   ]
  },
@@ -839,13 +839,13 @@
    "term": "The cause right now (immediate cause)",
    "meaning": "What sets a behaviour off in one body today, and how that behaviour grew in one life.",
    "example": "A kitten's eyes seeing a string move, and her weeks of play, are the cause right now of her pounce.",
-   "art": "A kitten's eyes and muscles lit up as a string swings."
+   "art": "A kitten crouched with wide eyes about to pounce on a swinging string. Along the bottom runs a strip of three small pictures of the same kitten playing, from small to bigger. Labels: string seen, weeks of play."
   },
   {
    "term": "The cause over many generations (long-term cause)",
    "meaning": "What a behaviour is good for, and how the whole kind came to have it over many generations.",
    "example": "Cats whose ancestors pounced well left more kittens, so pouncing became common.",
-   "art": "A line of cats from long ago to a kitten today, each pounce leading on."
+   "art": "A left-to-right line of cats: a wild cat pouncing on a mouse in tall grass, a middle cat doing the same, and a house kitten pouncing at a string. Arrows lead from each to the next. Label: many generations."
   },
   {
    "term": "Inborn (innate)",

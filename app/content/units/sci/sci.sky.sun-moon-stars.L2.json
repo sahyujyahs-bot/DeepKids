@@ -144,7 +144,7 @@
      "explanation": "Many see a human face. Some peoples of southern Africa see a person carrying a load of sticks. The patches are the same for everyone. The picture each person sees comes from the stories they grew up with."
     }
    ],
-   "art": "A full Moon with its dark patches, and beside it the same Moon with a rabbit outline traced over the patches.",
+   "art": "A full Moon with its dark patches on the left, and beside it the same Moon with a rabbit outline traced over the patches in a bold line, with the rabbit's long ears at the top. Labels: the same face, a hare.",
    "context": "This card adds two exact facts about the Moon: it rises later each day, and it shows one face.",
    "tier": "opt"
   },
@@ -177,7 +177,7 @@
    ],
    "perspectives": [],
    "one_view": "How to tell stars, planets and satellites apart is agreed and can be checked with a telescope.",
-   "art": "A night sky with labelled dots: a twinkling star, steady bright Venus near the horizon, a satellite with a straight dotted trail and an aeroplane with red and green lights.",
+   "art": "A night sky with labelled dots: a twinkling star with little rays, steady bright Venus low near the horizon, a satellite with a straight dotted trail and an aeroplane with red and green lights. Labels: star, Venus, satellite, aeroplane.",
    "context": "This card helps the child sort the lights of the night sky into stars, planets, satellites and aeroplanes.",
    "tier": "opt",
    "quiz": [
@@ -208,7 +208,7 @@
      "explanation": "Keep the Moon months and add an extra month when needed. It takes more sums, but it honours both the Moon and the seasons."
     }
    ],
-   "art": "A row of twelve Moons adding up to 354 days beside a circle of seasons marked 365 days, with a gap of 11 days shaded between them.",
+   "art": "A row of twelve Moon discs in a line labelled twelve Moon months, 354 days, beside a circle of the four seasons labelled one year, 365 days, with a short shaded gap between them labelled 11 days.",
    "context": "This card shows where the day, month and year come from, and why calendar makers had a puzzle to solve.",
    "tier": "opt",
    "quiz": [
@@ -294,7 +294,7 @@
    ],
    "perspectives": [],
    "one_view": "These people and places are part of recorded history. Some dates are given as 'about' because old records are not exact.",
-   "art": "The great stone sundial at Jaipur with its long stair and curved wings, and small figures of sky watchers from several lands along the bottom.",
+   "art": "The great stone sundial at Jaipur with its long staircase and curved wings against a blue sky, and along the bottom a row of small sky-watching tools from several lands, an astrolabe and a telescope. Label: Jaipur.",
    "context": "This card names sky watchers from India and elsewhere, old and new, so the child sees that this science belongs to everyone.",
    "tier": "opt"
   }
@@ -732,7 +732,7 @@
    "term": "Astrology",
    "meaning": "A very old tradition that says the places of the Sun, Moon and planets tell about a person's nature and future. Careful tests have not supported it.",
    "example": "Some families use astrology to choose a day for a wedding.",
-   "art": "A circle of zodiac signs with a small question mark."
+   "art": "A circle of twelve zodiac sign symbols drawn around a small night sky with a Sun, Moon and two planets in the middle, and a large question mark over the centre. Plain notebook background, bright and simple."
   },
   {
    "term": "Astronomer",
@@ -894,7 +894,7 @@
      "think": "Are the real stars still there at noon, hidden by the bright sky?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"The Pinhole Stars Test: what makes the stars vanish?\": sheet of dark paper, pin or a push-pin, pencil, torch or a phone torch, 3 sheets of thin white paper, room where you can switch the light off. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: a sheet of dark paper with pinholes of different sizes making stars on it, a pin and a pencil, a torch, three sheets of thin white paper stacked beside it, and a drawn curtain and switch at the edge. Each item clear."
   },
   {
    "id": "e2",
@@ -1042,7 +1042,7 @@
      "think": "If you could watch your shadow all day, what would you see it do?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"A torch Sun and a pencil: when is a shadow longest?\": pencil, small ball of clay or a lump of dough, sheet of white paper, small torch or a phone torch, ruler, string about 20 centimetres long, few books or a box. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: a pencil standing upright in a ball of clay on white paper with a long shadow, a small torch on a stack of books pointing at it, a ruler, a string about 20 cm long and paper clips in a row beside the shadow."
   }
  ],
  "activities": [
@@ -1135,7 +1135,7 @@
      "think": "Does the Moon itself change shape, or only the part we can see?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Moon cards: put the Moon's shapes in order\": 8 small paper squares or cards, pencil and a dark crayon or pen, plate or a lid. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: eight small paper squares in a row each with a Moon drawn in a circle, from a thin crescent growing to a full Moon and back, a round lid for tracing, a dark crayon and a pencil. Each item easy to tell apart."
   },
   {
    "id": "a2",
@@ -1239,7 +1239,7 @@
      "think": "Is the picture in the Moon, or in the person who looks?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"What do you see on the Moon? Make your own smudge Moon\": sheet of paper, pencil, lid, soft crayon or pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: a sheet of paper with a round Moon circle traced from a lid and filled with grey smudges, a pencil, a soft crayon and the lid beside it, with a small thought bubble showing a rabbit shape. Bright and simple."
   },
   {
    "id": "a3",
@@ -1466,7 +1466,7 @@
      "think": "What would you see if you kept looking for a whole month?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"My sky notebook: five days of looking up\": notebook or folded paper, pencil and a crayon, window, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: an open notebook with five columns for five days and boxes for Moon shape and light count, a pencil and a crayon beside it, and a small drawing of a window looking onto a night sky with a crescent Moon."
   }
  ],
  "challenges": [
@@ -1591,7 +1591,7 @@
     "Fill a bottle with 30 grains of dal and take out one each night, so that the level shows the night."
    ],
    "your_turn": "Make a counter of your own. How easily can another person read it? How do you know when to start again?",
-   "art": "A tidy flat-lay on a plain table of everything for \"Count the nights of a Moon month without writing numbers\": piece of string about 1 metre long, 30 beads, clip or a pin, paper and a pencil, two small bowls and 30 pebbles or dal grains. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: a one metre string with thirty beads threaded on it and a clip marking one bead, two small bowls with pebbles or dal grains moving from one to the other, paper and a pencil. Each item easy to tell apart."
   }
  ],
  "games": [

@@ -1014,13 +1014,13 @@
    "term": "Atom",
    "meaning": "A tiny building block of all matter, far too small to see.",
    "example": "Gold and iron are made of different kinds of atoms.",
-   "art": "A small ball with a tiny dark centre and a hazy cloud around it."
+   "art": "A small round atom drawn large: a tiny dark centre with a hazy cloud around it. Beside it two samples, a gold nugget and an iron nail, each with a different atom shape inside a magnifying ring. Label: atom."
   },
   {
    "term": "Hydrogen",
    "meaning": "The lightest and most common atom, and the fuel of stars.",
    "example": "Water holds hydrogen that was made in the Big Bang.",
-   "art": "A single small ball with one smaller ball circling it."
+   "art": "A single small ball with one smaller ball circling it, labelled hydrogen. Beside it a water drop with a small arrow showing its hydrogen came from the Big Bang, drawn as a faint burst."
   },
   {
    "term": "Helium",
@@ -1056,7 +1056,7 @@
    "term": "Turn-off point",
    "meaning": "The place on a cluster's graph where the main band stops, because the heavier stars above it have used up their fuel.",
    "example": "The turn-off point sits lower in an older cluster.",
-   "art": "Two bands of dots, with the top of the older one cut off."
+   "art": "A graph of a star cluster: dots forming a diagonal band, the top of the band cut off where heavier stars have gone. A second band for an older cluster cut off lower. Labels: turn-off, older."
   },
   {
    "term": "Nebula",
@@ -1080,7 +1080,7 @@
    "term": "Brown dwarf",
    "meaning": "A ball of gas heavier than a planet but too light to fuse ordinary hydrogen.",
    "example": "A brown dwarf has between about 13 and 80 times Jupiter's mass.",
-   "art": "A dim brown ball between a planet and a star, with masses marked."
+   "art": "A dim brown ball between a bright star and a large planet, drawn in size order, each with a mass bar. Labels: planet, brown dwarf, star; the bar shows 13 to 80 times Jupiter."
   },
   {
    "term": "Meteorite",
@@ -1116,7 +1116,7 @@
    "term": "Neutron",
    "meaning": "A tiny particle found in the centre of an atom.",
    "example": "A neutron star is made almost only of neutrons.",
-   "art": "A small atom with its tiny centre opened up to show its parts."
+   "art": "A small atom cut open to show a tiny centre made of balls: some marked proton, some marked neutron, grey ones in the middle. A neutron star drawn beside it as a ball of neutron grey. Label: neutron."
   },
   {
    "term": "Neutron star",
@@ -1170,7 +1170,7 @@
    "term": "Magnetar",
    "meaning": "A neutron star with an extremely strong magnetic field.",
    "example": "A giant flare from a magnetar in 2004 CE may have made some heavy atoms.",
-   "art": "A small star with curved lines of force and a burst of light."
+   "art": "A small star with curved magnetic lines drawn out around it and a burst of light leaving one side. A few heavy atoms drawn from the burst. Label: magnetar flare."
   },
   {
    "term": "Galaxy",
@@ -1194,7 +1194,7 @@
    "term": "Dust",
    "meaning": "Tiny grains of rock, soot and ice between the stars that dim the light behind them.",
    "example": "Dust blocks visible light from the centre of the Milky Way.",
-   "art": "A faint star seen through a cloud of small specks."
+   "art": "A faint star seen through a cloud of small specks of dust, the star drawn dim and orange behind them, a clear patch beside it. A line of sight arrow from the viewer. Label: dust."
   },
   {
    "term": "Spiral arm",

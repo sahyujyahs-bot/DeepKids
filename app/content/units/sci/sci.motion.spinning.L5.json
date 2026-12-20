@@ -902,13 +902,13 @@
    "term": "Muscle",
    "meaning": "A part of the body that pulls by getting shorter.",
    "example": "The muscle at the front of your arm bends your elbow.",
-   "art": "An arm with a muscle."
+   "art": "A bare arm drawn in side view with the upper-arm muscle at the front shown in red, shortened, and the forearm bent up at the elbow. A small arrow shows the muscle pulling. Labels: muscle, shortens."
   },
   {
    "term": "Joint",
    "meaning": "The place where two bones meet and turn.",
    "example": "The elbow is a joint that acts as the pivot of the forearm.",
-   "art": "An elbow bending."
+   "art": "A bare arm drawn in side view with the elbow circled. Three views: forearm straight, half bent, fully bent, each pivoting at the elbow shown as a small dot. Label: elbow joint."
   },
   {
    "term": "Centre of mass",
@@ -944,13 +944,13 @@
    "term": "Angular momentum",
    "meaning": "The amount of spin a thing has. It stays the same unless a turning force acts from outside.",
    "example": "A skater's angular momentum stays the same when she pulls her arms in.",
-   "art": "A skater with arms out and in."
+   "art": "PERSON: A skater in a spin on one skate, two views side by side: arms stretched out with a slow curved arrow, then arms pulled in with a faster curved arrow. Labels: arms out, arms in."
   },
   {
    "term": "Energy",
    "meaning": "A number that scientists count to follow how things move and heat. Science has no final answer to what energy is.",
    "example": "Pulling a skater's arms in uses energy from her muscles.",
-   "art": "A sun and an arrow."
+   "art": "A bent arm with the upper-arm muscle shown in red, a thick arrow labelled energy flowing into the muscle from a plate of food at the left, and a small curved arrow showing the arm pulling in. Simple diagram."
   },
   {
    "term": "Energy of motion",
@@ -1040,7 +1040,7 @@
    "term": "Neutron star",
    "meaning": "The collapsed core of a giant star, with more mass than the Sun in a ball about 20 kilometres across.",
    "example": "A neutron star can spin many times each second.",
-   "art": "A tiny ball beside a city."
+   "art": "A tiny dark ball with a spinning arrow around it, placed beside the outline of a city skyline for size, with a thin ruler line showing about 20 kilometres across. Label: neutron star."
   },
   {
    "term": "Pulsar",

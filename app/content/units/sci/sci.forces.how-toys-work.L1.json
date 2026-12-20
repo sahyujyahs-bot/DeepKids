@@ -273,8 +273,8 @@
   ],
   "art": [
    "A girl and her little brother in a flat on a rainy day, a chopping board leaned on books, and a red ball rolling to the door.",
-   "A paper cup curving round on the floor towards a smiling grandmother's feet.",
-   "A red and yellow wooden top spinning upright on the floor, a grandmother holding the string.",
+   "PERSON: a paper cup lying on its side on a floor, rolling in a curve towards a grandmother's sandalled feet seen at the top of the picture, with a dotted curved path.",
+   "PERSON: a red and yellow wooden top spinning upright on the floor, a grandmother's hand holding the string that was wound round it, with short curved spin lines around the top and a plain floor.",
    "A boy holding two paper cups and a roll of tape, with a paper cup and a bottle on the floor beside him."
   ]
  },
@@ -1420,7 +1420,7 @@
      }
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Make the Cup Roll Straight\": 2 or 3 paper cups or plastic cups, sticky tape, sheet of paper, tray-and-books slope from the slope test, teddy or a doll. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: two or three paper cups, a roll of tape, a sheet of paper, a tray-and-books slope, and a soft teddy waiting at the bottom."
   }
  ],
  "worksheets": [

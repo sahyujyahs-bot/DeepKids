@@ -26,31 +26,31 @@
    "term": "Terminator",
    "meaning": "The line between the lit part of the Moon and its dark part. On the Moon it is the place where it is sunrise or sunset.",
    "example": "On a half Moon the terminator is a straight line down the middle of the Moon.",
-   "art": "A half Moon with a straight line down the middle marking the edge of the light."
+   "art": "A half Moon with a straight line down the middle marking the edge of the light. Light half on the right, dark half on the left. Labels: terminator, lit, dark."
   },
   {
    "term": "Lunar day",
    "meaning": "One day and night on the Moon, from one sunrise to the next. It lasts about 29 and a half Earth days.",
    "example": "Near the Moon's equator a place has about two weeks of sunlight and then about two weeks of darkness.",
-   "art": "A Moon with a bright half and a dark half and a long arrow going round it."
+   "art": "A Moon with a bright half and a dark half, and a long curved arrow going round it. Sun rays from the left. Labels: day, night, one lunar day."
   },
   {
    "term": "Lunar dawn",
    "meaning": "Sunrise on the Moon, when the terminator passes a place and the Sun first comes up over its horizon.",
    "example": "Chandrayaan-3 landed at lunar dawn, with the Sun low in the sky.",
-   "art": "A small lander on grey ground with the Sun just above the horizon and long shadows."
+   "art": "A small lander on grey ground with the Sun just above the horizon, and long dark shadows stretching across the ground. Label: lunar dawn."
   },
   {
    "term": "Moon's age",
    "meaning": "The number of days since the last new Moon.",
    "example": "A Moon that is 7 days old is a half Moon, lit on the right when seen from India.",
-   "art": "A calendar page with a new Moon on day 0 and growing shapes along the days."
+   "art": "A calendar page with a new Moon on day 0, then growing Moon shapes along days 1 to 7. Label: Moon's age, days since new Moon."
   },
   {
    "term": "Synodic month",
    "meaning": "The time from one new Moon to the next. It is about 29 and a half days.",
    "example": "The Indian calendar's lunar month is a synodic month, about 29 or 30 days.",
-   "art": "A ring of eight Moon shapes with a note, 29 and a half days."
+   "art": "A ring of eight Moon shapes, from new to full and back, with a note in the middle: 29 and a half days. Label: synodic month."
   },
   {
    "term": "Slanting light",
@@ -62,19 +62,19 @@
    "term": "Highlands",
    "meaning": "The bright, rough, high ground of the Moon. It is covered in craters and is older than the dark plains.",
    "example": "The bright parts of the Moon that we see are mostly highlands.",
-   "art": "A grey rough landscape of crowded craters."
+   "art": "A grey rough landscape of crowded craters, bright and high, with overlapping rims. Label: highlands, older."
   },
   {
    "term": "Maria",
    "meaning": "The dark, flat plains on the Moon. Maria is the Latin word for seas. They are lava that flooded out long ago, and not water. One plain is a mare.",
    "example": "The dark patches that people see as a hare or a face are maria.",
-   "art": "A Moon with big dark patches labelled as lava plains."
+   "art": "A Moon with big dark patches. Labels point to the dark patches: lava plains (maria), not water. A bright rough area is labelled highlands."
   },
   {
    "term": "Crater",
    "meaning": "A round bowl-shaped hole in the Moon's ground, made when a rock from space hit it.",
    "example": "A crater has a raised rim and may have a peak in its middle.",
-   "art": "A round crater cut in half to show a bowl, a rim and a central peak."
+   "art": "A round crater cut in half to show a bowl shape, a raised rim and a central peak. Labels: rim, bowl, central peak."
   },
   {
    "term": "Rule of thumb",
@@ -86,13 +86,13 @@
    "term": "Tide",
    "meaning": "The slow rise and fall of the sea each day, caused mainly by the Moon's pull.",
    "example": "On a beach in Chennai, the water edge moves in and out twice a day.",
-   "art": "A beach at high tide and at low tide on two panels."
+   "art": "A beach at high tide on one panel and at low tide on another, with the water edge near the palm trees in the first and far out in the second. Labels: high tide, low tide."
   },
   {
    "term": "High tide and low tide",
    "meaning": "High tide is when the sea is at its highest on the shore. Low tide is when it is at its lowest.",
    "example": "A fishing boat sits on wet sand at low tide and floats at high tide.",
-   "art": "A boat on sand and the same boat floating."
+   "art": "A fishing boat on wet sand on the left panel and the same boat floating on the right panel. Labels: low tide, high tide."
   },
   {
    "term": "Tidal bulge",
@@ -104,25 +104,25 @@
    "term": "Spring tide",
    "meaning": "A tide with an extra-high high tide and an extra-low low tide. It comes at new Moon and full Moon.",
    "example": "Spring tides have nothing to do with the spring season. The name means 'spring up'.",
-   "art": "A tide pole showing a big difference between high and low."
+   "art": "A tide pole with markings showing a big difference between the highest and lowest water levels. Label: spring tide."
   },
   {
    "term": "Neap tide",
    "meaning": "A tide with a small difference between high and low. It comes at the half Moons.",
    "example": "At neap tide a beach hardly seems to move.",
-   "art": "A tide pole showing a small difference between high and low."
+   "art": "A tide pole showing a small difference between the highest and lowest water levels. Label: neap tide."
   },
   {
    "term": "Libration",
    "meaning": "A slow nodding and rocking of the Moon that lets us see a little round its edges, so over time we see more than half of its surface.",
    "example": "Because of libration, we can see about 59 out of every 100 parts of the Moon's surface.",
-   "art": "The Moon seen five times, each tilted slightly differently."
+   "art": "The Moon seen five times in a row, each tilted slightly differently, with a faint outline of the edge area seen. Label: libration."
   },
   {
    "term": "Reflectivity",
    "meaning": "How much of the light falling on a thing it sends back. The Moon sends back only about 12 parts in every 100.",
    "example": "The Moon is about as dark as a tarred road, yet it looks bright against the night.",
-   "art": "A grey disc with 12 small dots of light bouncing off it out of 100."
+   "art": "A grey disc with 12 small dots of light bouncing off it out of 100 arriving dots. A tarred road beside it for comparison. Labels: arrives, bounces back."
   },
   {
    "term": "Lander",
@@ -485,7 +485,7 @@
    "A girl on a flat rooftop at dusk looking through binoculars at a huge golden full Moon over a water tank, with her grandmother beside her.",
    "A woman with a survey chain walking across a flat field at dawn, with long shadows of tiny ridges and old walls.",
    "A crowd around an old television in a flat, cheering, with a girl at the edge holding binoculars.",
-   "A half Moon over a terrace at sunset with long black crescent shadows inside the craters along the line between light and dark, and three bright mountain tops floating beyond it."
+   "A half Moon over a flat terrace at sunset, with long black crescent shadows inside the craters along the line between light and dark, and three bright mountain tops floating beyond the line."
   ]
  },
  "roots": {

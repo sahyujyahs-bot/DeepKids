@@ -319,7 +319,7 @@
      "explanation": "Decoherence explains why we cannot detect the mix. It does not explain why one result happens and not another. Penrose suggests gravity plays a part, which is not yet tested."
     }
    ],
-   "art": "A single photon in an empty tube with a neat wave around it, beside a cricket ball surrounded by a swarm of tiny dots bouncing off it.",
+   "art": "Left: a single photon in a dark, empty glass tube with a neat wave around it. Right: a cricket ball surrounded by a swarm of tiny dots bouncing off it from all sides. Labels: 'photon: nothing to disturb it', 'ball: many links leak away'.",
    "context": "This card explains why big things do not seem to follow quantum rules.",
    "tier": "opt"
   },
@@ -361,7 +361,7 @@
      "explanation": "A living cell is warm and wet, so quantum links should leak away in far less than a millionth of a second. They ask for proof that the links last long enough to do a job."
     }
    ],
-   "art": "A robin with a small compass needle drawn beside their eye, and a zoom-in to a protein holding two linked electrons.",
+   "art": "A European robin with a small compass needle drawn beside its eye, and a zoom-in to a protein holding two linked electrons, drawn as two small dots joined by a wavy line. Labels: 'robin', 'protein', 'linked electrons'.",
    "context": "This card asks whether living beings use quantum effects, and separates what is supported from what is guessed.",
    "tier": "opt"
   },
@@ -603,7 +603,7 @@
    "Padmavathi akka's threads touch, and the photons do not. Which of the physicists' three ideas sounds most likely to you, and what would you want to test?"
   ],
   "art": [
-   "A handloom in a front room in Kanchipuram with blue lengthwise threads, a shuttle of yellow thread, and green cloth growing on the roller.",
+   "A handloom in a front room in Kanchipuram with blue lengthwise threads, a shuttle of yellow thread, and bright green cloth growing on the roller. A thread basket on the floor. Warm lamp light, silk shining.",
    "A boy holding up one banded red and white ikat thread, and a girl holding one plain blue thread and one plain yellow thread against a window.",
    "Two tiny photons far apart over a map, with a faint question mark where a joining thread might be."
   ]
@@ -895,7 +895,7 @@
    "term": "Many-worlds view",
    "meaning": "The view that every result happens, each in its own branch of the world, and each copy of the scientist sees one.",
    "example": "A coin toss in which one branch sees heads and another sees tails.",
-   "art": "A path that splits into two paths, each with a small figure at the end."
+   "art": "PERSON: A path that splits into two branching paths, each ending at a small figure of the same scientist. One sees a coin showing heads, the other sees tails. Labels: 'heads', 'tails', 'every result happens'."
   },
   {
    "term": "Pilot wave",
@@ -949,7 +949,7 @@
    "term": "Cryptochrome",
    "meaning": "A protein in the eyes of some birds that may help them sense the Earth's magnetic field.",
    "example": "European robins are tested for it, and the full chain is still being worked out.",
-   "art": "A robin with a small compass needle drawn near their eye."
+   "art": "A European robin perched on a branch, with a small compass needle drawn near the eye and a faint zoom circle showing a light-sensitive protein in the eye. Labels: 'robin', 'cryptochrome', 'magnetic field'."
   },
   {
    "term": "Antimatter",

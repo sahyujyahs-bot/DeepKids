@@ -4,7 +4,7 @@
  "level": 4,
  "summary": {
   "text": "A mynah sits on a bare power wire and comes to no harm. A person who touches the same wire while standing on wet ground can be killed. In this lesson a small, safe model with two cells shows that current passes through a body only when the body is part of a complete loop. You learn why water makes the loop easy, how little current disturbs a heart, and how fuses, earth wires and trip switches cut it. Each safety rule you know then gets its reason.",
-  "art": "A mynah on a single overhead wire above a rainy street, and below it a three-pin plug lying on a dry table with its long top pin marked."
+  "art": "A mynah standing on a single overhead wire above a rainy street. Below, a three-pin plug lying on a dry table with its long top pin marked by an arrow. Labels: ONE WIRE, EARTH PIN."
  },
  "intro": {
   "hook": "Ask a grown-up to show you a three-pin plug that is not in a socket. Look at the pins without plugging it in. A fan or a mixer runs on two wires. So what is the third pin for, and why is it longer and thicker than the other two?",
@@ -524,7 +524,7 @@
   "art": [
    "A flooded village lane in Kuttanad with houses on raised steps, a duck paddling past a gate, and a woman in orange gloves on a wooden boat beside a transformer pole.",
    "A white-throated kingfisher on a single wire, and in a thought bubble a large fruit bat with one wing reaching to a second wire.",
-   "An open pocket notebook with several pencil circles, each passing through a tiny figure and a tiny transformer."
+   "An open pocket notebook with several pencil circles drawn on the page, each loop passing through a tiny figure and a tiny transformer. A pencil rests across the notebook."
   ]
  },
  "how_we_found_out": {
@@ -856,7 +856,7 @@
    "term": "ECG",
    "meaning": "A machine that draws the electric signals of the heart as a wavy line.",
    "example": "A doctor puts small pads on the chest and the ECG draws one peak for each heartbeat.",
-   "art": "A strip of paper with a line of regular peaks and a chest with pads."
+   "art": "A strip of paper with a wavy line of regular peaks, one peak for each heartbeat, and beside it a chest drawn with small round pads stuck on. A wire runs from the pads to a small machine. Label: ECG."
   },
   {
    "term": "Electricity board",

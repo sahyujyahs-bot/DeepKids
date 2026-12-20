@@ -262,7 +262,7 @@
    ],
    "perspectives": [],
    "one_view": "Doppler radar is everyday engineering, and its readings are checked against other ways of measuring speed.",
-   "art": "A weather radar dome sending waves into a spiral cyclone, with returning waves coloured to show winds blowing towards and away from the radar.",
+   "art": "A weather radar dome on the coast sending waves into a spiral cyclone. The returning waves are coloured: red where winds blow away from the radar and blue where winds blow towards it. A small key shows the colours.",
    "context": "This card shows the Doppler effect used with radio waves to measure the speed of cars, cricket balls and storm winds.",
    "tier": "opt"
   },
@@ -647,19 +647,19 @@
    "term": "Warning sound",
    "meaning": "A sound made on purpose to tell people nearby that there is a danger and they should act.",
    "example": "A fire alarm is a warning sound that tells everyone to leave a building.",
-   "art": "A fire alarm bell on a school wall with sound waves spreading from it."
+   "art": "A red fire alarm bell on a school wall with curved sound lines spreading from it in all directions. A small exit sign and a staircase sit beside it. Label: warning sound."
   },
   {
    "term": "Siren",
    "meaning": "A loud sound that rises and falls, used to tell people to make way or to take shelter.",
    "example": "An ambulance siren tells drivers to move to the side.",
-   "art": "An ambulance with sound waves spreading round it."
+   "art": "A white ambulance with a flashing red light, seen from the side. Round curved sound lines spread out all round the vehicle, equally on both sides. Label: siren."
   },
   {
    "term": "Fire alarm",
    "meaning": "A device that sounds a loud warning when it senses smoke or fire.",
    "example": "In a school, the fire alarm tells everyone to walk to the stairs.",
-   "art": "A round alarm on a ceiling with waves spreading out."
+   "art": "A round white fire alarm fixed to a classroom ceiling, seen from below. Curved sound lines spread out from it in rings. A faint smoke curl rises beside it. Label: fire alarm."
   },
   {
    "term": "Emergency",
@@ -671,25 +671,25 @@
    "term": "Vibration",
    "meaning": "A very quick shaking to and fro.",
    "example": "A guitar string makes a sound because it vibrates.",
-   "art": "A string shown as a blur with small arrows either side."
+   "art": "A guitar string shown as a blur at the middle, with a sharp line on each side showing how far it moves. Small arrows on both sides show the to-and-fro movement. Label: vibration."
   },
   {
    "term": "Sound wave",
    "meaning": "A pattern of squeezes passed from one bit of air to the next, which carries a sound.",
    "example": "A siren's sound travels through the air as a sound wave.",
-   "art": "A line of air particles with squeezed and stretched places."
+   "art": "A long line of air particles drawn as dots, with some places where the dots are squeezed close and some places where they are stretched apart. A wave line above shows the same pattern. Label: sound wave."
   },
   {
    "term": "Pitch",
    "meaning": "How high or low a sound is.",
    "example": "A whistle has a high pitch and a drum has a low pitch.",
-   "art": "A high whistle drawn above a low drum."
+   "art": "A small silver whistle drawn high on the page with fine close waves, and a big drum drawn below with wide slow waves. A pitch arrow runs between them. Labels: high pitch, low pitch."
   },
   {
    "term": "Frequency",
    "meaning": "The number of vibrations or waves each second.",
    "example": "A note of 1,000 hertz has 1,000 vibrations each second.",
-   "art": "A wavy line with a count of waves marked for one second."
+   "art": "A wavy line drawn along one second on a clock. A bracket marks one wave and a count of waves under it shows how many fit in one second. A small clock at the side reads one second. Label: frequency."
   },
   {
    "term": "Hertz",
@@ -701,7 +701,7 @@
    "term": "Loudness",
    "meaning": "How strong a sound seems to your ears.",
    "example": "A fire alarm has more loudness than a whisper.",
-   "art": "A small speaker and a large speaker with different sized sound waves."
+   "art": "A small speaker with small gentle sound waves, and a large speaker next to it with much larger waves. A plain table holds them. Labels: soft, loud."
   },
   {
    "term": "Speed of sound",
@@ -725,7 +725,7 @@
    "term": "Source",
    "meaning": "The thing that makes a sound or a wave.",
    "example": "A siren is the source of the sound you hear.",
-   "art": "A siren with waves leaving it in all directions."
+   "art": "A round siren on a post with sound waves spreading from it equally in all directions as rings. A small star on the siren marks it. Label: source."
   },
   {
    "term": "Listener",
@@ -737,7 +737,7 @@
    "term": "Doppler effect",
    "meaning": "The change in the pitch heard when a source and a listener move towards or away from each other.",
    "example": "A siren sounds higher as it comes towards you and lower as it goes away.",
-   "art": "An ambulance with waves crowded in front and spread behind."
+   "art": "An ambulance moving to the right. In front of it the waves are close together and behind it they are spread apart. A small ear on the right hears a higher note. Labels: crowded, spread out."
   },
   {
    "term": "Approach",
@@ -767,25 +767,25 @@
    "term": "Ultrasound",
    "meaning": "Sound that is too high in pitch for people to hear.",
    "example": "A doctor uses ultrasound to look at a baby before birth.",
-   "art": "A small probe on a stomach with waves going in."
+   "art": "A small probe held on a rounded surface with sound waves going in as short lines. A small screen beside it shows a grey picture. Label: ultrasound."
   },
   {
    "term": "Radio waves",
    "meaning": "A kind of light that we cannot see, used to carry signals.",
    "example": "A police speed gun sends out radio waves.",
-   "art": "A tower with curved lines spreading out."
+   "art": "A tall radio tower with curved lines spreading from it in rings. A small car and a house at the edge of the lines. Label: radio waves."
   },
   {
    "term": "Radar",
    "meaning": "A machine that sends out radio waves and listens to the echo to find where something is and how fast it moves.",
    "example": "Radar on the coast watches cyclones and shows how fast the winds are moving.",
-   "art": "A radar dish turning with waves bouncing off a distant cloud."
+   "art": "A radar dish turning on a tower at the coast, with waves going out and bouncing back off a far cloud in the sky. Returning wave lines are drawn with arrows. Label: radar."
   },
   {
    "term": "Cyclone",
    "meaning": "A huge storm of wind and rain that spins round a calm centre.",
    "example": "Cyclones form over the Bay of Bengal and the Arabian Sea.",
-   "art": "A swirl of clouds seen from above over the sea."
+   "art": "A swirl of white clouds seen from above over blue sea, with a calm round eye in the middle and spiral arms round it. A coastline at the edge. Label: cyclone."
   },
   {
    "term": "Blood vessel",
@@ -803,67 +803,67 @@
    "term": "Red shift",
    "meaning": "A change in light from a moving source that makes it redder when the source moves away.",
    "example": "The light of most far galaxies shows a red shift.",
-   "art": "A rainbow with its lines shifted towards the red end."
+   "art": "A rainbow band with its dark lines moved a little to the red end, with small arrows pointing to the red side. A faint reference band above shows the lines before they moved. Label: red shift."
   },
   {
    "term": "Blue shift",
    "meaning": "A change in light that makes it bluer when the source moves towards us.",
    "example": "The Andromeda galaxy shows a blue shift.",
-   "art": "A rainbow with its lines shifted towards the blue end."
+   "art": "A rainbow band with its dark lines moved a little to the blue end, with small arrows pointing to the blue side. A faint reference band above shows the lines before they moved. Label: blue shift."
   },
   {
    "term": "Spectrum",
    "meaning": "Light spread out into its separate colours in order.",
    "example": "A rainbow is a spectrum of sunlight.",
-   "art": "A band of colours from red to violet."
+   "art": "A glass prism at the left. A white ray goes in and a band of colours from red to violet comes out at the right. The colours are in order. Label: spectrum."
   },
   {
    "term": "Supersonic",
    "meaning": "Faster than the speed of sound.",
    "example": "A fighter aircraft can fly supersonic.",
-   "art": "An aircraft with a cone of waves behind it."
+   "art": "An aircraft flying to the right with a cone of waves behind it, wider as it goes back. The nose is at the point of the cone and the aircraft is ahead of its own waves. Label: supersonic."
   },
   {
    "term": "Shock wave",
    "meaning": "A very thin wall of air where the pressure jumps suddenly, made when waves pile up.",
    "example": "A supersonic aircraft drags a shock wave behind it.",
-   "art": "A cone of squeezed air behind a jet."
+   "art": "A jet at the right with a thin cone of squeezed air behind it, drawn as a dark tight line and light grey rings. Pressure arrows show a sudden jump across the line. Label: shock wave."
   },
   {
    "term": "Sonic boom",
    "meaning": "The loud bang heard when the shock wave from a supersonic thing passes by.",
    "example": "A sonic boom rattled windows across a city.",
-   "art": "A cone of waves sweeping over a town with a loud bang symbol."
+   "art": "A cone of waves sweeping over a small town, with houses below. A loud bang symbol, a spiked star, on the ground where the cone touches. Windows show small shaking lines. Label: sonic boom."
   },
   {
    "term": "Mach number",
    "meaning": "A thing's speed divided by the speed of sound in the air around it.",
    "example": "At Mach 2 an aircraft moves at twice the speed of sound.",
-   "art": "A jet with a label of Mach 2 beside it."
+   "art": "A fighter jet flying right with a label Mach 2 beside it. A small ruler under it compares the jet speed with the sound speed, twice as long. Label: Mach 2."
   },
   {
    "term": "Pressure",
    "meaning": "How hard air pushes on each square of a surface.",
    "example": "A sound wave squeezes the air, which raises the pressure for an instant.",
-   "art": "Air particles crowded together in a squeezed place."
+   "art": "A box of air particles drawn as dots. In the middle the dots are crowded close together. Elsewhere they are spread out. Arrows show the pushing. Label: pressure, squeezed place."
   },
   {
    "term": "Wake",
    "meaning": "The trail of waves left behind a moving thing.",
    "example": "A boat leaves a V-shaped wake on a lake.",
-   "art": "A boat on a lake with a V of ripples behind it."
+   "art": "A small boat on a calm lake seen from above. A V of ripples spreads out behind it like a wedge. The boat is at the point of the V. Label: wake."
   },
   {
    "term": "Mass",
    "meaning": "How much stuff something is made of.",
    "example": "An ambulance has far more mass than a bicycle.",
-   "art": "A bicycle and an ambulance on a balance."
+   "art": "A two-pan balance. A big white ambulance sits on the low pan, and a bicycle sits on the high pan. The beam leans to the ambulance side. Label: more mass."
   },
   {
    "term": "Energy",
    "meaning": "A word scientists use for something that stays the same when things change and makes things happen.",
    "example": "A sound carries a little energy that shakes your eardrum.",
-   "art": "A sound wave shaking an eardrum."
+   "art": "A sound wave drawn as curved lines coming into the ear canal and reaching a thin skin, the eardrum, shown shaking. A small arrow beside the skin shows its movement. Label: eardrum."
   },
   {
    "term": "Orbit",
@@ -899,13 +899,13 @@
    "term": "Gravity",
    "meaning": "The pull that makes things fall and keeps planets going round the Sun.",
    "example": "A dropped spoon falls because of gravity.",
-   "art": "A spoon falling to the floor with an arrow pointing down."
+   "art": "A spoon dropping from a hand-height to the floor with a downward arrow beside it. The Earth is drawn at the bottom as a pull. Label: gravity."
   },
   {
    "term": "Light",
    "meaning": "A kind of wave that our eyes can see, which comes from lamps and the Sun.",
    "example": "Light from a torch crosses a room.",
-   "art": "A torch beam crossing a dark room."
+   "art": "A torch lit in a dark room, with a clear beam crossing the room to a wall. Dust specks sparkle in the beam. Label: light."
   },
   {
    "term": "Doppler shift compensation",
@@ -1236,7 +1236,7 @@
      "think": "Which would you pick for your own warning, and why?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Which sound do you notice first? A test of warning sounds\": grown-up's voice or a phone tone app, paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A tidy flat-lay on a plain table: a phone showing a tone app, a sheet of paper with a drawing, and coloured pencils. Bright, simple notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",

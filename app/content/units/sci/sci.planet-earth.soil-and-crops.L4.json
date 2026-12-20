@@ -32,7 +32,7 @@
    "term": "Loam",
    "meaning": "A soil with a good mix of sand, silt, clay and humus. Humus is the dark, crumbly part of soil that comes from rotted leaves and roots. Loam drains well and still holds water that roots can use.",
    "example": "Many vegetable gardens and fruit orchards are planted in loam.",
-   "art": "A cut-away of a garden bed with dark crumbly loam, roots running through it and a worm in a gap."
+   "art": "Cut-away side view of a garden bed: dark, crumbly brown loam with visible small gaps and crumbs, several pale roots threading through it, and one earthworm resting in a gap. Soil surface with green seedlings on top. Label: loam."
   },
   {
    "term": "Topsoil",
@@ -62,19 +62,19 @@
    "term": "Evaporation",
    "meaning": "Water turning into an invisible gas and rising into the air.",
    "example": "Wet clothes dry on a line because the water in them evaporates.",
-   "art": "A wet shirt on a line with wavy lines rising from it into the sunlight."
+   "art": "A wet cotton shirt hanging from a washing line in bright sun. Wavy pale lines rise from the shirt into the air, the sun large in the upper corner. The lower half of the shirt looks darker and wetter than the dry top. Label: evaporation."
   },
   {
    "term": "Mulch",
    "meaning": "A cover of straw, dry leaves, husk or similar material laid on top of soil to slow down evaporation.",
    "example": "Farmers lay paddy straw or sugarcane leaves between rows of vegetables.",
-   "art": "A vegetable bed in a line of rows, with golden straw laid between the rows and damp dark soil showing where the straw is lifted."
+   "art": "Side view of a vegetable bed with neat rows of green seedlings. Golden paddy straw is laid thickly between the rows; at one spot the straw is lifted to show dark damp soil beneath, while bare soil in another corner looks pale and dry. Label: mulch."
   },
   {
    "term": "Wilting",
    "meaning": "When a plant droops because her cells have lost water.",
    "example": "A tomato plant in a pot droops in the afternoon sun when the soil is dry.",
-   "art": "A drooping tomato plant on one side of the picture and the same plant upright after watering on the other."
+   "art": "Two matching pots side by side. Left: a tomato plant with limp, drooping leaves in dry, pale soil under strong sun. Right: the same plant with upright leaves after watering, soil dark and damp. Small arrow from left to right. Label: wilting."
   },
   {
    "term": "Nitrogen",
@@ -98,19 +98,19 @@
    "term": "Root nodule",
    "meaning": "A small round swelling on the root of a legume, where helper bacteria live.",
    "example": "On a pulled-up groundnut plant, the nodules look like tiny beads on the roots.",
-   "art": "A pulled-up bean plant with white soil-brown roots and small round bumps on the roots, one cut open to show a pink inside."
+   "art": "A pulled-up groundnut or bean plant held with its roots showing: pale brown roots dotted with small round bumps like beads. One bump is cut open to show a pink inside. Soil crumbs cling to the roots. Label: root nodule."
   },
   {
    "term": "Nitrogen fixation",
    "meaning": "Changing nitrogen gas from the air into a form that plants can use. Some bacteria can do this work. People can do it in factories.",
    "example": "Bacteria in a bean's root nodules fix nitrogen.",
-   "art": "Air nitrogen going into a root nodule as two joined dots and coming out as a loose useful nitrogen taken up by the plant."
+   "art": "Diagram in three parts left to right: air with paired nitrogen atoms drawn as two joined dots, an arrow into a root nodule on a bean root, then single nitrogen taken up into the plant as loose dots drifting up the stem. Label: nitrogen fixation."
   },
   {
    "term": "Crop rotation",
    "meaning": "Growing different crops one after another in the same field, instead of the same crop every time.",
    "example": "A farmer grows rice, then black gram, then rice again.",
-   "art": "Four fields in a circle, each with a different crop, with arrows showing the order year by year."
+   "art": "Four square fields arranged in a circle, each a different crop (rice, black gram, and two others in clear colours), with curved arrows linking them in order around the circle and the labels year 1, year 2, year 3, year 4. Label: crop rotation."
   },
   {
    "term": "Fallow",
@@ -122,7 +122,7 @@
    "term": "Salinity",
    "meaning": "How much salt there is in soil or water.",
    "example": "Seawater has high salinity. Rainwater has almost none.",
-   "art": "A white crust of salt on the surface of a dry field next to a bucket of seawater."
+   "art": "Two things side by side: on the left a dry, cracked field surface with a white crust of salt on top, on the right a steel bucket of seawater with small wave marks. A short matching colour link between them. Label: salinity."
   },
   {
    "term": "Acidic and alkaline",
@@ -134,19 +134,19 @@
    "term": "Intercropping",
    "meaning": "Growing two or more crops together in the same field in the same season.",
    "example": "Many farmers in Karnataka grow ragi with a row of red gram in between.",
-   "art": "A field with rows of ragi and a row of tall red gram plants between them."
+   "art": "Top-down view of a Karnataka field: several rows of low ragi plants with feathery tops, and between each pair of rows a single row of taller red gram plants with yellow flowers. Two crops clearly different in height and colour. Label: intercropping."
   },
   {
    "term": "Alluvial soil",
    "meaning": "A rich soil of sand, silt and clay that rivers carry down and leave on their plains and deltas.",
    "example": "The wheat and rice fields of the Ganga plain grow on alluvial soil.",
-   "art": "A river with brown water spreading silt over a flat green plain."
+   "art": "A wide river with brown, silty water winding across a flat green plain of rice fields. Brown silt spreads out over the plain from the river banks in a fan shape. Small label: silt. Label: alluvial soil."
   },
   {
    "term": "Weed",
    "meaning": "A plant that grows where the farmer did not plant it, and takes water, nutrients and light from the crop.",
    "example": "A farmer cuts weeds from between the rows of young wheat with a khurpi.",
-   "art": "A row of young plants with a few weeds between them and a khurpi beside them."
+   "art": "A row of young wheat plants in dark soil with a few weeds of different shape growing between them, and a small hand hoe, the khurpi, with a curved blade and wooden handle lying on the soil beside the row. Label: weed."
   }
  ],
  "explanations": [
@@ -191,7 +191,7 @@
     "A farmer waters a field after the soil has begun to dry, not while it is still full, so the roots also get air."
    ],
    "perspectives": [],
-   "art": "A soil cross-section showing three sorts of water in three colours: water draining down through big gaps, water as a thin film around grains with a root hair drinking it, and water pressed tight to a clay flake.",
+   "art": "Soil cross-section in three coloured zones: big gaps with blue water draining downward with arrows; grains with a thin green film of water and a root hair drinking it; a flat clay flake with orange water pressed tight to its surface. Labels: drains away, roots can use, held tight.",
    "context": "How can a soil have water in it and still not give any to a plant? This card explains the three kinds of water in soil.",
    "tier": "opt"
   },
@@ -402,7 +402,7 @@
     "Researchers studying nitrogen-fixing bacteria on the aerial roots of the Oaxaca maize."
    ],
    "perspectives": [],
-   "art": "A fertiliser factory with tall pipes on one side and a bean field with nodules on the other, with a question mark above a rice plant growing its own tiny nitrogen helpers.",
+   "art": "Split picture. Left: a fertiliser factory with tall pipes and chimneys. Right: a bean field with a pulled-up plant showing root nodules. In the middle a rice plant with a question mark above it and tiny dotted bacteria drawn on its roots. Label: ?",
    "context": "Where does most of the nitrogen in our food come from, and what might change? This card also says what scientists do not know yet.",
    "tier": "opt"
   }

@@ -558,7 +558,7 @@
   "art": [
    "A muddy school ground with two teams of seven women leaning back on a thick coir rope, a red ribbon hanging exactly over the centre line, and a crowd watching.",
    "A close view of an old woman's hand and a girl's hand resting on a taut, hard rope.",
-   "Two pairs of feet side by side: one pair sunk heel-deep and turned sideways in a pit of mud, the other flat on the slippery surface with a skid mark behind."
+   "Two pairs of bare feet side by side. Left pair: sunk heel-deep and turned sideways in a mud pit with mud pushed up around them. Right pair: flat on a slippery wet surface with a long skid mark behind the heels."
   ]
  },
  "how_we_found_out": {
@@ -760,13 +760,13 @@
    "term": "Drag",
    "meaning": "The push of air or water that holds back a thing moving through it.",
    "example": "A cyclist feels the push of the air on her chest. That is drag.",
-   "art": "A cyclist with arrows of air pushing back against her chest."
+   "art": "PERSON: A cyclist seen side-on moving right, with several arrows of air pushing back (pointing left) against her chest and front wheel. Label: 'drag'. Simple figure."
   },
   {
    "term": "Top speed",
    "meaning": "The speed at which the forces on a moving thing come into balance, so that it stops speeding up.",
    "example": "A cyclist who pushes with 30 newtons reaches a top speed when the air pushes back with 30 newtons.",
-   "art": "A cyclist with an arrow forward and an equal arrow back."
+   "art": "A bicycle moving right with one thick arrow pointing forward at the back wheel labelled '30 N' and an equal thick arrow pointing back from the air at the front labelled '30 N'. Label: 'top speed'."
   },
   {
    "term": "Tension",
@@ -784,7 +784,7 @@
    "term": "Tug of war",
    "meaning": "A contest in which two teams pull on the opposite ends of a rope.",
    "example": "Vadamvali, the Onam tug of war in Kerala, is a tug of war.",
-   "art": "Two teams leaning back on a long rope, with a flag at the centre."
+   "art": "PERSON: Two teams of simple figures leaning back on opposite ends of a long thick coir rope, with a red flag tied at its centre above a line on a muddy ground. Equal pulls, the flag still."
   },
   {
    "term": "Grip",
@@ -856,7 +856,7 @@
    "term": "Inner ear",
    "meaning": "The part of the ear deep inside the head. It has sensors that detect the lean and the motion of your head.",
    "example": "The sensors of the inner ear help you stay upright when you walk along a narrow wall.",
-   "art": "A cut-away head with a small spiral and canals deep inside the ear."
+   "art": "A side view of a head with a cut-away showing the inner ear deep inside: a small snail-shaped spiral and three looped canals. Label: 'inner ear'. An arrow points to the canals. The rest of the head is a pale outline."
   },
   {
    "term": "Structure",
@@ -892,7 +892,7 @@
    "term": "Energy",
    "meaning": "What makes things move, heat up or change. Science can measure it and has no final answer to what energy is.",
    "example": "A moving cyclist has energy, and so does a hot cup of tea.",
-   "art": "A cyclist and a cup of hot tea, each with small arrows."
+   "art": "A bicycle and a steel tumbler of hot tea side by side. Wavy motion lines trail behind the bicycle wheel and wavy steam rises from the tea, each with a small curved arrow. Label: 'energy'."
   },
   {
    "term": "Velocity",
@@ -904,7 +904,7 @@
    "term": "Inertia",
    "meaning": "The way a thing keeps its motion, whether still or moving, until a force changes it.",
    "example": "Passengers lean forward when a bus brakes, because their bodies keep moving.",
-   "art": "Passengers in a bus leaning forward as it brakes."
+   "art": "PERSON: Side view of a bus braking, with short arrows at the wheels pointing back and several seated passengers tilting forward with a curved arrow at their heads pointing ahead. Simple figures."
   },
   {
    "term": "Relativity",

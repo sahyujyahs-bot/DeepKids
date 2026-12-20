@@ -471,7 +471,7 @@
   "art": [
    "A cattle shed at dawn with villagers gathered, and an old woman squatting alone to study paw prints in the mud.",
    "A young scientist kneeling with a cotton swab and a sample tube while a girl watches over her shoulder.",
-   "A tigress with a notched ear walking away along a forest path at dusk, leaving prints in soft mud and a few hairs on a tree trunk."
+   "A tigress with a notched ear walking away along a forest path at dusk, leaving paw prints in soft mud and a few hairs caught on a tree trunk. Warm low light."
   ]
  },
  "how_we_found_out": {
@@ -775,7 +775,7 @@
    "term": "Evidence",
    "meaning": "Facts that help to show whether a claim is true.",
    "example": "A footprint, a photo and a DNA match are all pieces of evidence.",
-   "art": "Three small pieces of evidence on a table."
+   "art": "Three pieces of evidence on a table: a footprint cast in clay, a printed photograph, and a card with a strip of DNA bands. Each has a small label: 'footprint', 'photo', 'DNA match'."
   },
   {
    "term": "Match",
@@ -853,13 +853,13 @@
    "term": "Neanderthal",
    "meaning": "A kind of early human who lived in Europe and western Asia long ago and has died out. Many people today carry a little Neanderthal DNA.",
    "example": "Scientists read a Neanderthal genome from bones.",
-   "art": "A skull next to a modern human skull."
+   "art": "Two skulls side by side: a long low Neanderthal skull with a heavy brow ridge, and a modern human skull with a high round forehead. Labels: 'Neanderthal', 'modern human'."
   },
   {
    "term": "Genetic determinism",
    "meaning": "The mistaken idea that a person's DNA alone fixes their body, abilities and behaviour.",
    "example": "Height depends on many places in the genome and also on food, illness and sleep in childhood.",
-   "art": "A scale with DNA on one side and life on the other."
+   "art": "A wall height chart with one tall mark, and four arrows pointing at it: a DNA ribbon, a plate of food, a thermometer for illness and a pillow for sleep. Label: 'not DNA alone'."
   },
   {
    "term": "Trait",
@@ -871,7 +871,7 @@
    "term": "Chimera",
    "meaning": "One individual whose body is built from cells with two different genomes, usually because two early embryos merged.",
    "example": "After a bone marrow transplant, a person's blood may hold the donor's DNA.",
-   "art": "A body outline with two colours of cells inside."
+   "art": "A body outline with cells of two colours inside, mostly blue with some orange, and a magnified circle showing the two kinds mixed together. Label: 'two genomes'."
   },
   {
    "term": "Embryo",

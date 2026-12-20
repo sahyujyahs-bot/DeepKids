@@ -141,7 +141,7 @@
      "explanation": "Enemy release is real in some cases and weak in others. Often what matters more is that people have already disturbed the land, which opens room for a newcomer."
     }
    ],
-   "art": "Two panels: a rabbit in Spain surrounded by a lynx, an eagle, a fox and snow, and a rabbit in Australia surrounded only by open grass and sunshine.",
+   "art": "Two panels. Left: a rabbit in Spain surrounded by a lynx, an eagle, a fox and snow. Right: a rabbit in Australia on open grass in sunshine with none of these.",
    "context": "This card explains why the same animal multiplied in Australia and was held down at home.",
    "tier": "req"
   },
@@ -344,7 +344,7 @@
      "explanation": "A small share of newcomers cause most extinctions on islands. Nobody can tell in advance which ones, so caution about every new arrival is wise."
     }
    ],
-   "art": "A market basket with tomato, chilli, potato and guava, each with a tiny tag showing a ship and the words 'arrived after 1500'.",
+   "art": "A market basket holding a tomato, a chilli, a potato and a guava, each with a tiny tag showing a ship and the words 'arrived after 1500'.",
    "context": "This card questions the words we use for species that people have moved.",
    "tier": "opt"
   },
@@ -359,7 +359,7 @@
    ],
    "perspectives": [],
    "one_view": "These successes and failures are on record. The engineering lesson that came from them, to test for years first, is agreed.",
-   "art": "Two panels: a huge warty toad sitting unbothered in a sugarcane field full of beetles, and a small striped beetle eating a parthenium leaf.",
+   "art": "Two panels. Left: a huge warty cane toad sitting unbothered in a sugarcane field full of beetles. Right: a small striped beetle eating a parthenium leaf. Labels: CANE TOAD, BEETLE.",
    "context": "This card shows what people learned about using one species to control another.",
    "tier": "rec"
   },
@@ -382,7 +382,7 @@
      "explanation": "The long gap may also be an accident of how the plant counts years, kept because nothing removed it. Nobody yet knows how a bamboo keeps time for half a century."
     }
    ],
-   "art": "A hillside of bamboo in flower with pear-shaped fruits falling, rats on the ground among the fruit, and a small rice terrace below.",
+   "art": "A hillside of bamboo in flower, with pear-shaped fruits falling to the ground, rats on the ground among the fruit, and a small rice terrace below the hill.",
    "context": "This card gives an Indian example of a natural rise and crash, driven by a plant's timing.",
    "tier": "rec"
   },
@@ -575,7 +575,7 @@
    "A steep path under tall bamboo with green pear-shaped fruits scattered on the ground and a girl about to kick one.",
    "An old woman on a doorstep sorting ginger roots into a bamboo basket, with a rat running along the roof beam above her.",
    "A young woman student setting a line of small cage traps along the edge of a field at dusk.",
-   "A foot parting dead bamboo leaves to show a thick carpet of tiny green shoots.",
+   "A foot in a sandal parting dead bamboo leaves on the forest floor to show a thick carpet of tiny green shoots coming up between the stems. Fallen pear-shaped fruit lies beside it.",
    "A girl holding one bamboo fruit in both hands and looking across hills of dry, flowering bamboo."
   ]
  },
@@ -759,7 +759,7 @@
    "term": "Birth",
    "meaning": "The start of a new young one's life outside the body of the mother.",
    "example": "Each time a doe gives birth, the number of rabbits goes up.",
-   "art": "A rabbit doe with several tiny pink young in a nest of fur."
+   "art": "A rabbit doe sitting at the edge of a nest of fur, with several tiny pink young curled up inside it. Soft lines of fur around them. Label: BIRTH."
   },
   {
    "term": "Litter",
@@ -825,7 +825,7 @@
    "term": "Burrow",
    "meaning": "A hole or tunnel in the ground that an animal digs or uses as a home.",
    "example": "A bilby sleeps in a burrow by day.",
-   "art": "A bilby at the mouth of a burrow in red sand."
+   "art": "A bilby sitting at the mouth of a burrow dug in red sand, with a dark tunnel opening behind her and a trail of sand in front. Label: BURROW."
   },
   {
    "term": "Drought",
@@ -843,7 +843,7 @@
    "term": "Virus",
    "meaning": "A tiny packet of genes in a coat. A virus can make copies only inside a living cell. Scientists still argue about whether viruses are alive.",
    "example": "The myxoma virus lives inside rabbit cells and is carried by mosquitoes.",
-   "art": "A round shape with spikes on its coat, drawn beside a rabbit's cell."
+   "art": "A round virus shape with spikes on its coat, drawn beside a rabbit's cell, much bigger than the virus. An arrow shows the virus entering the cell. Labels: VIRUS, CELL."
   },
   {
    "term": "Host",
@@ -885,13 +885,13 @@
    "term": "Native",
    "meaning": "Living in a place naturally, from long before people arrived.",
    "example": "The bilby is native to Australia.",
-   "art": "A bilby sitting in red desert sand."
+   "art": "A bilby sitting in red desert sand under a clear sky, with a few small tufts of dry grass and her long ears upright. A small map of Australia in the corner. Label: NATIVE."
   },
   {
    "term": "Mast year",
    "meaning": "A year when all the plants of one species in a region make seed together, after years of making little or none.",
    "example": "A mautam is a mast year for the bamboo of Mizoram.",
-   "art": "Bamboo hills covered in fruit with rats running below."
+   "art": "Bamboo hills covered in green fruit, with rats running below on the ground among the fallen fruit. Fruit hangs from the stems and lies thick on the slope. Label: MAST YEAR."
   },
   {
    "term": "Famine",

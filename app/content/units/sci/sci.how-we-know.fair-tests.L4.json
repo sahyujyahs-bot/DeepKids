@@ -99,7 +99,7 @@
    "term": "Valid test",
    "meaning": "A test is valid if it really measures what your question asks about, and not something else.",
    "example": "Timing a spinner's fall tells you how fast it falls. It does not tell you how pretty the spinner is, so it cannot answer a question about beauty.",
-   "art": "A ruler measuring a spinner's fall time, with a tick mark."
+   "art": "A paper spinner with two wings falling from a stool beside a ruler, with a stopwatch showing its time and a tick mark. Beside it a crossed-out label 'how pretty?'. Labels: 'time of fall'."
   },
   {
    "term": "Conclusion",
@@ -147,7 +147,7 @@
    "term": "Blind test",
    "meaning": "A test in which the person measuring does not know which thing they are measuring, so hope cannot bend the result.",
    "example": "A helper times the drops without being told which wing length each spinner has.",
-   "art": "A helper with a blindfold holding a stopwatch and a spinner hidden in a bag."
+   "art": "Three paper spinners with different wing lengths, each hidden inside a numbered paper bag with the label taped over, a stopwatch and a notebook on a table. Label: 'blind test'. No people."
   },
   {
    "term": "Air resistance",

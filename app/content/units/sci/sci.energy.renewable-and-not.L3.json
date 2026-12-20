@@ -149,7 +149,7 @@
      "explanation": "Rules given by Guru Jambheshwar in 1485 CE forbid cutting green trees. People collect only dead wood. By such rules a dry land has kept its khejri trees for more than 500 years."
     }
    ],
-   "art": "Two pictures of the same hillside: in one, a few stumps among many trees with saplings growing, and in the other, many stumps and no saplings.",
+   "art": "Two pictures of the same hillside. In the left one, a few stumps among many standing trees, with saplings growing. In the right one, many stumps and no saplings at all. Labels: slower, faster.",
    "context": "This card pushes against the two-box idea: whether a source lasts depends on how fast we take.",
    "tier": "req"
   },
@@ -285,7 +285,7 @@
      "explanation": "Smoke from wood and dung fires inside a home harms the lungs of whoever cooks, and of small children nearby. Renewable is not the same as healthy."
     }
    ],
-   "art": "A dome-shaped gobar gas tank beside a cowshed, with a pipe running to a kitchen stove showing a blue flame.",
+   "art": "A dome-shaped gobar gas tank beside a cowshed. A pipe runs from the dome to a kitchen stove showing a blue flame. A cow stands at the shed door and dung cakes dry on the wall.",
    "context": "This card covers fuels from recently living beings, and shows that microbes do the work in a gobar gas tank.",
    "tier": "opt"
   },
@@ -341,7 +341,7 @@
      "explanation": "Clean energy and wild beings can both be served. Wires can be buried or marked where rare birds fly, and parks can be built on land that is already damaged."
     }
    ],
-   "art": "A dam with a bright town below it on one side and, on the other side, the tops of trees and a hut roof showing above the water of the reservoir.",
+   "art": "A dam seen from the side. On the left a bright town lies below it. On the right, behind the dam, the reservoir water covers the land, with only treetops and a hut roof showing above the water.",
    "context": "This card looks at who pays for renewable energy, so that the word 'clean' is not taken to mean 'free of harm'.",
    "tier": "rec"
   },
@@ -674,8 +674,8 @@
   ],
   "art": [
    "A small house in Thoothukudi at dusk with a kerosene lantern on the step, a girl with a notebook, a small boy, a woman in work overalls and a man in a lorry driver's shirt.",
-   "An ancient swamp of tall, strange plants under a bright Sun, drawn inside the outline of a lump of coal.",
-   "A grandmother on a cot, and behind her a memory picture of white salt heaps beside flat pans of sea water.",
+   "An ancient swamp of tall, strange plants under a bright Sun, drawn inside the outline of a lump of coal. The coal outline is black and shiny. Notebook style.",
+   "A memory picture inside a round cloud: white salt heaps beside flat pans of sea water. In front of the cloud, a cot stands empty with a folded blanket. Warm colours, no people.",
    "A girl staring at a glowing bulb, with a faint wind turbine reflected on one side of the glass and a faint coal heap on the other."
   ]
  },
@@ -805,7 +805,7 @@
    "term": "Renewable",
    "meaning": "A kind of energy source that nature fills up again soon, in days, seasons or a few years.",
    "example": "The monsoon fills the river again every year, so water for a small dam is renewable.",
-   "art": "A river low in April and full in July, drawn side by side."
+   "art": "Two river scenes side by side: on the left a river low in April, mostly dry, with cracked mud banks. On the right the same river full to its banks in July. Same bridge in both. Labels: April, July."
   },
   {
    "term": "Non-renewable",
@@ -859,7 +859,7 @@
    "term": "Swamp",
    "meaning": "Wet land where water stays all year and plants grow thickly.",
    "example": "Coal began in warm swamps where tall plants fell into the water and were buried.",
-   "art": "A warm swamp with tall plants and a fallen trunk in dark water."
+   "art": "A warm swamp with tall strange plants rising from dark still water. A fallen trunk lies half under the water in the foreground. Mist and green light, no animals. Label: swamp."
   },
   {
    "term": "Pressure",
@@ -871,7 +871,7 @@
    "term": "Reserve",
    "meaning": "The amount of a fuel that people have found and can dig up at a price worth paying.",
    "example": "A coal reserve is always smaller than the coal in the ground, because some is too deep or too costly to reach.",
-   "art": "A cutaway of the ground with a small part of the coal outlined as the reserve."
+   "art": "A cutaway of the ground showing layers, with a black seam of coal in it. A small part of the seam is outlined with a bright line and tagged reserve. The rest of the coal is shaded dim."
   },
   {
    "term": "Peat",
@@ -901,7 +901,7 @@
    "term": "Unit of electricity",
    "meaning": "The amount of electricity that an electricity bill counts. One unit is 1,000 watt-hours.",
    "example": "A 1,000 watt iron that runs for one hour uses one unit.",
-   "art": "An electricity meter with a small iron beside it and a clock at one hour."
+   "art": "An electricity meter on a wall showing a number dial, with a small clothes iron placed next to it. Beside them a round clock with its hands at one hour. Plain background. Label: unit."
   },
   {
    "term": "Solar cooker",
@@ -985,7 +985,7 @@
    "term": "Carbon dioxide",
    "meaning": "A gas with no colour and no smell. It is given off when anything containing carbon burns, and it holds back heat in the air.",
    "example": "Burning one litre of petrol puts about 2.3 kilograms of carbon dioxide into the air.",
-   "art": "A scooter with grey puffs rising and an arrow marked heat held back."
+   "art": "A scooter in side view with grey puffs rising from its exhaust. Above the puffs an arrow turns back down towards the Earth, labelled heat held back. Notebook style."
   },
   {
    "term": "Methane",
@@ -1021,13 +1021,13 @@
    "term": "Thorium",
    "meaning": "A heavy metal found in beach sands of Kerala, Tamil Nadu and Odisha. India plans to use it as nuclear fuel one day.",
    "example": "The dark sand on some Kerala beaches holds thorium.",
-   "art": "A beach with dark streaks of sand in the waves."
+   "art": "A beach with a wave rolling in and dark streaks of heavy sand lying along the wet shore. Coconut palms on the dune behind. Bright day. Label: thorium sand."
   },
   {
    "term": "Power station",
    "meaning": "A place where energy from a fuel, falling water, wind or sunlight is turned into electricity.",
    "example": "The power station at Thoothukudi burns coal brought by ship.",
-   "art": "A power station with tall chimneys beside a harbour."
+   "art": "A coal power station with tall chimneys sending up smoke, standing beside a harbour. A cargo ship is moored at the quay. Label: power station."
   },
   {
    "term": "Electricity",
@@ -1039,13 +1039,13 @@
    "term": "Store of energy",
    "meaning": "Anything that keeps energy until we need it.",
    "example": "A charged battery, a tank of water high on a hill and a heap of coal are all stores of energy.",
-   "art": "A battery, a hill tank and a coal heap, each with a label."
+   "art": "Three stores of energy side by side: a charged battery, a water tank on a hill, and a heap of coal. Each has a short label. Notebook style, plain background."
   },
   {
    "term": "Battery",
    "meaning": "A store that keeps energy in chemicals and gives it out as electricity.",
    "example": "A home inverter battery keeps the lights on during a power cut.",
-   "art": "An inverter with a battery beside a home bulb."
+   "art": "A home inverter with a battery standing beside it on the floor. A wire runs from the inverter to a glowing bulb on the wall of the room. Simple notebook style. Label: inverter."
   },
   {
    "term": "Pumped storage",
@@ -1069,7 +1069,7 @@
    "term": "Sacred grove",
    "meaning": "A patch of forest that a community protects, where nobody cuts or hunts.",
    "example": "Kavu in Kerala and devarakadu in Karnataka are sacred groves.",
-   "art": "A small forest patch with old trees and a stone at the centre."
+   "art": "A small forest patch of old tall trees with a plain stone shrine set at its centre. The patch is green and protected, with grassland all round it. Label: sacred grove."
   },
   {
    "term": "Tonne",

@@ -51,7 +51,7 @@
    "term": "Voluntary muscle",
    "meaning": "A muscle that you move when you choose to. Voluntary muscles are joined to bones.",
    "example": "The biceps in your upper arm is a voluntary muscle. You decide when to lift a tumbler.",
-   "art": "An arm lifting a steel tumbler, with the upper arm muscle shaded."
+   "art": "PERSON: A simple side view of an arm lifting a steel tumbler towards the mouth, the upper-arm muscle shaded red. Label: biceps."
   },
   {
    "term": "Involuntary muscle",
@@ -153,7 +153,7 @@
    "term": "Reproductive organs",
    "meaning": "The organs that make it possible to have a baby. In a male they are the testes and the penis. In a female they are the ovaries, the fallopian tubes, the uterus and the vagina.",
    "example": "An ovary releases an egg. A testis makes sperm.",
-   "art": "Two plain outline diagrams, one of the female reproductive organs and one of the male, each with label lines."
+   "art": "Two plain outline diagrams side by side, the female reproductive organs on the left (ovary, tube, uterus, vagina) and the male on the right (testis, penis), each with thin label lines. Labels: ovary, uterus, testis."
   }
  ],
  "explanations": [
@@ -284,7 +284,7 @@
     "The ovaries and the testes work for the reproductive system and for the hormone system."
    ],
    "perspectives": [],
-   "art": "A body outline with five organs circled, throat, pancreas, thigh bone, diaphragm and kidney, each circle drawn half in one colour and half in another.",
+   "art": "A body outline with five organs circled (throat, pancreas, thigh bone, diaphragm, kidney). Each circle is drawn half in one colour and half in another, to show it works for two systems. Short labels.",
    "tier": "rec"
   },
   {
@@ -505,7 +505,7 @@
    "What else do you do that is harder to do straight after running? Why?"
   ],
   "art": [
-   "A dusty kabaddi court marked with white lines behind a village ration shop near Thanjavur, two teams of girls facing each other at evening.",
+   "A dusty kabaddi court marked with scuffed white lines in front of a village ration shop near Thanjavur at evening, long shadows, one slipper lying by the midline. No people.",
    "A ten-year-old girl in a school sports shirt crossing the middle line at a run, mouth open in a gasp, while a young woman coach raises a whistle.",
    "The same girl sitting under a wall clock at home with her cheeks puffed, holding her breath, while her grandmother shells peas beside her.",
    "A small girl standing very still at the back of the court with her eyes half closed, breathing slowly, while the others wait.",
@@ -1512,7 +1512,7 @@
      "context": "This is the last step of Say It While You Swallow. You write down what you noticed and what you wonder."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Say It While You Swallow: three things to notice in your throat\": your own throat, notebook and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A tidy flat-lay on a plain table: an open notebook with a simple side-view sketch of a throat showing two tubes (air and food), and a pencil beside it. Bright, simple, clear notebook style."
   },
   {
    "id": "a2",

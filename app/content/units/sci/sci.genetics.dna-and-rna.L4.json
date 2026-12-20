@@ -270,7 +270,7 @@
      "explanation": "They answer that the code and information words are more than loose talk. The codon table really is a code in the exact sense of the word, and treating DNA as information has led to real medicines."
     }
    ],
-   "art": "A DNA helix in the centre with four thought bubbles around it showing a book, a blueprint of a house, a recipe card and a set of organ pipes, each with a small crack drawn across it.",
+   "art": "A DNA double helix in the centre with four thought bubbles around it holding a book, a house blueprint, a recipe card and a set of organ pipes. A thin crack runs across each bubble. Label: 'each comparison breaks'.",
    "context": "This card says plainly that the everyday words for DNA are comparisons, and shows where each stops being true.",
    "tier": "rec"
   },
@@ -407,7 +407,7 @@
      "explanation": "RNA is too delicate and too hard to make without living cells. They propose that cycles of simple chemical reactions came first, on mineral surfaces, perhaps at hot vents in the sea floor. Information molecules came later."
     }
    ],
-   "art": "A single RNA strand folded into a compact shape cutting another strand, beside a faint drawing of a hot vent on a dark sea floor with a question mark.",
+   "art": "A single RNA strand folded into a compact blob cutting through another short strand, drawn with a small gap. Beside it a faint drawing of a hot vent on a dark sea floor with a bold question mark.",
    "context": "This card shows that RNA is more than a messenger, and gives one leading idea, not yet proved, about the first life.",
    "tier": "opt"
   },
@@ -461,7 +461,7 @@
      "explanation": "Edited genes in wild plants, insects or other animals could spread in ways nobody can call back. They ask for great caution before any release."
     }
    ],
-   "art": "A pair of molecular scissors poised at one rung of a DNA ladder, and beside it a balance scale with a medicine bottle on one side and a question mark on the other.",
+   "art": "A pair of molecular scissors poised over one rung of a DNA ladder. Beside it a balance scale with a medicine bottle on one pan and a question mark on the other pan.",
    "context": "This card brings the story to today: we can read and change DNA, and people disagree about what should be done with that power.",
    "tier": "opt"
   }
@@ -618,8 +618,8 @@
   ],
   "art": [
    "A front-room tailoring shop with a woman chalking round a brown paper pattern and a curly-haired girl sitting on the cutting table.",
-   "A school notebook and an order book side by side, showing two handwritings with the same slope and the same looped Tamil letter.",
-   "One paper pattern in the centre with several very different finished blouses around it.",
+   "Two pages side by side: a school notebook page and a tailor's order book page, both written in handwriting of the same slope, with the same looped Tamil letter circled in each.",
+   "One brown paper pattern in the centre, with four finished blouses of different colours, sleeves and embroidery around it, and a thin arrow from the pattern to each.",
    "A woman tracing a new paper pattern from a worn old one while a girl watches closely."
   ]
  },

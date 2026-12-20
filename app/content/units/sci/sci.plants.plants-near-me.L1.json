@@ -387,8 +387,8 @@
    "Is there a plant near your home that nobody planted? How do you think they got there?"
   ],
   "art": [
-   "A small peepal plant with four heart-shaped, long-tipped leaves growing from a crack high on a painted wall.",
-   "A koel sitting on a window ledge with a fig tree and a temple pond in the distance.",
+   "A small peepal plant with four heart-shaped, long-tipped leaves growing from a crack high up on a painted wall, with a few specks of soil in the crack and a blue sky above.",
+   "A koel sitting on a window ledge, with a large fig tree and a temple pond in the distance, and a few red figs on the branches near her.",
    "A girl watering a tiny peepal in an old paint tin while a watchman holds a ladder and a spoon."
   ]
  },
@@ -1767,7 +1767,7 @@
      "parent": "A seed can start to grow anywhere that has a little soil, water and light."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"My plant count: land plants, water plants and plants nobody planted\": paper and a pencil, crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a sheet of paper with three columns labelled Land, Water and Nobody planted, crayons and a pencil."
   },
   {
    "id": "a2",
@@ -1863,7 +1863,7 @@
      "parent": "Press the fibre and look for the air gaps. Say that air in the fibre helps the coconut float."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Will a coconut float? Test six things in a bucket\": bucket or a wide bowl of water, dry coconut, lemon, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a bucket of water, a dry coconut floating, a lemon sinking, and a sheet of paper and a pencil."
   },
   {
    "id": "a3",
@@ -2012,7 +2012,7 @@
      "parent": "Some plants near you are strong poisons, such as oleander (arali), castor seeds and datura. 'From a plant' does not mean 'safe'. For a serious illness, see a doctor."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Ask a healer, and make a plant safety poster\": big sheet of paper, crayons or markers, grown-up who knows about plants. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a big sheet of paper with a drawn poster of safe and unsafe plants, crayons and markers."
   }
  ],
  "projects": [
@@ -2227,7 +2227,7 @@
      "parent": "The project shows that shoots lean to light. It cannot tell us what a plant feels. Wash your hands after touching the damp tissue and seeds."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Which way do the shoots lean? A seven-day sprout box\": 2 tablespoons of whole moong seeds, steel bowl, small plastic cup or a steel katori, kitchen tissue or a clean cotton cloth, shoe box with a lid, scissors, ruler and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: whole moong seeds in a steel bowl, a small cup, kitchen tissue, a shoebox with a lid and a side hole, scissors and a ruler."
   }
  ],
  "challenges": [
@@ -2339,7 +2339,7 @@
     "A roof of overlapping smooth panels, each one tilted, so that rain washes the dust down."
    ],
    "your_turn": "Now invent your own panel that sheds water and carries away dust. Test it with five drops. What did you find?",
-   "art": "A tidy flat-lay on a plain table of everything for \"A self-cleaning panel: make dust roll away in the rain\": 4 postcard-sized pieces of thick paper or card, stub of candle, little cooking oil on a cloth, piece of foil and a piece of a plastic bag, turmeric powder or atta, teaspoon and a cup of water, tray and two books. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: four postcard-sized pieces of card, a candle stub, a cloth with oil, a piece of foil, a plastic bag piece, turmeric powder, a teaspoon and a cup of water, a tray tilted on two books."
   }
  ],
  "games": [

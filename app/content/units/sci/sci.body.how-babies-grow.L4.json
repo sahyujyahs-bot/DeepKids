@@ -63,13 +63,13 @@
    "term": "Embryo",
    "meaning": "A baby in the first eight weeks of growing, while the main parts of the body are being laid down.",
    "example": "At week four, an embryo is a small curved shape with a beating heart.",
-   "art": "A tiny curled embryo with a small heart bump and arm buds, drawn beside a grain of rice for size."
+   "art": "A tiny curled embryo with a small heart bump and arm buds, drawn large beside a grain of rice for size, on a plain pale background. Labels: 'embryo' and 'rice grain'."
   },
   {
    "term": "Foetus",
    "meaning": "A baby from the ninth week of growing until birth. By then every main part has begun, and the baby mostly grows bigger.",
    "example": "A foetus kicks, swallows and hears long before birth.",
-   "art": "A curled foetus floating in the womb with the cord running to the placenta."
+   "art": "A curled foetus floating in the womb with the cord running to the placenta, drawn as a cut-away with a clear bag of fluid. Labels: 'cord', 'placenta'. Soft pink and blue colours."
   },
   {
    "term": "Programmed cell death",
@@ -81,7 +81,7 @@
    "term": "Organiser",
    "meaning": "A small group of cells in an embryo that sends signals telling nearby cells what to become. Hilde Mangold found the first one, in work published in 1924.",
    "example": "A piece of organiser tissue moved to the wrong place made a second body start to grow there.",
-   "art": "A tiny newt embryo with a small patch marked on its back and an arrow to a second body axis."
+   "art": "A tiny newt embryo with a small patch on its back marked in colour, and an arrow from the patch to a second small body axis growing out to the side. Labels: 'organiser', 'second body'."
   },
   {
    "term": "Placenta",
@@ -123,7 +123,7 @@
    "term": "Identical twins",
    "meaning": "Two babies who began as one ball of cells that split in two early on. They have the same genes.",
    "example": "Identical twins look alike, but they have different fingerprints.",
-   "art": "A ball of cells splitting into two balls, and two small babies growing from them."
+   "art": "A ball of cells splitting into two balls, and two small babies growing from the two balls with arrows. Three steps from left to right. Labels: 'one ball', 'two balls', 'twins'."
   }
  ],
  "explanations": [

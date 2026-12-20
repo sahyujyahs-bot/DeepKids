@@ -108,7 +108,7 @@
      "explanation": "Give a child a real tool that is small enough for their hand, show each movement slowly, and stay close. A child trusted with a real tool learns to respect the tool."
     }
    ],
-   "art": "Two tomatoes on a board: a blunt knife squashing one and sliding sideways, a sharp knife cutting cleanly into the other.",
+   "art": "Two tomatoes on a wooden board: left, a blunt knife with a thick edge squashing one and sliding sideways with a curved arrow; right, a sharp thin-edged knife cutting cleanly into the other. Labels: blunt, sharp.",
    "context": "This card gives the two sides of a real argument about knives, and what both sides agree on.",
    "tier": "opt"
   },
@@ -197,7 +197,7 @@
      "explanation": "Platelets sense a torn edge, change their own shape and call other platelets with chemical signals. Platelets sense and respond, as every living cell does. Some scientists prefer to call this an automatic chemical reaction."
     }
    ],
-   "art": "Four small pictures in a row: a fresh cut with red blood, round platelets piling into a plug, a net of threads over the plug, and a brown scab with new pink skin under it.",
+   "art": "Four small pictures in a row, left to right: a fresh cut with red blood, round platelets piling into a plug, a net of threads over the plug, and a brown scab with new pink skin under it. Labels under each.",
    "context": "This card explains how the body stops bleeding and grows new skin without being told.",
    "tier": "opt"
   },
@@ -245,7 +245,7 @@
      "explanation": "He was the first to grow the tetanus bacteria alone, away from other germs. With Emil von Behring he showed in 1890 that blood from a protected animal could protect another. The first Nobel Prize in Medicine, in 1901, went to Behring alone, for this kind of treatment with blood from protected animals. Kitasato was left out."
     }
    ],
-   "art": "A muddy nail lying in garden soil with a magnifying circle showing tiny rod-shaped bacteria in the soil, and next to the nail a rusty spoon in a dry drawer with no bacteria.",
+   "art": "A muddy nail lying in garden soil with a magnifying circle showing tiny rod-shaped bacteria in the soil, and next to it a rusty spoon in a dry drawer with no bacteria. Labels: soil, rust only.",
    "context": "This card corrects a common belief about rust, and explains why a deep or dirty cut needs a doctor.",
    "one_view": "Scientists agree on where tetanus bacteria live and how a tetanus injection protects, so only one honest view exists. The old saying about rust is the common mix-up, and the card says why it is wrong.",
    "tier": "rec"
@@ -469,7 +469,7 @@
    ],
    "perspectives": [],
    "one_view": "Balance and tipping are measured and agreed. You can test them with a pencil and a doll.",
-   "art": "A tall cupboard with its bottom drawers pulled out and tipping forward, beside a round-bottomed Thanjavur doll rocking back upright with a dot marking its low balance point.",
+   "art": "A tall cupboard with its bottom drawers pulled out and tipping forward with a curved arrow, beside a round-bottomed Thanjavur doll rocking back upright with a dot marking its low balance point.",
    "context": "This card explains why tall or top-heavy things fall on people, and how a famous Indian toy shows the same idea.",
    "tier": "rec"
   },
@@ -547,7 +547,7 @@
      "explanation": "No design replaces skill and attention. A guard can also make a user careless. They teach respect for the bare tool first."
     }
    ],
-   "art": "Round-tipped school scissors, a peeler with its blade in a slot, a pressure cooker with its safety valve marked, and a three-pin plug with the long pin marked.",
+   "art": "Four safe tools in a row: round-tipped school scissors, a peeler with its blade in a slot, a pressure cooker with its safety valve marked by a small circle, and a three-pin plug with the long pin marked.",
    "context": "This card shows how tools are designed so that a mistake does not become an injury.",
    "tier": "opt"
   }
@@ -846,7 +846,7 @@
    "term": "aruvamanai",
    "meaning": "A curved blade fixed upright on a wooden board. The cook holds the board still with a foot and moves the food against the blade.",
    "example": "Many kitchens in Tamil Nadu and Kerala have an aruvamanai for cutting brinjal and pumpkin. In Bengal the same tool is a boti.",
-   "art": "A cook sitting on the floor with a foot on a board and a curved blade standing up."
+   "art": "PERSON: A cook sitting on the kitchen floor with one foot holding a wooden board steady, a tall curved blade (aruvamanai) fixed upright on the board, and a pile of cut vegetables to the side. Simple scene, no detailed face."
   },
   {
    "term": "skin",
@@ -858,13 +858,13 @@
    "term": "cut",
    "meaning": "A place where the skin has been opened along a line.",
    "example": "A paper can give a cut on your finger. A cut can bleed.",
-   "art": "A fingertip with a thin red line on it."
+   "art": "A big close-up of a fingertip seen from the front with a thin red line across the skin, tiny drops of blood along the line, and a small label cut. Plain background, bright and simple."
   },
   {
    "term": "germs",
    "meaning": "Living beings too small to see. Some of them can make you ill.",
    "example": "Germs can sit on a dirty knife or on soil. Washing with clean water carries them away.",
-   "art": "A tiny dot-like group of germs on a fingertip, drawn very large."
+   "art": "A big fingertip seen from the front, with a magnifying circle showing a small cluster of tiny round germs on the skin, drawn very large. Label: germs. A scale bar does not appear. Bright and simple."
   },
   {
    "term": "nerve endings",
@@ -912,7 +912,7 @@
    "term": "bacteria",
    "meaning": "A kind of living being, too small to see. Some bacteria make us ill. Many are helpful.",
    "example": "Curd is made with helpful bacteria. Tetanus is made by harmful bacteria in soil.",
-   "art": "A few round and rod-shaped bacteria, drawn very large, beside a dot of soil."
+   "art": "A magnifying circle drawn beside a pinch of soil, showing a few round and rod-shaped bacteria drawn very large, with a label: bacteria. The tiny soil dot stands next to the circle. Simple clear style."
   },
   {
    "term": "tetanus",
@@ -990,7 +990,7 @@
    "term": "blister",
    "meaning": "A small bubble on the skin, filled with clear liquid. The body makes it to cover a burn.",
    "example": "A burn can make a blister. Leave the blister alone. Popping it lets germs in.",
-   "art": "A fingertip with a small clear bubble."
+   "art": "A big close-up of a fingertip with a small clear bubble raised on the skin, filled with clear liquid, and a pink ring around the bubble. Label: blister. Plain background, bright and simple."
   },
   {
    "term": "fuel",
@@ -1050,7 +1050,7 @@
    "term": "risk",
    "meaning": "The chance that something will cause harm. It has two parts: how likely the harm is, and how bad it would be.",
    "example": "A cut with a plastic knife has a small risk. Lifting a pot of boiling water has a big risk.",
-   "art": "Two scales, one with a small cut and one with a pot of boiling water."
+   "art": "A picture with two panels, each with a bar for how likely and a bar for how bad: a small paper cut with a short bad bar, and a pot of boiling water with a tall bad bar. Labels: how likely, how bad."
   },
   {
    "term": "safety valve",
@@ -1252,7 +1252,7 @@
     }
    ],
    "problem": "The same push goes into soft dough five times. How deep does it go each time?",
-   "art": "A tidy flat-lay on a plain table of everything for \"Thin edge, thick edge: which goes deepest into dough?\": 2 cups of atta and about three-quarters of a cup of water, steel ruler, steel spoon, thin cotton thread about 40 centimetres long, flat tray or a big steel plate, pencil and the results table. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: a bowl of soft atta dough pressed flat on a tray, a steel ruler, a steel spoon, a long cotton thread with a pencil tied at each end, a measuring cup of atta, a pencil and a results table."
   },
   {
    "id": "e2",
@@ -1482,7 +1482,7 @@
    ],
    "think": "If you could redesign one kitchen tool to be safer, which would it be, and what would you change?",
    "problem": "Where on each tool does the hand belong, and where does it not belong?",
-   "art": "A tidy flat-lay on a plain table of everything for \"Working part, holding part: a tool tour of the kitchen\": paper and a pencil, 6 small paper arrows. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: six kitchen tools in a row, a knife, a peeler, a ladle, a spatula, a rolling pin and a scissor, each with a small paper arrow pointing at the working part and another at the holding part. Pencil and paper."
   },
   {
    "id": "a2",
@@ -1573,7 +1573,7 @@
    ],
    "think": "Which of the three habits do you think is the easiest to forget? How could you remember it?",
    "problem": "Where do the edge, the fingers and the eyes go?",
-   "art": "A tidy flat-lay on a plain table of everything for \"Carry it, pass it, let it fall: practice with pretend tools\": wooden spoon and a ruler, pair of round-tip school scissors, banana. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: a wooden spoon and a ruler laid like pretend knives, a pair of closed round-tip school scissors with a sheet of paper to cut, and a banana lying on a plate. Plain table, each item easy to tell apart."
   },
   {
    "id": "a3",
@@ -1689,7 +1689,7 @@
    ],
    "think": "Why do you think cooling needs so long? What is the water doing to the heat in the skin?",
    "problem": "What do you do first, and next, for a cut and for a burn?",
-   "art": "A tidy flat-lay on a plain table of everything for \"Teddy needs first aid: a cut and a burn\": toy or doll that can get a little wet, 2 small stickers or paper dots, clean cloth, plaster or a strip of cloth with tape, mug of water and a bowl, clock or a phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: a soft toy bear with a red dot sticker on its arm and an orange dot sticker on its paw, a clean cloth, a plaster strip, a mug of water, a bowl and a round clock. Each item easy to tell apart."
   },
   {
    "id": "a4",
@@ -1870,7 +1870,7 @@
    ],
    "think": "A tall cupboard in your home is full. What would you move, and where, to make it steadier?",
    "problem": "Where does the heavy part go so a tall thing does not tip?",
-   "art": "A tidy flat-lay on a plain table of everything for \"Top-heavy box: where should the heavy bag go?\": tall empty cardboard box such as a cereal box, small bag of rice or lentils, masking tape or sticky tape, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: a tall empty cereal box standing next to a small bag of rice, with tape ready and arrows showing three places to put the bag: bottom, middle and top. A pencil and paper with a table of results."
   },
   {
    "id": "a6",
@@ -1944,7 +1944,7 @@
    ],
    "think": "If a visitor came to your kitchen, which of the eight would you tell them about first?",
    "problem": "Where in a kitchen are the sharp, hot and heavy dangers?",
-   "art": "A tidy flat-lay on a plain table of everything for \"A cold-kitchen safety check, with everything off\": paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A hand-drawn kitchen checklist on paper with five boxes for the stove, the knife rack, the cupboard shelf, the floor and the kettle, a few ticks, a pencil and a small drawing of a cold stove. Notebook style."
   }
  ],
  "projects": [
@@ -2152,7 +2152,7 @@
     }
    ],
    "safety": "The blade is only card. A grown-up does all the cutting. Card edges can scratch, so run a finger along them only if a grown-up says so.",
-   "art": "A tidy flat-lay on a plain table of everything for \"A cover for a pretend blade\": strip of stiff card from a box, ruler or wooden spoon, more card and paper, tape, scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: a strip of stiff card shaped like a blade, a wooden spoon handle, a second piece of card folded into a cover that slides over the blade, a roll of tape and scissors. Each item easy to tell apart."
   },
   {
    "id": "c2",
@@ -2242,7 +2242,7 @@
      "caption": "3. Test each design with touch, tap and firm push."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"A cupboard that cannot be tipped by a small poke\": tall cardboard box, heavy bag of rice or lentils, two light bags of cotton or paper, card, tape, wall or a big book. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: a tall cardboard box, a heavy bag of rice placed low in the box, two light bags beside it, a wider card base cut out with a ruler, tape and a big book. Each item easy to tell apart."
   },
   {
    "id": "c3",
@@ -2331,7 +2331,7 @@
     }
    ],
    "safety": "The bag weighs about as much as two water bottles. Stop at once if anything hurts. Never lift more than feels easy.",
-   "art": "A tidy flat-lay on a plain table of everything for \"Carry the heavy bag across the room\": bag with about 2 kilograms of rice, school bag with two straps, cloth or dupatta, broom handle or a long stick, rolling pin or round pencils, friend or a grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: a bag of rice weighing about 2 kilograms, a school bag with two straps, a dupatta cloth folded flat, a broom handle, and three round pencils as rollers. Each item easy to tell apart."
   }
  ],
  "games": [

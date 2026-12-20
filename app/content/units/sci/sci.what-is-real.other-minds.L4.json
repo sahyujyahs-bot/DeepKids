@@ -626,7 +626,7 @@
   "art": [
    "A wet crow on a window grille looking at a plate of murukku, with a girl at the table lifting one hand.",
    "The back of a bill with a child's numbered list: Paati, Me, Crow?, Money plant??, Phone???, Curd.",
-   "A money plant on a sill with every leaf turned towards a rainy window."
+   "A money plant growing from a pot on a windowsill, every one of its leaves turned towards a rain-streaked window with grey monsoon clouds outside."
   ]
  },
  "how_we_found_out": {
@@ -846,7 +846,7 @@
    "term": "Evidence",
    "meaning": "What you have seen, measured or counted that helps show whether an idea is right.",
    "example": "Your score in the Sour Cup test is evidence about how well faces show tastes.",
-   "art": "A score sheet and a magnifying glass."
+   "art": "A paper score sheet with a column of ticks and crosses and a total written at the bottom, with a magnifying glass lying on it over one row. Label the sheet: evidence. Plain notebook style."
   },
   {
    "term": "Blindsight",
@@ -858,7 +858,7 @@
    "term": "Brain scanner",
    "meaning": "A machine that makes pictures of which parts of a brain are active.",
    "example": "A scanner can show which parts of a brain are busy while a person imagines playing tennis.",
-   "art": "A large doughnut-shaped machine beside a bed."
+   "art": "A large doughnut-shaped brain scanner standing beside a narrow bed, with a simple head outline on the bed and one patch of the brain picture shown coloured bright on a small screen beside it. Label: brain scanner."
   },
   {
    "term": "Shared ancestry",
@@ -870,7 +870,7 @@
    "term": "Nerve cell",
    "meaning": "A cell that carries signals in the body. Also called a neuron.",
    "example": "Nerve cells carry the feel of a pinprick from your finger to your brain.",
-   "art": "A cell with long branches carrying a spark."
+   "art": "One nerve cell drawn large, with a round body, branches like a tree on one side and a long fibre carrying a small bright spark away to the right. Label: nerve cell."
   },
   {
    "term": "Sentience",
@@ -882,7 +882,7 @@
    "term": "Declaration",
    "meaning": "A public statement that people sign to say what they hold to be true.",
    "example": "Scientists have signed declarations about animal minds.",
-   "art": "A page with many signatures at the bottom."
+   "art": "A single printed page with a heading line, a few short lines of text, and many different signatures scrawled along the bottom. A pen lies beside it. Label the page: declaration."
   },
   {
    "term": "Reflex",
@@ -894,19 +894,19 @@
    "term": "Pain",
    "meaning": "An unpleasant feeling that warns of harm.",
    "example": "The pain from a thorn makes you pull your foot away.",
-   "art": "A foot with a thorn."
+   "art": "A bare foot stepping on a long thorn, with small zigzag lines around the sole and a small arrow showing the foot pulling away. Label: pain."
   },
   {
    "term": "Painkiller",
    "meaning": "A medicine that eases pain.",
    "example": "A tablet taken for a headache is a painkiller.",
-   "art": "A tablet beside a glass of water."
+   "art": "A single white tablet on a saucer beside a steel glass of water on a table. A small label: painkiller. Clean notebook style, no people."
   },
   {
    "term": "Cortex",
    "meaning": "The outer layers of the brain in mammals, with a big part in thinking, memory and awareness.",
    "example": "The cortex is the wrinkled surface that you see in pictures of a brain.",
-   "art": "A brain with the outer layer shaded."
+   "art": "A brain seen from the side, with the wrinkled outer layer shaded bright orange and the inside left pale. Label the orange layer: cortex."
   },
   {
    "term": "Mood",
@@ -930,7 +930,7 @@
    "term": "Stimulus",
    "meaning": "Anything a living being senses and responds to, such as light, touch or a smell.",
    "example": "A light switched on is a stimulus for a plant growing at a window.",
-   "art": "A plant turning to a lit window."
+   "art": "A money plant in a pot on a windowsill with its leaves turning towards a lit window, a bright lamp or sunbeam arrow pointing at it from outside. Label the light: stimulus."
   },
   {
    "term": "Habituation",
@@ -942,43 +942,43 @@
    "term": "Electrical signal",
    "meaning": "A tiny pulse of electric charge that carries a message along a nerve cell, and in some plants along a stem.",
    "example": "An electrical signal runs along a nerve from your finger to your brain.",
-   "art": "A spark moving along a long cell."
+   "art": "One long nerve cell stretched across the picture from a fingertip on the left to a small brain on the right, with a bright spark drawn partway along it. Label: electrical signal."
   },
   {
    "term": "Anaesthetic",
    "meaning": "A medicine that stops pain or makes a person unaware during an operation.",
    "example": "A dentist gives a local anaesthetic to numb a tooth.",
-   "art": "A dentist's chair and a small needle."
+   "art": "A dentist's chair with a lamp above it, and on a small tray beside it a short needle with a drop at the tip. A small label: anaesthetic."
   },
   {
    "term": "Bacterium",
    "meaning": "A living being made of one tiny cell, too small to see without a microscope. More than one are bacteria.",
    "example": "Bacteria in curd turn milk into curd, and a spoonful holds crores of them.",
-   "art": "A rod-shaped bacterium with a little tail."
+   "art": "A single rod-shaped bacterium drawn large, with a long whip-like tail at one end and a thin skin. Label: bacterium. Below it a small spoon of curd to show where bacteria live."
   },
   {
    "term": "Slime mould",
    "meaning": "A living being made of one giant cell that creeps over damp surfaces and feeds on bacteria and bits of dead plants.",
    "example": "A slime mould spreads like a yellow net over a rotting log.",
-   "art": "A yellow web on a log."
+   "art": "A yellow slime mould spreading like a net with branching veins over a rotting brown log, with a few green leaves nearby. Label: slime mould, one giant cell."
   },
   {
    "term": "Cell",
    "meaning": "The smallest living piece of a body. Many beings are made of one cell, and others of crores.",
    "example": "A bacterium is one cell, and a body is made of lakhs of crores.",
-   "art": "A round cell with a dark middle."
+   "art": "A single round cell drawn large, with a thin skin, a dark round nucleus in the middle and a few small parts around it. Label: cell. A small body outline beside it shows cells make up bodies."
   },
   {
    "term": "Program",
    "meaning": "A list of instructions that a computer follows.",
    "example": "A calculator follows a program to add numbers.",
-   "art": "A phone showing lines of instructions."
+   "art": "A phone screen showing a short list of numbered lines of instructions, such as 1. take number, 2. add, 3. show answer. Label the list: program."
   },
   {
    "term": "Chat program",
    "meaning": "A computer program trained on a huge amount of human writing to produce the words most likely to come next.",
    "example": "A chat program can write a letter or answer a question, using patterns from people's writing.",
-   "art": "A phone screen with a conversation."
+   "art": "A phone screen showing a chat conversation with two speech bubbles, a question above and a reply below, drawn as lines of text. Label: chat program."
   },
   {
    "term": "Functionalism",
@@ -1044,25 +1044,25 @@
    "term": "Circuit",
    "meaning": "A path along which signals or electric charge can travel, often a loop.",
    "example": "A torch has a circuit that carries charge from the battery to the bulb and back.",
-   "art": "A battery, a bulb and a loop of wire."
+   "art": "A simple torch circuit drawn as a loop: a battery on the left, a small bulb on the right glowing, and a wire joining them in a closed loop with arrows going round. Label: circuit."
   },
   {
    "term": "Mass",
    "meaning": "How much matter something has. A bigger mass is harder to move.",
    "example": "A cricket ball has more mass than a table-tennis ball.",
-   "art": "A cricket ball and a table-tennis ball on a balance."
+   "art": "A balance scale with a cricket ball weighing down one pan, much lower, and a small table-tennis ball in the other pan, which is higher. Label: mass."
   },
   {
    "term": "Gravity",
    "meaning": "The pull between things that have mass, which pulls things towards the Earth. Science describes how it acts very well and has no final account of why.",
    "example": "Gravity pulls a dropped spoon to the floor.",
-   "art": "A spoon falling towards a floor."
+   "art": "A steel spoon falling from a table edge towards a stone floor, with a thick arrow pointing straight down and a small dotted track beside it. Label the arrow: gravity."
   },
   {
    "term": "Particle",
    "meaning": "A very small piece of matter, such as an atom or something smaller.",
    "example": "A grain of salt is made of a huge number of particles.",
-   "art": "A grain of salt magnified to dots."
+   "art": "A single grain of salt drawn as a cube, with a magnifying circle showing it made of many tiny dots in a neat pattern. Label the dots: particles."
   },
   {
    "term": "Eclipse",
@@ -1074,13 +1074,13 @@
    "term": "Molecule",
    "meaning": "A group of atoms joined together, too small to see.",
    "example": "A drop of water holds a very large number of water molecules.",
-   "art": "Three joined circles making one water molecule."
+   "art": "Three joined circles making one water molecule: one large red circle for oxygen with two small white circles joined to it. Label: one water molecule. Plain background."
   },
   {
    "term": "Matter",
    "meaning": "What things are made of, such as stone, water and air. Physics has working accounts of matter and no final account of what it is at the smallest sizes.",
    "example": "A stone, a drop of water and the air in a balloon are all matter.",
-   "art": "A stone, a water drop and a balloon side by side."
+   "art": "Three things side by side: a grey stone, a drop of water on a leaf and a round red balloon full of air. A small bracket above all three, labelled: matter."
   }
  ],
  "experiments": [

@@ -27,19 +27,19 @@
    "term": "Micrometre",
    "meaning": "A micrometre is one thousandth of a millimetre. Scientists measure cells in micrometres.",
    "example": "A hair from your head is about 70 micrometres thick. A bacterium is about 2 micrometres long.",
-   "art": "A single hair drawn very large, with a tiny rod-shaped bacterium next to the hair and a scale bar."
+   "art": "A single human hair drawn very large as a thick horizontal rod, with a tiny rod-shaped bacterium next to it, and a scale bar. Labels: 'hair' and 'bacterium'. The bacterium is clearly much smaller than the hair's thickness."
   },
   {
    "term": "Diffusion",
    "meaning": "Diffusion is the spreading of particles from a place with many of them to a place with few. It happens because particles are always being knocked about by their neighbours.",
    "example": "The smell of sambar reaches the next room by diffusion and by moving air.",
-   "art": "A drop of colour in still water, with dots spreading outward from the drop."
+   "art": "A drop of dark colour in a still glass of water, with dots spreading outward from the drop, arrows pointing away. Three small stages: drop, spreading, even. Label: 'diffusion'."
   },
   {
    "term": "Prokaryote",
    "meaning": "A prokaryote is a living being whose cell has no nucleus. Bacteria are prokaryotes. Almost all of them are single cells.",
    "example": "The bacteria who turn milk into curd are prokaryotes.",
-   "art": "A rod-shaped cell with a loop of DNA lying loose inside and no nucleus."
+   "art": "A rod-shaped cell with a loop of DNA lying loose inside it in the cytoplasm, with small ribosome dots, and no nucleus drawn. A pale cell wall around it. Labels: 'DNA loop', 'no nucleus'."
   },
   {
    "term": "Eukaryote",
@@ -51,85 +51,85 @@
    "term": "Endoplasmic reticulum (ER)",
    "meaning": "The endoplasmic reticulum is a network of flat bags and tubes of membrane, joined to the skin of the nucleus. Rough ER carries ribosomes and makes proteins. Smooth ER has no ribosomes and makes fats.",
    "example": "Cells of the pancreas, which make digestive enzymes all day, are packed with rough ER.",
-   "art": "Folded flat bags dotted with ribosomes around a nucleus, leading into smooth tubes with no dots."
+   "art": "Folded flat bags dotted with small ribosome dots, wrapped round a nucleus, leading into smooth tubes with no dots. Labels: 'rough ER' on the dotted part, 'smooth ER' on the dotless tubes, 'nucleus'."
   },
   {
    "term": "Golgi body",
    "meaning": "The Golgi body is a stack of about four to eight flat bags of membrane. It finishes proteins that come from the ER, adds sugar tags and sorts them by where they must go.",
    "example": "A cell that makes mucus in your nose has a large Golgi body, because mucus proteins need many sugars added.",
-   "art": "A stack of curved flat bags with small bubbles arriving on one side and leaving on the other."
+   "art": "A stack of curved flat bags, like a pile of pitta breads, with small bubbles arriving on one side and leaving on the other side. Arrows show the direction. Label: 'Golgi body'."
   },
   {
    "term": "Vesicle",
    "meaning": "A vesicle is a tiny bubble of membrane that carries cargo inside a cell. It pinches off from one membrane and joins another.",
    "example": "Insulin waits inside vesicles in a pancreas cell until your blood sugar rises.",
-   "art": "A small bubble pinching off from a flat bag, and another bubble joining the cell's outer membrane."
+   "art": "A small bubble pinching off from the edge of a flat bag, and another bubble joining the cell's outer membrane further right. A dotted route joins them. Labels: 'vesicle', 'membrane'."
   },
   {
    "term": "Signal label",
    "meaning": "A signal label is a short stretch of a protein's own chain, or a tag added to it, that says where in the cell the protein belongs. Scientists call it a signal sequence.",
    "example": "A protein with a nucleus label is carried through a pore into the nucleus. A protein with no label stays where it was made.",
-   "art": "A long folded chain with one short end coloured differently, and a parcel tag tied to that end."
+   "art": "A long folded protein chain with one short end coloured differently, with a parcel tag tied to that end showing a small arrow. Label: 'signal label'. Plain pale background."
   },
   {
    "term": "Secretion",
    "meaning": "Secretion is the sending of a substance out of a cell. A vesicle joins the cell membrane and empties its cargo outside.",
    "example": "Your salivary glands secrete saliva when you smell lemon rice.",
-   "art": "A vesicle joined to the edge of a cell, opening to the outside and letting small dots out."
+   "art": "A vesicle joined to the edge of a cell, opening to the outside and letting small dots out. Three steps shown in a row: approach, join, empty. Labels: 'vesicle', 'outside the cell'."
   },
   {
    "term": "Enzyme",
    "meaning": "An enzyme is a protein that speeds up one chemical change. Each enzyme works on one kind of molecule and comes out unchanged, ready to work again.",
    "example": "An enzyme in your saliva cuts starch from rice into sugar.",
-   "art": "A large protein with a notch, holding a long chain and cutting it into two pieces."
+   "art": "A large protein with a notch, holding a long chain and cutting it into two pieces. The chain sits in the notch, the cut shown by a small gap. Labels: 'enzyme', 'chain'."
   },
   {
    "term": "Lysosome",
    "meaning": "A lysosome is a small bag of membrane that holds about fifty kinds of digesting enzymes in acid. It takes apart worn-out cell parts and things the cell has swallowed.",
    "example": "A white blood cell swallows a bacterium and joins the bag to a lysosome, where the bacterium is digested.",
-   "art": "A round bag with small scissors inside, joined to a larger bag that holds a worn-out mitochondrion."
+   "art": "A round bag with small scissors drawn inside it, joined to a larger bag that holds a worn-out mitochondrion. Labels: 'lysosome'. The mitochondrion is pale and crumpled."
   },
   {
    "term": "Autophagy",
    "meaning": "Autophagy is a cell's way of wrapping her own worn-out parts in a membrane and sending them to a lysosome. The pieces are used again. The word means self-eating.",
    "example": "When you have not eaten for many hours, your liver cells recycle more of their own parts by autophagy.",
-   "art": "A double membrane closing round an old mitochondrion, then joining a lysosome."
+   "art": "A double membrane closing round an old mitochondrion, then joining a lysosome. Three small steps from left to right. Labels: 'wrapped', 'joins lysosome', 'pieces reused'."
   },
   {
    "term": "Peroxisome",
    "meaning": "A peroxisome is a small bag of enzymes that breaks down fats and destroys hydrogen peroxide. Hydrogen peroxide is a harmful chemical that cells make as they work.",
    "example": "Potato cells and liver cells both have many peroxisomes, so both make hydrogen peroxide fizz.",
-   "art": "A small round bag with bubbles of oxygen rising from it."
+   "art": "A small round bag with bubbles of oxygen rising from it, inside a section of a potato cell. A few small bubbles also on the surface of a cut potato in a cup of liquid. Label: 'peroxisome'."
   },
   {
    "term": "Cytoskeleton",
    "meaning": "The cytoskeleton is the network of protein fibres inside a cell. It gives the cell her shape, lets her move and gives motor proteins tracks to walk on.",
    "example": "A white blood cell crawls after a bacterium by building new fibres at her front edge.",
-   "art": "A cell outline filled with a web of thin fibres, with thicker tubes spreading out from near the nucleus."
+   "art": "A cell outline filled with a web of thin fibres, with thicker tubes spreading out from near the nucleus. A nucleus in the middle. Labels: 'fibres', 'tubes'."
   },
   {
    "term": "Microtubule",
    "meaning": "A microtubule is a hollow tube built from a protein called tubulin. It is the thickest fibre of the cytoskeleton, and it is the main track for long-distance cargo.",
    "example": "Microtubules run the whole length of the nerve cell that reaches from your lower back to your toes.",
-   "art": "A hollow tube made of small beads, with beads being added at one end."
+   "art": "A hollow tube made of small beads, with beads being added at one end by arrows. A scale hint with a long nerve cell outline in the corner. Label: 'microtubule'."
   },
   {
    "term": "Actin filament",
    "meaning": "An actin filament is a thin fibre built from a protein called actin. Actin filaments lie mostly under the cell membrane, and they push and pull it.",
    "example": "Your muscles shorten when the motor protein myosin pulls on actin filaments.",
-   "art": "Two thin strands twisted together under the edge of a cell, pushing the edge outward."
+   "art": "Two thin strands twisted together under the edge of a cell, pushing the edge outward into a bulge. A small arrow shows the push. Labels: 'actin', 'membrane'."
   },
   {
    "term": "Motor protein",
    "meaning": "A motor protein is a protein that walks along a fibre of the cytoskeleton, carrying cargo. Each step uses the energy of one ATP. ATP is the small molecule that carries energy in every cell.",
    "example": "The motor protein kinesin takes about a hundred steps a second along a microtubule.",
-   "art": "A protein with two feet walking along a tube, carrying a large round bubble on its back."
+   "art": "A protein with two feet walking along a tube, carrying a large round bubble on its back, with a small energy spark at each step. Labels: 'motor protein', 'vesicle'."
   },
   {
    "term": "Endosymbiosis",
    "meaning": "Endosymbiosis is one living being living inside the cells of another, with both gaining from it. Mitochondria and chloroplasts began this way.",
    "example": "The bacteria in the root swellings of a groundnut plant live inside her cells and make nitrogen food for her.",
-   "art": "A large cell with a smaller, different cell living inside it, with arrows showing each giving something to the other."
+   "art": "A large cell with a smaller, different cell living inside it, with arrows showing each giving something to the other. A groundnut root swelling icon in the corner. Labels: 'host', 'inside'."
   }
  ],
  "explanations": [
@@ -158,7 +158,7 @@
     "One cell that makes antibodies can send out thousands of antibody molecules every second. She is almost filled with rough ER."
    ],
    "perspectives": [],
-   "art": "A protein chain passing from a ribosome into a folded bag, then inside a bubble to a stack of flat bags, then in a second bubble to the cell's edge and out.",
+   "art": "A protein chain passing from a ribosome into a folded bag, then inside a bubble to a stack of flat bags, then in a second bubble to the cell's edge and out. Numbered 1 to 4 with short labels.",
    "tier": "req"
   },
   {
@@ -172,7 +172,7 @@
     "James Rothman, Randy Schekman and Thomas Südhof shared a Nobel Prize in 2013 for showing how vesicles find the right membrane and join it."
    ],
    "perspectives": [],
-   "art": "Four folded proteins, each with a differently coloured tag, heading to four places in a cell: the nucleus, a mitochondrion, a lysosome and the outside.",
+   "art": "Four folded proteins, each with a differently coloured tag, heading along arrows to four places in a cell: the nucleus, a mitochondrion, a lysosome and the outside. Each place named.",
    "tier": "req"
   },
   {
@@ -214,7 +214,7 @@
     "Skin cells are tied to each other by keratin ropes. That is why skin can stretch over a bent knee without tearing."
    ],
    "perspectives": [],
-   "art": "One cell drawn three times, showing thin fibres under the membrane, rope-like fibres across the cell, and tubes spreading out from near the nucleus.",
+   "art": "One cell drawn three times in a row. First with thin fibres under the membrane, second with rope-like fibres across the cell, third with tubes spreading out from near the nucleus. Labels: 'actin', 'rope', 'microtubule'.",
    "tier": "rec"
   },
   {
@@ -229,7 +229,7 @@
     "Every step of a motor protein is paid for with ATP. ATP was found in muscle in 1929 by Cyrus Fiske and Yellapragada Subbarow, who was born in Bhimavaram in Andhra Pradesh."
    ],
    "perspectives": [],
-   "art": "A two-footed motor protein walking along a tube towards the edge of a cell, carrying a round vesicle much bigger than itself.",
+   "art": "A two-footed motor protein walking along a tube towards the edge of a cell, carrying a round vesicle much bigger than itself. Arrow shows the direction, a cell edge at the right. Labels: 'kinesin', 'vesicle'.",
    "tier": "rec"
   },
   {
@@ -283,7 +283,7 @@
      "explanation": "The relatives of the host already have a few skeleton proteins and long arms. Perhaps the host slowly wrapped her arms round her partners. Then both changes happened together."
     }
    ],
-   "art": "Two timelines side by side: in one a large cell swallows a bacterium, in the other a small cell with a bacterium inside grows large.",
+   "art": "Two timelines side by side, left to right. Top: a large cell swallows a bacterium, which then lives inside. Bottom: a small cell with a bacterium inside grows large. Labels: 'large first', 'mitochondrion first', a question mark.",
    "tier": "rec"
   }
  ],

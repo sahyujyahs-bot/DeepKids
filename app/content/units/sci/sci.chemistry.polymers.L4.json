@@ -44,25 +44,25 @@
    "term": "Cellulose",
    "meaning": "A polymer made of glucose pieces joined into long straight chains. Plants build their walls and fibres from it.",
    "example": "Cotton thread and paper, made of (C6H10O5)n chains.",
-   "art": "A cotton boll next to a zoom-in circle that shows straight chains lying side by side."
+   "art": "A cotton boll beside a zoom-in circle. In the circle, long straight chains of beads lie side by side like parallel threads, all pointing the same way. Labels: COTTON, CELLULOSE."
   },
   {
    "term": "Starch",
    "meaning": "A polymer made of the same glucose pieces as cellulose, but joined so the chains coil and branch. Plants store food as starch.",
    "example": "Rice, potato and cornflour are mostly starch.",
-   "art": "A steel plate of rice with a zoom-in circle that shows coiled chains."
+   "art": "A steel plate of cooked rice beside a zoom-in circle. In the circle, chains of beads coil and branch like curly vines with side shoots. Labels: RICE, STARCH."
   },
   {
    "term": "Protein",
    "meaning": "A polymer made of pieces called amino acids joined in a chain. Every cell builds proteins.",
    "example": "Hair, wool and silk are made of protein.",
-   "art": "A strand of hair beside a zoom-in circle of a folded chain of beads of many colours."
+   "art": "A strand of hair beside a zoom-in circle. In the circle, one folded chain of beads of many different colours, curled up on itself. Labels: HAIR, PROTEIN."
   },
   {
    "term": "Fibre",
    "meaning": "A very thin, thread-like piece of material, much longer than it is wide.",
    "example": "A cotton fibre is about as long as your thumb joint. A silk fibre can be hundreds of metres long.",
-   "art": "A single cotton fibre drawn next to a thumb for size."
+   "art": "A single thin cotton fibre drawn as a long fine thread lying across a thumb, so that the fibre is about as long as one joint. The thumb sits at the left for size. Label: FIBRE."
   },
   {
    "term": "Yarn",
@@ -86,13 +86,13 @@
    "term": "Thermoplastic",
    "meaning": "A plastic that softens when heated and hardens again when cooled, so it can be melted and shaped again.",
    "example": "A polythene bag and a PET water bottle are thermoplastics.",
-   "art": "A plastic bottle softening in hot water, with a thermometer beside it."
+   "art": "A clear plastic water bottle softening and bending in a steel bowl of hot water, its top drooping, with a thermometer standing beside it. Steam rises from the bowl. Label: SOFTENS."
   },
   {
    "term": "Thermoset",
    "meaning": "A plastic whose chains are tied to each other in many places during making. Once set, it does not melt again, and it burns or cracks if heated too much.",
    "example": "The black handle of a pressure cooker is often a thermoset.",
-   "art": "A pressure cooker with a black handle, and a zoom-in circle that shows chains tied together in a net."
+   "art": "A pressure cooker with a black handle, and beside it a zoom-in circle of the handle showing many chains tied to each other in a net by short cross-links. Label: THERMOSET."
   },
   {
    "term": "Cross-link",
@@ -104,25 +104,25 @@
    "term": "Electron shell",
    "meaning": "A layer around the middle of an atom where electrons sit. The first shell holds 2 electrons, and the next two hold 8 each in the first twenty atoms.",
    "example": "Carbon has 6 electrons: 2 in the first shell and 4 in the second.",
-   "art": "An atom drawn as rings round a middle, with dots on each ring."
+   "art": "A carbon atom diagram: a small centre with two circles around it, 2 dots on the inner circle and 4 on the outer. The circles drawn clean and evenly spaced. Labels: 2, 4."
   },
   {
    "term": "Covalent bond",
    "meaning": "A pair of electrons shared by two atoms. The sharing holds the atoms together.",
    "example": "Each carbon in a polythene chain shares four pairs, one with each neighbour.",
-   "art": "Two atoms touching, with two dots in the space between them."
+   "art": "Two atoms touching, with two dots drawn in the space between them, circled together. One atom grey for carbon and one white. Label: COVALENT BOND."
   },
   {
    "term": "Hydrogen bond",
    "meaning": "A weak pull between a hydrogen on one molecule and an oxygen or nitrogen on another. It is much weaker than a shared pair.",
    "example": "Water gets between the hydrogen bonds of hair, so a wet curl stretches.",
-   "art": "Two chains side by side with small dotted lines joining them."
+   "art": "Two long chains of beads lying side by side, joined by small dotted lines from a bead on one to a bead on the other. The dotted lines look weak and thin. Label: HYDROGEN BOND."
   },
   {
    "term": "Proton",
    "meaning": "A tiny part in the middle of an atom that carries a plus charge. An atom has as many protons as electrons.",
    "example": "Carbon has 6 protons, so it has 6 electrons around it.",
-   "art": "An atom with a middle of plus signs and minus dots on rings around it."
+   "art": "A carbon atom diagram: a small centre filled with 6 plus signs, and 6 small dots with minus signs on rings around it, 2 on the inner ring and 4 on the outer. Labels: PROTON, ELECTRON."
   }
  ],
  "explanations": [
@@ -1231,7 +1231,7 @@
     "Silk is different. A silkworm's cocoon gives one very long fibre."
    ],
    "perspectives": [],
-   "art": "A cotton yarn drawn very large, showing short fibres overlapping each other in a spiral, with a pull arrow and little arrows showing the squeeze.",
+   "art": "A cotton yarn drawn very large, showing short fibres overlapping each other in a spiral. A pull arrow at each end and small arrows pressing the fibres together. Label: PULL.",
    "tier": "rec"
   },
   {
@@ -1625,7 +1625,7 @@
    "What do you think would have happened if Ammumma had not twisted the fibres?"
   ],
   "art": [
-   "A small wooden boat tied to a post at the foot of steps beside a palm-lined canal in Alappuzha, at dawn, with a storm sky behind.",
+   "A small wooden boat tied to a post at the foot of stone steps beside a palm-lined canal in Alappuzha at dawn. A dark storm sky stands behind, and the rope pulls tight.",
    "A girl on a veranda holding a frayed rope end that ends in a brown brush of fibres, and an uncle beside her.",
    "A grandmother at a coir spinning wheel, walking backwards, feeding fibres as a brown thread grows between her hands.",
    "A girl on the canal steps at night with a torch, a rope pulled tight from the boat to the post, and a sack wrapped where it touches the stone."

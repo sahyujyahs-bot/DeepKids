@@ -38,13 +38,13 @@
    "term": "Mass",
    "meaning": "How much stuff there is in a thing. We measure mass in grams and kilograms. In daily life, people call it weight.",
    "example": "A one-rupee coin has a mass of about 4 grams.",
-   "art": "A kitchen scale showing a coin on the pan, and the reading in grams."
+   "art": "A steel kitchen scale seen from the front, with one round one-rupee coin on its pan. The dial or small display beside it shows a reading in grams. A small label says mass. The coin is large and clear in the centre."
   },
   {
    "term": "Volume",
    "meaning": "How much space a thing takes up. We measure the volume of liquids in millilitres and litres.",
    "example": "A cup of water has a volume of 250 millilitres.",
-   "art": "A measuring jug filled to the 250 millilitre line."
+   "art": "A clear plastic measuring jug on a counter, filled with water exactly up to the 250 millilitre line. The scale marks on the side are visible, and the water level meets the 250 mark. One label: volume."
   },
   {
    "term": "Density",
@@ -62,31 +62,31 @@
    "term": "Displace",
    "meaning": "To push something out of the way. A floating boat displaces water.",
    "example": "When you step into a full bath, some water spills over. The spilled water is the water you displaced.",
-   "art": "A foot stepping into a bath that is full to the brim, with water spilling over the edge."
+   "art": "A white bathtub filled to the brim, seen from the side, with a bare foot just stepping in. Water spills over the rim onto the floor in a small puddle. Curved arrows show the spilled water pushed out. One label: displaced water."
   },
   {
    "term": "Hull",
    "meaning": "The body of a boat or ship, the part that sits in the water.",
    "example": "The hull of a ship is mostly hollow and full of air.",
-   "art": "A cut-away of a cargo ship showing a hollow hull full of air, with cargo on top."
+   "art": "A cut-away side view of a large cargo ship on water. The hollow hull is shown full of air, drawn as empty pale space inside the steel walls, with coloured cargo containers stacked on top. The waterline cuts across the hull. Label: hollow hull."
   },
   {
    "term": "Cargo",
    "meaning": "The things a boat, ship or lorry carries.",
    "example": "Coins are the cargo in a foil boat.",
-   "art": "A foil boat carrying a stack of coins on a bucket of water."
+   "art": "A small boat folded from shiny foil, floating on water in a steel bucket, carrying a neat stack of one-rupee coins. The boat sits low but stays up. A label says cargo with a line pointing to the coins."
   },
   {
    "term": "Brine",
    "meaning": "Very salty water.",
    "example": "Pickles are often kept in brine.",
-   "art": "A jar of pickles covered in salty water, with salt crystals at the bottom."
+   "art": "A glass jar of pickles, mango pieces and chillies, covered in cloudy salty water, with white salt crystals settled at the bottom of the jar. A label says brine, pointing at the salty water. A cloth lid sits beside it."
   },
   {
    "term": "Ballast",
    "meaning": "Weight or water carried on purpose to make a ship or submarine heavier or steadier.",
    "example": "A submarine fills its ballast tanks with water to sink.",
-   "art": "A cut-away of a submarine with tanks on its sides filled with water."
+   "art": "A cut-away side view of a submarine under water. Tanks along its sides are shown filled with blue water, with small arrows showing water coming in through openings. The middle of the submarine is dry. Label: ballast tanks."
   },
   {
    "term": "Swim bladder",
@@ -98,25 +98,25 @@
    "term": "Load line",
    "meaning": "A mark painted on the side of a ship to show the deepest the ship may sit in the water when it is loaded.",
    "example": "If the load line goes under water, the ship carries too much cargo.",
-   "art": "The side of a ship with a painted circle and lines, and the water touching the line."
+   "art": "The painted steel side of a ship at a harbour. A white circle with a horizontal line through it is painted on the hull, with short lines beside it. Water just touches the top line. One label: load line."
   },
   {
    "term": "Hydrometer",
    "meaning": "A floating instrument that shows how dense a liquid is, by how high or low it floats.",
    "example": "Dairies use a hydrometer to check whether milk has been mixed with water.",
-   "art": "A tall tube with a scale floating upright in a jar of liquid."
+   "art": "A narrow glass tube with a scale of marks, weighted at its lower end, floating upright in a tall jar of liquid. The liquid level meets one mark on the scale. A small bottle of milk stands beside the jar. Label: hydrometer."
   },
   {
    "term": "Variable",
    "meaning": "Something in an experiment that can change. In a fair test, you change only one variable.",
    "example": "In the boat test, the shape of the boat is the variable.",
-   "art": "Three foil boats of different shapes side by side, with an arrow pointing to the shape and a label that says change only this."
+   "art": "Three foil boats of different shapes floating in a row on water: a long narrow one, a wide flat one and a round one. A single arrow points to the three shapes with the label change only this. Everything else looks the same."
   },
   {
    "term": "Pattern",
    "meaning": "Something that happens the same way again and again, so that you can guess what comes next.",
    "example": "Many wooden things float. That is a pattern, but you must test it.",
-   "art": "A row of wooden things floating in a tub: a spoon, a block and a pencil."
+   "art": "A row of wooden objects floating at the top of water in a wide tub: a spoon, a small block and a pencil, all lying on the surface. Nothing is sunk. A small label says pattern, with the three objects evenly spaced."
   }
  ],
  "explanations": [
@@ -488,8 +488,8 @@
   "art": [
    "A blue wooden ferry on the wide Brahmaputra river, with a thin white line painted on its side and children boarding.",
    "A girl in school uniform looking into a tub where a foil boat is sinking with coins spilling out.",
-   "A full ferry with sacks of rice stacked in it, and the white line just under the water.",
-   "The ferry crossing the river with the white line clear above the water, and the sacks left on the bank."
+   "A blue wooden ferry on a wide river, loaded very full with stacked sacks of rice. A thin white line is painted along the side and sits just above the water, which is almost touching it. The sky is clear, and the far bank is green.",
+   "The same blue wooden ferry crossing the river with few things aboard. The painted white line sits clear and high above the water. On the river bank behind it lie a few sacks of rice left behind. The water is calm and brown."
   ]
  },
  "roots": {
@@ -554,7 +554,7 @@
    "A ship sits higher in the sea than in a river. Has the ship changed?",
    "What other words, such as heavy, big or fast, only make sense when you compare one thing with another?"
   ],
-  "art": "A potato sitting at the bottom of a glass of plain water and floating at the top of a glass of salty water, with a thin line joining the two glasses."
+  "art": "Two glasses side by side on a table. Left glass holds plain water with a potato piece resting on the bottom. Right glass holds salty water, white salt grains settled below, with the same potato piece floating at the top. A thin curved arrow joins the two glasses."
  },
  "games": [
   {

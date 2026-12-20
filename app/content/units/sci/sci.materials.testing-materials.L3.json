@@ -165,7 +165,7 @@
    "term": "Strength",
    "meaning": "How much pulling or weight a material can take before it breaks or tears.",
    "example": "Brown paper bags hold more than tissue paper before they tear.",
-   "art": "A brown paper bag full of fruit beside a torn tissue."
+   "art": "A brown paper bag full of fruit sitting on a table, holding firm. Beside it a torn tissue with a ragged edge, a few fruit spilled. Simple, bright, clear."
   },
   {
    "term": "Stretchy (elastic)",
@@ -195,7 +195,7 @@
    "term": "Polymer",
    "meaning": "A material made of very long chain-like molecules, like strings of beads. Rubber, plastic, cotton and silk are polymers.",
    "example": "A rubber band is made of long, tangled chains that straighten out when you pull it.",
-   "art": "A zoom from a rubber band into a tangle of long bead chains, like cooked noodles."
+   "art": "A rubber band at the left, with a zoom circle leading to a magnified tangle of long bead chains, like cooked noodles. Arrows show the chains stretching out. Simple and clear."
   },
   {
    "term": "Crack",
@@ -207,7 +207,7 @@
    "term": "Standard",
    "meaning": "An agreed way of testing, or an agreed size, that everyone uses. Then tests in different places can be compared.",
    "example": "Helmets for scooters in India must pass tests and carry the ISI mark.",
-   "art": "A scooter helmet with a small ISI mark sticker on the back."
+   "art": "A scooter helmet seen from behind, with a small ISI mark sticker on its back shell. The mark is clear and drawn large enough to see. Bright colours, plain background."
   },
   {
    "term": "Atom",
@@ -429,7 +429,7 @@
     "Engineers drill a small round hole at the end of a crack in metal. A round end stops the pull from crowding at a sharp tip."
    ],
    "perspectives": [],
-   "art": "A milk packet with a 'tear here' notch, and a magnified view of a crack tip with many arrows crowding into its sharp point.",
+   "art": "Left: a milk packet with a 'tear here' notch at the top. Right: a magnified circle of a crack tip, with many arrows crowding into its sharp point. A line joins notch to circle. Simple, clear.",
    "context": "Why does a packet tear easily at its notch but not anywhere else? This card explains what cracks do to the strength of a material.",
    "how": "a7",
    "tier": "rec"
@@ -543,7 +543,7 @@
      "explanation": "The models are a good start, but no one can test them directly. Watching neutron stars, and the ripples in space they make when they crash, may one day check the idea."
     }
    ],
-   "art": "A tiny glowing neutron star beside a city skyline for size, with a magnified circle showing its crust shaped like lasagne sheets and spaghetti tubes.",
+   "art": "A tiny glowing neutron star beside a city skyline for size; a magnified circle shows its crust like lasagne sheets and spaghetti tubes. Dark space background, simple, bright colours.",
    "context": "This card follows the question 'what is strongest?' out into space, to a material nobody can ever test by hand.",
    "tier": "opt"
   }
@@ -732,7 +732,7 @@
    "Agnes's home-made instrument: a long tin tray of water, a sliding tin strip across it, and a button hanging from a little balance.",
    "Agnes at the lamp-lit table, frowning at a notebook of jumbled numbers, a cough from the dark doorway.",
    "Agnes sliding the tin strip along the water to sweep it clean, the window shut, everything neatly in its place.",
-   "A printed page of the journal Nature from 1891 with her name on it, beside her notebook open at a page of steady numbers."
+   "A printed page of the journal Nature from 1891 with her name at the foot, lying beside an open notebook showing a page of steady rows of numbers. Wooden desk, simple, warm light."
   ]
  },
  "games": [
@@ -3979,7 +3979,7 @@
      "think": "A glass window is transparent, butter paper is translucent, and a wooden door is opaque. Which one would you put in a window, and which in a door? Why?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Float, Bend and See Through\": bucket or tub of water, six small things, four strips, 30 cm ruler, one-rupee coin and a book, white sheet of paper with a thick black dot drawn on it. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, top view: a tub of water, six small objects, four strips of different materials, a 30 cm ruler, a one-rupee coin, a book, and a white sheet with a thick black dot. Each apart, bright notebook style."
   }
  ],
  "projects": [

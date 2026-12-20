@@ -532,8 +532,8 @@
   ],
   "art": [
    "Two nine-year-old twin girls at a spaceport gate, each holding a small pot with a finger-length seedling, and an older woman teacher between them.",
-   "A kitchen door frame with ten pencil marks climbing it and a tall curry-leaf tree beside the door.",
-   "A desk with a registrar's screen, a small curry-leaf tree in a pot on the desk and a much taller one beside it on a cart, with a nineteen-year-old and a fifteen-year-old twin looking at them."
+   "A kitchen door frame in a small flat with ten pencil marks climbing the wood, each with a small date number. Beside the door stands a tall curry-leaf tree in a big tub with many dark leaves.",
+   "PERSON: An office desk with a registrar's screen. On it a small curry-leaf tree in a pot; beside it on a trolley a much taller curry-leaf tree. One older and one younger twin stand looking at them, drawn simply from behind."
   ]
  },
  "how_we_found_out": {
@@ -705,37 +705,37 @@
    "term": "Relativity",
    "meaning": "The physics, worked out by Albert Einstein, of how time, space and motion look different to different watchers.",
    "example": "Relativity says a moving clock ticks more slowly than a clock that stays still.",
-   "art": "Two clocks, one on a moving train and one on a platform"
+   "art": "Two clocks side by side. On the left, a clock on a fast moving train with a small speed-line trail. On the right, a clock on a station platform. The train clock is drawn with a slightly slower hand. Labels: moving, still."
   },
   {
    "term": "Steady motion",
    "meaning": "Moving at the same speed in a straight line, with no speeding up, slowing down or turning.",
    "example": "In a train running smoothly, you cannot feel that you are moving.",
-   "art": "A smooth train with a coin falling straight down inside"
+   "art": "Inside a smoothly running train, a coin falling straight down beside a window, with a dotted straight line below it. Outside the window, a blurred field shows motion. Label: steady motion, no feeling of speed."
   },
   {
    "term": "Speed of light",
    "meaning": "How fast light travels in empty space, about 3 lakh kilometres each second. Everyone who measures it gets the same number.",
    "example": "Light from the Sun takes about 8 minutes to reach you.",
-   "art": "A beam of light crossing a long strip of space"
+   "art": "A long strip of dark space with a bright beam of light along it, drawn with a small arrow on its tip. At the strip's start a small Sun and at the end a small Earth. Label: speed of light."
   },
   {
    "term": "Light-year",
    "meaning": "The distance light travels in one year, about 9.5 lakh crore kilometres.",
    "example": "A star 4 light-years away is as far as light travels in 4 years.",
-   "art": "A beam of light with years marked along it"
+   "art": "A line of light running from a small Earth on the left to a faint star on the right. Evenly spaced marks along the beam labelled 1 year, 2 years, 3 years, 4 years. Label: light-year."
   },
   {
    "term": "Clock",
    "meaning": "Anything that ticks at a steady rate, such as a watch, a swinging weight, an atom or a heartbeat.",
    "example": "A heartbeat and a watch both count time.",
-   "art": "A watch and a heart side by side"
+   "art": "A wristwatch beside a human heart drawn as a simple red heart shape, each with small tick marks around it. A matching tick symbol between them. Label: both count time."
   },
   {
    "term": "Atomic clock",
    "meaning": "A very exact clock that keeps time by counting the tiny vibrations of atoms.",
    "example": "Every navigation satellite carries atomic clocks.",
-   "art": "A box clock with a ring of tiny dots"
+   "art": "A small steel box with a dial on its face and a see-through window showing a ring of tiny dots circling a glowing centre. Two small arrows show them vibrating. Label: atomic clock."
   },
   {
    "term": "Tick",
@@ -753,7 +753,7 @@
    "term": "Paradox",
    "meaning": "A line of reasoning that seems sound and ends in a contradiction.",
    "example": "The twin puzzle asks why the traveller could not say the Earth moved away.",
-   "art": "A circle of arrows pointing at each other"
+   "art": "Two trains drawn on parallel tracks, each with a traveller at a window pointing at the other. Curved arrows point both ways between them. A question mark in the middle. Label: who is moving?"
   },
   {
    "term": "Turn-round",
@@ -765,7 +765,7 @@
    "term": "Path through space and time",
    "meaning": "The route something takes, counting where it is and when it is there.",
    "example": "Two roads between two towns can be different lengths. Two paths between two meetings can take different times on a clock.",
-   "art": "Two curved lines between two dots on a time chart"
+   "art": "A chart with a vertical time axis and a horizontal space axis. Two dots, a start and an end, joined by two different curved lines, one straight and one wiggly. Labels: path A, path B, space, time."
   },
   {
    "term": "Spacetime",
@@ -777,13 +777,13 @@
    "term": "Particle",
    "meaning": "A tiny piece of matter, much smaller than an atom or the same size.",
    "example": "A muon is a particle.",
-   "art": "A tiny dot with a short trail"
+   "art": "A tiny dot with a short bright trail behind it, drawn very large against a plain dark background, beside a much larger atom shown as a fuzzy sphere. Label: particle, smaller than an atom."
   },
   {
    "term": "Muon",
    "meaning": "A short-lived particle that lasts about 2.2 millionths of a second at rest before it changes into other particles.",
    "example": "Muons whirled at high speed in a ring lasted 29 times longer.",
-   "art": "A dot circling a ring"
+   "art": "A circular ring track seen from above with a small dot labelled muon running round it, leaving a long faint trail behind. A second shorter trail drawn separately for a muon at rest. Labels: at rest, whirling."
   },
   {
    "term": "Astronaut",
@@ -807,55 +807,55 @@
    "term": "Gravity",
    "meaning": "The pull between things that have mass, such as the Earth and a stone. Science has no final definition of gravity: we can measure its pull very exactly, and nobody yet knows what gravity is at its deepest level. What do you think it might be?",
    "example": "Gravity makes a clock lower down tick a little more slowly than one higher up.",
-   "art": "The Earth pulling a stone"
+   "art": "The Earth drawn as a large blue ball at the bottom, with a stone above it and a bold arrow pulling the stone down. Beside it two small clocks, one higher and one lower, the lower one's hand a little behind. Label: gravity."
   },
   {
    "term": "Mass",
    "meaning": "How much stuff something is made of. A heavier thing has more mass.",
    "example": "A car has far more mass than a bicycle.",
-   "art": "A bicycle and a car on a balance"
+   "art": "A balance with a car on one pan and a bicycle on the other, the car's pan sunk far lower. Label: more mass, less mass."
   },
   {
    "term": "Satellite",
    "meaning": "A body that goes round a bigger one. Many satellites are machines that people launched.",
    "example": "A navigation satellite circles the Earth about 20,000 kilometres up.",
-   "art": "A small spacecraft above the Earth"
+   "art": "A small spacecraft drawn above the blue Earth, with a thin curved orbit ring around the Earth through it. Label: satellite. Small solar panels stick out from its sides. A faint star field behind, and the planet's curve below."
   },
   {
    "term": "Satellite navigation",
    "meaning": "A way of finding your place by timing signals from several satellites.",
    "example": "A phone map shows your blue dot by using satellite navigation.",
-   "art": "A phone with a blue dot and satellites above"
+   "art": "A phone showing a map with a bright blue dot. Above it, four small satellites with thin straight lines running down to the phone. Label: satellite navigation."
   },
   {
    "term": "Signal",
    "meaning": "A message sent by waves, such as radio, light or sound.",
    "example": "A satellite signal carries the exact time.",
-   "art": "Waves from an antenna"
+   "art": "A tower with an antenna sending curved waves outward across a small village. A small satellite dish receives them. Label: signal. Rings thicken near the tower, and a small receiving dish on the right catches the waves. A faint sky behind."
   },
   {
    "term": "Radio wave",
    "meaning": "An invisible wave, a kind of light, that is used to carry signals. It travels at the speed of light.",
    "example": "Satellite signals reach your phone as radio waves.",
-   "art": "A tower with rings of waves"
+   "art": "A tall antenna tower with several rings of curved radio waves spreading out in widening rings from its top. Label: radio wave. The rings are drawn evenly, and a small phone on the ground catches them. A faint sky behind."
   },
   {
    "term": "Travel time",
    "meaning": "How long a signal takes to go from one place to another.",
    "example": "A satellite signal takes about 7 hundredths of a second to reach a phone.",
-   "art": "A clock beside an arrow from a satellite to a phone"
+   "art": "A satellite at the top, a phone at the bottom, and a straight arrow between them. A small stopwatch beside the arrow. Label: travel time."
   },
   {
    "term": "Billionth of a second",
    "meaning": "One part in a thousand million of a second. Light travels about 30 centimetres in this time.",
    "example": "A clock error of a few billionths of a second would move your map pin by metres.",
-   "art": "A ruler 30 centimetres long beside a flash"
+   "art": "A 30 centimetre ruler drawn across the picture, with a bright flash of light drawn crossing it from end to end. Label: light's travel in a billionth of a second."
   },
   {
    "term": "Millionth of a second",
    "meaning": "One part in a million of a second. Light travels about 300 metres in this time.",
    "example": "A satellite clock is wrong by millionths of a second if nobody corrects it.",
-   "art": "A ruler 300 metres long beside a flash"
+   "art": "A very long measuring line labelled 300 metres, with a stretch of bright light drawn along it, beside a flag at its end. Label: light's travel in a millionth of a second."
   },
   {
    "term": "Correction",
@@ -867,37 +867,37 @@
    "term": "NavIC",
    "meaning": "India's own satellite navigation system, built by the Indian Space Research Organisation.",
    "example": "Fishing boats along India's coast use NavIC.",
-   "art": "A boat at sea with a satellite above"
+   "art": "A small Indian fishing boat on a calm sea with a satellite above, and a thin line of signal running down to the boat. Label: NavIC."
   },
   {
    "term": "Rubidium",
    "meaning": "A soft metal whose atoms are used in some atomic clocks.",
    "example": "NavIC satellites carry rubidium clocks.",
-   "art": "A small clock with an atom in it"
+   "art": "A tiny round clock with a small atom drawn inside, a dot with a ring at the middle of the clock face. Label: rubidium atom clock."
   },
   {
    "term": "Atom",
    "meaning": "A tiny building block of everything. Atoms are far too small to see.",
    "example": "A gold bangle is made of gold atoms.",
-   "art": "A tiny ball with a haze round it"
+   "art": "A gold bangle drawn large with a circle zooming in to show a regular grid of tiny dots in it. Label: gold atoms, far too small to see."
   },
   {
    "term": "Electron",
    "meaning": "A tiny particle that moves round the centre of an atom.",
    "example": "In a gold atom, the innermost electrons move at more than half the speed of light.",
-   "art": "A dot circling a bigger dot"
+   "art": "A large atom as a fuzzy cloud with a dot at the centre, and a small dot very close to the centre orbiting with a long motion streak behind it. Further out, a few more dots with shorter streaks. Label: electron."
   },
   {
    "term": "Energy",
    "meaning": "What makes things move, heat up or glow. Science has no final definition of energy: we can measure it and follow where it goes, and nobody yet knows what it is at its deepest level. What would you add?",
    "example": "Pushing a small car to eight-tenths of light's speed would take a huge amount of energy.",
-   "art": "A rocket with a flame of arrows"
+   "art": "A small toy car on a table being pushed by a very large arrow. A speed streak shows it moving close to the speed of light. Label: huge energy needed."
   },
   {
    "term": "Cause and effect",
    "meaning": "The idea that a cause comes first and its effect comes after.",
    "example": "A key turns and then the lock opens.",
-   "art": "Two arrows in order"
+   "art": "A key turning in a lock on the left, followed by an arrow, then the lock open on the right. Numbers 1 and 2 above each. Label: cause first, effect after."
   },
   {
    "term": "Time travel",
@@ -909,37 +909,37 @@
    "term": "Time loop",
    "meaning": "A path through space and time that comes back to its own starting moment. Some solutions of Einstein's equations contain one.",
    "example": "Kurt Gödel found a time loop in a spinning universe on paper.",
-   "art": "A line that curls round to meet itself"
+   "art": "A curved path on a chart that loops back round to its own start. Time upward, space sideways. A dot sits at both the start and the end of the loop. Label: time loop."
   },
   {
    "term": "Wormhole",
    "meaning": "A possible tunnel joining two far places in space and time. It is allowed by Einstein's equations on paper, and nobody has found one.",
    "example": "A pencil pushed through a folded sheet makes a shortcut like a wormhole.",
-   "art": "A folded sheet with a tunnel between two points"
+   "art": "A sheet of paper folded in half with a pencil pushed straight through both layers. Two dots mark the pencil's ends. A dotted long route on the sheet is drawn for comparison. Label: shortcut."
   },
   {
    "term": "Negative energy",
    "meaning": "A strange kind of energy that pushes space apart, needed to hold open a wormhole. Only tiny amounts are known.",
    "example": "Two metal plates held very close together are pushed together by a tiny negative energy.",
-   "art": "Two plates with arrows pointing inward"
+   "art": "Two metal plates held very close, face to face, with small arrows pointing inward pushing them together. A thin gap between them. Label: tiny negative energy."
   },
   {
    "term": "Black hole",
    "meaning": "A place where gravity is so strong that not even light can leave.",
    "example": "In 2015 detectors caught waves from two black holes merging.",
-   "art": "A dark ball with bent light round it"
+   "art": "A dark round sphere against a starry sky with curved lines of bent light going around it. A single light beam heads in and does not come out the other side. Label: black hole."
   },
   {
    "term": "Singularity",
    "meaning": "A place where Einstein's equations give endless values and stop making sense.",
    "example": "Inside a black hole the equations break down at a singularity.",
-   "art": "A point with arrows meeting at it"
+   "art": "A single point with many lines converging at it from all sides in arrows. A faint ring around it. Label: singularity. A faint ring surrounds the point, and short curved lines mark where the rules stop making sense. A dark plain background."
   },
   {
    "term": "Quantum physics",
    "meaning": "The science of very small things such as atoms and light. It works very well, and scientists still argue about what it means.",
    "example": "Quantum physics explains how a phone chip works.",
-   "art": "A tiny atom with a fuzzy cloud round it"
+   "art": "A tiny atom drawn as a bright dot with a fuzzy cloud round it, beside a phone chip with fine lines. Label: quantum physics. A thin ruler bar shows the atom is far smaller than the chip."
   },
   {
    "term": "Thought experiment",

@@ -738,55 +738,55 @@
    "term": "Crust",
    "meaning": "The thin outer layer of rock that we live on.",
    "example": "The hills, the sea floor and the ground under your feet are all crust.",
-   "art": "A cut-away Earth with a very thin brown outer skin."
+   "art": "Cut-away Earth as a circle with a wedge removed. The outermost layer is a very thin brown band, drawn thinner than a boiled-egg shell, the interior left pale grey. A tiny house stands on the brown skin. Label: crust."
   },
   {
    "term": "Mantle",
    "meaning": "The thick layer of hot, dense rock between the crust and the core.",
    "example": "Lumps of mantle rock are sometimes torn off by volcanoes and carried to the surface.",
-   "art": "A cut-away Earth with a thick orange layer under the thin crust."
+   "art": "Cut-away Earth with a wedge removed. A thick orange layer fills the space between the thin brown crust and the centre ball; the crust is a thin brown line on top. Label: mantle."
   },
   {
    "term": "Core",
    "meaning": "The metal ball at the centre of the Earth, made of an outer liquid part and an inner solid part.",
    "example": "The core is more than 2,900 kilometres below your feet, and its movement turns a compass needle.",
-   "art": "A cut-away Earth with a grey-white ball at the centre."
+   "art": "Cut-away Earth with a wedge removed: thin brown crust, thick orange mantle, and at the centre one large ball made of two parts, an outer yellow ring and a grey-white ball inside. A bracket around both parts. Label: core."
   },
   {
    "term": "Outer core",
    "meaning": "The layer of liquid metal that surrounds the inner core.",
    "example": "Earthquake waves that shake rock sideways cannot cross the outer core.",
-   "art": "A thick ring of swirling silver liquid around a small ball."
+   "art": "Cut-away Earth centre only: a thick ring of swirling silver-yellow liquid with curved flow arrows, surrounding a small grey-white ball. Orange mantle around the outside. Label: outer core."
   },
   {
    "term": "Inner core",
    "meaning": "The solid ball of metal at the very centre of the Earth.",
    "example": "The inner core stays solid, because the weight of the whole planet presses on it.",
-   "art": "A small bright ball at the centre of a cut-away Earth."
+   "art": "Cut-away Earth centre only: a small bright grey-white solid ball at the very middle, surrounded by a ring of swirling yellow liquid, with inward arrows pressing on the ball from all sides. Label: inner core."
   },
   {
    "term": "Borehole",
    "meaning": "A narrow, deep hole drilled into the ground to take samples or measure temperature.",
    "example": "The deepest borehole in the world goes a little over 12 kilometres down, in northern Russia.",
-   "art": "A tall drilling rig above a thin, very deep hole."
+   "art": "Tall drilling rig standing on flat ground, with a thin vertical hole drawn far below it through grey rock layers, much longer than the rig is tall. A short ruler-like arrow along the hole. Label: borehole."
   },
   {
    "term": "Mine",
    "meaning": "A place dug into the ground to take out rock, metal or gems.",
    "example": "The Kolar Gold Fields in Karnataka were deep mines where the rock was very hot.",
-   "art": "A lift cage going down a mine shaft with rock layers on each side."
+   "art": "Cross-section of ground: a vertical shaft with a lift cage on a cable going down, rock layers in bands on both sides, and a tunnel at the bottom with a lamp. Rock near the bottom shaded red. Label: Kolar mine."
   },
   {
    "term": "Temperature",
    "meaning": "How hot or cold something is, measured in degrees Celsius.",
    "example": "Deep in the Kolar mines the rock was hot enough to burn a hand.",
-   "art": "A thermometer pushed into a hole in rock."
+   "art": "Cross-section of rock with a dial thermometer pushed into a drilled hole, the glass tube reading high with the red liquid near the top. Small wavy heat lines rise from the rock around it. Label: temperature."
   },
   {
    "term": "Heat",
    "meaning": "What passes from a hotter thing to a cooler thing and warms the cooler one.",
    "example": "Heat from deep inside the Earth leaks out slowly through the ground everywhere.",
-   "art": "Wavy arrows rising from the ground through a cut-away hillside."
+   "art": "Cut-away hillside showing orange hot rock deep below and grey rock above. Wavy red arrows rise slowly from the deep rock up through the ground to the surface grass, getting fainter. Label: heat leaking out."
   },
   {
    "term": "Hot spring",
@@ -798,19 +798,19 @@
    "term": "Density",
    "meaning": "How much mass is packed into a given space.",
    "example": "A bottle of sand is much heavier than the same bottle of cotton wool, because sand is denser.",
-   "art": "Two identical jars on a balance, one of sand and one of cotton wool."
+   "art": "Balance scale with two identical glass jars of the same size: the left jar full of sand sits low, the right jar full of cotton wool sits high. Small label under each jar. Label: sand, cotton wool."
   },
   {
    "term": "Mass",
    "meaning": "The amount of material in something, which we measure in kilograms.",
    "example": "A litre of water has a mass of 1 kilogram.",
-   "art": "A one-litre bottle of water beside a 1 kilogram weight on a scale."
+   "art": "A kitchen scale with one 1-litre transparent bottle of water on one pan and a 1 kilogram metal weight on the other pan; the pans level. Bottle marked 1 litre, weight marked 1 kg."
   },
   {
    "term": "Hollow",
    "meaning": "Empty inside, with a space where the middle should be.",
    "example": "A coconut shell with no kernel is hollow and gives a ringing knock.",
-   "art": "A coconut shell cut in half showing an empty space."
+   "art": "A coconut shell cut in half on a table, the cut face showing a brown rim and an empty, hollow inside. A small knock mark with sound lines beside the shell. Label: hollow."
   },
   {
    "term": "Molten",
@@ -822,85 +822,85 @@
    "term": "Earthquake",
    "meaning": "A sudden shaking of the ground when rock deep below breaks and slips.",
    "example": "A strong earthquake in Indonesia can be recorded in Hyderabad a few minutes later.",
-   "art": "A crack in the ground with waves spreading out from it."
+   "art": "Side cross-section of ground with a grey crack, the fault, and rock on one side slipped down. Waves in curved lines spread out from the crack through the rock, and small houses on the surface shake with short lines. Label: earthquake."
   },
   {
    "term": "Seismic wave",
    "meaning": "A shaking that travels through rock from an earthquake.",
    "example": "Seismic waves spread out in all directions like ripples on a pond.",
-   "art": "Circles spreading out from a point deep in a cut-away Earth."
+   "art": "Cut-away Earth with a small red dot deep inside the crust. Several rings spread outward in all directions from the dot, like ripples on a pond, fading as they grow. Label: seismic waves."
   },
   {
    "term": "Seismograph",
    "meaning": "An instrument that records the shaking of the ground as a wavy line.",
    "example": "A seismograph writes down exactly when each wave arrives.",
-   "art": "A drum with paper and a pen drawing a wavy line."
+   "art": "A seismograph: a round paper drum on a stand turning slowly, a pen on an arm touching the paper and drawing a wavy line that starts flat and grows into tall zigzags. Label: seismograph."
   },
   {
    "term": "P wave",
    "meaning": "The faster kind of earthquake wave, which squeezes and stretches rock along its path and can pass through solids and liquids.",
    "example": "A P wave is the first wave to reach a seismograph after an earthquake.",
-   "art": "A row of dots bunching and spreading as a squeeze runs along it."
+   "art": "A long row of evenly spaced dots with the middle bunched tightly and the neighbours spread apart. An arrow shows the bunched part moving along the row, in the same direction as the row. Label: P wave."
   },
   {
    "term": "S wave",
    "meaning": "The slower kind of earthquake wave, which shakes rock from side to side and can pass only through solids.",
    "example": "S waves stop where a liquid begins.",
-   "art": "A rope with a sideways wiggle running along it."
+   "art": "A long rope laid across the page with a single sideways wiggle in it, and an arrow showing the wiggle moving along the rope, while another small arrow shows the rope pieces moving up and down. Label: S wave."
   },
   {
    "term": "Solid",
    "meaning": "A material that keeps its own shape, because its parts stay in place.",
    "example": "A stone, a steel spoon and a table are solids.",
-   "art": "A steel bowl, a stone and a wooden block."
+   "art": "Three solid objects on a table with equal spacing: a steel bowl, a grey stone and a wooden block, each keeping its own shape. A thin outline around each. Label: solids."
   },
   {
    "term": "Liquid",
    "meaning": "A material that flows and takes the shape of its container.",
    "example": "Water poured from a jug takes the shape of the glass.",
-   "art": "Water poured from a jug into a glass."
+   "art": "A clear jug pouring blue water into a tall round glass. The water in the glass takes the glass's shape and stands level at the top, with a few ripple marks at the surface. Label: liquid."
   },
   {
    "term": "Boundary",
    "meaning": "A line where one layer ends and the next begins.",
    "example": "Andrija Mohorovičić found the boundary between the crust and the mantle from earthquake waves.",
-   "art": "A layered cake with a bright line between two layers."
+   "art": "A layered cake cut open, the layers seen in section, with a bright yellow line between two of the layers marking the join. An arrow points to the bright line. Label: boundary."
   },
   {
    "term": "Continental crust",
    "meaning": "The thick, light and often very old part of the crust that makes up the continents.",
    "example": "The grey rock of Lalbagh hill in Bengaluru is old continental crust.",
-   "art": "A cross-section of a continent with a thick grey layer."
+   "art": "Cross-section of a continent: a thick grey layer of crust on top of orange mantle, with hills at the surface; the grey layer clearly thicker than the ocean one. Label: continental crust."
   },
   {
    "term": "Oceanic crust",
    "meaning": "The thin, dark, dense and young part of the crust under the sea floor.",
    "example": "No ocean floor is older than about 200 million years, because old floor sinks back into the Earth.",
-   "art": "A cross-section of an ocean with a thin dark layer on the floor."
+   "art": "Cross-section of an ocean: blue water on top of a thin dark layer on the sea floor, with orange mantle underneath; thin dark layer drawn about a third as thick as the continent's. Label: oceanic crust."
   },
   {
    "term": "Granite",
    "meaning": "A light-coloured rock made of large grains, found in many hills of south India.",
    "example": "Many of the round boulders in the hills near Hampi are granite.",
-   "art": "A grey-pink speckled boulder."
+   "art": "A rounded boulder resting on a hillside, grey and pink with large speckled grains clearly visible, shown with a close-up circle of its big grains. Label: granite."
   },
   {
    "term": "Basalt",
    "meaning": "A dark, dense rock that forms when lava cools.",
    "example": "The black rock around Pune and Mumbai is basalt.",
-   "art": "A dark grey rock with a fine smooth grain."
+   "art": "A dark grey rock with a fine, smooth, almost grainless surface, next to a small black lava flow cooling into similar rock. Label: basalt."
   },
   {
    "term": "Mineral",
    "meaning": "A natural solid, made in the ground, from which rocks are built.",
    "example": "Olivine is a green mineral found in mantle rock.",
-   "art": "Three coloured crystals on a table."
+   "art": "Three crystals of different colours (green, white and pink) with flat shining faces standing on a table, each with a small tag. Beside them a piece of rock with crystals visible in its grain. Label: minerals."
   },
   {
    "term": "Olivine",
    "meaning": "A green mineral found in the rock of the mantle.",
    "example": "Pieces of mantle rock brought up by volcanoes are rich in olivine.",
-   "art": "A small green crystal beside a dark rock."
+   "art": "A rock chunk of dark mantle rock held up with small green olivine crystals glittering inside it, and a separate small green crystal in front. Label: olivine."
   },
   {
    "term": "Diamond",
@@ -912,19 +912,19 @@
    "term": "Kimberlite",
    "meaning": "A rock that rises fast from deep in the Earth and can carry diamonds up with it.",
    "example": "Kimberlite is found at Wajrakarur in Andhra Pradesh.",
-   "art": "A pipe of dark rock rising from deep below a hill."
+   "art": "Cross-section of a hill with a narrow carrot-shaped pipe of dark rock rising from deep below it to the surface, with tiny sparkling diamonds drawn in the pipe. Label: kimberlite."
   },
   {
    "term": "Pressure",
    "meaning": "The push of weight pressing on a thing from all sides.",
    "example": "Deep in the Earth the weight of all the rock above presses very hard.",
-   "art": "Arrows pressing in on a small ball buried in rock."
+   "art": "A small ball buried in grey rock, with many arrows pressing in from every side towards the ball, and a thick stack of rock layers above drawn to show weight. Label: pressure."
   },
   {
    "term": "Convection",
    "meaning": "The slow turning over of a material when its hot part rises and its cool part sinks.",
    "example": "The mantle turns over by convection at a few centimetres a year.",
-   "art": "A loop of arrows rising on one side and sinking on the other."
+   "art": "A closed loop of arrows inside the orange mantle: hot red arrow rising on the left, a cooler blue arrow sinking on the right, and a curved arrow joining them across the top and bottom. Label: convection."
   },
   {
    "term": "Glacier",
@@ -936,49 +936,49 @@
    "term": "Iron",
    "meaning": "A heavy, hard metal that is the main metal of the Earth's core.",
    "example": "A litre of iron has a mass of about 7.9 kilograms.",
-   "art": "A grey iron bar with a magnet beside it."
+   "art": "A grey iron bar lying on a table with a small horseshoe magnet pulling a few iron nails towards it. A 1-litre cube beside the bar marked about 7.9 kg. Label: iron."
   },
   {
    "term": "Nickel",
    "meaning": "A silvery metal that is often found mixed with iron.",
    "example": "Some meteorites are lumps of iron mixed with nickel.",
-   "art": "A shiny silver-grey coin-sized piece of metal."
+   "art": "A shiny silver-grey coin-sized piece of metal on a table, with light glints on its surface, drawn beside a small iron lump of similar colour. Label: nickel."
   },
   {
    "term": "Meteorite",
    "meaning": "A stone or lump of metal from space that has fallen to the Earth.",
    "example": "Some meteorites are lumps of iron and nickel, probably from the cores of small worlds that broke apart.",
-   "art": "A dark lump of metal in a field with a small crater."
+   "art": "A dark rough lump of metal lying in a field, partly sunk in a small crater with scorched grass around it. A faint dotted streak across the sky shows where it came from. Label: meteorite."
   },
   {
    "term": "Atom",
    "meaning": "A tiny building block of everything, too small to see.",
    "example": "The iron in your blood is made of the same kind of atom as the iron in the Earth's core.",
-   "art": "A greatly magnified ball with a smaller dot at the centre."
+   "art": "A greatly magnified ball with a small dot at the centre and a faint cloud of tiny dots around it, shown inside a magnifier circle with a little iron nail beside it. Label: atom."
   },
   {
    "term": "Uranium",
    "meaning": "A heavy metal whose atoms slowly break apart and give out heat.",
    "example": "Heat from uranium in the rock helps to keep the inside of the Earth hot.",
-   "art": "A lump of dull metal inside a layer of rock, with wavy lines of heat."
+   "art": "A lump of dull grey-black metal sitting inside a layer of rock, with wavy red lines of heat rising from it through the rock. Label: uranium."
   },
   {
    "term": "Magnetic field",
    "meaning": "The space around a magnet or the Earth where a compass needle is turned.",
    "example": "The Earth's magnetic field turns a compass needle to point roughly north.",
-   "art": "Curved lines going from one pole of the Earth to the other."
+   "art": "Earth as a circle with a small bar magnet inside it; curved field lines run from the south pole round the outside to the north pole, tight at the poles and wider at the equator. Label: magnetic field."
   },
   {
    "term": "Compass",
    "meaning": "An instrument with a magnetised needle that turns to point roughly north.",
    "example": "A phone compass or a ship's compass is turned by the Earth's magnetic field.",
-   "art": "A round compass with a red needle pointing up."
+   "art": "A round compass seen from above with a red needle pointing up toward the letter N and a white end pointing down to S; E and W marked. Label: compass."
   },
   {
    "term": "Electric current",
    "meaning": "A flow of electric charge along a wire or through moving metal.",
    "example": "A current flows in a torch's wire when a cell lights the bulb.",
-   "art": "A torch with a cell, a wire and a lit bulb, and small arrows along the wire."
+   "art": "A simple circuit: a torch cell, a wire loop and a lit bulb, with small arrows along the wire all pointing in the same direction round the loop. Label: electric current."
   },
   {
    "term": "Magnetic pole",
@@ -990,13 +990,13 @@
    "term": "Microbe",
    "meaning": "A living being too small to see without a microscope.",
    "example": "Microbes live in tiny cracks in rock kilometres below the ground.",
-   "art": "A drop of water magnified to show tiny moving cells."
+   "art": "A drop of water on a glass slide, with a magnified circle beside it showing many tiny round and rod-shaped cells, some with small tails. A microscope outline in the corner. Label: microbes."
   },
   {
    "term": "Bacterium",
    "meaning": "A very small living being with one cell, found nearly everywhere on Earth.",
    "example": "Some bacteria grow a chain of tiny magnetic crystals that lines them up with the Earth's field.",
-   "art": "A rod-shaped cell with a chain of small crystals inside."
+   "art": "A rod-shaped bacterium drawn large, with a chain of small dark crystals in a line inside it, and a little arrow showing it pointing along a magnetic field line. Label: bacterium."
   },
   {
    "term": "Crystal",
@@ -1044,7 +1044,7 @@
    "term": "Collision",
    "meaning": "A crash, when two moving things hit each other.",
    "example": "India's collision with Asia pushed up the Himalayas.",
-   "art": "Two large land masses pressing together, with mountains rising between them."
+   "art": "Side view of two large land masses, one on each side, pressing against each other with arrows pointing inward, and between them rock folded upward into tall snow-capped mountains. Label: collision."
   },
   {
    "term": "Model",
@@ -1056,13 +1056,13 @@
    "term": "Magnetism",
    "meaning": "The pull or push that a magnet puts on iron and on other magnets.",
    "example": "A fridge magnet sticks to a steel door because of magnetism.",
-   "art": "A small magnet sticking to a steel fridge door."
+   "art": "A small magnet in the shape of a cartoon fruit sticking flat to the steel door of a fridge, with a few short lines between the magnet and the door showing the pull. Label: magnetism."
   },
   {
    "term": "Gravity",
    "meaning": "The pull that everything with mass has on everything else, which holds us to the ground.",
    "example": "Gravity pulls a dropped stone down, and it also holds the Moon near the Earth.",
-   "art": "A stone falling towards the ground with an arrow pointing down."
+   "art": "A grey stone in mid-air falling towards the ground, with a big arrow pointing down from it and a smaller arrow pointing up from the ground toward the stone. The Moon high in the corner with a curved path. Label: gravity."
   },
   {
    "term": "Energy",
@@ -1074,7 +1074,7 @@
    "term": "Evidence",
    "meaning": "Facts you can check that help to show if an idea is true.",
    "example": "The missing S waves are evidence that the outer core is liquid.",
-   "art": "A magnifying glass over a seismograph trace."
+   "art": "A seismograph trace on paper with tall zigzags where the first waves arrive, then a gap where the S waves are missing, marked with a question mark, and a magnifying glass over the gap. Label: evidence."
   }
  ],
  "games": [

@@ -123,13 +123,13 @@
    "term": "Shell",
    "meaning": "A layer around the nucleus where electrons sit. The first shell holds 2 electrons, and the next two hold 8 each.",
    "example": "An oxygen atom has 2 electrons in its first shell and 6 in its second.",
-   "art": "A small centre with two rings around it, two dots on the inner ring and six on the outer ring."
+   "art": "An atom with a small centre, two rings around it, two dots on the inner ring and six dots on the outer ring. Labels: 'oxygen', '2 in first shell', '6 in second'."
   },
   {
    "term": "Valence electron",
    "meaning": "An electron in the outermost shell of an atom. These are the electrons that make bonds.",
    "example": "Sodium has 1 valence electron and chlorine has 7.",
-   "art": "An atom with its outer ring of dots coloured, and the inner dots left grey."
+   "art": "An atom with a small centre, an inner ring of grey dots and an outer ring of dots coloured in a bright colour. Arrows from the bright dots to a small bond line. Labels: 'valence electrons', 'inner, grey'."
   }
  ],
  "explanations": [
@@ -830,7 +830,7 @@
     "The liquid inside a phone battery carries lithium ions from one side to the other."
    ],
    "perspectives": [],
-   "art": "Two plates side by side: a dry heap of salt with two wires in it and no arrows, and a wet heap with plus and minus dots drifting in opposite directions between the wires.",
+   "art": "Two plates side by side. Left: a dry heap of salt with two wires in it and no arrows. Right: a wet heap of salt in water with plus and minus dots drifting in opposite directions between the wires. Labels: 'dry', 'wet'.",
    "tier": "rec"
   },
   {
@@ -908,7 +908,7 @@
      "explanation": "Only nuclei and electrons are real. The electrons spread through the whole molecule as a cloud. A bond is our name for one part of that cloud. The lines in the picture show where electrons are thick, which fits both views."
     }
    ],
-   "art": "A chemist's stick drawing of a molecule beside a blurry microscope picture of the same molecule with faint lines in the same places.",
+   "art": "A chemist's stick drawing of a molecule on the left, beside a blurry microscope picture of the same molecule with faint lines in the same places. Labels: 'drawn', 'seen'.",
    "tier": "opt"
   }
  ],

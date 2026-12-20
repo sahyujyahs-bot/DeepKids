@@ -677,7 +677,7 @@
    "Abdul says a veena is something that is done. Could a person be something that is done?"
   ],
   "art": [
-   "A workshop in Thanjavur with an old veena on a bench, its bowl showing a dark crack, and a row of worn veena parts on a dusty shelf behind.",
+   "A workshop in Thanjavur with an old jackfruit-wood veena on a bench, its bowl showing a dark crack. Behind it on a dusty shelf, a row of worn veena parts: frets, tuning pegs and a carved head.",
    "A young man with his eyes half closed and three fingers laid flat on the body of a veena, plucking a string with his other hand.",
    "A girl with her palm flat on the veena's bowl, plucking the lowest string, with faint ripples drawn travelling up her arm."
   ]
@@ -878,7 +878,7 @@
    "term": "Sensor",
    "meaning": "Anything that picks up a change, such as light, heat or touch. Living beings and machines both have sensors.",
    "example": "A phone's light sensor makes the screen brighter in sunlight.",
-   "art": "A phone screen and a leaf each with a small arrow pointing at the light."
+   "art": "On the left a phone with a small light sensor at the top of its screen and a sunbeam arrow pointing at it. On the right a green leaf tilting, with another sunbeam arrow pointing at it. Label both: sensor."
   },
   {
    "term": "Adaptation",
@@ -902,7 +902,7 @@
    "term": "Colour vision",
    "meaning": "The way eyes and brain tell colours apart, using sensors in the eye for different kinds of light.",
    "example": "A few people have eyes that cannot tell certain reds from greens.",
-   "art": "An eye with three kinds of colour sensors shown in red, green and blue."
+   "art": "A large eye drawn from the front, with its back layer showing three kinds of small colour sensors, coloured red, green and blue, each with a thin ray of matching colour coming in. Label: colour vision."
   },
   {
    "term": "Ultraviolet",
@@ -938,19 +938,19 @@
    "term": "Brain scan",
    "meaning": "A picture of what the brain is doing, made by a machine that measures a small change such as blood flow.",
    "example": "A scan can show which part of the brain is busy while a person imagines playing tennis.",
-   "art": "A head drawn with a coloured patch inside, and a scanner behind it."
+   "art": "The side outline of a head with one patch inside the brain coloured bright orange, and a large ring-shaped scanner standing behind the head. A small label points to the patch: busy part."
   },
   {
    "term": "Sentience",
    "meaning": "The capacity to have experiences that feel good or bad, such as pain and pleasure.",
    "example": "Scientists judge sentience in other animals from their bodies and their behaviour.",
-   "art": "A goat with a bandaged leg and a pain-relief dropper above her."
+   "art": "A brown goat standing with a bandaged front leg, a dropper of pain relief drawn above her with one drop falling. Her face looks calm. Label: sentience."
   },
   {
    "term": "Nervous system",
    "meaning": "The network of nerves and brain that senses, signals and controls a body.",
    "example": "Your nervous system carries the signal from a pinched finger to your brain.",
-   "art": "A body outline with a brain, a spinal cord and branching nerves."
+   "art": "A simple body outline from the front, with the brain in the head, a spinal cord running down the back and thin branching nerves reaching out to the hands and feet, all coloured bright. Label: nervous system."
   },
   {
    "term": "Hard problem",
@@ -980,31 +980,31 @@
    "term": "Witness",
    "meaning": "In some Indian philosophies, the awareness that watches thoughts, feelings and the body without being any of them.",
    "example": "In Samkhya, thinking is done by nature, and consciousness only witnesses it.",
-   "art": "A calm figure watching clouds of thoughts drift by."
+   "art": "PERSON: A calm figure sitting cross-legged on a hill, drawn simply from the side, with clouds of thoughts as small round bubbles drifting past in front of her without touching her. Label: witness."
   },
   {
    "term": "Identity",
    "meaning": "What makes a thing, or a person, the same one at different times.",
    "example": "The Kaveri is called the same river from year to year, though its water is always new.",
-   "art": "A river with its water changing and its name staying the same."
+   "art": "The Kaveri river drawn flowing through a bend, with ripples and a coconut palm on the bank. Two small signposts along the water read 'this year' and 'next year', both carrying the same name: Kaveri. The water is a different shade in each."
   },
   {
    "term": "Ship of Theseus",
    "meaning": "A puzzle about identity. If every plank of a ship is replaced one at a time, is it still the same ship?",
    "example": "The ship of Theseus was kept in Athens, and rotten planks were replaced one by one.",
-   "art": "A ship with some new light planks and some old dark ones."
+   "art": "A wooden ship drawn from the side, some planks light new wood and some dark old wood, with a few new planks lying on the dock ready to be fitted. Label: ship of Theseus."
   },
   {
    "term": "Cell",
    "meaning": "The tiny living unit that every body is built from. A human body has about 30 lakh crore.",
    "example": "Skin, blood and nerves are all made of cells.",
-   "art": "A cell drawn as a round bag with a nucleus and tiny parts inside."
+   "art": "A round cell drawn as a bag, cut open to show a nucleus and several tiny parts inside, with a short label on each: nucleus, membrane. A small count in the corner: about 30 lakh crore cells in a body."
   },
   {
    "term": "Nerve cell",
    "meaning": "A cell that carries signals in the body. Nerve cells in the brain are linked in a huge network.",
    "example": "A nerve cell carries the signal from your fingertip towards your brain.",
-   "art": "A branching nerve cell with long thin fibres."
+   "art": "One branching nerve cell drawn large, with a round body, many short branches on one side and one long thin fibre stretching away to the right. A small spark travels along the fibre. Label: nerve cell."
   },
   {
    "term": "Memory",
@@ -1022,55 +1022,55 @@
    "term": "Bacteria",
    "meaning": "Tiny living beings, each a single cell, that live in soil, water and in our bodies. Many are helpful.",
    "example": "The bacteria in your gut help to digest food.",
-   "art": "Tiny rod-shaped bacteria inside a gut outline."
+   "art": "The outline of a gut as a curved tube, with many tiny rod-shaped bacteria drawn inside it in different colours, some touching its wall. Label: gut bacteria."
   },
   {
    "term": "Mitochondria",
    "meaning": "Tiny parts inside nearly every cell, which release energy from food. They descend from bacteria that moved into larger cells long ago.",
    "example": "Mitochondria carry a small set of their own genes.",
-   "art": "A cell with several small bean-shaped parts glowing inside."
+   "art": "A cell cut open, with several small bean-shaped mitochondria inside, each glowing with a gentle yellow light. A small arrow points to one. Label: mitochondria."
   },
   {
    "term": "Split brain",
    "meaning": "A condition after an operation that cuts the band of nerves joining the two halves of the brain. The operation is done to stop severe seizures.",
    "example": "In careful tests, the two halves of a split brain could act without each other knowing.",
-   "art": "A brain with its two halves separated by a thin gap."
+   "art": "A brain drawn from above, the two halves clearly separated by a thin gap, with a few cut nerve fibres across the gap. Each half is coloured differently. Label: split brain."
   },
   {
    "term": "Machine",
    "meaning": "A made thing that does work or makes calculations, such as a computer or a robot.",
    "example": "A calculator is a machine that adds numbers.",
-   "art": "A robot beside a calculator and a computer."
+   "art": "Three machines in a row on a table: a hand-held calculator showing 2 + 3, a small robot with two arms, and a laptop computer. Each has a short label."
   },
   {
    "term": "Molecule",
    "meaning": "A group of atoms joined together, far too small to see.",
    "example": "One molecule of water is two hydrogen atoms and one oxygen atom joined together.",
-   "art": "A tiny three-ball model of a water molecule beside a speck of dust for scale."
+   "art": "On the left, a tiny three-ball model of a water molecule, one large red ball and two small white balls joined, drawn large. On the right, a speck of dust drawn far bigger than the molecule. Label: water molecule."
   },
   {
    "term": "Electron",
    "meaning": "A very light particle that moves around the centre of an atom. It carries a small negative electric charge.",
    "example": "Electrons move through the wires in a torch.",
-   "art": "A small dot circling the centre of an atom."
+   "art": "One simple atom drawn with a round centre, and a tiny dot, the electron, travelling in a small circle around it on a dotted track. Label: electron."
   },
   {
    "term": "Particle",
    "meaning": "A tiny piece of matter, such as an atom or an electron.",
    "example": "A grain of dust is made of billions of particles.",
-   "art": "A grain of dust drawn large with tiny dots inside."
+   "art": "A single grain of dust drawn large, with a magnifying circle showing many tiny dots packed inside it. Label the dots: particles."
   },
   {
    "term": "Gravity",
    "meaning": "The pull between things because of their mass. Science can measure it very exactly, but has no final answer yet to what gravity is.",
    "example": "Gravity pulls a mango to the ground.",
-   "art": "A mango falling with an arrow pointing down."
+   "art": "A ripe yellow mango falling from a mango tree branch, with a thick arrow pointing straight down to the ground below it. Label the arrow: gravity."
   },
   {
    "term": "Pressure",
    "meaning": "The push of something such as air or water on a surface.",
    "example": "A pumped-up tyre is hard because the air inside pushes out on the rubber.",
-   "art": "A tyre with arrows pushing out from inside."
+   "art": "A bicycle tyre cut open, hard and round, with small arrows inside pushing outwards against the rubber on every side. Label: pressure."
   },
   {
    "term": "Organism",

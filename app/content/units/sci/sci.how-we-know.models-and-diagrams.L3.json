@@ -84,7 +84,7 @@
    ],
    "perspectives": [],
    "one_view": "This is a plain description of the second type of model, the diagram, and it is not in dispute.",
-   "art": "A labelled line diagram of a bean plant, with straight label lines and an arrow showing water moving up from the roots.",
+   "art": "A clean line diagram of a bean plant: roots, stem, two leaves and a pod, each named by a straight label line ('root', 'stem', 'leaf'). A blue arrow runs up the stem from the roots to show water moving up. Few colours.",
    "context": "This card describes the second type of model in science: the diagram.",
    "tier": "req"
   },
@@ -112,7 +112,7 @@
      "explanation": "Warli paintings show people, animals and trees with circles, triangles and lines. They do not copy how things look. They show how things are joined: the dance, the harvest, the village. A drawing can sit between a picture and a diagram."
     }
    ],
-   "art": "A photograph-style drawing of a hibiscus with an ant and a shadow on the left, and a clean labelled diagram of the same flower on the right.",
+   "art": "Two panels. Left: a hibiscus drawn like a photograph, with soft colour, an ant on one petal and a shadow beside it. Right: the same flower as a clean labelled diagram, no ant, no shadow, with straight label lines to its parts.",
    "context": "This card sets a picture and a diagram side by side and says what each is good for.",
    "tier": "rec"
   },
@@ -224,7 +224,7 @@
    ],
    "perspectives": [],
    "one_view": "That a model should be tested by its predictions is the shared rule of working scientists.",
-   "art": "A tilted ball lit by a torch, with a small figure standing at the top of the ball in the light, and a dotted circle showing the figure staying lit as the ball turns.",
+   "art": "A ball tilted on a stand, lit from one side by a torch beam; the lit half is bright, the other dark. A tiny paper figure stands at the top of the ball. A dotted circle around the top shows that spot staying lit as the ball turns.",
    "context": "This card shows the second job of a model, predicting, which is how a model is tested.",
    "tier": "req"
   },
@@ -337,7 +337,7 @@
    ],
    "perspectives": [],
    "one_view": "The tongue map has been tested and found wrong, and taste scientists agree. The card is about a risk that belongs to all diagrams.",
-   "art": "An old textbook-style tongue with four coloured zones and a large red cross over it, beside a tongue covered evenly with small dots.",
+   "art": "Two tongues side by side. Left: an old textbook tongue split into four coloured zones (sweet, bitter, sour, salty) with a big red cross over it. Right: a tongue evenly covered in small dots, with a tick. Simple, clear.",
    "context": "This card warns that a clean diagram can carry a mistake, and tells of the woman who checked.",
    "tier": "opt"
   },
@@ -354,7 +354,7 @@
    ],
    "perspectives": [],
    "one_view": "This is how engineering is done everywhere, and it is described here as plain fact.",
-   "art": "A small model aeroplane on a stand inside a clear tunnel with streamers of smoke flowing over its wings, and an engineer taking notes.",
+   "art": "A small model aeroplane on a stand inside a clear wind tunnel, with a fan at one end and curved streamers of smoke flowing over the wings. A clipboard with a few lines of notes rests on a table beside the tunnel.",
    "context": "This card shows how models are used in engineering to try an idea safely.",
    "tier": "rec"
   },
@@ -440,7 +440,7 @@
      "explanation": "He writes that a rope, not seen clearly in the dark, is imagined to be a snake. When the rope is known, the snake is gone. He uses this to say that we lay our own ideas over what is really there."
     }
    ],
-   "art": "A side view of an eye with the blind spot marked, and beside it a card with a cross and a dot for the blind-spot test.",
+   "art": "Two parts side by side. Left: a side-view eye diagram with the blind spot marked and labelled. Right: a white card with a black cross on the left and a black dot on the right, drawn as used for the blind-spot test.",
    "context": "This card turns the idea of a model on the child's own seeing, and says plainly where science runs out.",
    "tier": "opt"
   },
@@ -727,7 +727,7 @@
    "term": "Physical model",
    "meaning": "A model you can hold and turn round. It is an object, with length, width and height.",
    "example": "A plastic skeleton in a school lab is a physical model of the bones inside you.",
-   "art": "A plastic skeleton model hanging beside a blackboard."
+   "art": "A plastic school skeleton model hanging from a stand beside a green blackboard in a classroom. Show the whole skeleton, white bones, simple and clear, with the board's wooden frame and a chalk ledge behind it."
   },
   {
    "term": "Scale",
@@ -763,7 +763,7 @@
    "term": "Photograph",
    "meaning": "A picture made by a camera. It records the light that reached the camera at one moment.",
    "example": "A phone photo of a hibiscus shows its shadow and the ant on one petal, as they were then.",
-   "art": "A phone taking a photo of a hibiscus flower, with an ant on one petal."
+   "art": "A phone held up in front of a red hibiscus flower, its screen showing the photo. In the flower and photo both: a small black ant on one petal and the flower's shadow on a leaf. Photo style, bright."
   },
   {
    "term": "Map",
@@ -805,7 +805,7 @@
    "term": "Comparison",
    "meaning": "Looking at two things side by side to find how they are alike and how they are different.",
    "example": "Comparing a photo of a flower and a diagram of a flower shows that only the diagram has labels.",
-   "art": "Two pictures of a flower side by side, one photo and one diagram."
+   "art": "Two panels side by side on a white page. Left: a coloured photo-style drawing of a flower with a shadow. Right: a clean line diagram of the same flower with three labelled parts and arrows. A double arrow joins them."
   },
   {
    "term": "Explain",
@@ -835,7 +835,7 @@
    "term": "Scale model",
    "meaning": "A model that is the real thing made smaller or larger, with every part in the right proportion.",
    "example": "A model bridge that is 50 times smaller than the real bridge, with all its parts kept in proportion.",
-   "art": "A small model bridge beside a drawing of the real bridge."
+   "art": "On a table, a small model bridge of card and sticks on the left; behind it a drawing of the real long bridge across a river on the right. Same shape in both, clearly one much smaller than the other."
   },
   {
    "term": "Not to scale",
@@ -913,7 +913,7 @@
    "term": "Wind tunnel",
    "meaning": "A tube or room with a big fan, used to blow air past a model so that the push of the air can be measured.",
    "example": "A model aeroplane held in a wind tunnel shows how air flows over its wings.",
-   "art": "A model aeroplane inside a tunnel with a fan at one end."
+   "art": "A model aeroplane held on a thin stand inside a long clear tunnel. A large fan sits at one end, and curved lines of airflow run over the wings to the far end. Side view, simple, blue and white."
   },
   {
    "term": "Test model",
@@ -931,13 +931,13 @@
    "term": "Waggle dance",
    "meaning": "The dance of a honeybee who has found flowers. Her run, her angle and her time tell the others where the flowers are.",
    "example": "She runs straight, waggling her body, and her sisters read her run to find flowers they have never seen.",
-   "art": "A honeybee dancing on a honeycomb with other bees watching."
+   "art": "Close-up of a honeycomb with one honeybee in the middle, body angled and shown mid-waggle with small wiggle lines. Four other bees stand around her, facing her. Warm yellow and brown."
   },
   {
    "term": "Blind spot",
    "meaning": "The small place at the back of each eye where the nerve leaves and there are no light sensors, so nothing is seen there.",
    "example": "When the dot on the paper falls on your blind spot, it vanishes.",
-   "art": "A drawing of an eye with the nerve and a small circle marked."
+   "art": "A side-section line drawing of a human eye. The optic nerve leaves the back, and a small circle marked 'blind spot' sits where the nerve leaves the eye. Clean labels: 'nerve', 'blind spot'. Notebook style."
   },
   {
    "term": "Nerve",
@@ -973,7 +973,7 @@
    "term": "Territory",
    "meaning": "The real place that a map or model is about, as against the map itself.",
    "example": "The street outside your gate is the territory, and the drawing of it on paper is the map.",
-   "art": "A real street on one side and a drawing of it on the other."
+   "art": "Two panels side by side. Left: a real Indian lane with a gate, a neem tree and a tap, in colour. Right: a simple pencil map of the same lane on paper with a few lines and boxes, labelled 'map'. Left labelled 'territory'."
   },
   {
    "term": "Pulse",
@@ -985,7 +985,7 @@
    "term": "Cyclone",
    "meaning": "A huge spinning storm with strong wind and heavy rain, which forms over warm sea and can flood the coast.",
    "example": "A cyclone that crosses the coast of Odisha can blow down houses and flood villages.",
-   "art": "A swirl of cloud over a sea, with an arrow showing where it will cross the coast."
+   "art": "Top-down view of a huge white spiral cloud with a clear eye over a blue sea, close to a green coast. A bold arrow runs from the eye towards the coast, showing where it will cross. Short label 'cyclone'."
   }
  ],
  "experiments": [
@@ -1192,7 +1192,7 @@
      "parent": "Answers will vary. A strong answer ties the model to particular tilts, not just a feeling."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"The sealed box test: build a model of what you cannot see\": shoebox with a lid, marble, strip of stiff card about 15 centimetres long and 3 centimetres high, strong tape, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, top view, each item apart and easy to tell: a shoebox with its lid, a marble, a stiff card strip (about 15 cm by 3 cm), a roll of strong tape, a sheet of paper and a pencil. Bright notebook style."
   },
   {
    "id": "e2",
@@ -1324,7 +1324,7 @@
      "parent": "For the left eye, the dot must be to the LEFT of the cross. Draw a new dot and cross for this, or turn the sheet over and draw them there. If your child enjoys this, let the child try it as an extra."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"The blind-spot test: find the place in your eye that sees nothing\": two sheets of paper, thick black pen or marker, ruler, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, top view: two sheets of paper side by side, a thick black marker, a ruler and a pencil, each apart and easy to tell. Bright, simple notebook style. Objects only, neatly laid out."
   },
   {
    "id": "e3",
@@ -1496,7 +1496,7 @@
      "parent": "It predicted something true, but a model that predicts well is not proved to be right in every way. The real Sun is far away and its rays are nearly parallel. The real Earth also travels round the Sun. As an extra, walk the orange in a circle round the torch with the pencil always pointing at the same corner of the room. Watch the ring light up and go dark as you go round."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Torch and orange: use a model to explain day and night, then to predict the midnight Sun\": orange, sharpened pencil, marker pen that writes on the skin of the orange, phone torch or a small torch, stack of books, room that can be made dark. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, top view: an orange, a sharpened pencil, a marker pen, a small torch, and a short stack of books, each apart. Bright, simple notebook style, objects only."
   }
  ],
  "activities": [
@@ -1703,7 +1703,7 @@
      "parent": "Make sure to eat the tomato afterwards, or put it in the compost."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"A photo and a diagram of a cut tomato\": tomato, knife, phone with a camera, paper and a pencil, chopping board or a plate. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, top view: a whole tomato and one cut in half on a chopping board, a knife, a phone with its camera facing up, a sheet of paper and a pencil. Each apart, bright notebook style, objects only."
   },
   {
    "id": "a3",
@@ -1815,7 +1815,7 @@
      "parent": "Pick the seeds up afterwards, so that no small objects are left behind. If the Sun is a steel plate, wash it after use."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Walk the solar system: a model that is true to scale\": football or a ball about 22 centimetres across, two mustard seeds, chalk or small pieces of paper, open, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on the floor, top view: a football, two mustard seeds on a small white paper, a piece of chalk, a few torn paper slips, a pencil and a sheet of paper. Each apart and easy to tell. Bright, simple, notebook style."
   },
   {
    "id": "a4",
@@ -1923,7 +1923,7 @@
      "parent": "Real likeness: the heart has valves that let blood flow one way, as a pump does. It squeezes and lets go. It pushes liquid through tubes. Real differences: it is alive, it beats without a hand, and it speeds up and slows down on its own."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"The heart is like a pump: where does the likeness stop?\": soap dispenser or a spray bottle with a pump, steel bowl of water, watch or phone with a clock showing seconds, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, top view: a pump soap dispenser, a steel bowl of water, a phone showing a clock with seconds, a sheet of paper and a pencil. Each apart and easy to tell. Bright, simple notebook style."
   },
   {
    "id": "a5",
@@ -2441,7 +2441,7 @@
     "Curve the paper into an arch with its ends against the books, so that the load pushes the ends outward. Put a heavy book against each end so that the ends cannot slide."
    ],
    "your_turn": "Design a bridge of your own from one sheet of paper that nobody here has tried. Predict how many coins it will hold, and test it.",
-   "art": "A tidy flat-lay on a plain table of everything for \"Test a model bridge before you build: the strongest paper bridge\": A4 paper, two piles of books of equal height, light cup, about 40 coins of the same kind, ruler, pencil and paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, top view: six sheets of A4 paper, two equal piles of books, a light paper cup, a small heap of identical coins, a ruler, a pencil and a sheet of paper. Bright, simple, each apart, objects only."
   }
  ],
  "games": [

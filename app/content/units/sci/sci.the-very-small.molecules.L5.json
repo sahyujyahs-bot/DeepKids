@@ -4,7 +4,7 @@
  "level": 5,
  "summary": {
   "text": "Methane has four hydrogen atoms around one carbon atom, and the four never lie flat like the corners of a square. In this lesson you find the one rule that gives small molecules their shapes, using a ball of paper and a few dots. Then you follow molecules as they fly at about 500 metres a second and bump into each other billions of times a second. You see why nearly all bumps do nothing, and how a rare few start a reaction. Last, you find out how the shape of one molecule makes a chilli burn and mint feel cool.",
-  "art": "A paper ball with four dots spread into a pyramid, beside a chilli, a mint leaf and a drawn lock and key."
+  "art": "A paper ball with four dots spread out into a pyramid shape (a tetrahedron), beside a red chilli, a mint leaf and a drawn lock with a key. Labels: 'four dots push apart', 'chilli', 'mint', 'lock and key'."
  },
  "intro": {
   "hook": "Roll a ball of paper and mark four dots on it, as far from each other as you can. Where do they go? A flat square, or something else? The answer is also the shape of the gas in a gobar-gas lamp.",
@@ -50,7 +50,7 @@
    ],
    "perspectives": [],
    "one_view": "That outer electrons make the bonds is agreed throughout chemistry. The lesson on elements says why atoms in one column of the table have the same number of outer electrons.",
-   "art": "An onion-like drawing of an atom with the outer layer of electrons marked, and two bonds drawn as joined pairs of dots.",
+   "art": "An onion-like drawing of an atom with the outer layer of electrons marked in colour, and two bonds drawn as joined pairs of dots reaching out to neighbouring atoms. Labels: 'inner layers', 'outer electrons: do the joining', 'bond'.",
    "context": "This card says which electrons make bonds, and what a group of electrons is. The rule for shapes needs both.",
    "tier": "req"
   },
@@ -155,7 +155,7 @@
      "explanation": "They published electron microscope pictures of hollow carbon threads that look like nanotubes. Few people in the West saw the pictures. Sumio Iijima's 1991 paper is the one people remember."
     }
    ],
-   "art": "A football, with its pentagons coloured black, beside a model of a carbon ball with five-sided and six-sided rings marked in the same way.",
+   "art": "A football with its pentagons coloured black beside a model of a carbon ball with five-sided and six-sided rings marked in the same way. Labels: 'football', 'carbon ball C60', '12 pentagons', '20 hexagons'.",
    "context": "This card shows the rule of spreading groups building a large shape: a hollow ball of 60 carbon atoms.",
    "tier": "opt"
   },
@@ -195,7 +195,7 @@
      "explanation": "A molecule's shape is a cloud of positions. The picture with sticks is the average position of the cloud. Different tests catch different averages."
     }
    ],
-   "art": "A long-exposure picture of a dancing figure beside a blurred ball-and-stick drawing of water, with faint ghost positions of the atoms.",
+   "art": "PERSON: A long-exposure picture of a dancing figure, with blurred limbs, beside a blurred ball-and-stick drawing of a water molecule with faint ghost positions of its atoms. Labels: 'always moving', 'average shape'.",
    "context": "This card corrects the still picture: every shape in this lesson is an average of fast motion.",
    "tier": "opt"
   },
@@ -227,7 +227,7 @@
      "explanation": "They study molecules in liquid, where the molecules move. The picture is a blur of many shapes, and shows how the molecule moves as well."
     }
    ],
-   "art": "Four small panels, an X-ray spot pattern, an infrared strip with dark lines, a sharp tip feeling a pentacene molecule, and a frozen drop under an electron beam.",
+   "art": "Four small panels: an X-ray spot pattern, an infrared strip with dark lines, a sharp tip feeling a pentacene molecule, and a frozen drop under an electron beam. Labels: 'X-ray spots', 'infrared fingerprint', 'sharp tip', 'frozen drop'.",
    "context": "This card tells how shapes too small to see are known, and credits people who read them first.",
    "tier": "rec"
   },
@@ -284,7 +284,7 @@
    ],
    "perspectives": [],
    "one_view": "The idea is agreed. For each reaction, the share of well-aimed bumps is found by experiment.",
-   "art": "Two molecules drawn with one reactive end each, bumping at three angles, with only the one where the reactive ends touch marked with a tick.",
+   "art": "Two molecules drawn with one reactive end each, bumping at three angles. Only the bump where the two reactive ends touch is marked with a tick; the other two bounce off, marked with crosses. Labels: 'reactive end', 'bumps', 'works', 'bounces'.",
    "context": "This card adds the second thing a bump needs: the right parts of the two molecules must meet.",
    "tier": "rec"
   },
@@ -300,7 +300,7 @@
    ],
    "perspectives": [],
    "one_view": "The timing is measured. Whether the top of the energy hill is a thing, or only a point on a graph, is argued by specialists.",
-   "art": "A film strip of a molecule breaking in two, in six frames, with a laser flash above the first and second frames and the times marked in femtoseconds.",
+   "art": "A film strip of a molecule breaking in two, in six frames, with a laser flash above the first and second frames, and the times marked in femtoseconds beneath. Labels: 'laser flash', 'bond breaking', 'femtoseconds'.",
    "context": "This card shows the moment a bond breaks, and how it was first filmed.",
    "tier": "opt"
   },
@@ -316,7 +316,7 @@
    ],
    "perspectives": [],
    "one_view": "The sums follow from the work of Albert Einstein in 1905 and Jean Perrin's tests. How they showed that molecules are real is told in the Class 4 lesson 'Molecules'.",
-   "art": "A wandering path of a single protein in a cell, with a ruler showing 1 micrometre and a scale of times, 0.05 seconds for 1 micrometre, 14 hours for 1 millimetre.",
+   "art": "A wandering zigzag path of a single protein in a cell, with a ruler showing 1 micrometre and a scale of times: 0.05 seconds for 1 micrometre, 14 hours for 1 millimetre. Labels: 'protein', '1 micrometre', 'slow over long distances'.",
    "context": "This card shows why bumping moves things well across a cell and badly across a body.",
    "tier": "opt"
   },
@@ -340,7 +340,7 @@
      "explanation": "In a crowded living cell, helper proteins called chaperones stop new chains from clumping and help them fold. Some proteins also need other molecules to take their final shape."
     }
    ],
-   "art": "A string of coloured beads curling into a compact folded shape, and a cooked egg white beside a raw one.",
+   "art": "A string of coloured beads curling into a compact folded shape, and a cooked egg white beside a raw one. A flame beneath the cooked one and an arrow showing the chain unfolding. Labels: 'folded protein', 'raw', 'cooked: shape undone'.",
    "context": "This card moves from small molecules to giant ones, and shows that a protein's work depends on its folded shape.",
    "tier": "rec"
   },
@@ -368,7 +368,7 @@
      "explanation": "It predicts final shapes and not how the chain gets there, how flexible proteins move, or how proteins change shape in a cell. So the physical puzzle of folding is not fully solved."
     }
    ],
-   "art": "A rugged hill drawn like a funnel, with a string of beads sliding down the funnel towards one small folded shape at the bottom.",
+   "art": "A rugged hill drawn like a funnel, with a string of beads sliding down the funnel towards one small folded shape at the bottom. Labels: 'unfolded chain', 'funnel path', 'one folded shape'.",
    "context": "This card gives a puzzle about folding and what computers have and have not solved.",
    "tier": "opt"
   },
@@ -396,7 +396,7 @@
      "explanation": "The enzyme is always moving through several shapes. The partner catches the one shape that fits. Other enzyme molecules then settle into that shape too."
     }
    ],
-   "art": "Three drawings of an enzyme and a molecule, a rigid lock and key, a pocket that closes around the molecule, and a wobbling enzyme with the molecule catching one of its shapes.",
+   "art": "Three drawings of an enzyme and a molecule: a rigid lock and key, a pocket that closes around the molecule, and a wobbling enzyme with the molecule catching one of its shapes. Labels: 'lock and key', 'closing pocket', 'wobbling enzyme'.",
    "context": "This card brings the two needs of a reaction together: an enzyme supplies the aim and lowers the hill.",
    "tier": "rec"
   },
@@ -412,7 +412,7 @@
    ],
    "perspectives": [],
    "one_view": "The first step is measured and agreed. How later nerve signals become the experience of seeing is not known. Science has no final answer to why there is any inner experience.",
-   "art": "A kinked retinal molecule on the left, a packet of light arriving, and a straightened retinal on the right, inside a drawn rod cell at the back of an eye.",
+   "art": "Inside a drawn rod cell at the back of an eye: a kinked retinal molecule on the left, a packet of light arriving, and a straightened retinal on the right. Labels: 'kinked in the dark', 'one light packet', 'straight: starts the signal'.",
    "context": "This card shows a change of shape in one molecule starting the sense of sight.",
    "tier": "opt"
   },
@@ -426,7 +426,7 @@
     "A cold blocks your nose and dulls smell, because the molecules cannot reach the receptors."
    ],
    "perspectives": [],
-   "art": "A nose with receptors drawn as pockets of different shapes, a jasmine flower giving out several molecules, and a keyboard chord drawn beside the pattern of lit pockets.",
+   "art": "A nose with receptors drawn as pockets of different shapes, a jasmine flower giving out several molecules, and a keyboard chord drawn beside the pattern of lit pockets. Labels: 'receptors', 'jasmine', 'pattern read as one smell'.",
    "context": "This card shows that smell begins with molecules fitting receptor proteins, and that a smell is a pattern.",
    "one_view": "That smell begins with a molecule fitting receptors is agreed. The next card says what scientists still argue about.",
    "tier": "opt"
@@ -453,7 +453,7 @@
      "explanation": "The key fact is that each smell lights up a pattern of receptors. Which feature of a molecule opens each receptor is still being worked out."
     }
    ],
-   "art": "Two smell molecules with the same shape but a different wiggle, drawn as springs, beside a nose.",
+   "art": "Two smell molecules with the same shape but a different wiggle, drawn as springs of different stiffness, each pointing to a nose. A question mark between the noses. Labels: 'same shape', 'different wiggle', 'shape or wiggle?'.",
    "context": "This card gives a live disagreement among scientists about how smell works, with a test that could settle it.",
    "tier": "rec"
   },
@@ -477,7 +477,7 @@
      "explanation": "Chilli plants came to India from the Americas in the 1500s, with Portuguese traders. Before that, Indian cooks got heat from black pepper and long pepper. Their molecule, piperine, also opens the TRPV1 sensor. The old texts called this taste katu, the pungent."
     }
    ],
-   "art": "A chilli and a mint leaf, each with an arrow to a different drawn lock-shaped sensor in a skin, and labels showing that one opens to heat and one to cool air.",
+   "art": "A red chilli and a mint leaf, each with an arrow to a different lock-shaped sensor in a drawn skin layer. Labels: 'chilli: capsaicin opens the sensor, heat above 43 °C', 'mint: opens to cool air'.",
    "context": "This card shows that a feeling of heat or cold can come from a molecule's shape fitting a sensor.",
    "tier": "rec"
   },
@@ -501,7 +501,7 @@
      "explanation": "A simulation is only as good as the rules put into it. Each new result needs to be checked against a measurement before it is believed."
     }
    ],
-   "art": "A protein drawn as a large grey ball of strings, with one small bright pocket inside a circle marked quantum and the rest marked balls and springs.",
+   "art": "A protein drawn as a large grey ball of strings, with one small bright pocket inside a circle marked 'quantum rules' and the rest marked 'balls and springs'. A computer screen beside it. Labels: 'exact sums', 'shortcuts'.",
    "context": "This card says what computers can and cannot work out about molecules, and why experiments still decide.",
    "tier": "opt"
   }
@@ -631,9 +631,9 @@
    "What else that you sense might be made in a meeting between a shape and a sensor?"
   ],
   "art": [
-   "Sridevi and Lakshmamma sorting red chillies in the sun at the Guntur Mirchi Yard, with a bulbul on a basket.",
+   "PERSON: Sridevi and Lakshmamma sorting red chillies in drifts under the sun at the Guntur Mirchi Yard, with baskets nearby and a bulbul perched on the edge of one basket. Simple scene, warm light.",
    "Zeba holding a brass lock and key near a chilli, with a mint leaf in her other hand.",
-   "A bulbul on a basket of red chillies, with seeds in her beak, at the end of a day."
+   "A bulbul perched on the edge of a basket of red chillies, with chilli seeds in her beak, at the end of the day, golden evening light over the Guntur Mirchi Yard and empty baskets behind her."
   ]
  },
  "how_we_found_out": {
@@ -828,7 +828,7 @@
    "term": "Particle",
    "meaning": "A particle is a very small piece of matter, such as an electron or an atom.",
    "example": "In tunnelling, a particle passes through a barrier it cannot climb.",
-   "art": "A simple labelled picture for the word 'Particle': In tunnelling, a particle passes through a barrier it cannot climb."
+   "art": "A small ball approaching a tall wall from the left, with a dotted arrow passing straight through the wall and out the other side, while a solid arrow bounces off. Labels: 'particle', 'barrier', 'tunnelling'."
   },
   {
    "term": "Electron",
@@ -852,7 +852,7 @@
    "term": "Electron group",
    "meaning": "An electron group is a bond to another atom or a lone pair, and the groups push each other apart.",
    "example": "Methane has four electron groups round its carbon atom.",
-   "art": "A simple labelled picture for the word 'Electron group': Methane has four electron groups round its carbon atom."
+   "art": "A methane molecule: a carbon atom in the middle with four hydrogen atoms pointing to the corners of a pyramid, each bond circled as a group. Labels: 'carbon', 'hydrogen', '4 electron groups push apart'."
   },
   {
    "term": "Lone pair",
@@ -906,13 +906,13 @@
    "term": "Hydrogen bond",
    "meaning": "A hydrogen bond is the clinging of one water molecule's positive side to another's negative side.",
    "example": "Hydrogen bonds hold the molecules of liquid water close, so water is a liquid and carbon dioxide is a gas.",
-   "art": "A simple labelled picture for the word 'Hydrogen bond': Hydrogen bonds hold the molecules of liquid water close, so water is a liquid and carbon dioxide is a gas."
+   "art": "Left: water molecules clinging to each other by dotted lines between a positive hydrogen side and a negative oxygen side, forming a liquid in a glass. Right: carbon dioxide molecules floating apart as gas. Labels: 'hydrogen bond', 'liquid water', 'carbon dioxide gas'."
   },
   {
    "term": "Buckminsterfullerene",
    "meaning": "Buckminsterfullerene is a molecule of 60 carbon atoms joined in a hollow ball like a football.",
    "example": "It has 12 five-sided rings and 20 six-sided rings.",
-   "art": "A simple labelled picture for the word 'Buckminsterfullerene': It has 12 five-sided rings and 20 six-sided rings."
+   "art": "A football with black pentagons and white hexagons, beside a hollow ball of 60 carbon atoms drawn the same way with five-sided and six-sided rings. Labels: 'football', 'buckminsterfullerene', '12 five-sided, 20 six-sided'."
   },
   {
    "term": "Graphene",
@@ -924,7 +924,7 @@
    "term": "Nanotube",
    "meaning": "A nanotube is a sheet of carbon atoms rolled into a tube.",
    "example": "A carbon nanotube is far thinner than a hair.",
-   "art": "A simple labelled picture for the word 'Nanotube': A carbon nanotube is far thinner than a hair."
+   "art": "A rolled-up sheet of carbon atoms forming a long thin tube drawn beside a human hair many times thicker. Labels: 'carbon nanotube', 'hair', 'far thinner than a hair'."
   },
   {
    "term": "Mirror image",
@@ -942,13 +942,13 @@
    "term": "Quantum tunnelling",
    "meaning": "Tunnelling is a way that a very small piece can pass through a barrier that it seems to have too little energy to climb.",
    "example": "A nitrogen atom in ammonia passes through the flat triangle of hydrogens.",
-   "art": "A simple labelled picture for the word 'Quantum tunnelling': A nitrogen atom in ammonia passes through the flat triangle of hydrogens."
+   "art": "An ammonia molecule drawn with a nitrogen ball above a flat triangle of three hydrogens, and a faint copy of the nitrogen below the triangle, with a dotted arrow passing through the flat triangle. Labels: 'nitrogen', 'hydrogens', 'passes through'."
   },
   {
    "term": "Quantum rules",
    "meaning": "The quantum rules are the rules of the very small world, where energy comes in small packets and not in smooth amounts.",
    "example": "Quantum rules say how electrons settle round the nuclei in a molecule.",
-   "art": "A simple labelled picture for the word 'Quantum rules': Quantum rules say how electrons settle round the nuclei in a molecule."
+   "art": "A molecule of two atoms drawn as two nuclei with electrons shown as fuzzy clouds settling round both nuclei in layers, with a small rulebook labelled 'quantum rules' and tiny energy steps beside it. Labels: 'nucleus', 'electron clouds'."
   },
   {
    "term": "Nanometre",
@@ -984,13 +984,13 @@
    "term": "Infrared",
    "meaning": "Infrared is light with a longer wavelength than red, which we cannot see but can feel as heat.",
    "example": "Infrared light is soaked up by a molecule at the pitch of each of its wiggles.",
-   "art": "A simple labelled picture for the word 'Infrared': Infrared light is soaked up by a molecule at the pitch of each of its wiggles."
+   "art": "A molecule drawn as springy balls wiggling at one rate, and a wavy infrared ray of matching pitch being soaked up by it, fading out. A warm hand symbol beside the ray. Labels: 'infrared', 'wiggle', 'soaked up'."
   },
   {
    "term": "X-ray",
    "meaning": "An X-ray is light with a very short wavelength that can show the positions of atoms in a crystal.",
    "example": "X-rays scattered by a crystal tell where its atoms are.",
-   "art": "A simple labelled picture for the word 'X-ray': X-rays scattered by a crystal tell where its atoms are."
+   "art": "X-rays entering a crystal drawn as a grid of atoms, and scattering out as a pattern of spots on a screen behind it. Labels: 'X-ray', 'crystal', 'spot pattern shows where atoms are'."
   },
   {
    "term": "Crystal",
@@ -1002,13 +1002,13 @@
    "term": "Cryo-electron microscopy",
    "meaning": "Cryo-electron microscopy finds a molecule's shape by freezing it very fast and firing electrons through it.",
    "example": "Cryo-electron microscopes are used at the National Centre for Biological Sciences in Bengaluru.",
-   "art": "A simple labelled picture for the word 'Cryo-electron microscopy': Cryo-electron microscopes are used at the National Centre for Biological Sciences in Bengaluru."
+   "art": "A cutaway of a cryo-electron microscope column with a frozen sample at the bottom of a thin plate and an electron beam firing down through it, with a small building labelled 'NCBS, Bengaluru'. Labels: 'frozen molecule', 'electron beam'."
   },
   {
    "term": "Laser",
    "meaning": "A laser is a narrow beam of light of one colour, and very short flashes of it can film a reaction.",
    "example": "Ahmed Zewail used flashes of laser light to film a bond breaking.",
-   "art": "A simple labelled picture for the word 'Laser': Ahmed Zewail used flashes of laser light to film a bond breaking."
+   "art": "A laser pointing a thin straight beam of one colour at a molecule, with two very short flashes and a film strip showing the molecule's bond breaking in three frames. Labels: 'laser flash', 'bond breaking', 'film strip'."
   },
   {
    "term": "Mean free path",
@@ -1062,25 +1062,25 @@
    "term": "Amino acid",
    "meaning": "An amino acid is one of the small pieces joined in a chain to make a protein.",
    "example": "A protein can have from 50 to many thousands of amino acids.",
-   "art": "A simple labelled picture for the word 'Amino acid': A protein can have from 50 to many thousands of amino acids."
+   "art": "A short chain of coloured beads, each bead one amino acid, linked in a row and curling at the end into a protein. A zoom circle shows one bead on its own. Labels: 'amino acid', 'chain', 'protein'."
   },
   {
    "term": "Protein",
    "meaning": "A protein is a long chain of amino acids that folds into one shape, and the shape decides what the protein does.",
    "example": "Egg white is mostly protein.",
-   "art": "A simple labelled picture for the word 'Protein': Egg white is mostly protein."
+   "art": "A cracked egg with raw clear egg white in a steel bowl on the left, and a long chain of amino acid beads folded into one compact shape beside it. Labels: 'egg white', 'protein: a folded chain'."
   },
   {
    "term": "DNA",
    "meaning": "DNA is the very long molecule in the cells of living beings that holds the instructions for building proteins.",
    "example": "Cells have enzymes that untangle the knots that form in DNA.",
-   "art": "A simple labelled picture for the word 'DNA': Cells have enzymes that untangle the knots that form in DNA."
+   "art": "A very long double strand of DNA drawn as a twisting ladder, with a knot in one place and a small enzyme shape untangling it. Labels: 'DNA', 'knot', 'enzyme untangles'."
   },
   {
    "term": "Enzyme",
    "meaning": "An enzyme is a protein with a pocket that holds molecules the right way round, so a reaction goes faster.",
    "example": "An enzyme in saliva breaks starch into sugars.",
-   "art": "A simple labelled picture for the word 'Enzyme': An enzyme in saliva breaks starch into sugars."
+   "art": "A starch chain of linked beads on the left and a saliva enzyme with a pocket holding the chain, cutting it into loose sugar beads on the right. A small mouth sketch above. Labels: 'starch', 'enzyme in saliva', 'sugars'."
   },
   {
    "term": "Receptor",
@@ -1092,25 +1092,25 @@
    "term": "Sensor",
    "meaning": "A sensor is a part of a living body that opens or changes when it meets a signal such as heat, cold or a certain molecule.",
    "example": "Your tongue and skin hold sensors that open in heat.",
-   "art": "A simple labelled picture for the word 'Sensor': Your tongue and skin hold sensors that open in heat."
+   "art": "A cell wall drawn with a sensor protein shaped like a tube, closed on the left and opened with a pale arrow showing heat passing through it on the right. Tongue and skin are drawn as a small sketch beside it. Labels: 'sensor', 'closed', 'opens in heat'."
   },
   {
    "term": "Rhodopsin",
    "meaning": "Rhodopsin is the protein in the light-sensing cells of your eye that holds a retinal molecule in its pocket.",
    "example": "Each light-sensing cell holds millions of copies of rhodopsin.",
-   "art": "A simple labelled picture for the word 'Rhodopsin': Each light-sensing cell holds millions of copies of rhodopsin."
+   "art": "A light-sensing rod cell cut open, showing millions of rhodopsin proteins stacked in discs, with one zoomed in to show a pocket holding a small retinal molecule. Labels: 'rod cell', 'rhodopsin', 'retinal'."
   },
   {
    "term": "Retinal",
    "meaning": "Retinal is a molecule in the eye, made from vitamin A, that straightens when one packet of light hits it.",
    "example": "The change of shape of retinal starts the message that you saw light.",
-   "art": "A simple labelled picture for the word 'Retinal': The change of shape of retinal starts the message that you saw light."
+   "art": "A kinked retinal molecule on the left, a packet of light arriving, and a straightened retinal on the right, then an arrow of signal leading to a small eye. Labels: 'kinked retinal', 'light packet', 'straight retinal', 'message: light seen'."
   },
   {
    "term": "Vitamin A",
    "meaning": "Vitamin A is a food part the body needs to make retinal.",
    "example": "Papaya, mango and drumstick leaves hold vitamin A.",
-   "art": "A simple labelled picture for the word 'Vitamin A': Papaya, mango and drumstick leaves hold vitamin A."
+   "art": "A plate with sliced ripe papaya, a mango and fresh drumstick leaves, with a small arrow leading to a retinal molecule shown as a small kinked chain. Labels: 'papaya', 'mango', 'drumstick leaves', 'vitamin A', 'retinal'."
   },
   {
    "term": "Capsaicin",
@@ -1128,19 +1128,19 @@
    "term": "Deuterium",
    "meaning": "Deuterium is a heavier kind of hydrogen, so a molecule made with it wiggles more slowly.",
    "example": "Scientists swap hydrogen for deuterium in a smell molecule to test whether smell reads wiggles.",
-   "art": "A simple labelled picture for the word 'Deuterium': Scientists swap hydrogen for deuterium in a smell molecule to test whether smell reads wiggles."
+   "art": "Two smell molecules side by side: one with ordinary hydrogen atoms wiggling fast, drawn as light springs, and a copy with heavier deuterium atoms wiggling slowly, drawn as heavy springs. A nose sketch to the right. Labels: 'hydrogen', 'deuterium: heavier, slower'."
   },
   {
    "term": "Simulation",
    "meaning": "A simulation is a computer model that follows what its rules predict, and it must be checked against an experiment.",
    "example": "A weather forecast is a simulation.",
-   "art": "A simple labelled picture for the word 'Simulation': A weather forecast is a simulation."
+   "art": "A computer screen showing a weather map with swirling cloud and arrows, a small table with 'rules' beside it, and a real weather balloon outside to check against. Labels: 'weather forecast', 'model', 'check against real weather'."
   },
   {
    "term": "Microwave",
    "meaning": "A microwave is a radio wave of short length, used in kitchen ovens and to measure small changes in atoms.",
    "example": "In 1947 microwaves were used to find a small shift in a hydrogen atom's energy.",
-   "art": "A simple labelled picture for the word 'Microwave': In 1947 microwaves were used to find a small shift in a hydrogen atom's energy."
+   "art": "A kitchen microwave oven drawn small on the left, and on the right a short radio wave entering a hydrogen atom drawn with two close energy levels and a tiny shift between them. Labels: 'microwave', 'hydrogen atom', 'small shift'."
   }
  ],
  "experiments": [

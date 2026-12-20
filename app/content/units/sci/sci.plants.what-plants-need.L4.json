@@ -117,13 +117,13 @@
    "term": "Nitrogen fixation",
    "meaning": "Turning nitrogen gas from the air into a form that plants can use. Some bacteria do it. Lightning does a little. Factories do it too, to make fertiliser.",
    "example": "A bean plant's root bacteria fix nitrogen. A fertiliser factory also fixes nitrogen, using high heat and pressure.",
-   "art": "Three pictures of nitrogen fixing: a lightning flash, a root nodule with bacteria, and a fertiliser factory."
+   "art": "Three panels in a row, each with an arrow from air to plant food: a lightning flash in a cloud, a bean root nodule full of tiny bacteria, and a fertiliser factory with a chimney. Labels: lightning, bacteria, factory."
   },
   {
    "term": "Mycorrhiza",
    "meaning": "A partnership between a fungus and a plant root. The fungus spreads thin threads through the soil and brings minerals and water to the plant. The plant gives the fungus sugar. The word means 'fungus root'.",
    "example": "Most trees in a forest have fungi living on and inside their roots.",
-   "art": "A tree root wrapped in white fungal threads that spread out through the soil, with arrows of sugar going in and minerals coming out."
+   "art": "A tree root wrapped in white fungal threads that spread through brown soil. Yellow arrows carry sugar from the root into the fungus; blue arrows carry minerals and water from the fungus into the root. Labels: sugar, minerals."
   },
   {
    "term": "Limiting nutrient",
@@ -571,7 +571,7 @@
    "Soil looks solid. What shows you that it is full of gaps?"
   ],
   "art": [
-   "A third-floor balcony in Chennai in heavy rain, with pots of tulsi and curry leaf and a big blue pot holding a brinjal plant with yellow drooping leaves.",
+   "A third-floor balcony in Chennai in heavy sideways rain. Pots of tulsi and curry leaf stand along the rail; in front, a big blue pot holds a brinjal plant with yellowing, drooping lower leaves. A saucer under it overflows.",
    "A girl kneeling on wet tiles pushing a finger into a soaked pot, with a saucer full of green water and a broken tile plugging the hole.",
    "A girl pouring water from a jug onto dry soil in a clear glass, with silver bubbles rising, and her mother watching.",
    "A brinjal plant tipped out on newspaper, the root ball white at the top and brown and slimy at the bottom, with a grandmother, a father and a girl looking on.",
@@ -4080,7 +4080,7 @@
    "A bean and her root bacteria each need the other. Where does the bean end and the bacteria begin?",
    "What else looks solid but is really mostly gaps, and what lives in the gaps?"
   ],
-  "art": "A cutaway of soil showing grains, white air gaps, a root hair, a nodule with bacteria and a thread of fungus, all sharing the same space."
+  "art": "Cut-away of soil: brown grains, white air gaps between them (nearly half the space), a root with a white root hair, a small round nodule with bacteria dots, and a thread of fungus. All share the same space. Labels: air, nodule, fungus."
  },
  "how_we_found_out": {
   "story": "In the early 1800s, many farm scientists believed in the humus theory: that plants feed on humus, the dark rotting stuff in soil. In 1840, the chemist Justus von Liebig argued that plants take only simple minerals from the soil, and carbon dioxide from the air. A German scientist, Carl Sprengel, had written something similar in 1828, but few listened. Around 1860, two German scientists, Julius Sachs and Wilhelm Knop, tested the idea. They grew plants in glass jars with their roots in water. The water held only a few simple mineral salts, and there was no soil and no humus. The plants grew well, flowered and made seeds. So humus was not the plant's food. The soil gives minerals, water and a place to hold on. The plant makes their own food in their leaves.",

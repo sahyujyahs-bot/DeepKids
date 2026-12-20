@@ -33,7 +33,7 @@
    "term": "Property",
    "meaning": "Something a substance is like or does, which helps us tell it from other substances.",
    "example": "Iron is grey and hard. Baking soda is white and fizzes in vinegar. These are properties.",
-   "art": "An iron nail and a spoon of white powder, each with two small labels pointing at it."
+   "art": "An iron nail and a spoon of white powder on a table, each with two small labels pointing at it. Nail: 'grey', 'hard'. Spoon of baking soda: 'white', 'fizzes in vinegar'."
   },
   {
    "term": "Chemical reaction",
@@ -111,37 +111,37 @@
    "term": "Electron",
    "meaning": "A tiny particle with a minus charge. Electrons move around the centre of every atom.",
    "example": "A sodium atom gives one electron to a chlorine atom.",
-   "art": "A small plus-marked centre with a few dots around it, the outer dots brighter."
+   "art": "The centre of an atom drawn as a small plus-marked dot, with a few small dots, electrons, around it, the outer dots brighter. Labels: 'centre', 'electrons'."
   },
   {
    "term": "Shell",
    "meaning": "A layer around an atom's centre that holds electrons. The first shell holds 2, the next 8, the next 8.",
    "example": "Oxygen has 2 electrons in the first shell and 6 in the second.",
-   "art": "An atom drawn as a centre with rings around it and dots on each ring."
+   "art": "An atom drawn as a centre with three rings around it and dots on each ring. Inner ring shows 2 dots, next ring more. Labels: 'first shell', 'second shell'."
   },
   {
    "term": "Outer electrons",
    "meaning": "The electrons in an atom's last shell. They decide how the atom joins with others.",
    "example": "Sodium has 1 outer electron and chlorine has 7.",
-   "art": "An atom with its outer ring and its dots drawn in a bright colour."
+   "art": "An atom with its outer ring and the dots on that ring drawn in a bright colour, the inner ring in grey. Label: 'outer electrons'."
   },
   {
    "term": "Ion",
    "meaning": "An atom that has lost or gained electrons, so it has a plus or a minus charge.",
    "example": "Salt is made of sodium ions, plus, and chloride ions, minus.",
-   "art": "A sodium atom with a dot leaving, and a plus sign beside it."
+   "art": "A sodium atom with one dot leaving its outer ring, an arrow showing the dot going away, and a plus sign beside the atom. Labels: 'sodium', 'ion'."
   },
   {
    "term": "Shared pair",
    "meaning": "Two electrons that belong to two atoms at once and hold them together. One pair is one bond.",
    "example": "A water molecule has two shared pairs, one for each hydrogen.",
-   "art": "Two atoms touching, with two dots between them."
+   "art": "Two atoms touching side by side, with two dots between them shared by both atoms, circled together as one pair. Each atom has its own outer ring. Labels: 'shared pair', 'one bond'."
   },
   {
    "term": "Proton",
    "meaning": "A tiny particle with a plus charge, in the centre of an atom. The number of protons tells which element it is.",
    "example": "Hydrogen has 1 proton and oxygen has 8.",
-   "art": "An atom's centre with a few plus-marked balls, and dots with a minus sign around it."
+   "art": "An atom's centre with a few plus-marked red balls packed in the middle, and small dots marked with a minus sign orbiting around it in rings. Labels: 'proton, plus', 'electron, minus', 'centre'."
   }
  ],
  "explanations": [
@@ -1560,8 +1560,8 @@
    "How would you tell two clear liquids apart without tasting them?"
   ],
   "art": [
-   "An old round well with a red laterite stone wall and ferns in the cracks, behind a tiled Kerala house, under the branches of a jackfruit tree.",
-   "A small clay lamp burning inside a bucket that hangs on a rope half way down a dark well, the flame shrunk to a small blue bead.",
+   "An old round well with a red laterite stone wall and ferns in the cracks, behind a tiled Kerala house, under the branches of a jackfruit tree. Two buckets and a coir rope beside it.",
+   "A small clay lamp burning inside a bucket that hangs on a rope halfway down a dark well, the flame shrunk to a small blue bead. Stone wall around the sides, a faint ring of daylight above.",
    "A girl of nine tipping a frothing steel tumbler towards a small oil lamp on a table during a power cut, with the flame bending away.",
    "A woman drawing a bucket up from a well while a girl and her grandmother pull a bundle of leafy mango branches up and down on a second rope."
   ]

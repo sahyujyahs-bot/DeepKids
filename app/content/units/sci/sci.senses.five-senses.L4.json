@@ -33,19 +33,19 @@
    "term": "Neuron",
    "meaning": "A nerve cell. It has branches that gather messages, a body, and a long thread that sends the message on. Nerves are bundles of these threads.",
    "example": "Some neurons in a grown-up's leg are about one metre long, from the toe to the lower back.",
-   "art": "A single nerve cell with branches at one end and a very long thread at the other, drawn along a leg."
+   "art": "A single neuron: branching tips at the left (dendrites), a round cell body in the middle, and a very long thread running along a drawn leg to the toe. Labels: branches, body, long thread."
   },
   {
    "term": "Nerve pulse",
    "meaning": "A tiny wave of electricity that travels along a neuron. Every pulse is the same size. A stronger stimulus makes more pulses each second, not bigger ones.",
    "example": "A light touch might send 10 pulses each second. A hard press might send 100.",
-   "art": "Two rows of identical sparks along a nerve thread: a few sparks for a light touch, many sparks for a hard press."
+   "art": "Two rows of identical vertical sparks along a nerve thread. Top row: only a few sparks, labelled light touch. Bottom row: many sparks packed close, labelled hard press. All sparks the same height."
   },
   {
    "term": "Myelin",
    "meaning": "A fatty wrapping around some nerve threads, like the plastic around an electric wire. Pulses move much faster along wrapped threads.",
    "example": "Touch and muscle signals travel along wrapped threads. Slow, dull pain travels along unwrapped ones.",
-   "art": "A nerve thread with white fatty sleeves along it, and a spark jumping from gap to gap."
+   "art": "A nerve thread wrapped in white fatty sleeves like beads, with small gaps between them. A bright spark jumps from gap to gap along the thread. Labels: myelin, gap."
   },
   {
    "term": "Reaction time",
@@ -57,7 +57,7 @@
    "term": "Threshold",
    "meaning": "The smallest amount of a stimulus that a sense can notice. Anything smaller goes unnoticed.",
    "example": "A very faint tick of a wall clock in a quiet room is at your threshold for hearing.",
-   "art": "A staircase with a step labelled 'noticed' and a step below it labelled 'not noticed', and a faint clock tick on the lower step."
+   "art": "A two-step staircase. The upper step is labelled noticed and has a bright speaker icon. The lower step is labelled not noticed and has a very faint wall clock with a tiny tick mark."
   },
   {
    "term": "Just noticeable difference",
@@ -75,7 +75,7 @@
    "term": "Pain",
    "meaning": "A feeling the brain makes to warn you that something may be harming your body. Nerve endings in the skin and body send danger signals, and the brain decides how much it hurts.",
    "example": "A thorn in your foot makes the foot hurt. The warning is made in your brain.",
-   "art": "A foot with a thorn, a nerve thread up the leg, and a brain at the top with a red warning light."
+   "art": "A foot with a thorn in the sole, a nerve thread drawn up the leg to a brain at the top, which has a red warning light flashing. Labels: thorn, nerve, brain."
   },
   {
    "term": "Body map",
@@ -105,7 +105,7 @@
    "term": "Cross-modal",
    "meaning": "Linking one sense with another. People link sounds with shapes, or tastes with colours, in ways that are much the same across the world.",
    "example": "Most people say the made-up word 'bouba' fits a round shape and 'kiki' fits a spiky one.",
-   "art": "A round blobby shape and a spiky star shape, with the words 'bouba' and 'kiki' floating by them."
+   "art": "On the left a round, soft blobby shape with the word bouba beside it. On the right a spiky star shape with the word kiki beside it. Two bright colours, plain background."
   },
   {
    "term": "Magnetoreception",
@@ -462,7 +462,7 @@
   ],
   "art": [
    "An old spice warehouse in Mattancherry, Kochi, with sacks stacked to the roof, a lorry outside and a small girl in school uniform at the door.",
-   "A grandmother in a cotton sari sniffing a handful of cardamom, with a sack of black pepper beside her.",
+   "PERSON: A grandmother in a cotton sari sniffing a handful of cardamom pods held to her nose, with a big open sack of black pepper beside her in a spice warehouse.",
    "A tea stall by the harbour, with a grandmother and a girl drinking tea in the sea breeze, and fishing boats behind them.",
    "Three wet pepper sacks in a dark back corner under a crack in the roof, with a faint green mould and a girl pointing at them."
   ]

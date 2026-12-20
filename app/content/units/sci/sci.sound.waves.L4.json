@@ -32,25 +32,25 @@
    "term": "Hertz",
    "meaning": "The unit for frequency. One hertz means once each second. Write it Hz.",
    "example": "A clock that ticks once a second ticks at 1 hertz. The mains electricity in India is 50 hertz, and a ceiling light on it flickers 100 times a second.",
-   "art": "A wall clock with a tick mark and a label that says 1 hertz."
+   "art": "A round wall clock on a plain wall, its second hand pointing at one tick mark. A single small arrow loops from one tick to the next. Label beside the clock: 1 hertz, one tick each second."
   },
   {
    "term": "Period",
    "meaning": "The time one full swing or one full wave takes. It is another way of saying how often something repeats: a short period means a high frequency.",
    "example": "A pendulum that makes 1 swing every 2 seconds has a period of 2 seconds. Its frequency is half a swing each second.",
-   "art": "A pendulum drawn at three moments with a bracket labelled 2 seconds under the whole there-and-back swing."
+   "art": "A pendulum drawn three times: at the left end, at the middle, and back at the left end, in fading ink. Under the whole there-and-back swing, a long bracket labelled 2 seconds. A short label: one period."
   },
   {
    "term": "Pendulum",
    "meaning": "Any weight hanging from a string or rod that swings to and fro.",
    "example": "A child's swing, a hanging lamp and the weight inside an old wall clock are all pendulums.",
-   "art": "A playground swing, a hanging lamp and an old wall clock with a swinging weight, side by side."
+   "art": "Three objects in a row, each swinging: a child's playground swing on its frame, a hanging lamp from a ceiling chain, and an old wall clock with its weight on a rod. Small curved arrows show each one swinging."
   },
   {
    "term": "One swing",
    "meaning": "A pendulum going from one side across to the other side and all the way back to where it began.",
    "example": "Let go of a washer on the left. When it comes back to the left again, that is one swing.",
-   "art": "A washer on a thread with arrows showing it going right and then back left to the start."
+   "art": "A steel washer hanging on a thread. Three small numbered views: washer pulled to the left, arrow right to the other side, arrow back left to the start. Labels: start, across, back. One swing."
   },
   {
    "term": "Source",
@@ -62,37 +62,37 @@
    "term": "Wavelength",
    "meaning": "The distance from one crest of a wave to the next crest. It is also how far one wave travels while the source makes one full beat.",
    "example": "Ripples from slow taps in a tray can be 14 centimetres apart. Ripples from fast taps can be 7 centimetres apart.",
-   "art": "A wavy line with a double arrow between two neighbouring crests and a ruler under it."
+   "art": "A wavy line in blue with two neighbouring crests marked by dots and a double arrow between them. A ruler lies under the wave, aligned with the arrow. Label on the arrow: wavelength."
   },
   {
    "term": "Wave speed",
    "meaning": "How far a wave travels in one second. It is set by what the wave travels through.",
    "example": "Ripples in 1 centimetre of water travel about 30 centimetres each second. Sound in air travels about 340 metres each second.",
-   "art": "A ripple crest at the start and again one second later, with a measuring tape showing how far it went."
+   "art": "A top view of a water tray with round ripples. A crest drawn solid at the start and faded as it was one second earlier, nearer the middle. A measuring tape between them shows how far it went. Labels: now, one second later."
   },
   {
    "term": "Amplitude",
    "meaning": "How far a wave rises above its flat resting level. A bigger amplitude means more energy in the wave.",
    "example": "A gentle ripple has an amplitude of a few millimetres. A storm wave at sea can have an amplitude of several metres.",
-   "art": "Two waves, one low and one tall, each with an arrow from the flat line up to the crest."
+   "art": "Two waves on separate flat dashed lines, one low and gentle, one tall. On each, a vertical arrow rises from the flat line to the top of a crest. Labels: small amplitude, big amplitude."
   },
   {
    "term": "Push wave",
    "meaning": "A wave in which the material is pushed together and pulled apart along the direction the wave travels. Scientists call it a longitudinal wave.",
    "example": "A squeeze that runs along a spring toy is a push wave. Sound in air is a push wave too.",
-   "art": "A spring toy with a squeezed group of coils moving right and arrows along the spring."
+   "art": "A coiled spring toy lying on a table. One group of coils is squeezed tight and travelling to the right, with gaps either side. Arrows along the spring point in the direction of travel. Label: push wave."
   },
   {
    "term": "Shake wave",
    "meaning": "A wave in which the material moves across the direction the wave travels. Scientists call it a transverse wave.",
    "example": "A bump that runs along a dupatta is a shake wave. The cloth moves up and down while the bump goes sideways.",
-   "art": "A dupatta with a bump and arrows showing the cloth moving up and down while the bump moves along."
+   "art": "A long cloth dupatta held tight between two hands. A single bump runs along it. Vertical arrows show the cloth moving up and down; a long horizontal arrow shows the bump going sideways. Label: shake wave."
   },
   {
    "term": "Natural beat",
    "meaning": "The rate at which something likes to swing or shake when you leave it alone. Scientists call it the natural frequency.",
    "example": "A pendulum 1 metre long has a natural beat of one swing every 2 seconds, however you start it.",
-   "art": "A long pendulum and a short pendulum side by side with a slow beat label and a fast beat label."
+   "art": "Two pendulums side by side from one bar: a long one with a slow swing and a short one with a fast swing. Curved arrows on each, small labels beneath: slow beat, fast beat."
   },
   {
    "term": "Resonance",
@@ -104,25 +104,25 @@
    "term": "Wave energy",
    "meaning": "The energy a wave carries from its source to wherever it ends. A taller wave carries more.",
    "example": "A big sea wave can knock you over. A tiny ripple only tickles your toes.",
-   "art": "A tall wave knocking over a sandcastle and a tiny ripple touching a toe."
+   "art": "Two beach scenes side by side. Left, a tall sea wave breaking over a sandcastle and knocking its tower down. Right, a tiny ripple just touching a bare foot at the water edge. Labels: tall wave, tiny ripple."
   },
   {
    "term": "Light wave",
    "meaning": "Light is a wave that needs no material to travel through. Its wavelength decides its colour.",
    "example": "Red light has longer waves than violet light. About a hundred waves of red light would fit across the width of one hair.",
-   "art": "A rainbow with a long wave drawn under the red end and a short wave drawn under the violet end."
+   "art": "A rainbow arc over a green field, red at the outer edge and violet at the inner edge. Under the red end, a long stretched wave; under the violet end, a short tight wave. Labels: long wave, short wave."
   },
   {
    "term": "Radio wave",
    "meaning": "A wave like light, but with a much longer wavelength, used to carry radio, television and phone signals.",
    "example": "An FM radio station at 100 megahertz sends waves about 3 metres long. Your Wi-Fi sends waves about 12 centimetres long.",
-   "art": "A radio tower sending long waves towards a house with a radio and a Wi-Fi box."
+   "art": "A tall radio tower sending large, widely spaced curved waves toward a village house. On the house roof sits a small radio; indoors a small Wi-Fi box sends tiny closely spaced waves. Labels: radio wave, Wi-Fi."
   },
   {
    "term": "Nanometre",
    "meaning": "A very small length. There are a billion nanometres in one metre.",
    "example": "Light waves are between about 400 and 700 nanometres long.",
-   "art": "A metre stick, then a hair, then a tiny wave, each zoomed in more, with a label of nanometres."
+   "art": "Three circles in a row, each zooming in on the last. A metre stick, then a human hair across it, then a tiny wave across the hair. Arrows join the circles. Label on the last: nanometres."
   },
   {
    "term": "Pulsar",
@@ -468,7 +468,7 @@
   ],
   "art": [
    "A steel cable footbridge with wooden planks over a wide green river in the Sikkim hills, with a girl in school uniform halfway across and a pebble on a thread tied to the rail.",
-   "A close view of a pebble on a thread swinging wide beside a bridge rail, with the bridge visibly leaning behind it.",
+   "A close view of a pebble tied to a long thread hanging from a hanging-bridge rail, swinging far to one side. Behind it, the steel cables and wooden planks of the bridge lean visibly to the same side over a river.",
    "A long line of forty children rocking from foot to foot on the bridge, all leaning left at once, with a tall teacher at the front.",
    "The girl holding up the thread and pebble to a tall man, with children walking in all directions on the bridge behind them.",
    "The girl and her aunt at dusk in the middle of the quiet bridge, with the pebble hanging almost still."

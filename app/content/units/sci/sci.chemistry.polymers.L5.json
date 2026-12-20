@@ -1979,25 +1979,25 @@
    "term": "shell",
    "meaning": "A ring of room round the middle of an atom where electrons sit. The first shell holds 2, the second 8, and the third 8 for the first 20 elements.",
    "example": "Oxygen has 8 electrons: 2 in the first shell and 6 in the second.",
-   "art": "An atom drawn as a dot with rings round it and small dots on the rings."
+   "art": "An oxygen atom: a small centre with two rings, 2 dots on the inner ring and 6 on the outer ring. Label: oxygen, 2 and 6."
   },
   {
    "term": "ion",
    "meaning": "An atom that has lost or gained electrons, so it has an electric charge.",
    "example": "A potassium atom that loses one electron becomes a potassium ion with charge plus 1.",
-   "art": "An atom with rings, and a plus sign beside it."
+   "art": "A potassium atom with one outer dot leaving by an arrow, then the ion with a plus sign beside it. Labels: K, K plus."
   },
   {
    "term": "triple bond",
    "meaning": "A very strong join between two atoms made by sharing three pairs of electrons.",
    "example": "Ethyne, H-C≡C-H, has a triple bond between its two carbon atoms.",
-   "art": "Two carbon dots joined by three lines."
+   "art": "Two carbon balls joined by three parallel lines, each carbon also joined to one small white hydrogen at the ends. Label: triple bond, ethyne."
   },
   {
    "term": "proton",
    "meaning": "A tiny piece in the middle of every atom that carries a plus charge. An atom has as many electrons as protons, so it has no charge overall.",
    "example": "A carbon atom has 6 protons and 6 electrons.",
-   "art": "An atom with six plus signs in the middle and six dots on rings."
+   "art": "A carbon atom: a small centre with six plus signs, and 2 dots on the inner ring and 4 dots on the outer ring. Labels: 6 protons, 6 electrons."
   }
  ],
  "experiments": [

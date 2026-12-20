@@ -623,8 +623,8 @@
   ],
   "art": [
    "A four-faced clock tower with stopped hands, a girl looking up, and a woman coming down iron stairs with a canvas bag.",
-   "Inside the tower: still wheels, pigeons on beams, and through the slats a stone sundial in a school yard.",
-   "Three clocks in a column, a sundial, a phone and a satellite, each showing a slightly different time."
+   "The inside of a clock tower: still wheels and gears, pigeons on the wooden beams, and through the slatted wall a stone sundial in a school yard.",
+   "Three clocks stacked in a column: a sundial, a phone and a satellite, each showing a slightly different time on its face. Thin dotted lines link them."
   ]
  },
  "how_we_found_out": {
@@ -788,13 +788,13 @@
    "term": "Time",
    "meaning": "What a clock measures. Science has no final definition of time.",
    "example": "A minute on the clock is sixty seconds, whether it feels long or short.",
-   "art": "A wall clock with a question mark floating beside it."
+   "art": "A wall clock with a second hand and a minute hand. Beside it a sand timer. Small marks 60 seconds then 1 minute, with a double arrow joining them. Label: a minute is sixty seconds."
   },
   {
    "term": "Clock",
    "meaning": "Anything that has a part that repeats steadily and a part that counts the repeats.",
    "example": "A pendulum swings and a wheel counts the swings.",
-   "art": "A pendulum clock with the swinging weight and the counting wheel labelled."
+   "art": "A pendulum clock cut open: a swinging weight on a rod labelled swings, and a toothed counting wheel labelled counts. An arrow from one to the other. Label: a repeat and a counter."
   },
   {
    "term": "Second",
@@ -806,25 +806,25 @@
    "term": "Pendulum",
    "meaning": "A weight that hangs from a string or rod and swings to and fro.",
    "example": "A key on a thread is a pendulum.",
-   "art": "A key on a thread swinging between two dotted lines."
+   "art": "A house key hanging on a thread, swinging between two dotted lines on either side. A curved arrow shows each swing. Label: pendulum. A small child's hand holds the thread's top end at the middle. A small wooden peg on the wall."
   },
   {
    "term": "Atom",
    "meaning": "A tiny piece of matter. Everything around you is made of atoms.",
    "example": "A drop of water holds more atoms than there are grains of sand on a beach.",
-   "art": "A single dot at the centre of a faint cloud, drawn very large."
+   "art": "A single bold dot at the centre of a faint round cloud, drawn very large. The cloud fades at its edges. Label: atom, the dot is far smaller than the cloud."
   },
   {
    "term": "Atomic clock",
    "meaning": "A clock that counts the beats of light given out by atoms.",
    "example": "India's national time is kept by atomic clocks in New Delhi.",
-   "art": "A small steel box with a dial and a tiny glowing atom drawn inside."
+   "art": "A small steel box with a dial on the front and a see-through window showing a tiny glowing atom inside with a beam of light. A flag of India beside it. Label: atomic clock."
   },
   {
    "term": "Caesium",
    "meaning": "A soft, silvery metal whose atoms give out light that beats very steadily. The second is now counted from it.",
    "example": "Many atomic clocks count the beats of caesium atoms.",
-   "art": "A tiny glass tube with a pale metal drop and a beam of light."
+   "art": "A tiny glass tube holding a small pale metal drop, with a beam of light crossing the tube. Little ticking marks beside the beam. Label: caesium."
   },
   {
    "term": "Leap second",
@@ -842,7 +842,7 @@
    "term": "Body clock",
    "meaning": "A tiny clock inside a living being, made of genes switching each other on and off about once a day.",
    "example": "A touch-me-not plant opens their leaves each morning, even in a dark cupboard.",
-   "art": "A plant with open leaves in a dark cupboard and a small clock inside them."
+   "art": "A touch-me-not plant with open leaves inside a dark cupboard, with a small round clock drawn on the inner wall showing the morning hour. Label: body clock."
   },
   {
    "term": "Time zone",
@@ -866,79 +866,79 @@
    "term": "Speed of light",
    "meaning": "How fast light travels in empty space: 299,792 kilometres each second, which is close to 3 lakh kilometres. It is the same for everyone who measures it.",
    "example": "Light could go round the Earth about seven and a half times in one second.",
-   "art": "A beam of light circling a small Earth."
+   "art": "A small Earth in blue with a beam of light drawn circling round it seven and a half times, each loop a thin ring. Label: light speed, seven and a half laps in a second."
   },
   {
    "term": "Light clock",
    "meaning": "A clock imagined from two mirrors with a flash of light bouncing between them. Each crossing is one tick.",
    "example": "A flash bounces between two mirrors 4 squares apart on squared paper.",
-   "art": "Two horizontal mirrors with a flash bouncing between them."
+   "art": "Two horizontal mirrors, one above the other, with a bright flash path zigzagging between them. Small tick marks count each crossing. Labels: mirror, mirror, one tick."
   },
   {
    "term": "Time dilation",
    "meaning": "The slowing of a clock because it moves fast or sits near a big mass.",
    "example": "A clock on a fast spaceship ticks more slowly than a clock on the ground.",
-   "art": "Two clocks, a slow one in a rocket and a normal one on a table."
+   "art": "Two clocks side by side. On the left, a clock in a rocket with speed lines, its hand turned a little behind. On the right, a clock on a table, its hand further ahead. Labels: in the rocket, on the table."
   },
   {
    "term": "Cosmic ray",
    "meaning": "A fast particle from far beyond the Earth that strikes the air high up.",
    "example": "Cosmic rays make showers of tiny particles in the sky above you all the time.",
-   "art": "Streaks of light from the sky striking the air above a mountain."
+   "art": "Streaks of light from far in the sky striking the air above a mountain peak, each one breaking into a small spray of tiny dots. Label: cosmic rays."
   },
   {
    "term": "Muon",
    "meaning": "A tiny particle made when cosmic rays hit the air. A muon breaks up in a very short time.",
    "example": "Muons from the sky pass through your body all day.",
-   "art": "A dot with a streak flying down from a cloud."
+   "art": "A small dot with a bright streak racing down from a dark cloud above towards a mountain below, leaving a straight trail. Label: muon. Small cloud puffs and a faint mountain peak below. Tiny arrows show the direction of travel."
   },
   {
    "term": "Optical clock",
    "meaning": "A very exact clock that counts the beats of visible light from a single atom.",
    "example": "Two optical clocks in a laboratory disagreed when one was raised by about the length of a ruler.",
-   "art": "A glowing single atom held in a small trap, with a beam of light."
+   "art": "A single glowing atom held inside a small trap shown as a pair of tiny plates, with a thin light beam crossing it. Label: optical clock."
   },
   {
    "term": "Gamma rays",
    "meaning": "The most energetic kind of light. Our eyes cannot see it.",
    "example": "Gamma rays were sent up a tower at Harvard University to compare their beat at the top and at the bottom.",
-   "art": "A simple drawing of: Gamma rays were sent up a tower at Harvard University to compare their beat at the top and at the bottom."
+   "art": "A tall brick tower at a university campus with a small gamma-ray source at the bottom sending a thin beam up to a detector at the top. Labels: top, bottom."
   },
   {
    "term": "Simultaneous",
    "meaning": "Happening at the same moment.",
    "example": "Two lamps that switch on at the very same moment are simultaneous.",
-   "art": "Two lamps lighting together with a clock between them."
+   "art": "Two lamps lit at the same moment, shown with bright rays, and a clock between them reading the same time for both. Label: simultaneous. The lamps are on two matching stands, each casting a bright pool of light on the floor."
   },
   {
    "term": "Mass",
    "meaning": "How much matter a thing has. A bigger mass pulls on other things more strongly.",
    "example": "The Earth has far more mass than a stone.",
-   "art": "A stone and a very large Earth on a pair of scales."
+   "art": "A balance scale with a small stone on one pan and a huge Earth on the other, which sinks far lower. Label: more mass. The pans hang from a bar on a central stand, with a dotted level line."
   },
   {
    "term": "Matter",
    "meaning": "The word science uses for what things are made of. Science has no final definition of matter.",
    "example": "Water, stone, air and your own body are made of matter.",
-   "art": "A glass of water with tiny dots drawn inside and a question mark beside it."
+   "art": "A glass of water, with a circle zooming into the water to show a crowd of tiny dots. A question mark beside the glass. Label: matter."
   },
   {
    "term": "Gravity",
    "meaning": "The pull that things with mass have on each other. Science can say how it behaves and has no final account of what it is.",
    "example": "A dropped ball falls to the ground because of gravity.",
-   "art": "A ball falling towards the Earth with arrows."
+   "art": "A ball falling from a hand towards the Earth drawn as a large blue ball, with a bold downward arrow. Label: gravity. A faint curved ground line shows the Earth's surface, with a small arrow showing the speed building."
   },
   {
    "term": "Gravitational time dilation",
    "meaning": "The slowing of a clock that is closer to a big mass.",
    "example": "A clock on the floor ticks a tiny bit more slowly than a clock on the roof.",
-   "art": "Two clocks, one near the ground and one on a roof, with a small Earth below."
+   "art": "Two clocks, one on the floor and one on a roof above it, with the small Earth below. The floor clock's hand is slightly behind. Labels: slower, faster."
   },
   {
    "term": "Satellite",
    "meaning": "A thing that goes round a planet. Some satellites are natural, such as the Moon, and some are built, such as GPS satellites.",
    "example": "A satellite carries an atomic clock and sends out the time.",
-   "art": "A small satellite above a blue Earth with signal lines down to phones."
+   "art": "A small satellite above a blue Earth with a thin signal line running down to a phone and to a ship. A tiny clock on the satellite. Label: GPS satellite."
   },
   {
    "term": "NavIC",
@@ -950,19 +950,19 @@
    "term": "Black hole",
    "meaning": "A place where so much mass is packed together that not even light can leave from inside its edge.",
    "example": "A black hole sits at the centre of our galaxy.",
-   "art": "A dark disc with a bright ring around it in a field of stars."
+   "art": "A dark disc with a bright ring of light around it in a field of stars. Label: black hole. The ring is bright orange and thin, and the middle disc is black. A few bright stars scatter round the edges."
   },
   {
    "term": "Event horizon",
    "meaning": "The edge of a black hole, from inside which nothing can come out.",
    "example": "A clock hovering just outside the event horizon ticks very slowly for a far-away watcher.",
-   "art": "A dark sphere with a thin ring marked as the edge."
+   "art": "A dark sphere with a thin bright ring marked as its edge, and an arrow pointing to the ring. A tiny clock hovering just outside. Label: event horizon."
   },
   {
    "term": "Spacetime",
    "meaning": "The way science joins the three directions of space and time as one four-part stage. Mass bends spacetime.",
    "example": "A heavy ball on a stretched sheet shows how mass bends spacetime.",
-   "art": "A stretched sheet with a heavy ball sinking into it."
+   "art": "A stretched rubber sheet with a heavy ball sinking into it, making a deep dip, with a small marble rolling round it. Label: mass bends spacetime."
   },
   {
    "term": "Space",
@@ -974,55 +974,55 @@
    "term": "Arrow of time",
    "meaning": "The fact that time seems to run one way, from past to future.",
    "example": "A cup of hot rasam cools, and does not heat up again by itself.",
-   "art": "An arrow pointing right with a broken egg after a whole egg."
+   "art": "An arrow pointing to the right. On the left a whole egg; on the right a broken egg with yolk spilled. Label: time runs one way."
   },
   {
    "term": "Entropy",
    "meaning": "A measure of how mixed up or spread out things are. Things tend to go from tidy to mixed.",
    "example": "A drop of ink spreads in water and does not gather back.",
-   "art": "A drop of ink spreading out in a glass of water."
+   "art": "A glass of clear water. A single drop of ink in the first, then spreading thin tendrils in the second, then evenly coloured in the third. Three views in a row with an arrow."
   },
   {
    "term": "Heat",
    "meaning": "The energy that moves from something hotter to something cooler.",
    "example": "Heat moves from a hot cup of rasam into the cooler air.",
-   "art": "A cup of rasam with wavy arrows going out into the air."
+   "art": "A steaming cup of rasam with wavy arrows rising from it and spreading into the cooler air around. Label: heat moves to the cooler air."
   },
   {
    "term": "Energy",
    "meaning": "A word that science uses for what makes things move, glow and change. Science has no final definition of energy.",
    "example": "A battery gives a clock the energy to keep ticking.",
-   "art": "A battery beside a clock, with an arrow between them."
+   "art": "A battery drawn on the left, an arrow in the middle, and a small clock on the right whose hands are ticking. Label: energy keeps it going."
   },
   {
    "term": "Big Bang",
    "meaning": "The name for the hot, dense start of the universe about 13.8 billion years ago, from which it has been expanding and cooling.",
    "example": "Light from the early universe can still be detected today.",
-   "art": "A tiny bright point at the left and a growing cone of space to the right."
+   "art": "A tiny bright point at the left, with a growing cone of space spreading to the right, getting wider with a faint grid inside it. Label: Big Bang, then growing."
   },
   {
    "term": "Block universe",
    "meaning": "The idea that past, present and future all exist together, like all the pages of a book.",
    "example": "A book already holds its last page while you read the first.",
-   "art": "A thick book with pages open to different moments."
+   "art": "A thick book lying open at one page, with several other pages fanned out above and below it, each page showing a different moment. Label: block universe."
   },
   {
    "term": "Wormhole",
    "meaning": "A possible tunnel through spacetime. Nobody has found one.",
    "example": "A tunnel through an apple joining its two sides is a picture of a wormhole.",
-   "art": "An apple with a thin tunnel drawn through it."
+   "art": "An apple with a thin tunnel drawn through it, joining a point on one side to a point on the other. Dots at both ends. Label: wormhole picture."
   },
   {
    "term": "Pulsar",
    "meaning": "A spinning dead star that sends out a regular pulse, like a lighthouse.",
    "example": "A pulsar can turn hundreds of times in one second and keep very steady time.",
-   "art": "A small star with two beams of light sweeping round."
+   "art": "A small star at the centre with two bright beams of light sweeping round like a lighthouse. A dotted circle shows the beams' path. Label: pulsar."
   },
   {
    "term": "Gene",
    "meaning": "A tiny part of a living being's cells that carries a set of instructions.",
    "example": "A set of genes switches on and off about once a day and keeps a body clock.",
-   "art": "A small string of dots inside a cell, with a switch."
+   "art": "A small string of dots inside a round cell, with a switch drawn beside it set to on. A sun and moon icon on either side. Label: gene switch."
   },
   {
    "term": "Galaxy",
@@ -1034,37 +1034,37 @@
    "term": "Particle",
    "meaning": "A very tiny piece of something, such as a muon or a particle of light.",
    "example": "A muon is a particle made high in the sky.",
-   "art": "A dot with a streak of light behind it."
+   "art": "A tiny dot with a long streak of light behind it, moving to the right across a dark background. Label: particle. The streak fades into a faint tail. A thin dashed line marks the path ahead of it."
   },
   {
    "term": "Quantum physics",
    "meaning": "The physics of the very small, such as atoms and particles of light.",
    "example": "Quantum physics explains how a laser or a computer chip works.",
-   "art": "A simple drawing of: Quantum physics explains how a laser or a computer chip works."
+   "art": "A laser pointer with a thin beam on the left and a computer chip on the right, joined by an arrow. A small atom drawn at the centre. Label: quantum physics."
   },
   {
    "term": "Orbit",
    "meaning": "The path of one thing that goes round another, such as a satellite round the Earth.",
    "example": "A satellite in orbit goes round the Earth again and again.",
-   "art": "A small satellite on a ring around a blue Earth."
+   "art": "A small satellite sitting on a thin ring around a blue Earth, with an arrow showing its direction. A second smaller arrow shows it coming round again. Label: orbit."
   },
   {
    "term": "Reflection",
    "meaning": "Light bouncing back off a surface, such as a mirror.",
    "example": "You see your face in a mirror because of reflection.",
-   "art": "A ray of light bouncing off a mirror."
+   "art": "A ray of light coming in from the left, bouncing off a flat mirror and going out to the right at the same angle. Dotted line standing up from the mirror. Label: reflection."
   },
   {
    "term": "Electron",
    "meaning": "A very tiny particle with an electric charge, found in every atom.",
    "example": "Electrons in a wire carry the current that lights a bulb.",
-   "art": "A tiny dot circling the centre of an atom."
+   "art": "A tiny dot circling the centre of an atom, drawn with a faint ring for its path. Beside it, a wire with small dots moving along it to a bulb. Label: electron."
   },
   {
    "term": "Pressure",
    "meaning": "How hard something pushes on a surface or on what is next to it.",
    "example": "Water at the bottom of a deep tank pushes harder than water near the top.",
-   "art": "A tank of water with long arrows at the bottom and short arrows at the top."
+   "art": "A tall tank of water. Long arrows pushing sideways at the bottom, short arrows at the top. Label: deeper, stronger push. The tank is clear with a flat water surface, and a small stone sits at the bottom."
   }
  ],
  "experiments": [

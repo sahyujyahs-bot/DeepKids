@@ -550,10 +550,10 @@
    "Sharada tuned to Mehru because the harmonium could not change. When people live together, who usually does the adjusting, and is that fair?"
   ],
   "art": [
-   "A school notice board with a paper reading 'Indian instruments only, please', and two girls looking up at it, one carrying a violin case.",
+   "PERSON: A school notice board with a paper reading 'Indian instruments only, please', and two girls looking up at it, one carrying a violin case. Bright classroom corridor.",
    "A narrow repair shop crowded with harmoniums, a woman fitting a small brass reed while two girls watch.",
    "A girl seated cross-legged playing a violin with its scroll resting on her ankle, her teacher beside her.",
-   "Two girls on a school stage, one pressing a single harmonium key and the other turning a violin peg, listening hard."
+   "PERSON: Two girls on a school stage, one pressing a single harmonium key and the other turning a violin peg, listening hard. A harmonium and a violin sit on stage."
   ]
  },
  "how_we_found_out": {
@@ -819,7 +819,7 @@
    "term": "Conquest",
    "meaning": "Taking rule over a land by force.",
    "example": "Armies founded kingdoms in India from about 1200 CE, and wars killed many people.",
-   "art": "A fort wall with soldiers outside it."
+   "art": "A strong stone fort wall with arrow slits and a gate, and a mass of soldiers with spears and flags drawn outside it, swords raised and horses at the front. Label: 'conquest'."
   },
   {
    "term": "Colonial rule",
@@ -891,7 +891,7 @@
    "term": "Contact hypothesis",
    "meaning": "The idea that distrust between groups falls when their members work together as equals towards a shared goal. The psychologist Gordon Allport set it out in 1954.",
    "example": "Mixed teams in a cricket study helped people make friends across caste.",
-   "art": "Two teams in the same colours throwing a ball between them."
+   "art": "PERSON: Two teams in the same coloured shirts of mixed backgrounds throwing a ball between them in a field, with a small cricket stump set behind. Label: 'work together'."
   },
   {
    "term": "Prejudice",
@@ -957,7 +957,7 @@
    "term": "Pilgrim",
    "meaning": "A person who travels to a holy place as an act of devotion.",
    "example": "Pilgrims walking to Sabarimala stop at a mosque at Erumeli on the way, as the tradition goes.",
-   "art": "A traveller with a bundle walking along a road to a hill."
+   "art": "PERSON: A traveller with a bundle on his head and a staff walking along a road towards a distant hill with a shrine on top. A small mosque is seen beside the road. Label: 'pilgrim'."
   }
  ],
  "experiments": [

@@ -116,13 +116,13 @@
    "term": "Average",
    "meaning": "One middle number for a set of results. Add the results and divide by how many there are.",
    "example": "Bounces of 45, 44 and 46 centimetres add up to 135. Divided by 3, the average is 45 centimetres.",
-   "art": "Three bars of different heights with a dotted line across the middle."
+   "art": "Three vertical bars of different heights in blue, standing on a baseline. A dotted horizontal line crosses all three at the middle height, a short label 'average' at its end. Plain notebook-style chart, no numbers."
   },
   {
    "term": "Evidence",
    "meaning": "What you saw or measured that shows whether an idea is right.",
    "example": "The white lemon slice next to the brown plain slice is evidence that lemon slows browning.",
-   "art": "Two apple slices side by side with a pointing arrow labelled 'evidence'."
+   "art": "Two apple slices side by side on a plate: the left one white with lemon juice, the right one plain and browned. A big arrow points at the white slice, labelled 'evidence'. Bright, simple, clear."
   },
   {
    "term": "Conclusion",
@@ -246,7 +246,7 @@
     "Scientists in different countries repeat each other's tests to check the results."
    ],
    "perspectives": [],
-   "art": "Ten tally marks next to a bucket, with one paper ball that missed off to the side.",
+   "art": "A steel bucket on the floor with ten tally marks drawn on paper beside it. Nine crumpled paper balls lie in or at the bucket's mouth; one ball lies apart on the floor, off to the side. Simple, top-down angle.",
    "context": "This card explains why scientists test more than once, and what to do with an odd result.",
    "tier": "rec"
   },
@@ -260,7 +260,7 @@
     "Two paper planes fly 3, 4 and 3 metres, and 5, 6 and 5 metres. The averages are about 3 and 5 metres, so the second plane is probably better."
    ],
    "perspectives": [],
-   "art": "Three bounce heights marked on a wall beside a ruler, with a dotted line at the middle height labelled average.",
+   "art": "A wall with a ruler fixed upright beside it. Three horizontal chalk marks at slightly different heights show three bounce heights, close together. A dotted line at the middle mark is labelled 'average'. A small rubber ball sits at the foot.",
    "context": "This card says how to turn repeated results into one number to compare.",
    "tier": "rec"
   },
@@ -438,9 +438,9 @@
   ],
   "art": [
    "A wet terrace in Kochi after rain, with a shallow stream of water running along a groove towards a spout, and two children holding paper boats.",
-   "One paper boat racing down the middle of the stream while another turns slowly near the wall.",
+   "Top view of a shallow groove of rainwater on a terrace floor. One paper boat speeds down the middle with short straight streaks behind it; a second paper boat turns in a slow swirl near the wall. The spout is at the far end.",
    "A girl drawing a chalk start line across the groove while an older woman with washing on a line watches.",
-   "A notebook page with a table: Boat, Try, Seconds to the spout, filled in with numbers.",
+   "An open notebook page with a hand-drawn table of three columns headed 'Boat', 'Try' and 'Seconds to the spout'. Six rows are filled in with small handwritten numbers, alternating two boats. Pencil beside it, phone timer at the corner.",
    "A boy grinning and holding up a paper boat with a small paper sail."
   ]
  },

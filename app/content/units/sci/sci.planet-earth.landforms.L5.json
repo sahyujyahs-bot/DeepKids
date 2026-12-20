@@ -869,7 +869,7 @@
    "term": "Tropic of Cancer",
    "meaning": "The line of latitude at about 23.5 degrees north, which cuts across India.",
    "example": "It passes through states from Gujarat to Mizoram.",
-   "art": "A simple labelled drawing of this scene: it passes through states from Gujarat to Mizoram."
+   "art": "Outline map of India with a dashed horizontal line across it at about 23.5 degrees north, labelled Tropic of Cancer. The line starts in Gujarat on the west and ends in Mizoram on the east, both marked."
   },
   {
    "term": "Border",
@@ -881,19 +881,19 @@
    "term": "Coastline",
    "meaning": "The line where land meets sea.",
    "example": "India's coastline was measured again and, in 2025, given as about 11,100 kilometres.",
-   "art": "A simple labelled drawing of this scene: India's coastline was measured again and, in 2025, given as about 11,100 kilometres."
+   "art": "Outline map of India with the whole coastline traced in a thick blue line along the sea, and a small ruler icon beside it. Label: about 11,100 km. The coast is traced on both east and west sides."
   },
   {
    "term": "Standard time",
    "meaning": "One agreed clock time used across a whole country or region.",
    "example": "All of India keeps Indian Standard Time, set by a line of longitude near Prayagraj.",
-   "art": "A simple labelled drawing of this scene: all of India keeps Indian Standard Time, set by a line of longitude near Prayagraj."
+   "art": "Outline map of India with one vertical line running through near Prayagraj, a marked dot, and a single clock beside the map labelled IST. A small arrow from the line to the clock. Simple, labelled."
   },
   {
    "term": "Union Territory",
    "meaning": "A part of India governed more directly by the central government, though some have their own assemblies.",
    "example": "Delhi and Puducherry are Union Territories with their own assemblies.",
-   "art": "A simple labelled drawing of this scene: delhi and Puducherry are Union Territories with their own assemblies."
+   "art": "Outline map of India with Delhi in the north and Puducherry on the south-east coast marked by two dots and labelled. A small assembly building icon beside each dot. The rest of the map is plain."
   },
   {
    "term": "Himalaya",
@@ -953,7 +953,7 @@
    "term": "Lava",
    "meaning": "Melted rock that comes out of a volcano or a crack in the ground.",
    "example": "Lava poured out over western India about 66 million years ago.",
-   "art": "A simple labelled drawing of this scene: lava poured out over western India about 66 million years ago."
+   "art": "Cut-away of western India: layers of black rock built up in wide steps, bright orange lava pouring out of a crack and spreading across the land. A label shows about 66 million years ago. Bold colours."
   },
   {
    "term": "Basalt",
@@ -977,7 +977,7 @@
    "term": "Mass extinction",
    "meaning": "A time when a large share of all living kinds died out within a short span of the Earth's history.",
    "example": "Many scientists link one to the end of the big dinosaurs, about 66 million years ago.",
-   "art": "A simple labelled drawing of this scene: many scientists link one to the end of the big dinosaurs, about 66 million years ago."
+   "art": "A row of animal silhouettes of many kinds across a green ground, most of them faded to pale grey and crossed out, with only a few drawn in full colour. A faint comet in the sky. Label: mass extinction."
   },
   {
    "term": "Ghats",
@@ -1067,7 +1067,7 @@
    "term": "Ecologically sensitive area",
    "meaning": "A region where building, mining and clearing are limited, to protect its living beings and water.",
    "example": "Parts of the Western Ghats have been proposed for this.",
-   "art": "A simple labelled drawing of this scene: parts of the Western Ghats have been proposed for this."
+   "art": "Map strip of the western coast of India with a long green hilly range running beside the sea, a dotted boundary line around part of it, and a small label. Label: Western Ghats, proposed protected area."
   }
  ],
  "games": [

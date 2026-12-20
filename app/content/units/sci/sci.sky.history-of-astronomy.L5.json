@@ -109,7 +109,7 @@
      "explanation": "The opponents of Copernicus in the 1600s were doing science, and doing it well. The usual account of blind faith against reason is mistaken."
     }
    ],
-   "art": "A balance with two pans piled with small scrolls, 49 on one side and 77 on the other, and a figure in a study weighing them.",
+   "art": "A balance with two pans piled with small scrolls, 49 on the left and 77 on the right, and a figure in a study weighing them. A telescope on the table. Labels: 49, 77.",
    "context": "This card shows that, for a century after Copernicus, rejecting his system was a reasonable scientific position.",
    "tier": "req"
   },
@@ -185,7 +185,7 @@
    ],
    "perspectives": [],
    "one_view": "What each man wrote is on record and historians agree on it. The card is here because it shows a correct thinker ignoring a correct idea.",
-   "art": "Two portraits facing each other with a letter passing between them: under one an ellipse, under the other a circle and a sloshing basin of water.",
+   "art": "Two portraits facing each other with a letter passing between them: under one an ellipse, under the other a circle and a sloshing basin of water. Small labels: Kepler, Galileo.",
    "context": "This card shows that the people we remember as right also ignored good ideas and held wrong ones.",
    "tier": "opt"
   },
@@ -544,7 +544,7 @@
    "Is there a place in your day where anyone's observation is written down and counted, whoever they are? Is there a place where it is not?"
   ],
   "art": [
-   "A dark town under a brilliant sky, with three figures on a terrace and a mat spread beside a water tank.",
+   "PERSON: A dark town under a brilliant sky, with three figures on a terrace and a mat spread beside a water tank. A notebook open on the mat. Night, a lantern, many bright stars.",
    "The constellation Orion with its orange shoulder star and two white neighbours marked by small rings.",
    "An open notebook lit by a dim red torch, showing four ruled columns and the letters I, K and S in the last one.",
    "A split picture: a man in a dhoti at a small telescope on a village roof, and a woman in an old-fashioned gown at a window with a comet in the sky."
@@ -1690,7 +1690,7 @@
    "term": "Commentator",
    "meaning": "A later scholar who explains an old text line by line.",
    "example": "Some commentators read Aryabhata's verse to mean that the stars turn and the Earth only seems to.",
-   "art": "A scholar at a desk with a palm-leaf book and a notebook."
+   "art": "A scholar at a low desk with a palm-leaf book open on one side and a notebook on the other, writing one line. A lamp beside her and a small drawing of stars turning above. Label: commentator."
   },
   {
    "term": "Astrolabe",

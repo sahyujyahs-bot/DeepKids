@@ -49,7 +49,7 @@
    "term": "Rock",
    "meaning": "Rock is the hard, natural material that the land is made of, deep down. Stones and pebbles are small pieces of rock.",
    "example": "Granite is a rock. Many kitchen counters and temple steps are made of granite.",
-   "art": "A big grey granite boulder with a few small pebbles beside it."
+   "art": "A big grey granite boulder sitting on bare ground with a few small pebbles beside it, one pebble held close for scale. Plain background, soft shadows. A label says boulder and another says pebbles."
   },
   {
    "term": "Soil",
@@ -67,13 +67,13 @@
    "term": "Microhabitat",
    "meaning": "A microhabitat is a very small habitat inside a bigger one. Each microhabitat has its own light, damp and food, so it suits different small creatures.",
    "example": "The underside of a leaf in your garden is a microhabitat for tiny insects. The damp soil under a flowerpot is another one, for woodlice and worms.",
-   "art": "A garden with two circles zoomed in, one on the underside of a leaf and one on the soil under a pot."
+   "art": "A garden scene with two zoom circles: one on the underside of a leaf showing a tiny aphid and eggs, the other on the soil under an upturned pot showing a woodlouse and a worm. Labels: leaf underside, under the pot."
   },
   {
    "term": "Condensation",
    "meaning": "Condensation is water in the air turning back into drops of liquid water on a cool surface. The air holds invisible water vapour, and cooling squeezes some of it out as drops.",
    "example": "A steel glass of cold water in the Kerala heat gets drops all over the outside. The drops come from the warm air touching the cold steel.",
-   "art": "A cold steel glass with drops on the outside and small arrows from the air towards the glass."
+   "art": "A cold steel glass of water standing on a table with water drops forming on the outside, and small arrows from the surrounding air towards the glass surface. A label says condensation. Close view."
   }
  ],
  "explanations": [
@@ -943,7 +943,7 @@
      }
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Rock Hunt at Home\": two pieces of brick, sheet of black or dark paper, pinch of soil from a plant pot. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: two rough pieces of brick, a sheet of black paper with a thin line of red dust where they were rubbed, and a pinch of dark soil from a plant pot in a small heap. Each item clearly separate."
   },
   {
    "id": "a3",
@@ -1113,7 +1113,7 @@
      }
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"My Habitat Book\": 3 sheets of paper, colour pencils or crayons, glue or tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: a small hand-made book of folded paper with a pond page open showing a drawing of a pond with a frog, colour pencils and crayons beside it, a glue stick, and a few cut pictures of trees and sea."
   }
  ],
  "challenges": [

@@ -163,6 +163,10 @@
   "src": "media/img/sci.light.shadows.L5/term.21.webp",
   "drawn": true
  },
+ "term.22": {
+  "src": "media/img/sci.light.shadows.L5/term.22.webp",
+  "drawn": true
+ },
  "term.23": {
   "src": "media/img/sci.light.shadows.L5/term.23.webp",
   "drawn": true
@@ -225,6 +229,14 @@
  },
  "term.7": {
   "src": "media/img/sci.light.shadows.L5/term.7.webp",
+  "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.light.shadows.L5/term.8.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.light.shadows.L5/term.9.webp",
   "drawn": true
  }
 }

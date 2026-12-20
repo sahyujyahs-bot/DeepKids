@@ -32,25 +32,25 @@
    "term": "Time difference",
    "meaning": "The tiny gap between the moment a sound reaches the nearer ear and the moment it reaches the farther ear.",
    "example": "A clap on your right reaches your right ear about six ten-thousandths of a second before your left ear. That is much too short to notice, yet your brain uses it.",
-   "art": "A head seen from above with a clap on the right, and two arrows of different lengths to the right ear and the left ear."
+   "art": "A head seen from above with a hand clap drawn on the right. Two sound arrows run from the clap: a short arrow to the right ear and a longer arrow to the left ear. Labels: near ear, far ear."
   },
   {
    "term": "Head shadow",
    "meaning": "The way your head blocks some sound from reaching the far ear, so the far ear hears it a little softer.",
    "example": "A whistle on your left sounds a little softer in your right ear, because your head is in the way.",
-   "art": "A head seen from above with a whistle on the left, and a soft area behind the head on the right."
+   "art": "A head seen from above with a whistle on the left. Sound lines come from it to the left ear strongly. Behind the head on the right is a soft grey area where the sound is weaker. Label: head shadow."
   },
   {
    "term": "Pinna",
    "meaning": "The part of the ear you can see on the side of your head, the ear flap. Its folds change sounds a little depending on the direction they come from.",
    "example": "Fold your ear flap forwards, or cup a hand behind it. Sounds from the front are a little louder, and sounds from the back are a little softer.",
-   "art": "A side view of an ear with its folds and an arrow from the front and an arrow from behind."
+   "art": "A side view of an ear with its folds, the ear flap. One arrow comes in from the front and another arrow from behind, bending differently on the folds. Label: pinna."
   },
   {
    "term": "Decibel",
    "meaning": "The unit for how strong a sound is. The short way to write it is dB. Zero decibels is about the faintest sound a young person can hear.",
    "example": "A whisper is about 30 decibels. A normal conversation is about 60. A motorbike passing close is about 95.",
-   "art": "A ladder with a whisper at the bottom, a conversation in the middle and a motorbike near the top, each with its decibel number."
+   "art": "A ladder with three rungs. A whisper at the bottom, a conversation in the middle and a motorbike near the top, each with its decibel number printed beside it. A small ear at the side. Label: decibel, dB."
   },
   {
    "term": "Masking",
@@ -68,19 +68,19 @@
    "term": "Basilar membrane",
    "meaning": "A thin strip inside the cochlea that moves when sound arrives. It is stiff and narrow at the start of the cochlea and soft and wide at the far end.",
    "example": "Unrolled, the basilar membrane is about as long as the width of your thumb.",
-   "art": "A long thin strip that is narrow at one end and wide at the other, with hair cells drawn along it."
+   "art": "A long thin strip, narrow and stiff at one end and wide and soft at the other, with tiny hair cells drawn along it in rows. A curl of the cochlea is drawn lightly round it. Label: basilar membrane."
   },
   {
    "term": "Travelling wave",
    "meaning": "A wave that moves along the basilar membrane when sound arrives. It grows to a peak at one place and then dies away. The place of the peak depends on the pitch.",
    "example": "A high note makes the wave peak near the start of the cochlea. A low note makes it peak near the far end.",
-   "art": "A strip with two waves on it: one peaking near the narrow end and another peaking near the wide end."
+   "art": "A strip with two waves on it. A high-pitch wave peaks near the narrow end and a low-pitch wave peaks near the wide end. Each wave grows to a peak and dies away. Label: travelling wave."
   },
   {
    "term": "Outer hair cells",
    "meaning": "About 12,000 tiny cells in each cochlea that make the wave on the basilar membrane bigger and sharper, so that we can hear very quiet sounds.",
    "example": "When loud noise damages the outer hair cells, quiet sounds become hard to hear, and sounds that are close in pitch become hard to tell apart.",
-   "art": "Rows of tiny hair cells on a strip, with small arrows showing them pushing up on the strip."
+   "art": "Rows of tiny hair cells standing on a strip. Small arrows from the hair cells push up on the strip to make the wave bigger. A big wave shown above a small wave. Label: outer hair cells."
   },
   {
    "term": "Hearing threshold",
@@ -92,19 +92,19 @@
    "term": "Audiogram",
    "meaning": "A chart of a person's hearing threshold at different pitches. Each ear has its own line.",
    "example": "An audiogram of a child with normal hearing is a line near the top of the chart. A line that drops at the right end means high sounds are hard to hear.",
-   "art": "A chart with pitch along the bottom and loudness down the side, with two curved lines marked right ear and left ear."
+   "art": "A chart with pitch along the bottom and loudness down the side. Two curved lines are marked right ear and left ear, the left line dipping lower. A shaded band marks normal hearing. Label: audiogram."
   },
   {
    "term": "Hearing aid",
    "meaning": "A small device worn in or behind the ear that makes sounds louder, using a microphone, an amplifier and a tiny speaker.",
    "example": "A grandfather who hears speech faintly can wear a hearing aid that makes the voices louder.",
-   "art": "A small hearing aid behind an ear with a tiny tube going into the ear canal."
+   "art": "A small hearing aid sitting behind an ear, with a thin tube curving over the ear into the ear canal. Small sound lines go into the aid and larger lines come out through the tube. Label: hearing aid."
   },
   {
    "term": "Cochlear implant",
    "meaning": "A device that is placed in the ear by an operation. It sends signals from a microphone straight to the hearing nerve through about twenty tiny wires, instead of using the hair cells.",
    "example": "A child who was born with no working hair cells can hear speech with a cochlear implant.",
-   "art": "A cutaway of an ear showing a thin wire coiled inside the cochlea and a small round piece behind the ear."
+   "art": "A cutaway of an ear showing a thin wire coiled inside the cochlea and a small round piece sitting behind the ear on the skin. A fine wire joins the two. Label: cochlear implant."
   },
   {
    "term": "Indian Sign Language",
@@ -122,7 +122,7 @@
    "term": "Balance canals",
    "meaning": "Three small fluid-filled loops in the inner ear, one for each way the head can turn. They tell the brain when your head moves.",
    "example": "When you spin around and stop, the fluid keeps moving for a moment, and the world seems to spin.",
-   "art": "An inner ear with three loops at right angles and a snail-shaped cochlea beside them."
+   "art": "An inner ear with three loops at right angles, one for each way the head can turn, and a snail-shaped cochlea beside them. The loops are in different colours. Label: balance canals."
   },
   {
    "term": "Ear stones",

@@ -27,19 +27,19 @@
    "term": "Material",
    "meaning": "A material is what an object is made of. Many different objects can be made of the same material.",
    "example": "A katori and a ladle can both be made of steel. A spoon can be made of wood.",
-   "art": "A steel katori, a steel ladle and a wooden spoon on a kitchen shelf, with the word steel under the first two."
+   "art": "A kitchen shelf holding a steel katori, a steel ladle and a wooden spoon in a row. A label under the katori and the ladle says steel, and the wooden spoon is marked wood. Plain, clear drawing."
   },
   {
    "term": "Substance",
    "meaning": "A substance is one particular kind of stuff. All of it is made of the same kind of particle.",
    "example": "Water, salt, sugar and iron are substances.",
-   "art": "Four small jars labelled water, salt, sugar and iron nails."
+   "art": "Four small glass jars in a row: clear water, white salt, white sugar crystals and a few grey iron nails. Each jar has a label: water, salt, sugar, iron. The jars are all the same size."
   },
   {
    "term": "Mixture",
    "meaning": "A mixture is two or more substances mixed together, with each keeping its own particles. You can often separate them again.",
    "example": "Air, sambar and sugar water are mixtures.",
-   "art": "A bowl of sambar with dal, vegetables and water, and a label that says mixture."
+   "art": "A steel bowl of sambar seen from above, with dal, drumstick, brinjal and orange vegetables visible in watery broth. A label with an arrow reads mixture. Steam rises gently from the bowl."
   },
   {
    "term": "Particle",
@@ -51,13 +51,13 @@
    "term": "Atom",
    "meaning": "An atom is one of the tiny building blocks that everything is made of. There are about a hundred different kinds.",
    "example": "Iron is made of iron atoms. Water has hydrogen atoms and oxygen atoms.",
-   "art": "A cluster of round dots of different colours labelled hydrogen, oxygen, carbon and iron."
+   "art": "A tight cluster of round dots in different colours and sizes: white small, red, black and grey. Each dot has a short label: hydrogen, oxygen, carbon and iron. The dots are drawn spaced apart so each one can be seen."
   },
   {
    "term": "Molecule",
    "meaning": "A molecule is a small group of atoms joined together. Many substances are made of molecules.",
    "example": "A water molecule has three atoms joined: two of hydrogen and one of oxygen.",
-   "art": "A water molecule drawn as one large red ball with two small white balls joined to it."
+   "art": "A water molecule model: one large red ball in the middle with two small white balls joined directly to it by short sticks, at an angle like a V. Labels: oxygen on the red ball, hydrogen on the white ones."
   },
   {
    "term": "State of matter",
@@ -69,19 +69,19 @@
    "term": "Solid",
    "meaning": "A solid keeps its own shape and its own size. Its particles are close together and held in place.",
    "example": "A steel spoon stays a spoon shape in a drawer or in a cup.",
-   "art": "A steel spoon with a zoomed-in circle showing particles in neat rows."
+   "art": "A steel spoon lying on a white cloth, with a zoomed-in circle from its handle. The circle shows round particles in neat rows, close together and held in place. A thin line joins the circle to the spoon."
   },
   {
    "term": "Liquid",
    "meaning": "A liquid keeps its size but takes the shape of its container. Its particles are close together but slide past each other.",
    "example": "Water takes the shape of a tumbler, then the shape of a bowl.",
-   "art": "Water in a tumbler and in a bowl, with a zoomed-in circle showing close, jumbled particles."
+   "art": "Water in a tumbler on the left and the same water in a wide bowl on the right. A zoomed-in circle on the tumbler shows round particles touching each other but jumbled, with small arrows of sliding."
   },
   {
    "term": "Gas",
    "meaning": "A gas has no shape or size of its own. It spreads to fill the whole space it is in. Its particles are far apart and fly about.",
    "example": "The steam in a kettle fills the kettle. The smell of cooking fills the house.",
-   "art": "A balloon with a zoomed-in circle showing a few particles far apart with arrows."
+   "art": "A red balloon, round and full, with a zoomed-in circle showing only a few particles far apart, each with a short arrow of movement. A label says gas, with lots of empty space in the circle."
   },
   {
    "term": "Compress",
@@ -93,13 +93,13 @@
    "term": "Gas pressure",
    "meaning": "Gas pressure is the push that a gas makes on the walls of its container. It comes from particles hitting the walls.",
    "example": "The air inside a football pushes outwards on the leather and keeps it round.",
-   "art": "A football cut open, with arrows from air particles hitting the inside of the wall."
+   "art": "A football cut open to show its inside, with the leather wall in cross-section. Small round air particles inside hit the inner wall, with short arrows pointing outwards from the particles to the wall. Label: gas pressure."
   },
   {
    "term": "Diffusion",
    "meaning": "Diffusion is the slow spreading of particles through a gas or a liquid, just by their own movement, with no stirring.",
    "example": "The smell of an agarbatti slowly reaches the far corner of the room.",
-   "art": "A stick of agarbatti with smell dots spreading across a room."
+   "art": "A room seen from the side, with a burning agarbatti stick on a small stand at one end. Small dots and wavy lines of smell spread slowly across the room to the far corner. No stirring. Label: diffusion."
   },
   {
    "term": "Dilute",
@@ -111,13 +111,13 @@
    "term": "Gap",
    "meaning": "A gap is the empty space between particles. Nothing at all is in it.",
    "example": "The gaps between air particles are why air can be squashed.",
-   "art": "A zoomed-in circle with a few particles and the gaps between them marked with arrows."
+   "art": "A zoomed-in circle containing a few round particles. Between the particles, double-headed arrows mark the empty spaces. A label points to one gap: gap, with nothing at all in it."
   },
   {
    "term": "Model",
    "meaning": "A model is a picture, drawing or object that helps us think about something we cannot see. A model is useful, but it is never exactly the real thing.",
    "example": "A tray of rice can be a model of particles in a solid, a liquid or a gas.",
-   "art": "A tray of rice grains next to a drawing of particles."
+   "art": "A shallow steel tray of rice grains on a table, drawn next to a simple drawing of round particles in a box. A double arrow joins them. A label reads model. The rice grains show neat rows and the drawing matches."
   },
   {
    "term": "Evidence",
@@ -594,7 +594,7 @@
   ],
   "art": [
    "A small kitchen in Mysuru with a steel pressure cooker on a gas flame, a girl on a stool, and jasmine in a bowl on a shelf.",
-   "Close-up of the cooker lid with a thin thread of steam slipping out from the side, and a steel weight that is not moving.",
+   "A close view of a steel pressure cooker lid on a gas flame. A thin thread of white steam slips out from the side of the lid. The black steel weight on the top is still and does not move.",
    "A big man in a kurta reaching for the cooker lid with a cloth, and the girl pointing to the cooker, with her other hand up.",
    "The girl and her uncle standing by the kitchen door while the cooker cools, with a faint picture of steam particles in a cloud above the cooker.",
    "The girl cleaning the little pipe under the weight with a toothpick, while her uncle holds a torch and the open cooker steams in the background."

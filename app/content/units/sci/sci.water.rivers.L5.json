@@ -606,7 +606,7 @@
    "Where does the soil under your own home come from, and how could you find out?"
   ],
   "art": [
-   "Two girls sitting on a wide river bank, each holding a glass jar of soil, one dark and fine and one reddish and gritty, with a long rail bridge in the distance.",
+   "PERSON: Two girls sitting on a wide river bank, each holding a glass jar of soil, one dark and fine and one reddish and gritty, with a long rail bridge in the distance over the broad Godavari.",
    "A fisherwoman in a small boat at a sandbar, holding out a wet handful of sand while two girls in life jackets look at it through a hand lens.",
    "A close view through a hand lens of pale sand grains with a few bright flakes among them.",
    "A girl tipping a spoonful of red soil into another girl's jar of dark silt, both smiling."
@@ -828,7 +828,7 @@
    "term": "Perennial river",
    "meaning": "A river that has water flowing in every month of the year.",
    "example": "A river fed by melting snow and groundwater keeps flowing in the dry months.",
-   "art": "A river with water in every month shown as twelve small pictures."
+   "art": "A river seen in twelve small pictures arranged in a grid, one for each month, each showing water flowing in the channel. Mountains with melting snow at the top of the grid. Labels: 'January' to 'December', 'water in every month'."
   },
   {
    "term": "Seasonal river",
@@ -972,7 +972,7 @@
    "term": "Northern plains",
    "meaning": "The broad belt of flat land in northern India, built from sediment laid down by rivers such as the Indus, the Ganga and the Brahmaputra.",
    "example": "The northern plains are very good for growing crops because of the silt.",
-   "art": "A wide flat green land with three rivers crossing it."
+   "art": "A wide flat green plain with three rivers crossing it side by side, drawn as blue bands, with mountains at the top and rice fields on the plain. Labels: 'Indus', 'Ganga', 'Brahmaputra', 'northern plains'."
   },
   {
    "term": "Irrigation",
@@ -1068,7 +1068,7 @@
    "term": "Environmental flow",
    "meaning": "The amount of water, and the timing of it, that a river needs to keep its living community healthy.",
    "example": "A river with too little flow cannot carry away waste or keep its fish alive.",
-   "art": "A river with a gauge showing a healthy flow marked in green."
+   "art": "A river with a round gauge beside it, its needle in a green band marked healthy flow, and fish swimming in the clear water below. Waste is washed away downstream. Labels: 'environmental flow', 'enough water for fish'."
   },
   {
    "term": "Current",
@@ -1080,7 +1080,7 @@
    "term": "Legal person",
    "meaning": "Someone or something that the law treats as having rights of its own, which others can defend in court.",
    "example": "In some places, a court has said that a river can be a legal person.",
-   "art": "A river drawn beside a courtroom scale."
+   "art": "A river drawn on one side of a courtroom balance scale and a small law book with a gavel on the other, in balance. A small sign beside the river: 'river with rights'. Labels: 'river', 'law', 'legal person'."
   },
   {
    "term": "Friction",

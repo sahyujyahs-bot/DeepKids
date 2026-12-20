@@ -116,31 +116,31 @@
    "term": "Electron",
    "meaning": "A tiny piece of an atom that moves round the middle. It carries a minus charge.",
    "example": "A carbon atom has 6 electrons. Two sit in the first shell and four in the second.",
-   "art": "A small ball in the middle with six dots on two rings round it, two on the inner ring and four on the outer."
+   "art": "A small ball in the middle with six dots on two rings round it, two on the inner ring and four on the outer. Labels: 'carbon', '2 inner', '4 outer'."
   },
   {
    "term": "Proton",
    "meaning": "A tiny piece in the middle of an atom, with a plus charge. The number of protons makes the element.",
    "example": "Every carbon atom has 6 protons, and every oxygen atom has 8.",
-   "art": "A ball in the middle of an atom with six small plus marks inside it."
+   "art": "A ball in the middle of an atom, with six small plus marks inside it in red, while the rings and dots around it are drawn in faint grey. Labels: '6 protons', 'carbon centre'."
   },
   {
    "term": "Neutron",
    "meaning": "A tiny piece in the middle of an atom, next to the protons. It has no charge.",
    "example": "The common carbon atom has 6 protons and 6 neutrons.",
-   "art": "The middle of an atom with six plus-marked pieces and six plain pieces packed together."
+   "art": "The middle of an atom with six plus-marked pieces and six plain pieces packed together. Labels: '6 protons', '6 neutrons'. Plain pieces in grey, plus pieces in red."
   },
   {
    "term": "Shell",
    "meaning": "A ring where electrons sit round the middle of an atom. The first shell holds 2, the second 8 and the third 8.",
    "example": "Oxygen has 8 electrons: 2 in the first shell and 6 in the second.",
-   "art": "An atom drawn with two rings round the middle, two dots on the inner ring and six on the outer."
+   "art": "An atom drawn with two rings round the middle, two dots on the inner ring and six dots on the outer ring. Labels: 'oxygen', '2', '6'."
   },
   {
    "term": "Outer electrons",
    "meaning": "The electrons in an atom's outermost shell. They decide how many bonds the atom makes.",
    "example": "Carbon has 4 outer electrons, so it can make four bonds.",
-   "art": "A carbon atom with its four outer electrons coloured and the two inner ones grey."
+   "art": "A carbon atom with its four outer electrons coloured and the two inner ones grey. Labels: '4 outer', 'carbon'. Four small bond arrows pointing outward from the outer dots."
   }
  ],
  "explanations": [
@@ -4360,7 +4360,7 @@
   "art": [
    "A broken ancient bowl in a museum glass case, red on the outside and shining black on the inside, with a girl of nine and a small boy looking at it.",
    "A girl crouching beside a burnt-down heap of husk in a yard, holding pale grey ash in one open hand and black husk in the other.",
-   "A small clay bowl turned upside down on a bed of paddy husk in a firing pit, with larger pots stacked around it.",
+   "A small clay bowl turned upside down on a bed of paddy husk in a firing pit, with larger pots stacked around it. Smoke rising and a glow between the pots. A potter's wheel behind.",
    "A grandmother with clay on her hands turning a small bowl that is red outside and black inside, while a girl and a small boy watch."
   ]
  },

@@ -366,7 +366,7 @@
      "explanation": "They measured why it works. Thin high cloud in El Niño years dims the stars, and the same years bring late, poor rain."
     }
    ],
-   "art": "Farmers in a high Andean field at dawn looking at a hazy sky with the Pleiades faint above, and a potato plant in the foreground.",
+   "art": "PERSON: Quechua and Aymara farmers in a high Andean field at dawn, looking at a hazy sky with the Pleiades faintly visible above them, and a potato plant in the foreground. Simple scene, soft light.",
    "context": "This card shows old knowledge and new measurement agreeing about El Niño.",
    "tier": "opt"
   },
@@ -535,7 +535,7 @@
    "The scientist said the wind and the water push each other in a circle. If a circle has no first push, where would you start measuring?"
   ],
   "art": [
-   "Two open notebooks side by side, one with a sun and the word dry in Tamil, and one with rain drops and the word lluvia.",
+   "Two open notebooks side by side: the left one with a sun and the word dry in Tamil written beside it, and the right one with raindrops and the word lluvia in Spanish. A pencil on each, a small map of Peru beside them.",
    "A teacher at a blackboard drawing the Pacific with arrows of wind and a red patch sliding east, and a girl in the front row watching.",
    "A farmer at the edge of a green field in October with canals full of water and a girl beside her holding a notebook."
   ]
@@ -696,19 +696,19 @@
    "term": "Monsoon",
    "meaning": "A wind that changes direction with the season and brings a rainy season.",
    "example": "The wet south-west wind of June to September brings most of India's rain.",
-   "art": "A simple labelled drawing of this scene: the wet south-west wind of June to September brings most of India's rain."
+   "art": "A map of India with a wide arrow of wet wind coming from the south-west sea over the Western Ghats, with rain clouds and falling drops over the land. Labels: 'south-west wind', 'June to September', 'most of India's rain'."
   },
   {
    "term": "South-west monsoon",
    "meaning": "The wind and rain of June to September, which brings about three-quarters of India's yearly rain.",
    "example": "Kerala gets its first south-west monsoon rain at about the start of June.",
-   "art": "A simple labelled drawing of this scene: Kerala gets its first south-west monsoon rain at about the start of June."
+   "art": "A map of Kerala's coast with a wet south-west wind arrow arriving from the Arabian Sea, with the first heavy rain clouds over Kerala, and a calendar page showing the start of June. Labels: 'Kerala', 'first rain', 'early June'."
   },
   {
    "term": "North-east monsoon",
    "meaning": "The wind and rain of October to December, which brings about half of Tamil Nadu's yearly rain.",
    "example": "Chennai and Thanjavur get their heaviest rain in these months.",
-   "art": "A simple labelled drawing of this scene: Chennai and Thanjavur get their heaviest rain in these months."
+   "art": "A map of Tamil Nadu with Chennai and Thanjavur marked, a north-east wind arrow arriving from the Bay of Bengal, and heavy rain clouds over both towns. A calendar strip shows October to December. Labels: 'Chennai', 'Thanjavur', 'heaviest rain'."
   },
   {
    "term": "Water vapour",
@@ -720,7 +720,7 @@
    "term": "Deficient",
    "meaning": "A monsoon season with less than 90 per cent of the usual rain.",
    "example": "The monsoons of 2002 and 2009 were deficient.",
-   "art": "A simple labelled drawing of this scene: the monsoons of 2002 and 2009 were deficient."
+   "art": "Two rain gauges standing side by side: a tall one filled to the usual line and a short one filled to a line marked below 90 per cent. Labels: 'usual rain', 'deficient: under 90 per cent', '2002 and 2009'."
   },
   {
    "term": "Failed monsoon",
@@ -732,25 +732,25 @@
    "term": "Drought",
    "meaning": "A long time with much less rain than usual.",
    "example": "Wells and tanks run low and crops dry in the field.",
-   "art": "A simple labelled drawing of this scene: wells and tanks run low and crops dry in the field."
+   "art": "A dry village scene: a well with a low stream of water at the bottom, a tank with cracked mud floor, and paddy plants drying brown in a field. Labels: 'well low', 'tank dry', 'crop dry in the field'."
   },
   {
    "term": "Famine",
    "meaning": "A time when many people cannot get enough food.",
    "example": "A failed monsoon plus high grain prices can cause one.",
-   "art": "A simple labelled drawing of this scene: a failed monsoon plus high grain prices can cause one."
+   "art": "An empty grain store with open sacks and a bare floor on the left, and a market board on the right showing high prices on sacks of rice. A dry cracked field outside. Labels: 'failed monsoon', 'high grain prices', 'famine'."
   },
   {
    "term": "Equator",
    "meaning": "The imaginary line round the middle of the Earth, halfway between the poles.",
    "example": "Indonesia lies on the Equator, and so does part of the Pacific.",
-   "art": "A simple labelled drawing of this scene: indonesia lies on the Equator, and so does part of the Pacific."
+   "art": "A globe with a red line drawn round its middle halfway between the poles. A small island group on the line labelled Indonesia, and a stretch of the Pacific Ocean on the same line. Labels: 'Equator', 'Indonesia', 'Pacific'."
   },
   {
    "term": "Trade winds",
    "meaning": "Steady winds that blow from east to west near the Equator.",
    "example": "Sailors once used them to cross the oceans.",
-   "art": "A simple labelled drawing of this scene: sailors once used them to cross the oceans."
+   "art": "An old wooden sailing ship with full sails crossing an ocean, with steady arrows blowing from east to west near the Equator on a small world map. Labels: 'trade winds', 'east to west', 'sailing ship'."
   },
   {
    "term": "Thermocline",
@@ -786,7 +786,7 @@
    "term": "Southern Oscillation",
    "meaning": "A see-saw in air pressure between the two ends of the Pacific. When it is high at one end, it is low at the other.",
    "example": "Pressure at Tahiti and at Darwin in Australia moves in opposite ways.",
-   "art": "A simple labelled drawing of this scene: pressure at Tahiti and at Darwin in Australia moves in opposite ways."
+   "art": "A seesaw across the Pacific Ocean: Tahiti on one end rising with high air pressure, and Darwin in Australia on the other end low, with arrows marking opposite moves. Labels: 'Tahiti', 'Darwin', 'high one end, low the other'."
   },
   {
    "term": "Oscillation",
@@ -822,31 +822,31 @@
    "term": "Kelvin wave",
    "meaning": "A slow, long wave that carries a bulge of warm water along the Equator under the sea surface.",
    "example": "It takes two to three months to cross the Pacific and cannot be seen from a ship.",
-   "art": "A simple labelled drawing of this scene: it takes two to three months to cross the Pacific and cannot be seen from a ship."
+   "art": "A cut-away of the Pacific Ocean along the Equator, with a long slow bulge of warm water below the surface moving from west to east, and a ship on top seeing nothing. Labels: 'warm bulge', 'under the surface', 'ship cannot see it'."
   },
   {
    "term": "Recharge",
    "meaning": "The idea that the Pacific slowly fills with warm water near the Equator, and an El Niño spills it away.",
    "example": "In the recharge idea the ocean's swing is like a tank that fills and empties.",
-   "art": "A simple labelled drawing of this scene: In the recharge idea the ocean's swing is like a tank that fills and empties."
+   "art": "A tank drawn as a long blue pool with warm water slowly filling up along the Equator, and a second drawing of the tank spilling over its side to the edge. Labels: 'fills with warm water', 'El Niño spills it away'."
   },
   {
    "term": "Teleconnection",
    "meaning": "A link between the weather in two places far apart, carried by the air or sea in between.",
    "example": "A warm patch in the Pacific can change the rain of India.",
-   "art": "A simple labelled drawing of this scene: a warm patch in the Pacific can change the rain of India."
+   "art": "A map with a warm red patch in the middle of the Pacific, a long curved arrow through the air across to India, and rain clouds over India with fewer drops. Labels: 'warm patch in Pacific', 'India's rain changes'."
   },
   {
    "term": "Indian Ocean Dipole",
    "meaning": "A see-saw of sea temperature between the western and eastern Indian Ocean.",
    "example": "It can cancel or add to the effect of an El Niño on India's rain.",
-   "art": "A simple labelled drawing of this scene: it can cancel or add to the effect of an El Niño on India's rain."
+   "art": "A map of the Indian Ocean showing a see-saw: warm water at the west end rising and cooler water at the east end, and an arrow showing the effect reaching India. Labels: 'west warm', 'east cool', 'Indian Ocean Dipole'."
   },
   {
    "term": "El Niño Modoki",
    "meaning": "An El Niño whose warmest water lies in the middle of the Pacific, and not near Peru.",
    "example": "The El Niño of 2002 had its warmest water in the middle of the Pacific, and India's monsoon failed.",
-   "art": "A simple labelled drawing of this scene: the El Niño of 2002 had its warmest water in the middle of the Pacific, and India's monsoon failed."
+   "art": "A map of the Pacific Ocean with an orange patch of warmest water in the middle of the ocean, and not near the coast of Peru. India shows a failed monsoon with dry fields. Labels: 'warmest water in the middle', 'Peru', '2002 monsoon failed'."
   },
   {
    "term": "Active spell",
@@ -864,13 +864,13 @@
    "term": "Madden-Julian Oscillation",
    "meaning": "A slow pulse of cloud and rain that travels east round the tropics every 30 to 60 days.",
    "example": "It helps to switch the monsoon's wet and dry spells on and off.",
-   "art": "A simple labelled drawing of this scene: it helps to switch the monsoon's wet and dry spells on and off."
+   "art": "A world strip along the Equator with a pulse of cloud and rain shown as a big grey cloud travelling east, and arrows over India showing the pulse switching wet spells on and dry spells off. Labels: 'pulse of cloud and rain', 'travels east', '30 to 60 days'."
   },
   {
    "term": "Pleiades",
    "meaning": "A small, tight cluster of stars, called Karthigai in Tamil.",
    "example": "Farmers in the Andes watch how bright the Pleiades look in late June.",
-   "art": "A simple labelled drawing of this scene: Farmers in the Andes watch how bright the Pleiades look in late June."
+   "art": "A tight cluster of seven bright stars in a night sky, the Pleiades, with a small label in Tamil: Karthigai. A faint haze drifts over the stars, and the ground below shows a high Andean field. Labels: 'Pleiades', 'Karthigai', 'late June'."
   },
   {
    "term": "Buoy",
@@ -888,7 +888,7 @@
    "term": "Climate model",
    "meaning": "A computer program that works out how the air and sea change over months or years.",
    "example": "Forecasters ran one to forecast El Niño months before it came.",
-   "art": "A simple labelled drawing of this scene: forecasters ran one to forecast El Niño months before it came."
+   "art": "A computer screen showing a map of the Pacific with warm water spreading, a long calendar strip showing the months, and an arrow from the model's pointer to an El Niño that arrives months later. Labels: 'climate model', 'months before', 'El Niño'."
   },
   {
    "term": "Coral",
@@ -900,7 +900,7 @@
    "term": "Tropics",
    "meaning": "The warm belt of the Earth on both sides of the Equator.",
    "example": "India's south and the Pacific's centre are both in the tropics.",
-   "art": "A simple labelled drawing of this scene: india's south and the Pacific's centre are both in the tropics."
+   "art": "A world map with a warm belt on both sides of the Equator shaded orange, with India's southern tip and the middle of the Pacific both inside it, marked by dots. Labels: 'tropics', 'south India', 'centre of the Pacific'."
   }
  ],
  "games": [

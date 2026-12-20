@@ -38,7 +38,7 @@
    "term": "Stage",
    "meaning": "One step in a life cycle. A being at different stages can look and live very differently.",
    "example": "A Guinea worm larva is smaller than a grain of sand. The adult female can be as long as an arm.",
-   "art": "A tiny speck beside a grain of sand, and beside them a long coiled worm laid next to a forearm."
+   "art": "Three sizes in a row: a tiny larva speck beside a grain of sand, and a long coiled adult worm laid along a forearm length, with arrows labelled 'young stage' and 'adult stage' between them."
   },
   {
    "term": "Larva (more than one: larvae)",
@@ -62,7 +62,7 @@
    "term": "Intermediate host",
    "meaning": "A host in which a parasite grows through a young stage but does not become an adult.",
    "example": "A copepod is the intermediate host of the Guinea worm. A snail is the intermediate host of the liver fluke.",
-   "art": "A copepod with a tiny curled larva inside her, labelled young stage."
+   "art": "A copepod, a tiny water creature with antennae and egg sacs, drawn large with a small curled worm larva shown inside her body in a window, and a label 'young stage' pointing to the larva."
   },
   {
    "term": "Vector",
@@ -80,7 +80,7 @@
    "term": "Guinea worm",
    "meaning": "A long thin worm that lives under the skin of a person's leg or foot. Her life cycle needs a person and a copepod.",
    "example": "India was certified free of Guinea worm in 2000.",
-   "art": "A thin white worm coming out of a blister on a foot, wound a little round a matchstick."
+   "art": "A foot with a small blister on the ankle and a thin white worm coming out of it, wound a little round a matchstick laid beside the foot, the foot resting on a dry cloth."
   },
   {
    "term": "Filaria",
@@ -92,13 +92,13 @@
    "term": "Fluke",
    "meaning": "A flat, leaf-shaped worm that lives as a parasite. Many flukes use a snail as their first host.",
    "example": "The liver fluke lives in the liver of cattle and buffalo.",
-   "art": "A flat leaf-shaped fluke drawn large, beside a small pond snail."
+   "art": "A flat, leaf-shaped fluke drawn large with a sucker at the front, beside a small pond snail in its spiral shell, with a water plant leaf in the background of a still pond."
   },
   {
    "term": "Mite",
    "meaning": "A tiny eight-legged animal, related to spiders and ticks, often too small to see. Some mites live in the skin.",
    "example": "The scabies mite digs shallow tunnels in the top layer of skin.",
-   "art": "A round mite with eight short legs drawn very large next to a full stop for scale."
+   "art": "A round mite with eight short legs and a soft body, drawn very large in the middle of the picture, with a tiny full stop dot beside it at actual size, and a label 'real size' pointing to the dot."
   },
   {
    "term": "Scabies",
@@ -321,7 +321,7 @@
     "Cooking water plants breaks the liver fluke's journey, while treating the herd breaks it at a second place."
    ],
    "perspectives": [],
-   "art": "A table of five journeys with a cut mark on the weakest link in each.",
+   "art": "A table of five rows, one for each journey (Guinea worm, filaria, malaria, liver fluke, tapeworm), with a small drawn picture at each step in the row and one step in each row crossed by a bold red cut mark.",
    "tier": "req"
   },
   {

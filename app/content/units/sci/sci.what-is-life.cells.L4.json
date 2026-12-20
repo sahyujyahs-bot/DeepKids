@@ -27,31 +27,31 @@
    "term": "Cell",
    "meaning": "The smallest piece of a living thing that is alive on its own. Your body, a mango tree and a mushroom are all made of cells.",
    "example": "A single drop of pond water can hold hundreds of single cells swimming about.",
-   "art": "A drop of water on a fingertip with a zoomed-in circle showing several swimming cells."
+   "art": "A fingertip with a drop of water on it, and a circle zoomed in from the drop showing several different tiny swimming cells of different shapes. Label: cells. Simple notebook-style outline."
   },
   {
    "term": "Cell membrane",
    "meaning": "The thin skin around a cell. It lets some things in and out and keeps other things away.",
    "example": "Water passes through the membrane of a potato cell, but a grain of starch cannot.",
-   "art": "A round cell cut open, with the thin outer line coloured bright and small arrows crossing it."
+   "art": "A round cell cut open, the thin outer skin coloured bright orange, with small arrows crossing it in both directions, some going in and some going out. Label the bright line: cell membrane."
   },
   {
    "term": "Cytoplasm",
    "meaning": "The jelly-like liquid that fills a cell inside the membrane. Most of the cell's work happens here.",
    "example": "Under a microscope, the cytoplasm of a water-plant cell can be seen slowly flowing round and round.",
-   "art": "A cell with its inside shaded pale yellow and small arrows showing the jelly flowing in a circle."
+   "art": "A round cell with its inside shaded pale yellow jelly, a small nucleus off to one side, and curved arrows inside moving round in a slow circle. Label the yellow: cytoplasm."
   },
   {
    "term": "Nucleus",
    "meaning": "The round part of many cells that holds the instructions for building and running the cell. The instructions are written in DNA.",
    "example": "A human skin cell has a nucleus. A bacterium does not.",
-   "art": "A cell with a large round nucleus in the middle and thread-like DNA drawn inside it."
+   "art": "A cell with a large round nucleus in the middle, the nucleus shown with a thin double line and loose thread-like DNA drawn inside it. A small arrow points to it. Label: nucleus."
   },
   {
    "term": "Organelle",
    "meaning": "A small part inside a cell that has its own job, like a room in a house.",
    "example": "The nucleus, the chloroplasts and the mitochondria are organelles.",
-   "art": "A cell drawn as a house with rooms, each room labelled with a small part."
+   "art": "A cell drawn as a house cut open, with four or five rooms. Each room holds one small part, with a one-word label: nucleus, vacuole, mitochondrion. Over the door, the label: organelles."
   },
   {
    "term": "Cell wall",
@@ -63,43 +63,43 @@
    "term": "Chloroplast",
    "meaning": "A green part inside plant cells that catches sunlight and uses it to make sugar.",
    "example": "The green colour of a leaf comes from the chloroplasts inside its cells.",
-   "art": "A leaf cell packed with small green oval chloroplasts, with a sunbeam falling on it."
+   "art": "One leaf cell drawn as a rectangle packed with small green oval chloroplasts, with a yellow sunbeam arrow falling on it from above. Label one oval: chloroplast."
   },
   {
    "term": "Vacuole",
    "meaning": "A bag inside a cell that stores water and other things. A plant cell has one big vacuole that pushes against the cell wall and keeps the cell firm.",
    "example": "A fresh celery stalk is crisp because the big vacuoles in its cells are full of water.",
-   "art": "A plant cell with a large pale blue vacuole filling most of the space and pressing on the wall."
+   "art": "A plant cell drawn as a rectangle with a thick wall. One huge pale blue vacuole fills most of the inside, pressing outwards on the wall with small arrows. Label: vacuole, and cell wall."
   },
   {
    "term": "Mitochondrion",
    "meaning": "A small part inside most cells that releases energy from food. More than one are called mitochondria.",
    "example": "A muscle cell that works hard has thousands of mitochondria.",
-   "art": "A cell with several bean-shaped mitochondria, each with folds inside, and a spark of energy leaving one."
+   "art": "A cell with several bean-shaped mitochondria, each cut open to show folds inside, and a small yellow spark leaving one of them. Label one bean: mitochondrion."
   },
   {
    "term": "Osmosis",
    "meaning": "The movement of water through a membrane towards the side that has more dissolved stuff, such as salt or sugar.",
    "example": "Water leaves a potato strip and goes into strong salt water, so the strip goes floppy.",
-   "art": "Two sides of a membrane: plain water on the left, salty water on the right, and arrows showing water moving towards the salty side."
+   "art": "A beaker split in the middle by a thin membrane. Plain water on the left, salty water with white specks on the right. Arrows cross the membrane from the plain side towards the salty side. Label: osmosis."
   },
   {
    "term": "Single-celled living thing",
    "meaning": "A living being whose whole body is one cell. She eats, moves, senses and makes more of herself, all with that one cell.",
    "example": "An amoeba, a paramecium and a yeast are each a single cell.",
-   "art": "A pond-water drop showing an amoeba, a paramecium and a green euglena, each in a different shape."
+   "art": "A circle of pond water under a lens holding three different single cells: an amoeba with a shapeless body and blunt arms, an oval paramecium with tiny hairs, and a green euglena with a tail."
   },
   {
    "term": "Bacterium",
    "meaning": "A single-celled living being with no nucleus. Her instructions float in the cytoplasm. More than one are called bacteria.",
    "example": "The bacteria that turn milk into curd are a few thousandths of a millimetre long.",
-   "art": "A rod-shaped bacterium cut open, with a loop of DNA floating in the cytoplasm and no round nucleus."
+   "art": "A rod-shaped bacterium cut open, showing a loop of DNA lying loose in the cytoplasm and no round nucleus. A small bracket marks the loop. Label: bacterium, no nucleus."
   },
   {
    "term": "Amoeba",
    "meaning": "A single-celled living being that has no fixed shape. She pushes out a part of herself to move, and wraps herself around food to eat it.",
    "example": "An amoeba in pond water wraps round a tiny green alga and takes it in.",
-   "art": "An amoeba with a blunt arm pushed out, curling round a small green cell."
+   "art": "An amoeba with no fixed shape, one blunt arm pushed out and curling round a small green cell. A second small arm starts to form behind it. Label: amoeba, and food."
   },
   {
    "term": "Paramecium",
@@ -117,7 +117,7 @@
    "term": "Micrometre",
    "meaning": "One thousandth of a millimetre. Cells are measured in micrometres.",
    "example": "A human red blood cell is about 8 micrometres wide, so about 125 of them in a row would stretch across 1 millimetre.",
-   "art": "A millimetre ruler with a tiny zoomed-in section showing a row of small red cells laid end to end."
+   "art": "A millimetre ruler along the bottom, with a zoom circle over one small section showing a row of small red cells laid end to end across it. Label one cell: micrometre scale."
   }
  ],
  "explanations": [
@@ -439,7 +439,7 @@
   ],
   "art": [
    "A flooded paddy field in Kumbalangi at high tide, with a Pokkali plant standing in brown water and a small girl and her grandmother on the bund.",
-   "Two steel tumblers on a windowsill, one holding a straight green seedling and the other a drooping seedling with rolled leaves.",
+   "Two steel tumblers side by side on a windowsill in sunlight. The left holds a straight green seedling with firm leaves in plain water. The right holds a drooping seedling with rolled leaves in salty water.",
    "A steel bowl of salted mango pieces with a pool of water at the bottom, and a girl lifting the plate off it.",
    "A girl and a boy standing in a field in front of a tall green Pokkali plant, the girl pointing at a leaf."
   ]
@@ -3129,7 +3129,7 @@
    "A bacterium moved into another cell and became a mitochondrion. Is your cell one living being or two?",
    "What would happen to a cell if she had no skin to choose what comes in and what goes out?"
   ],
-  "art": "A single cell in the middle with arrows of water, air and food crossing her skin in both directions, and a lineage of earlier cells fading behind her."
+  "art": "A single cell drawn large in the middle with a thin bright skin. Arrows for water, air and food cross the skin in both directions. Behind her, a row of smaller cells fades away to the left, showing the earlier cells she came from."
  },
  "how_we_found_out": {
   "story": "By the 1800s, scientists could see the stiff walls around plant cells. But the thin skin around the living jelly inside was far too thin for any microscope. Some scientists said it was not there at all, and that the jelly simply stopped. In 1877, Wilhelm Pfeffer, a German plant scientist, measured how strongly water is pulled through a man-made skin. Plant scientists such as Hugo de Vries saw plant cells shrink away from their walls in strong solutions. A living skin that lets water through must be there, they said, though nobody could see it. In the 1890s, Ernest Overton found that substances that dissolve in fat get into cells fastest, so the skin must be fatty. In 1925, a Dutch children's doctor named Evert Gorter and his colleague François Grendel spread out the fat from red blood cells on water. It covered about twice the surface of the cells, so the skin had two layers. Their measurements were rough. Electron microscopes in the 1950s finally showed the skin, with two layers.",

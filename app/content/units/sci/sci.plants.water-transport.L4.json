@@ -39,25 +39,25 @@
    "term": "Membrane",
    "meaning": "A very thin skin around every cell. It lets water through easily and holds back many dissolved things.",
    "example": "The membrane around a root cell lets water in but keeps the sugars inside.",
-   "art": "A cut-away of a cell with a thin glowing skin, small water drops passing through and larger dots stopped outside."
+   "art": "Cut-away of a plant cell with its thin skin drawn as a glowing outline. Small water drops pass through the skin into the cell; larger dots are stopped outside it. Label: membrane. Soft green cell, blue drops, orange dots."
   },
   {
    "term": "Dissolved",
    "meaning": "Mixed into water so well that you cannot see it any more, like salt in a glass of water.",
    "example": "The salt in sea water is dissolved. You taste it but you cannot see it.",
-   "art": "A spoon of salt stirred into a glass of clear water, with the grains fading into nothing."
+   "art": "A clear steel-rimmed glass of water on a table with a spoon beside it. On the left a few white salt grains sit at the bottom; on the right the glass is clear with faint fading grains. Label: dissolved."
   },
   {
    "term": "Root hair",
    "meaning": "A very thin tube that grows out of one cell on the outside of a young root. It takes in water.",
    "example": "A moong sprout's root has a fuzz of white root hairs.",
-   "art": "A magnified young root covered in fine white hairs, pushing between brown soil grains."
+   "art": "A magnified young moong sprout root covered in fine white root hairs, pushing between brown and tan soil grains. A few blue water drops cling to the hairs. Label: root hair."
   },
   {
    "term": "Turgor",
    "meaning": "The firm push of a cell full of water against its own wall, like air pushing inside a tyre.",
    "example": "Turgor keeps a fresh palak leaf stiff.",
-   "art": "Two cells side by side: a plump full cell pressing out on its wall, and a shrunken floppy cell pulling away from its wall."
+   "art": "Two plant cells side by side. Left: a plump, round cell pressing hard against its wall, blue inside. Right: a shrunken, floppy cell pulled away from its wall with a gap. Labels: full, turgor; shrunken."
   },
   {
    "term": "Wilting",
@@ -75,13 +75,13 @@
    "term": "Stoma",
    "meaning": "A tiny hole in a leaf, shaped like a mouth, that lets air in and water vapour out. The plural is stomata.",
    "example": "A tulsi leaf has thousands of stomata on its underside.",
-   "art": "A magnified leaf surface with a mouth-shaped hole between two bean-shaped cells."
+   "art": "Magnified underside of a green tulsi leaf. In the middle, one mouth-shaped hole (stoma) sits between two bean-shaped cells; a few tiny air arrows go in and water vapour dots go out. Label: stoma."
   },
   {
    "term": "Guard cell",
    "meaning": "One of the two bean-shaped cells around a stoma. They swell to open it and shrink to close it.",
    "example": "In bright morning light, the guard cells of a leaf swell and the stomata open.",
-   "art": "Two bean-shaped cells bending apart to open a hole in the middle, and the same two cells pressed together and shut."
+   "art": "Two panels. Left: two bean-shaped green guard cells bulging apart, leaving an open hole between them. Right: the same two cells slimmer and pressed together, hole shut. Labels: open (swollen), shut (shrunk)."
   },
   {
    "term": "Xylem",
@@ -93,13 +93,13 @@
    "term": "Phloem",
    "meaning": "The tubes that carry sweet sap, made in the leaves, to the roots, fruits and growing tips.",
    "example": "Sweet neera from a cut coconut flower stalk is phloem sap.",
-   "art": "A coconut palm with a clay pot tied under a cut flower stalk, dripping with pale sweet sap."
+   "art": "A coconut palm with a cut flower stalk at the top; a clay pot is tied under the stalk, with pale sweet sap dripping into it. A small label points to the stalk: sweet sap, neera. Warm Indian coastal colours."
   },
   {
    "term": "Salinity",
    "meaning": "How salty water or soil is.",
    "example": "Sea water has a salinity of about 35 grams of salt in every litre.",
-   "art": "Three glasses of water labelled fresh, a little salty and sea strength, with piles of salt beside them."
+   "art": "Three tall glasses in a row: clear water, slightly cloudy water and a strongly salted one. Beside each, a pile of salt: tiny, small, big. Labels: fresh, a little salty, sea strength."
   },
   {
    "term": "Mangrove",
@@ -3170,7 +3170,7 @@
    "A mangrove and the sea water each try to hold on to water, and the mangrove holds on tighter. Who is winning, and does anyone lose?",
    "A plant thickens her sap when the soil dries. Is she deciding, or is it just happening? How could you ever tell the difference?"
   ],
-  "art": "A rice seedling standing in a flooded field of brown water, with a drawing of a root hair beside her showing water drops being held back by clumps of salt."
+  "art": "A rice seedling standing in a flooded field of muddy brown water. Beside it, a large circle shows a magnified root hair with water drops stuck to clumps of salt, held back and unable to enter. Labels: salty water, root hair."
  },
  "how_we_found_out": {
   "story": "In 1894, Henry Dixon and John Joly, two scientists in Dublin, said that a tree pulls her water up from the top, and that the water holds together in an unbroken thread that is pulled tight, like a rope. Many scientists did not believe it. A pulled thread of water, they said, should snap. And nobody could measure the pull inside a living tree. In the early 1960s, Per Scholander, a Norwegian-born scientist working in the United States, found a way. He cut a leafy twig and sealed it in a metal chamber, with the cut end poking out. Then he slowly raised the gas pressure around the leaves. When a drop of sap just showed at the cut end, the gas pressure matched how hard the twig had been pulling its water. He measured pulls many times stronger than the pressure of the air around us. The thread of water had not snapped. Scientists still argue about some details.",

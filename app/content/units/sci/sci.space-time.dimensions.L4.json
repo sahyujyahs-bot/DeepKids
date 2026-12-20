@@ -4,7 +4,7 @@
  "level": 4,
  "summary": {
   "text": "Slide a point and you get a line, slide the line and you get a square, and lift the square and you get a cube. What do you get if you slide the cube in a new direction? In this lesson you build these shapes from sticks and dough and find the counting rule that joins them. You use it to predict a shape with four dimensions that nobody can hold. Then you ask how we know space has three dimensions, and whether there could be more.",
-  "art": "A row of stick-and-dough models on a table: one ball, two balls joined by a stick, a square, a cube, and a cube inside a larger cube with their corners joined."
+  "art": "A row of stick-and-dough models on a table, left to right: one dough ball, two balls joined by a stick, a square of four balls and sticks, a cube frame, and a small cube inside a larger cube with matching corners joined by sticks."
  },
  "intro": {
   "hook": "Point straight ahead. Now point to your left. Now point up. Each of those directions is at a right angle to the other two. Can you point in a fourth direction that is at a right angle to all three?",
@@ -720,73 +720,73 @@
    "term": "Dimension",
    "meaning": "A direction you can move in that cannot be made from the other directions. It is also the number of separate numbers needed to say exactly where a point is.",
    "example": "A train on one track has 1 dimension, a ship on the sea has 2 and an aeroplane in the air has 3.",
-   "art": "A track, a sea and a sky with the numbers needed for each"
+   "art": "Three small scenes in a row. A train on a single track with arrow labelled 1 number. A ship on a flat sea labelled 2 numbers. An aeroplane in the sky labelled 3 numbers. Beneath: 1, 2, 3 dimensions."
   },
   {
    "term": "Direction",
    "meaning": "The way you point or move, such as forward, left or up.",
    "example": "Pointing at the door is one direction. Pointing at the ceiling is another.",
-   "art": "Arrows pointing forward, left and up"
+   "art": "A room corner, with three bold arrows leaving one point in mid-air: one pointing forward along the floor, one pointing left along the floor and one pointing straight up. Short labels beside the arrows: forward, left, up."
   },
   {
    "term": "Right angle",
    "meaning": "The corner of a square, like the corner of a page. Two directions at a right angle do not share any movement.",
    "example": "The corner of a notebook is a right angle.",
-   "art": "A page corner with a small square mark"
+   "art": "The corner of a notebook page drawn large, with a small square mark in the corner. Two thick arrows along the page edges, one horizontal and one vertical, meeting at that corner. Label: right angle."
   },
   {
    "term": "Point",
    "meaning": "A place with no size at all. It is an idea, and nobody has held one.",
    "example": "The tip of a very sharp pencil is nearly a point, but under a lens it has size.",
-   "art": "A single dot"
+   "art": "A single bold dot in the middle of an empty plain page. A very small magnifying circle at the corner shows the dot as still a dot. Label: point, no size. Nothing else on the page."
   },
   {
    "term": "Line",
    "meaning": "A shape with length and no width, such as a very thin straight track. It has one dimension.",
    "example": "A stretched string is nearly a line.",
-   "art": "A straight line between two dots"
+   "art": "A taut piece of string pulled between two dots, drawn as a straight line from one dot to the other. Small labels at the dots: A and B. Label on the line: line, one dimension."
   },
   {
    "term": "Surface",
    "meaning": "A shape with length and width and no thickness, such as the top of a table or the skin of a ball. It has two dimensions.",
    "example": "The surface of a still pond is nearly flat.",
-   "art": "A flat sheet drawn in tilted view"
+   "art": "A flat sheet of paper drawn in tilted view, shown as a thin parallelogram floating above a table, with two arrows along its sides, one marked length and one marked width. Label: surface, two dimensions."
   },
   {
    "term": "Solid",
    "meaning": "A shape with length, width and height. Every real thing you can hold is a solid.",
    "example": "A steel tumbler, a ball of dough and a brick are solids.",
-   "art": "A cube and a ball"
+   "art": "A wooden cube beside a round ball, both resting on a table. Arrows on the cube show length, width and height. Label: solids, real things you can hold."
   },
   {
    "term": "Length",
    "meaning": "How long something is from end to end.",
    "example": "A pencil is about 15 centimetres in length.",
-   "art": "A ruler along a pencil"
+   "art": "A pencil lying flat with a ruler along its length. A double arrow from end to end of the pencil. Label: length. The pencil sits on a plain wooden table, with small tick marks along the ruler."
   },
   {
    "term": "Width",
    "meaning": "How wide something is from side to side.",
    "example": "A page is about 21 centimetres in width.",
-   "art": "A double arrow across a page"
+   "art": "A notebook page lying flat with a ruler across its short side. A double arrow runs side to side across the page. Label: width. The page sits on a plain wooden table, with small tick marks along the ruler."
   },
   {
    "term": "Height",
    "meaning": "How tall something is from bottom to top.",
    "example": "A door is about 2 metres in height.",
-   "art": "A double arrow up a door"
+   "art": "A tall wooden door with a measuring tape or double arrow running from the floor up to the top of the door. Label: height. A small child stands beside it for scale, drawn simply, with tick marks along the arrow."
   },
   {
    "term": "Corner (vertex)",
    "meaning": "A place where edges meet. The mathematical word for a corner is vertex.",
    "example": "A cube has 8 corners.",
-   "art": "A cube with its corners marked"
+   "art": "A cube frame drawn in tilted view with each of the eight corners marked by a bold dot. Small label at one dot: corner (vertex). Other corners marked with the same dot."
   },
   {
    "term": "Edge",
    "meaning": "A line where two flat sides meet.",
    "example": "A cube has 12 edges, like the 12 sticks of a cube frame.",
-   "art": "A cube with one edge in bold"
+   "art": "A cube frame made of twelve sticks, drawn in tilted view. One edge is drawn in thick bold colour and the rest thin. An arrow points to the bold edge, labelled edge."
   },
   {
    "term": "Face",
@@ -798,79 +798,79 @@
    "term": "Square",
    "meaning": "A flat shape with four equal straight sides and four right angles.",
    "example": "A tile on the floor is a square.",
-   "art": "A square with equal sides marked"
+   "art": "A square floor tile with four equal sides marked by small tick marks and four small square corner marks. Label: four equal sides, four right angles."
   },
   {
    "term": "Cube",
    "meaning": "A solid with 6 square faces, 12 edges and 8 corners.",
    "example": "A die or a sugar cube is a cube.",
-   "art": "A cube drawn in tilted view"
+   "art": "A cube in tilted view with its six faces lightly shaded, beside a die and a sugar cube of the same shape. Labels: 6 faces, 12 edges, 8 corners."
   },
   {
    "term": "Tesseract (hypercube)",
    "meaning": "The shape made by sliding a cube in a fourth direction at a right angle to its other three. It has 16 corners and 32 edges.",
    "example": "Nobody can build one, but a model of its shadow can be made with sticks.",
-   "art": "A cube inside a larger cube with the corners joined"
+   "art": "A small cube inside a larger cube, both drawn as frames in tilted view, with every corner of the small cube joined to the matching corner of the large one by a stick. Label: shadow of a tesseract."
   },
   {
    "term": "Polytope",
    "meaning": "A shape with flat sides in any number of dimensions.",
    "example": "A square, a cube and a tesseract are all polytopes.",
-   "art": "A square, a cube and a cube inside a cube in a row"
+   "art": "Three shapes in a row: a square, a cube frame and a cube-inside-a-cube frame. Beneath each one a small label: 2 dimensions, 3 dimensions, 4 dimensions. A bracket over all three labelled polytopes."
   },
   {
    "term": "Circle",
    "meaning": "A flat shape made of every point at the same distance from a centre.",
    "example": "A kolam ring drawn round a centre dot is a circle.",
-   "art": "A circle with a centre dot and a compass"
+   "art": "A kolam ring drawn on the floor in white powder: a circle with a centre dot, and a compass with its point on the dot drawing the ring. Dots round the kolam. Label: same distance from the centre."
   },
   {
    "term": "Sphere",
    "meaning": "A shape made of every point at the same distance from a centre in space, the skin of a ball.",
    "example": "A cricket ball is nearly a sphere.",
-   "art": "A ball with a centre dot"
+   "art": "A cricket ball with a seam, and a dot marked at its centre. Several short lines from the centre dot to the surface, all of equal length. Label: sphere, equal distance from the centre."
   },
   {
    "term": "Hypersphere",
    "meaning": "The shape made of every point at the same distance from a centre in four dimensions.",
    "example": "Every slice of a hypersphere is a sphere.",
-   "art": "A sphere inside a sphere in grey"
+   "art": "Several nested circles in grey, each a sphere seen in slice, one inside another, around a centre dot. Label: slices of a hypersphere are spheres. A faint ring of a larger sphere around them."
   },
   {
    "term": "Centre",
    "meaning": "The middle point from which everything else is measured.",
    "example": "The centre of a wheel is where the axle sits.",
-   "art": "A circle with a dot in the middle"
+   "art": "A bullock cart wheel with an axle shown as a bold dot at its middle. Spokes run from the dot to the rim. Label: centre."
   },
   {
    "term": "Slice",
    "meaning": "A flat cut through a solid, or the shape you see where the cut goes.",
    "example": "A slice of a round laddu is a circle.",
-   "art": "A ball cut in half"
+   "art": "A round laddu cut through by a knife into two halves. The cut face is shown as a flat circle, shaded. Label: slice. The knife is drawn lifted away, with the flat cut face turned towards the viewer."
   },
   {
    "term": "Shadow",
    "meaning": "A dark picture that a solid casts when light shines on it. It has one dimension fewer than the thing that casts it.",
    "example": "A cube's shadow can be a square, a rectangle or a six-sided shape.",
-   "art": "A cube in torchlight with its shadow on a wall"
+   "art": "A cube held in a torch beam, with a clear dark shadow on a wall behind it. The shadow is a square or six-sided shape. Arrows show the light from the torch. Label: shadow."
   },
   {
    "term": "Retina",
    "meaning": "The thin sheet at the back of the eye that senses light.",
    "example": "Each of your eyes has a retina that gets a flat picture.",
-   "art": "An eye cut open showing a thin sheet at the back"
+   "art": "A cut-open eye seen from the side. A lens at the front, a beam of light entering, and at the back a thin curved sheet shaded and labelled retina, with a small flat picture on it."
   },
   {
    "term": "Depth",
    "meaning": "How far away something is, or how deep it goes.",
    "example": "Your brain works out depth from the two pictures from your eyes.",
-   "art": "Two eyes looking at a pencil"
+   "art": "Two eyes, side by side, looking at one pencil placed in front of them. Two lines from each eye reach the pencil. Two small flat pictures beneath, one per eye, slightly different. Label: two views, one depth."
   },
   {
    "term": "Flatland",
    "meaning": "A story of 1884 by Edwin Abbott Abbott about beings who live in a flat world with two dimensions.",
    "example": "In Flatland a sphere passes through and looks like a growing and shrinking circle.",
-   "art": "A flat world with flat shapes and a ball passing through"
+   "art": "A flat white world drawn as a thin sheet with flat shapes on it: a triangle, a square and a circle. A ball passes through the sheet, shown as a small circle growing larger. Label: Flatland."
   },
   {
    "term": "Satire",
@@ -912,31 +912,31 @@
    "term": "Gravity",
    "meaning": "The pull between things that have mass, such as the Earth and a stone. Science has no final definition of gravity: we can measure its pull very exactly, and nobody yet knows what gravity is at its deepest level.",
    "example": "Gravity pulls a dropped ball to the floor. What do you think it might be?",
-   "art": "A ball falling to the Earth"
+   "art": "A cricket ball dropped from a hand, falling straight down towards the Earth drawn as a large blue ball at the bottom. A bold arrow beside the ball points down. A question mark in a thought bubble. Label: gravity, a pull."
   },
   {
    "term": "Atom",
    "meaning": "A tiny building block of everything. Atoms are far too small to see.",
    "example": "A soap film is many atoms thick.",
-   "art": "A tiny ball with a haze round it"
+   "art": "A bubble of soap film magnified in a circle, showing rows of tiny dots across its thickness, stacked in layers. The bubble itself shown small beside it. Label: many atoms thick, far too small to see."
   },
   {
    "term": "Curled-up dimension",
    "meaning": "A direction of space that loops back on itself in a tiny circle, far too small to notice.",
    "example": "A hosepipe seen from a balcony looks like a line, and a beetle on it can walk round it.",
-   "art": "A line that is really a thin tube"
+   "art": "A hosepipe seen from far away looking like a thin line, with a beetle on it. A zoom circle shows the same pipe as a tube with the beetle able to walk round it. Labels: from afar, up close."
   },
   {
    "term": "String theory",
    "meaning": "An unproven idea that the smallest parts of matter are tiny vibrating strings. It needs space to have more than three dimensions.",
    "example": "Many physicists work on it, and others doubt it, because it has not made a confirmed prediction.",
-   "art": "A tiny loop vibrating"
+   "art": "A tiny wiggling loop drawn as a short closed string with vibration marks around it, beside a larger dot for an atom. Label: tiny vibrating string, an unproven idea."
   },
   {
    "term": "Fractal",
    "meaning": "A shape that shows new wiggles however closely you look.",
    "example": "A coastline, a fern leaf and a cauliflower are like fractals.",
-   "art": "A fern leaf with smaller copies of itself"
+   "art": "A fern leaf photographed flat, with one small branch circled and enlarged beside it, showing the same pattern again. A smaller circle inside shows it once more. Label: same wiggles at every size."
   },
   {
    "term": "Coastline",
@@ -948,19 +948,19 @@
    "term": "DNA",
    "meaning": "A very long thread-like molecule inside cells that holds the instructions for building a living body.",
    "example": "The DNA in one of your cells would stretch about 2 metres, and it is folded into a tiny space.",
-   "art": "A coiled thread inside a tiny cell"
+   "art": "A long coiled thread, labelled DNA, drawn folded tightly inside a small round cell with a nucleus. A long straight thread drawn beside it stretched out. Labels: stretched out, folded in a cell."
   },
   {
    "term": "Protein",
    "meaning": "A chain-like molecule, folded into a shape, that does a job in a living body.",
    "example": "A protein starts as a line and then folds into a solid shape.",
-   "art": "A chain folding into a ball"
+   "art": "A chain of coloured beads drawn as a straight line, then an arrow, then the same chain folded into a compact ball. Labels: chain, folded protein."
   },
   {
    "term": "Cell",
    "meaning": "A tiny living part of a body. Many living beings are made of just one cell.",
    "example": "Your skin is made of cells.",
-   "art": "A round cell with a nucleus"
+   "art": "A round cell cut open: a pale outer skin, a clear body and a darker round nucleus in the middle. Small labels: nucleus, cell. A group of cells forming a patch of skin beside it."
   },
   {
    "term": "Latitude",
@@ -978,13 +978,13 @@
    "term": "Quantum physics",
    "meaning": "The science of very small things such as atoms and light. It works very well, and scientists still argue about what it means.",
    "example": "Quantum physics explains how a phone chip works.",
-   "art": "A tiny atom with a fuzzy cloud round it"
+   "art": "A tiny atom drawn as a dot at the centre of a fuzzy cloud of small dots. Beside it, a phone chip drawn as a small square with lines. Label: quantum physics, atoms and chips."
   },
   {
    "term": "Pressure",
    "meaning": "How hard something pushes on a surface.",
    "example": "Pushing a thumb on a table gives more pressure than pushing a palm.",
-   "art": "A thumb and a palm pressing on dough"
+   "art": "Two pictures. Left, a thumb pressing a ball of dough, leaving a deep dent. Right, a whole palm pressing the dough, leaving only a shallow wide mark. Arrows show the push. Labels: thumb, palm."
   },
   {
    "term": "Prediction",

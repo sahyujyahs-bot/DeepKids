@@ -105,7 +105,7 @@
    "term": "Enzyme",
    "meaning": "A protein that speeds up one particular change inside a living body, without being used up. Every cell has thousands of different enzymes.",
    "example": "An enzyme in your spit begins to break the starch in a piece of rice into sugar as you chew.",
-   "art": "A large curved protein shape with a small molecule fitting into a pocket and leaving as two pieces."
+   "art": "A large curved protein shape like a folded ribbon with a small pocket. A small molecule fits into the pocket on the left, and two smaller pieces leave from the right. Arrows show the sequence. Label: enzyme."
   },
   {
    "term": "Energy carrier",
@@ -141,7 +141,7 @@
    "term": "C4 plant",
    "meaning": "A plant with an extra step that works like a pump. It gathers carbon dioxide and packs it into inner leaf cells, so that photosynthesis goes fast even when the stomata are only a little open. Sugarcane, maize, sorghum and millets such as bajra and ragi are C4 plants.",
    "example": "Sugarcane stays green and grows tall in the hot, bright months when many other plants slow down.",
-   "art": "A sugarcane leaf cut open, with a small ring of cells pumping carbon dioxide into a central bundle."
+   "art": "A sugarcane leaf cut open in cross-section: a ring of outer green cells around each vein, with small arrows carrying carbon dioxide inward into a ring of inner cells, drawn as a pump. A small pore partly open on top. Label: C4 pump."
   },
   {
    "term": "CAM plant",
@@ -274,7 +274,7 @@
     "Sugarcane stores so much sugar in the stalk that we squeeze the stalk for juice."
    ],
    "perspectives": [],
-   "art": "A cross-section of a sugarcane leaf. Outer green cells grab carbon dioxide and pass it to inner cells around a vein. The sun beats down and the stomata are barely open.",
+   "art": "Cross-section of a sugarcane leaf. Outer green cells grab carbon dioxide and pass it to inner cells around a vein. Strong sun above, stomata barely open, and a thick packet of carbon dioxide in the inner cells. Labels: outer cells, inner cells.",
    "context": "Hot days make photosynthesis hard. This card shows one way that some plants beat the heat.",
    "tier": "rec"
   },
@@ -385,7 +385,7 @@
      "explanation": "Photorespiration is not only a waste. It clears away a poisonous by-product, it makes useful building blocks, and it may protect the leaf from too much light. Removing it could harm the plant."
     }
    ],
-   "art": "Two scientists looking at the same drawing of an enzyme. One has a thought bubble of a waste bin and the other has a thought bubble of a safety valve.",
+   "art": "PERSON: Two scientists seen as simple head-and-shoulder figures looking at the same drawing of an enzyme between them. One has a thought bubble holding a waste bin, the other a thought bubble holding a safety valve.",
    "context": "Scientists do not agree on whether photorespiration is a mistake. This card shows two views of it, and the evidence on each side.",
    "tier": "opt"
   },

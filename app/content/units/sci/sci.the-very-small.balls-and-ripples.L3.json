@@ -368,7 +368,7 @@
    ],
    "perspectives": [],
    "one_view": "These are working machines and coatings, and their design follows agreed wave rules.",
-   "art": "A pair of spectacles with two faint arrows of reflected light cancelling at the lens, and beside it an electron microscope with a picture of a virus on its screen.",
+   "art": "Left: a pair of spectacles with two faint arrows of reflected light cancelling at the lens, with a purple sheen on it. Right: an electron microscope beside a screen showing a virus picture. Short labels: SPECTACLES, MICROSCOPE.",
    "context": "This card shows what engineers have built with the ripple behaviour of light and electrons.",
    "tier": "opt"
   }
@@ -501,7 +501,7 @@
   ],
   "art": [
    "A flat village pond in the morning with two children on stone steps, one holding two pebbles, and a young woman with a notebook beside them.",
-   "Two rings of ripples crossing in the middle of the pond, each still whole, with a pond skater standing on the water near the reeds.",
+   "Two rings of ripples crossing in the middle of a pond, each ring still whole after crossing. A pond skater stands on the water near the reeds, with a small ant on the water near it. Calm green pond, seen from slightly above.",
    "Two children tapping the water with sticks, a pattern of rings between them, and one neem leaf sitting still on a calm line while another bobs."
   ]
  },
@@ -566,7 +566,7 @@
    "What in you is more like a stone, and what is more like a ripple?",
    "If two opposite pushes add up to stillness, is the stillness made of the pushes?"
   ],
-  "art": "A long rope lying straight on a floor, with faint ghost outlines of one bump on each side of it to show the two movements hidden in the straight line."
+  "art": "A long rope lying straight on a floor, with faint ghost outlines of one bump on one side of it and one bump on the other, to show that two movements are hidden together in the straight line. Short label: TWO MOVEMENTS."
  },
  "open_questions": [
   {
@@ -700,7 +700,7 @@
    "term": "Interference pattern",
    "meaning": "A fixed pattern of busy lines and calm lines made where two steady sets of ripples cross.",
    "example": "Tap two fingers at a steady beat in a tray of water. Some lines keep jumping and some stay almost still.",
-   "art": "A tray of water with two fingertips and fan-shaped lines of busy and calm water."
+   "art": "A tray of water seen from above with two fingertips touching it at a steady beat, spreading ripples that cross and make fan-shaped lines of busy water and calm water between them. Short labels: BUSY, CALM."
   },
   {
    "term": "Diffraction",
@@ -712,7 +712,7 @@
    "term": "Two-gap test",
    "meaning": "A test in which something is sent at a wall with two narrow gaps, and you look at what lands behind the wall.",
    "example": "Rice sprinkled over a card with two slits makes two thin heaps. Ripples through two gaps make many stripes.",
-   "art": "A wall with two gaps, rice falling on one side and stripes on the other."
+   "art": "A wall with two narrow gaps. On one side, rice grains fall through the gaps and land in two thin heaps. On the other side, ripples through the same gaps make many stripes. Short labels: RICE, RIPPLES."
   },
   {
    "term": "Slit",
@@ -724,19 +724,19 @@
    "term": "Photon",
    "meaning": "One packet of light. Light is caught in whole packets, and nobody has caught half of one.",
    "example": "A camera made for very faint light shows single dots, and each dot is one photon landing.",
-   "art": "A faint star picture made of a few separate bright dots."
+   "art": "A dark screen showing a faint star-field made of a few separate bright dots, as from a camera for very faint light. A small label points to one dot: ONE PHOTON. A tiny camera sits on one side."
   },
   {
    "term": "Packet of light",
    "meaning": "Another name for a photon: the smallest amount of light that can be caught.",
    "example": "A leaf catches sunlight one packet at a time.",
-   "art": "A leaf with a few tiny bright dots landing on it."
+   "art": "A green leaf with a few tiny bright dots landing on its surface, as sunlight arrives in packets. Small yellow arrows come from a Sun at the top corner. Short label: PACKET OF LIGHT."
   },
   {
    "term": "Electron",
    "meaning": "A very small piece of an atom. All electrons are alike, and they can be counted.",
    "example": "The electrons in a wire carry the current that lights a bulb.",
-   "art": "A tiny dot inside a drawn atom, with a ring around it."
+   "art": "A simple atom drawing: a tiny dot in the middle, with a ring around it and a small electron dot on the ring. Short labels: ELECTRON, ATOM. A small wire with an electron dot sits beside it."
   },
   {
    "term": "Atom",
@@ -760,7 +760,7 @@
    "term": "Detector",
    "meaning": "Anything that picks up a trace of what passed, such as a camera chip, a screen that lights up or a stray air molecule.",
    "example": "A phone camera is a detector for light.",
-   "art": "A small box with a window that clicks when something lands."
+   "art": "A small box with a window and a light-sensitive chip that shows a click mark each time a tiny bright dot lands on it. A phone camera sits beside the box. Short label: DETECTOR."
   },
   {
    "term": "Particle",
@@ -784,7 +784,7 @@
    "term": "Beats",
    "meaning": "The slow 'wah, wah, wah' you hear when two sounds are almost the same pitch. The sounds add up and cancel again and again.",
    "example": "A veena player tunes two strings until the beating stops.",
-   "art": "Two strings with sound rings getting louder and softer in turn."
+   "art": "Two veena-like strings side by side, each with sound rings spreading from it. Between them a wavy line gets louder, then softer, then louder again. Short label: WAH, WAH, WAH."
   },
   {
    "term": "Echo",
@@ -796,13 +796,13 @@
    "term": "Electron microscope",
    "meaning": "A tool that uses the ripple side of electrons to show things far too small for an ordinary microscope.",
    "example": "Pictures of a virus in the newspaper are taken with an electron microscope.",
-   "art": "A tall machine beside a screen showing a tiny round virus."
+   "art": "A tall electron microscope machine beside a screen showing a tiny round virus in grey tones. A small scale bar sits under the picture. Short label: ELECTRON MICROSCOPE."
   },
   {
    "term": "Virus",
    "meaning": "A tiny package of genes, far smaller than a bacterium. Scientists still argue about whether viruses count as alive. Most viruses are so small that only an electron microscope can show them.",
    "example": "Many colds are caused by viruses. They are far too small to see in a drop of water.",
-   "art": "A small spiky ball drawn beside a larger bacterium for size."
+   "art": "A small spiky ball (a virus) drawn beside a much larger rod-shaped bacterium for size, on a plain background. Short labels: VIRUS, BACTERIUM. The virus is far smaller."
   },
   {
    "term": "Quantum physics",
@@ -820,7 +820,7 @@
    "term": "Pressure",
    "meaning": "How hard something pushes on a surface.",
    "example": "A pressure cooker traps steam, so the steam pushes hard on the lid until it escapes with a whistle.",
-   "art": "A pressure cooker with steam escaping from the whistle."
+   "art": "A steel pressure cooker on a stove with white steam escaping from the whistle, small arrows inside pushing out on the lid. Short label: PRESSURE."
   },
   {
    "term": "Disturbance",

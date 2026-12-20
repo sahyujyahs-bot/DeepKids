@@ -713,67 +713,67 @@
    "term": "atom",
    "meaning": "The smallest piece of an element that is still that element. Atoms are far too small to see, and they are made of even smaller parts.",
    "example": "A gold ring is made of gold atoms. About ten million atoms side by side would make a line one millimetre long.",
-   "art": "A gold ring zoomed in step by step until a tiny round shape is seen."
+   "art": "A gold ring on a cloth zoomed in step by step. Three circles in a row each show a closer view: the ring, the metal surface and finally a tiny round shape. Arrows join the circles. Label: atom."
   },
   {
    "term": "element",
    "meaning": "A kind of matter made of only one kind of atom, such as gold, iron or oxygen.",
    "example": "A copper wire is the element copper. Every atom in it has the same number of protons.",
-   "art": "A copper wire next to a row of identical atom dots."
+   "art": "A shiny copper wire lying on a table, with a row of identical round atom dots drawn beneath it in a line. All dots are the same colour and size. A label reads element: copper."
   },
   {
    "term": "particle",
    "meaning": "A very small piece of matter, such as an atom or one of the parts inside an atom.",
    "example": "A grain of smoke is made of many particles. An electron is a particle far smaller than an atom.",
-   "art": "A spray of tiny dots flying out from a bright point."
+   "art": "A bright point with a spray of tiny dots flying out from it in all directions. Short streaks behind each dot show their motion. A label reads particle. Plain dark background."
   },
   {
    "term": "electric charge",
    "meaning": "A property of matter that comes in two kinds, called positive and negative. Scientists can measure charge exactly. What charge finally is, nobody can yet say.",
    "example": "A plastic comb rubbed on dry hair gains charge, and it can lift small bits of paper.",
-   "art": "A comb near bits of paper with a few bits jumping up to it."
+   "art": "A plastic comb held near a few small bits of paper on a table. Some of the bits are jumping up to stick to the comb, with small arrows showing the pull. Label: electric charge."
   },
   {
    "term": "positive",
    "meaning": "One of the two kinds of electric charge. Protons carry it.",
    "example": "The name positive was chosen by Benjamin Franklin in the 1700s. It could just as well have been the other way round.",
-   "art": "A circle with a plus sign inside it."
+   "art": "A single large circle with a bold plus sign inside it, drawn in red. A label under the circle reads positive. Plain white background, nothing else."
   },
   {
    "term": "negative",
    "meaning": "The other kind of electric charge. Electrons carry it.",
    "example": "A comb rubbed on dry hair picks up electrons from the hair, so the comb becomes negative.",
-   "art": "A circle with a minus sign inside it."
+   "art": "A single large circle with a bold minus sign inside it, drawn in blue. A label under the circle reads negative. Plain white background, nothing else."
   },
   {
    "term": "attract",
    "meaning": "To pull towards. Opposite charges attract each other.",
    "example": "A positive and a negative charge pull together, like two opposite ends of a pair of magnets.",
-   "art": "Two circles, one plus and one minus, with arrows pointing at each other."
+   "art": "Two circles, a red one marked plus on the left and a blue one marked minus on the right, with arrows between them pointing at each other. Label: attract."
   },
   {
    "term": "repel",
    "meaning": "To push away. Charges of the same kind repel each other.",
    "example": "Two strips of tape pulled off a table in the same way push each other apart.",
-   "art": "Two circles with plus signs and arrows pointing apart."
+   "art": "Two red circles marked with plus signs, side by side, with arrows pointing apart from each other. A pair of tape strips hangs beside them, pushing apart. Label: repel."
   },
   {
    "term": "electron",
    "meaning": "A very light particle with negative electric charge, found outside the nucleus of an atom.",
    "example": "It takes about 1,800 electrons to weigh as much as the lightest atom. The charge that you move to a comb by rubbing is made of electrons.",
-   "art": "A tiny dot with a minus sign, next to a much larger ball."
+   "art": "A tiny dot with a minus sign drawn beside a much larger ball marked with a nucleus. A scale shows the dot is far smaller, around one eighteen-hundredth of the lightest atom. Label: electron."
   },
   {
    "term": "mass",
    "meaning": "How much matter a thing has. We use the word for how hard a thing is to speed up or slow down.",
    "example": "A full steel tumbler has more mass than an empty one, so it is harder to push along a table.",
-   "art": "An empty tumbler and a full tumbler on a pair of scales."
+   "art": "A balance scale with an empty steel tumbler on one pan and a full steel tumbler of water on the other. The full one sits lower. Label: mass."
   },
   {
    "term": "gravity",
    "meaning": "The pull that every bit of matter has on every other bit of matter. Scientists can measure how gravity acts very exactly. Nobody yet knows what gravity is at its deepest level.",
    "example": "A mango falls to the ground because the Earth and the mango pull on each other. Gravity is far too weak to matter between single atoms.",
-   "art": "A mango falling from a tree with arrows between the mango and the Earth."
+   "art": "A mango falling from a mango tree towards the Earth below. Two arrows between the mango and the Earth show the pull both ways, the Earth's arrow drawn tiny. Label: gravity."
   },
   {
    "term": "model",
@@ -785,49 +785,49 @@
    "term": "plum pudding model",
    "meaning": "J. J. Thomson's guess that an atom is a soft ball of positive charge with electrons dotted through it, like raisins in a bun.",
    "example": "A raisin bun has dough all through it and raisins scattered in the dough. Thomson's atom was soft all the way through.",
-   "art": "A round bun with raisins, labelled as an atom."
+   "art": "A round bun like a soft ball with raisins dotted through it, drawn as a cut-away. A caption beside it labels the dough as positive charge and the raisins as electrons. Label: plum pudding model."
   },
   {
    "term": "radioactive",
    "meaning": "Describes an atom of an unstable kind. Sooner or later it throws out a particle or a ray and becomes a different kind of atom.",
    "example": "Uranium is radioactive. The tiny fast particles that Rutherford used came from a radioactive material.",
-   "art": "A large atom with a small particle flying out of it."
+   "art": "A large unstable atom with a small particle flying out from it, with a streak behind. A radiation warning sign is not shown. A label reads radioactive. The atom is drawn with many dots in its middle."
   },
   {
    "term": "gold foil test",
    "meaning": "The test in which fast particles were fired at a very thin sheet of gold, to find what is inside an atom.",
    "example": "Nearly all the particles went straight through. A few bounced back, which showed that the atom has a tiny heavy centre.",
-   "art": "A thin gold sheet with a stream of dots passing through and a few bouncing back."
+   "art": "A thin gold foil sheet in the middle. A stream of tiny dots comes from the left, most going straight through, and a few bounce back sharply. A small source box on the left. Label: gold foil test."
   },
   {
    "term": "nucleus",
    "meaning": "The tiny, heavy, positively charged centre of an atom. It holds protons and neutrons.",
    "example": "If an atom were as wide as your room, its nucleus would be a speck about as thin as a hair.",
-   "art": "A small bright dot at the middle of a big faint cloud."
+   "art": "A small bright dot at the middle of a big faint cloud, drawn as a circle. The dot is very tiny compared to the cloud, and a thin line points to it. Label: nucleus."
   },
   {
    "term": "proton",
    "meaning": "A particle in the nucleus with one positive charge. The number of protons decides which element an atom is.",
    "example": "An atom with six protons is always carbon. An atom with eight is always oxygen.",
-   "art": "A small ball with a plus sign inside a nucleus."
+   "art": "A nucleus drawn as a cluster of balls, with one small ball marked with a plus sign highlighted in red. A line points to it. Label: proton, with a plus sign."
   },
   {
    "term": "neutron",
    "meaning": "A particle in the nucleus with no electric charge. It weighs about the same as a proton.",
    "example": "A helium nucleus has two protons and two neutrons, which is why it weighs about as much as four protons.",
-   "art": "A small ball with no sign next to two balls with plus signs."
+   "art": "A small plain ball with no sign drawn next to two small balls marked with plus signs. Labels: neutron on the plain ball and proton on the plus balls. They touch each other."
   },
   {
    "term": "isotope",
    "meaning": "One of the kinds of atom of one element. They have the same number of protons and different numbers of neutrons.",
    "example": "Most carbon atoms have six neutrons, a few have seven, and a very few have eight. All of them are carbon.",
-   "art": "Three carbon nuclei with the same protons and different neutrons."
+   "art": "Three carbon nuclei side by side, each with six plus-marked proton balls, but with six, seven and eight plain neutron balls. Labels: carbon with 6, 7 and 8 neutrons. Caption: isotope."
   },
   {
    "term": "strong force",
    "meaning": "The attraction that holds the protons and neutrons of a nucleus together. It is much stronger than the push between protons, and it acts only across a nucleus.",
    "example": "Two magnets with like ends together push apart. The strong force holds protons together against a push like that.",
-   "art": "Protons in a nucleus with short arrows pulling them together."
+   "art": "Several plus-marked protons packed together in a nucleus. Short arrows pull them in towards each other, and small arrows between like charges push apart. Label: strong force."
   },
   {
    "term": "energy",
@@ -839,13 +839,13 @@
    "term": "energy level",
    "meaning": "One of the fixed amounts of energy that an electron in an atom can have. It is like a step of a ladder, with nothing between the steps.",
    "example": "Hot sodium gives out yellow light. The colour is the size of one step in the sodium atom.",
-   "art": "A ladder of four steps with a glowing arrow from the top step to a lower one."
+   "art": "A ladder of four steps with nothing between the steps. A glowing arrow goes from the top step down to a lower one, with a small wave of yellow light given out. Label: energy level."
   },
   {
    "term": "electron cloud",
    "meaning": "A map of where an electron is likely to be found around a nucleus. It is thick where finding the electron is likely and thin where it is unlikely.",
    "example": "A map that shows where a street dog is most often found tells you where to look, and not where she is this minute.",
-   "art": "A fuzzy shaded ball, thick near the middle and thin at the edge."
+   "art": "A fuzzy shaded ball, thick and dark near the middle and thin and pale at the edge, with a small dot at the centre for the nucleus. Label: electron cloud."
   },
   {
    "term": "exclusion principle",
@@ -857,37 +857,37 @@
    "term": "boson",
    "meaning": "A kind of particle that can crowd into one state with any number of others. Light is made of bosons. The name honours Satyendra Nath Bose.",
    "example": "Any number of particles of light can share one state, unlike electrons.",
-   "art": "Many small particles stacked in one place."
+   "art": "Many small particles of light drawn as little glowing balls all stacked together in one place in a bowl-shaped space. Label: bosons, with a small bright arrow. Plain background."
   },
   {
    "term": "ion",
    "meaning": "An atom that has lost or gained one or more electrons, so that it carries an electric charge. It is still the same element, because its protons have not changed.",
    "example": "When salt dissolves in water, its atoms are in the form of ions.",
-   "art": "An atom with one electron flying off, labelled with a plus sign."
+   "art": "An atom drawn as a nucleus with a ring of electrons, and one electron flying off to the right with a streak. A plus sign sits above the atom. Label: ion."
   },
   {
    "term": "radioactivity",
    "meaning": "The change of an unstable nucleus into a different nucleus, in which it throws out particles or rays.",
    "example": "Henri Becquerel noticed in 1896 that uranium fogs a wrapped photographic plate. Marie Curie gave this its name.",
-   "art": "A wrapped photographic plate with a dark patch beside a lump of rock."
+   "art": "A wrapped photographic plate in black paper lying on a table with a dark patch on it, beside a lump of uranium rock. Short rays come from the rock. Label: radioactivity."
   },
   {
    "term": "half-life",
    "meaning": "The time in which half of the atoms of a radioactive kind have changed. Each kind has its own fixed half-life.",
    "example": "A radioactive kind of carbon has a half-life of about 5,730 years, and it is used to date things that were once alive.",
-   "art": "A pile of dots that halves in each of three steps."
+   "art": "A pile of dots at the left, halving in three steps to the right: eight dots, four dots, two dots, each pile with the lost dots shown as faint outlines. Label: half-life."
   },
   {
    "term": "radiation warning sign",
    "meaning": "A sign with three black blades on a yellow ground. It means radioactive material. Keep away, and tell a grown-up.",
    "example": "Hospitals and laboratories use the sign on doors and boxes that hold radioactive material.",
-   "art": "A yellow sign with three black blades round a dot."
+   "art": "A yellow square sign with three black blades arranged round a black dot at the centre, hung on a laboratory door. Label: radiation warning sign. Plain background."
   },
   {
    "term": "quark",
    "meaning": "A particle that protons and neutrons are made of. Each proton and each neutron holds three.",
    "example": "A proton holds two 'up' quarks and one 'down' quark. A neutron holds one up and two down.",
-   "art": "A proton shown as a ball with three small dots inside."
+   "art": "A proton drawn as a large ball with three small dots inside it. Two dots are marked up and one is marked down. A label reads quark on one of the dots."
   },
   {
    "term": "matter",
@@ -899,19 +899,19 @@
    "term": "field",
    "meaning": "Something that fills a region of space and can push or pull on things in it. Many physicists think of a particle as a small ripple in a field.",
    "example": "A magnet's pull spreads round it. You can see it when iron filings line up near the magnet.",
-   "art": "Iron filings in curved lines round a magnet."
+   "art": "A bar magnet on a sheet of paper with iron filings lined up in curved lines round it, looping from one end to the other. Label: field. Nothing else on the table."
   },
   {
    "term": "antimatter",
    "meaning": "Matter made of particles that match ordinary particles in mass but have the opposite charge.",
    "example": "A positron is the antimatter twin of an electron. When the two meet, both vanish and light comes out.",
-   "art": "An electron and a positron meeting in a flash of light."
+   "art": "A small blue electron and a small red positron moving towards each other from left and right, meeting in a bright flash of light in the middle. Labels: electron, positron."
   },
   {
    "term": "positron",
    "meaning": "The antimatter twin of the electron. It has the same mass and a positive charge.",
    "example": "A PET scan in a hospital uses a safe, tiny amount of a substance that gives off positrons.",
-   "art": "A small ball with a plus sign next to a small ball with a minus sign."
+   "art": "A small ball with a plus sign drawn next to a small ball with a minus sign, the same size, touching. Labels: positron and electron. A PET scan machine is drawn small beside them."
   },
   {
    "term": "fundamental particle",
@@ -923,13 +923,13 @@
    "term": "evidence",
    "meaning": "Something we can see, measure or test that helps to show whether an idea is right or wrong.",
    "example": "The way marbles bounce is evidence for the shape of the hidden object under the board.",
-   "art": "A magnifying glass over a pencil drawing of a hidden shape."
+   "art": "A flat board with a hidden shape under it, drawn as dotted lines. Marbles roll from the left and bounce off in different directions. A magnifying glass over a pencil sketch of the shape sits beside it. Label: evidence."
   },
   {
    "term": "scatter",
    "meaning": "To send in many directions after a hit. Scientists study how a beam of particles scatters to learn what it hit.",
    "example": "The few particles that bounced straight back from the gold foil told Rutherford that the nucleus is heavy.",
-   "art": "A stream of dots hitting a target and spreading out in several directions."
+   "art": "A stream of dots coming from the left and hitting a small target in the middle. The dots spread out in several directions after the hit, with arrows. Label: scatter."
   }
  ],
  "experiments": [

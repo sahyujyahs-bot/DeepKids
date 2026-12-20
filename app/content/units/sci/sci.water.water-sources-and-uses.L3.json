@@ -165,7 +165,7 @@
    "term": "Litre",
    "meaning": "A unit for measuring how much liquid something holds. A big water bottle often holds 1 litre.",
    "example": "A bucket often holds about 15 litres.",
-   "art": "A 1-litre bottle next to a bucket, with '1 litre' and '15 litres' labels."
+   "art": "A 1-litre bottle standing next to a bucket on a floor, with labels: 1 LITRE on the bottle and 15 LITRES on the bucket. A small arrow points from bottle to bucket to show the size difference."
   }
  ],
  "explanations": [
@@ -534,7 +534,7 @@
     "Enceladus sprays water into space from cracks near its south pole."
    ],
    "perspectives": [],
-   "art": "The Moon with icy craters at its pole, Mars with white ice caps, and Enceladus spraying a fountain of water into space.",
+   "art": "The Moon with icy craters at its pole, Mars with white ice caps, and Enceladus spraying a fountain of water into space, drawn side by side against dark space. Short labels: MOON, MARS, ENCELADUS.",
    "context": "Is there water anywhere other than Earth? This card is about water on the Moon, Mars and icy moons far away.",
    "tier": "rec"
   },
@@ -731,8 +731,8 @@
   "art": [
    "A busy London street in 1854 with an iron pump, people queuing with jugs, sunlight glinting on clear water.",
    "Tilly and Mrs Pike on a horse cart going up a green hill to a house with roses, a stone bottle in the straw.",
-   "Tilly staring at the empty stone bottle in the cart, the hill behind her.",
-   "Dr Snow with his notebook at a door, Tilly running up to him.",
+   "An old London street scene: a cast-iron street pump with a long handle beside a stone bottle and cork on a horse cart, a green hill behind, with roses by a distant house door. A single wooden bucket sits on the ground.",
+   "PERSON: A thin man with a notebook knocking at a house door in a 19th-century London street, a small girl running up to him. Simple scene with a pump visible at the end of the lane.",
    "The pump with no handle, Tilly walking beside a small boy, carrying his jug.",
    "An old street map with small black bars clustered around a pump."
   ]
@@ -4364,7 +4364,7 @@
    "If your glass of water carries traces of where it has been, what could it tell a scientist about your city?",
    "Rivers carried salt from rocks on land into the sea. Does that mean some of the salt in the sea once belonged to mountains?"
   ],
-  "art": "A glass of tap water drying on a dark plate into a faint white ring, with a dotted trail behind it going back through a pipe, a borewell, layers of rock and soil, and up to a rain cloud."
+  "art": "A glass of tap water drying on a dark plate into a faint white ring. Behind it a dotted trail goes back through a pipe, a borewell, layers of rock and soil, and up to a rain cloud. Short labels: TAP, BOREWELL, ROCK, RAIN."
  },
  "how_we_found_out": {
   "story": "In the 1970s, many children in West Bengal and Bangladesh fell ill from germs in pond and river water. So governments and UNICEF, a United Nations group that helps children, paid for millions of tubewells. A tubewell is a narrow pipe pushed deep into the ground, with a handpump on top. Its water came from under the ground, away from the germs, and it was clear and cool. Fewer children got ill from germs. Nobody tested the water for anything else. In 1983, a skin doctor in Kolkata, K. C. Saha, saw patients with dark spots and hard, rough patches on their hands and feet. He traced the cause to arsenic, a poison, in their tubewell water. The arsenic had dissolved from the mud under the ground. Later, Dipankar Chakraborti and his team at Jadavpur University tested tens of thousands of wells. Today, wells in many villages are tested and painted green if safe and red if not.",

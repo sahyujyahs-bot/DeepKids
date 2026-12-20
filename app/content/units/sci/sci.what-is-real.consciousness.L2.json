@@ -303,7 +303,7 @@
   ],
   "art": [
    "A Madurai flat in the evening: a girl doing sums at a table, a small boy stacking steel tumblers on the floor and a ceiling fan turning.",
-   "The same room dark in a power cut, a grandmother holding a torch in the doorway.",
+   "PERSON: a dark room in a power cut, a grandmother standing in the doorway holding a torch, its beam lighting a small round patch on the floor and a sofa and bookshelf faintly seen.",
    "A grandmother and two children sitting on a mat in the dark, eyes closed, holding up fingers.",
    "A small gecko on a wall beside a calendar, near a window with moths.",
    "The lights back on, the fan turning, the girl laughing as she pulls her father down onto the mat."
@@ -1048,7 +1048,7 @@
      "parent": "Most children notice the stop, yet say they had stopped hearing the sound. This is getting used to it, or habituation. The sound kept reaching their ears all along. That is how they could notice it stop. If your child did not notice the stop, that is a real finding too: they were fully busy with the drawing."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"The Sound That Went Away\": phone that can play a soft, paper and crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a phone showing a soft sound icon, a sheet of paper and a box of crayons for drawing the sound that went away."
   },
   {
    "id": "a2",
@@ -1232,7 +1232,7 @@
      ]
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Draw Last Night's Dream\": paper and crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a sheet of paper with a half-drawn dream scene of a floating house and a moon, with a box of crayons beside it."
   }
  ],
  "projects": [
@@ -1329,7 +1329,7 @@
      ]
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"My Noticing Diary: five days of noticing with our senses\": five sheets of paper folded and tied with thread into a small book, pencils and crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: five sheets of paper folded and tied with thread into a small book, a pencil and a few crayons beside it, a drawn eye on the cover."
   }
  ],
  "challenges": [
@@ -1403,7 +1403,7 @@
      "caption": "2. Or make a reminder that you feel as you walk past."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"A Sign Nobody Can Miss\": paper, crayons or sketch pens, string, tape, paper strip or a ribbon. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a big paper sign with large drawn colours, crayons and sketch pens, a ball of string, a roll of tape and a paper strip or ribbon ready to hang it."
   }
  ],
  "videos": [

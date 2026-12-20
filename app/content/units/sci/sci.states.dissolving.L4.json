@@ -27,25 +27,25 @@
    "term": "Solute",
    "meaning": "The thing that dissolves. It is the part that seems to disappear into the liquid.",
    "example": "In salt water, the salt is the solute.",
-   "art": "A glass of salt water with an arrow from a pile of salt labelled solute."
+   "art": "A glass of clear salt water on a table. A small pile of white salt beside it with an arrow going into the glass, labelled solute. Tiny dots of salt spread through the water."
   },
   {
    "term": "Solvent",
    "meaning": "The liquid that does the dissolving. Water is the solvent in most kitchen solutions.",
    "example": "In sugar syrup, the water is the solvent. In turmeric oil, the oil is the solvent.",
-   "art": "Two jars, one of water and one of oil, each labelled solvent."
+   "art": "Two jars side by side. One holds water, the other oil, each with a small arrow pointing to the liquid and the label solvent. A spoon of turmeric beside the oil jar."
   },
   {
    "term": "Concentration",
    "meaning": "How much of the dissolved thing is in a certain amount of the liquid. More in the same liquid means a higher concentration.",
    "example": "A tumbler of sea water holds about nine grams of salt. A tumbler with one pinch of salt has a much lower concentration.",
-   "art": "Two glasses of the same size, one with many salt dots and one with a few salt dots."
+   "art": "Two glasses of the same size side by side, one with many salt dots spread through the water and one with only a few. Labels: more salt, higher concentration; less salt, lower concentration."
   },
   {
    "term": "Dilute",
    "meaning": "To add more of the solvent so the dissolved thing is spread thinner. A diluted solution is weaker.",
    "example": "Adding water to strong sherbet syrup dilutes it.",
-   "art": "A spoon of dark pink syrup being stirred into a tall glass of water and turning pale."
+   "art": "A spoon of dark pink syrup being stirred into a tall glass of water. The glass shows the water turning paler pink from the top, with a pale pink swirl. Label: dilute."
   },
   {
    "term": "Mixture",
@@ -57,67 +57,67 @@
    "term": "Suspension",
    "meaning": "A mixture where bits you can see float in a liquid for a while and then settle to the bottom.",
    "example": "Muddy water is a suspension. Leave it still and the mud sinks.",
-   "art": "A glass of muddy water with soil settling to the bottom over three drawings in time."
+   "art": "Three glasses of muddy water in a row, showing time passing: first the soil spread through the glass, then settling, then a clear top with soil at the bottom. Arrows between them. Label: suspension."
   },
   {
    "term": "Colloid",
    "meaning": "A mixture where bits too small to see float in a liquid and never settle. The liquid looks cloudy, and a torch beam shows up inside it.",
    "example": "Milk is a colloid. Tiny drops of fat float in the water.",
-   "art": "A glass of milk with a torch beam glowing through it from the side."
+   "art": "A clear glass of milk on a table, with a torch shining a bright beam through it from the side. The beam shows as a glowing line inside the milk. Label: colloid."
   },
   {
    "term": "Emulsion",
    "meaning": "A colloid made of tiny drops of one liquid spread through another liquid that they do not dissolve in.",
    "example": "Milk is an emulsion of fat drops in water. So is the cloudy water after you shake oil with soap.",
-   "art": "A zoomed-in circle with small yellow fat drops floating among blue water particles."
+   "art": "A zoomed-in circle showing small yellow fat drops floating among blue water particles. A tiny glass of milk beside the circle with an arrow to it. Label: emulsion."
   },
   {
    "term": "Molecule",
    "meaning": "A group of atoms joined together that acts as one tiny piece. A water molecule has two hydrogen atoms and one oxygen atom.",
    "example": "A water molecule is far too small to see. A drop of water holds countless of them.",
-   "art": "A simple picture of a water molecule with one big red ball and two small white balls."
+   "art": "A single water molecule drawn as one big red ball with two small white balls joined to it at an angle. A small caption beside it. Label: water molecule."
   },
   {
    "term": "Dissolved gas",
    "meaning": "A gas that has spread through a liquid as separate molecules, so it makes no bubbles you can see.",
    "example": "A sealed bottle of soda has carbon dioxide dissolved in it. The bubbles appear when you open the bottle.",
-   "art": "A sealed clear bottle of soda with tiny dots spread through the liquid and no bubbles."
+   "art": "A sealed clear soda bottle with tiny dots spread evenly through the liquid and no bubbles visible. A circle zooms into the liquid showing dots between water molecules. Label: dissolved gas."
   },
   {
    "term": "Pressure",
    "meaning": "How hard something pushes on each bit of a surface. Squeezed gas pushes hard on its container.",
    "example": "A sealed soda bottle has a higher gas pressure inside than the air outside.",
-   "art": "A sealed bottle with arrows pushing outwards on the walls and cap."
+   "art": "A sealed bottle with arrows pushing outwards on the walls and on the cap, drawn from inside. A small outside air arrow pushing in, shorter. Label: pressure."
   },
   {
    "term": "Fat-soluble",
    "meaning": "Able to dissolve in oil or fat but hardly in water.",
    "example": "The yellow colour in turmeric and the heat in chilli are fat-soluble.",
-   "art": "A spoonful of turmeric dissolving in warm oil to make golden oil."
+   "art": "A spoonful of yellow turmeric being stirred into a small pan of warm oil. The oil turns golden. A small dish of water beside it holding a pale pinch. Label: fat-soluble."
   },
   {
    "term": "Freezing point",
    "meaning": "The temperature at which a liquid turns into a solid. Pure water freezes at 0 degrees Celsius.",
    "example": "Sea water freezes at about minus 2 degrees Celsius, a little colder than fresh water.",
-   "art": "A thermometer with a mark at zero and a small ice cube beside it."
+   "art": "A thermometer with a mark at zero and a small ice cube beside it, on a cold plate. A second pot of sea water with a marker slightly lower. Labels: fresh water freezes at 0; sea water, a little colder."
   },
   {
    "term": "Brine",
    "meaning": "Very salty water.",
    "example": "The salty water in a jar of lemon pickle is brine.",
-   "art": "A glass jar of lemon pickle with salty liquid around the pieces."
+   "art": "A glass jar of lemon pickle with lemon pieces sitting in a salty liquid. Salt crystals on the lid. Label: brine. A wooden spoon rests beside the jar, with a pickling cloth tied over its mouth."
   },
   {
    "term": "Pigment",
    "meaning": "A coloured substance that gives colour to a thing. Some pigments dissolve in water and some in oil.",
    "example": "Turmeric, beetroot and carrot all hold pigments.",
-   "art": "Three small bowls of turmeric, beetroot and carrot, each with a colour swatch beside it."
+   "art": "Three small bowls in a row: turmeric powder, grated beetroot and grated carrot. Beside each bowl, a colour swatch of yellow, deep red and orange. Label: pigments."
   },
   {
    "term": "Soluble in oil",
    "meaning": "Able to dissolve in oil. Many oily things dissolve in oil but not in water.",
    "example": "Camphor dissolves in coconut oil, which is why hair oils can carry its smell.",
-   "art": "A camphor tablet dissolving in a small bowl of coconut oil."
+   "art": "A small camphor tablet dissolving in a small bowl of coconut oil, with tiny dots coming off it and wavy lines of smell rising. Label: camphor in oil."
   }
  ],
  "explanations": [

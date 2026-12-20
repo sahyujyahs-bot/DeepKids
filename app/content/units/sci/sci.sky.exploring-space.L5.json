@@ -673,7 +673,7 @@
   ],
   "art": [
    "A dark shoreline at dawn with a row of tied fishing boats, an older woman and a girl holding two cups.",
-   "A satellite picture of a white spiral of cloud over a blue sea.",
+   "A satellite picture of a white spiral of cloud over a blue sea, with the coast of India as a dark strip at the edge. A tiny label shows the date. Clear, simple.",
    "Two women and a girl on a beach looking at a tablet, with long waves coming in behind them.",
    "A rocket on a pad across a lake at dusk, and a girl with a notebook at the shore."
   ]
@@ -941,7 +941,7 @@
    "term": "Weather satellite",
    "meaning": "A satellite that takes pictures of clouds and measures heat and moisture from above.",
    "example": "INSAT-3D watches the Bay of Bengal and the Arabian Sea.",
-   "art": "A satellite above a spiral of cloud over the sea."
+   "art": "A weather satellite with solar panels above a white spiral of cloud over the sea, the coast of India below. Thin arrows show pictures coming down. Label: INSAT-3D."
   },
   {
    "term": "Cyclone",
@@ -989,7 +989,7 @@
    "term": "Radar",
    "meaning": "A way of mapping a surface by sending out radio waves and listening for the echoes.",
    "example": "Radar sees the ground through monsoon cloud.",
-   "art": "A satellite sending waves down through cloud and getting echoes."
+   "art": "A satellite with straight lines of waves going down through cloud to the ground and wavy echo lines coming back. The cloud is drawn pale and the ground clear below. Label: radar."
   },
   {
    "term": "Radio waves",
@@ -1085,7 +1085,7 @@
    "term": "Deep Space Network",
    "meaning": "A set of huge radio dishes that send commands to far spacecraft and catch their signals.",
    "example": "India has its own deep space dishes near Bengaluru.",
-   "art": "A large dish pointed at a tiny spacecraft."
+   "art": "A huge dish antenna pointed up at a tiny spacecraft in a dark sky, with a thin dotted line of radio waves between them. Hills with a small building at the bottom. Label: Deep Space Network."
   },
   {
    "term": "Antenna",

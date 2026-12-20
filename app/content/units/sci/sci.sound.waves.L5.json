@@ -568,7 +568,7 @@
   ],
   "art": [
    "A beach at Vizhinjam on a calm morning with boats pulled high, a woman with a watch and two children on an upturned boat.",
-   "A long low swell rolling in over a flat bright sea and steepening in the shallows.",
+   "A long low swell rolling in over a flat bright sea and steepening in the shallows, foam running up the sand. A kattumaram on the beach. Late afternoon light.",
    "A map of the Indian Ocean with a far storm in the south and a long line of swell arriving at the Kerala coast."
   ]
  },
@@ -722,19 +722,19 @@
    "term": "Vibration",
    "meaning": "A quick back-and-forth shaking.",
    "example": "A plucked rubber band vibrates, and you see it blur.",
-   "art": "A rubber band blurring as it shakes."
+   "art": "A rubber band stretched over two pegs, drawn blurred as it shakes with a small hand plucking it. Wavy lines beside it. Label: vibration. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "Wave",
    "meaning": "A shake that is handed along from place to place while the material it passes through stays near where it was.",
    "example": "A ripple crosses a bucket, and a floating leaf only bobs up and down.",
-   "art": "A pebble ring with a leaf bobbing in place."
+   "art": "A pebble ripple spreading across a bucket of water, a leaf floating still bobbing up and down in place, with a small arrow only up and down. Label: wave, leaf stays."
   },
   {
    "term": "Medium",
    "meaning": "The material that a wave passes through.",
    "example": "The air in a room is the medium for the sound of a dholak.",
-   "art": "Sound lines passing through air and then water."
+   "art": "Sound lines passing through air in a room and then through water in a pond, drawn in a continuous line from a drum. Labels: air, water, medium."
   },
   {
    "term": "Amplitude",
@@ -746,7 +746,7 @@
    "term": "Energy",
    "meaning": "What lets something move or change. A bigger wave carries more of it.",
    "example": "A loud sound carries enough energy to rattle a window.",
-   "art": "A wave carrying a glow from a source to a window."
+   "art": "A wave carrying a glow from a source at the left to a window at the right, its crests getting taller for a louder sound. A small rattling window. Label: energy."
   },
   {
    "term": "Frequency",
@@ -758,13 +758,13 @@
    "term": "Hertz",
    "meaning": "The unit for frequency: one hertz is one complete shake each second.",
    "example": "A note of 200 hertz makes 200 crests pass each second.",
-   "art": "A tuning fork next to the number 200."
+   "art": "A tuning fork beside the number 200, with 200 small crest marks passing a post. Label: 200 hertz. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "Pitch",
    "meaning": "How high or low a note sounds. More shakes each second give a higher pitch.",
    "example": "A short rubber band gives a higher pitch than a long one.",
-   "art": "A high note and a low note drawn as fast and slow waves."
+   "art": "A high note and a low note drawn as fast and slow waves one above the other, with notes beside them. Labels: high, low. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "Crest",
@@ -782,55 +782,55 @@
    "term": "Speed of a wave",
    "meaning": "How far a crest travels in one second, which is the frequency times the wavelength.",
    "example": "Crests 1.5 metres apart passing 2 times each second give 3 metres each second.",
-   "art": "A crest and a post with a clock."
+   "art": "A wave drawn with a crest marked and a post beside it with a clock. Crests 1.5 metres apart pass two times each second. Labels: 1.5 m, 2 each second."
   },
   {
    "term": "Tuner",
    "meaning": "A phone app that listens to a note and shows its frequency in hertz.",
    "example": "A tuner shows close to 520 hertz when you slap a 30-centimetre tube.",
-   "art": "A phone with a needle pointing to a note."
+   "art": "A phone with a needle pointing to a note, held near a 30-centimetre tube being slapped. Label: 520 hertz. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "Radio wave",
    "meaning": "A wave of electric and magnetic pushes that can cross empty space, in the same family as light.",
    "example": "An FM radio station sends out radio waves about 3 metres long.",
-   "art": "A tall aerial with waves leaving it."
+   "art": "A tall radio aerial with waves leaving it in circles, about 3 metres apart drawn as marks. Label: FM radio, 3 m. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "Ultraviolet",
    "meaning": "Light with waves shorter than violet, which people cannot see and a honey bee can.",
    "example": "A flower can have ultraviolet patterns that only a bee sees.",
-   "art": "A flower with a hidden pattern shown in purple."
+   "art": "A flower with a hidden pattern shown in purple, drawn beside a honey bee. Label: ultraviolet, bee sees it. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "Infrared",
    "meaning": "Light with waves longer than red, which people cannot see.",
    "example": "A television remote sends infrared light.",
-   "art": "A remote with faint rays leaving it."
+   "art": "A television remote with faint rays leaving it toward a television. Rays drawn dotted to show they are not seen. Label: infrared. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "Octave",
    "meaning": "A doubling of frequency.",
    "example": "People hear about ten octaves, from 20 to about 20,000 hertz.",
-   "art": "Two notes on a staircase, the higher one twice the frequency."
+   "art": "Two notes on a staircase, the higher one twice the frequency, each with its wave drawn so the higher has two humps for every one. Label: octave."
   },
   {
    "term": "Nanometre",
    "meaning": "A unit of length that is a millionth of a millimetre.",
    "example": "Red light has waves roughly 700 nanometres long.",
-   "art": "A millimetre cut into a million parts."
+   "art": "A millimetre on a ruler cut into a million parts, one part highlighted with an arrow. A tiny wave drawn beside it. Label: nanometre. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "Swell",
    "meaning": "A long, smooth wave on the sea that was made by a storm far away.",
    "example": "A swell can reach a beach on a calm sunny day.",
-   "art": "A long low wave rolling towards a beach."
+   "art": "A long low wave rolling towards a beach on a calm sunny day, a storm drawn very far at the horizon. Label: swell. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "Tsunami",
    "meaning": "A set of very long sea waves, usually made when the sea floor suddenly shifts.",
    "example": "In the open ocean a tsunami travels at about 700 kilometres an hour.",
-   "art": "Long sea waves crossing an ocean towards a coast."
+   "art": "Long sea waves crossing an ocean towards a coast, drawn very far apart with a small fast arrow. Label: tsunami, about 700 km an hour."
   },
   {
    "term": "Diffraction",
@@ -842,13 +842,13 @@
    "term": "Microwave",
    "meaning": "A radio wave of short length, used in ovens and for phone signals.",
    "example": "A microwave oven uses waves about 12 centimetres long.",
-   "art": "A microwave oven with waves inside."
+   "art": "A microwave oven with its door open and waves drawn inside, a small ruler showing waves about 12 centimetres long. Label: microwave. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "Ultrasound",
    "meaning": "Sound too high for people to hear, above about 20,000 hertz.",
    "example": "A hospital scan uses ultrasound to show a baby.",
-   "art": "A probe on a belly with sound lines."
+   "art": "A probe held on a person's belly with sound lines going in, a small screen showing a baby. Label: ultrasound scan. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "Transverse wave",
@@ -866,31 +866,31 @@
    "term": "Polarisation",
    "meaning": "Letting through only one direction of shake of a wave.",
    "example": "Polaroid sunglasses let through light that shakes one way, which cuts glare.",
-   "art": "A rope passing through the bars of a gate."
+   "art": "A rope passing through the bars of a gate with a wave that only goes through along one direction. Two bars cross the other way and stop it. Label: polarisation."
   },
   {
    "term": "Ether",
    "meaning": "An unseen material that physicists of the 1800s CE thought filled space and carried light. No test ever found it.",
    "example": "Michelson and Morley looked for the ether in 1887 CE and found no sign of it.",
-   "art": "Faint mist filling a starry sky with a question mark."
+   "art": "Faint mist filling a starry sky, with a question mark, and a pair of instruments looking for it. A thin arrow. Label: ether, never found."
   },
   {
    "term": "Atom",
    "meaning": "A tiny piece of matter, far smaller than anything a light microscope can show.",
    "example": "Every drop of water is made of atoms.",
-   "art": "A tiny ball with a dot circling it."
+   "art": "A tiny ball with a dot circling it, a magnifying circle around it. Beside it a drop of water. Label: atom. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "Electron",
    "meaning": "A tiny piece of matter, much smaller than an atom, that moves round the middle of an atom.",
    "example": "Electric current in a wire is a flow of electrons.",
-   "art": "A tiny dot circling a bigger dot."
+   "art": "A tiny dot circling a bigger dot, a wire with a line of such dots flowing along it. Label: electron. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "Photon",
    "meaning": "A single packet of light.",
    "example": "A solar panel works because each photon hands its energy to one electron.",
-   "art": "A small glowing packet hitting a metal plate."
+   "art": "A small glowing packet hitting a metal plate and knocking one electron out. A solar panel at the side. Label: photon. Bright, simple notebook style, each part easy to tell apart."
   }
  ],
  "experiments": [

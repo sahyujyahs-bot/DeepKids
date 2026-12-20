@@ -521,9 +521,9 @@
   ],
   "art": [
    "A steep lane with shops on steps, and a girl weighing guavas on an electronic scale that sits on a tilted wooden crate.",
-   "A steel tumbler of water on the scale, its water level and its rim tilted.",
-   "A carton lid with a pencil drawing of a box and three labelled arrows, and a tea picker with a basket watching.",
-   "A hill town at dusk standing on terraces, with mist over the tea rows."
+   "A steel tumbler of water standing on an electronic scale on a sloping crate; the scale and tumbler tilted with the slope, while the water level stays flat and level and the rim looks tilted. Labels: 'slope', 'water level'.",
+   "PERSON: A carton lid with a pencil drawing of a box on a slope with three labelled arrows ('weight', 'push of surface', 'friction'), and a tea picker with a basket standing beside, watching. Hill and tea bushes behind.",
+   "A hill town at dusk standing on terraces, with rows of tea bushes below and mist drifting over them, lamps just lit in the windows. Dark blue sky, simple clear drawing."
   ]
  },
  "how_we_found_out": {
@@ -772,7 +772,7 @@
    "term": "Friction",
    "meaning": "The grip between two surfaces that touch. It acts against sliding.",
    "example": "A shoe on a rough floor does not slide because of friction.",
-   "art": "A shoe on a floor with a small arrow pointing against the slide."
+   "art": "A shoe standing on a rough floor with a short arrow pointing backwards against the direction a slide would go, and tiny bumps drawn where sole and floor meet. Labels: 'friction', 'would slide'."
   },
   {
    "term": "Balance",
@@ -802,7 +802,7 @@
    "term": "Pressure",
    "meaning": "How crowded a force is: the force divided by the area it is spread over.",
    "example": "A drawing pin's point has a high pressure because the push is on a tiny area.",
-   "art": "A thumb on a pin head and a pin point entering a board."
+   "art": "Two close-ups side by side: a thumb pressing the round head of a drawing pin, and the sharp point of the same pin entering a wooden board. Labels: 'big area, small pressure', 'tiny area, big pressure'."
   },
   {
    "term": "Area",
@@ -838,7 +838,7 @@
    "term": "Sensor",
    "meaning": "A part of a body or a machine that responds to something, such as a push, light or heat.",
    "example": "Skin on your sole has sensors that respond to the push of the floor.",
-   "art": "A foot sole with small dots marking sensors."
+   "art": "A bare foot sole seen from below with small dots marking sensors on the heel, ball and toes, and fine lines from the dots leading up towards the ankle. Label: 'sensors'. Plain background."
   },
   {
    "term": "Protein",
@@ -886,7 +886,7 @@
    "term": "Free fall",
    "meaning": "Falling with no push from anything holding you up, only the pull of gravity.",
    "example": "An astronaut in orbit is in free fall round the Earth.",
-   "art": "An astronaut floating inside a spacecraft above the Earth."
+   "art": "PERSON: An astronaut floating inside a spacecraft cabin, with the curve of the blue Earth seen through a round window. Small arrows show Earth's pull. Label: 'free fall'. Simple scene."
   },
   {
    "term": "Motion sensor",

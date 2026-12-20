@@ -547,7 +547,7 @@
   "art": [
    "A boy stepping from a narrow canoe towards a stone jetty, the canoe sliding back, and a boatwoman catching his arm.",
    "The same boy stepping easily from a long black rice barge loaded with sacks, with a girl watching the tiny gap of water.",
-   "A boatwoman poling a canoe along a green canal, the pole bent against the bottom, a kingfisher leaving a nodding reed and a duck paddling away.",
+   "PERSON: A boatwoman standing in a canoe on a green canal, poling it along, the long pole bent against the bottom, with a kingfisher leaving a nodding reed and a duck paddling away in the water.",
    "A still canoe with a V of ripples reaching the bank, water hyacinths bobbing and a small frog in mid-jump."
   ]
  },
@@ -762,7 +762,7 @@
    "term": "Collision",
    "meaning": "What happens when two moving things meet and push on each other.",
    "example": "A carrom striker meeting a coin on the board is a collision.",
-   "art": "A carrom striker about to touch a coin on a board."
+   "art": "A carrom board seen from above with a striker about to touch a coin, the striker on the left with an arrow pointing to the coin and a small burst mark between them, other coins in a cluster."
   },
   {
    "term": "Conserved",
@@ -774,7 +774,7 @@
    "term": "Conservation of momentum",
    "meaning": "The rule that the total momentum of things that push only on each other does not change.",
    "example": "Two skaters who push each other apart from rest move in opposite directions, and their momentums still add up to zero.",
-   "art": "Two skaters pushing off each other with equal arrows in opposite directions."
+   "art": "PERSON: Two skaters standing on smooth ground, pushing off each other's hands, with equal arrows pointing in opposite directions from the skaters and a label 'total still zero'."
   },
   {
    "term": "Recoil",
@@ -822,7 +822,7 @@
    "term": "Angular momentum",
    "meaning": "The amount of spin a turning thing has. It is conserved, so a spinner who pulls in her arms turns faster.",
    "example": "A skater pulls in her arms and spins faster.",
-   "art": "A skater spinning with arms out, then spinning faster with arms in."
+   "art": "PERSON: Two panels of a skater seen from above or the front. Left: spinning slowly with arms stretched out wide. Right: spinning faster with arms tucked in, with a curved arrow drawn longer and bolder."
   },
   {
    "term": "Seat belt",
@@ -852,25 +852,25 @@
    "term": "Particle",
    "meaning": "A very small piece of matter or energy, such as an electron.",
    "example": "A speck of dust is made of a huge number of particles.",
-   "art": "A speck of dust zoomed in to show many tiny dots."
+   "art": "A speck of dust on a fingertip on the left, with an arrow to a big zoomed-in circle showing a huge crowd of tiny dots, each a particle, labelled 'speck' and 'particles'."
   },
   {
    "term": "Atom",
    "meaning": "A tiny piece of matter. Everything around you, including you, is made of atoms.",
    "example": "A copper coin is made of a huge number of copper atoms.",
-   "art": "A coin zoomed in so that it shows a pattern of round atoms."
+   "art": "A copper coin on the left, with an arrow to a zoomed-in circle showing a neat pattern of round copper-coloured atoms packed in rows, labelled 'coin' and 'atoms'."
   },
   {
    "term": "Electron",
    "meaning": "A very tiny particle with a negative electric charge, found in every atom.",
    "example": "The electrons in a wire can move along it, and their movement is an electric current.",
-   "art": "An atom with a small dot circling its centre."
+   "art": "An atom drawn as a larger fuzzy ball with a small dot with a minus sign circling the centre, with the dot labelled 'electron' and a small wire beside it with several electrons moving along it."
   },
   {
    "term": "Proton",
    "meaning": "A tiny particle with a positive electric charge, found at the centre of every atom.",
    "example": "A hydrogen atom has a single proton at its centre.",
-   "art": "An atom with a small positive dot at its centre."
+   "art": "A hydrogen atom drawn as a small bright dot with a plus sign at the centre, labelled 'proton', with a small electron dot with a minus sign nearby, drawn in a plain simple style."
   },
   {
    "term": "Microwave",
@@ -882,7 +882,7 @@
    "term": "Neutrino",
    "meaning": "A very light particle with no electric charge that passes through ordinary matter almost without a trace.",
    "example": "Huge numbers of neutrinos from the Sun pass through your thumbnail every second.",
-   "art": "A thumbnail with faint tiny arrows passing straight through it."
+   "art": "A thumbnail seen from the front with many faint tiny arrows passing straight through it and out the other side, and a label 'neutrinos' at the arrows and the Sun drawn in one corner."
   },
   {
    "term": "Symmetry",
@@ -894,7 +894,7 @@
    "term": "Parity",
    "meaning": "The left-right sameness of nature. Parity is conserved if the mirror version of every process is just as possible as the process itself.",
    "example": "A film of a rolling ball, shown in a mirror, still looks like a possible rolling ball.",
-   "art": "A ball rolling to the right and its mirror picture rolling to the left."
+   "art": "A ball rolling to the right on the left half of a picture and its mirror image rolling to the left on the right half, with a vertical mirror line between them, labelled 'same, mirrored'."
   },
   {
    "term": "Newton's cradle",
@@ -918,13 +918,13 @@
    "term": "Barge",
    "meaning": "A long, flat boat that carries heavy loads on rivers and canals.",
    "example": "A rice barge on a backwater canal in Kerala carries many sacks.",
-   "art": "A long black barge loaded with sacks on a canal."
+   "art": "A long, flat black barge loaded with stacked rice sacks floating on a calm Kerala backwater canal, with coconut palms on the banks and a small canoe beside it for scale."
   },
   {
    "term": "Quantum physics",
    "meaning": "The physics of the very small, where chance plays a big part. A particle may have no exact position or momentum until it is measured.",
    "example": "Quantum physics predicts what an electron will do, but only as chances.",
-   "art": "A tiny fuzzy cloud with a few dots, labelled as an electron."
+   "art": "A tiny fuzzy cloud with a few dots inside it, labelled 'electron', with a small arrow showing a possible path drawn as a faint cloud of many places, and a label 'chances only'."
   },
   {
    "term": "Gravity",
@@ -936,19 +936,19 @@
    "term": "Nuclear reactor",
    "meaning": "A machine in which the centres of atoms are split to give heat.",
    "example": "A nuclear power station uses the heat of a reactor to make steam.",
-   "art": "A round building with a pipe of steam leaving it."
+   "art": "A round containment building with a pipe leaving it and a plume of steam rising from a tall cooling tower beside it, drawn simply, with a power line leaving the plant."
   },
   {
    "term": "Cosmic ray",
    "meaning": "A fast particle from space that hits the air above the Earth.",
    "example": "Cosmic rays strike the air above you all the time and make showers of smaller particles.",
-   "art": "Tiny arrows from the sky hitting the top of the air."
+   "art": "The top of the air drawn as a pale blue band above the Earth, with many tiny arrows from the sky hitting the top of the air and making small showers of smaller dots below, labelled 'cosmic rays'."
   },
   {
    "term": "Cobalt",
    "meaning": "A hard, silvery metal. A special kind of cobalt gives off electrons as it changes.",
    "example": "Cobalt is used in some magnets and in the blue colour of old pottery.",
-   "art": "A small lump of silvery metal on a lab bench."
+   "art": "A small lump of silvery metal on a lab bench, drawn with a soft shine, with a few tiny dots leaving it, and a blue pottery bowl beside it with the label 'cobalt'."
   }
  ],
  "games": [

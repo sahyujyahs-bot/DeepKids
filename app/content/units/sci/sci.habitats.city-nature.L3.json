@@ -34,7 +34,7 @@
    ],
    "perspectives": [],
    "one_view": "That cities hold wild life who feed, drink, shelter and breed there can be seen on any street, and is agreed. Whether a city counts as 'nature' is argued, and that question has a card of its own.",
-   "art": "A street scene with four labels pointing to real things: food at a bin, water at a leaking tap, shelter on a ledge, space in a tree.",
+   "art": "A street scene with four labels pointing to real things: food at a bin, water at a leaking tap, shelter on a ledge, space in a tree. Crows and pigeons visible. Notebook style.",
    "context": "This card says what a habitat is and shows that a city gives food, water, shelter and space.",
    "tier": "req"
   },
@@ -250,7 +250,7 @@
      "explanation": "Unplanned patches are where much of a city's wild life lives and feeds. A patch can be kept free of rubbish and still be left wild."
     }
    ],
-   "art": "A peepal seedling growing from a crack in a second-floor wall beside a drainpipe, and below, an empty plot with wild grasses, tridax flowers and butterflies.",
+   "art": "A peepal seedling growing from a crack in a second-floor wall beside a drainpipe. Below it an empty plot with wild grasses, tridax flowers and butterflies. Bright colours.",
    "context": "This card explains how plants take hold in a city with no gardener, and questions the word 'weed'.",
    "tier": "opt"
   },
@@ -306,7 +306,7 @@
    ],
    "perspectives": [],
    "one_view": "That cities are hotter and have steadier food than their surroundings has been measured in many countries, and is agreed.",
-   "art": "A side view from village to city centre and out again, with a line above showing air heat rising over the city like a hill.",
+   "art": "A side view from village to city centre and out again. A line above shows air heat rising higher over the city like a hill. Low buildings at the village ends, tall towers in the middle.",
    "context": "This card lists what a city gives to the animals who can use it, starting with the city's extra heat.",
    "tier": "req"
   },
@@ -517,7 +517,7 @@
      "explanation": "The split between people and nature is a town-dweller's idea. People have lived in India's forests for thousands of years as one part of them, shaping them and shaped by them."
     }
    ],
-   "art": "A termite mound, a weaver ant nest and a city skyline drawn in a row at the same height, with a question mark above the city.",
+   "art": "A termite mound, a weaver ant nest and a city skyline drawn in a row at the same height, with a large question mark above the city. Notebook style.",
    "context": "This card asks what we mean by 'nature', and says honestly that science has no single answer.",
    "tier": "rec"
   }
@@ -816,13 +816,13 @@
    "term": "Habitat",
    "meaning": "A place where a living being finds food, water, shelter and enough space to raise young.",
    "example": "A leaking tap, a bin, a ledge and a tree make a street a habitat for a crow.",
-   "art": "A street with four labels: food at a bin, water at a tap, shelter on a ledge, space in a tree."
+   "art": "A street scene with four short labels: food at a bin, water at a tap, shelter on a ledge, space in a tree. A crow stands near the bin. Notebook style, bright colours."
   },
   {
    "term": "Shelter",
    "meaning": "A place that protects a living being from weather and from danger, and where they can rest or nest.",
    "example": "A pigeon uses a ledge under a flyover as shelter from rain and sun.",
-   "art": "A pigeon on a ledge under a flyover in the rain."
+   "art": "A pigeon standing on a concrete ledge under a flyover while rain falls outside the shelter. The ledge is dry. Grey road and traffic blur behind. Label: shelter."
   },
   {
    "term": "Wild",
@@ -852,7 +852,7 @@
    "term": "Urban avoider",
    "meaning": "A kind of living being who cannot live in a city, because they need quiet, clean water or one special food.",
    "example": "A hornbill is an urban avoider and needs tall old trees with big hollows.",
-   "art": "A hornbill in a forest with a city skyline far behind."
+   "art": "A large hornbill perched in a tall old forest tree with a hollow in the trunk. Far behind the trees, a small city skyline stands on the horizon. Label: hornbill."
   },
   {
    "term": "Scavenger",
@@ -942,25 +942,25 @@
    "term": "Wasteland",
    "meaning": "Land that nobody is using, such as an empty plot. Many plants and animals use it well.",
    "example": "An empty plot grows grasses and wild flowers within one monsoon.",
-   "art": "An empty plot with grasses, flowers and butterflies."
+   "art": "An empty plot with tall grasses, wild flowers and a few butterflies. A broken wall edges one side and a city building rises behind. Bright day. Label: wasteland."
   },
   {
    "term": "Wetland",
    "meaning": "Land that is covered by shallow water for all or part of the year.",
    "example": "The East Kolkata Wetlands clean the city's waste water in shallow ponds.",
-   "art": "A shallow wetland with herons and a city behind."
+   "art": "A shallow wetland with herons wading in the water among reeds. A city skyline shows in the distance behind. Calm water reflects the sky. Label: wetland."
   },
   {
    "term": "Tank",
    "meaning": "A lake that people built to store rain.",
    "example": "Many lakes of Bengaluru are tanks built over hundreds of years.",
-   "art": "A tank with stone steps and a chain of tanks beyond it."
+   "art": "A tank with stone steps down to the water, with a second tank beyond it joined by a channel. A line of coconut trees stands at the bank. Label: tank."
   },
   {
    "term": "Larva",
    "meaning": "The young of an insect, such as a caterpillar or a dragonfly's young in water. It looks very different from the adult.",
    "example": "A dragonfly larva in a lake eats mosquito larvae.",
-   "art": "A larva in water beside a grown dragonfly above."
+   "art": "Left, a dragonfly larva swimming underwater in a pond, brown with a stout body. Above it, a grown dragonfly with blue wings above the water. A small arrow runs between them. Label: larva."
   },
   {
    "term": "Hectare",
@@ -972,7 +972,7 @@
    "term": "Migrate",
    "meaning": "To travel a long way each year to find food or a place to breed, and then to return.",
    "example": "Ducks migrate from Central Asia to Indian lakes in winter.",
-   "art": "A line of ducks flying over mountains to a lake."
+   "art": "A line of ducks flying over snow mountains towards a lake. The ducks fly in a V shape, a dotted path behind them. Lake below with reeds. Label: migrate."
   },
   {
    "term": "Heat",
@@ -996,7 +996,7 @@
    "term": "Forest department",
    "meaning": "A government office that cares for forests and wild animals, and that people call when a large wild animal is seen.",
    "example": "A grown-up calls the forest department if a wild animal is in trouble.",
-   "art": "A forest officer with a notebook near a tree."
+   "art": "PERSON: A forest officer in uniform stands near a large tree holding a notebook, looking up at its branches. Simple scene, plain trunk, green ground, a jeep parked far behind."
   },
   {
    "term": "Evolution",
@@ -1014,13 +1014,13 @@
    "term": "Caterpillar",
    "meaning": "The young of a butterfly or a moth. It eats leaves and grows before it becomes an adult.",
    "example": "A common Mormon caterpillar eats curry leaves.",
-   "art": "A green caterpillar on a curry leaf."
+   "art": "A green caterpillar with a pale band eating a curry leaf. The leaf has a bite taken from its edge. Close-up on a plant stem. Bright light. Label: caterpillar."
   },
   {
    "term": "Stepping stone",
    "meaning": "A small place that helps a living being cross a bigger place, such as a pot on a balcony between two parks.",
    "example": "A balcony with potted plants is a stepping stone for insects crossing a city.",
-   "art": "Two parks with balconies between them joined by dotted lines."
+   "art": "Two parks seen from above with several balconies between them. Each balcony has potted plants, joined to the next by dotted lines to show a path. Label: stepping stone."
   },
   {
    "term": "Citizen science",
@@ -1044,7 +1044,7 @@
    "term": "Nature",
    "meaning": "A word with no single scientific meaning. Some people use it for everything that people did not make, and some for everything that living beings do.",
    "example": "Some people say a city is not nature, and others say it is a very large nest.",
-   "art": "A termite mound, a weaver ant nest and a city skyline in a row."
+   "art": "A termite mound, a weaver ant nest hanging in a tree and a city skyline in a row, all at the same height. Notebook style, plain background. Label: nature?"
   },
   {
    "term": "Purpose",
@@ -1240,7 +1240,7 @@
      "think": "Can a thing be 'for' one purpose only, or does each being who meets it find a different one?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"The Second Use Count: what else do other living beings use on your street?\": window, notebook or paper, clock or phone timer, binoculars. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A window, a notebook or paper, a clock or phone timer and binoculars. Bright, simple notebook style, flat-lay on a plain table, each object easy to tell apart, nothing else."
   },
   {
    "id": "e2",
@@ -1361,7 +1361,7 @@
      "think": "What would a street feel like with a tree at every house?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Sun, shade and leaves: where is the street coolest?\": digital or alcohol thermometer, balcony, chalk or paper, clock or phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A digital or alcohol thermometer, a balcony railing, chalk or paper and a clock or phone timer. Bright, simple notebook style, flat-lay on a plain table, each object easy to tell apart, nothing else."
   }
  ],
  "activities": [
@@ -1441,7 +1441,7 @@
      "think": "Does a city that thrives for crows give a good home to every animal?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Thrive, manage or leave: sort the city's living beings\": 13 small pieces of paper, pencil and crayons, 3 sheets of paper headed Thrive. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Thirteen small pieces of paper, a pencil and crayons, and three sheets of paper each headed Thrive, Manage or Leave. Bright, simple notebook style, flat-lay on a plain table, each object easy to tell apart, nothing else."
   },
   {
    "id": "a2",
@@ -1540,7 +1540,7 @@
      "think": "How can thousands of ants do so much work with no leader?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"The ant trail: follow the trail and break it\": few crumbs of biscuit or a pinch of sugar on a saucer, damp cloth or a damp cotton bud, paper, magnifying glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A few crumbs of biscuit or a pinch of sugar on a saucer, a damp cloth or a damp cotton bud, paper and a magnifying glass. Bright, simple notebook style, flat-lay on a plain table, each object easy to tell apart, nothing else."
   },
   {
    "id": "a3",
@@ -1723,7 +1723,7 @@
      "think": "How can you get closer to a bird than any food could?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Hurt, lost or wild? Practise what to do\": 5 small cards or pieces of paper, pencil, cardboard phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Five small cards or pieces of paper, a pencil and a cardboard phone. Bright, simple notebook style, flat-lay on a plain table, each object easy to tell apart, nothing else."
   },
   {
    "id": "a5",
@@ -1969,7 +1969,7 @@
      "think": "Does a dish with no visitors still help city nature?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"The water dish and the weekly watch\": shallow dish, flat stone or a few pebbles, notebook ruled in 4 columns: what, pencil and a clock. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A shallow dish, a flat stone or a few pebbles, a notebook ruled in four columns with 'what' as the first heading, a pencil and a clock. Bright, simple notebook style, flat-lay on a plain table, each object easy to tell apart, nothing else."
   }
  ],
  "challenges": [
@@ -2087,7 +2087,7 @@
     "Make a slit in the shade, so that only a stripe of light falls on the path. Then a narrow beam lights just the people on it."
    ],
    "your_turn": "Design your own lamp shade from things at home. How much lower did the light on the wall go, and could you still see the path? What would a city need to decide to make all its lamps like this?",
-   "art": "A tidy flat-lay on a plain table of everything for \"A shade for a street lamp that lights the path and spares the night sky\": battery torch, card or an old cereal box, orange or yellow cellophane, ruler and a pencil, safe pair of scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A battery torch, a card or an old cereal box, orange or yellow cellophane, a ruler and a pencil, and a safe pair of scissors. Bright, simple notebook style, flat-lay on a plain table, each object easy to tell apart, nothing else."
   }
  ],
  "games": [

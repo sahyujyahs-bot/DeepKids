@@ -515,7 +515,7 @@
   "art": [
    "A hall near a great stone temple tower, a woman on a folding chair cleaning a camera lens, and a boy holding a black flash gun with a small orange light glowing on its back.",
    "A girl archer on a school ground with her bow fully drawn, and beside her, drawn in the same pose, a rolled-up capacitor with plus signs on one strip and minus signs on the other.",
-   "A dancer in green and gold frozen in mid-air above a wooden stage, every anklet bell sharp, with one round bead of sweat beside her ear."
+   "PERSON: A dancer in green and gold frozen in mid-air above a wooden stage, every anklet bell sharp, one round bead of sweat beside her ear."
   ]
  },
  "how_we_found_out": {
@@ -819,7 +819,7 @@
    "term": "Supercapacitor",
    "meaning": "A capacitor that holds far more charge than an ordinary one, used in some buses and machines that need quick bursts of power.",
    "example": "Some buses recharge a supercapacitor at each stop.",
-   "art": "A large cylinder with a bus behind it."
+   "art": "A large cylinder standing in front, labelled supercapacitor, with a city bus behind it at a bus stop. A thin wire runs from the stop to the cylinder. Label: charged at each stop."
   },
   {
    "term": "Dielectric",
@@ -843,7 +843,7 @@
    "term": "Fair test",
    "meaning": "A test in which one thing changes, everything else stays the same, and the test is repeated.",
    "example": "In the Borrowed Glow Test only the charging time, the number of capacitors or the legs touched change.",
-   "art": "Two matching set-ups with one part different."
+   "art": "Two matching set-ups side by side on a bench, each a battery, a capacitor and a bulb. The right one has two capacitors instead of one. Labels: only one thing changes."
   },
   {
    "term": "Condenser",

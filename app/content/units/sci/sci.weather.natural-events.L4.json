@@ -568,7 +568,7 @@
    "Hemanta sir could no longer say where the river stopped and the island began. Can you?"
   ],
   "art": [
-   "A bamboo house on tall stilts above brown floodwater, a boat tied to its ladder, hens in a basket on a high shelf and a line of ants carrying eggs up a post.",
+   "A bamboo house on tall stilts above brown floodwater, with a boat tied to its ladder, hens in a basket on a high shelf and a line of ants carrying eggs up a post. Pumpkin patch under the water.",
    "An old woman and an engineer in a yellow raincoat talking in a small boat between stilt houses, with a girl listening from the ladder."
   ]
  },
@@ -633,7 +633,7 @@
    "If your safety in a flood depends on your neighbours, and theirs on you, where does 'my safety' end?",
    "The ants, the cattle and the people all moved up before the water. What do you share with them?"
   ],
-  "art": "A lane seen from above in gentle rain, with thin lines joining every house to one or two others, and the lane itself joined by a stream to a river and a far hill."
+  "art": "A lane seen from above in gentle rain, with thin lines joining every house to one or two others, and the lane itself joined by a stream to a river and to a far hill. Notebook-style map."
  },
  "open_questions": [
   {
@@ -740,7 +740,7 @@
    "term": "Disaster",
    "meaning": "The serious harm that follows when a natural event meets people who had no warning, no safe place or no help.",
    "example": "The same cyclone reaching a crowded coast at night with no warning can become a disaster.",
-   "art": "A calm drawing of a flooded lane with neighbours helping each other."
+   "art": "PERSON: A calm picture of a flooded lane with neighbours helping each other, passing a child across in a basket and a hand from a window. Water at knee depth, houses on both sides."
   },
   {
    "term": "Cyclone",
@@ -752,67 +752,67 @@
    "term": "Eye of a cyclone",
    "meaning": "The calm patch at the middle of a cyclone, tens of kilometres wide, where the wind drops.",
    "example": "When the eye passes over, the sky may clear for a short time, but the wind comes back from the other side.",
-   "art": "The middle of a spiral storm with a clear calm centre."
+   "art": "A spiral cloud of a storm seen from above, with thick bands winding in and a clear calm centre in the middle drawn as a circle. Labels: cyclone, eye, calm centre."
   },
   {
    "term": "Storm surge",
    "meaning": "A rise in sea level at the coast, caused by a cyclone's winds pushing sea water towards the land.",
    "example": "A storm surge can cover low fields with salt water within an hour or two.",
-   "art": "Waves pushed up a flat shore with fields beyond."
+   "art": "Waves pushed up a flat shore with a wall of sea water moving over low fields behind it, coconut palms standing in the water. Labels: storm surge, fields. Grey stormy sky."
   },
   {
    "term": "Evaporation",
    "meaning": "Water turning into an invisible gas called water vapour, usually because of heat.",
    "example": "Wet clothes dry on a line because their water evaporates.",
-   "art": "A steel plate of water with arrows rising from it."
+   "art": "A flat steel plate of water on a table, with small curly arrows rising from the surface into the air, and a small sun above it, drawn as warm yellow rays. Label: evaporation, water becomes vapour."
   },
   {
    "term": "Water vapour",
    "meaning": "Water as an invisible gas in the air.",
    "example": "When you breathe on a cold mirror, the vapour in your breath turns back into tiny drops and mists the mirror.",
-   "art": "A breath of mist on a mirror."
+   "art": "A breath of mist on a mirror, drawn as a round cloudy patch on a clear mirror, with small curly arrows moving from the side towards it. A few drops at its edge. Label: vapour turns to drops."
   },
   {
    "term": "Condensation",
    "meaning": "Water vapour cooling and turning back into tiny drops of water.",
    "example": "Drops form on the outside of a cold steel tumbler of water on a warm day.",
-   "art": "Drops on the outside of a cold steel tumbler."
+   "art": "Drops on the outside of a cold steel tumbler of water, with a warm room around it. Arrows from the air to the tumbler. Label: condensation."
   },
   {
    "term": "Energy",
    "meaning": "What makes things move, heat up or change. Scientists can count it, but nobody has a final answer to what energy is.",
    "example": "A cyclone gets its energy from the heat of warm sea water.",
-   "art": "Warm sea water and a spinning storm above it."
+   "art": "Warm sea water with the sun on it, and above it a spinning storm cloud with arrows of heat rising from the sea into the storm. Label: cyclone gets energy from warm sea."
   },
   {
    "term": "Rainfall",
    "meaning": "The depth of rain that falls, measured in millimetres. One millimetre of rain on one square metre of land is one litre of water.",
    "example": "A weather report may say 100 millimetres fell in a day. That is 100 litres on every square metre.",
-   "art": "A flat roof with a ruler standing in a shallow layer of rain."
+   "art": "A flat roof with a ruler standing upright in a shallow layer of rain water on it, with the depth marked in millimetres. A small label: 100 mm of rain. Rain clouds above."
   },
   {
    "term": "Runoff",
    "meaning": "Rainwater that flows over the surface of the land instead of soaking in.",
    "example": "Rain on a tin roof runs off at once. Rain on a leaf-covered forest floor mostly soaks in.",
-   "art": "Rain running off a bare slope into a stream."
+   "art": "Rain running off a bare brown slope into a stream at the bottom, with a few thin channels on the slope and a green forest beside it where the rain soaks in. Labels: runoff, bare slope."
   },
   {
    "term": "Flood",
    "meaning": "Too much water arriving where it cannot soak in or drain away fast enough, so that it covers land that is usually dry.",
    "example": "A river can spill over its banks after heavy rain upstream.",
-   "art": "A river spilling over its banks onto fields."
+   "art": "A river spilling over its banks onto fields, with water over green crops and a tree standing in it, and a cloud with rain upstream. Label: flood."
   },
   {
    "term": "Floodplain",
    "meaning": "The flat land beside a river that the river spreads over in a flood. Past floods built it.",
    "example": "The Ganga plains and the Kaveri delta are floodplains and are very fertile.",
-   "art": "A river with flat farmland on both sides under water."
+   "art": "A river with flat farmland on both sides under water, drawn in a wide plain, with a small village on higher ground. Labels: river, floodplain."
   },
   {
    "term": "Silt",
    "meaning": "Very fine soil carried by flowing water and left behind when the water slows down.",
    "example": "After a flood, a thin layer of silt is left on the field and feeds the next crop.",
-   "art": "A field with a thin layer of brown silt."
+   "art": "A green field with a thin layer of brown silt over the soil and shoots, after a flood, with a little water retreating at the edge. Label: silt."
   },
   {
    "term": "Landslide",
@@ -824,7 +824,7 @@
    "term": "Friction",
    "meaning": "The grip between two surfaces that rub together, which resists sliding.",
    "example": "Dry soil grains grip each other. Water between them makes the grip weaker.",
-   "art": "Two rough surfaces gripping each other."
+   "art": "Two rough surfaces gripping each other, drawn as two blocks with jagged teeth locked together. A label: friction. A small arrow shows one trying to slide."
   },
   {
    "term": "Drought",
@@ -836,7 +836,7 @@
    "term": "Monsoon",
    "meaning": "The seasonal winds that bring about three-quarters of India's yearly rain between June and September.",
    "example": "The first monsoon showers in Kerala usually arrive around the start of June.",
-   "art": "Rain clouds moving over the Western Ghats."
+   "art": "Rain clouds moving from the sea over the Western Ghats hills, with heavy rain on the hills and green slopes, and arrows of wind from the left. Label: monsoon."
   },
   {
    "term": "El Niño",
@@ -848,25 +848,25 @@
    "term": "Water storage",
    "meaning": "The places that hold rain after it falls, such as soil, tanks, lakes, wetlands and the water under the ground.",
    "example": "An eri, an old village tank in Tamil Nadu, holds rain and refills wells.",
-   "art": "A chain of village tanks along a slope."
+   "art": "A chain of village tanks along a slope, each with water in it and a channel to the next, with a small village by the lowest. Label: eri. A well beside the village."
   },
   {
    "term": "Mangrove",
    "meaning": "A tree who grows in salty mud along the coast, on a tangle of roots.",
    "example": "A wide belt of mangroves slows waves and a storm surge.",
-   "art": "A mangrove forest with roots in water."
+   "art": "A mangrove forest with tangled roots standing in salty muddy water, small crabs on the roots, and a calm sea beyond the trees. A few small waves slowed at the roots. Label: mangrove."
   },
   {
    "term": "Early warning",
    "meaning": "A message, given hours or days ahead, that says what is coming, where, when and what to do.",
    "example": "India's weather service uses four colours: green, yellow, orange and red.",
-   "art": "A phone showing an orange warning message."
+   "art": "A phone showing an orange warning message with a bold orange band and a short line of text, resting on a table. Beside it, a small chart of four colours: green, yellow, orange, red."
   },
   {
    "term": "Cyclone shelter",
    "meaning": "A strong building raised on pillars where people, and animals where possible, stay during a cyclone.",
    "example": "After 1999, Odisha built hundreds of cyclone shelters.",
-   "art": "A concrete building on pillars with a ramp."
+   "art": "A concrete building on tall pillars with a ramp up to its first floor, standing on a flat coast with palm trees round it. A label: cyclone shelter."
   },
   {
    "term": "Evacuation",
@@ -878,43 +878,43 @@
    "term": "Preparedness",
    "meaning": "Things done before an event so that people know what to do and have what they need when it comes.",
    "example": "A bag with drinking water, dry food and a torch is part of being prepared.",
-   "art": "A packed go-bag beside a door."
+   "art": "A packed go-bag beside a door, with a water bottle, a packet of dry food and a torch sticking out. A pair of sandals on the mat. Label: be prepared."
   },
   {
    "term": "Vulnerability",
    "meaning": "How likely someone is to be harmed, because of where they live, what they have and how easily they can get help.",
    "example": "An elder who walks slowly needs a neighbour to knock on the door.",
-   "art": "A neighbour holding the arm of an elder in a lane."
+   "art": "PERSON: A neighbour holding the arm of an elderly person in a lane, with a stick, both walking in light rain. Houses behind them. Label: a neighbour knocks on the door."
   },
   {
    "term": "112",
    "meaning": "India's single emergency number. It connects to police, fire and ambulance services, and it works even from a phone with no balance.",
    "example": "If someone is hurt in a flood, call 112 first.",
-   "art": "A phone with the number 112 on the screen."
+   "art": "A phone with the number 112 shown on the screen in large digits, with a call button, and a small note: works even with no balance. Simple notebook drawing."
   },
   {
    "term": "Community response",
    "meaning": "The help that the people of a place give one another during and after an event, alongside trained rescue teams and the government.",
    "example": "After the 2018 Kerala floods, fishers brought their boats inland to help.",
-   "art": "Neighbours passing buckets of mud in a line."
+   "art": "PERSON: Neighbours standing in a line passing buckets of mud from one to the next along a muddy lane, with a house behind. Clear, simple drawing."
   },
   {
    "term": "Embankment",
    "meaning": "A raised wall of earth built along a river to keep floodwater out.",
    "example": "Embankments along the Kosi river in Bihar were built to protect villages.",
-   "art": "A river with a raised earth wall on both sides."
+   "art": "A river with a raised earth wall on both sides, with water between the walls and fields behind them at a lower level. A small village on one side. Label: embankment."
   },
   {
    "term": "Pressure",
    "meaning": "The push of one thing on another. Air has pressure, because the air above presses down on everything below.",
    "example": "Air moves from where the pressure is high to where it is low. That is why air rushes in towards the centre of a cyclone.",
-   "art": "Arrows of air flowing in towards a low-pressure centre."
+   "art": "Arrows of air flowing in towards a low-pressure centre from all sides, drawn on a map with an L in the middle and high H marks round it. A label: pressure."
   },
   {
    "term": "Satellite",
    "meaning": "A machine that goes round the Earth and takes pictures of weather from above.",
    "example": "Satellites watch a cyclone as it crosses the sea.",
-   "art": "A satellite above a swirl of cloud."
+   "art": "A satellite with solar panels above the Earth, looking down with a thin beam at a large swirl of cloud over a sea, a cyclone seen from above. Labels: satellite, cyclone."
   },
   {
    "term": "Tropical",
@@ -926,25 +926,25 @@
    "term": "Infrasound",
    "meaning": "Infrasound is sound too low in pitch for human ears to hear. Storms and sea waves make it, and it can travel hundreds of kilometres.",
    "example": "A very deep rumble from a far storm can be infrasound that people cannot hear.",
-   "art": "A wave of sound spreading from a storm cloud over the sea."
+   "art": "A wave of sound spreading in widening rings from a storm cloud over the sea, getting fainter with distance, to a far shore with a few houses. Labels: infrasound, too low to hear."
   },
   {
    "term": "Johad",
    "meaning": "A johad is a small earth dam, built across a slope to hold rain so that it can soak down into the ground.",
    "example": "Villagers in Rajasthan rebuilt hundreds of johads, and their wells filled again.",
-   "art": "A curved earth wall holding a pool of rain water."
+   "art": "A curved earth wall holding a pool of rain water, with a field behind and water soaking down by arrows into the ground to a well. Label: johad."
   },
   {
    "term": "Climate",
    "meaning": "Climate is the usual pattern of weather in a place over many years.",
    "example": "The climate of Jaisalmer is dry. The climate of Mawsynram is very wet.",
-   "art": "Two places side by side, one dry and sandy, one wet and green."
+   "art": "Two places side by side: on the left a dry sandy land with a camel and a few thorny bushes, labelled Jaisalmer, dry; on the right a wet green hillside with heavy rain, labelled Mawsynram, very wet."
   },
   {
    "term": "Reservoir",
    "meaning": "A reservoir is a large lake, often made by a dam, that stores water for a city or for farms.",
    "example": "Chennai depends on its reservoirs for drinking water.",
-   "art": "A lake held behind a dam with a pipe leading to a city."
+   "art": "A lake held behind a dam wall with a pipe leading from it to a city of tall buildings on the right. Labels: reservoir, dam, city."
   },
   {
    "term": "Wetland",

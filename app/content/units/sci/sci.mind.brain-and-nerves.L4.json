@@ -362,7 +362,7 @@
      "explanation": "The gut wall holds at least a hundred million neurons, by some counts hundreds of millions, that can run digestion without the brain. The heart has a small nerve network of its own. The gut, heart and brain signal to each other all day. So the old view was not foolish: feeling does involve the whole body."
     }
    ],
-   "art": "An ancient scroll showing a figure with a glowing heart beside a modern outline with brain, heart and gut all joined by lines running both ways.",
+   "art": "Two panels. Left: an ancient scroll showing an outline with a glowing heart. Right: a modern outline with brain, heart and gut joined by lines with arrows running both ways, and labels 'brain', 'heart' and 'gut'.",
    "context": "This card tells how people came to place the mind in the head, and what was right in the older view.",
    "tier": "opt"
   },
@@ -862,13 +862,13 @@
    "term": "Signal",
    "meaning": "A message sent from one place to another, such as a pulse or a flash.",
    "example": "A traffic light is a signal for drivers.",
-   "art": "A light flashing beside a road."
+   "art": "A flashing traffic light at the edge of a road, with a small row of light rays drawn as a pulse leaving it towards the road, and a traffic sign beside it, in clear daylight."
   },
   {
    "term": "Predict",
    "meaning": "To work out in advance what will happen and act before it does.",
    "example": "A batter predicts where the ball will bounce.",
-   "art": "A batter looking at the bowler's arm."
+   "art": "PERSON: A batter at the crease with the bat raised, looking at the bowler's arm raised far down the pitch, with a dotted line showing where the ball will bounce, drawn as a simple cricket scene."
   },
   {
    "term": "Cerebrum",
@@ -940,31 +940,31 @@
    "term": "Anaesthetic",
    "meaning": "A medicine that stops pain or switches off experience for a while.",
    "example": "A dentist's injection blocks the ion gates in nerve fibres so that pain messages do not leave the tooth.",
-   "art": "A dentist's tray with a small syringe."
+   "art": "A dentist's tray with a small syringe, a small mirror, a steel tool and a cotton roll laid on a cloth, next to a drawing of a tooth with a nerve running from it up towards the jaw."
   },
   {
    "term": "EEG",
    "meaning": "A way of recording the faint electrical rhythms of the brain from discs placed on the scalp.",
    "example": "Doctors use an EEG to study sleep and seizures.",
-   "art": "A cap of discs on a head, wires leading to a screen."
+   "art": "A cap of small round discs placed over a head shape, with wires from each disc leading to a screen that shows several wavy lines, labelled 'EEG', in plain style."
   },
   {
    "term": "Cochlear implant",
    "meaning": "A device that sends pulses straight to the hearing nerve for some people who are deaf.",
    "example": "A cochlear implant has a microphone outside and tiny wires in the inner ear.",
-   "art": "An ear with a small device and wires."
+   "art": "A side view of an ear with a small microphone behind it and a thin wire running to a coil in the inner ear, with a short wire joining the hearing nerve, labelled 'outside' and 'inside'."
   },
   {
    "term": "Gland",
    "meaning": "A body part that makes a fluid such as saliva or tears.",
    "example": "Your salivary glands make saliva when you smell tadka.",
-   "art": "A mouth with glands drawn under the tongue."
+   "art": "A mouth open from the side with a tongue, with small salivary glands drawn under the tongue and on the jaw, and tiny drops of saliva coming out; a small pan of tadka with steam in the corner."
   },
   {
    "term": "Muscle",
    "meaning": "A body part that shortens to make a part of the body move.",
    "example": "Your finger muscles close on the ruler.",
-   "art": "An arm with muscles drawn under the skin."
+   "art": "An arm drawn with the skin made see-through to show the muscles under it, with the finger muscles shortening and a ruler held between the finger and the thumb."
   },
   {
    "term": "Electricity",
@@ -982,7 +982,7 @@
    "term": "Metres per second",
    "meaning": "A unit of speed that tells how many metres something covers in one second.",
    "example": "A nerve pulse in a fast fibre travels about 100 metres per second.",
-   "art": "A runner with a measuring tape."
+   "art": "A long nerve fibre drawn as a straight line beside a 100 metre track strip marked 0 and 100 m, with a small pulse marker moving along the fibre and a label 'about 100 m each second'."
   },
   {
    "term": "Gravity",
@@ -1024,7 +1024,7 @@
    "term": "Life",
    "meaning": "Nobody has a final definition of life. We call a being alive when they keep themselves going and respond to their surroundings.",
    "example": "A slime mould, an octopus and a tree are all alive.",
-   "art": "A slime mould, an octopus and a tree side by side."
+   "art": "Three living beings in a row in a field: a yellow slime mould spreading over a log, an octopus on a rock in a tidal pool, and a banyan tree, each labelled below, and the sun above them."
   }
  ],
  "experiments": [

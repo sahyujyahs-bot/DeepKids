@@ -1368,7 +1368,7 @@
    "term": "exothermic",
    "meaning": "An exothermic reaction gives out heat. 'Exo' means out.",
    "example": "Wet plaster setting on a broken arm is exothermic. The cast feels hot.",
-   "art": "A clear drawing that shows this: wet plaster setting on a broken arm is exothermic. The cast feels hot."
+   "art": "PERSON: a simple scene of an arm in a white plaster cast resting on a table. Wavy red heat lines rise from the cast, and a bowl of wet plaster stands beside it. Label: GIVES OUT HEAT."
   },
   {
    "term": "endothermic",
@@ -1524,13 +1524,13 @@
    "term": "swelling",
    "meaning": "Swelling is the puffing up of a hurt part of the body, as the body sends repair cells to it.",
    "example": "A twisted ankle swells in the first hours.",
-   "art": "A clear drawing that shows this: a twisted ankle swells in the first hours."
+   "art": "PERSON: a simple scene of a child's foot and ankle on a stool, the ankle puffed up and red. Small arrows point to the swollen part. Label: SWELLING."
   },
   {
    "term": "first aid",
    "meaning": "First aid is the first help given to someone who is hurt, before a doctor comes.",
    "example": "A grown-up wraps a cold pack in cloth as first aid for a bump.",
-   "art": "A clear drawing that shows this: a grown-up wraps a cold pack in cloth as first aid for a bump."
+   "art": "PERSON: a simple scene of a grown-up's hands wrapping a cold pack in a cloth, held against a child's bumped knee. A snowflake sign on the pack. Label: FIRST AID."
   },
   {
    "term": "caloric",
@@ -1542,49 +1542,49 @@
    "term": "atom",
    "meaning": "An atom is a tiny particle that has a middle, called the nucleus, and electrons around it.",
    "example": "A carbon atom has 6 electrons around its nucleus.",
-   "art": "A clear drawing of an atom with a nucleus and rings of electrons."
+   "art": "A flat atom diagram: a small centre called the nucleus, with rings around it and a few tiny dots on the rings, as in carbon with 6 dots. Labels: NUCLEUS, ELECTRON."
   },
   {
    "term": "electron",
    "meaning": "An electron is a tiny particle with a minus charge that moves around the nucleus of an atom.",
    "example": "A hydrogen atom has 1 electron, and an oxygen atom has 8.",
-   "art": "A clear drawing of an atom with its electrons as dots on rings."
+   "art": "A flat hydrogen atom diagram: a small centre and one tiny dot with a minus sign on a circle around it, and an arrow along the circle. Beside it, an oxygen atom with 8 dots. Label: ELECTRON."
   },
   {
    "term": "shell",
    "meaning": "A shell is a layer around the nucleus where electrons sit. The shells hold 2, 8 and 8 electrons.",
    "example": "Oxygen has 2 electrons in its first shell and 6 in its second.",
-   "art": "A clear drawing of an atom with its shells as rings."
+   "art": "An oxygen atom diagram: a small centre, an inner circle holding 2 dots and an outer circle holding 6 dots, the circles drawn as clear rings. Labels: SHELL 1, SHELL 2."
   },
   {
    "term": "valence electron",
    "meaning": "A valence electron is an electron in the outermost shell. It decides how an atom joins with others.",
    "example": "A carbon atom has 4 valence electrons.",
-   "art": "A clear drawing of an atom with the outer electrons shown in red."
+   "art": "A carbon atom diagram: a small centre, an inner circle with 2 grey dots and an outer circle with 4 dots coloured red. An arrow points to the red dots. Label: VALENCE ELECTRONS."
   },
   {
    "term": "ion",
    "meaning": "An ion is an atom, or a group of atoms, that has gained or lost electrons, so it has a charge.",
    "example": "Salt holds sodium plus ions and chlorine minus ions.",
-   "art": "A clear drawing of a sodium atom losing an electron to become a plus ion."
+   "art": "A sodium atom on the left with one outer dot flying off on an arrow, becoming a plus ion marked with a bold plus sign beside it. The lost dot lands on a chlorine atom. Labels: Na+, Cl-."
   },
   {
    "term": "molecule",
    "meaning": "A molecule is two or more atoms joined by shared pairs of electrons.",
    "example": "A water molecule is one oxygen atom joined to two hydrogen atoms.",
-   "art": "A clear drawing of a water molecule with its three atoms and shared pairs."
+   "art": "A water molecule model: one large red oxygen ball with two small white hydrogen balls joined to it by short sticks, with a pair of dots marked on each stick. Labels: O, H, H."
   },
   {
    "term": "bond",
    "meaning": "A bond is the link that holds atoms together, made by a shared pair of electrons or by opposite charges.",
    "example": "In a water molecule, the oxygen shares one pair with each hydrogen.",
-   "art": "A clear drawing of two atoms sharing a pair of electrons."
+   "art": "Two round atoms touching, with two dots drawn in the space between them, the pair circled. One atom grey and one white. Label: SHARED PAIR."
   },
   {
    "term": "equation",
    "meaning": "An equation is a short way to write a reaction, with the starting substances on the left and the new ones on the right.",
    "example": "C + O2 → CO2 is the burning of carbon.",
-   "art": "A clear drawing of an equation with atoms and molecules under each part."
+   "art": "The equation C + O2 -> CO2 written large. Under each part a small ball model: one grey carbon ball, two joined red oxygen balls, and one grey ball joined to two red balls. An arrow between."
   }
  ],
  "experiments": [

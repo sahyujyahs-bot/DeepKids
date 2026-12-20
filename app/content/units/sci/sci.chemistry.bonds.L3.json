@@ -103,25 +103,25 @@
    "term": "Shell",
    "meaning": "A layer around the centre of an atom where electrons sit. The first shell holds 2 electrons, and the next two hold 8 each.",
    "example": "An oxygen atom has 2 electrons in its first shell and 6 in its second.",
-   "art": "A small centre with two rings around it, two dots on the inner ring and six on the outer ring."
+   "art": "An oxygen atom on notebook paper: a small centre with two rings around it. The inner ring carries 2 dots and the outer ring carries 6 dots. Label the rings: 2 and 6."
   },
   {
    "term": "Valence electron",
    "meaning": "An electron in the outermost shell of an atom. These are the electrons that make bonds.",
    "example": "Sodium has 1 valence electron and chlorine has 7.",
-   "art": "An atom with its outer ring of dots coloured, and the inner dots left grey."
+   "art": "An atom with a small centre and two rings. All the dots on the outer ring are coloured bright orange, and the dots on the inner ring are left plain grey. Label: valence electrons."
   },
   {
    "term": "Ion",
    "meaning": "An atom that has lost or gained electrons, so it has an electric charge. Losing electrons makes a plus ion. Gaining electrons makes a minus ion.",
    "example": "A sodium atom that gives away one electron becomes a sodium ion, Na+, with a plus charge.",
-   "art": "A circle marked Na with a plus sign beside a larger circle marked Cl with a minus sign."
+   "art": "Two round balls side by side on notebook paper. On the left a small ball marked Na with a plus sign beside it. On the right a larger ball marked Cl with a minus sign beside it."
   },
   {
    "term": "Proton",
    "meaning": "A tiny particle with a plus electric charge, in the centre of every atom. An atom has as many electrons as protons.",
    "example": "Hydrogen has 1 proton and 1 electron. Oxygen has 8 of each.",
-   "art": "A small centre with plus signs, and the same number of minus dots around it."
+   "art": "A hydrogen-style atom picture: a small centre with plus signs inside, one plus for each proton. The same number of small dots lie on rings around it, drawn as minus signs. Label: plus inside, minus outside."
   }
  ],
  "explanations": [

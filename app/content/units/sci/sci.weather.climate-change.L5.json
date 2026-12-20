@@ -464,7 +464,7 @@
      "explanation": "The ozone problem was easier. A few factories made the harmful gases, and other gases could replace them at small cost. Fossil fuels run almost everything. So the same kind of agreement is much harder to reach and to keep, though the ozone treaty shows it is possible."
     }
    ],
-   "art": "A side view of the Earth with a thin blue band high in the air labelled 'ozone', a patch over Antarctica drawn thin in 1985 and nearly filled in a second, later picture.",
+   "art": "A side view of the Earth with a thin blue band high in the air labelled 'ozone', and two small pictures of the South Pole: a patch over Antarctica drawn thin in 1985, and nearly filled in the second, later picture. Labels: '1985', 'later', 'healing'.",
    "context": "This card tells a true story of countries agreeing to protect the air and succeeding, and says how that problem differs from global warming.",
    "one_view": "Satellites and balloons both measure the ozone layer recovering. No scientist disputes it.",
    "tier": "opt"
@@ -800,7 +800,7 @@
    "term": "Infrared",
    "meaning": "A kind of light that our eyes cannot see and our skin feels as heat.",
    "example": "A wall that stood in the sun all day gives off infrared after sunset. Your palm feels it.",
-   "art": "A palm held near a warm wall with wavy red arrows."
+   "art": "PERSON: A hand held out with the palm facing a wall that has stood in the sun all day, with wavy red arrows rising from the wall to the palm after sunset. Labels: 'warm wall', 'infrared', 'felt as heat'."
   },
   {
    "term": "Energy",
@@ -866,7 +866,7 @@
    "term": "Atom",
    "meaning": "A tiny building piece of matter. Everything is made of atoms.",
    "example": "A carbon atom and two oxygen atoms join to make one carbon dioxide molecule.",
-   "art": "Three small coloured balls."
+   "art": "One grey carbon ball and two red oxygen balls joined in a straight row to make one carbon dioxide molecule. A small zoom arrow from a puff of air. Labels: 'carbon atom', 'oxygen atom', 'oxygen atom', 'carbon dioxide molecule'."
   },
   {
    "term": "Molecule",

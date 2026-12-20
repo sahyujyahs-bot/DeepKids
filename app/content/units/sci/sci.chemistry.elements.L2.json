@@ -73,25 +73,25 @@
    "term": "Electron",
    "meaning": "An electron is a tiny part of an atom that carries a minus charge. Electrons move around the middle of the atom.",
    "example": "Atoms of every element have electrons, and a spark of static is electrons moving.",
-   "art": "An atom with a small middle and tiny dots in rings around it."
+   "art": "An atom drawn with a small middle in the centre and tiny dots circling around it in rings. Short labels: MIDDLE, ELECTRON."
   },
   {
    "term": "Shell",
    "meaning": "A shell is a ring around the middle of an atom where electrons sit. The first shell holds 2 electrons and the next holds 8.",
    "example": "Oxygen has 2 electrons in its first shell and 6 in its second.",
-   "art": "An atom drawn with two rings, with dots on each ring."
+   "art": "An atom drawn with a small middle and two rings around it, two dots on the first ring and more dots on the second. Short labels: SHELL 1, SHELL 2."
   },
   {
    "term": "Molecule",
    "meaning": "A molecule is a group of atoms joined together by sharing electrons.",
    "example": "A water molecule is one oxygen atom joined to two hydrogen atoms.",
-   "art": "Three balls joined in a V shape, labelled water."
+   "art": "Three balls joined in a V shape: a big ball in the middle (oxygen) and two small balls (hydrogen) joined to it. Short labels: OXYGEN, HYDROGEN, WATER."
   },
   {
    "term": "Ion",
    "meaning": "An ion is an atom that has gained or lost electrons, so it has a plus or minus charge.",
    "example": "In salt, sodium is a plus ion and chlorine is a minus ion.",
-   "art": "Two balls with plus and minus signs, pulling towards each other."
+   "art": "Two balls side by side, one marked plus and one marked minus, with arrows pulling them toward each other. Short labels: PLUS ION, MINUS ION."
   }
  ],
  "explanations": [
@@ -740,7 +740,7 @@
   "art": [
    "A girl of seven in a Tiruchirappalli flat holding up a pair of grey silver anklets, while her small brother points and her father holds a toothbrush.",
    "A grandmother pointing into a steel bowl lined with foil, with steam rising, as a girl drops an anklet in.",
-   "Two silver anklets side by side on a towel: one dark grey and one shining.",
+   "Two silver anklets side by side on a towel: one dark grey and tarnished, one shining silver. A steel pan and a spoon sit behind them, with a tap running at the side. Short labels: BEFORE, AFTER.",
    "A girl walking round a bright kolam on Pongal morning, with shining anklets on her feet."
   ]
  },

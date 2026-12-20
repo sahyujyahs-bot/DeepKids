@@ -639,7 +639,7 @@
    "Whose pain do you feel quickly, and whose do you have to remind yourself about?",
    "What would you want to know about a famous experiment before you believed its lesson?"
   ],
-  "art": "Two heads facing each other, drawn with dotted outlines, and small shapes drifting across from one into the other."
+  "art": "PERSON: Two heads facing each other, drawn with dotted outlines, and small shapes drifting across from one into the other. Soft pastel colours, no faces."
  },
  "open_questions": [
   {
@@ -800,7 +800,7 @@
    "term": "compassion",
    "meaning": "Warm concern for someone's trouble, with the wish to ease it.",
    "example": "A ticket-seller on a bus helps an old man find a seat. Compassion is concern that shows in what we do.",
-   "art": "A conductor offering a seat to an older passenger."
+   "art": "PERSON: A bus conductor standing in the aisle and offering a seat to an older passenger with a stick. Simple side view of a bus interior."
   },
   {
    "term": "aggression",
@@ -824,13 +824,13 @@
    "term": "forager",
    "meaning": "A person who gets food by gathering plants and hunting, with no farms.",
    "example": "Many people lived as foragers for most of human history. Some still do, as the Jarawa of the Andamans do.",
-   "art": "A group walking through forest with baskets."
+   "art": "PERSON: A small group of foragers walking in single file through a forest with baskets on their backs, among tall trees and ferns. Warm light."
   },
   {
    "term": "bonobo",
    "meaning": "An ape as closely related to people as chimpanzees are. Bonobo females band together, and killing has been recorded among bonobos only very rarely.",
    "example": "Bonobos live south of the Congo River. Meetings between groups often end in sharing food.",
-   "art": "Two bonobos sharing fruit."
+   "art": "Two bonobos sitting together on a forest floor, one sharing a piece of fruit with the other, with green leaves and hanging vines behind. Simple clear drawing."
   },
   {
    "term": "chimpanzee",
@@ -914,7 +914,7 @@
    "term": "non-violence",
    "meaning": "Working for change without hurting anyone.",
    "example": "The Salt March of 1930 began with 78 walkers, and lakhs of people across India then made salt.",
-   "art": "A line of walkers on a long road."
+   "art": "PERSON: A line of walkers in white on a long dusty road, led by an old man with a staff, with a flag carried behind him. Label: '78 walkers'."
   },
   {
    "term": "mind",

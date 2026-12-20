@@ -3552,25 +3552,25 @@
    "term": "shell",
    "meaning": "A layer around an atom's middle where electrons sit. The first shell holds 2 electrons and the next two hold 8 each.",
    "example": "Oxygen has 8 electrons: 2 in the first shell and 6 in the second.",
-   "art": "An atom drawn as a ball with rings around it and dots on the rings."
+   "art": "An oxygen atom: a small centre with two rings, 2 dots on the inner ring and 6 on the outer ring. Label: oxygen, 2 and 6."
   },
   {
    "term": "outer electrons",
    "meaning": "The electrons in an atom's outermost shell. They decide how the atom joins with others.",
    "example": "Carbon has 4 outer electrons, so it can share four pairs.",
-   "art": "A carbon atom with its outer ring of four dots highlighted."
+   "art": "A carbon atom with 2 grey inner dots and its 4 outer dots highlighted in red. Label: 4 outer electrons."
   },
   {
    "term": "bond",
    "meaning": "A link between atoms made by a pair of electrons that both atoms share, or by the pull between ions of opposite charge.",
    "example": "The two hydrogen atoms in H2 share one pair, so there is one bond.",
-   "art": "Two atoms joined by a short line with two dots."
+   "art": "Two small hydrogen atoms joined by a short line, with two dots drawn on the line for the shared pair. Label: one bond, H2."
   },
   {
    "term": "ion",
    "meaning": "An atom that has gained or lost electrons, so it carries a charge.",
    "example": "A sodium ion has lost one electron and has charge plus 1.",
-   "art": "A sodium atom with 10 electrons and a small plus sign."
+   "art": "A sodium ion: a small centre showing 11 plus signs, rings of 2 and 8 dots, and a plus sign at its top corner. Labels: lost 1 electron, charge plus 1."
   }
  ],
  "experiments": [

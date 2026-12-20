@@ -420,7 +420,7 @@
    "Why must a mains string be unplugged before anyone touches the bulbs?"
   ],
   "art": [
-   "A lane in Madurai at dusk with clay lamps on the steps, kolams at the doors, and a long string of coloured bulbs hung from a neem tree to a tea stall.",
+   "A lane in Madurai at dusk with clay lamps on the steps, kolams at the doors, and a long string of coloured bulbs hung from a neem tree to a tea stall at the far end.",
    "The same lane with the string suddenly dark, a few clay lamps flickering, and a worried man looking along the wire.",
    "A girl and a boy holding bulbs up to a phone torch on the lane, looking inside each one, with the plug lying on a step.",
    "The lane with all forty-six bulbs glowing, a grandmother handing a girl a match, and crows flying out of the neem tree."
@@ -2797,7 +2797,7 @@
    "Which things in your own life work like switches in a row, where everything is needed, and which like switches side by side, where any one is enough?",
    "If you join two circuits side by side, where does one end and the other begin?"
   ],
-  "art": "A lane at night with a string of bulbs, and a soft drawn loop of light running from each bulb through the wires back to a single cell."
+  "art": "A lane at night with a string of bulbs hung across it, and a soft drawn loop of light running from each bulb through the wires back to a single cell at one end. The bulbs glow yellow."
  },
  "playtest": "Read as a parent and child in a city flat would use it, but not yet tried at home, so the brightness scores below are what the physics predicts. Bulb Teams: with 2.5 volt bulbs on two fresh AA cells, one bulb is bright, two in a row glow dull orange, three in a row glow faintly or not at all, and bulbs side by side are as bright as one. The steps say what to do if nothing glows, and to score by eye in a dim room. Cells run down fast in the side-by-side layouts, so the steps say to disconnect after each test. Which Way Round: an LED lights from a CR2032 coin cell with no resistor. Never use two AA cells on an LED without a resistor. A grown-up holds the coin cell. Pencil Dimmer: this is the least certain activity. Soft pencils (4B, 6B) carry more current than hard ones. If the bulb never lights, use a softer pencil, and if the glow barely changes, use a harder one. It may need two or three tries. Fuse Test: a grown-up only, with a 9 volt battery and fine steel wool on a metal tray with water nearby. Festival String: keep the two rails apart, or the cells will short out and get hot. Facts to check before this lesson goes live: Latimer's patent number and date, Poynting's paper (1884), the Böhm 2016 flytrap counting result (two touches in about 20 seconds), the 2012 grid failure figure of about 600 million people (reports say 600 to 620 million), the 2013 joining of the southern grid to the national grid, Hertha Ayrton joining the Institution of Electrical Engineers in 1899, Rajeshwari Chatterjee's dates, and the museum addresses. The three videos have no address yet.",
  "how_we_found_out": {
