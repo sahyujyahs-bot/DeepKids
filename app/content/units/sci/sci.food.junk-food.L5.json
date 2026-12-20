@@ -1943,7 +1943,11 @@
      "items": [
       {
        "f": "Idli with sambar for breakfast.",
-       "b": "Often. MADE HOW: the batter is fermented, and the plate brings grain, dal and vegetables together."
+       "b": "Often. MADE HOW: the batter is fermented, and the plate brings grain, dal and vegetables together.",
+       "img": {
+        "src": "media/cards/junk-food-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A 600 millilitre bottle of cola, all drunk by one person.",
@@ -1959,7 +1963,11 @@
       },
       {
        "f": "A handful of roasted chana.",
-       "b": "Often. WITH WHAT: protein and fibre come with the energy."
+       "b": "Often. WITH WHAT: protein and fibre come with the energy.",
+       "img": {
+        "src": "media/cards/junk-food-L5-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Instant noodles for dinner a few times a week.",
@@ -1967,15 +1975,27 @@
       },
       {
        "f": "A jalebi at a festival.",
-       "b": "Sometimes. OFTEN: a jalebi is fried and soaked in syrup, high in fat and sugar, and its place is the festival."
+       "b": "Sometimes. OFTEN: a jalebi is fried and soaked in syrup, high in fat and sugar, and its place is the festival.",
+       "img": {
+        "src": "media/cards/junk-food-L5-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tender coconut water on a hot day.",
-       "b": "Often. It gives water and a little natural sweetness, with no sugar added."
+       "b": "Often. It gives water and a little natural sweetness, with no sugar added.",
+       "img": {
+        "src": "media/cards/junk-food-L5-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Murukku made at home for Diwali.",
-       "b": "Sometimes. MADE HOW: fried and salty, like a packet snack by the numbers, and its place is the festival, made and shared."
+       "b": "Sometimes. MADE HOW: fried and salty, like a packet snack by the numbers, and its place is the festival, made and shared.",
+       "img": {
+        "src": "media/cards/junk-food-L5-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A packet of murukku from a shop, eaten every afternoon.",
@@ -1983,55 +2003,107 @@
       },
       {
        "f": "Two cream biscuits with tea.",
-       "b": "Sometimes. AMOUNT: two biscuits hold about 2 teaspoons of sugar, so two is different from half a packet."
+       "b": "Sometimes. AMOUNT: two biscuits hold about 2 teaspoons of sugar, so two is different from half a packet.",
+       "img": {
+        "src": "media/cards/junk-food-L5-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bowl of sundal at the beach.",
-       "b": "Often. WITH WHAT: pulses bring protein and fibre, and coconut and spices add taste."
+       "b": "Often. WITH WHAT: pulses bring protein and fibre, and coconut and spices add taste.",
+       "img": {
+        "src": "media/cards/junk-food-L5-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mango milkshake with sugar added.",
-       "b": "It depends. AMOUNT: ripe mango and milk bring nutrients, and the added sugar is the part to look at."
+       "b": "It depends. AMOUNT: ripe mango and milk bring nutrients, and the added sugar is the part to look at.",
+       "img": {
+        "src": "media/cards/junk-food-L5-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ripe mango eaten whole in season.",
-       "b": "Often, in season. WITH WHAT: the sugar comes wrapped in fibre, and the mango brings vitamins."
+       "b": "Often, in season. WITH WHAT: the sugar comes wrapped in fibre, and the mango brings vitamins.",
+       "img": {
+        "src": "media/cards/junk-food-L5-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A malt drink powder stirred into milk.",
-       "b": "It depends. WITH WHAT: the milk is nourishing, and many powders are mostly sugar. Read the back of the tin."
+       "b": "It depends. WITH WHAT: the milk is nourishing, and many powders are mostly sugar. Read the back of the tin.",
+       "img": {
+        "src": "media/cards/junk-food-L5-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A packet of banana chips.",
-       "b": "Sometimes. MADE HOW: banana chips are fried in oil, so they are high in fat, and they keep for months."
+       "b": "Sometimes. MADE HOW: banana chips are fried in oil, so they are high in fat, and they keep for months.",
+       "img": {
+        "src": "media/cards/junk-food-L5-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A groundnut chikki.",
-       "b": "It depends. WITH WHAT: jaggery is a free sugar, and the groundnuts add protein. A small piece is a treat."
+       "b": "It depends. WITH WHAT: jaggery is a free sugar, and the groundnuts add protein. A small piece is a treat.",
+       "img": {
+        "src": "media/cards/junk-food-L5-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A boiled egg.",
-       "b": "Often. WITH WHAT: it brings protein and other nutrients with little sugar or salt."
+       "b": "Often. WITH WHAT: it brings protein and other nutrients with little sugar or salt.",
+       "img": {
+        "src": "media/cards/junk-food-L5-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A gulab jamun at a wedding.",
-       "b": "Sometimes. OFTEN: it is fried and soaked in syrup, high in fat and sugar, and the wedding makes it a celebration."
+       "b": "Sometimes. OFTEN: it is fried and soaked in syrup, high in fat and sugar, and the wedding makes it a celebration.",
+       "img": {
+        "src": "media/cards/junk-food-L5-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A glass of carton juice every morning.",
-       "b": "Sometimes. AMOUNT and OFTEN: juice has the sugar of fruit with the fibre taken out, so it is quick sugar. A whole fruit is different."
+       "b": "Sometimes. AMOUNT and OFTEN: juice has the sugar of fruit with the fibre taken out, so it is quick sugar. A whole fruit is different.",
+       "img": {
+        "src": "media/cards/junk-food-L5-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A samosa from a street stall.",
-       "b": "Sometimes. MADE HOW: a samosa is fried pastry, so it is high in fat, and one now and then is fine."
+       "b": "Sometimes. MADE HOW: a samosa is fried pastry, so it is high in fat, and one now and then is fine.",
+       "img": {
+        "src": "media/cards/junk-food-L5-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bowl of curd rice at lunch.",
-       "b": "Often. WITH WHAT: grain and curd together bring energy, protein and calcium."
+       "b": "Often. WITH WHAT: grain and curd together bring energy, protein and calcium.",
+       "img": {
+        "src": "media/cards/junk-food-L5-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A chocolate bar as a birthday treat.",
-       "b": "Sometimes. OFTEN: a special-day treat is a small part of a whole pattern of eating."
+       "b": "Sometimes. OFTEN: a special-day treat is a small part of a whole pattern of eating.",
+       "img": {
+        "src": "media/cards/junk-food-L5-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bag of puffed corn snack, eaten from the packet in front of a screen.",

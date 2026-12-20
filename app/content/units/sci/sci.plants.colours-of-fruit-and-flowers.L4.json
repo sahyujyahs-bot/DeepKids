@@ -2463,43 +2463,83 @@
      "items": [
       {
        "f": "Palak leaf",
-       "b": "Chlorophyll. The green of leaves."
+       "b": "Chlorophyll. The green of leaves.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Orange carrot",
-       "b": "Carotenoid. The orange is beta-carotene, which dissolves in oil."
+       "b": "Carotenoid. The orange is beta-carotene, which dissolves in oil.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Red ripe tomato",
-       "b": "Carotenoid. The red is lycopene, which dissolves in oil."
+       "b": "Carotenoid. The red is lycopene, which dissolves in oil.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Jamun skin that stains your tongue",
-       "b": "Anthocyanin. It dissolves in water, so it washes off."
+       "b": "Anthocyanin. It dissolves in water, so it washes off.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Magenta beetroot",
-       "b": "Betalain. It looks like purple cabbage but is a different family."
+       "b": "Betalain. It looks like purple cabbage but is a different family.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Marigold garland",
-       "b": "Carotenoid. Yellow and orange carotenoids colour the petals."
+       "b": "Carotenoid. Yellow and orange carotenoids colour the petals.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Purple cabbage",
-       "b": "Anthocyanin. It turns pink with lemon and green with baking soda."
+       "b": "Anthocyanin. It turns pink with lemon and green with baking soda.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pink bougainvillea 'petals'",
-       "b": "Betalain. The papery pink parts are leaves coloured by betalain."
+       "b": "Betalain. The papery pink parts are leaves coloured by betalain.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Red thandu keerai, also called red amaranth",
-       "b": "Betalain. It colours the dal pink."
+       "b": "Betalain. It colours the dal pink.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Raw banana peel",
-       "b": "Chlorophyll. The green hides carotenoids that show when it ripens."
+       "b": "Chlorophyll. The green hides carotenoids that show when it ripens.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Red oil floating on a rasam",
@@ -2507,39 +2547,75 @@
       },
       {
        "f": "Purple brinjal skin",
-       "b": "Anthocyanin. A green or white brinjal makes less or none."
+       "b": "Anthocyanin. A green or white brinjal makes less or none.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Red pomegranate seeds",
-       "b": "Anthocyanin. If one step fails, the seeds stay pale."
+       "b": "Anthocyanin. If one step fails, the seeds stay pale.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pink dragon fruit",
-       "b": "Betalain. A cactus fruit, like prickly pear."
+       "b": "Betalain. A cactus fruit, like prickly pear.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Orange papaya flesh",
-       "b": "Carotenoid. Mostly beta-carotene and relatives."
+       "b": "Carotenoid. Mostly beta-carotene and relatives.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Red hibiscus flower",
-       "b": "Anthocyanin. Pink, red and white hibiscus are one kind of plant."
+       "b": "Anthocyanin. Pink, red and white hibiscus are one kind of plant.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Green curry leaf",
-       "b": "Chlorophyll. The yellow carotenoids show when the leaf falls."
+       "b": "Chlorophyll. The yellow carotenoids show when the leaf falls.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Kokum rind in sol kadhi",
-       "b": "Anthocyanin. It dissolves in water and makes the drink pink."
+       "b": "Anthocyanin. It dissolves in water and makes the drink pink.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Red watermelon flesh",
-       "b": "Carotenoid. The red is lycopene, like tomato."
+       "b": "Carotenoid. The red is lycopene, like tomato.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "New red leaf of a mango tree",
-       "b": "Anthocyanin. The red is temporary and the leaf is healthy. Scientists still argue about why."
+       "b": "Anthocyanin. The red is temporary and the leaf is healthy. Scientists still argue about why.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
@@ -2674,7 +2750,11 @@
       },
       {
        "f": "Sunflower, plain yellow to a child",
-       "b": "Bees. A bee sees two tones, with a dark middle."
+       "b": "Bees. A bee sees two tones, with a dark middle.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lantana bunch with yellow flowers in the middle and pink round the edge",
@@ -2698,7 +2778,11 @@
       },
       {
        "f": "Jasmine that begins to smell in the evening",
-       "b": "Moths. Jasmine is pale and gives out its scent after dark."
+       "b": "Moths. Jasmine is pale and gives out its scent after dark.",
+       "img": {
+        "src": "media/cards/colours-of-fruit-and-flowers-L4-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Red hibiscus held out from the bush with plenty of nectar",

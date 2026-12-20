@@ -520,7 +520,11 @@
       },
       {
        "f": "Fields with more scarecrows have more crows.",
-       "b": "OTHER WAY ROUND. A farmer puts up scarecrows because crows are coming. The crows came first."
+       "b": "OTHER WAY ROUND. A farmer puts up scarecrows because crows are coming. The crows came first.",
+       "img": {
+        "src": "media/cards/questioning-evidence-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "In classes where the teacher shouts more, the children are noisier.",
@@ -778,7 +782,11 @@
       },
       {
        "f": "A packet says: 100 percent chemical-free.",
-       "b": "SOUNDS SCIENTIFIC. Everything, including water and the packet itself, is made of chemicals. Ask: what does it really mean?"
+       "b": "SOUNDS SCIENTIFIC. Everything, including water and the packet itself, is made of chemicals. Ask: what does it really mean?",
+       "img": {
+        "src": "media/cards/questioning-evidence-L4-g2-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

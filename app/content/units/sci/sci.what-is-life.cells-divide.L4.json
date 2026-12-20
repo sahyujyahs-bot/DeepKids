@@ -580,7 +580,11 @@
       },
       {
        "f": "A red blood cell.",
-       "b": "WEEKS TO MONTHS. A red blood cell lasts about 4 months. Marrow makes about two million new ones every second."
+       "b": "WEEKS TO MONTHS. A red blood cell lasts about 4 months. Marrow makes about two million new ones every second.",
+       "img": {
+        "src": "media/cards/cells-divide-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A fingernail, from the bottom edge to the free tip.",
@@ -592,19 +596,35 @@
       },
       {
        "f": "A fat cell.",
-       "b": "A YEAR OR MORE. Fat cells live about 10 years on average. A body can make them swell or shrink without changing their number much."
+       "b": "A YEAR OR MORE. Fat cells live about 10 years on average. A body can make them swell or shrink without changing their number much.",
+       "img": {
+        "src": "media/cards/cells-divide-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The bones of a grown-up's skeleton.",
-       "b": "A YEAR OR MORE. Bone is taken apart and rebuilt in small patches, so a grown-up's skeleton is renewed about every 10 years."
+       "b": "A YEAR OR MORE. Bone is taken apart and rebuilt in small patches, so a grown-up's skeleton is renewed about every 10 years.",
+       "img": {
+        "src": "media/cards/cells-divide-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Liver cells.",
-       "b": "A YEAR OR MORE. A liver cell lasts about a year. A damaged liver can also regrow much of itself."
+       "b": "A YEAR OR MORE. A liver cell lasts about a year. A damaged liver can also regrow much of itself.",
+       "img": {
+        "src": "media/cards/cells-divide-L4-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Muscle cells of the heart.",
-       "b": "A YEAR OR MORE. Most heart muscle cells last a whole life. About 1 in 100 are replaced each year in a young adult, and fewer later."
+       "b": "A YEAR OR MORE. Most heart muscle cells last a whole life. About 1 in 100 are replaced each year in a young adult, and fewer later.",
+       "img": {
+        "src": "media/cards/cells-divide-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Nerve cells in the thinking part of the brain, called the cortex.",

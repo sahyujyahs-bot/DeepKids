@@ -805,15 +805,27 @@
      "items": [
       {
        "f": "The magnet in a loudspeaker.",
-       "b": "KEEP. It must stay a magnet for years, so it is made of a hard magnetic material."
+       "b": "KEEP. It must stay a magnet for years, so it is made of a hard magnetic material.",
+       "img": {
+        "src": "media/cards/magnets-and-materials-L4-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The iron core inside an electric bell.",
-       "b": "DROP. The core must stop being a magnet when the electricity stops, so it is made of a soft magnetic material."
+       "b": "DROP. The core must stop being a magnet when the electricity stops, so it is made of a soft magnetic material.",
+       "img": {
+        "src": "media/cards/magnets-and-materials-L4-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A compass needle.",
-       "b": "KEEP. The needle must stay a magnet to turn to north, so it is hard steel."
+       "b": "KEEP. The needle must stay a magnet to turn to north, so it is hard steel.",
+       "img": {
+        "src": "media/cards/magnets-and-materials-L4-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The lifting magnet on a scrapyard crane that drops its load.",
@@ -821,7 +833,11 @@
       },
       {
        "f": "A fridge magnet.",
-       "b": "KEEP. It is a permanent magnet made of ferrite, a hard magnetic material."
+       "b": "KEEP. It is a permanent magnet made of ferrite, a hard magnetic material.",
+       "img": {
+        "src": "media/cards/magnets-and-materials-L4-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The core of a transformer.",
@@ -829,19 +845,35 @@
       },
       {
        "f": "The coating on a hard disk.",
-       "b": "KEEP. The tiny regions must stay turned for years, so the coating is a hard magnetic material."
+       "b": "KEEP. The tiny regions must stay turned for years, so the coating is a hard magnetic material.",
+       "img": {
+        "src": "media/cards/magnets-and-materials-L4-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The dark stripe on an old bank card.",
-       "b": "KEEP. The stripe holds information as long as the card lasts, so it is a hard magnetic material."
+       "b": "KEEP. The stripe holds information as long as the card lasts, so it is a hard magnetic material.",
+       "img": {
+        "src": "media/cards/magnets-and-materials-L4-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An ordinary iron nail.",
-       "b": "DROP. A plain nail is a soft magnetic material and loses most of its magnetism when the magnet goes."
+       "b": "DROP. A plain nail is a soft magnetic material and loses most of its magnetism when the magnet goes.",
+       "img": {
+        "src": "media/cards/magnets-and-materials-L4-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A sewing needle.",
-       "b": "KEEP. A needle is made of hard steel and keeps its magnetism for days or weeks."
+       "b": "KEEP. A needle is made of hard steel and keeps its magnetism for days or weeks.",
+       "img": {
+        "src": "media/cards/magnets-and-materials-L4-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A magnetic door catch on a cupboard.",
@@ -853,7 +885,11 @@
       },
       {
        "f": "A magnet in earphones.",
-       "b": "KEEP. A small strong magnet works with a coil to make sound, so it is a hard magnetic material."
+       "b": "KEEP. A small strong magnet works with a coil to make sound, so it is a hard magnetic material.",
+       "img": {
+        "src": "media/cards/magnets-and-materials-L4-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A relay, a small switch that clicks when electricity flows.",
@@ -861,7 +897,11 @@
       },
       {
        "f": "A cassette tape.",
-       "b": "KEEP. The tape is coated with a hard magnetic powder so the recorded sound lasts."
+       "b": "KEEP. The tape is coated with a hard magnetic powder so the recorded sound lasts.",
+       "img": {
+        "src": "media/cards/magnets-and-materials-L4-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A paper clip that is magnetised by touching a magnet.",
@@ -869,7 +909,11 @@
       },
       {
        "f": "A horseshoe magnet in a school lab.",
-       "b": "KEEP. It is a permanent magnet made of a hard material such as steel or alnico."
+       "b": "KEEP. It is a permanent magnet made of a hard material such as steel or alnico.",
+       "img": {
+        "src": "media/cards/magnets-and-materials-L4-g2-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The bolt used as a core for a homemade electromagnet.",

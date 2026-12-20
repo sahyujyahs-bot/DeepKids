@@ -613,11 +613,19 @@
       },
       {
        "f": "The gecko on your kitchen wall tonight",
-       "b": "Organism. This is one living being."
+       "b": "Organism. This is one living being.",
+       "img": {
+        "src": "media/cards/levels-of-life-L5-g1-0-01.jpg",
+        "credit": "Ravuri Krishna Chaitanya, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "One bacterium in a spoon of curd",
-       "b": "Organism. A single cell can be a whole living being."
+       "b": "Organism. A single cell can be a whole living being.",
+       "img": {
+        "src": "media/cards/levels-of-life-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You",
@@ -637,7 +645,11 @@
       },
       {
        "f": "All the neem trees of one village",
-       "b": "Population. They are one species in one place."
+       "b": "Population. They are one species in one place.",
+       "img": {
+        "src": "media/cards/levels-of-life-L5-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "All the Nilgiri tahr on the hills of Eravikulam in Kerala",

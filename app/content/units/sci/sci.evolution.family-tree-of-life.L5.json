@@ -488,15 +488,27 @@
      "items": [
       {
        "f": "A chimpanzee",
-       "b": "About 6.5 million years ago. Chimpanzees and bonobos are our closest living relatives."
+       "b": "About 6.5 million years ago. Chimpanzees and bonobos are our closest living relatives.",
+       "img": {
+        "src": "media/cards/family-tree-of-life-L5-g1-0-00.jpg",
+        "credit": "Wairambar Rainforest, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A gorilla",
-       "b": "About 8.7 million years ago."
+       "b": "About 8.7 million years ago.",
+       "img": {
+        "src": "media/cards/family-tree-of-life-L5-g1-0-01.jpg",
+        "credit": "Tony King, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "An orangutan",
-       "b": "About 15.6 million years ago."
+       "b": "About 15.6 million years ago.",
+       "img": {
+        "src": "media/cards/family-tree-of-life-L5-g1-0-02.jpg",
+        "credit": "Pirataber, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A bonnet macaque, the monkey of South Indian towns",
@@ -508,7 +520,11 @@
       },
       {
        "f": "A house rat",
-       "b": "About 84 million years ago. Squirrels and mice share this date, because all rodents are on one branch."
+       "b": "About 84 million years ago. Squirrels and mice share this date, because all rodents are on one branch.",
+       "img": {
+        "src": "media/cards/family-tree-of-life-L5-g1-0-05.jpg",
+        "credit": "renjus box, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A street dog",
@@ -516,7 +532,11 @@
       },
       {
        "f": "An elephant",
-       "b": "About 97 million years ago. The dugong shares this date."
+       "b": "About 97 million years ago. The dugong shares this date.",
+       "img": {
+        "src": "media/cards/family-tree-of-life-L5-g1-0-07.jpg",
+        "credit": "Morten Ross, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A kangaroo",
@@ -528,11 +548,19 @@
       },
       {
        "f": "A house crow",
-       "b": "About 319 million years ago. Crocodiles, lizards, snakes and turtles share this date."
+       "b": "About 319 million years ago. Crocodiles, lizards, snakes and turtles share this date.",
+       "img": {
+        "src": "media/cards/family-tree-of-life-L5-g1-0-10.jpg",
+        "credit": "avocat, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A frog",
-       "b": "About 352 million years ago."
+       "b": "About 352 million years ago.",
+       "img": {
+        "src": "media/cards/family-tree-of-life-L5-g1-0-11.jpg",
+        "credit": "Viral joshi, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A rohu fish",
@@ -540,15 +568,27 @@
       },
       {
        "f": "A shark",
-       "b": "About 460 million years ago. A rohu is a closer relative of yours than of a shark."
+       "b": "About 460 million years ago. A rohu is a closer relative of yours than of a shark.",
+       "img": {
+        "src": "media/cards/family-tree-of-life-L5-g1-0-13.jpg",
+        "credit": "Michel Frisch, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A starfish",
-       "b": "About 630 million years ago. The range is wide: about 590 to 660."
+       "b": "About 630 million years ago. The range is wide: about 590 to 660.",
+       "img": {
+        "src": "media/cards/family-tree-of-life-L5-g1-0-14.jpg",
+        "credit": "Stephanie Tran, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A jellyfish",
-       "b": "About 680 million years ago. The range is wide: about 630 to 730."
+       "b": "About 680 million years ago. The range is wide: about 630 to 730.",
+       "img": {
+        "src": "media/cards/family-tree-of-life-L5-g1-0-15.jpg",
+        "credit": "Falk Viczian Solarboot-Projekte gGmbH, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A honeybee",
@@ -556,15 +596,27 @@
       },
       {
        "f": "A sea sponge",
-       "b": "About 750 million years ago. The range is about 700 to 800."
+       "b": "About 750 million years ago. The range is about 700 to 800.",
+       "img": {
+        "src": "media/cards/family-tree-of-life-L5-g1-0-17.jpg",
+        "credit": "Shaunak Modi, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "A mushroom",
-       "b": "About 1,200 million years ago. The range is wide: about 1,100 to 1,300."
+       "b": "About 1,200 million years ago. The range is wide: about 1,100 to 1,300.",
+       "img": {
+        "src": "media/cards/family-tree-of-life-L5-g1-0-18.jpg",
+        "credit": "Surya, CC0, via iNaturalist"
+       }
       },
       {
        "f": "A banyan tree",
-       "b": "About 1,450 million years ago. Rice and every other green plant share this date. The range is about 1,200 to 1,700."
+       "b": "About 1,450 million years ago. Rice and every other green plant share this date. The range is about 1,200 to 1,700.",
+       "img": {
+        "src": "media/cards/family-tree-of-life-L5-g1-0-19.jpg",
+        "credit": "Yoav Daniel Bar-Ness, CC BY, via iNaturalist"
+       }
       }
      ]
     },

@@ -580,15 +580,27 @@
      "items": [
       {
        "f": "A sitar string is plucked and rings.",
-       "b": "SOLID SHAKES. The string shakes and pushes the air around it."
+       "b": "SOLID SHAKES. The string shakes and pushes the air around it.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A temple bell is struck.",
-       "b": "SOLID SHAKES. The whole bell shakes for a long time."
+       "b": "SOLID SHAKES. The whole bell shakes for a long time.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A tabla skin is tapped with the fingers.",
-       "b": "SOLID SHAKES. The stretched skin vibrates and pushes the air."
+       "b": "SOLID SHAKES. The stretched skin vibrates and pushes the air.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A person hums with their lips closed.",
@@ -596,23 +608,43 @@
       },
       {
        "f": "A tuning fork is tapped on a knee.",
-       "b": "SOLID SHAKES. The two prongs shake back and forth."
+       "b": "SOLID SHAKES. The two prongs shake back and forth.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A phone buzzes on a table.",
-       "b": "SOLID SHAKES. A small motor shakes the phone, and the phone shakes the table."
+       "b": "SOLID SHAKES. A small motor shakes the phone, and the phone shakes the table.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bansuri is played.",
-       "b": "AIR SHAKES IN A SPACE. A stream of air hits an edge, and the air column inside picks the note."
+       "b": "AIR SHAKES IN A SPACE. A stream of air hits an edge, and the air column inside picks the note.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Someone blows across the top of a bottle.",
-       "b": "AIR SHAKES IN A SPACE. The air in the bottle vibrates, and the amount of air sets the note."
+       "b": "AIR SHAKES IN A SPACE. The air in the bottle vibrates, and the amount of air sets the note.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A conch shell is blown.",
-       "b": "AIR SHAKES IN A SPACE. The player's buzzing lips set the air inside the shell shaking."
+       "b": "AIR SHAKES IN A SPACE. The player's buzzing lips set the air inside the shell shaking.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Wind moans across the top of an old hollow pole.",
@@ -620,7 +652,11 @@
       },
       {
        "f": "A police constable blows a whistle.",
-       "b": "AIR SHAKES IN A SPACE. The air stream hits an edge in the whistle and sets the air inside shaking."
+       "b": "AIR SHAKES IN A SPACE. The air stream hits an edge in the whistle and sets the air inside shaking.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A child whistles with rounded lips.",
@@ -628,7 +664,11 @@
       },
       {
        "f": "A balloon bursts.",
-       "b": "SUDDEN POP. The stretched rubber snaps and the air gets one sudden push."
+       "b": "SUDDEN POP. The stretched rubber snaps and the air gets one sudden push.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L4-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Two hands clap.",
@@ -636,7 +676,11 @@
       },
       {
        "f": "Thunder rumbles after a lightning flash.",
-       "b": "SUDDEN POP. Lightning heats the air so fast that it makes a shock wave."
+       "b": "SUDDEN POP. Lightning heats the air so fast that it makes a shock wave.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A whip is cracked.",
@@ -644,7 +688,11 @@
       },
       {
        "f": "A firecracker goes off down the road.",
-       "b": "SUDDEN POP. A lot of gas is released at once. It is also loud enough to hurt your ears, so stay far away."
+       "b": "SUDDEN POP. A lot of gas is released at once. It is also loud enough to hurt your ears, so stay far away.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A paper bag full of air is hit with a hand.",
@@ -652,7 +700,11 @@
       },
       {
        "f": "A door hinge squeaks as the door opens.",
-       "b": "RUB: STICK AND SLIP. The metal parts grip, slip and grip again very fast."
+       "b": "RUB: STICK AND SLIP. The metal parts grip, slip and grip again very fast.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L4-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A damp finger squeaks on a window.",
@@ -660,15 +712,27 @@
       },
       {
        "f": "A cricket sings in the evening.",
-       "b": "RUB: STICK AND SLIP. A rough edge on one wing is rubbed across ridges on the other."
+       "b": "RUB: STICK AND SLIP. A rough edge on one wing is rubbed across ridges on the other.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L4-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bow is drawn across a violin string.",
-       "b": "RUB: STICK AND SLIP. The sticky bow grips the string and lets go, and the string vibrates."
+       "b": "RUB: STICK AND SLIP. The sticky bow grips the string and lets go, and the string vibrates.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L4-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Chalk screeches on a board.",
-       "b": "RUB: STICK AND SLIP. The chalk sticks and slips along the board."
+       "b": "RUB: STICK AND SLIP. The chalk sticks and slips along the board.",
+       "img": {
+        "src": "media/cards/sources-of-sound-L4-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rubber slippers squeak on a wet bathroom floor.",

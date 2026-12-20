@@ -1297,7 +1297,11 @@
       },
       {
        "f": "A coconut with a thick husk that floats",
-       "b": "Ocean: Gets across; River: Gets across; Hot valley: Stuck; Busy road: Stuck. The husk holds air and keeps out the salt, so the coconut floats for weeks and the young palm inside can still sprout. On dry land nothing moves them."
+       "b": "Ocean: Gets across; River: Gets across; Hot valley: Stuck; Busy road: Stuck. The husk holds air and keeps out the salt, so the coconut floats for weeks and the young palm inside can still sprout. On dry land nothing moves them.",
+       "img": {
+        "src": "media/cards/where-life-lives-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A tiny spider who lets out a silk thread and is carried by the wind",
@@ -1305,11 +1309,19 @@
       },
       {
        "f": "A frog with thin, wet skin",
-       "b": "Ocean: Stuck; River: Gets across; Hot valley: Stuck; Busy road: Maybe. Salt water and dry heat harm thin wet skin. She can swim a river. She can hop across a road but may be hit by traffic."
+       "b": "Ocean: Stuck; River: Gets across; Hot valley: Stuck; Busy road: Maybe. Salt water and dry heat harm thin wet skin. She can swim a river. She can hop across a road but may be hit by traffic.",
+       "img": {
+        "src": "media/cards/where-life-lives-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A deer who swims well",
-       "b": "Ocean: Stuck; River: Gets across; Hot valley: Gets across; Busy road: Maybe. A deer can swim a river and walk through a valley. A wide ocean is too far to swim. A busy road is risky."
+       "b": "Ocean: Stuck; River: Gets across; Hot valley: Gets across; Busy road: Maybe. A deer can swim a river and walk through a valley. A wide ocean is too far to swim. A busy road is risky.",
+       "img": {
+        "src": "media/cards/where-life-lives-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A seed stuck in mud on the foot of a flying bird",
@@ -1317,27 +1329,51 @@
       },
       {
        "f": "An iguana on a raft of storm-torn trees",
-       "b": "Ocean: Maybe; River: Gets across; Hot valley: Stuck; Busy road: Stuck. Storms have swept animals to sea on rafts, and some have landed alive. Nobody can say one would last three thousand kilometres. A raft is no use on dry land."
+       "b": "Ocean: Maybe; River: Gets across; Hot valley: Stuck; Busy road: Stuck. Storms have swept animals to sea on rafts, and some have landed alive. Nobody can say one would last three thousand kilometres. A raft is no use on dry land.",
+       "img": {
+        "src": "media/cards/where-life-lives-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A queen ant who walks",
-       "b": "Ocean: Stuck; River: Stuck; Hot valley: Gets across; Busy road: Maybe. Ants live in hot places, so she can walk through a hot valley. She cannot cross a deep river or an ocean. A busy road is risky."
+       "b": "Ocean: Stuck; River: Stuck; Hot valley: Gets across; Busy road: Maybe. Ants live in hot places, so she can walk through a hot valley. She cannot cross a deep river or an ocean. A busy road is risky.",
+       "img": {
+        "src": "media/cards/where-life-lives-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bat who flies at night",
-       "b": "Ocean: Maybe; River: Gets across; Hot valley: Gets across; Busy road: Gets across. A bat flies over a river, a valley and a road. Some bats cross long seas, but three thousand kilometres is very far."
+       "b": "Ocean: Maybe; River: Gets across; Hot valley: Gets across; Busy road: Gets across. A bat flies over a river, a valley and a road. Some bats cross long seas, but three thousand kilometres is very far.",
+       "img": {
+        "src": "media/cards/where-life-lives-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A tortoise who walks slowly",
-       "b": "Ocean: Stuck; River: Maybe; Hot valley: Gets across; Busy road: Stuck. Slow walking can cross a valley. Some tortoises float, so a river is a maybe. An ocean is too far and fast traffic gives no time."
+       "b": "Ocean: Stuck; River: Maybe; Hot valley: Gets across; Busy road: Stuck. Slow walking can cross a valley. Some tortoises float, so a river is a maybe. An ocean is too far and fast traffic gives no time.",
+       "img": {
+        "src": "media/cards/where-life-lives-L4-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mango seed that sinks in water",
-       "b": "Ocean: Stuck; River: Stuck; Hot valley: Stuck; Busy road: Stuck. The seed sinks and cannot move by herself. Some cards cannot cross anything alone. Seeds like this need a rider, such as a bird."
+       "b": "Ocean: Stuck; River: Stuck; Hot valley: Stuck; Busy road: Stuck. The seed sinks and cannot move by herself. Some cards cannot cross anything alone. Seeds like this need a rider, such as a bird.",
+       "img": {
+        "src": "media/cards/where-life-lives-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A butterfly with strong wings",
-       "b": "Ocean: Maybe; River: Gets across; Hot valley: Gets across; Busy road: Gets across. She flies over a river, a valley and a road. A few butterflies cross seas, but three thousand kilometres in one go is a maybe."
+       "b": "Ocean: Maybe; River: Gets across; Hot valley: Gets across; Busy road: Gets across. She flies over a river, a valley and a road. A few butterflies cross seas, but three thousand kilometres in one go is a maybe.",
+       "img": {
+        "src": "media/cards/where-life-lives-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A fern spore, a speck so light that the wind carries them far",

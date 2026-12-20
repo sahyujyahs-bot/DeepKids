@@ -705,11 +705,19 @@
       },
       {
        "f": "A shadow is shortest around midday.",
-       "b": "Check: stand a pencil in clay on a sunny sill. Mark the tip of the shadow every hour. The shortest shadow is around midday. In some towns it comes up to an hour before or after 12 o'clock."
+       "b": "Check: stand a pencil in clay on a sunny sill. Mark the tip of the shadow every hour. The shortest shadow is around midday. In some towns it comes up to an hour before or after 12 o'clock.",
+       "img": {
+        "src": "media/cards/stories-of-discovery-L4-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Salt makes ice melt faster.",
-       "b": "Check: put two equal ice cubes on two plates. Sprinkle a pinch of salt on one. The salted cube melts sooner."
+       "b": "Check: put two equal ice cubes on two plates. Sprinkle a pinch of salt on one. The salted cube melts sooner.",
+       "img": {
+        "src": "media/cards/stories-of-discovery-L4-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sound travels through a table.",
@@ -721,11 +729,19 @@
       },
       {
        "f": "A paper towel pulls water up.",
-       "b": "Check: stand the end of a strip of paper towel in a glass of coloured water. The colour climbs up the strip."
+       "b": "Check: stand the end of a strip of paper towel in a glass of coloured water. The colour climbs up the strip.",
+       "img": {
+        "src": "media/cards/stories-of-discovery-L4-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon can be seen in the daytime.",
-       "b": "Check: look up a Moon calendar and choose a day near the half Moon. Look at the afternoon sky. You may see the pale Moon."
+       "b": "Check: look up a Moon calendar and choose a day near the half Moon. Look at the afternoon sky. You may see the pale Moon.",
+       "img": {
+        "src": "media/cards/stories-of-discovery-L4-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Moong seeds sprout in the dark as well as in the light.",
@@ -737,7 +753,11 @@
       },
       {
        "f": "Warm water dissolves sugar faster than cold water.",
-       "b": "Check: put one spoon of sugar into a glass of warm water and one into a glass of cold water. Stir the same way. Count the stirs it takes in each. The warm one takes fewer."
+       "b": "Check: put one spoon of sugar into a glass of warm water and one into a glass of cold water. Stir the same way. Count the stirs it takes in each. The warm one takes fewer.",
+       "img": {
+        "src": "media/cards/stories-of-discovery-L4-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Blowing between two sheets of paper pulls them together.",

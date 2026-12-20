@@ -2679,47 +2679,91 @@
      "items": [
       {
        "f": "An ice cube",
-       "b": "Solid. Its particles are locked in place."
+       "b": "Solid. Its particles are locked in place.",
+       "img": {
+        "src": "media/cards/plasma-L4-g1-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel spoon",
-       "b": "Solid. Its particles jiggle in fixed places."
+       "b": "Solid. Its particles jiggle in fixed places.",
+       "img": {
+        "src": "media/cards/plasma-L4-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A sugar crystal",
-       "b": "Solid. Its particles sit in neat rows."
+       "b": "Solid. Its particles sit in neat rows.",
+       "img": {
+        "src": "media/cards/plasma-L4-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A brick",
-       "b": "Solid. Its particles are held in place, though a brick has many tiny gaps."
+       "b": "Solid. Its particles are held in place, though a brick has many tiny gaps.",
+       "img": {
+        "src": "media/cards/plasma-L4-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A stone from a riverbed",
-       "b": "Solid. Its particles are held in place."
+       "b": "Solid. Its particles are held in place.",
+       "img": {
+        "src": "media/cards/plasma-L4-g1-1-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Water in a tumbler",
-       "b": "Liquid. Its particles slide past each other."
+       "b": "Liquid. Its particles slide past each other.",
+       "img": {
+        "src": "media/cards/plasma-L4-g1-1-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cooking oil in a bottle",
-       "b": "Liquid. It flows and takes the shape of its bottle."
+       "b": "Liquid. It flows and takes the shape of its bottle.",
+       "img": {
+        "src": "media/cards/plasma-L4-g1-1-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Milk",
-       "b": "Liquid. It flows."
+       "b": "Liquid. It flows.",
+       "img": {
+        "src": "media/cards/plasma-L4-g1-1-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Honey",
-       "b": "Liquid. It flows slowly, but it is a liquid."
+       "b": "Liquid. It flows slowly, but it is a liquid.",
+       "img": {
+        "src": "media/cards/plasma-L4-g1-1-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Coconut water",
-       "b": "Liquid. It flows and takes the shape of its container."
+       "b": "Liquid. It flows and takes the shape of its container.",
+       "img": {
+        "src": "media/cards/plasma-L4-g1-1-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Air in a football",
-       "b": "Gas. Its particles fly about and fill the ball."
+       "b": "Gas. Its particles fly about and fill the ball.",
+       "img": {
+        "src": "media/cards/plasma-L4-g1-1-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The clear air above a pan of hot water",
@@ -2727,31 +2771,59 @@
       },
       {
        "f": "Helium in a party balloon",
-       "b": "Gas. Its particles fly about and fill the balloon."
+       "b": "Gas. Its particles fly about and fill the balloon.",
+       "img": {
+        "src": "media/cards/plasma-L4-g1-1-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The air in a bicycle tyre",
-       "b": "Gas. It is squeezed in, but it is still a gas."
+       "b": "Gas. It is squeezed in, but it is still a gas.",
+       "img": {
+        "src": "media/cards/plasma-L4-g1-1-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A lightning flash",
-       "b": "Plasma. Air along a thin path has been split into ions and free electrons."
+       "b": "Plasma. Air along a thin path has been split into ions and free electrons.",
+       "img": {
+        "src": "media/cards/plasma-L4-g1-1-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The glow inside a tube light",
-       "b": "Plasma. Electricity splits some atoms of the gas inside."
+       "b": "Plasma. Electricity splits some atoms of the gas inside.",
+       "img": {
+        "src": "media/cards/plasma-L4-g1-1-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Sun",
-       "b": "Plasma. It is a huge ball of ions and free electrons."
+       "b": "Plasma. It is a huge ball of ions and free electrons.",
+       "img": {
+        "src": "media/cards/plasma-L4-g1-1-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A red neon sign",
-       "b": "Plasma. Electricity makes the neon gas glow."
+       "b": "Plasma. Electricity makes the neon gas glow.",
+       "img": {
+        "src": "media/cards/plasma-L4-g1-1-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The glow of an aurora",
-       "b": "Plasma. Particles from the Sun strike atoms high in the air."
+       "b": "Plasma. Particles from the Sun strike atoms high in the air.",
+       "img": {
+        "src": "media/cards/plasma-L4-g1-1-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The blue arc at a welder's rod",
@@ -2759,19 +2831,35 @@
       },
       {
        "f": "A candle flame",
-       "b": "Argue it. It is a hot gas with a very few ions. Some scientists call it a weak plasma, and some call it a gas."
+       "b": "Argue it. It is a hot gas with a very few ions. Some scientists call it a weak plasma, and some call it a gas.",
+       "img": {
+        "src": "media/cards/plasma-L4-g1-1-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Window glass",
-       "b": "Argue it. It holds its shape like a solid, yet its particles sit jumbled like those of a liquid. Scientists still discuss where it belongs."
+       "b": "Argue it. It holds its shape like a solid, yet its particles sit jumbled like those of a liquid. Scientists still discuss where it belongs.",
+       "img": {
+        "src": "media/cards/plasma-L4-g1-1-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The liquid crystal in a phone screen",
-       "b": "Argue it. It flows like a liquid, but its rods line up like a solid."
+       "b": "Argue it. It flows like a liquid, but its rods line up like a solid.",
+       "img": {
+        "src": "media/cards/plasma-L4-g1-1-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Flour poured from a bag",
-       "b": "Argue it. It pours like a liquid, but each grain is a solid, so the heap is a heap of solids."
+       "b": "Argue it. It pours like a liquid, but each grain is a solid, so the heap is a heap of solids.",
+       "img": {
+        "src": "media/cards/plasma-L4-g1-1-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

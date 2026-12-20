@@ -763,83 +763,163 @@
      "items": [
       {
        "f": "Banana",
-       "b": "KEEPS RIPENING. A banana picked green turns yellow and sweet in a few days."
+       "b": "KEEPS RIPENING. A banana picked green turns yellow and sweet in a few days.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mango",
-       "b": "KEEPS RIPENING. A raw mango picked hard ripens after picking, and faster with a ripe fruit nearby."
+       "b": "KEEPS RIPENING. A raw mango picked hard ripens after picking, and faster with a ripe fruit nearby.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Papaya",
-       "b": "KEEPS RIPENING. A papaya that is turning yellow at one end ripens fully on the shelf."
+       "b": "KEEPS RIPENING. A papaya that is turning yellow at one end ripens fully on the shelf.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tomato",
-       "b": "KEEPS RIPENING. A tomato picked pale ripens to red on a warm shelf."
+       "b": "KEEPS RIPENING. A tomato picked pale ripens to red on a warm shelf.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Guava",
-       "b": "KEEPS RIPENING. A hard green guava softens and gets sweeter after picking."
+       "b": "KEEPS RIPENING. A hard green guava softens and gets sweeter after picking.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Apple",
-       "b": "KEEPS RIPENING. An apple gives off a lot of ethylene and ripens fruit around it."
+       "b": "KEEPS RIPENING. An apple gives off a lot of ethylene and ripens fruit around it.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sapota (chikoo)",
-       "b": "KEEPS RIPENING. A hard sapota must be left to soften before it is sweet."
+       "b": "KEEPS RIPENING. A hard sapota must be left to soften before it is sweet.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Jackfruit",
-       "b": "KEEPS RIPENING. A jackfruit cut early softens and sweetens as it sits."
+       "b": "KEEPS RIPENING. A jackfruit cut early softens and sweetens as it sits.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Avocado",
-       "b": "KEEPS RIPENING. An avocado stays hard on the tree and ripens only after it is picked."
+       "b": "KEEPS RIPENING. An avocado stays hard on the tree and ripens only after it is picked.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pear",
-       "b": "KEEPS RIPENING. A pear picked hard ripens on the shelf."
+       "b": "KEEPS RIPENING. A pear picked hard ripens on the shelf.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Grapes",
-       "b": "DOES NOT. Grapes are picked ripe. A sour grape stays sour."
+       "b": "DOES NOT. Grapes are picked ripe. A sour grape stays sour.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Orange",
-       "b": "DOES NOT. Oranges are picked ripe and do not get sweeter off the tree."
+       "b": "DOES NOT. Oranges are picked ripe and do not get sweeter off the tree.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sweet lime (mosambi)",
-       "b": "DOES NOT. A mosambi is picked when it is ready and will not sweeten later."
+       "b": "DOES NOT. A mosambi is picked when it is ready and will not sweeten later.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lemon",
-       "b": "DOES NOT. A picked lemon can turn yellow, but it does not get less sour."
+       "b": "DOES NOT. A picked lemon can turn yellow, but it does not get less sour.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pineapple",
-       "b": "DOES NOT. A pineapple is picked ripe. Its sugar does not rise after picking."
+       "b": "DOES NOT. A pineapple is picked ripe. Its sugar does not rise after picking.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Strawberry",
-       "b": "DOES NOT. Strawberries are picked fully red and do not get sweeter later."
+       "b": "DOES NOT. Strawberries are picked fully red and do not get sweeter later.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Watermelon",
-       "b": "DOES NOT. A watermelon is picked ripe and does not ripen more on a shelf."
+       "b": "DOES NOT. A watermelon is picked ripe and does not ripen more on a shelf.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cucumber",
-       "b": "DOES NOT. A cucumber does not ripen on the shelf. It only ages."
+       "b": "DOES NOT. A cucumber does not ripen on the shelf. It only ages.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pomegranate",
-       "b": "DOES NOT. A pomegranate is picked ripe and does not ripen more later."
+       "b": "DOES NOT. A pomegranate is picked ripe and does not ripen more later.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lychee",
-       "b": "DOES NOT. Lychees are picked ripe and do not get sweeter after picking."
+       "b": "DOES NOT. Lychees are picked ripe and do not get sweeter after picking.",
+       "img": {
+        "src": "media/cards/plant-life-cycle-L4-g2-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

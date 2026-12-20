@@ -1880,11 +1880,19 @@
       },
       {
        "f": "The south-west monsoon reaches Kerala.",
-       "b": "Stretch M to J, just before J. The usual date is about 1 June."
+       "b": "Stretch M to J, just before J. The usual date is about 1 June.",
+       "img": {
+        "src": "media/cards/seasons-L5-g1-1-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The north-east monsoon is raining on Chennai.",
-       "b": "Stretch S to D. It blows from October to December."
+       "b": "Stretch S to D. It blows from October to December.",
+       "img": {
+        "src": "media/cards/seasons-L5-g1-1-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Kerala keeps Onam, as the heavy rains ease and the first rice is cut.",
@@ -1992,11 +2000,19 @@
      "items": [
       {
        "f": "Vasanta. Mango trees flower and the koel calls.",
-       "b": "Sanskrit calendar of six ritus. Spring, about mid-March to mid-May."
+       "b": "Sanskrit calendar of six ritus. Spring, about mid-March to mid-May.",
+       "img": {
+        "src": "media/cards/seasons-L5-g2-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Varsha. The clouds break and the rivers fill.",
-       "b": "Sanskrit calendar of six ritus. The rains, about mid-July to mid-September."
+       "b": "Sanskrit calendar of six ritus. The rains, about mid-July to mid-September.",
+       "img": {
+        "src": "media/cards/seasons-L5-g2-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sharad. The rains end, the sky clears and the Moon is bright.",
@@ -2004,7 +2020,11 @@
       },
       {
        "f": "Shishira. Cool mornings with dew on the grass.",
-       "b": "Sanskrit calendar of six ritus. Late winter, about mid-January to mid-March."
+       "b": "Sanskrit calendar of six ritus. Late winter, about mid-January to mid-March.",
+       "img": {
+        "src": "media/cards/seasons-L5-g2-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Kaar. Dark clouds gather and the first rains fall.",
@@ -2036,11 +2056,19 @@
       },
       {
        "f": "Kambarang. Wildflowers everywhere, and longer dry spells.",
-       "b": "Noongar calendar of south-western Australia. About October and November."
+       "b": "Noongar calendar of south-western Australia. About October and November.",
+       "img": {
+        "src": "media/cards/seasons-L5-g2-1-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Akhet. The great river floods the fields.",
-       "b": "Calendar of ancient Egypt. The flood of the Nile, from about mid-July to mid-November."
+       "b": "Calendar of ancient Egypt. The flood of the Nile, from about mid-July to mid-November.",
+       "img": {
+        "src": "media/cards/seasons-L5-g2-1-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Peret. The water goes down and the seeds come up.",
@@ -2060,7 +2088,11 @@
       },
       {
        "f": "Great Heat. The hottest days of the year.",
-       "b": "Traditional Chinese calendar of 24 solar terms. It begins about 23 July."
+       "b": "Traditional Chinese calendar of 24 solar terms. It begins about 23 July.",
+       "img": {
+        "src": "media/cards/seasons-L5-g2-1-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Winter Solstice, or Dongzhi. The longest night, when families gather to eat together.",

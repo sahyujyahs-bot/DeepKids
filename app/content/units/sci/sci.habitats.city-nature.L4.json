@@ -1741,7 +1741,11 @@
       },
       {
        "f": "A clipped lawn feeds almost no living beings.",
-       "b": "Fixes that fit: An untidy corner of leaf litter and wild plants; Native flowering and fruiting trees; A mini-forest of native trees."
+       "b": "Fixes that fit: An untidy corner of leaf litter and wild plants; Native flowering and fruiting trees; A mini-forest of native trees.",
+       "img": {
+        "src": "media/cards/city-nature-L4-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A school's roof is so hot that the classrooms below are hard to bear.",
@@ -1779,31 +1783,59 @@
       },
       {
        "f": "Paving blocks with gaps",
-       "b": "Helps with: Road floods."
+       "b": "Helps with: Road floods.",
+       "img": {
+        "src": "media/cards/city-nature-L4-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Soak pit at the lowest corner",
-       "b": "Helps with: Road floods, Deep borewells."
+       "b": "Helps with: Road floods, Deep borewells.",
+       "img": {
+        "src": "media/cards/city-nature-L4-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Restore a tank",
-       "b": "Helps with: Road floods, Deep borewells, Sewage in lake, Dry tank."
+       "b": "Helps with: Road floods, Deep borewells, Sewage in lake, Dry tank.",
+       "img": {
+        "src": "media/cards/city-nature-L4-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Street trees with wide crowns",
-       "b": "Helps with: Hot nights."
+       "b": "Helps with: Hot nights.",
+       "img": {
+        "src": "media/cards/city-nature-L4-g1-1-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "White roof paint",
-       "b": "Helps with: Hot nights, Hot school roof, Hot low-cost homes."
+       "b": "Helps with: Hot nights, Hot school roof, Hot low-cost homes.",
+       "img": {
+        "src": "media/cards/city-nature-L4-g1-1-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Roof garden or creepers on walls",
-       "b": "Helps with: Hot nights, Hot school roof, Hot low-cost homes."
+       "b": "Helps with: Hot nights, Hot school roof, Hot low-cost homes.",
+       "img": {
+        "src": "media/cards/city-nature-L4-g1-1-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Shaded amber lamp that points down",
-       "b": "Helps with: Turtles misled, Insects at lamps."
+       "b": "Helps with: Turtles misled, Insects at lamps.",
+       "img": {
+        "src": "media/cards/city-nature-L4-g1-1-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Dots or stripes on the outside of the glass",
@@ -1811,19 +1843,35 @@
       },
       {
        "f": "Rope or pipe bridge over the road",
-       "b": "Helps with: Macaques on road."
+       "b": "Helps with: Macaques on road.",
+       "img": {
+        "src": "media/cards/city-nature-L4-g1-1-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rainwater harvesting pit for roof water",
-       "b": "Helps with: Deep borewells."
+       "b": "Helps with: Deep borewells.",
+       "img": {
+        "src": "media/cards/city-nature-L4-g1-1-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Planted pond that cleans waste water",
-       "b": "Helps with: Sewage in lake."
+       "b": "Helps with: Sewage in lake.",
+       "img": {
+        "src": "media/cards/city-nature-L4-g1-1-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Native flowering and fruiting trees",
-       "b": "Helps with: Starving sparrow chicks, Bare lawn, Pigeon flocks."
+       "b": "Helps with: Starving sparrow chicks, Bare lawn, Pigeon flocks.",
+       "img": {
+        "src": "media/cards/city-nature-L4-g1-1-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An untidy corner of leaf litter and wild plants",
@@ -1831,7 +1879,11 @@
       },
       {
        "f": "Keep rubbish bins closed",
-       "b": "Helps with: Leopard and rubbish."
+       "b": "Helps with: Leopard and rubbish.",
+       "img": {
+        "src": "media/cards/city-nature-L4-g1-1-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Weekly bird count by children",
@@ -1839,11 +1891,19 @@
       },
       {
        "f": "Switch off lamps nobody needs",
-       "b": "Helps with: Turtles misled, Insects at lamps."
+       "b": "Helps with: Turtles misled, Insects at lamps.",
+       "img": {
+        "src": "media/cards/city-nature-L4-g1-1-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mini-forest of native trees",
-       "b": "Helps with: Starving sparrow chicks, Bare lawn, Pigeon flocks."
+       "b": "Helps with: Starving sparrow chicks, Bare lawn, Pigeon flocks.",
+       "img": {
+        "src": "media/cards/city-nature-L4-g1-1-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

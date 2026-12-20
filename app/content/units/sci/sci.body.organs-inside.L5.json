@@ -532,11 +532,19 @@
      "items": [
       {
        "f": "Skull: the bony case of the head",
-       "b": "Skeletal. The skull protects the brain."
+       "b": "Skeletal. The skull protects the brain.",
+       "img": {
+        "src": "media/cards/organs-inside-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Thigh bone: the longest bone in the body",
-       "b": "Skeletal and circulatory. The thigh bone holds you up, and the marrow inside makes blood cells."
+       "b": "Skeletal and circulatory. The thigh bone holds you up, and the marrow inside makes blood cells.",
+       "img": {
+        "src": "media/cards/organs-inside-L5-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Biceps: the muscle at the front of the upper arm",
@@ -556,7 +564,11 @@
       },
       {
        "f": "Lungs: two spongy organs that fill the chest",
-       "b": "Respiratory and excretory. The lungs take in oxygen, and they remove the waste gas carbon dioxide."
+       "b": "Respiratory and excretory. The lungs take in oxygen, and they remove the waste gas carbon dioxide.",
+       "img": {
+        "src": "media/cards/organs-inside-L5-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Windpipe: the ringed tube at the front of the neck",
@@ -572,7 +584,11 @@
       },
       {
        "f": "Stomach: a stretchy bag under the left ribs",
-       "b": "Digestive. The stomach churns food with acid."
+       "b": "Digestive. The stomach churns food with acid.",
+       "img": {
+        "src": "media/cards/organs-inside-L5-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Small intestine: a coiled tube several metres long in a grown-up",
@@ -600,15 +616,27 @@
       },
       {
        "f": "Brain: inside the skull",
-       "b": "Nervous. In people, the brain is one kind of hardware for thinking and sensing, and it also starts movement and runs breathing and heartbeat."
+       "b": "Nervous. In people, the brain is one kind of hardware for thinking and sensing, and it also starts movement and runs breathing and heartbeat.",
+       "img": {
+        "src": "media/cards/organs-inside-L5-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Spinal cord: inside the backbone",
-       "b": "Nervous. The spinal cord carries signals between the brain and the body."
+       "b": "Nervous. The spinal cord carries signals between the brain and the body.",
+       "img": {
+        "src": "media/cards/organs-inside-L5-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Eye: in a bony socket of the skull",
-       "b": "Nervous. The eye is a sense organ. It turns light into nerve signals."
+       "b": "Nervous. The eye is a sense organ. It turns light into nerve signals.",
+       "img": {
+        "src": "media/cards/organs-inside-L5-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ovaries: two small organs low in the belly of a female body",
@@ -732,15 +760,27 @@
      "items": [
       {
        "f": "You run for the school bus.",
-       "b": "Your nervous system decides to run and signals the muscles. Your muscular and skeletal systems move you. Your respiratory system takes in more oxygen, and your circulatory system carries it to the muscles. Your hormone system sends adrenaline."
+       "b": "Your nervous system decides to run and signals the muscles. Your muscular and skeletal systems move you. Your respiratory system takes in more oxygen, and your circulatory system carries it to the muscles. Your hormone system sends adrenaline.",
+       "img": {
+        "src": "media/cards/organs-inside-L5-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You eat a masala dosa.",
-       "b": "Your muscular system chews the food and squeezes it along. Your digestive system breaks the food down. Your circulatory system carries the sugar to the cells. Your hormone system sends insulin. Your nervous system gives you the taste and tells you when you are full."
+       "b": "Your muscular system chews the food and squeezes it along. Your digestive system breaks the food down. Your circulatory system carries the sugar to the cells. Your hormone system sends insulin. Your nervous system gives you the taste and tells you when you are full.",
+       "img": {
+        "src": "media/cards/organs-inside-L5-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You catch a steel tumbler as it falls.",
-       "b": "Your nervous system sees the tumbler with the eye and signals the arm. Your muscular and skeletal systems move the arm. Your circulatory system brings the muscles their oxygen and food."
+       "b": "Your nervous system sees the tumbler with the eye and signals the arm. Your muscular and skeletal systems move the arm. Your circulatory system brings the muscles their oxygen and food.",
+       "img": {
+        "src": "media/cards/organs-inside-L5-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You sleep through the night.",
@@ -748,11 +788,19 @@
       },
       {
        "f": "You stand in the hot May sun.",
-       "b": "Your nervous system senses the heat. Your circulatory system sends blood to the skin to lose heat. Your excretory system sweats, and the kidneys save water. Your hormone system sends a message to the kidneys to save water."
+       "b": "Your nervous system senses the heat. Your circulatory system sends blood to the skin to lose heat. Your excretory system sweats, and the kidneys save water. Your hormone system sends a message to the kidneys to save water.",
+       "img": {
+        "src": "media/cards/organs-inside-L5-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You drink two tumblers of water.",
-       "b": "Your digestive system takes the water into the blood through the gut wall. Your circulatory system carries it. Your excretory system lets the spare water out through the kidneys. Your hormone system tells the kidneys how much to let out. Your muscular system squeezes the bladder wall when you pass urine."
+       "b": "Your digestive system takes the water into the blood through the gut wall. Your circulatory system carries it. Your excretory system lets the spare water out through the kidneys. Your hormone system tells the kidneys how much to let out. Your muscular system squeezes the bladder wall when you pass urine.",
+       "img": {
+        "src": "media/cards/organs-inside-L5-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You sing a song.",
@@ -760,7 +808,11 @@
       },
       {
        "f": "A dog barks suddenly and you jump.",
-       "b": "Your nervous system hears the bark with the ear, and the brain reacts. Your hormone system sends adrenaline. Your circulatory system speeds up the heart. Your muscular system makes you jump. Your respiratory system makes you breathe faster."
+       "b": "Your nervous system hears the bark with the ear, and the brain reacts. Your hormone system sends adrenaline. Your circulatory system speeds up the heart. Your muscular system makes you jump. Your respiratory system makes you breathe faster.",
+       "img": {
+        "src": "media/cards/organs-inside-L5-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You climb to the third floor.",

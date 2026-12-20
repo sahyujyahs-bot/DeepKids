@@ -1001,23 +1001,43 @@
      "items": [
       {
        "f": "A beach in Chennai",
-       "b": "0 kilometres. This is sea level, where the air presses hardest."
+       "b": "0 kilometres. This is sea level, where the air presses hardest.",
+       "img": {
+        "src": "media/cards/air-around-us-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ooty, a hill town",
-       "b": "About 2.2 kilometres up. The air pressure is about three-quarters of that at sea level."
+       "b": "About 2.2 kilometres up. The air pressure is about three-quarters of that at sea level.",
+       "img": {
+        "src": "media/cards/air-around-us-L5-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Leh, a town in Ladakh",
-       "b": "About 3.5 kilometres up. The air pressure is about two-thirds of that at sea level."
+       "b": "About 3.5 kilometres up. The air pressure is about two-thirds of that at sea level.",
+       "img": {
+        "src": "media/cards/air-around-us-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The top of Mount Everest",
-       "b": "About 8.8 kilometres up. The air pressure is about one-third of that at sea level."
+       "b": "About 8.8 kilometres up. The air pressure is about one-third of that at sea level.",
+       "img": {
+        "src": "media/cards/air-around-us-L5-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An aeroplane at its cruising height",
-       "b": "About 11 kilometres up, near the bottom of the stratosphere."
+       "b": "About 11 kilometres up, near the bottom of the stratosphere.",
+       "img": {
+        "src": "media/cards/air-around-us-L5-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The part of the stratosphere with most of the ozone",
@@ -1025,7 +1045,11 @@
       },
       {
        "f": "A weather balloon at the moment it bursts",
-       "b": "About 30 kilometres up. The balloon swells as the air outside thins."
+       "b": "About 30 kilometres up. The balloon swells as the air outside thins.",
+       "img": {
+        "src": "media/cards/air-around-us-L5-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The line used by many scientists as the edge of space",
@@ -1033,11 +1057,19 @@
       },
       {
        "f": "The International Space Station",
-       "b": "About 400 kilometres up, in the thermosphere."
+       "b": "About 400 kilometres up, in the thermosphere.",
+       "img": {
+        "src": "media/cards/air-around-us-L5-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The start of the exosphere",
-       "b": "About 600 kilometres up. The air is so thin that the particles rarely meet."
+       "b": "About 600 kilometres up. The air is so thin that the particles rarely meet.",
+       "img": {
+        "src": "media/cards/air-around-us-L5-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

@@ -521,11 +521,19 @@
       },
       {
        "f": "A phone screen shows white.",
-       "b": "Lights add. Tiny red, green and blue dots shine together, and your eye sees white."
+       "b": "Lights add. Tiny red, green and blue dots shine together, and your eye sees white.",
+       "img": {
+        "src": "media/cards/colour-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A phone screen shows bright yellow.",
-       "b": "Lights add. Only the red and green dots are lit. Your eye cannot tell this from real yellow light."
+       "b": "Lights add. Only the red and green dots are lit. Your eye cannot tell this from real yellow light.",
+       "img": {
+        "src": "media/cards/colour-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A stage curtain is lit by a red lamp and a blue lamp at the same time.",
@@ -565,7 +573,11 @@
       },
       {
        "f": "Yellow paint and blue paint are stirred together.",
-       "b": "Taken away. Each paint takes colours away. The mix looks green, and darker than either paint."
+       "b": "Taken away. Each paint takes colours away. The mix looks green, and darker than either paint.",
+       "img": {
+        "src": "media/cards/colour-L4-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Every colour from a school paint box is stirred into one pot.",

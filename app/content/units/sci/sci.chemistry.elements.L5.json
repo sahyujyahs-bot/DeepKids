@@ -3895,7 +3895,11 @@
       },
       {
        "f": "Br, weight 79.9: dark red-brown liquid, poisonous.",
-       "b": "Halogens, group 17. Seven outer electrons."
+       "b": "Halogens, group 17. Seven outer electrons.",
+       "img": {
+        "src": "media/cards/elements-L5-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "I, weight 126.9: dark grey solid that gives off purple vapour.",

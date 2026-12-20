@@ -508,99 +508,195 @@
      "items": [
       {
        "f": "Newspaper.",
-       "b": "Has a grain. Most fibres lie along the columns of print. Test: tear it both ways and see which tear runs straight."
+       "b": "Has a grain. Most fibres lie along the columns of print. Test: tear it both ways and see which tear runs straight.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A sheet of plain printer paper.",
-       "b": "Has a grain. The fibres line up in the direction the paper moved in the mill. Test: tear a short strip each way, or fold it each way."
+       "b": "Has a grain. The fibres line up in the direction the paper moved in the mill. Test: tear a short strip each way, or fold it each way.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A wooden plank.",
-       "b": "Has a grain. Its long cells lie along the plank. Test: try to split it along its length, and then across."
+       "b": "Has a grain. Its long cells lie along the plank. Test: try to split it along its length, and then across.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A bamboo stick.",
-       "b": "Has a grain. Its strong fibres run along the stem. Test: start a split with a thumbnail at the end. It opens along the stick."
+       "b": "Has a grain. Its strong fibres run along the stem. Test: start a split with a thumbnail at the end. It opens along the stick.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A glass marble.",
-       "b": "No grain. Glass has no lines of fibres or layers. It is almost the same in every direction."
+       "b": "No grain. Glass has no lines of fibres or layers. It is almost the same in every direction.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A lump of clay for a pot.",
-       "b": "No grain. Clay is a mix of tiny flakes packed in every direction. It squashes and stretches about equally all round."
+       "b": "No grain. Clay is a mix of tiny flakes packed in every direction. It squashes and stretches about equally all round.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A woven cotton dupatta.",
-       "b": "Has a grain. It has threads in two directions, and it stretches most on the slant. Test: pull it along the threads, then on the diagonal."
+       "b": "Has a grain. It has threads in two directions, and it stretches most on the slant. Test: pull it along the threads, then on the diagonal.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A corrugated cardboard box.",
-       "b": "Has a grain. Its waves, called flutes, run one way. It is stiff along the flutes and bends easily across them."
+       "b": "Has a grain. Its waves, called flutes, run one way. It is stiff along the flutes and bends easily across them.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel ball from a bearing.",
-       "b": "No grain. It is hard, and it is about the same in every direction."
+       "b": "No grain. It is hard, and it is about the same in every direction.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A banana leaf.",
-       "b": "Has a grain. Its veins run in parallel lines. A leaf splits easily between the veins, as the wind shows."
+       "b": "Has a grain. Its veins run in parallel lines. A leaf splits easily between the veins, as the wind shows.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A lump of modelling clay.",
-       "b": "No grain. It is a soft mass with no lines of fibres or layers, so it squashes and stretches about the same in every direction."
+       "b": "No grain. It is a soft mass with no lines of fibres or layers, so it squashes and stretches about the same in every direction.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A celery stalk.",
-       "b": "Has a grain. Its stringy fibres run along the stalk. Test: snap the end and pull. A string peels off along the length."
+       "b": "Has a grain. Its stringy fibres run along the stalk. Test: snap the end and pull. A string peels off along the length.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A thin sheet of rubber from a balloon.",
-       "b": "No grain. Its long molecules are tangled in every direction, so a flat sheet stretches evenly."
+       "b": "No grain. Its long molecules are tangled in every direction, so a flat sheet stretches evenly.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cereal box.",
-       "b": "Has a grain. It is made from paper, so its fibres lie one way. It bends more easily one way than the other."
+       "b": "Has a grain. It is made from paper, so its fibres lie one way. It bends more easily one way than the other.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A candle, made of wax.",
-       "b": "No grain. Wax is the same all through, and it snaps the same way across or along."
+       "b": "No grain. Wax is the same all through, and it snaps the same way across or along.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A strip of mica, a shiny mineral.",
-       "b": "Has a grain. Mica is a stack of thin sheets. It peels into leaves along the sheets, but it is hard to split across them."
+       "b": "Has a grain. Mica is a stack of thin sheets. It peels into leaves along the sheets, but it is hard to split across them.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pencil lead.",
-       "b": "Has a grain. Graphite is made of thin layers. They slide over each other, so the lead leaves a mark on paper."
+       "b": "Has a grain. Graphite is made of thin layers. They slide over each other, so the lead leaves a mark on paper.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A thick block of jaggery.",
-       "b": "No grain. Jaggery is a hard mass of tiny sugar crystals pointing every way, so it breaks about the same in every direction."
+       "b": "No grain. Jaggery is a hard mass of tiny sugar crystals pointing every way, so it breaks about the same in every direction.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A coconut husk rope.",
-       "b": "Has a grain. The husk fibres run along the rope and are twisted together. The rope is strong along its length."
+       "b": "Has a grain. The husk fibres run along the rope and are twisted together. The rope is strong along its length.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A sheet of plywood.",
-       "b": "Has a grain, but it is evened out. Its layers are glued with the grain of each layer turned across the one below. It is much more even than a plank."
+       "b": "Has a grain, but it is evened out. Its layers are glued with the grain of each layer turned across the one below. It is much more even than a plank.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A carry bag made of thin plastic.",
-       "b": "Has a grain. Its long molecules were pulled into line when the plastic was made, so it often tears more easily one way."
+       "b": "Has a grain. Its long molecules were pulled into line when the plastic was made, so it often tears more easily one way.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A brick.",
-       "b": "No grain. A brick is hard and made of tiny clay grains packed every way, so it is about the same in every direction."
+       "b": "No grain. A brick is hard and made of tiny clay grains packed every way, so it is about the same in every direction.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A sugarcane stalk.",
-       "b": "Has a grain. Its fibres run along the stalk. You peel and split it along its length, and chewing breaks the fibres down."
+       "b": "Has a grain. Its fibres run along the stalk. You peel and split it along its length, and chewing breaks the fibres down.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A clean, still glass of water.",
-       "b": "No grain. Water has no lines or layers that stay in place. It is the same in every direction."
+       "b": "No grain. Water has no lines or layers that stay in place. It is the same in every direction.",
+       "img": {
+        "src": "media/cards/properties-L4-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

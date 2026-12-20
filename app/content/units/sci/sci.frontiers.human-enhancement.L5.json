@@ -1234,11 +1234,19 @@
      "items": [
       {
        "f": "Glasses in a 100 metres sprint.",
-       "b": "Allowed. Seeing clearly is not counted as a boost."
+       "b": "Allowed. Seeing clearly is not counted as a boost.",
+       "img": {
+        "src": "media/cards/human-enhancement-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Injecting EPO before a cycle race.",
-       "b": "Banned. Extra EPO is doping, and riders lose their results."
+       "b": "Banned. Extra EPO is doping, and riders lose their results.",
+       "img": {
+        "src": "media/cards/human-enhancement-L5-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Training for weeks in the hills, high above the sea.",
@@ -1250,7 +1258,11 @@
       },
       {
        "f": "A cup of coffee before a race.",
-       "b": "Allowed. Coffee has not been on the banned list since 2004."
+       "b": "Allowed. Coffee has not been on the banned list since 2004.",
+       "img": {
+        "src": "media/cards/human-enhancement-L5-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A hearing aid worn during a race at the Deaflympics.",
@@ -1258,23 +1270,43 @@
       },
       {
        "f": "A running blade in a Paralympic T64 race.",
-       "b": "Allowed. Class T64 is for athletes with one leg affected below the knee."
+       "b": "Allowed. Class T64 is for athletes with one leg affected below the knee.",
+       "img": {
+        "src": "media/cards/human-enhancement-L5-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Markus Rehm's blade at the 2014 European Championships.",
-       "b": "Left out. The German federation did not pick him, saying the blade helped his take-off. Researchers later found a slower run-up but a different take-off, and the question is still argued."
+       "b": "Left out. The German federation did not pick him, saying the blade helped his take-off. Researchers later found a slower run-up but a different take-off, and the question is still argued.",
+       "img": {
+        "src": "media/cards/human-enhancement-L5-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A full-body swimsuit made of slippery plastic.",
-       "b": "Banned. From 1 January 2010, racing suits had to be woven cloth and cover less of the body."
+       "b": "Banned. From 1 January 2010, racing suits had to be woven cloth and cover less of the body.",
+       "img": {
+        "src": "media/cards/human-enhancement-L5-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pill that steadies an archer's hands.",
-       "b": "Banned. Beta blockers are banned in archery, in and out of competition."
+       "b": "Banned. Beta blockers are banned in archery, in and out of competition.",
+       "img": {
+        "src": "media/cards/human-enhancement-L5-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Eye surgery that sharpens a golfer's sight.",
-       "b": "Allowed. Eye surgery is not against the rules."
+       "b": "Allowed. Eye surgery is not against the rules.",
+       "img": {
+        "src": "media/cards/human-enhancement-L5-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An archer with no arms drawing the bow with her feet.",
@@ -1286,7 +1318,11 @@
       },
       {
        "f": "A tiny hidden motor inside a racing bicycle.",
-       "b": "Banned. Cycling's rules treat a hidden motor as cheating."
+       "b": "Banned. Cycling's rules treat a hidden motor as cheating.",
+       "img": {
+        "src": "media/cards/human-enhancement-L5-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Extra coaching paid for by a rich family.",

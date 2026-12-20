@@ -685,7 +685,11 @@
       },
       {
        "f": "A microwave oven warms last night's sambar.",
-       "b": "Microwaves. In an oven they shake the water in the food, and the shaking makes heat."
+       "b": "Microwaves. In an oven they shake the water in the food, and the shaking makes heat.",
+       "img": {
+        "src": "media/cards/what-is-light-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The oldest light in the universe is still arriving from every direction in the sky.",
@@ -713,15 +717,27 @@
       },
       {
        "f": "A diya flame lights up a dark room.",
-       "b": "Visible light. The hot flame gives out visible light as well as infrared."
+       "b": "Visible light. The hot flame gives out visible light as well as infrared.",
+       "img": {
+        "src": "media/cards/what-is-light-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A firefly flashes in the garden at night.",
-       "b": "Visible light. The firefly makes the light with a chemical reaction in her body."
+       "b": "Visible light. The firefly makes the light with a chemical reaction in her body.",
+       "img": {
+        "src": "media/cards/what-is-light-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A green leaf catches sunlight to make food.",
-       "b": "Visible light. Leaves use mostly the red and blue parts of visible light."
+       "b": "Visible light. Leaves use mostly the red and blue parts of visible light.",
+       "img": {
+        "src": "media/cards/what-is-light-L4-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You get sunburnt after a long day at the beach.",

@@ -697,7 +697,11 @@
      "items": [
       {
        "f": "An axolotl loses a front leg.",
-       "b": "1. REGROWS. A full leg grows back, with bones, muscles, nerves and toes."
+       "b": "1. REGROWS. A full leg grows back, with bones, muscles, nerves and toes.",
+       "img": {
+        "src": "media/cards/how-bodies-build-themselves-L5-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A house gecko drops their tail to escape a cat.",
@@ -713,11 +717,19 @@
       },
       {
        "f": "A chital stag sheds both antlers.",
-       "b": "1. REGROWS. A stag grows a full new pair of antlers, made of bone, every year."
+       "b": "1. REGROWS. A stag grows a full new pair of antlers, made of bone, every year.",
+       "img": {
+        "src": "media/cards/how-bodies-build-themselves-L5-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A starfish loses one arm.",
-       "b": "1. REGROWS. A new arm grows from the stump over some months."
+       "b": "1. REGROWS. A new arm grows from the stump over some months.",
+       "img": {
+        "src": "media/cards/how-bodies-build-themselves-L5-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A flatworm from a pond is cut in two.",
@@ -729,7 +741,11 @@
       },
       {
        "f": "A zebrafish loses the end of a fin.",
-       "b": "1. REGROWS. The fin grows back with its bony rays, usually within a few weeks."
+       "b": "1. REGROWS. The fin grows back with its bony rays, usually within a few weeks.",
+       "img": {
+        "src": "media/cards/how-bodies-build-themselves-L5-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A grown-up human loses a tooth from the second set.",
@@ -737,11 +753,19 @@
       },
       {
        "f": "A shark loses a tooth.",
-       "b": "1. REGROWS. Sharks grow new teeth all their lives, row behind row."
+       "b": "1. REGROWS. Sharks grow new teeth all their lives, row behind row.",
+       "img": {
+        "src": "media/cards/how-bodies-build-themselves-L5-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A crab loses a claw.",
-       "b": "1. REGROWS. A new claw appears at the next moults, small at first."
+       "b": "1. REGROWS. A new claw appears at the next moults, small at first.",
+       "img": {
+        "src": "media/cards/how-bodies-build-themselves-L5-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You graze the top layer of skin off your knee.",
@@ -757,7 +781,11 @@
       },
       {
        "f": "A zebrafish loses a piece of the heart.",
-       "b": "1. REGROWS. In about two months the missing heart muscle is replaced."
+       "b": "1. REGROWS. In about two months the missing heart muscle is replaced.",
+       "img": {
+        "src": "media/cards/how-bodies-build-themselves-L5-g2-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A hydra, a tiny pond animal, is cut into three pieces.",
@@ -765,7 +793,11 @@
       },
       {
        "f": "A grown frog loses a back leg.",
-       "b": "3. SCAR. Grown frogs do not regrow legs. In the clawed frog, only a plain spike of cartilage grows."
+       "b": "3. SCAR. Grown frogs do not regrow legs. In the clawed frog, only a plain spike of cartilage grows.",
+       "img": {
+        "src": "media/cards/how-bodies-build-themselves-L5-g2-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

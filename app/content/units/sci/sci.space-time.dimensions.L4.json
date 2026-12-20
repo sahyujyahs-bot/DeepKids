@@ -1024,11 +1024,19 @@
      "items": [
       {
        "f": "A bead sliding on a straight wire.",
-       "b": "1 number. The distance along the wire says where the bead is."
+       "b": "1 number. The distance along the wire says where the bead is.",
+       "img": {
+        "src": "media/cards/dimensions-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A train on a single straight track.",
-       "b": "1 number. The distance from the station fixes the train."
+       "b": "1 number. The distance from the station fixes the train.",
+       "img": {
+        "src": "media/cards/dimensions-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A house in a lane of houses, found by its door number.",
@@ -1036,7 +1044,11 @@
       },
       {
        "f": "A bird sitting on a thin straight branch.",
-       "b": "1 number. The distance along the branch fixes the bird."
+       "b": "1 number. The distance along the branch fixes the bird.",
+       "img": {
+        "src": "media/cards/dimensions-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A lift stopped at a floor of a tall building.",
@@ -1044,15 +1056,27 @@
       },
       {
        "f": "A paper clip on a taut straight string.",
-       "b": "1 number. The distance along the string is all that is needed."
+       "b": "1 number. The distance along the string is all that is needed.",
+       "img": {
+        "src": "media/cards/dimensions-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ship on the open sea.",
-       "b": "2 numbers, latitude and longitude. The sea's surface has two dimensions."
+       "b": "2 numbers, latitude and longitude. The sea's surface has two dimensions.",
+       "img": {
+        "src": "media/cards/dimensions-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A square on a chessboard.",
-       "b": "2 numbers, the row and the column."
+       "b": "2 numbers, the row and the column.",
+       "img": {
+        "src": "media/cards/dimensions-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A seat in a cinema hall on one floor.",
@@ -1060,7 +1084,11 @@
       },
       {
        "f": "An ant walking on a flat wall.",
-       "b": "2 numbers, how far along and how far up."
+       "b": "2 numbers, how far along and how far up.",
+       "img": {
+        "src": "media/cards/dimensions-L4-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A kite held on a taut string of fixed length. The string is straight.",
@@ -1068,19 +1096,35 @@
       },
       {
        "f": "A beetle on a hosepipe seen close up.",
-       "b": "2 numbers, how far along and how far round. From across the road the hosepipe looks like a line with 1."
+       "b": "2 numbers, how far along and how far round. From across the road the hosepipe looks like a line with 1.",
+       "img": {
+        "src": "media/cards/dimensions-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A fly somewhere in a room.",
-       "b": "3 numbers: how far along the wall, how far out and how high."
+       "b": "3 numbers: how far along the wall, how far out and how high.",
+       "img": {
+        "src": "media/cards/dimensions-L4-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A passenger aeroplane in the air.",
-       "b": "3 numbers: latitude, longitude and height."
+       "b": "3 numbers: latitude, longitude and height.",
+       "img": {
+        "src": "media/cards/dimensions-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A fish in a deep pond.",
-       "b": "3 numbers: two across the pond and one for depth."
+       "b": "3 numbers: two across the pond and one for depth.",
+       "img": {
+        "src": "media/cards/dimensions-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A kite on a loose line that can be let out or pulled in.",

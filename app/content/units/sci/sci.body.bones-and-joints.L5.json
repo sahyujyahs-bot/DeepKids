@@ -2067,7 +2067,11 @@
       },
       {
        "f": "A door swinging on its hinges.",
-       "b": "Hinge. The door swings one way only."
+       "b": "Hinge. The door swings one way only.",
+       "img": {
+        "src": "media/cards/bones-and-joints-L5-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sitting cross-legged, with the knees falling outwards.",
@@ -2079,7 +2083,11 @@
       },
       {
        "f": "A gate that opens in one direction only.",
-       "b": "Hinge. A hinge allows swing along one line."
+       "b": "Hinge. A hinge allows swing along one line.",
+       "img": {
+        "src": "media/cards/bones-and-joints-L5-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cricket ball rolling in every direction in a steel katori.",
@@ -2091,7 +2099,11 @@
       },
       {
        "f": "Opening and closing a laptop lid.",
-       "b": "Hinge. The lid swings one way."
+       "b": "Hinge. The lid swings one way.",
+       "img": {
+        "src": "media/cards/bones-and-joints-L5-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Bending your knee to sit down.",
@@ -2107,7 +2119,11 @@
       },
       {
        "f": "The plates of your skull, where they meet.",
-       "b": "Another kind. These joints do not move at all."
+       "b": "Another kind. These joints do not move at all.",
+       "img": {
+        "src": "media/cards/bones-and-joints-L5-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A Bharatanatyam dancer reaching wide with both arms.",
@@ -2131,7 +2147,11 @@
       },
       {
        "f": "Turning a doorknob with your hand.",
-       "b": "Pivot. The forearm bones roll one across the other."
+       "b": "Pivot. The forearm bones roll one across the other.",
+       "img": {
+        "src": "media/cards/bones-and-joints-L5-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Reaching behind your back to scratch between your shoulders.",

@@ -843,75 +843,147 @@
      "items": [
       {
        "f": "1. A banana leaf plate.",
-       "b": "Rots. It breaks down in a few weeks in damp soil."
+       "b": "Rots. It breaks down in a few weeks in damp soil.",
+       "img": {
+        "src": "media/cards/using-materials-L4-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "2. A steel katori.",
-       "b": "Remade. Steel can be melted and made into new things again and again. A katori can also be used for decades."
+       "b": "Remade. Steel can be melted and made into new things again and again. A katori can also be used for decades.",
+       "img": {
+        "src": "media/cards/using-materials-L4-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "3. A glass bottle.",
-       "b": "Remade. Glass can be melted and made into new bottles with little loss. It can also be washed and refilled."
+       "b": "Remade. Glass can be melted and made into new bottles with little loss. It can also be washed and refilled.",
+       "img": {
+        "src": "media/cards/using-materials-L4-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "4. A sheet of newspaper.",
-       "b": "It can rot or be remade. In damp soil it rots in weeks to months. It can also be pulped and made into paper a few times, getting weaker each time."
+       "b": "It can rot or be remade. In damp soil it rots in weeks to months. It can also be pulped and made into paper a few times, getting weaker each time.",
+       "img": {
+        "src": "media/cards/using-materials-L4-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "5. A thin plastic carry bag.",
-       "b": "Stays a very long time. It breaks into tiny pieces but does not rot. In some places it can be recycled."
+       "b": "Stays a very long time. It breaks into tiny pieces but does not rot. In some places it can be recycled.",
+       "img": {
+        "src": "media/cards/using-materials-L4-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "6. A cotton shirt.",
-       "b": "Rots, but slowly. In warm damp soil it can take months to years. Old cotton can also be shredded and made into new paper or cloth."
+       "b": "Rots, but slowly. In warm damp soil it can take months to years. Old cotton can also be shredded and made into new paper or cloth.",
+       "img": {
+        "src": "media/cards/using-materials-L4-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "7. A polyester shirt.",
-       "b": "Stays a very long time. It is a plastic, and it also sheds tiny threads called microplastics each time it is washed."
+       "b": "Stays a very long time. It is a plastic, and it also sheds tiny threads called microplastics each time it is washed.",
+       "img": {
+        "src": "media/cards/using-materials-L4-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "8. A sheet of kitchen aluminium foil.",
-       "b": "Remade. Aluminium can be melted and made into new things again and again. Clean foil is easier to recycle."
+       "b": "Remade. Aluminium can be melted and made into new things again and again. Clean foil is easier to recycle.",
+       "img": {
+        "src": "media/cards/using-materials-L4-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "9. A coconut shell.",
-       "b": "Rots, slowly. It is hard, so it can take many months to years. It can also be reused as a ladle or a bowl, or burned as fuel."
+       "b": "Rots, slowly. It is hard, so it can take many months to years. It can also be reused as a ladle or a bowl, or burned as fuel.",
+       "img": {
+        "src": "media/cards/using-materials-L4-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "10. A plastic water bottle made of PET.",
-       "b": "It can be remade, or it stays. In many places PET bottles are melted and made into new things. If nobody collects the bottle, experts say it stays for hundreds of years. Nobody has watched one for long enough to see it break down fully."
+       "b": "It can be remade, or it stays. In many places PET bottles are melted and made into new things. If nobody collects the bottle, experts say it stays for hundreds of years. Nobody has watched one for long enough to see it break down fully.",
+       "img": {
+        "src": "media/cards/using-materials-L4-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "11. A clay kullad.",
-       "b": "Stays, but harmlessly. Fired clay does not rot, and it breaks into clay pieces that join the soil. Archaeologists still dig up clay pieces from thousands of years ago."
+       "b": "Stays, but harmlessly. Fired clay does not rot, and it breaks into clay pieces that join the soil. Archaeologists still dig up clay pieces from thousands of years ago.",
+       "img": {
+        "src": "media/cards/using-materials-L4-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "12. A banana peel.",
-       "b": "Rots. It breaks down in days to weeks, and feeds the soil."
+       "b": "Rots. It breaks down in days to weeks, and feeds the soil.",
+       "img": {
+        "src": "media/cards/using-materials-L4-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "13. An iron nail.",
-       "b": "Rusts. In damp air it slowly turns to rust. It can also be collected as scrap and melted."
+       "b": "Rusts. In damp air it slowly turns to rust. It can also be collected as scrap and melted.",
+       "img": {
+        "src": "media/cards/using-materials-L4-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "14. A woollen sweater.",
-       "b": "Rots, slowly. Wool is made by sheep, so living things can break it down. It can take months to years."
+       "b": "Rots, slowly. Wool is made by sheep, so living things can break it down. It can take months to years.",
+       "img": {
+        "src": "media/cards/using-materials-L4-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "15. A foam cup.",
-       "b": "Stays a very long time. It is a plastic foam, and it breaks into tiny pieces but does not rot."
+       "b": "Stays a very long time. It is a plastic foam, and it breaks into tiny pieces but does not rot.",
+       "img": {
+        "src": "media/cards/using-materials-L4-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "16. A wooden spoon.",
-       "b": "Rots, slowly. It can take years in damp soil. A wooden spoon can also be reused for years in the kitchen."
+       "b": "Rots, slowly. It can take years in damp soil. A wooden spoon can also be reused for years in the kitchen.",
+       "img": {
+        "src": "media/cards/using-materials-L4-g2-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "17. A tin food can made of steel.",
-       "b": "Rusts and is remade. A steel can will rust in damp soil, and it can also be collected and melted into new steel."
+       "b": "Rusts and is remade. A steel can will rust in damp soil, and it can also be collected and melted into new steel.",
+       "img": {
+        "src": "media/cards/using-materials-L4-g2-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "18. A paper cup with a plastic lining.",
-       "b": "Tricky. The paper rots, but the thin plastic lining stays. It is hard to recycle because the two layers are stuck together."
+       "b": "Tricky. The paper rots, but the thin plastic lining stays. It is hard to recycle because the two layers are stuck together.",
+       "img": {
+        "src": "media/cards/using-materials-L4-g2-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "19. A leather chappal.",

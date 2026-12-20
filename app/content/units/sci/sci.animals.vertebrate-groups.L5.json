@@ -549,7 +549,11 @@
       },
       {
        "f": "A fish can drown.",
-       "b": "TRUE. A murrel or a climbing perch must gulp air. Held under water with no way up, she can drown."
+       "b": "TRUE. A murrel or a climbing perch must gulp air. Held under water with no way up, she can drown.",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Some snakes give birth to live young.",
@@ -573,7 +577,11 @@
       },
       {
        "f": "A platypus mother has no teats.",
-       "b": "TRUE. Her milk comes out through openings in the skin, and the babies take it from her fur."
+       "b": "TRUE. Her milk comes out through openings in the skin, and the babies take it from her fur.",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Your DNA holds broken instructions for making egg yolk.",
@@ -589,11 +597,19 @@
       },
       {
        "f": "The platypus stopped evolving millions of years ago.",
-       "b": "FALSE. Her branch gained new features, such as a bill that senses electric signals."
+       "b": "FALSE. Her branch gained new features, such as a bill that senses electric signals.",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A snake is a tetrapod, a four-limbed animal.",
-       "b": "TRUE. Her ancestors were lizards with four legs. The group is named for the ancestors."
+       "b": "TRUE. Her ancestors were lizards with four legs. The group is named for the ancestors.",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Warm water holds more dissolved oxygen than cold water.",
@@ -710,59 +726,115 @@
      "items": [
       {
        "f": "Whale shark",
-       "b": "Backbone > skeleton of cartilage"
+       "b": "Backbone > skeleton of cartilage",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rohu, a carp",
-       "b": "Backbone > bony skeleton > thin fan fins"
+       "b": "Backbone > bony skeleton > thin fan fins",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Seahorse",
-       "b": "Backbone > bony skeleton > thin fan fins"
+       "b": "Backbone > bony skeleton > thin fan fins",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Murrel, an air-breathing fish",
-       "b": "Backbone > bony skeleton > thin fan fins"
+       "b": "Backbone > bony skeleton > thin fan fins",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lungfish",
-       "b": "Backbone > bony skeleton > fleshy fins with bones"
+       "b": "Backbone > bony skeleton > fleshy fins with bones",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Bullfrog",
-       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amphibian"
+       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amphibian",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Caecilian, a legless amphibian",
-       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amphibian"
+       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amphibian",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "House gecko",
-       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > reptile and bird line > lizards and snakes"
+       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > reptile and bird line > lizards and snakes",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g2-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "King cobra",
-       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > reptile and bird line > lizards and snakes"
+       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > reptile and bird line > lizards and snakes",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mugger crocodile",
-       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > reptile and bird line > crocodiles and dinosaurs > crocodiles"
+       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > reptile and bird line > crocodiles and dinosaurs > crocodiles",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "House crow",
-       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > reptile and bird line > crocodiles and dinosaurs > birds"
+       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > reptile and bird line > crocodiles and dinosaurs > birds",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Penguin",
-       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > reptile and bird line > crocodiles and dinosaurs > birds"
+       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > reptile and bird line > crocodiles and dinosaurs > birds",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Platypus",
-       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > mammal line > egg-laying mammals"
+       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > mammal line > egg-laying mammals",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Echidna",
-       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > mammal line > egg-laying mammals"
+       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > mammal line > egg-laying mammals",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Kangaroo",
@@ -770,11 +842,19 @@
       },
       {
        "f": "Fruit bat",
-       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > mammal line > born alive > mammals with a full placenta"
+       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > mammal line > born alive > mammals with a full placenta",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g2-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Dolphin",
-       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > mammal line > born alive > mammals with a full placenta"
+       "b": "Backbone > bony skeleton > fleshy fins with bones > four limbs > amnion > mammal line > born alive > mammals with a full placenta",
+       "img": {
+        "src": "media/cards/vertebrate-groups-L5-g2-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Human",

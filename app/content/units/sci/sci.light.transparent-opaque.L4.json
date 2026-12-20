@@ -585,11 +585,19 @@
       },
       {
        "f": "Sunlight falls on a bathroom mirror.",
-       "b": "BOUNCES. A mirror sends back most of the light in one tidy direction, so you see a picture of yourself."
+       "b": "BOUNCES. A mirror sends back most of the light in one tidy direction, so you see a picture of yourself.",
+       "img": {
+        "src": "media/cards/transparent-opaque-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Light falls on a piece of black velvet.",
-       "b": "SOAKED UP. Black velvet takes in nearly all the light, and its energy warms the cloth a little."
+       "b": "SOAKED UP. Black velvet takes in nearly all the light, and its energy warms the cloth a little.",
+       "img": {
+        "src": "media/cards/transparent-opaque-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A torch shines through a sheet of butter paper.",
@@ -605,7 +613,11 @@
       },
       {
        "f": "Sunlight falls on fresh snow.",
-       "b": "SCATTERED. Snow is made of clear ice crystals. Light bounces about among them and comes back out in all directions, so snow looks white."
+       "b": "SCATTERED. Snow is made of clear ice crystals. Light bounces about among them and comes back out in all directions, so snow looks white.",
+       "img": {
+        "src": "media/cards/transparent-opaque-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Light falls on a thick sheet of black rubber.",
@@ -629,19 +641,35 @@
       },
       {
        "f": "Light falls on milk in a glass.",
-       "b": "SCATTERED. Tiny drops of fat and clumps of protein bounce the light in all directions. Milk looks white, and you cannot see through it."
+       "b": "SCATTERED. Tiny drops of fat and clumps of protein bounce the light in all directions. Milk looks white, and you cannot see through it.",
+       "img": {
+        "src": "media/cards/transparent-opaque-L4-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sunlight falls on a dark sunglass lens.",
-       "b": "SOAKED UP. A dark lens takes in more than half of the light and lets the rest through."
+       "b": "SOAKED UP. A dark lens takes in more than half of the light and lets the rest through.",
+       "img": {
+        "src": "media/cards/transparent-opaque-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Red light falls on a green leaf.",
-       "b": "SOAKED UP. A green leaf soaks up red light and uses its energy to make food. It sends back much of the green light, which is why it looks green."
+       "b": "SOAKED UP. A green leaf soaks up red light and uses its energy to make food. It sends back much of the green light, which is why it looks green.",
+       "img": {
+        "src": "media/cards/transparent-opaque-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sunlight falls on a white-painted wall.",
-       "b": "SCATTERED. The paint's tiny white grains bounce light in all directions, so the wall looks white from every side of the room."
+       "b": "SCATTERED. The paint's tiny white grains bounce light in all directions, so the wall looks white from every side of the room.",
+       "img": {
+        "src": "media/cards/transparent-opaque-L4-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Light reaches a pane of frosted glass in a bathroom window.",
@@ -653,7 +681,11 @@
       },
       {
        "f": "Wi-Fi radio waves meet a brick wall.",
-       "b": "PASSES ON. Much of the signal goes through, but weaker. A thick metal sheet would bounce it back or soak it up."
+       "b": "PASSES ON. Much of the signal goes through, but weaker. A thick metal sheet would bounce it back or soak it up.",
+       "img": {
+        "src": "media/cards/transparent-opaque-L4-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sunlight, low in the evening sky, falls on a calm pond.",

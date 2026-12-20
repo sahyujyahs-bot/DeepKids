@@ -1793,7 +1793,11 @@
       },
       {
        "f": "Tell the shop 'no gift wrap, please'.",
-       "b": "REFUSE. The wrapping is never made for you."
+       "b": "REFUSE. The wrapping is never made for you.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Say no to a printout that you can read on a screen.",
@@ -1801,7 +1805,11 @@
       },
       {
        "f": "Write on both sides of every page.",
-       "b": "REDUCE. You use half as much paper for the same writing."
+       "b": "REDUCE. You use half as much paper for the same writing.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Buy one big packet instead of ten small sachets.",
@@ -1825,7 +1833,11 @@
       },
       {
        "f": "Pass your textbook to the next child.",
-       "b": "REUSE. The book keeps its job."
+       "b": "REUSE. The book keeps its job.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Take a goli soda bottle back to be washed and refilled.",
@@ -1837,7 +1849,11 @@
       },
       {
        "f": "Refill the same water bottle every day.",
-       "b": "REUSE. It is the same bottle with the same job."
+       "b": "REUSE. It is the same bottle with the same job.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Paint an old bottle and use it as a flower vase.",
@@ -1845,15 +1861,27 @@
       },
       {
        "f": "Turn a cracked bucket into a plant pot.",
-       "b": "REPURPOSE. The bucket is still whole, with a new job."
+       "b": "REPURPOSE. The bucket is still whole, with a new job.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Stitch old saris into a kantha quilt.",
-       "b": "REPURPOSE. The cloth is kept whole, with a new job."
+       "b": "REPURPOSE. The cloth is kept whole, with a new job.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L4-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fold a used sheet into an envelope.",
-       "b": "REPURPOSE. The sheet is not broken down. It does a new job."
+       "b": "REPURPOSE. The sheet is not broken down. It does a new job.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L4-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Make a mask from newspaper strips and paste.",
@@ -1861,7 +1889,11 @@
       },
       {
        "f": "Give clean, dry newspapers to the scrap dealer.",
-       "b": "RECYCLE. The paper will be broken down into fibres and made into new paper."
+       "b": "RECYCLE. The paper will be broken down into fibres and made into new paper.",
+       "img": {
+        "src": "media/cards/reduce-reuse-recycle-L4-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Hand an empty aluminium can to be melted down.",

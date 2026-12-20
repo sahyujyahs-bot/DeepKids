@@ -1143,19 +1143,35 @@
       },
       {
        "f": "Wear chappals or shoes with grip.",
-       "b": "PROTECT. A better grip helps you stay up on a wet floor, but the wet floor remains."
+       "b": "PROTECT. A better grip helps you stay up on a wet floor, but the wet floor remains.",
+       "img": {
+        "src": "media/cards/safe-practical-work-L4-g1-1-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Wear a cap and keep to the shade.",
-       "b": "PROTECT. A cap guards your head from the Sun, but the Sun is still there."
+       "b": "PROTECT. A cap guards your head from the Sun, but the Sun is still there.",
+       "img": {
+        "src": "media/cards/safe-practical-work-L4-g1-1-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Wear a plastic apron.",
-       "b": "PROTECT. The apron guards clothes and skin, and the hazard is still there."
+       "b": "PROTECT. The apron guards clothes and skin, and the hazard is still there.",
+       "img": {
+        "src": "media/cards/safe-practical-work-L4-g1-1-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Wear glasses or goggles to guard your eyes.",
-       "b": "PROTECT. Goggles can slip, and the hazard is still in front of you."
+       "b": "PROTECT. Goggles can slip, and the hazard is still in front of you.",
+       "img": {
+        "src": "media/cards/safe-practical-work-L4-g1-1-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

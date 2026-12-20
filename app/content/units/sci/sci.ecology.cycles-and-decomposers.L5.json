@@ -691,11 +691,19 @@
       },
       {
        "f": "Torn newspaper",
-       "b": "Brown. Paper is made from wood, so it is nearly all carbon-rich fibre."
+       "b": "Brown. Paper is made from wood, so it is nearly all carbon-rich fibre.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L5-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cardboard egg tray, torn up",
-       "b": "Brown. Cardboard is thick paper. Tear it small so that decomposers can reach it."
+       "b": "Brown. Cardboard is thick paper. Tear it small so that decomposers can reach it.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L5-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Coconut fibre from the husk",
@@ -703,11 +711,19 @@
       },
       {
        "f": "Sawdust from a carpenter",
-       "b": "Brown. Wood has a great deal of carbon and very little nitrogen."
+       "b": "Brown. Wood has a great deal of carbon and very little nitrogen.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L5-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Dry paddy straw",
-       "b": "Brown. The grain took most of the plant's nitrogen. The dry straw is mostly carbon."
+       "b": "Brown. The grain took most of the plant's nitrogen. The dry straw is mostly carbon.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L5-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Vegetable peels",
@@ -723,7 +739,11 @@
       },
       {
        "f": "Flowers from an old garland",
-       "b": "Green. Fresh petals are soft and wet. Take out the thread first."
+       "b": "Green. Fresh petals are soft and wet. Take out the thread first.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L5-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fresh grass cuttings",
@@ -731,11 +751,19 @@
       },
       {
        "f": "Used coffee powder from the filter",
-       "b": "Green. The colour is brown, but used coffee powder is wet and rich in nitrogen."
+       "b": "Green. The colour is brown, but used coffee powder is wet and rich in nitrogen.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L5-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plastic milk packet",
-       "b": "Keep out. Very few decomposers have enzymes for plastic. It stays for hundreds of years."
+       "b": "Keep out. Very few decomposers have enzymes for plastic. It stays for hundreds of years.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L5-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A broken glass bangle",
@@ -743,7 +771,11 @@
       },
       {
        "f": "Leftover oily curry",
-       "b": "Keep out of a small home bin. Oil coats the pieces and keeps air out, and the smell brings rats."
+       "b": "Keep out of a small home bin. Oil coats the pieces and keeps air out, and the smell brings rats.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L5-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Fish bones and meat scraps",
@@ -751,7 +783,11 @@
       },
       {
        "f": "A used battery",
-       "b": "Keep out. A battery holds metals that poison soil life. Give it to a battery collection point."
+       "b": "Keep out. A battery holds metals that poison soil life. Give it to a battery collection point.",
+       "img": {
+        "src": "media/cards/cycles-and-decomposers-L5-g2-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Dog or cat droppings",

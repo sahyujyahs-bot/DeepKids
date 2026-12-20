@@ -1778,7 +1778,11 @@
      "items": [
       {
        "f": "Formula: H2O",
-       "b": "Pair 1"
+       "b": "Pair 1",
+       "img": {
+        "src": "media/cards/molecules-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Clue: one oxygen joined to two hydrogens in a bent shape",
@@ -1786,7 +1790,11 @@
       },
       {
        "f": "Formula: CO2",
-       "b": "Pair 2"
+       "b": "Pair 2",
+       "img": {
+        "src": "media/cards/molecules-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Clue: the gas you breathe out, with two double bonds on one carbon",
@@ -1794,7 +1802,11 @@
       },
       {
        "f": "Formula: CH4",
-       "b": "Pair 3"
+       "b": "Pair 3",
+       "img": {
+        "src": "media/cards/molecules-L4-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Clue: the main gas of gobar gas, four hydrogens on one carbon",
@@ -1802,7 +1814,11 @@
       },
       {
        "f": "Formula: NH3",
-       "b": "Pair 4"
+       "b": "Pair 4",
+       "img": {
+        "src": "media/cards/molecules-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Clue: one nitrogen with three hydrogens, each bond counted",
@@ -1810,7 +1826,11 @@
       },
       {
        "f": "Formula: O2",
-       "b": "Pair 5"
+       "b": "Pair 5",
+       "img": {
+        "src": "media/cards/molecules-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Clue: the gas in air that keeps a fire going, two atoms joined by a double bond",
@@ -1818,7 +1838,11 @@
       },
       {
        "f": "Formula: N2",
-       "b": "Pair 6"
+       "b": "Pair 6",
+       "img": {
+        "src": "media/cards/molecules-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Clue: about 78 of every 100 molecules in air, two atoms joined by three bonds",
@@ -1826,7 +1850,11 @@
       },
       {
        "f": "Formula: O3",
-       "b": "Pair 7"
+       "b": "Pair 7",
+       "img": {
+        "src": "media/cards/molecules-L4-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Clue: three oxygen atoms with a sharp smell, which absorbs harmful sunlight high in the air",
@@ -1834,7 +1862,11 @@
       },
       {
        "f": "Formula: C3H8",
-       "b": "Pair 8"
+       "b": "Pair 8",
+       "img": {
+        "src": "media/cards/molecules-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Clue: three carbons in a chain, a gas in a cooking cylinder",
@@ -1866,7 +1898,11 @@
       },
       {
        "f": "Formula: NaCl",
-       "b": "Pair 12"
+       "b": "Pair 12",
+       "img": {
+        "src": "media/cards/molecules-L4-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Clue: salt, which is a stack of charged atoms and not a molecule",

@@ -592,11 +592,19 @@
      "items": [
       {
        "f": "A triangle with three equal sides.",
-       "b": "6. Three turns (counting no turn) and three flips."
+       "b": "6. Three turns (counting no turn) and three flips.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A square.",
-       "b": "8. Four turns and four flips."
+       "b": "8. Four turns and four flips.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L4-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rectangle that is not a square, such as a playing card.",
@@ -604,7 +612,11 @@
       },
       {
        "f": "A regular pentagon, with five equal sides.",
-       "b": "10. Five turns and five flips."
+       "b": "10. Five turns and five flips.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A regular hexagon, like one cell of a honeycomb.",
@@ -612,7 +624,11 @@
       },
       {
        "f": "A triangle with three sides of different lengths.",
-       "b": "1. Only the do-nothing move. No turn and no flip fits."
+       "b": "1. Only the do-nothing move. No turn and no flip fits.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L4-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A triangle with two equal sides, but not three, like a Christmas tree outline.",
@@ -632,31 +648,59 @@
       },
       {
        "f": "A circle, such as a katori lid.",
-       "b": "Endless. Every turn fits, and every flip over a line through the centre fits."
+       "b": "Endless. Every turn fits, and every flip over a line through the centre fits.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A regular octagon, like a stop sign.",
-       "b": "16. Eight turns and eight flips."
+       "b": "16. Eight turns and eight flips.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A plus sign with four equal arms.",
-       "b": "8. Four turns and four flips."
+       "b": "8. Four turns and four flips.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L4-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The capital letter H in plain, even lettering.",
-       "b": "4. No turn, a half turn, a flip down the middle and a flip across the middle."
+       "b": "4. No turn, a half turn, a flip down the middle and a flip across the middle.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L4-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The capital letter A in plain, even lettering.",
-       "b": "2. The do-nothing move and a flip down the middle."
+       "b": "2. The do-nothing move and a flip down the middle.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L4-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The capital letter F.",
-       "b": "1. Only the do-nothing move. Its mirror twin is a different letter."
+       "b": "1. Only the do-nothing move. Its mirror twin is a different letter.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L4-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The capital letter S.",
-       "b": "2. The do-nothing move and a half turn. It has no flip that fits."
+       "b": "2. The do-nothing move and a half turn. It has no flip that fits.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A long oval, like a rugby ball seen from the side.",
@@ -664,7 +708,11 @@
       },
       {
        "f": "A five-petalled periwinkle flower with all petals alike.",
-       "b": "10. Five turns and five flips."
+       "b": "10. Five turns and five flips.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L4-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A three-bladed ceiling fan with its blades all twisted the same way.",
@@ -676,11 +724,19 @@
       },
       {
        "f": "A regular five-pointed star.",
-       "b": "10. Five turns and five flips."
+       "b": "10. Five turns and five flips.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L4-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An ideal six-armed snowflake with six matching arms.",
-       "b": "12. Six turns and six flips."
+       "b": "12. Six turns and six flips.",
+       "img": {
+        "src": "media/cards/symmetry-in-nature-L4-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The outline of your right hand with the fingers spread.",

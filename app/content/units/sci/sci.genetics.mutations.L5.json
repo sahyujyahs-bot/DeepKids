@@ -1844,11 +1844,19 @@
      "items": [
       {
        "f": "Red rice: strong against Flood and Pest attack.",
-       "b": "Made-up variety. A field of Red rice harvests when the year brings Flood or Pest attack."
+       "b": "Made-up variety. A field of Red rice harvests when the year brings Flood or Pest attack.",
+       "img": {
+        "src": "media/cards/mutations-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Black rice: strong against Flood and Salty water.",
-       "b": "Made-up variety. A field of Black rice harvests when the year brings Flood or Salty water."
+       "b": "Made-up variety. A field of Black rice harvests when the year brings Flood or Salty water.",
+       "img": {
+        "src": "media/cards/mutations-L5-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tall rice: strong against Dry year and Pest attack.",
@@ -1860,7 +1868,11 @@
       },
       {
        "f": "Purple rice: strong against Flood and Dry year.",
-       "b": "Made-up variety. A field of Purple rice harvests when the year brings Flood or Dry year."
+       "b": "Made-up variety. A field of Purple rice harvests when the year brings Flood or Dry year.",
+       "img": {
+        "src": "media/cards/mutations-L5-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Gold rice: strong against Pest attack and Salty water.",

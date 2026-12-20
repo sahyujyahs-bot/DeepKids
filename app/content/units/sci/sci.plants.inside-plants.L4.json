@@ -1011,7 +1011,11 @@
      "items": [
       {
        "f": "Part: Cell wall.",
-       "b": "Set 1: Cell wall. This card names the part."
+       "b": "Set 1: Cell wall. This card names the part.",
+       "img": {
+        "src": "media/cards/inside-plants-L4-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Job: Holds the cell firm. It is built from cellulose.",
@@ -1019,11 +1023,19 @@
       },
       {
        "f": "Place: Outside the membrane of every plant cell.",
-       "b": "Set 1: Cell wall. This card gives the place."
+       "b": "Set 1: Cell wall. This card gives the place.",
+       "img": {
+        "src": "media/cards/inside-plants-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Part: Vacuole.",
-       "b": "Set 2: Vacuole. This card names the part."
+       "b": "Set 2: Vacuole. This card names the part.",
+       "img": {
+        "src": "media/cards/inside-plants-L4-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Job: Holds watery sap. When it is full, it presses the cell tight.",
@@ -1035,31 +1047,59 @@
       },
       {
        "f": "Part: Chloroplast.",
-       "b": "Set 3: Chloroplast. This card names the part."
+       "b": "Set 3: Chloroplast. This card names the part.",
+       "img": {
+        "src": "media/cards/inside-plants-L4-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Job: Uses sunlight to make sugar.",
-       "b": "Set 3: Chloroplast. This card gives the job."
+       "b": "Set 3: Chloroplast. This card gives the job.",
+       "img": {
+        "src": "media/cards/inside-plants-L4-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Place: Small green bodies inside leaf cells.",
-       "b": "Set 3: Chloroplast. This card gives the place."
+       "b": "Set 3: Chloroplast. This card gives the place.",
+       "img": {
+        "src": "media/cards/inside-plants-L4-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Part: Nucleus.",
-       "b": "Set 4: Nucleus. This card names the part."
+       "b": "Set 4: Nucleus. This card names the part.",
+       "img": {
+        "src": "media/cards/inside-plants-L4-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Job: Holds the cell's instructions in DNA.",
-       "b": "Set 4: Nucleus. This card gives the job."
+       "b": "Set 4: Nucleus. This card gives the job.",
+       "img": {
+        "src": "media/cards/inside-plants-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Place: A rounded body in the cytoplasm.",
-       "b": "Set 4: Nucleus. This card gives the place."
+       "b": "Set 4: Nucleus. This card gives the place.",
+       "img": {
+        "src": "media/cards/inside-plants-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Part: Guard cells.",
-       "b": "Set 5: Guard cells. This card names the part."
+       "b": "Set 5: Guard cells. This card names the part.",
+       "img": {
+        "src": "media/cards/inside-plants-L4-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Job: Open and close a pore by swelling and going slack.",
@@ -1071,7 +1111,11 @@
       },
       {
        "f": "Part: Xylem.",
-       "b": "Set 6: Xylem. This card names the part."
+       "b": "Set 6: Xylem. This card names the part.",
+       "img": {
+        "src": "media/cards/inside-plants-L4-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Job: Carries water and minerals up from the roots.",
@@ -1083,7 +1127,11 @@
       },
       {
        "f": "Part: Phloem.",
-       "b": "Set 7: Phloem. This card names the part."
+       "b": "Set 7: Phloem. This card names the part.",
+       "img": {
+        "src": "media/cards/inside-plants-L4-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Job: Carries sugar to where the plant needs it.",
@@ -1095,7 +1143,11 @@
       },
       {
        "f": "Part: Cuticle.",
-       "b": "Set 8: Cuticle. This card names the part."
+       "b": "Set 8: Cuticle. This card names the part.",
+       "img": {
+        "src": "media/cards/inside-plants-L4-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Job: A waxy coat that slows the loss of water.",

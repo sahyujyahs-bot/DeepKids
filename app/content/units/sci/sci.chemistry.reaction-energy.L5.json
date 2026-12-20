@@ -3445,23 +3445,43 @@
      "items": [
       {
        "f": "Cooking gas burning on a stove",
-       "b": "Gives out heat. A chemical reaction. The new bonds give out more energy than the old bonds took."
+       "b": "Gives out heat. A chemical reaction. The new bonds give out more energy than the old bonds took.",
+       "img": {
+        "src": "media/cards/reaction-energy-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A diya burning with ghee",
-       "b": "Gives out heat and light. A chemical reaction. The ghee joins with oxygen from the air."
+       "b": "Gives out heat and light. A chemical reaction. The ghee joins with oxygen from the air.",
+       "img": {
+        "src": "media/cards/reaction-energy-L5-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Camphor burning on an aarti plate",
-       "b": "Gives out heat and light. A chemical reaction with oxygen."
+       "b": "Gives out heat and light. A chemical reaction with oxygen.",
+       "img": {
+        "src": "media/cards/reaction-energy-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Firewood burning in a chulha",
-       "b": "Gives out heat and light. A chemical reaction with oxygen."
+       "b": "Gives out heat and light. A chemical reaction with oxygen.",
+       "img": {
+        "src": "media/cards/reaction-energy-L5-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An iron nail rusting in damp air",
-       "b": "Gives out heat, but so slowly that you cannot feel it. A chemical reaction."
+       "b": "Gives out heat, but so slowly that you cannot feel it. A chemical reaction.",
+       "img": {
+        "src": "media/cards/reaction-energy-L5-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A hand warmer pouch after the wrapper is opened",
@@ -3477,7 +3497,11 @@
       },
       {
        "f": "Water freezing into ice in a tray",
-       "b": "Gives out heat. A physical change, with no new substance. The freezer carries the heat away."
+       "b": "Gives out heat. A physical change, with no new substance. The freezer carries the heat away.",
+       "img": {
+        "src": "media/cards/reaction-energy-L5-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Steam turning back into drops on a pan lid",
@@ -3485,15 +3509,27 @@
       },
       {
        "f": "A matchstick burning after the strike",
-       "b": "Gives out heat and light. A chemical reaction. The heat of the first part pushes the next part over the hump."
+       "b": "Gives out heat and light. A chemical reaction. The heat of the first part pushes the next part over the hump.",
+       "img": {
+        "src": "media/cards/reaction-energy-L5-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A candle burning",
-       "b": "Gives out heat and light. A chemical reaction. The wax joins with oxygen."
+       "b": "Gives out heat and light. A chemical reaction. The wax joins with oxygen.",
+       "img": {
+        "src": "media/cards/reaction-energy-L5-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Baking soda stirred into vinegar",
-       "b": "Takes in heat. A chemical reaction. The tumbler should feel a little cooler."
+       "b": "Takes in heat. A chemical reaction. The tumbler should feel a little cooler.",
+       "img": {
+        "src": "media/cards/reaction-energy-L5-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ice melting in your palm",
@@ -3521,7 +3557,11 @@
       },
       {
        "f": "Water boiling into steam in a pan",
-       "b": "Takes in heat from the stove all the time. A physical change."
+       "b": "Takes in heat from the stove all the time. A physical change.",
+       "img": {
+        "src": "media/cards/reaction-energy-L5-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Limestone heated in a hot kiln to make quicklime",
@@ -3533,11 +3573,19 @@
       },
       {
        "f": "Wet clothes drying on a line",
-       "b": "Takes in heat from the clothes and the air. A physical change called evaporation."
+       "b": "Takes in heat from the clothes and the air. A physical change called evaporation.",
+       "img": {
+        "src": "media/cards/reaction-energy-L5-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ghee melting in a warm pan",
-       "b": "Takes in heat. A physical change. It is still ghee."
+       "b": "Takes in heat. A physical change. It is still ghee.",
+       "img": {
+        "src": "media/cards/reaction-energy-L5-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

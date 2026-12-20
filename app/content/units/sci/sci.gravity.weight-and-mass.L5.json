@@ -662,31 +662,59 @@
      "items": [
       {
        "f": "Pluto",
-       "b": "0.6 newtons for each kilogram. A child with a mass of 30 kilograms would weigh about 18 newtons."
+       "b": "0.6 newtons for each kilogram. A child with a mass of 30 kilograms would weigh about 18 newtons.",
+       "img": {
+        "src": "media/cards/weight-and-mass-L5-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Titan, a moon of Saturn",
-       "b": "1.4 newtons for each kilogram. A child with a mass of 30 kilograms would weigh about 42 newtons."
+       "b": "1.4 newtons for each kilogram. A child with a mass of 30 kilograms would weigh about 42 newtons.",
+       "img": {
+        "src": "media/cards/weight-and-mass-L5-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Moon",
-       "b": "1.6 newtons for each kilogram. A child with a mass of 30 kilograms would weigh about 48 newtons."
+       "b": "1.6 newtons for each kilogram. A child with a mass of 30 kilograms would weigh about 48 newtons.",
+       "img": {
+        "src": "media/cards/weight-and-mass-L5-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Io, a moon of Jupiter",
-       "b": "1.8 newtons for each kilogram. A child with a mass of 30 kilograms would weigh about 54 newtons."
+       "b": "1.8 newtons for each kilogram. A child with a mass of 30 kilograms would weigh about 54 newtons.",
+       "img": {
+        "src": "media/cards/weight-and-mass-L5-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mars",
-       "b": "3.7 newtons for each kilogram. A child with a mass of 30 kilograms would weigh about 111 newtons."
+       "b": "3.7 newtons for each kilogram. A child with a mass of 30 kilograms would weigh about 111 newtons.",
+       "img": {
+        "src": "media/cards/weight-and-mass-L5-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Venus",
-       "b": "8.9 newtons for each kilogram. A child with a mass of 30 kilograms would weigh about 267 newtons."
+       "b": "8.9 newtons for each kilogram. A child with a mass of 30 kilograms would weigh about 267 newtons.",
+       "img": {
+        "src": "media/cards/weight-and-mass-L5-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The Earth",
-       "b": "9.8 newtons for each kilogram. A child with a mass of 30 kilograms would weigh about 290 newtons."
+       "b": "9.8 newtons for each kilogram. A child with a mass of 30 kilograms would weigh about 290 newtons.",
+       "img": {
+        "src": "media/cards/weight-and-mass-L5-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Saturn, at the cloud tops (a star: no solid ground)",

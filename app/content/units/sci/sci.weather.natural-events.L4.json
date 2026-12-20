@@ -1812,11 +1812,19 @@
       },
       {
        "f": "Keep away from fallen wires and electric poles.",
-       "b": "DURING. Wet ground and water carry electricity."
+       "b": "DURING. Wet ground and water carry electricity.",
+       "img": {
+        "src": "media/cards/natural-events-L4-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Call 112 if someone is hurt or trapped.",
-       "b": "DURING. 112 is the one emergency number, and it works from any phone."
+       "b": "DURING. 112 is the one emergency number, and it works from any phone.",
+       "img": {
+        "src": "media/cards/natural-events-L4-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Stay inside a strong building, away from windows, in a cyclone.",
@@ -1836,7 +1844,11 @@
       },
       {
        "f": "Drink only boiled or treated water.",
-       "b": "AFTER. Floodwater carries germs that can get into drinking water."
+       "b": "AFTER. Floodwater carries germs that can get into drinking water.",
+       "img": {
+        "src": "media/cards/natural-events-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Wash your hands well after touching floodwater or mud.",

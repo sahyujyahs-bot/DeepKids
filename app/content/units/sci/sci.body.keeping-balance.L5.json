@@ -638,7 +638,11 @@
       },
       {
        "f": "Level: the temperature inside a fridge.",
-       "b": "This card belongs to the Fridge loop."
+       "b": "This card belongs to the Fridge loop.",
+       "img": {
+        "src": "media/cards/keeping-balance-L5-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sensor: the thermostat's thin sensing tube on the inside wall.",
@@ -658,7 +662,11 @@
       },
       {
        "f": "Sensor: the float that rides on the water.",
-       "b": "This card belongs to the Flush tank loop."
+       "b": "This card belongs to the Flush tank loop.",
+       "img": {
+        "src": "media/cards/keeping-balance-L5-g1-0-25.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Control: the arm that joins the float to the tap.",
@@ -670,7 +678,11 @@
       },
       {
        "f": "Level: the temperature of an iron's base plate.",
-       "b": "This card belongs to the Electric iron loop."
+       "b": "This card belongs to the Electric iron loop.",
+       "img": {
+        "src": "media/cards/keeping-balance-L5-g1-0-28.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sensor: the bimetallic strip, which bends as it heats.",
@@ -682,7 +694,11 @@
       },
       {
        "f": "Effector: the heating coil inside the base plate.",
-       "b": "This card belongs to the Electric iron loop."
+       "b": "This card belongs to the Electric iron loop.",
+       "img": {
+        "src": "media/cards/keeping-balance-L5-g1-0-31.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

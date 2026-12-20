@@ -1148,11 +1148,19 @@
       },
       {
        "f": "The bacterial genome printed from chemicals in 2010.",
-       "b": "Printed a genome. All 1,080,000 letters were made in a machine."
+       "b": "Printed a genome. All 1,080,000 letters were made in a machine.",
+       "img": {
+        "src": "media/cards/synthetic-life-L5-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The cell with 473 genes, published in 2016.",
-       "b": "Printed a genome. The small genome was built from chemicals after genes were knocked out."
+       "b": "Printed a genome. The small genome was built from chemicals after genes were knocked out.",
+       "img": {
+        "src": "media/cards/synthetic-life-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "All sixteen chromosomes of bakers' yeast, redesigned and rebuilt.",
@@ -1168,7 +1176,11 @@
       },
       {
        "f": "A glowing jellyfish gene put into a mouse.",
-       "b": "Moved a gene. One gene for a glowing protein was added."
+       "b": "Moved a gene. One gene for a glowing protein was added.",
+       "img": {
+        "src": "media/cards/synthetic-life-L5-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The new seventeenth yeast chromosome that no yeast ever had.",
