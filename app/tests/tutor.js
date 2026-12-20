@@ -347,6 +347,13 @@ const ID = "sci.food.healthy-food.L1";
     "the same picture is not shown twice, and a picture card keeps no buttons",
     await p.evaluate((n) => TUT.chat.at(-1).show.length === 0 && !/<button/.test(tutPicHtml(n)), pic[0]),
   );
+  ok(
+    "only the picture is shown, never the card's words",
+    await p.evaluate((n) => {
+      const h = tutPicHtml(n);
+      return /<img|<svg|<table|<figure/.test(h) && !/fxtxt|<h2|<p>/.test(h);
+    }, pic[0]),
+  );
   // equations written in a card's words are found, marked for IAm, and shown large
   const eq = await p.evaluate(() => {
     const t = (h) => tutEqs({ html: h });

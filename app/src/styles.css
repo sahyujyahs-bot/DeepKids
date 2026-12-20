@@ -9747,6 +9747,10 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   border-color: var(--peri);
 }
 .tutpic {
+  white-space: normal;
+}
+.tutpic table {
+  display: block;
   overflow-x: auto;
 }
 .tutpic img,
