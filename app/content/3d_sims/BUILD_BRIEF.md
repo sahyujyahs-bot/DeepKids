@@ -33,6 +33,9 @@ All files are in `app/src/js/`; their functions are global, so just call them. R
 - `12-sims-life.js`: `labelledViewer` (turn a thing, tap a part for its name and job) and small helpers (`lifeFlow` moving dots, `lifeMat`, `lifeMesh`, `lifeButtons`).
 - `12-sims-mechanics.js`: `pendulum*`, `beam*`, `gear*`, `mechText` (a text panel that can change).
 - `12-sims-seasons.js` and `12-sims-sky.js`: Earth, Sun and Moon drawing and orbit helpers.
+- Batch 2 added: `12-sims-waves.js` (wave engine: `wave*`), `12-sims-electric.js` (circuit builder: `circuitSolve`, `circuitDraw`, `staticDrag`), `12-sims-atoms.js` (`ELEMENTS`, `moleculeBuild`, `latticeBuild`, `atomTap`), `12-sims-earth.js`, `12-sims-body.js` (`bodyDots`, `bodyHold`), `12-sims-plants.js` (`plantFlower`), `12-sims-heat.js`, `12-sims-bones.js`. Read the header comment of the file before using a piece.
+- Use `mktemp -d` for your own screenshot and scratch files; the shared scratchpad is wiped by other helpers. Do not commit built files (`app/build/template.html`, `app/units/*.json`, `web/public`); commit only your own two files (`12-sims-<group>.js`, `content/sims/map-<group>.json`).
+- On a phone the picture is only about 268 px wide: draw big, keep names short, keep on-screen text to 2 or 3 short sentences (children aged 6 to 10).
 If you need to change one of these, do not edit it: copy what you need into your own file, and tell me in your report.
 
 ## The engine in short (`12-sim-engine.js`)
