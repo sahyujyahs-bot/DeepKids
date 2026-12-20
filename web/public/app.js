@@ -51004,7 +51004,7 @@ ${M.sum ? `Where you got to last time: ${M.sum}` : ""}
 ${start && M.tail?.length ? `How that sitting ended:\n${M.tail.map((m) => (m.r === "me" ? "Child: " : "You: ") + m.t).join("\n")}\n` : ""}${carry ? "\nThe child is listening. Carry straight on from where you stopped, without greeting them again." : ""}${start ? (M.sum ? "\nThey are back for another sitting. Welcome them back in a sentence, say in a few words where you got to, and carry on teaching from the first part that isn't done. Don't repeat a question you already asked." : '\nThis is the first sitting. Begin your reply with exactly these words: "Hello {name}, I am IAm." Then one warm sentence about what you will explore, and begin with PART 1.') : ""}
 
 Talk so far:
-${talk || "(nothing yet)"}
+${talk || "(nothing yet)"}${T.cut ? `\n(You were cut off. You had said: "${T.cut.said}". You had not yet said: "${T.cut.rest}". Answer what the child says now, then pick up again from where you stopped, without repeating what you already said.)` : ""}
 ${said ? `Child: ${said}` : ""}
 
 ${TUT_FORMAT}`;
@@ -51049,12 +51049,15 @@ async function tutTurn(said, start = false, carry = false) {
   T.more = false;
   T.live = null;
   let spoken = -1;
+  if (said) tutCut(T.say || T.held);
+  T.held = T.paused = null;
   tutStopTalk();
   if (said) T.chat.push({ r: "me", t: said });
   tutDraw();
   try {
     if (!SAMPLE) throw Object.assign(new Error(), { code: "none" });
     const [context, input] = tutPrompt(said, start, carry);
+    T.cut = null;
     // the AI now and then answers with nothing; ask once more before giving up
     let r;
     for (let tries = 0; tries < 2 && !r?.say.trim(); tries++) {
@@ -51115,8 +51118,10 @@ function tutLive(text) {
   if (!T.live) {
     T.chat.push({ r: "ai", t: say, show: [] });
     T.live = { i: T.chat.length - 1 };
-    if (!S.tutorMute && "speechSynthesis" in window)
-      T.live.sy = T.say = { i: T.live.i, shown: 0, parts: [], at: 0, base: 0, clips: {}, open: true, idle: true };
+    if (!S.tutorMute && "speechSynthesis" in window) {
+      T.live.sy = { i: T.live.i, shown: 0, parts: [], at: 0, base: 0, clips: {}, open: true, idle: true };
+      T[T.paused ? "held" : "say"] = T.live.sy;
+    }
     tutDraw();
   }
   T.chat[T.live.i].t = say;
@@ -51152,6 +51157,7 @@ function tutLiveEnd() {
     sy = T.live.sy,
     i = T.live.i;
   T.live = null;
+  if (sy && T.held === sy) return; // paused: the rest is said when he is let go on
   if (!sy || T.say !== sy) return tutAfterTalk();
   sy.open = false;
   tutFeed(sy, tutName(T.chat[i].t));
@@ -51179,6 +51185,71 @@ function tutDraw() {
   box.scrollTop = 1e9;
   d.classList.toggle("iamthink", T.busy);
   tutCredits();
+  tutPauseDraw();
+}
+// Pause: IAm stops talking and the words stop appearing, and he picks up from the same sentence when the child taps Play, or comes
+// back to the app. If the child says something while he is paused, he answers it first and then carries on from where he stopped.
+function tutPause(auto) {
+  const T = TUT,
+    sy = T?.say;
+  if (!T || T.paused) return;
+  T.paused = auto === true ? "auto" : "hand";
+  if (sy) {
+    T.held = sy;
+    T.say = null;
+    clearInterval(sy.tick);
+    clearTimeout(sy.wait);
+    clearTimeout(sy.dog);
+    T.audio?.pause();
+    if ("speechSynthesis" in window) speechSynthesis.cancel();
+  }
+  tutStopListen();
+  tutPauseDraw();
+}
+function tutResume() {
+  const T = TUT,
+    sy = T?.held;
+  if (!T?.paused) return;
+  T.paused = T.held = null;
+  tutPauseDraw();
+  if (!sy) return tutAfterTalk();
+  // the reply may have grown while he was paused: say what is written, sentence by sentence
+  const text = tutName(T.chat[sy.i].t);
+  sy.parts = voxSentences(T.live ? text.match(/^[\s\S]*[.!?।:;]["”')\]]*(?=\s)/)?.[0] || "" : text);
+  sy.open = !!T.live;
+  T.say = sy;
+  if (sy.at < sy.parts.length) {
+    sy.idle = false;
+    return tutSpeakPart(sy);
+  }
+  if (sy.open) return (sy.idle = true);
+  T.say = null;
+  sy.shown = 1e9;
+  tutGrow(sy);
+  tutAfterTalk();
+}
+// the child speaks over him: what he had not yet said is kept for him to take up again, and his line shows only what was said
+function tutCut(sy) {
+  const T = TUT,
+    m = sy && T.chat[sy.i];
+  if (!m) return;
+  const words = tutName(m.t).split(/\s+/),
+    n = Math.min(sy.shown, words.length);
+  if (n >= words.length) return;
+  T.cut = { said: words.slice(0, n).join(" "), rest: words.slice(n).join(" ") };
+  m.t = T.cut.said || "…";
+}
+function tutPauseDraw() {
+  const b = document.querySelector('#fxTutor [data-tut="pause"]');
+  if (!b) return;
+  b.textContent = TUT?.paused ? "▶" : "⏸";
+  b.setAttribute("aria-label", TUT?.paused ? "Carry on" : "Pause IAm");
+}
+// leaving the app (another screen, a call) pauses him; coming back lets him go on
+function tutVisible() {
+  if (!TUT || !document.getElementById("fxTutor")?.open) return;
+  if (document.hidden) tutPause(true);
+  else if (TUT.paused === "auto") tutResume();
 }
 // the running count in the header: credits left, and what this sitting has used
 function tutCredits() {
@@ -51205,7 +51276,7 @@ const TUT_START = 6000; // how long to wait for the phone's voice to start befor
 const TUT_SILENT = 3; // quiet listens in a row before the microphone is switched off
 const TUT_RECOGNISE = window.SpeechRecognition || window.webkitSpeechRecognition;
 // the words of a line to show now: all of them, or those said so far
-function tutShown(m, i, sy = TUT?.say) {
+function tutShown(m, i, sy = TUT?.say || TUT?.held) {
   const t = m.r === "ai" ? tutName(m.t) : m.t;
   return sy && sy.i === i ? t.split(/\s+/).slice(0, sy.shown).join(" ") || "…" : t;
 }
@@ -51238,7 +51309,12 @@ function tutSay(i) {
     line = tutName(T.chat[i].t),
     parts = voxSentences(line);
   if (T.chat[i].err || S.tutorMute || !("speechSynthesis" in window) || !parts.length) return tutAfterTalk();
-  const sy = (T.say = { i, shown: 0, parts, at: 0, base: 0, clips: {} });
+  const sy = { i, shown: 0, parts, at: 0, base: 0, clips: {} };
+  if (T.paused) {
+    T.held = sy;
+    return tutDraw();
+  }
+  T.say = sy;
   // a phone's voice can be slow to start; if it never does (sound blocked, no voice), show the words anyway and say why
   sy.wait = setTimeout(() => sy.shown || tutGiveUp(sy, "it did not start"), TUT_START);
   tutGrow(sy);
@@ -51445,7 +51521,7 @@ function tutSample(which) {
 // he has finished a line: with the microphone on, it is the child's turn
 function tutAfterTalk() {
   const T = TUT;
-  if (!T || T.busy || T.say || !document.getElementById("fxTutor")?.open) return;
+  if (!T || T.busy || T.say || T.held || T.paused || !document.getElementById("fxTutor")?.open) return;
   if (T.hands) tutListen();
   if (T.more) tutTurn("", false, true);
 }
@@ -51530,7 +51606,7 @@ function tutDialog() {
   d = document.createElement("dialog");
   d.id = "fxTutor";
   d.className = "fxchat";
-  d.innerHTML = `<div class="fxcbox"><div class="fxchead">${iamFace("big")}<b>IAm</b><span class="tutcr xs muted"></span><button class="fxx" data-tut="mute"></button><button class="fxx" data-tut="x" aria-label="Pause the lesson">✕</button></div>
+  d.innerHTML = `<div class="fxcbox"><div class="fxchead">${iamFace("big")}<b>IAm</b><span class="tutcr xs muted"></span><button class="fxx" data-tut="pause"></button><button class="fxx" data-tut="mute"></button><button class="fxx" data-tut="x" aria-label="Pause the lesson">✕</button></div>
     <div class="fxmsgs"></div>
     <div class="fxcin">${TUT_RECOGNISE ? '<button class="fxb tutmic" data-tut="mic" aria-label="Talk to IAm" aria-pressed="false">🎤</button>' : ""}<textarea rows="2" placeholder="${TUT_RECOGNISE ? "Talk or type here…" : "Type here…"}"></textarea><button class="fxb" data-tut="send">Send</button></div></div>`;
   document.body.appendChild(d);
@@ -51540,11 +51616,12 @@ function tutDialog() {
     if (b?.dataset.tut === "send") tutSend();
     if (b?.dataset.tut === "go") tutBegin();
     if (b?.dataset.tut === "mic") tutMicTap();
+    if (b?.dataset.tut === "pause") (TUT?.paused ? tutResume : tutPause)();
     if (b?.dataset.tut === "mute") tutMuteTap();
     if (b?.dataset.tut === "hear") tutSample(tutGoogle() ? "iam" : "phone");
     if (b?.dataset.tut === "phone") tutVoiceTap(b);
   });
-  d.addEventListener("input", () => TUT?.say && tutStopTalk());
+  d.addEventListener("input", () => TUT?.say && tutPause());
   d.addEventListener("keydown", (e) => {
     if (e.key === "Enter" && !e.shiftKey && e.target.tagName === "TEXTAREA") {
       e.preventDefault();
@@ -51625,6 +51702,7 @@ function fxTutor(u) {
     <br><button class="link sm" data-tut="hear">🔊 Test IAm's voice</button>
     ${tutVoiceHtml()}</div>`;
   tutMuteDraw();
+  tutPauseDraw();
   tutMic();
   tutCredits();
   d.showModal();
@@ -54239,6 +54317,7 @@ document.addEventListener(
   true,
 );
 document.addEventListener("visibilitychange", trackVisibleTime);
+document.addEventListener("visibilitychange", tutVisible);
 /* History: every finished part, named clearly (lesson parts of board chapters too, not only whole chapters) */
 // To finish: units show all parts and the core path separately
 boot().then(() => {
