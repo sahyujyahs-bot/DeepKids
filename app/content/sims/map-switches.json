@@ -1,0 +1,38 @@
+{
+  "sci.electricity.switches": [
+    {
+      "id": "switch-build",
+      "title": "Build a paper clip switch",
+      "why": "Press the clip down onto the pins and see the gap close and the bulb light; try a loose pin that flickers."
+    },
+    {
+      "id": "two-switches-one-bulb",
+      "title": "Two switches, one bulb",
+      "why": "Put two switches in a row, then side by side, and find which settings light the bulb."
+    },
+    {
+      "id": "staircase-switches",
+      "title": "The staircase puzzle",
+      "why": "Flip the downstairs and upstairs switches and follow the path to see why either one can turn the light on or off."
+    }
+  ],
+  "sci.electricity.circuits": [
+    {
+      "id": "circuit-faults",
+      "title": "Why does the bulb not light?",
+      "why": "Find what stops a bulb lighting, and see the same circuit drawn as a diagram next to the picture."
+    },
+    {
+      "id": "short-circuit-fuse",
+      "title": "A short circuit and a fuse",
+      "why": "Join a short-cut across a bulb and watch a thin fuse wire melt to keep the wires safe."
+    }
+  ],
+  "sci.electricity.storing-charge": [
+    {
+      "id": "capacitor-flash",
+      "title": "Charge and flash",
+      "why": "Fill two plates slowly from a cell, then let the charge out through a bulb in a quick flash."
+    }
+  ]
+}
