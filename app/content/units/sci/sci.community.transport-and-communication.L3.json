@@ -127,7 +127,7 @@
    "term": "Teletext",
    "meaning": "Teletext sent pages of written news and weather along with the TV signal, to read on the TV screen.",
    "example": "A family read the train times on teletext.",
-   "art": "A TV screen with lines of words on it."
+   "art": "An old television set with a rounded screen. On the screen are lines of written words, like a news page and a weather note. A short aerial sits on top. Label: Teletext."
   },
   {
    "term": "Satellite",
@@ -151,7 +151,7 @@
    "term": "Exhaust",
    "meaning": "Exhaust is the smoke and gas that come out of a vehicle's engine when it burns petrol or diesel. It has carbon dioxide and tiny specks of soot in it.",
    "example": "You can smell the exhaust behind a bus at a bus stop.",
-   "art": "The exhaust pipe at the back of a scooter with grey gas coming out."
+   "art": "The back of a small scooter, with a silver exhaust pipe at the rear wheel. Grey smoke gas puffs out of the pipe and rises into the air, with tiny dark specks in it. Label: exhaust."
   },
   {
    "term": "Flyover",
@@ -169,7 +169,7 @@
    "term": "CNG",
    "meaning": "CNG stands for compressed natural gas. It is a gas squeezed into a tank, and it is used as fuel in some buses, autos and cars.",
    "example": "Many autos in Delhi run on CNG instead of petrol.",
-   "art": "An auto being filled with gas from a pump."
+   "art": "A yellow-and-green auto-rickshaw at a CNG pump station. A pump hose is joined to the auto's side, and a gas cylinder sign sits on the pump. Bright daytime scene. Label: CNG."
   }
  ],
  "explanations": [
@@ -419,7 +419,7 @@
     "Delhi's buses and autos run on CNG, which gives out less smoke than diesel."
    ],
    "perspectives": [],
-   "art": "A road split in two: on one side a traffic jam with smoke, on the other a metro train, cyclists and walkers under trees.",
+   "art": "A road split down the middle. On the left, a traffic jam of buses, cars and scooters under grey smoke. On the right, a metro train above, cyclists and walkers under green trees. Plain divider line.",
    "context": "This card explains how the way we travel changes the air we breathe.",
    "tier": "rec"
   },
@@ -433,7 +433,7 @@
     "A metro train on a bridge above the street takes people over a jam."
    ],
    "perspectives": [],
-   "art": "A busy crossing with a flyover: vehicles stuck below, a bus and cars flowing smoothly on the bridge above, and a metro on a higher bridge.",
+   "art": "A busy crossing with a flyover. Below, cars, autos and buses stuck bumper to bumper. On the bridge above, a bus and cars flow smoothly. A metro rail on a higher bridge. Daytime, bright colours.",
    "context": "This card explains why roads get jammed and what helps.",
    "tier": "opt",
    "quiz": [
@@ -451,7 +451,7 @@
     "India's INSAT satellites pass on TV and weather signals."
    ],
    "perspectives": [],
-   "art": "The curved Earth with a radio tower on one side, a zigzag path of radio waves bouncing between the ground and a glowing layer high in the sky, and a satellite further out.",
+   "art": "The curved Earth with a radio tower on one side, a zigzag path of radio waves between the ground and a glowing layer high in the sky, and a satellite further out. Labels: tower, ionosphere, satellite.",
    "context": "This card explains how radio messages reach places beyond the curve of the Earth.",
    "tier": "opt"
   },
@@ -474,7 +474,7 @@
      "explanation": "The smells may be meant for the plant's own other leaves, or for insects that eat the attackers. The neighbours may simply be 'overhearing'. These biologists prefer the word 'signalling'."
     }
    ],
-   "art": "A honeybee dancing on a comb with other bees around her, an ant trail to a sugar grain, and a tomato plant with faint smell lines reaching a neighbour plant.",
+   "art": "Three small panels in a row: a honeybee dancing on a honeycomb with other bees round her, a line of ants carrying sugar along a trail to a grain, and a tomato plant with faint smell lines reaching a neighbour.",
    "context": "This card is about how bees, ants, crows and plants share messages without words.",
    "tier": "opt"
   }
@@ -615,7 +615,7 @@
    "An old woman in a cotton saree and two children on a balcony of a Kochi flat at night, looking down at a dark lane.",
    "An auto with one headlight in a dark lane, a man in a white mundu clearly lit and a boy in a dark shirt barely visible.",
    "A girl on a cycle, the red reflector on the back flashing in the light of an auto behind her.",
-   "The grandmother holding a torch beside her eye, pointing it at a school bag whose strip glows silver.",
+   "PERSON: A grandmother holds a torch beside her eye and points it at a school bag. A reflective strip on the bag glows silver. Dark road at night.",
    "Two children in white shirts at the edge of a lane, one holding a torch pointed at the ground, looking both ways."
   ]
  },

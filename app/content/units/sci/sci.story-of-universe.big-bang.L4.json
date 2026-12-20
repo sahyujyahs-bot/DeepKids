@@ -552,7 +552,7 @@
    "Kaveri says the early time is 'still coming in'. Is something that you can still see really past?"
   ],
   "art": [
-   "A long radio telescope lying along a Nilgiri hillside at night under a sky full of stars, with a small lit house below.",
+   "A long radio telescope lying along a Nilgiri hillside at night, under a sky full of stars. The telescope is a long curved dish like a ladder in the grass. A small house with a lit window sits below the hill.",
    "A girl on a doorstep looking into her cupped hands, with faint wavy lines of light passing through them from every direction.",
    "An old woman with her eyes closed, a steel tumbler of tea beside her, and the Milky Way above."
   ]
@@ -718,7 +718,7 @@
    "term": "Universe",
    "meaning": "Everything that exists: all of space and time, and all the matter and light in them. Science has no final definition of the whole.",
    "example": "The Earth, the Sun, every galaxy and the space between them are all part of the universe.",
-   "art": "A tiny Earth inside a huge scatter of galaxies, with the words everything there is."
+   "art": "A tiny blue Earth drawn very small at the bottom, inside a huge scatter of many galaxies spreading across a dark page. A bracket around the whole picture is labelled everything there is."
   },
   {
    "term": "Billion",
@@ -742,151 +742,151 @@
    "term": "Big Bang theory",
    "meaning": "The tested history that the visible universe was once packed closely and very hot, and has been expanding and cooling for about 13.8 billion years.",
    "example": "The Big Bang theory explains why far galaxies are moving apart and why a faint glow comes from every direction.",
-   "art": "A timeline from a hot orange glow on the left to dark space with galaxies on the right."
+   "art": "A long timeline from left to right. On the far left, a hot orange glow. Moving right it cools and turns darker, and by the right end there is dark space with small spiral galaxies. A label: 13.8 billion years."
   },
   {
    "term": "Expansion",
    "meaning": "The growing of the distances between far-apart galaxies. It is not a blast from one place.",
    "example": "The gap between two far galaxy groups is slowly widening, as dots on a balloon move apart when the balloon is blown up.",
-   "art": "Dots on a strip with the gaps between them growing."
+   "art": "Five dots in a row on a strip of paper, in two frames one above the other. In the lower frame the dots are further apart with arrows between them showing the gaps growing. Label: expansion."
   },
   {
    "term": "Light-year",
    "meaning": "The distance that light travels in one year, about 9.5 lakh crore kilometres.",
    "example": "The nearest star after the Sun is about 4.2 light-years away.",
-   "art": "A beam of light crossing a dark sky between the Sun and a star."
+   "art": "A beam of light drawn as a straight yellow line crossing a dark sky between the Sun on the left and a distant star on the right. A year marker is on the beam. Label: light-year."
   },
   {
    "term": "Speed",
    "meaning": "How far something moves in each second, minute or hour.",
    "example": "A bus that covers 60 kilometres in 2 hours has a speed of 30 kilometres per hour.",
-   "art": "A bus and a clock with the sum 60 divided by 2."
+   "art": "A coloured bus on a road next to a clock, with milestone markers showing 60 kilometres covered in 2 hours. Below it the sum: 60 divided by 2 equals 30 kilometres per hour."
   },
   {
    "term": "Temperature",
    "meaning": "A measure of how fast the tiny particles of something are moving, on average. Faster particles mean a higher temperature.",
    "example": "Hot tea has a higher temperature than cool water, because its particles move faster.",
-   "art": "Two cups with fast and slow arrows on their particles."
+   "art": "Two steaming cups side by side. The hot cup on the left has many fast particles with long arrows. The cool cup on the right has fewer, slow particles with short arrows. Labels: hot and cool."
   },
   {
    "term": "Absolute zero",
    "meaning": "The lowest temperature there can be, about minus 273 degrees Celsius. Today space is only about 2.7 degrees above it.",
    "example": "A freezer is warm compared with absolute zero.",
-   "art": "A thermometer going down to a bottom line labelled the lowest possible."
+   "art": "A tall thermometer with the liquid going down to a bottom line marked the lowest possible. A freezer is drawn at a point above it and a tiny star of deep space at the line. Label: absolute zero."
   },
   {
    "term": "Atom",
    "meaning": "The tiny building block of everything you can touch. It has a centre called a nucleus, with electrons around it.",
    "example": "A single drop of water holds more than a thousand million million million atoms.",
-   "art": "A tiny dot of a nucleus with three smaller dots circling it."
+   "art": "An atom drawn large: a tiny dot nucleus at the centre with three smaller electron dots circling it in a ring. Labels: nucleus and electron. Everything else is empty space."
   },
   {
    "term": "Nucleus",
    "meaning": "The tiny centre of an atom, made of protons and neutrons.",
    "example": "The nucleus of a hydrogen atom is a single proton.",
-   "art": "The centre of an atom with a bunch of protons and neutrons."
+   "art": "The centre of an atom drawn large: a cluster of touching balls, some marked with a plus sign (protons) and some plain (neutrons). A label points to the cluster: nucleus."
   },
   {
    "term": "Proton",
    "meaning": "A tiny particle in the nucleus of an atom. A hydrogen nucleus is one proton.",
    "example": "Every hydrogen atom in your body has one proton in its centre.",
-   "art": "A single round particle marked with a plus sign."
+   "art": "One single round particle in the middle of the page, drawn large, with a plus sign on it. A label reads proton. A tiny hydrogen atom outline is faintly drawn behind it."
   },
   {
    "term": "Neutron",
    "meaning": "A tiny particle in the nucleus of an atom, with no electric charge.",
    "example": "A helium nucleus has two protons and two neutrons.",
-   "art": "Two plus-marked balls and two plain balls stuck together."
+   "art": "Two plus-marked balls and two plain balls stuck together in a tight cluster. Labels: proton on a plus ball, neutron on a plain ball. A small caption reads helium nucleus."
   },
   {
    "term": "Electron",
    "meaning": "A very light particle that moves around the nucleus of an atom. It carries a small negative electric charge.",
    "example": "In the hot early universe, electrons flew loose until the atoms formed.",
-   "art": "A small dot circling a nucleus, and another dot flying free."
+   "art": "A hydrogen-like atom with a small dot circling a nucleus. A second small dot with a minus sign flies off on its own to one side with a streak behind it. Labels: electron, free electron."
   },
   {
    "term": "Hydrogen",
    "meaning": "The lightest atom, with one proton and one electron. About three-quarters of the atoms in the universe are hydrogen, made in the first minutes.",
    "example": "Water is made of hydrogen and oxygen, so the hydrogen in your tumbler is crores of years old.",
-   "art": "A water molecule with its two hydrogen atoms highlighted."
+   "art": "A water molecule model: one red oxygen ball with two white hydrogen balls joined to it in a V. The two white balls are highlighted with a ring. A label: hydrogen. A tumbler of water sits beside it."
   },
   {
    "term": "Helium",
    "meaning": "The second lightest atom, with two protons and two neutrons in its nucleus. About one quarter of the universe's ordinary matter by weight is helium.",
    "example": "A party balloon floats because it is filled with helium, which is lighter than air.",
-   "art": "A helium atom with its two protons, two neutrons and two electrons."
+   "art": "A helium atom: a nucleus of two plus-marked protons and two plain neutrons in the middle, with two electron dots circling it. Labels: proton, neutron, electron."
   },
   {
    "term": "Deuterium",
    "meaning": "A heavier kind of hydrogen whose nucleus has a proton and a neutron.",
    "example": "About one hydrogen atom in 40,000 in old gas clouds is deuterium.",
-   "art": "A hydrogen nucleus with a proton and a neutron side by side."
+   "art": "A hydrogen nucleus called deuterium: a plus-marked proton and a plain neutron side by side, touching. A normal hydrogen nucleus of one proton is drawn next to it for comparison. Label: deuterium."
   },
   {
    "term": "Lithium",
    "meaning": "The third lightest atom. The Big Bang sums predict about three times more of it than old stars are found to have.",
    "example": "Lithium is a light metal used in the batteries of many phones.",
-   "art": "A lithium atom drawn as a small nucleus with three electrons."
+   "art": "A lithium atom drawn as a small nucleus at the centre with three electron dots circling it. A battery of a mobile phone is drawn small in the corner. Label: lithium."
   },
   {
    "term": "Spectrum",
    "meaning": "The colours that make up a beam of light, spread out into a band, like a rainbow. A star's spectrum has dark lines that tell what it is made of.",
    "example": "A prism spreads sunlight into a spectrum of colours.",
-   "art": "A prism making a rainbow band with a few dark lines marked."
+   "art": "A glass prism making a rainbow band from a white beam. A few thin dark lines cross the band in different places and are marked with small arrows. Label: spectrum."
   },
   {
    "term": "Photon",
    "meaning": "The smallest packet of light.",
    "example": "About 400 photons of the oldest light are in every cubic centimetre of space.",
-   "art": "A tiny wavy packet of light with an arrow showing its path."
+   "art": "A tiny wavy packet of light drawn as a short wave with a small arrow ahead of it showing its path. A faint sunbeam behind it. Label: photon."
   },
   {
    "term": "Microwave",
    "meaning": "A kind of light with waves longer than visible light, which our eyes cannot see.",
    "example": "The oldest light in the universe now arrives as microwaves.",
-   "art": "A wave of long wavelength beside a wave of visible light."
+   "art": "Two waves drawn above one another. The top one is a wave of long wavelength labelled microwave. The lower is a shorter wave of visible light in colour. Brackets show one wave length on each."
   },
   {
    "term": "Cosmic microwave background",
    "meaning": "The faint light left from the time the first atoms formed. It comes from every direction as microwaves.",
    "example": "Penzias and Wilson found it as a faint hiss in a radio antenna.",
-   "art": "A sky with a faint glow all round it, labelled the oldest light."
+   "art": "A dark sky seen from inside a circle, with a faint even glow all around the edge. A label points to the glow: the oldest light. A tiny Earth sits at the centre."
   },
   {
    "term": "Satellite",
    "meaning": "A machine that goes round the Earth or another body, usually carrying instruments.",
    "example": "COBE was a satellite that measured the oldest light.",
-   "art": "A satellite with panels going round a small Earth."
+   "art": "A small satellite with two solar panels in orbit, going round a small blue Earth. A dotted orbit line shows the path. Label: satellite."
   },
   {
    "term": "Sound wave",
    "meaning": "A moving squeeze and stretch of the air or another material, which the ear hears as sound.",
    "example": "A clap makes a sound wave that spreads outwards.",
-   "art": "A ripple of squeezed and stretched air spreading from a clap."
+   "art": "A pair of hands clapping, with ripples of squeezed and stretched air drawn spreading in rings outward. Dark rings are squeezed, pale rings are stretched. Label: sound wave. No faces."
   },
   {
    "term": "Star",
    "meaning": "A huge ball of hot gas that makes its own light. The Sun is a star.",
    "example": "Stars make the heavier atoms like carbon and oxygen deep inside themselves.",
-   "art": "A bright ball with rays and a smaller Earth beside it."
+   "art": "A bright round ball of glowing gas with rays pointing outward, drawn large on the left. A small blue Earth sits on the right, much smaller. Label: star, the Sun."
   },
   {
    "term": "Quasar",
    "meaning": "An extremely bright centre of a young galaxy, powered by a black hole. Quasars are much more common very far away, which means long ago.",
    "example": "Quasars were found in 1963 by radio astronomers.",
-   "art": "A bright point of light at the centre of a faint galaxy."
+   "art": "A faint spiral galaxy with a very bright point of light shining at its centre. Rays of light spread out from the point. A label points to it: quasar."
   },
   {
    "term": "Radio telescope",
    "meaning": "A telescope that collects radio waves from space instead of visible light.",
    "example": "The Ooty Radio Telescope in the Nilgiris is 530 metres long.",
-   "art": "A long curved dish lying along a hillside."
+   "art": "A long curved radio dish lying along a green Nilgiri hillside under a clear sky. The dish is a long half-pipe shape on the slope. A label reads radio telescope."
   },
   {
    "term": "Steady State theory",
    "meaning": "A rival idea from 1948 that the universe always looks the same, with new matter appearing in the gaps as the galaxies move apart. It had no beginning.",
    "example": "The Steady State theory said the far universe should look just like the near universe.",
-   "art": "A universe that looks the same at every age, with new dots appearing in the gaps."
+   "art": "Two panels of the universe at two ages, young and old, which look the same. A few galaxy dots have drifted apart in the second, and new dots appear in the gaps. Label: Steady State theory."
   },
   {
    "term": "Singularity",
@@ -898,19 +898,19 @@
    "term": "Inflation",
    "meaning": "A proposed burst of extremely fast growth in the first tiny fraction of a second. It has not been confirmed, and some of its founders now doubt it.",
    "example": "Inflation would explain why opposite sides of the sky have the same temperature.",
-   "art": "A small patch growing very quickly into a huge space."
+   "art": "A very small patch at the left growing very quickly in three steps into a huge space on the right. Each step is drawn bigger than the last, with arrows outward. Label: proposed inflation."
   },
   {
    "term": "Quantum physics",
    "meaning": "The physics of the very small, such as atoms and light. It has strange rules and has passed many tests.",
    "example": "Quantum physics explains why atoms are stable and how a phone's chip works.",
-   "art": "An atom with a fuzzy cloud of an electron around it."
+   "art": "An atom with a small nucleus dot at the centre and a fuzzy cloud of shading around it where the electron might be, thick near the centre and thin outside. Label: electron cloud."
   },
   {
    "term": "Antimatter",
    "meaning": "Matter with the opposite electric charge from ordinary particles. When a particle meets its antiparticle, both turn into light.",
    "example": "Nobody knows why there was a little more matter than antimatter in the early universe.",
-   "art": "Two matching particles meeting in a flash of light."
+   "art": "A matter particle on the left and a matching antimatter particle on the right moving towards each other, meeting in a bright flash of light in the middle. Labels: particle, antiparticle."
   },
   {
    "term": "Neutrino",
@@ -934,7 +934,7 @@
    "term": "Wavelength",
    "meaning": "The length of one wave of light, from one crest to the next. It sets the colour of visible light.",
    "example": "Red light has a longer wavelength than blue light, and microwaves are longer still.",
-   "art": "A wavy line with one wave marked from crest to crest, in red and blue."
+   "art": "A single wavy line drawn across the page with one wave marked from one crest to the next with a double arrow. The wave is red on the left half and blue on the right half. Label: wavelength."
   }
  ],
  "experiments": [

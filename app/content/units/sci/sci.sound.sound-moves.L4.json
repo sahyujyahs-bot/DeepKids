@@ -694,37 +694,37 @@
    "term": "Sound",
    "meaning": "A vibration that travels through a material and can be heard. Scientists also use the word for the experience of hearing it, and have not chosen between the two meanings.",
    "example": "The sound of a bell is a vibration that reaches your ear through the air.",
-   "art": "A bell with curved lines spreading from it towards an ear."
+   "art": "A brass bell at the left with curved sound lines spreading from it across the picture to an ear on the right. Lines grow wider as they go. Label: sound."
   },
   {
    "term": "Vibration",
    "meaning": "A fast back-and-forth movement.",
    "example": "A plucked rubber band shivers back and forth too fast to follow. That is a vibration.",
-   "art": "A plucked rubber band blurred on both sides of its line."
+   "art": "A plucked rubber band stretched across two nails, blurred on both sides of its straight line to show it vibrating, with small arrows at each side. Label: vibration."
   },
   {
    "term": "Particle",
    "meaning": "One of the very small bits that all matter is made of. Particles are far too small to see.",
    "example": "Air is made of particles that push on each other when a sound passes.",
-   "art": "A zoomed-in circle of air with tiny dots pushing each other in a line."
+   "art": "A small round zoom circle on air in a room. Inside it tiny dots in a line push on each other, drawn with arrows from dot to dot. Label: particles."
   },
   {
    "term": "Medium",
    "meaning": "The material that carries a sound. Air, water and steel can each be a medium.",
    "example": "In a string telephone, the air, the cup, the string and the second cup are each a medium for the voice.",
-   "art": "A line of four things, air, cup, string and cup, with an arrow along them."
+   "art": "A line of four things joined by an arrow: air, a paper cup, a string and a second paper cup. A small ear is at the end. Label: medium, each part passes the sound on."
   },
   {
    "term": "Vacuum",
    "meaning": "A space with no matter in it. Sound cannot travel through a vacuum.",
    "example": "Space between the planets is nearly a vacuum, so no sound can cross it.",
-   "art": "A glass jar with a ticking watch inside and a pump drawing the air out."
+   "art": "A glass jar with a small ticking watch inside and a hand pump drawing the air out through a tube. Faint sound lines fade as the air goes. Label: no air, no sound."
   },
   {
    "term": "Speed of sound",
    "meaning": "How far a sound travels in each second. It is different in different materials.",
    "example": "In air, sound travels about 343 metres each second, and in steel it is much faster.",
-   "art": "A line of metre marks with a bell at one end and a clock beside the ear at the other."
+   "art": "A line of metre marks along the ground. A bell at one end, a small clock beside a child's ear at the other end, with sound lines crossing the line. Label: speed of sound."
   },
   {
    "term": "Solid",
@@ -736,31 +736,31 @@
    "term": "Liquid",
    "meaning": "Matter that keeps its volume and takes the shape of its container.",
    "example": "Water in a bucket is a liquid.",
-   "art": "A bucket of water."
+   "art": "A steel bucket full of water, standing on the ground with a few ripples on the water's surface. Plain background. Label: liquid."
   },
   {
    "term": "Gas",
    "meaning": "Matter that has no shape or volume of its own and spreads to fill its container.",
    "example": "Air in a balloon is a gas.",
-   "art": "A balloon with dots spread evenly inside."
+   "art": "A round balloon with grey dots spread evenly all through the inside. Arrows show the dots moving about and filling the balloon. Label: gas."
   },
   {
    "term": "Stiff",
    "meaning": "Hard to squash or stretch. A stiff material springs back strongly when pushed.",
    "example": "Steel is stiffer than rubber.",
-   "art": "A steel rod and a rubber band, each with an arrow pushing on them."
+   "art": "A steel rod and a rubber band side by side, each with an arrow pushing on one end. The rod stays straight and the rubber band bends. Labels: stiff, not stiff."
   },
   {
    "term": "Dense",
    "meaning": "Heavy for its size. A dense material has many particles packed into each bit of space.",
    "example": "A lump of lead is denser than a lump of wood of the same size.",
-   "art": "A lump of lead and a lump of wood of the same size on a balance, the lead lower."
+   "art": "A balance with a lump of lead and a lump of wood of the same size on the two pans. The lead lump sits lower than the wood. Label: dense."
   },
   {
    "term": "Temperature",
    "meaning": "How hot or cold something is, measured in degrees Celsius.",
    "example": "A hot afternoon in Chennai can be 40 degrees Celsius.",
-   "art": "A thermometer with a red line near 40."
+   "art": "A thermometer with a red line up near the 40 mark. A hot sun and a palm tree behind it. Label: temperature in degrees Celsius."
   },
   {
    "term": "String telephone",
@@ -772,37 +772,37 @@
    "term": "Tension",
    "meaning": "A stretching force in something that is pulled tight at both ends. A string must have tension to carry a vibration well.",
    "example": "A tight string between the cups is under tension. A drooping string is not.",
-   "art": "A tight string with arrows pulling both ends outward."
+   "art": "A tight string drawn between two cups with arrows pulling both ends outward. The string is straight. Label: tension."
   },
   {
    "term": "Slack",
    "meaning": "Loose and drooping, with no tension.",
    "example": "A string that sags in the middle is slack.",
-   "art": "A string that droops between two cups."
+   "art": "A string that droops between two paper cups, with a curve in the middle. Short arrows show no pulling at the ends. Label: slack."
   },
   {
    "term": "Damping",
    "meaning": "The dying away of a vibration because its energy turns into a little heat.",
    "example": "A wooden spoon knocked on a table gives a short thud because wood damps the vibration quickly.",
-   "art": "A wavy line getting smaller from left to right."
+   "art": "A wavy line getting smaller from left to right until it is nearly flat. A small label shows the waves fading. Label: damping."
   },
   {
    "term": "Ring",
    "meaning": "A sound that lasts after a knock, because the object keeps vibrating.",
    "example": "A steel tumbler rings for about a second when knocked by its rim.",
-   "art": "A steel tumbler with curved lines around it."
+   "art": "A steel tumbler held at the rim with curved lines of sound around it. Beside the tumbler a clock hand shows a short time. Label: ring."
   },
   {
    "term": "Absorption",
    "meaning": "What happens when a material soaks up a sound and turns its energy into a tiny amount of heat.",
    "example": "Curtains and carpets absorb sound, so a room with them sounds soft.",
-   "art": "A curtain with sound lines going in and none coming out."
+   "art": "A curtain with sound lines going in and none coming out on the other side. The lines grow fainter inside the cloth. Label: absorption."
   },
   {
    "term": "Reflection",
    "meaning": "What happens when a sound bounces back from a surface.",
    "example": "A sound in a room bounces back from the bare wall.",
-   "art": "A clap hitting a wall with an arrow bouncing back."
+   "art": "A hand clap in front of a bare wall with sound lines hitting the wall and an arrow bouncing back toward the clap. Label: reflection."
   },
   {
    "term": "Echo",
@@ -814,13 +814,13 @@
    "term": "Boundary",
    "meaning": "The place where one material meets another, such as air meeting water.",
    "example": "The surface of a pond is the boundary between air and water.",
-   "art": "A pond surface with air above and water below."
+   "art": "A pond surface drawn in side view with air above and water below, and a line along the surface. A small dragonfly sits above the water. Label: boundary."
   },
   {
    "term": "Sonar",
    "meaning": "A way of finding distances under water by sending a sound and timing its echo.",
    "example": "A ship's sonar sends a ping down and times the echo from the sea bed.",
-   "art": "A ship with sound lines going down to the sea bed and back."
+   "art": "A ship on the sea with sound lines going down to the sea bed and coming back up. A small fish swims between. Labels: ping, echo."
   },
   {
    "term": "Stethoscope",
@@ -838,61 +838,61 @@
    "term": "Earthquake",
    "meaning": "A shaking of the ground when rock deep below breaks suddenly.",
    "example": "The shaking of an earthquake spreads through the whole Earth as vibrations.",
-   "art": "A crack in the ground with waves spreading outward."
+   "art": "A crack in the ground with waves spreading outward from it in rings along the surface. A few small houses sit beside the crack. Label: earthquake."
   },
   {
    "term": "Core",
    "meaning": "The very middle of the Earth. It has a liquid outer part and a solid inner ball.",
    "example": "Earthquake waves show that the Earth's outer core is liquid.",
-   "art": "A cut-away Earth with a small bright ball in the middle."
+   "art": "A cut-away of the Earth like a cut apple. In the middle a small bright ball, the inner core, with a ring around it for the outer core. Label: core."
   },
   {
    "term": "Grain (of wood)",
    "meaning": "The direction in which the fibres of a tree grow. Sound goes faster along the grain than across it.",
    "example": "A plank of wood has a grain running along its length.",
-   "art": "A wooden plank with fine lines along its length."
+   "art": "A wooden plank with fine lines along its length, the grain. An arrow runs along the grain, and another arrow runs across it. Labels: along the grain, across."
   },
   {
    "term": "Pitch",
    "meaning": "How high or low a sound is.",
    "example": "A whistle has a high pitch and a drum has a low pitch.",
-   "art": "A whistle at the top of a scale and a drum at the bottom."
+   "art": "A silver whistle at the top of a scale and a drum at the bottom, with an arrow along the scale from the drum to the whistle. Labels: high pitch, low pitch."
   },
   {
    "term": "Eardrum",
    "meaning": "A thin skin inside the ear that vibrates when a sound reaches it.",
    "example": "Sound in the air makes your eardrum vibrate, and the vibration is passed on to the nerves.",
-   "art": "A cut-away ear with a thin skin at the end of the ear canal."
+   "art": "A cut-away ear showing a thin skin, the eardrum, at the end of the ear canal. Sound lines go in along the canal and reach the skin. Label: eardrum."
   },
   {
    "term": "Bone conduction",
    "meaning": "Hearing a sound through the bones of your head and not only through the air.",
    "example": "Block your ears and hum. The hum gets louder because it reaches your ears through bone.",
-   "art": "A head with a line from the throat through the skull to the ear."
+   "art": "A head seen from the side with a line drawn from the throat through the skull bone to the ear. Small sound lines also leave the mouth. Label: bone conduction."
   },
   {
    "term": "Helium",
    "meaning": "A very light gas, used in party balloons. Sound goes faster through helium than through air.",
    "example": "A balloon of helium floats up.",
-   "art": "A balloon with a string floating up."
+   "art": "A balloon floating up on a string. The balloon is drawn bright and round. A label beside it. Label: helium."
   },
   {
    "term": "Degree Celsius",
    "meaning": "The unit used for measuring temperature in India. Water freezes at 0 degrees and boils at 100.",
    "example": "A cool day is 20 degrees Celsius.",
-   "art": "A thermometer with 0, 20 and 100 marked."
+   "art": "A thermometer with the marks 0, 20 and 100 on it. Small drawings beside the marks: ice at 0, a cool day at 20 and boiling water at 100. Label: degrees Celsius."
   },
   {
    "term": "Heat",
    "meaning": "The motion of the tiny particles in a material. Hot materials have faster particles.",
    "example": "A sound that dies away has turned into a tiny amount of heat.",
-   "art": "A cup of hot tea with small arrows showing particles moving fast."
+   "art": "A cup of hot tea with steam and small arrows inside it showing the tiny particles moving fast. Beside it a cool glass with slow particles. Label: heat."
   },
   {
    "term": "Energy",
    "meaning": "What makes things move, heat up or change. Science can measure it, and has no final answer to what energy is.",
    "example": "A loud sound carries more energy than a whisper.",
-   "art": "A drum with small arrows moving outward."
+   "art": "A drum with small arrows moving outward from it in all directions, and louder lines near the skin. Label: a loud sound carries more energy."
   },
   {
    "term": "Echolocation",
@@ -904,25 +904,25 @@
    "term": "Watt",
    "meaning": "A unit for measuring how fast energy is used. A small LED bulb uses about a watt.",
    "example": "A speaking voice puts out far less than a watt.",
-   "art": "An LED bulb labelled with a small number."
+   "art": "A small LED bulb glowing with a small number printed beside it, on a table. The number is plain and small. Label: about one watt."
   },
   {
    "term": "Friction",
    "meaning": "The rubbing between two things that touch, which holds back sliding.",
    "example": "A string that rubs against a wall loses its vibration to friction.",
-   "art": "A string rubbing against a wall with small arrows."
+   "art": "A string rubbing against a wall with small arrows showing the rubbing. The wave on the string gets smaller at the touch. Label: friction."
   },
   {
    "term": "Mineral",
    "meaning": "A solid material found in the ground or dissolved in water, such as salt.",
    "example": "Sea water has minerals dissolved in it, which make it a little stiffer than fresh water.",
-   "art": "A glass of sea water with tiny dots of salt."
+   "art": "A glass of sea water seen from the side with tiny dots of salt drifting in it. A label shows some dots enlarged beside the glass. Label: minerals."
   },
   {
    "term": "Pressure",
    "meaning": "How hard something pushes on each patch of a surface.",
    "example": "Deep in the ocean the water above presses on the water below.",
-   "art": "A diver deep in the sea with arrows pressing from all sides."
+   "art": "A diver deep in the sea with arrows pressing from all sides on the diver. Water above is drawn thicker than at the surface. Label: pressure."
   }
  ],
  "experiments": [
@@ -1463,7 +1463,7 @@
      "think": "If you could try the same test with water in a bucket, what would you expect?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Two routes to your ear: a scratch through air and through wood\": wooden table, friend or grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A tidy flat-lay on a plain table: a wooden plank on the table, and a notebook with a pencil. Bright, simple notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1716,7 +1716,7 @@
      "think": "What animals might listen through the ground, and why?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Listening through bone and floor\": clear, friend or grown-up, folded towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A tidy flat-lay on a plain table: a folded towel, a notebook and a pencil. Bright, simple notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a5",

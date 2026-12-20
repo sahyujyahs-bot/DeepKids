@@ -633,7 +633,7 @@
    "term": "Fungus",
    "meaning": "A living being such as a yeast, a mushroom or a mould. Some are microbes too small to see.",
    "example": "The yeast in bhatura dough is a fungus.",
-   "art": "A mushroom, a slice of bread with mould and a bowl of rising dough."
+   "art": "Three fungi in a row on a table: a brown-capped mushroom with white gills, a slice of bread with green-grey mould patches, and a bowl of dough that has risen above the rim with yeast bubbles. Small labels: mushroom, mould, yeast."
   },
   {
    "term": "Microscope",
@@ -645,13 +645,13 @@
    "term": "Infection",
    "meaning": "When germs get into a body and multiply there.",
    "example": "A cold is an infection of the nose and throat.",
-   "art": "A nose with tiny germs inside and arrows showing them multiplying."
+   "art": "A large cross-section of a nose with a few tiny round germs inside at the bottom, small arrows leading to more and more germs growing in number towards the top. Labels: germs, more germs. Bright and simple."
   },
   {
    "term": "Mucus",
    "meaning": "The sticky wet stuff in your nose and throat that traps germs and washes them out.",
    "example": "A runny nose is your body making extra mucus.",
-   "art": "A nose with a small drip and arrows showing germs caught in mucus."
+   "art": "A cross-section of a nose with a small drip of clear sticky mucus at the opening, and several tiny germs stuck in the sticky liquid with arrows showing them being washed out. Label: mucus."
   },
   {
    "term": "Fever",
@@ -705,7 +705,7 @@
    "term": "Carrier",
    "meaning": "An animal that carries germs from one place or body to another.",
    "example": "A housefly can carry germs on her feet from rubbish to food.",
-   "art": "A fly with tiny dots on her feet landing on food."
+   "art": "A close side view of a fly with tiny dark dots on her six feet, landing on a piece of uncovered food on a plate. Small arrows from her feet to the food. Bright and simple."
   },
   {
    "term": "Housefly",
@@ -747,7 +747,7 @@
    "term": "Memory cells",
    "meaning": "Defender cells that remember a germ for years, so that the body can fight the germ fast when the germ returns.",
    "example": "Memory cells help you stay well when a germ you have met comes again.",
-   "art": "A defender cell holding a small drawing of a germ."
+   "art": "A large round defender cell with a friendly dot nucleus, holding a small drawing of one spiky germ in a pocket on its surface, with a small clock marking years beside it. Label: memory cell."
   },
   {
    "term": "Health worker",
@@ -783,7 +783,7 @@
    "term": "Gene",
    "meaning": "A set of instructions inside a cell or a virus.",
    "example": "Genes in a virus tell a cell how to make new viruses.",
-   "art": "A short coil with small labels inside a tiny cell."
+   "art": "A tiny round cell cut open to show a short coiled strand inside, with three small labels pointing at beads on the coil: gene, gene, gene. A small virus drawn beside the cell with its own short coil inside."
   },
   {
    "term": "Cell",
@@ -1296,7 +1296,7 @@
      "think": "Which step do you think people forget most?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"The 20-second wash: draw the steps and practise\": sheet of paper and crayons, soap, phone or a clock with seconds. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: a sheet of paper with six boxes in a row for hand-washing steps with simple sketches, crayons beside it, a bar of soap, a round clock with a second hand and a phone timer. Each item easy to tell apart."
   },
   {
    "id": "a3",
@@ -1387,7 +1387,7 @@
      "think": "Is anyone to blame for the cold passing along the chain?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"The paper chain: who gave it to whom?\": strips of old newspaper or coloured paper, glue or paper tape, pen, pair of scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: about eight paper strips glued into a loop chain, one ring with scissors beside it ready to cut, a roll of paper tape, a pen and extra strips. Chain rings in different colours. Each item clear."
   },
   {
    "id": "a4",
@@ -1486,7 +1486,7 @@
      "think": "Who works to keep a whole town's water clean?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Dip or pour: keeping the drinking water clean\": 2 clear tumblers or steel katoris of clean tap water, pinch of flour, long-handled spoon or a ladle, saucer or plate as a cover. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: two clear tumblers of clean water, one with flour clouding the water and a small floury hand mark beside it, a long-handled steel ladle, and a saucer used as a cover. Each item easy to tell apart."
   },
   {
    "id": "a5",
@@ -1637,7 +1637,7 @@
      "think": "Why is nobody to blame for catching a cold?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"A kind note for a friend who is ill\": sheet of paper or a card and crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: a plain card folded like a get-well card with a drawn flower and a heart on the front, crayons laid in a row beside it, and a few sheets of paper. Bright and simple."
   }
  ],
  "projects": [
@@ -1776,7 +1776,7 @@
      "think": "Why does one person's washing help other people too?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"My handwashing chart: five days of soap\": sheet of paper, pencil and crayons, soap near the tap. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A chart on paper ruled with five columns for five days and rows for key moments, with a few ticks in the first columns, a pencil and crayons beside it, and a bar of soap next to a tap in the corner."
   }
  ],
  "challenges": [
@@ -1891,7 +1891,7 @@
     "Place the bucket under the bottle so that nothing spills. Use a hook or a string, hung by a grown-up at the right height for children. Nobody climbs on a stool."
    ],
    "your_turn": "Design your own handwashing place with only one litre of water. How many people can it serve? What would you change for a village school with a hundred children?",
-   "art": "A tidy flat-lay on a plain table of everything for \"A handwashing place that uses only one litre of water\": one-litre measuring jug or a bottle, mug, bar of soap on a string, string, nail or a skewer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: a one-litre measuring jug, a mug, a plastic bottle with a small hole in its cap, a bowl, a bar of soap tied on a string, a clean towel, string, paper tape and a pencil. Each item easy to tell apart."
   }
  ],
  "games": [

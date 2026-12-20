@@ -135,13 +135,13 @@
    "term": "NDMA",
    "meaning": "India's National Disaster Management Authority, which gives the steps to follow in a disaster.",
    "example": "The NDMA teaches drop, cover and hold on.",
-   "art": "A simple labelled drawing of this scene: the NDMA teaches drop, cover and hold on."
+   "art": "A safety poster headed NDMA with three numbered cards in a row, each with a simple drawing: drop to hands and knees, cover head and neck, hold on to a table leg. Labels: drop, cover, hold on."
   },
   {
    "term": "Drop, cover and hold on",
    "meaning": "The NDMA's three steps when the ground shakes: drop to hands and knees, cover your head and neck, and hold on until it stops.",
    "example": "Under a strong table, cover your head and neck and hold on to the table leg.",
-   "art": "A simple labelled drawing of this scene: Under a strong table, cover your head and neck and hold on to the table leg."
+   "art": "PERSON: Child under a strong wooden table, one hand gripping a table leg and the other covering her head and neck, books rattling off a shelf in the background. Simple classroom scene. Label: drop, cover, hold on."
   },
   {
    "term": "Tsunami",
@@ -213,7 +213,7 @@
    "term": "Risk",
    "meaning": "The chance that something harmful will happen, together with how bad it would be.",
    "example": "A small chance of a great danger is still a risk worth explaining clearly.",
-   "art": "A simple labelled drawing of this scene: a small chance of a great danger is still a risk worth explaining clearly."
+   "art": "A small hill with a very tiny arrow pointing at a huge boulder rolling toward a village, and a see-saw balance with a small chance on one side and a great danger on the other. Label: risk."
   }
  ],
  "explanations": [
@@ -734,7 +734,7 @@
   ],
   "art": [
    "A girl at the shiny edge of the sea, ankles sunk in wet sand, laughing, with her grandmother beside her.",
-   "A grandmother crouching with a handful of wet sand, showing tiny grains and water between them.",
+   "PERSON: A grandmother crouching at a beach with a handful of wet sand, her palm held open showing tiny grains and small drops of water between them. Dark shiny sand and a wave behind her.",
    "A tall sandcastle tower leaning and sinking on one side as a wave washes around it.",
    "A steel dabba of wet sand on a table at night, with a small bottle lying on its side and a spoon beside it."
   ]

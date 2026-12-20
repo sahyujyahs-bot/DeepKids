@@ -27,67 +27,67 @@
    "term": "Melting",
    "meaning": "Melting is a solid turning into a liquid when it takes in heat.",
    "example": "A spoon of ghee turns clear and runny on a warm dosa.",
-   "art": "A spoon of white ghee sitting on a hot dosa, with a clear golden pool spreading from its edge."
+   "art": "A round black iron tava with a dosa on it, seen from above at a slant. A spoon of white ghee sits on the dosa, and from its edge a clear golden pool spreads outward. Light wisps of warmth rise from the tava."
   },
   {
    "term": "Solidifying",
    "meaning": "Solidifying is a liquid turning into a solid when it gives out heat. It is also called setting.",
    "example": "Melted candle wax turns hard again a minute after it drips.",
-   "art": "A drop of clear melted wax on a steel plate, turning cloudy and hard from its edge inwards."
+   "art": "A shiny steel plate with one drop of melted wax on it. The drop is clear in the centre and cloudy white at the edges, where the wax has hardened. A small arrow points from the edge inwards. A candle stands behind."
   },
   {
    "term": "Freezing",
    "meaning": "Freezing is another word for solidifying. People use it most for water, but scientists use it for any liquid, even melted iron.",
    "example": "Water freezes into ice in the freezer. Melted bronze freezes while it is still glowing red.",
-   "art": "An ice tray half frozen on the left and a glowing red bronze figure cooling in a broken clay mould on the right."
+   "art": "Two scenes side by side. Left: a plastic ice tray half filled with ice and half water. Right: a glowing red bronze figure cooling inside a cracked open clay mould. A label under both says freezing."
   },
   {
    "term": "Melting point",
    "meaning": "The melting point is the temperature at which a solid melts. Each pure substance has its own.",
    "example": "Ice melts at 0 degrees Celsius. Gold melts at 1,064 degrees.",
-   "art": "A number line of temperatures with an ice cube at 0, a coconut at 24, a candle at 60 and a gold bangle at 1,064."
+   "art": "A horizontal number line of temperatures with four marked points: an ice cube at 0, a coconut at 24, a lit candle at 60, and a gold bangle at 1,064. The spaces are drawn in order, with short labels melting point under each."
   },
   {
    "term": "Freezing point",
    "meaning": "The freezing point is the temperature at which a liquid can turn solid. For a pure substance it is the same number as the melting point.",
    "example": "Water can freeze at 0 degrees, the same temperature at which ice melts.",
-   "art": "A thermometer showing 0 with an arrow pointing up labelled melting and an arrow pointing down labelled freezing."
+   "art": "A glass thermometer with its liquid at 0 and an upward arrow on the left labelled melting. A downward arrow on the right is labelled freezing. A small ice cube and a drop of water sit at the thermometer's base."
   },
   {
    "term": "Boiling point",
    "meaning": "The temperature at which a liquid boils and turns into a gas, such as steam.",
    "example": "At sea level, pure water boils at 100 degrees Celsius, so a pan of water with big bubbles is at 100.",
-   "art": "A steel pan of water with big bubbles rising, a cloud of steam above it, and a thermometer in the pan reading 100 degrees."
+   "art": "A steel pan of water on a gas flame with big bubbles rising and a white cloud of steam above it. A thermometer stands in the water and reads 100 degrees. Label: boiling point."
   },
   {
    "term": "Particle",
    "meaning": "A particle is a very tiny piece that a substance is made of, far too small to see.",
    "example": "One small ice cube holds far more water particles than there are grains of sand on Marina Beach.",
-   "art": "An ice cube with a zoomed-in circle showing tiny round particles in neat rows."
+   "art": "An ice cube on a plate, with a zoomed-in circle beside it. Inside the circle are tiny round particles of the same size arranged in neat rows. A thin line joins the circle to the ice cube. Label: particles."
   },
   {
    "term": "Pure substance",
    "meaning": "A pure substance is made of only one kind of particle. It melts at one exact temperature.",
    "example": "Pure water and pure gold are pure substances.",
-   "art": "A zoomed-in circle with particles that are all the same colour and size."
+   "art": "A zoomed-in circle that holds many tiny round particles, all the same colour (blue) and the same size, packed neatly. Beside it a small glass of pure water. One label: pure substance, one kind of particle."
   },
   {
    "term": "Mixture",
    "meaning": "A mixture is two or more substances together. A mixture often melts bit by bit over a range of temperatures.",
    "example": "Ghee is a mixture of many fats, so it goes soft and grainy before it turns fully clear.",
-   "art": "A zoomed-in circle with particles of three colours and sizes, beside a jar of grainy ghee."
+   "art": "A zoomed-in circle holding particles of three colours and three sizes, mixed together. Beside it stands a small steel katori with grainy, half-set ghee in it. Label: mixture."
   },
   {
    "term": "Reversible change",
    "meaning": "A reversible change is a change that can be undone, so that you get the same substance back.",
    "example": "Melted coconut oil sets again in the fridge and is still coconut oil.",
-   "art": "Two arrows in a loop between a bowl of clear oil and a bowl of white set oil."
+   "art": "A bowl of clear coconut oil on the left and a bowl of white set coconut oil on the right. Two curved arrows form a loop between them: one marked warm, one marked cool. The same oil in both."
   },
   {
    "term": "Hidden heat",
    "meaning": "Hidden heat is the heat a solid takes in while it melts without getting any warmer. Scientists call it latent heat.",
    "example": "Ice in a tumbler of water stays at 0 degrees until the last piece has melted.",
-   "art": "A tumbler of ice and water with a thermometer in it reading 0, and arrows of warmth going in from the room."
+   "art": "A tumbler of ice cubes in water with a thermometer in it reading 0. Small arrows of warmth go in from the room into the glass. Some ice has melted, some remains. Label: hidden heat going in."
   },
   {
    "term": "Supercooled",
@@ -99,25 +99,25 @@
    "term": "Seed of ice",
    "meaning": "A seed is the first tiny group of particles that line up in the pattern of the solid. Freezing spreads out from a seed.",
    "example": "A speck of dust in water can help a seed of ice to form.",
-   "art": "A zoomed-in circle of loose water particles, with one small group in a neat six-sided pattern at the centre."
+   "art": "A zoomed-in circle full of loose, scattered blue water particles. At the very centre, one small group of particles has lined up in a neat six-sided pattern. A label points to the group: seed of ice."
   },
   {
    "term": "Brine",
    "meaning": "Brine is water with a lot of salt dissolved in it. Brine freezes at a lower temperature than plain water.",
    "example": "The salty meltwater in a kulfi seller's pot of ice and salt is brine.",
-   "art": "A clay pot packed with ice and salt, with metal kulfi cones standing in the salty water."
+   "art": "A large clay pot packed with crushed ice and salt, with a few metal kulfi cones standing upright in the salty water. A little salty meltwater pools at the bottom. Label: brine."
   },
   {
    "term": "Glass (a solid without a pattern)",
    "meaning": "Glass is a solid whose particles are jumbled, not in rows. Scientists call this an amorphous solid. It has no exact melting point.",
    "example": "A glass bangle softens slowly when a bangle maker heats it, and can be bent into a ring.",
-   "art": "Two zoomed-in circles side by side: one with particles in neat rows labelled crystal, one with particles jumbled labelled glass."
+   "art": "Two zoomed-in circles side by side. The left shows round particles in neat rows, labelled crystal. The right shows the same sort of particles jumbled with no rows, labelled glass. A glass bangle sits below the right."
   },
   {
    "term": "Casting",
    "meaning": "Casting is making an object by pouring a melted substance into a hollow shape and letting it solidify.",
    "example": "Bronze figures in Swamimalai are cast by pouring melted metal into a clay mould.",
-   "art": "Glowing orange metal being poured from a clay pot into the hole of a clay mould."
+   "art": "A potter's clay mould, with a hole at the top. Glowing orange melted metal pours from a small clay pot into the hole, in a thin bright stream. A bronze figure shape is faintly visible inside. Label: casting."
   }
  ],
  "explanations": [

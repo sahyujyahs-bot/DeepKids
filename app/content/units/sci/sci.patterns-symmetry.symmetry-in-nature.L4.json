@@ -26,7 +26,7 @@
    "term": "Symmetry",
    "meaning": "A move that leaves a shape looking exactly the same as before. The move can be a flip, a turn, a slide or a glide.",
    "example": "A steel thali looks the same after any turn. So turning is a symmetry of the thali.",
-   "art": "A round steel thali with a small curved arrow showing it being turned, and an identical thali beside it."
+   "art": "A round steel thali drawn from above with a small curved arrow showing it being turned, and an identical thali beside it looking exactly the same. A tick between them. Label: symmetry."
   },
   {
    "term": "Reflection",
@@ -44,19 +44,19 @@
    "term": "Translation",
    "meaning": "A slide of a shape in a straight line without turning or flipping it.",
    "example": "The same flower is printed again and again along a border, each one slid a little to the right.",
-   "art": "A row of identical flowers along a saree border, with an arrow showing each flower slid to the right."
+   "art": "A row of identical flowers printed along a saree border, with a straight arrow showing the first flower slid to the right onto the second. The border runs across the page on a dark red cloth. Label: slide."
   },
   {
    "term": "Glide reflection",
    "meaning": "A flip and a slide done together. The shape is flipped over a line and slid along the line.",
    "example": "Footprints in wet sand: each footprint is the one before it, flipped and slid along the path.",
-   "art": "Footprints on sand, left and right, alternating along a straight path with a dotted line down the middle."
+   "art": "Footprints in wet sand, left and right, alternating along a straight path with a dotted line down the middle. An arrow shows a left print flipped over the line and slid forward to the right print. Label: flip and slide."
   },
   {
    "term": "Identity",
    "meaning": "The do-nothing move. Every shape fits back onto itself if you leave it where it is, so the identity always counts as one symmetry.",
    "example": "Even the letter F, which has no flip or turn that works, has the identity.",
-   "art": "The letter F sitting still inside its own outline with a tick beside it."
+   "art": "The letter F drawn large sitting inside its own outline, with a green tick beside it. Beside it, small crossed-out marks for a flip and a turn that do not work. Label: identity."
   },
   {
    "term": "Mirror image",
@@ -74,25 +74,25 @@
    "term": "Helix",
    "meaning": "A shape that winds round like a spring or a screw thread. A helix can wind one way or the other.",
    "example": "The thread on a jar lid is a helix. So is the shape of DNA.",
-   "art": "A coiled spring drawn from the side, with a thin arrow following the coil upwards."
+   "art": "A coiled spring drawn from the side, with a thin arrow following the coil upwards. Beside it a jar lid showing its thread. A second small spring winds the other way. Label: helix."
   },
   {
    "term": "Border pattern",
    "meaning": "A pattern that repeats along a line, like the border of a saree or a band of carving on a temple wall. Mathematicians call it a frieze pattern.",
    "example": "The row of small temples painted along the edge of a Kanchipuram saree is a border pattern.",
-   "art": "A saree border with a row of small temple shapes repeating along it."
+   "art": "A saree border seen as a long strip, with a row of small temple shapes repeating along it in gold on a deep red ground. A small arrow shows the repeat from one temple to the next. Label: border pattern."
   },
   {
    "term": "Tiling",
    "meaning": "A pattern that covers a flat surface completely with repeating shapes, with no gaps and no overlaps.",
    "example": "A bathroom floor of square tiles is a tiling. So is a honeycomb.",
-   "art": "A floor covered in square and octagonal tiles in two colours."
+   "art": "A floor seen from above, covered in square and octagonal tiles in two colours, blue and cream, fitting together with no gaps. A honeycomb hexagon sketch sits in the corner. Label: tiling."
   },
   {
    "term": "Symmetry breaking",
    "meaning": "When something that starts out perfectly even ends up lopsided. A tiny difference decides which way it goes.",
    "example": "A tall pencil balanced on its tip must fall, and it falls one way, though nothing pushed it.",
-   "art": "A pencil standing on its tip and the same pencil lying on the table, with a curved arrow between them."
+   "art": "Two panels. Left: a pencil standing on its tip, balanced. Right: the same pencil lying on the table, fallen to one side. A curved arrow between the two. Label: it falls one way."
   },
   {
    "term": "Buckle",
@@ -104,25 +104,25 @@
    "term": "Embryo",
    "meaning": "A living being at the very beginning of growth, before the body has taken shape.",
    "example": "A chick embryo inside an egg, in the first days, is a tiny curled body.",
-   "art": "A tiny curled chick embryo shown inside a cut-open egg."
+   "art": "A cut-open hen's egg showing a tiny curled chick embryo, pink and the size of a bean, curled round the yolk in the middle. A dotted ring shows a magnified view of its body. Label: embryo."
   },
   {
    "term": "Crystal",
    "meaning": "A solid whose tiny particles are arranged in a pattern that repeats in every direction.",
    "example": "A grain of salt is a tiny cube-shaped crystal.",
-   "art": "A grain of salt magnified, showing a neat cube."
+   "art": "A grain of salt as a cube, with a magnified circle showing neat rows of tiny balls in a square grid, repeated in every direction. A small magnifier sits between. Label: crystal."
   },
   {
    "term": "Quasicrystal",
    "meaning": "A solid with an orderly pattern of particles that never exactly repeats. The word means 'almost a crystal'.",
    "example": "Some quasicrystals have a five-fold symmetry, which an ordinary crystal can never have.",
-   "art": "A pattern of two kinds of rhombus tiles making a star with five points that never repeats."
+   "art": "A pattern of two kinds of rhombus tiles, one thin and one fat, making a five-pointed star in the middle and never repeating towards the edges. Colour the two shapes blue and orange. Label: quasicrystal pattern."
   },
   {
    "term": "Conserved",
    "meaning": "Kept the same total, never made or lost. Scientists say energy is conserved, because it can move or change form but the total stays the same.",
    "example": "A swinging swing slows down and stops. Its energy has gone into warming the air and the rope, not vanished.",
-   "art": "A swing at the top of its swing and again at rest, with arrows showing energy moving into warm air."
+   "art": "A swing at the top of its swing on the left and the same swing at rest on the right. Wavy orange arrows flowing from the rope and seat into the warm air around show the energy spreading. Label: energy moves, not lost."
   },
   {
    "term": "Virus",
@@ -134,7 +134,7 @@
    "term": "Cilia",
    "meaning": "Tiny hairs on the surface of a cell that wave or spin. Cilia can push fluid along.",
    "example": "The cilia in your windpipe sweep dust and mucus upwards.",
-   "art": "A cell with many tiny hairs along its surface, all bent the same way."
+   "art": "A single round cell with many tiny hairs along its surface, all bent the same way. A thin arrow shows the fluid they sweep. A blue-green background. Label: cilia."
   }
  ],
  "explanations": [
@@ -258,7 +258,7 @@
      "explanation": "In some animals, such as frogs and chicks, an earlier difference may be set before the cilia start, perhaps by electrical signals between the first cells. How much this matters in humans is not known."
     }
    ],
-   "art": "A magnified pit in an embryo with tiny spinning hairs sweeping fluid to one side, and an arrow towards the left.",
+   "art": "A magnified pit in an embryo with tiny spinning hairs sweeping fluid to one side, and an arrow pointing towards the left. The pit is a round cup drawn in pink with the fluid as small dots. Label: leftward flow.",
    "tier": "rec"
   },
   {
@@ -302,7 +302,7 @@
     "Girih tilings on old buildings in Iran and Central Asia, which some scientists say come close to quasicrystal patterns."
    ],
    "perspectives": [],
-   "art": "A Penrose tiling of two kinds of rhombus tile making a five-pointed star in the middle.",
+   "art": "A Penrose tiling of two kinds of rhombus tile making a five-pointed star in the middle. The two tiles are coloured orange and blue. The pattern spreads to the page edges without repeating. Label: five-fold symmetry.",
    "tier": "opt"
   },
   {
@@ -480,7 +480,7 @@
   "art": [
    "A small tailor's shop in Fort Kochi with rolls of cloth and a sewing machine by the door, and an old woman cutting cloth with black shears.",
    "A girl holding black shears in her left hand with the cloth crumpled between the blades, while her cousin watches.",
-   "A paper cut-out of scissors and its flipped twin on a table beside a real pair of scissors.",
+   "A paper cut-out of scissors and its flipped twin on a table beside a real pair of black shears. The paper twin's blades cross the other way round. A pencil and cloth lie nearby.",
    "Twelve small white snail shells in a jar, all coiled the same way, with a girl holding one up."
   ]
  },

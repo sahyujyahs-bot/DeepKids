@@ -39,25 +39,25 @@
    "term": "Backbone",
    "meaning": "The chain of small bones down the middle of the back. Each small bone is called a vertebra. The backbone is also called the spine.",
    "example": "Bend forward and run a finger down the middle of your back. The row of bumps is your backbone.",
-   "art": "A side view of a human backbone, a gentle S-shaped chain of small bones from the skull to the hips."
+   "art": "A side view of a human backbone, a gentle S-shaped chain of small bones from the skull to the hips, each bone a small block. Label: 'backbone'. Pale cream on a plain background."
   },
   {
    "term": "Rib cage",
    "meaning": "The cage made by the ribs, the backbone and the breastbone. It protects the heart and the lungs.",
    "example": "Press your fingers on your side and take a deep breath. You can feel your ribs move out.",
-   "art": "A rib cage seen from the front, with the heart and lungs drawn faintly inside."
+   "art": "A rib cage seen from the front, with the heart and lungs drawn faintly inside. Ribs curve from the backbone to the breastbone. Labels: 'ribs', 'breastbone'."
   },
   {
    "term": "Pelvis",
    "meaning": "The ring of hip bones at the bottom of the backbone. It carries the weight of the upper body, and the thigh bones join it.",
    "example": "Put your hands on your hips. The hard edges under your hands are the top of your pelvis.",
-   "art": "A pelvis seen from the front, a bowl-shaped ring of bone with the two thigh bones fitting into its sides."
+   "art": "A pelvis seen from the front, a bowl-shaped ring of bone, with the two thigh bones fitting into its sides. A faint arrow shows weight coming down from above. Label: 'pelvis'."
   },
   {
    "term": "Femur",
    "meaning": "The thigh bone. It runs from the hip to the knee, and it is the longest bone in the body.",
    "example": "A grown-up's femur is about a quarter of their height.",
-   "art": "A leg skeleton with the long thigh bone coloured, from the hip to the knee."
+   "art": "A leg skeleton with the long thigh bone coloured, from the hip to the knee, the rest in pale grey. Label: 'femur'. A small arrow marks its length."
   },
   {
    "term": "Bone marrow",
@@ -75,25 +75,25 @@
    "term": "Muscle",
    "meaning": "A body part that can get shorter and pull. Muscles joined to bones move the skeleton.",
    "example": "The biceps is the muscle at the front of your upper arm. It bends your elbow.",
-   "art": "An arm with the skin drawn see-through, showing the red muscle at the front of the upper arm."
+   "art": "An arm with the skin drawn see-through, showing the red muscle at the front of the upper arm. Label: 'biceps'. The bones in pale cream, the skin as a faint outline."
   },
   {
    "term": "Contract and relax",
    "meaning": "A muscle contracts when it gets shorter and pulls. It relaxes when it stops pulling and can be stretched long again.",
    "example": "When you bend your elbow, your biceps contracts and the muscle at the back of your arm relaxes.",
-   "art": "Two drawings of the same arm: bent with the front muscle short and fat, and straight with the front muscle long and thin."
+   "art": "Two drawings of the same arm. Left: bent with the front muscle short and fat. Right: straight with the front muscle long and thin. Labels: 'contracts', 'relaxes'."
   },
   {
    "term": "Tendon",
    "meaning": "A strong cord that joins a muscle to a bone.",
    "example": "Bend your elbow and press into the bend. The tight cord you feel is the tendon of your biceps.",
-   "art": "A close view of a bent elbow with a white cord running from the muscle to the forearm bone."
+   "art": "A close view of a bent elbow with a white cord running from the muscle to the forearm bone. Label: 'tendon'. Muscle in red, tendon in white, bone in cream."
   },
   {
    "term": "Joint",
    "meaning": "A place where two bones meet. At most joints the bones can move.",
    "example": "Your elbow is a joint between the upper arm bone and the two forearm bones.",
-   "art": "An elbow joint with the three bones that meet there, and a curved arrow showing the bend."
+   "art": "An elbow joint with the three bones that meet there, and a curved arrow showing the bend. Labels: 'upper arm bone', 'two forearm bones', 'joint'."
   },
   {
    "term": "Lever",
@@ -117,7 +117,7 @@
    "term": "Moult",
    "meaning": "To shed an old exoskeleton and grow a bigger one. An animal with an exoskeleton must moult to grow.",
    "example": "A young cockroach moults several times before she is fully grown.",
-   "art": "A pale, soft cockroach climbing out of a split brown shell of her own shape."
+   "art": "A pale, soft cockroach climbing out of a split brown shell of her own shape, the old shell still clinging to a stem. Labels: 'new soft body', 'old shell'."
   }
  ],
  "explanations": [
@@ -132,7 +132,7 @@
     "Sushruta, a surgeon of ancient India, counted 300 bones. His list included teeth and pieces of cartilage, which doctors today do not count as bones."
    ],
    "perspectives": [],
-   "art": "A front view of a human skeleton with twelve labels: skull, lower jaw, collarbone, shoulder blade, breastbone, ribs, backbone, humerus, radius and ulna, pelvis, femur, tibia.",
+   "art": "A front view of a human skeleton with twelve labels: skull, lower jaw, collarbone, shoulder blade, breastbone, ribs, backbone, humerus, radius and ulna, pelvis, femur, tibia. Lines run from each label to its bone.",
    "tier": "req"
   },
   {
@@ -244,7 +244,7 @@
     "An octopus can pass through any hole that is bigger than her beak."
    ],
    "perspectives": [],
-   "art": "A table with three rows for inside skeleton, outside skeleton and no hard skeleton, and columns headed Grows with the body, Protects the outside, Can be very large and Can squeeze through gaps, filled with ticks and crosses.",
+   "art": "A table with three rows for inside skeleton, outside skeleton and no hard skeleton, and four columns headed 'Grows with the body', 'Protects the outside', 'Can be very large', 'Can squeeze through gaps', filled with ticks and crosses.",
    "tier": "rec"
   },
   {

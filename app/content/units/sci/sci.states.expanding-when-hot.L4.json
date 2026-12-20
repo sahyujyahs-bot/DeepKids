@@ -4,7 +4,7 @@
  "level": 4,
  "summary": {
   "text": "A steel railway track one kilometre long is about half a metre longer on a hot afternoon than on a cold night. Where does the extra half metre come from, when nobody added any steel? In this lesson you race a bottle of water against a bottle of air to see which one grows more when heated. You learn the numbers engineers use, why particles need more room when they jiggle harder, and what happens when a growing thing is blocked. Then you meet the materials that break the rule and shrink when heated.",
-  "art": "A long railway track under a hot Sun with a small ruler mark showing the extra length, and beside it two plastic bottles with straws standing in a bowl of water."
+  "art": "A long railway track under a hot Sun, with a small ruler mark showing the extra length. Beside it, two plastic bottles with straws standing in a bowl of water, the liquid higher in one straw than the other."
  },
  "intro": {
   "hook": "Find a steel ruler or a steel spoon. Is it the same length now as it was at sunrise? How would you find out, if the thing you measure with had changed as well?",
@@ -497,7 +497,7 @@
   "art": [
    "A small yellow gate hut under a tamarind tree, with a spare rail lying on old sleepers in the yard and two children stretching a steel tape along it at dawn.",
    "A woman in a track maintainer's orange vest pressing a small thermometer against the rail in fierce afternoon light, while a boy crouches to read the tape.",
-   "A chalk mark on the hut wall that reads '13 m' with a second line added beside it, '26 degrees'."
+   "A small yellow hut at a level crossing with a chalk mark on its wall reading 13 m. A second line beside it is added, reading 26 degrees. A tamarind tree beside the hut."
   ]
  },
  "how_we_found_out": {
@@ -644,175 +644,175 @@
    "term": "Expand",
    "meaning": "To take up more room. A thing that expands has a bigger size, and nothing has been added to it.",
    "example": "A steel rail expands on a hot afternoon, so it is a little longer than it was at dawn.",
-   "art": "A short rail drawn cold, and the same rail drawn slightly longer in the Sun."
+   "art": "Two rails side by side. A short rail drawn cold with a plain length arrow, and the same rail below drawn slightly longer in the Sun. A small gap mark shows the extra length. Labels: cold, hot."
   },
   {
    "term": "Contract",
    "meaning": "To take up less room. Most things contract when they cool.",
    "example": "The steel rail contracts on a cold night, and the gap between it and the next rail opens up again.",
-   "art": "A rail with a wide gap beside it under a night sky."
+   "art": "A night scene with a railway rail and a wide gap opening between it and the next rail, under a moon and stars. Label: contract, gap opens."
   },
   {
    "term": "Thermal expansion",
    "meaning": "The growth in size of a thing when its temperature rises. 'Thermal' means to do with heat.",
    "example": "The liquid in a glass thermometer climbs the tube because of thermal expansion.",
-   "art": "A thermometer with the liquid level shown low and then high."
+   "art": "A glass thermometer drawn twice side by side: first with the liquid low, then the same one with the liquid climbing high. A small flame beside the second. Label: thermal expansion."
   },
   {
    "term": "Temperature",
    "meaning": "How hot or cold something is, shown as a number of degrees.",
    "example": "Bath-hot water is about 40 to 45 degrees, and water from the fridge is about 5 to 10.",
-   "art": "A thermometer between a bowl of ice and a bowl of warm water."
+   "art": "A thermometer standing between a bowl of ice cubes on the left and a bowl of warm water on the right. Arrows point to the readings at each side. Label: temperature."
   },
   {
    "term": "Degree Celsius",
    "meaning": "The scale we use for temperature. Water freezes at 0 degrees Celsius and boils at 100.",
    "example": "A pleasant room in India is about 25 to 30 degrees Celsius.",
-   "art": "A thermometer scale with 0, 25 and 100 marked."
+   "art": "A thermometer scale drawn upright with three marks: 0 at the bottom with an ice cube, 25 in the middle with a room, and 100 at the top with a boiling pan. Label: degrees Celsius."
   },
   {
    "term": "Millionth",
    "meaning": "One of a million equal parts. A millionth of a metre is far thinner than a hair.",
    "example": "A steel rod 1 metre long grows by about 12 millionths of a metre for each degree.",
-   "art": "A metre stick with one tiny slice shown far thinner than a hair."
+   "art": "A metre stick with one tiny slice marked at the end and a magnifying circle, showing the slice as far thinner than a hair drawn beside it. Label: a millionth of a metre."
   },
   {
    "term": "Coefficient of expansion",
    "meaning": "The number that tells how much a material grows for each degree, as a share of its length.",
    "example": "Aluminium has a bigger coefficient than steel, so an aluminium rod grows nearly twice as much.",
-   "art": "A bar chart of six materials with their numbers."
+   "art": "A bar chart with six bars of different heights, each labelled with a material: aluminium tallest, steel shorter, and four others. A number written above each bar. Label: how much each grows."
   },
   {
    "term": "Particle",
    "meaning": "A piece of matter far too small to see. Everything is made of particles.",
    "example": "A steel spoon is made of billions of particles packed in rows.",
-   "art": "A zoom-in circle on a spoon showing rows of dots."
+   "art": "A steel spoon with a magnifying circle on its handle showing rows of dots packed in tidy lines. Label: particles in rows. The spoon lies on a plain background, with its bowl facing up and the circle on its handle."
   },
   {
    "term": "Jiggle",
    "meaning": "To move to and fro in one place. Particles in a solid jiggle and never stay still.",
    "example": "When a spoon is heated, its particles jiggle harder, and the spoon grows a little.",
-   "art": "A row of dots with small to-and-fro arrows."
+   "art": "A row of dots, each drawn with a short double arrow, to and fro. In the lower row the arrows are longer, labelled hot. The upper row labelled cool."
   },
   {
    "term": "Volume",
    "meaning": "The amount of room a thing takes up.",
    "example": "A litre of water has a volume of one litre, whether it sits in a bottle or a bucket.",
-   "art": "A litre bottle and a bucket both holding the same amount of water."
+   "art": "A one-litre bottle and a bucket, both holding the same level line of water, with a label 1 litre on each. A small cup beside showing the amount. Label: volume."
   },
   {
    "term": "Thermal stress",
    "meaning": "The push inside a heated thing that cannot grow because something is holding it.",
    "example": "A rail fixed hard at both ends builds up thermal stress on a hot day.",
-   "art": "A rail held by two clamps with arrows pushing outward."
+   "art": "A rail held tight by two clamps at both ends, with strong arrows pushing outward from the rail's ends against the clamps. Cracks begin to show in the ground. Label: thermal stress."
   },
   {
    "term": "Buckle",
    "meaning": "To bend sideways in a curve, because a push along the length is too strong.",
    "example": "A railway track can buckle on a very hot day if the rails had no room to grow.",
-   "art": "A track bent into a gentle S shape."
+   "art": "A railway track bent sideways in a gentle S shape on flat ground under a hot Sun, with sleepers dragged along. Label: buckled track. The rails are black steel on brown sleepers, and the bend is clearly visible from above."
   },
   {
    "term": "Expansion joint",
    "meaning": "A gap or sliding part built into a structure so it can grow and shrink without damage.",
    "example": "The toothed metal strip across a flyover road is an expansion joint.",
-   "art": "Two toothed metal edges meeting across a road."
+   "art": "Two toothed metal edges meeting across a flyover road, their teeth interlocking with a small gap. A car wheel crossing them. Label: expansion joint. The road surface is dark grey, and a faint sun shines above to show a hot day."
   },
   {
    "term": "Welded rail",
    "meaning": "A railway rail joined end to end into one very long piece, with no gaps.",
    "example": "A welded rail rides smoothly because a train wheel meets no gap.",
-   "art": "A train wheel rolling along an unbroken rail."
+   "art": "A train wheel rolling along a long unbroken rail with no gap, shown in side view with a smooth line of motion. Label: welded rail."
   },
   {
    "term": "Bimetallic strip",
    "meaning": "Two different metals fixed together along their length. It bends when heated, because one metal grows more than the other.",
    "example": "An electric iron has a bimetallic strip inside to switch the heat off.",
-   "art": "A two-colour strip, straight when cool and curved when hot."
+   "art": "A two-colour strip drawn straight on the left when cool, and the same strip bent in a curve on the right when hot, over a small flame. Labels: cool, hot."
   },
   {
    "term": "Thermostat",
    "meaning": "A part that keeps something near one temperature by switching the heat on and off.",
    "example": "The thermostat in an iron clicks off when the iron is hot enough.",
-   "art": "An iron with a small strip lifting off a contact."
+   "art": "An electric iron seen from the side, with a small bimetallic strip bending up inside and lifting off a contact. A small lightning symbol breaks. Label: thermostat."
   },
   {
    "term": "Borosilicate glass",
    "meaning": "A strong glass that grows very little when heated, used for laboratory beakers and some kitchen dishes.",
    "example": "A borosilicate beaker can go from a cool shelf to warm water without cracking.",
-   "art": "A clear laboratory beaker with warm water."
+   "art": "A clear laboratory beaker holding warm water, steam rising, standing on a laboratory table. Small marks on its side. Label: borosilicate glass. A thermometer rests inside it, showing it as a laboratory item with a pouring spout."
   },
   {
    "term": "Invar",
    "meaning": "A mixture of iron and nickel that grows about one tenth as much as steel.",
    "example": "Invar is used in parts of accurate clocks and measuring tapes.",
-   "art": "A small coil of measuring tape labelled invar."
+   "art": "A small coil of measuring tape in a round case, with the word invar on its label. A tiny arrow near the tape showing very little growth."
   },
   {
    "term": "Alloy",
    "meaning": "A mixture of metals, melted together and set into one solid.",
    "example": "Brass is an alloy of copper and zinc, and invar is an alloy of iron and nickel.",
-   "art": "Two metal pieces being poured into one mould."
+   "art": "Two different metal pieces being poured as molten metal into one mould, mixing into a single bar. Labels: copper, zinc, brass. The mould is a plain block shape on a stand, with a ladle tipping each metal into it."
   },
   {
    "term": "Reinforced concrete",
    "meaning": "Concrete with steel rods buried inside it, so it is strong when pushed and when pulled.",
    "example": "The pillars and roof of most flats are reinforced concrete.",
-   "art": "A cut-away pillar showing steel rods inside."
+   "art": "A cut-away concrete pillar showing steel rods inside it, running along its length. The concrete shown in grey and rods in dark lines. Label: reinforced concrete."
   },
   {
    "term": "Thermometer",
    "meaning": "A tool that shows temperature, often by a liquid that grows and climbs a thin tube.",
    "example": "A fever thermometer shows how hot a person's body is.",
-   "art": "A glass thermometer with a red level."
+   "art": "A glass thermometer with a red liquid level partway up the tube and scale marks along its side. Label: thermometer. The bulb at the bottom is round and red. Small tick marks are shown on a scale beside the tube."
   },
   {
    "term": "Pressure",
    "meaning": "How hard something pushes on each patch of a surface. A gas pushes on its container because its particles keep hitting the walls.",
    "example": "A pumped football feels hard because the air inside presses on the leather.",
-   "art": "Air particles hitting the inside wall of a ball."
+   "art": "A ball cut open to show air particles as dots hitting the inside wall, each hit with a small arrow outward. Label: pressure. The ball is an ordinary football with panels, and the inside wall is shaded lightly."
   },
   {
    "term": "Charles's law",
    "meaning": "The rule that, at steady pressure, every gas grows by about the same share for each degree of heating.",
    "example": "Air, oxygen and carbon dioxide all follow Charles's law, nearly equally.",
-   "art": "Three syringes of different gases growing by equal amounts."
+   "art": "Three syringes in a row, each holding a different gas, labelled air, oxygen, carbon dioxide, each pushed out by the same amount when warmed. A small flame under each. Label: Charles's law."
   },
   {
    "term": "Absolute zero",
    "meaning": "The lowest possible temperature, about minus 273 degrees Celsius. Nothing can be colder.",
    "example": "Deep space is a few degrees above absolute zero, and nothing has ever been cooled to exactly zero.",
-   "art": "A thermometer with its bottom end marked minus 273."
+   "art": "A tall thermometer drawn with its bottom end marked minus 273. A small snowflake at the bottom. A short arrow pointing to the bottom mark. Label: absolute zero."
   },
   {
    "term": "Kelvin",
    "meaning": "A temperature scale that starts at absolute zero. Add 273 to a Celsius temperature to get kelvin.",
    "example": "A room at 27 degrees Celsius is close to 300 kelvin.",
-   "art": "Two thermometers side by side, one in Celsius and one in kelvin."
+   "art": "Two thermometers side by side. The left in Celsius reads 27; the right in kelvin reads about 300. A small arrow between them. Labels: Celsius, kelvin."
   },
   {
    "term": "Negative thermal expansion",
    "meaning": "Getting smaller when the temperature rises. A few materials do this.",
    "example": "A stretched rubber band shows negative thermal expansion: it gets shorter when warmed.",
-   "art": "A weight on a rubber band lifting when the band is warmed."
+   "art": "A weight hanging from a rubber band, drawn twice: first low when cool, then the band shorter and the weight higher when warmed by a small flame. Label: negative expansion."
   },
   {
    "term": "Molecule",
    "meaning": "A group of atoms joined together. A molecule can be small, like water, or a very long chain, like rubber.",
    "example": "A drop of water is made of countless water molecules.",
-   "art": "Three small dots joined together to make a water molecule."
+   "art": "Three small balls joined together to make a water molecule, one large and two small, in a circle of magnification beside a water drop. Label: water molecule."
   },
   {
    "term": "Ceramic",
    "meaning": "A hard material made by baking clay or other minerals. Pots, tiles and cups are ceramics.",
    "example": "A clay pot baked in a kiln is a ceramic.",
-   "art": "A clay pot beside a ceramic tile."
+   "art": "A clay pot standing beside a ceramic tile on a table. Both baked brown and white. A small kiln drawn behind them. Label: ceramics. The pot is red-brown clay and the tile is white and glazed, both shown on a plain table with a small kiln in the background."
   },
   {
    "term": "Caloric",
    "meaning": "An old idea that heat was a weightless fluid that flowed into things. It was found to be wrong.",
    "example": "Many scientists in the 1780s used caloric to explain why a heated rod grows.",
-   "art": "A sponge soaking up a drop, labelled with the old idea."
+   "art": "A sponge soaking up a drop of water, with a speech label for the old idea of heat as a fluid. A cross over it. Label: caloric, an old wrong idea."
   },
   {
    "term": "Energy",
@@ -824,13 +824,13 @@
    "term": "Sea level",
    "meaning": "The height of the sea's surface, measured against the land.",
    "example": "On a low coast, a small rise in sea level lets salt water reach further inland.",
-   "art": "A coast with a dotted old line and a higher solid line."
+   "art": "A low coast with a dotted old sea line and a higher solid sea line a little further up the land, with a small palm tree reached by the new line. Label: sea level rise."
   },
   {
    "term": "Ice sheet",
    "meaning": "A huge layer of ice, thousands of metres thick, that covers land. Greenland and Antarctica hold the largest.",
    "example": "The ice sheet of Greenland holds enough frozen water to raise the sea if it melted.",
-   "art": "A white dome of ice over a dark coast."
+   "art": "A huge white dome of ice over a dark coast, with a thin layer of meltwater running down its edge into the sea. Label: ice sheet."
   },
   {
    "term": "Survey",
@@ -842,7 +842,7 @@
    "term": "Base line",
    "meaning": "A very carefully measured straight line that a survey uses as its starting length.",
    "example": "Lambton's base line near Madras was measured with a steel chain.",
-   "art": "A long straight line on flat ground with a chain along it."
+   "art": "A long straight line on flat ground with a measuring chain laid along it, and a stake at each end. A surveyor's theodolite at one end. Label: base line."
   },
   {
    "term": "Metre",
@@ -854,37 +854,37 @@
    "term": "Shock wave",
    "meaning": "A sudden strong push that travels through air or another material.",
    "example": "Thunder is a shock wave made by air that expands very fast.",
-   "art": "Rings spreading outward from a lightning channel."
+   "art": "Rings of air spreading outward from a lightning channel against a dark sky, widening like ripples. Label: shock wave. A jagged bolt cuts across a dark sky, with a few wavy circles spreading out around it like ripples on a pond."
   },
   {
    "term": "Thunder",
    "meaning": "The sound made when lightning heats the air so fast that the air bursts outward.",
    "example": "You see the lightning first and hear the thunder after, because light travels much faster than sound.",
-   "art": "A lightning flash with sound rings reaching a house."
+   "art": "A lightning flash over a village with sound rings reaching a house a little later, shown as curved rings. A small clock beside the house. Label: thunder."
   },
   {
    "term": "Lever",
    "meaning": "A stiff bar that turns around one fixed point. A short push at one end gives a big swing at the other.",
    "example": "A pointer on a lever can turn a tiny growth into a big swing you can see.",
-   "art": "A bar pivoting on a point with a short and a long arm."
+   "art": "A bar pivoting on a point with a short arm on the left and a long arm on the right. A small arrow pushes the short end, and the long end swings far. Label: lever."
   },
   {
    "term": "Magnetism",
    "meaning": "A pull or push that some materials, such as iron, make on each other without touching. Some magnetism comes from the atoms inside a material.",
    "example": "A fridge magnet sticks to a steel door because of magnetism.",
-   "art": "A magnet pulling a steel pin across a gap."
+   "art": "A magnet drawn as a horseshoe, pulling a steel pin across a small gap, with a few short curved lines between them. Label: magnetism. The magnet is red and silver, the pin is dark grey, and a small gap of air is shown clearly between them."
   },
   {
    "term": "Gravity",
    "meaning": "The pull between things that have mass. It is why a dropped spoon falls to the floor and why the Moon stays near the Earth.",
    "example": "A ball thrown up in the air falls back down because of gravity.",
-   "art": "A ball falling towards the ground with an arrow pointing down."
+   "art": "A ball thrown up and falling back down in a curve towards the ground, with an arrow pointing down. Label: gravity. The ball is a red cricket ball, the hand that threw it is not shown, and a dotted path marks the curve."
   },
   {
    "term": "Steel",
    "meaning": "A strong metal made mostly of iron. Rails, bridges and spoons are made of steel.",
    "example": "A steel spoon in a hot cup of tea grows a little and cools again.",
-   "art": "A steel spoon beside a rail."
+   "art": "A steel spoon standing in a cup of hot tea, beside a short length of steel rail. Both drawn in the same grey. Label: steel."
   }
  ],
  "quiz": [

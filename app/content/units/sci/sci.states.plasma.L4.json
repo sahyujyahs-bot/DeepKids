@@ -4,7 +4,7 @@
  "level": 4,
  "summary": {
   "text": "Heat ice and it becomes water. Heat water and it becomes steam. What do you get if you keep on heating the steam? In this lesson you learn that atoms can be pulled apart into charged pieces, and that a gas made of such pieces is a fourth state called plasma. You split the light of different lamps with an old CD to see the mark that a glowing plasma leaves. Then you follow plasma from a tube light to lightning, the Sun and most of the visible universe.",
-  "art": "A row of four pictures joined by arrows: an ice cube, a tumbler of water, steam from a vessel, and a glowing tube light beside a lightning flash and the Sun."
+  "art": "A row of four pictures joined by arrows from left to right: an ice cube, a tumbler of water, steam rising from a vessel, then a glowing tube light beside a lightning flash and the Sun. Labels: solid, liquid, gas, plasma."
  },
  "intro": {
   "hook": "A lightning flash, the Sun and the glow inside a tube light do not look alike. One is over in a blink, one has shone for billions of years, and one hangs on the wall. Why would a scientist put all three in the same group?",
@@ -510,7 +510,7 @@
   ],
   "art": [
    "A beach at dusk with fishing boats pulled up on the sand and a crowd facing inland towards coconut trees, an old woman and a girl in front.",
-   "A thin white rocket trail rising above the palms into a darkening sky.",
+   "A thin white rocket trail rising above coconut palms on a Kerala beach into a darkening evening sky. Fishing boats rest on the sand below, and a few stars are starting to show.",
    "A small glowing orange streak high among the first stars, bent into a crooked line, with the crowd on the beach looking up."
   ]
  },
@@ -670,79 +670,79 @@
    "term": "State of matter",
    "meaning": "A way that the particles of a substance are arranged and move. Solid, liquid and gas are three states. Plasma is a fourth.",
    "example": "Ice, water and steam are one substance in three states.",
-   "art": "Three jars of particles: locked in rows, sliding, and flying about."
+   "art": "Three glass jars in a row. The first holds round particles locked in neat rows, the second holds particles sliding past each other, the third holds particles flying about far apart. Labels: solid, liquid, gas."
   },
   {
    "term": "Atom",
    "meaning": "The smallest piece of an element. An atom has a tiny heavy centre and very light electrons around it.",
    "example": "A gold ring is made of countless gold atoms.",
-   "art": "A small centre with a few tiny dots around it."
+   "art": "A single atom drawn large: a small solid dot at the centre with a few tiny dots circling around it at a distance. A label points to the middle: tiny heavy centre. Plain white background."
   },
   {
    "term": "Molecule",
    "meaning": "A small group of atoms joined together. A water molecule is two hydrogen atoms and one oxygen atom.",
    "example": "A drop of water holds countless water molecules.",
-   "art": "Three dots joined together to form a water molecule."
+   "art": "A water molecule model: one larger red ball and two small white balls joined to it by short sticks in a V shape. Labels: oxygen on the red ball, hydrogen on the white ones. One drop of water drawn beside it."
   },
   {
    "term": "Nucleus",
    "meaning": "The tiny heavy centre of an atom. It holds nearly all the atom's mass and has positive charge.",
    "example": "If an atom were as big as a stadium, the nucleus would be about the size of a small coin.",
-   "art": "A small dark centre inside a large cloud of dots."
+   "art": "A big cloud of light dots forming a wide circle, with a very small dark dot at its centre. A label points to the small dark dot: nucleus. A stadium outline sits faintly behind to show the size difference."
   },
   {
    "term": "Electron",
    "meaning": "A very light particle with negative charge. Electrons are found around the nucleus of an atom.",
    "example": "Rubbing a comb on dry hair moves electrons from the hair to the comb.",
-   "art": "A tiny dot with a minus sign beside a nucleus."
+   "art": "A tiny dot with a minus sign, drawn next to a larger circle that holds a plus sign. A curved arrow circles the nucleus to show the electron moving around it. Labels: electron, nucleus."
   },
   {
    "term": "Electric charge",
    "meaning": "A property of some particles that makes them push or pull on each other. It comes in two kinds, positive and negative.",
    "example": "A rubbed comb has charge, so it can pull tiny bits of paper.",
-   "art": "A comb with plus and minus marks lifting paper bits."
+   "art": "A plastic comb with a few plus and minus marks on it lifting small bits of paper into the air over a table. Tiny arrows show the pull upwards. Label: electric charge."
   },
   {
    "term": "Positive and negative",
    "meaning": "The two kinds of electric charge. Opposite kinds pull towards each other, and the same kinds push apart.",
    "example": "A nucleus is positive and an electron is negative, so they hold together.",
-   "art": "A plus dot and a minus dot with arrows pulling them together."
+   "art": "A plus-marked dot on the left and a minus-marked dot on the right with arrows between them pulling inwards. Below, two plus dots with arrows pointing apart. Labels: opposite pull, same push."
   },
   {
    "term": "Neutral",
    "meaning": "Having no net electric charge, because the positive and negative charges are equal.",
    "example": "A whole atom is neutral, though it holds charges inside.",
-   "art": "A balance with a plus pan and a minus pan level."
+   "art": "A simple balance scale with two equal pans, one holding plus marks and the other minus marks, with the beam level. A whole atom drawn behind in faint lines. Label: neutral."
   },
   {
    "term": "Ion",
    "meaning": "An atom that has lost or gained electrons, so it has a net electric charge.",
    "example": "A neon atom that loses one electron becomes a positive ion.",
-   "art": "An atom with a missing dot and a plus sign."
+   "art": "An atom drawn as a nucleus circle with a ring of three electron dots, and one dot missing from the ring, with a small gap marked. A plus sign sits above the atom. Label: ion."
   },
   {
    "term": "Ionise",
    "meaning": "To turn a neutral atom into an ion, by knocking an electron off it.",
    "example": "A spark ionises a thin path of air.",
-   "art": "A fast particle knocking an electron out of an atom."
+   "art": "A fast particle shown as a bright dot with a streak behind it, hitting an atom and knocking one electron out. The electron flies off on its own, and the atom is left behind. Label: ionise."
   },
   {
    "term": "Free electron",
    "meaning": "An electron that has left its atom and moves on its own.",
    "example": "A metal wire carries current because it has free electrons that can flow.",
-   "art": "A single dot moving alone between atoms."
+   "art": "A row of atoms drawn as circles with a single small dot with a minus sign moving alone between them, shown with a trail. Label: free electron. The atoms stay still."
   },
   {
    "term": "Plasma",
    "meaning": "A state of matter in which many atoms have been split into ions and free electrons. A plasma glows and carries electric current.",
    "example": "The glow inside a lit tube light is plasma.",
-   "art": "A jar of glowing dots marked plus and minus."
+   "art": "A glass jar glowing pink-purple, filled with scattered dots marked plus and minus moving freely. Small glowing lines show current passing through it. Label: plasma."
   },
   {
    "term": "Electric current",
    "meaning": "A flow of electric charge. A current runs through a wire, or through a plasma.",
    "example": "When you switch on a lamp, a current flows through it.",
-   "art": "Arrows of charge flowing along a wire."
+   "art": "A copper wire loop with small dots with minus signs drawn flowing in a line along it, and arrows showing the direction of the flow. A small lamp at one end is lit. Label: electric current."
   },
   {
    "term": "Insulator",
@@ -754,67 +754,67 @@
    "term": "Magnetic field",
    "meaning": "The region around a magnet where it pushes or pulls on other magnets and on moving charges.",
    "example": "Iron filings sprinkled near a magnet show its magnetic field.",
-   "art": "A bar magnet with curved lines looping from end to end."
+   "art": "A bar magnet in the middle, with iron filings in curved lines looping from one end round to the other end. Small arrows along the curved lines. Labels: north and south at the ends."
   },
   {
    "term": "Spectrum",
    "meaning": "The set of colours in a light, spread out. Each element, when it glows, gives its own set of colours.",
    "example": "A rainbow is the spectrum of sunlight.",
-   "art": "A strip of colours from violet to red."
+   "art": "A horizontal strip of colours from violet at the left through blue, green, yellow and orange to red at the right. A small torch sits at one end. Label: spectrum."
   },
   {
    "term": "Element",
    "meaning": "A basic kind of atom, such as hydrogen, sodium or iron. All the atoms of an element are alike in the centre.",
    "example": "Salt holds the elements sodium and chlorine.",
-   "art": "A row of different kinds of atoms labelled with names."
+   "art": "A row of different kinds of atoms drawn as circles of different sizes and colours, each with a name label: hydrogen, sodium, iron. A small box at the end labelled element. Their centres look alike inside each kind."
   },
   {
    "term": "Neon",
    "meaning": "A gas that glows red and orange when electricity passes through it. It is used in shop signs.",
    "example": "A red shop sign made of bent glass tubing holds neon.",
-   "art": "A bent glass tube glowing red."
+   "art": "A shop sign made of bent glass tube spelling a word, glowing red-orange against a dark wall at night. A small label points to the tube: neon. The wiring plate sits at one end."
   },
   {
    "term": "Sodium",
    "meaning": "A soft, silvery element. When it glows, it gives a strong yellow-orange light.",
    "example": "Some older street lamps glow orange because they hold sodium.",
-   "art": "An orange street lamp on a pole at dusk."
+   "art": "An orange street lamp on a tall pole at dusk beside an Indian road. The light from it spreads in a warm yellow-orange glow on the ground below. The sky is darkening. Label: sodium."
   },
   {
    "term": "Mercury vapour",
    "meaning": "Mercury turned into a gas. In a tube light, glowing mercury vapour gives mostly light that we cannot see.",
    "example": "A tube light holds a little mercury vapour and an inner white coating.",
-   "art": "A tube with a faint mist and a white coating."
+   "art": "A long tube light fitting seen from the side, with a white coating on the inside of the tube and a faint mist of mercury vapour inside. Two small caps at each end. Labels: mercury vapour, white coating."
   },
   {
    "term": "Ultraviolet light",
    "meaning": "Light beyond violet that our eyes cannot see. It can burn skin and eyes in strong doses.",
    "example": "The Sun gives out ultraviolet light, which is why we protect our eyes and skin.",
-   "art": "A violet band with a dotted band beyond it."
+   "art": "A band of colours from red to violet. Beyond the violet end, a dotted band shows where ultraviolet light lies, labelled we cannot see this. A small Sun sits at the left."
   },
   {
    "term": "Lightning",
    "meaning": "A huge electric spark between a cloud and the ground, or between clouds.",
    "example": "A flash in the sky during a monsoon storm is lightning.",
-   "art": "A jagged white line from a cloud to the ground."
+   "art": "A dark monsoon cloud over trees, with a jagged white lightning line reaching from the cloud down to the ground. A small label says lightning. Rain falls in short strokes."
   },
   {
    "term": "Spark",
    "meaning": "A small flash and crackle where electricity jumps through air.",
    "example": "You may see a tiny spark when you pull off a nylon sweater in the dark.",
-   "art": "A bright dot between two close points."
+   "art": "A woollen sweater being pulled over a head in the dark, with a small bright spark and short crackle marks between the cloth and a hand. Label: spark. No face shown."
   },
   {
    "term": "Star",
    "meaning": "A huge ball of glowing plasma that gives out its own light.",
    "example": "The Sun is the star nearest to us.",
-   "art": "A bright point in a night sky with rays."
+   "art": "A bright round star in a night sky with long rays pointing outward. Small glowing dots swirl in the ball to show plasma. A label says star, and a tiny Earth is drawn at the edge for scale."
   },
   {
    "term": "Fusion",
    "meaning": "The joining of small nuclei into a bigger one. It gives out a great deal of energy.",
    "example": "Fusion in the centre of the Sun makes sunlight.",
-   "art": "Two small nuclei joining into one bigger one."
+   "art": "Two small nuclei, shown as circles with plus marks, moving together from the left and joining into one larger nucleus on the right. A burst of bright light comes out between. Label: fusion."
   },
   {
    "term": "Sunspot",
@@ -832,7 +832,7 @@
    "term": "Solar wind",
    "meaning": "A thin stream of plasma that flows outward from the Sun all the time.",
    "example": "The Earth's magnetic field turns most of the solar wind aside.",
-   "art": "Dots streaming from the Sun towards the Earth."
+   "art": "The Sun drawn on the left with fine streams of small dots flowing out to the right towards the Earth. Near the Earth the streams curve aside, turned by a faint magnetic field. Label: solar wind."
   },
   {
    "term": "Aurora",
@@ -844,103 +844,103 @@
    "term": "Ionosphere",
    "meaning": "A layer of the upper air, high above us, where sunlight has ionised some of the atoms.",
    "example": "Radio signals bounce off the ionosphere, so a station can be heard far away.",
-   "art": "A glowing band above the Earth with a radio wave bouncing off it."
+   "art": "The Earth drawn small at the bottom with a glowing band high above it. A radio wave from a tower on the ground bounces off the band and returns to the ground far away. Label: ionosphere."
   },
   {
    "term": "Radio wave",
    "meaning": "A kind of light we cannot see, with very long waves, used to carry sound and messages.",
    "example": "A radio set picks up radio waves from a station.",
-   "art": "A wavy line from a tower to a radio."
+   "art": "A tall radio tower on the left sending out a long wavy line to a small radio set on a table on the right. A few waves are drawn long and evenly spaced. Label: radio wave."
   },
   {
    "term": "Hydrogen",
    "meaning": "The lightest element, and the most common in the universe. Most of the Sun is hydrogen.",
    "example": "Water has hydrogen in it: its name H2O says two hydrogen atoms and one oxygen atom.",
-   "art": "A single small atom with one electron."
+   "art": "A single small atom drawn as one nucleus dot and one electron dot circling it, in a ring. Label: hydrogen. A faint outline of a balloon sits behind."
   },
   {
    "term": "Helium",
    "meaning": "The second lightest element, a gas that does not burn. It is used to fill party balloons.",
    "example": "A helium balloon floats because helium is lighter than air.",
-   "art": "A balloon rising on a string."
+   "art": "A yellow party balloon rising on a string up into the sky above a small table. Light arrows point upward from the balloon. A tiny label reads helium, with a few round balls drawn above it."
   },
   {
    "term": "Dark matter",
    "meaning": "A kind of matter nobody has yet seen. Its pull shows in how galaxies move, but it gives out no light.",
    "example": "Astronomers think there is much more dark matter than the matter we can see, and nobody knows what it is.",
-   "art": "A galaxy with a faint unseen ring around it."
+   "art": "A spiral galaxy in the middle of a dark sky, with a faint broken ring drawn around it in dotted lines to show the unseen. A label says dark matter with a question mark beside the dotted ring."
   },
   {
    "term": "Quark",
    "meaning": "A tiny particle that makes up protons and neutrons inside the nucleus.",
    "example": "Each proton is made of three quarks.",
-   "art": "A proton drawn with three small dots inside."
+   "art": "A proton drawn as a large circle with three small dots inside, each labelled quark. A tiny nucleus outline sits next to it for comparison. Plain white background."
   },
   {
    "term": "Bose-Einstein condensate",
    "meaning": "A state of matter made when atoms are cooled almost to the lowest possible temperature, so that they act together as one.",
    "example": "The first one was made in a laboratory in 1995.",
-   "art": "A cloud of atoms merging into one blob."
+   "art": "Many small round atoms in a cold chamber at the left, merging in steps towards the right until they form one single blob. A thermometer reads very cold. Label: Bose-Einstein condensate."
   },
   {
    "term": "Liquid crystal",
    "meaning": "A material that flows like a liquid but whose particles line up like a solid.",
    "example": "Many phone and watch screens use liquid crystals.",
-   "art": "Rows of rods lined up in a flowing liquid."
+   "art": "Many rod-shaped particles lined up in rows, drawn inside a narrow flowing stream of liquid in a glass cell. A small phone screen is drawn beside it. Label: liquid crystal."
   },
   {
    "term": "Tokamak",
    "meaning": "A ring-shaped machine that holds a very hot plasma away from its walls with magnets.",
    "example": "Scientists use tokamaks to try to make fusion power.",
-   "art": "A ring chamber with a glowing loop inside."
+   "art": "A ring-shaped tokamak machine shown cut away. A bright glowing loop of plasma floats in the middle, held away from the walls by magnet coils drawn around it. Label: tokamak."
   },
   {
    "term": "Electric arc",
    "meaning": "A bright, hot stream of plasma where a strong current jumps a gap.",
    "example": "A welder's arc melts steel so that two pieces join.",
-   "art": "A blue-white arc between a rod and a steel plate."
+   "art": "A welder's rod above a steel plate with a bright blue-white arc between them, and tiny sparks flying. The bright arc is the clear centre of the picture. Label: electric arc."
   },
   {
    "term": "Ion engine",
    "meaning": "A spacecraft engine that pushes out ions at great speed to move the craft.",
    "example": "Some satellites use ion engines to change their path.",
-   "art": "A satellite with a pale blue trail."
+   "art": "A satellite with two solar panels in space with a pale blue trail of ions streaming from its back. A small arrow shows the satellite moving the other way. Label: ion engine."
   },
   {
    "term": "Microwave",
    "meaning": "A kind of light we cannot see, with waves shorter than radio waves. It is used to cook food in an oven and to carry phone signals.",
    "example": "A microwave oven warms food with microwaves.",
-   "art": "A wavy line entering a box with a plate."
+   "art": "A box labelled microwave oven, with a plate of food inside. A wavy line enters the box from the side, shorter in wavelength than a radio wave. A shorter wave and a longer one are drawn for comparison."
   },
   {
    "term": "Magnetism",
    "meaning": "A pull or push that some materials, such as iron, make on each other without touching.",
    "example": "A fridge magnet sticks to a steel door because of magnetism.",
-   "art": "A magnet pulling a steel pin across a gap."
+   "art": "A fridge magnet shaped like a mango stuck to a steel door, with small curved lines between them to show the pull. A small steel pin near the magnet is also pulled across a gap. Label: magnetism."
   },
   {
    "term": "Reflection",
    "meaning": "Light bouncing off a surface and going another way.",
    "example": "You see your face in a mirror because of reflection.",
-   "art": "A ray of light hitting a mirror and bouncing off."
+   "art": "A ray of light from a torch hitting a flat mirror and bouncing off at the same angle on the other side. A dashed line stands straight up from the mirror at the hit point. Label: reflection."
   },
   {
    "term": "Density",
    "meaning": "How much matter is packed into a given room. A dense thing is heavy for its size.",
    "example": "A steel spoon is denser than a plastic spoon of the same size.",
-   "art": "Two blocks of the same size, one heavy and one light."
+   "art": "Two blocks of the same size on a balance: a heavy steel one on one pan and a light plastic one on the other. The heavy side sits lower. Labels: steel and plastic."
   },
   {
    "term": "Pressure",
    "meaning": "How hard something pushes on each patch of a surface.",
    "example": "A pumped football feels hard because the air inside presses on the leather.",
-   "art": "Air dots pushing on the inside wall of a ball."
+   "art": "A football seen in cross-section with small air dots inside pushing on the inner wall of the ball. Short arrows point outwards from the dots to the wall. Label: pressure."
   },
   {
    "term": "Vacuum",
    "meaning": "A space with almost nothing in it, no air and no other matter.",
    "example": "Deep space between the stars is nearly a vacuum.",
-   "art": "A jar with a few scattered dots."
+   "art": "A glass jar with the air pumped out, holding only a few scattered tiny dots far apart in a large empty space. Label: nearly a vacuum. Deep dark background with a few stars."
   },
   {
    "term": "Energy",
@@ -952,7 +952,7 @@
    "term": "Gravity",
    "meaning": "The pull between things that have mass. It holds the Sun together and keeps the Earth near it.",
    "example": "A dropped spoon falls to the floor because of gravity.",
-   "art": "A ball falling towards the ground."
+   "art": "A steel spoon falling from a hand's height towards a tiled floor, with a dotted line and arrow showing its path down. A faint arrow from the Earth below points up towards the spoon. Label: gravity."
   }
  ],
  "quiz": [

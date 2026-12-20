@@ -119,6 +119,10 @@
   "src": "media/img/sci.weather.natural-events.L4/term.16.webp",
   "credit": "Aleatoric Consonance, CC BY, via Openverse (flickr)"
  },
+ "term.18": {
+  "src": "media/img/sci.weather.natural-events.L4/term.18.webp",
+  "drawn": true
+ },
  "term.2": {
   "src": "media/img/sci.weather.natural-events.L4/term.2.webp",
   "credit": "NASA Goddard Photo and Video, CC BY, via Openverse (nasa)"
@@ -126,6 +130,10 @@
  "term.23": {
   "src": "media/img/sci.weather.natural-events.L4/term.23.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.31": {
+  "src": "media/img/sci.weather.natural-events.L4/term.31.webp",
+  "drawn": true
  },
  "term.36": {
   "src": "media/img/sci.weather.natural-events.L4/term.36.webp",

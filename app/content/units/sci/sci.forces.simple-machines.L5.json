@@ -816,7 +816,7 @@
    "term": "Load arm",
    "meaning": "The distance from the fulcrum to where the load acts.",
    "example": "On a spoon lever, it is the short distance from the rim to the lid's edge.",
-   "art": "A spoon with a small bracket from the rim to the lid."
+   "art": "A steel spoon pressed under a closed tin lid as a lever: the spoon rim resting on the tin's edge, a small bracket marking the short distance from the rim to the lid's edge. Label: 'load arm'. Clear side view."
   },
   {
    "term": "Turning effect (moment)",
@@ -858,7 +858,7 @@
    "term": "Work",
    "meaning": "Force multiplied by the distance moved. It measures the energy passed on.",
    "example": "A 200 newton push that moves 30 centimetres does the same work as a 2,000 newton push that moves 3 centimetres.",
-   "art": "A short thick arrow over a long distance beside a long thin arrow over a short distance."
+   "art": "Two arrows side by side: on the left a short thick arrow over a short distance labelled 'big push, short move', on the right a long thin arrow over a long distance labelled 'small push, long move'. Plain background."
   },
   {
    "term": "Energy",
@@ -900,49 +900,49 @@
    "term": "Joint",
    "meaning": "A place where two bones meet and can move.",
    "example": "Your elbow is a joint, and so are your knee, your ankle and your jaw.",
-   "art": "A drawing of an arm with the elbow joint marked."
+   "art": "A plain outline of an arm bent at the elbow with the bones inside drawn as pale shapes and the elbow joint marked by a bright circle. Labels: 'joint', 'bone'. Clean notebook style."
   },
   {
    "term": "Muscle",
    "meaning": "A part of the body that makes a force by getting shorter. It can only pull.",
    "example": "When you bend your arm, the muscle on the front of your upper arm gets shorter and hard.",
-   "art": "An arm bent with a bulge on the upper arm."
+   "art": "A bent arm in side view with the upper-arm muscle drawn as a bulging red shape on the front that has become short and thick, and thin arrows showing it pulling the forearm. Label: 'muscle gets shorter'."
   },
   {
    "term": "Tendon",
    "meaning": "A tough cord that joins a muscle to a bone.",
    "example": "You can feel a tendon stand out like a cord at the back of your heel.",
-   "art": "A muscle ending in a cord attached to a bone."
+   "art": "A drawing of one muscle shape in red ending in a thin white cord that fastens onto a bone drawn in pale cream. Labels: 'muscle', 'tendon', 'bone'. Plain background."
   },
   {
    "term": "Biceps",
    "meaning": "The muscle on the front of the upper arm that bends the elbow.",
    "example": "The biceps bulges when you lift a bag of vegetables.",
-   "art": "An upper arm bent with a bulge on the front."
+   "art": "An upper arm bent at the elbow with the biceps drawn as a bulge on the front of the upper arm, shaded red, with a small arrow showing the bend. Label: 'biceps'. Simple anatomical outline."
   },
   {
    "term": "Triceps",
    "meaning": "The muscle on the back of the upper arm that straightens the elbow.",
    "example": "The triceps goes hard when you push down on a table.",
-   "art": "An upper arm with a long muscle on its back."
+   "art": "An upper arm seen from the back, with the triceps drawn as a long red muscle down the back of the arm and the forearm straightened, with a small arrow showing the straightening. Label: 'triceps'."
   },
   {
    "term": "Kneecap",
    "meaning": "A small round bone in front of the knee, held inside a tendon.",
    "example": "You can feel your kneecap slide a little when your leg is relaxed.",
-   "art": "A knee with a small round bone in front."
+   "art": "A side view of a bent knee with a small round bone in front of the joint, held in a cord-like tendon from the thigh muscle above to the shin below. Label: 'kneecap'. Clean outline."
   },
   {
    "term": "Calf muscle",
    "meaning": "The big muscle at the back of the lower leg that lifts your heel.",
    "example": "The calf muscle goes hard when you rise onto your toes.",
-   "art": "A lower leg with a muscle at the back, joined to the heel."
+   "art": "A side view of a lower leg and heel, with the big calf muscle drawn red at the back and a thick cord tapering down to join the heel bone. Labels: 'calf muscle', 'heel'."
   },
   {
    "term": "Jaw",
    "meaning": "The lower bone of the face, which moves on a hinge joint in front of each ear.",
    "example": "Your jaw closes on a hinge when you bite a roti.",
-   "art": "A skull side view with the jaw hinge marked."
+   "art": "A side view of a human skull, with the lower jaw bone shown and a bright circle marking the hinge joint in front of the ear. Label: 'jaw hinge'. Clean outline drawing."
   },
   {
    "term": "Wheel and axle",
@@ -1026,7 +1026,7 @@
    "term": "Eardrum",
    "meaning": "A thin skin inside the ear that trembles when sound reaches it.",
    "example": "The eardrum trembles when a drum is beaten nearby.",
-   "art": "An ear drawn in section with a thin skin across the canal."
+   "art": "A cross-section of an ear showing the outer ear, the ear canal as a short tunnel, and a thin skin stretched across the canal's end. Small curved sound lines enter from the left. Label: 'eardrum'."
   },
   {
    "term": "Molecule",
@@ -1038,7 +1038,7 @@
    "term": "Myosin",
    "meaning": "A molecule in a muscle with a small part that swings like a tiny lever to make the muscle shorter.",
    "example": "Billions of myosin molecules pull together when you lift a cup.",
-   "art": "A tiny molecule with a swinging arm along a thread."
+   "art": "A very large cartoon-style drawing of a thick thread (a muscle filament) with one myosin molecule on it, its small head swinging like an arm and pulling the thread. Labels: 'myosin', 'thread'. Soft colours."
   },
   {
    "term": "Gravity",
@@ -1056,7 +1056,7 @@
    "term": "Model",
    "meaning": "A drawing or a made object that shows how something works, using things we can handle.",
    "example": "A card arm with a string for the muscle is a model of your arm.",
-   "art": "A cardboard arm with a string."
+   "art": "A card model of an arm: two strips of cardboard joined at the elbow by a pin, with a piece of string tied near the elbow running up to a pulling hand-hole at the top. Label: 'string is the muscle'."
   }
  ],
  "experiments": [

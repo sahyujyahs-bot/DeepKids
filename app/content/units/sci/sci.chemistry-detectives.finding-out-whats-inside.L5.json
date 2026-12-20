@@ -1589,19 +1589,19 @@
    "term": "Shell",
    "meaning": "One of the rings around the centre of an atom where its electrons sit. The first holds 2, the second 8, and the third 8 more for the first 20 elements.",
    "example": "Oxygen has 2 electrons in its first shell and 6 in its second.",
-   "art": "An atom drawn as a dot with two rings, and 2 and 6 small dots on them."
+   "art": "Flat atom diagram: a small blue centre with two rings; 2 orange dots on the inner ring and 6 on the outer ring. Label: oxygen, 2 and 6."
   },
   {
    "term": "Valence electron",
    "meaning": "An electron in the outermost shell of an atom. These are the electrons that make bonds.",
    "example": "Sodium has 1 valence electron and chlorine has 7.",
-   "art": "An atom with its outer ring of electrons coloured red."
+   "art": "Two atoms side by side: sodium with dots 2, 8 and 1, and chlorine with dots 2, 8 and 7. The outermost ring of each is coloured red. Labels: sodium 1, chlorine 7."
   },
   {
    "term": "Hydroxyl",
    "meaning": "A pair of one oxygen atom and one hydrogen atom joined by one shared pair of electrons.",
    "example": "Hydroxyl is found in water and in many things made from water.",
-   "art": "An oxygen ball joined to a hydrogen ball by two dots."
+   "art": "A red oxygen ball joined to a small white hydrogen ball, with two dots between them for the shared pair. Label: hydroxyl."
   }
  ],
  "experiments": [

@@ -123,55 +123,55 @@
    "term": "Atom",
    "meaning": "The smallest piece of an element. It has a centre with a plus charge and electrons around it.",
    "example": "Carbon, hydrogen, nitrogen and oxygen are the atoms in most of this lesson.",
-   "art": "A small round centre with a plus sign, and rings around it with a few dots."
+   "art": "A flat atom diagram: a small round centre marked with a plus sign, and three thin circles around it. A few small dots sit on the circles. The centre is drawn tiny compared with the whole atom. Label: ATOM."
   },
   {
    "term": "Proton",
    "meaning": "A tiny particle in the centre of an atom, with a plus charge.",
    "example": "An oxygen atom has 8 protons, so it has 8 electrons.",
-   "art": "A bright dot with a plus sign in the middle of an atom."
+   "art": "A close-up of the centre of an atom: one bright round dot marked with a plus sign in the middle, with faint rings drawn round it fading out. Label: PROTON, with a plus sign beside the dot."
   },
   {
    "term": "Electron",
    "meaning": "A very tiny particle with a minus charge. Electrons move around the centre of every atom.",
    "example": "Nitrogen has 7 electrons.",
-   "art": "Small dots marked minus on rings around a centre."
+   "art": "A flat atom diagram: a small plus centre, with two circles around it and several tiny dots on the circles, each dot marked with a minus sign. One dot has a small arrow showing it moving round. Label: ELECTRON."
   },
   {
    "term": "Shell",
    "meaning": "A layer around the centre of an atom where electrons sit. For the first 20 atoms the shells hold 2, 8 and 8 electrons.",
    "example": "Oxygen has 2 electrons in its first shell and 6 in its second.",
-   "art": "Rings around a centre, with dots on each ring."
+   "art": "A flat atom diagram: a small centre and three clear circles around it, the circles drawn as three shells. Dots sit on each shell: 2 on the first, 6 on the second, matching oxygen. Labels: SHELL 1, SHELL 2."
   },
   {
    "term": "Outer electron",
    "meaning": "An electron in the outermost shell of an atom. These are the electrons that make bonds.",
    "example": "Carbon has 4 outer electrons.",
-   "art": "The dots on the last ring drawn in a brighter colour."
+   "art": "A flat carbon atom diagram: a small centre, an inner circle with 2 dots in grey, and an outer circle with 4 dots drawn bright orange. The outer circle is thicker. Label: OUTER ELECTRONS, with an arrow to the orange dots."
   },
   {
    "term": "Bond",
    "meaning": "A pair of electrons shared by two atoms, which holds them together.",
    "example": "Nitrogen gas has a triple bond: three shared pairs.",
-   "art": "Two atoms with dots and crosses between them."
+   "art": "Two atoms drawn as circles with centres, touching. Between them, three pairs of dots sit in the overlap, each pair joined by a small ring, like the triple bond of nitrogen gas. Label: BOND."
   },
   {
    "term": "Molecule",
    "meaning": "A group of atoms joined by bonds.",
    "example": "Water is a molecule of 1 oxygen and 2 hydrogen atoms.",
-   "art": "A few circles joined by shared pairs."
+   "art": "A water molecule model: one large red ball for oxygen with two small white balls joined to it by short sticks, at an angle like a bent arm. Labels: O, H, H."
   },
   {
    "term": "Ion",
    "meaning": "An atom, or a group of atoms, that has gained or lost electrons, so it has a plus or minus charge.",
    "example": "A calcium ion has lost 2 electrons, so its charge is 2 plus.",
-   "art": "An atom with a plus or minus sign at its top right."
+   "art": "A calcium atom diagram with two small dots flying off its outer circle on arrows, and next to it the same atom with a bold 2+ at its top right. Labels: ATOM, ION."
   },
   {
    "term": "Chemical reaction",
    "meaning": "A change in which substances become new substances. The atoms stay the same and join in a new way.",
    "example": "Propane burning in air makes carbon dioxide and water.",
-   "art": "Molecules on the left, an arrow, and new molecules on the right."
+   "art": "Left: three small ball models, two grey-black carbon balls and ones of white hydrogen, joined as propane, plus oxygen pairs in red. A big arrow in the middle. Right: new models of carbon dioxide and water. Label: REACTION."
   }
  ],
  "explanations": [

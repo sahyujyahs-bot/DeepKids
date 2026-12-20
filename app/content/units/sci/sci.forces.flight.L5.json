@@ -4,7 +4,7 @@
  "level": 5,
  "summary": {
   "text": "A paper plane weighs about 5 grams and an airliner weighs about 70 tonnes, and both stay up in the air. What do the two have in common, and why does the big one need a long run before it can leave the ground? In this lesson you clip paper clips to a paper plane and find out what extra weight really does to a flyer. You learn how lift grows with speed, what the shape and tilt of a wing do, and why engines carry little of a jet's weight. You also meet the people who measured lift, and an argument about lift that is still going on.",
-  "art": "A paper plane with two paper clips on its nose beside a big airliner taking off, with the same curved line of air drawn over both wings."
+  "art": "A paper plane with two paper clips on its nose beside a big airliner taking off, with the same curved line of air drawn over both wings. Labels: 'about 5 g', 'about 70 tonnes'. Sky background, simple and clear."
  },
  "intro": {
   "hook": "A paper plane weighs about 5 grams. Clip one paper clip to its nose, and it weighs about 6. Will it still fly? Will it fly less far?",
@@ -604,7 +604,7 @@
   ],
   "art": [
    "A viewing gallery at an airport with a girl and an older woman at the glass, and a big plane at the far end of the runway.",
-   "A Brahminy kite circling over dry grass with faint arrows of rising air.",
+   "A Brahminy kite with chestnut body and white head circling over dry grass, wings wide, with faint curved arrows showing warm air rising from the ground beneath. Clear sky, simple drawing.",
    "A paper plane with a paper clip on its nose held in a child's hand."
   ]
  },
@@ -976,7 +976,7 @@
    "term": "Shock wave",
    "meaning": "A thin sheet of sudden pressure change that forms where air flow reaches the speed of sound.",
    "example": "A shock wave forms on the wing of an airliner flying very fast.",
-   "art": "A wing with a thin line of waves."
+   "art": "A side view of an airliner wing in cross-section with air lines flowing over it, and on the upper surface a thin bright sheet of wavy lines where the air has reached the speed of sound. Label: 'shock wave'."
   },
   {
    "term": "Swept wing",
@@ -1000,13 +1000,13 @@
    "term": "Vimana",
    "meaning": "A flying chariot in old Indian stories.",
    "example": "A reader of the Ramayana meets the Pushpaka vimana, a chariot that carries Rama home.",
-   "art": "A chariot in the sky."
+   "art": "A flying chariot with a high canopy and two big wheels drawn in the sky among clouds, drawn in the style of old Indian paintings, with a small flag at the front. Label: 'vimana'. Warm colours."
   },
   {
    "term": "Vymanika Shastra",
    "meaning": "A Sanskrit text about aircraft, written down between about 1900 and 1922, that says its knowledge is ancient.",
    "example": "Five engineers at the Indian Institute of Science tested its designs in 1974.",
-   "art": "An old book open beside a model aircraft."
+   "art": "An old book open on a table with Sanskrit writing on its page and, beside it, a small model aircraft with straight wings and a long body. Label: 'Vymanika Shastra'. Simple still-life."
   }
  ],
  "quiz": [

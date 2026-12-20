@@ -703,7 +703,7 @@
    "term": "Dissolve",
    "meaning": "To spread through a liquid, particle by particle, until the pieces are too small to see.",
    "example": "Sugar dissolves in tea, and you cannot see it any more.",
-   "art": "A spoon of sugar stirred into tea, with the crystals shrinking until none are left."
+   "art": "A spoon of sugar stirred into tea in a steel tumbler, in three panels: big crystals, small crystals, none left. Label: dissolve. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "Solute",
@@ -739,7 +739,7 @@
    "term": "Solubility",
    "meaning": "How much of a substance dissolves in a fixed amount of a solvent.",
    "example": "Salt has a high solubility in water, and chalk has a very low one.",
-   "art": "A row of tumblers with different amounts of a powder left at the bottom."
+   "art": "A row of tumblers with different amounts of white powder left at the bottom. The leftmost has none, the rightmost has a thick layer. Labels: salt, chalk."
   },
   {
    "term": "Mass",
@@ -769,7 +769,7 @@
    "term": "Property",
    "meaning": "Something that you can notice or measure about a material, such as its size, colour or how it dissolves.",
    "example": "Being attracted by a magnet is a property of an iron nail.",
-   "art": "Three objects with labels for colour, weight and magnet."
+   "art": "Three objects on a table: an iron nail, a pebble and a feather, each with labels for colour, weight and magnet. A small magnet pulling the nail. Label: properties."
   },
   {
    "term": "Sieving",
@@ -793,13 +793,13 @@
    "term": "Decanting",
    "meaning": "Gently pouring off the clearer liquid above the settled pieces.",
    "example": "You pour off the water above the settled sand and leave the sand in the glass.",
-   "art": "A tilting glass with clear water pouring out and sand left behind."
+   "art": "A tilting glass with clear water pouring out and sand left behind at the bottom. A bowl below catches the water. Label: decanting. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "Alum",
    "meaning": "A mineral salt, called phitkari in many homes, that makes tiny pieces of mud clump together and sink.",
    "example": "A pinch of alum stirred into a pot of muddy water helps it clear.",
-   "art": "A pinch of white crystals falling into a jar of muddy water."
+   "art": "A pinch of white crystals falling into a jar of muddy water, a second jar beside it with settled mud at the bottom and clear water above. Label: alum."
   },
   {
    "term": "Filtration",
@@ -835,13 +835,13 @@
    "term": "Salt pan",
    "meaning": "A shallow, wide pool where sea water is left to evaporate in the Sun until salt is left.",
    "example": "On the coast of Tamil Nadu and Gujarat, many families work in salt pans.",
-   "art": "A flat field of squares with white salt heaps."
+   "art": "A flat field of squares with white salt heaps drawn along the sea, workers' sheds out of the picture. Shallow water in the squares. Label: salt pan."
   },
   {
    "term": "Distillation",
    "meaning": "Evaporating a liquid and then cooling the gas so that it turns back into liquid in a separate pot. It catches the water as well as the solute.",
    "example": "A lid on a pot of boiling rasam collects drops of water that are not salty.",
-   "art": "A pot, a tube and a second pot with arrows showing vapour and drops."
+   "art": "A pot, a tube and a second pot with arrows showing vapour and drops. Salt water in the first pot, clear drops in the second. Label: distillation."
   },
   {
    "term": "Vapour",
@@ -859,37 +859,37 @@
    "term": "Dye",
    "meaning": "A coloured substance that dissolves and colours cloth or paper.",
    "example": "Turmeric and indigo are dyes that have been used in India for centuries.",
-   "art": "A bowl of yellow water with a white cloth turning yellow."
+   "art": "A bowl of yellow turmeric water with a white cloth turning yellow, a small bit of indigo blue cloth hanging beside it. Label: dye. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "Membrane",
    "meaning": "A thin skin or sheet with tiny holes that let some things through and hold others back.",
    "example": "A thin skin of an onion is a membrane that you can see under a lens.",
-   "art": "A thin sheet with small dots and arrows passing through some holes."
+   "art": "A thin sheet with small dots and arrows passing through some holes, larger dots stopped at the surface. Label: membrane. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "Reverse osmosis",
    "meaning": "A way of making fresh water from salty water by pushing it under high pressure through a membrane that holds back most dissolved salts.",
    "example": "Some ships and islands make drinking water from sea water by reverse osmosis.",
-   "art": "Salty water on one side of a membrane and fresh water on the other."
+   "art": "Salty water on one side of a membrane and fresh water on the other, an arrow showing pressure pushing from the salty side. Label: reverse osmosis."
   },
   {
    "term": "Alloy",
    "meaning": "A solid made by mixing metals together, a solid solution.",
    "example": "Brass is an alloy of copper and zinc.",
-   "art": "A brass pot with two colours of balls mixed in a zoomed circle."
+   "art": "A brass pot with two colours of balls mixed in a zoomed circle, orange for copper and silver for zinc. Label: brass alloy. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "Bronze",
    "meaning": "An alloy of copper and tin, used for statues and bells.",
    "example": "The Chola bronze statues of Tamil Nadu are made of bronze.",
-   "art": "A small bronze statue with a magnified circle of mixed balls."
+   "art": "A small bronze statue with a magnified circle of mixed balls, copper and tin in two colours. Label: bronze. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "Brass",
    "meaning": "An alloy of copper and zinc.",
    "example": "Brass is used for lamps, bells and taps.",
-   "art": "A brass lamp on a shelf."
+   "art": "A brass lamp on a shelf, shining yellow, with a small magnified circle showing mixed balls of copper and zinc. Label: brass. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "Molecule",
@@ -901,19 +901,19 @@
    "term": "Atom",
    "meaning": "A tiny particle that everything is made of. Atoms are far too small to see.",
    "example": "A grain of salt holds billions of billions of atoms.",
-   "art": "A grain of salt with a magnified circle of tiny balls."
+   "art": "A grain of salt with a magnified circle of tiny balls arranged in a neat grid. Label: atoms, far too small. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "Ion",
    "meaning": "An atom or a group of atoms that has gained or lost electrons and so carries an electric charge.",
    "example": "When salt dissolves, it breaks into charged particles called ions.",
-   "art": "Small balls marked plus and minus floating in water."
+   "art": "Small balls marked plus and minus floating in water, drawn as a salt crystal breaking apart. Label: ions. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "Electric charge",
    "meaning": "A property of some tiny particles that makes them pull or push on each other. Charge can be positive or negative.",
    "example": "A rubbed comb picks up small bits of paper because of electric charge.",
-   "art": "A comb lifting paper bits with plus and minus signs."
+   "art": "A comb lifting paper bits, with small plus and minus signs on the comb and the paper. Label: charge. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "Physical change",
@@ -925,13 +925,13 @@
    "term": "Chemical change",
    "meaning": "A change in which new substances are made.",
    "example": "Iron rusting is a chemical change, because rust is a new substance.",
-   "art": "A nail turning into a rusty nail."
+   "art": "A shiny nail on the left and a rusty nail on the right with an arrow between them. A little brown flake falling from the right nail. Label: chemical change."
   },
   {
    "term": "Kidney",
    "meaning": "One of two organs that filter the blood, take out wastes and extra water as urine, and keep what the body needs.",
    "example": "Your two kidneys are each about the size of a fist.",
-   "art": "A pair of bean-shaped organs in a body outline."
+   "art": "A pair of bean-shaped organs in a body outline, each the size of a fist, with arrows showing blood in and wastes out. Label: kidneys."
   },
   {
    "term": "Dialysis",
@@ -943,13 +943,13 @@
    "term": "Mineral",
    "meaning": "A solid, non-living substance found in rocks and soil, and in small amounts in water and in food.",
    "example": "Salt is a mineral, and so is the white scale inside a kettle.",
-   "art": "A rock with white and grey crystals."
+   "art": "A rock with white and grey crystals, beside a kettle with white scale inside. Labels: mineral, scale. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "Pure",
    "meaning": "A word with two meanings. In chemistry it means only one substance with nothing else in it. In everyday talk it often means clean and safe.",
    "example": "Drinking water is called pure in the shop, but chemists would call it a solution.",
-   "art": "A glass of clear water with a question mark."
+   "art": "A shop bottle labelled pure drinking water beside a glass with a few tiny dots of dissolved things drawn inside it as a zoomed circle. Label: shop pure, chemist's solution."
   },
   {
    "term": "Concentration",
@@ -961,7 +961,7 @@
    "term": "Pressure",
    "meaning": "How hard a gas or a liquid pushes on each bit of the surface it touches.",
    "example": "Reverse osmosis pushes water through a membrane under high pressure.",
-   "art": "A pump with arrows pushing water through a thin sheet."
+   "art": "A pump with arrows pushing water through a thin sheet. Salt dots stay behind the sheet. Label: pressure. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "Quantum",

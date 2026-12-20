@@ -34,7 +34,7 @@
    ],
    "perspectives": [],
    "one_view": "This card only says what the words mean. The different views about how and where to harvest come in later cards.",
-   "art": "Four small scenes in a row: a bucket under a roof corner, a village pond with sloping land around it, a gravel pit under a roof pipe, and a leafy field in the rain.",
+   "art": "Four small scenes in a row: a bucket under a roof corner, a village pond with sloping land around it, a gravel pit under a roof pipe, and a leafy field in the rain. Each scene has drops going where they fall.",
    "context": "This card says what rainwater harvesting is and names its two forms: storing and sinking.",
    "tier": "req"
   },
@@ -51,7 +51,7 @@
    ],
    "perspectives": [],
    "one_view": "This is a measurement and a multiplication, and there is one answer.",
-   "art": "A flat square one metre wide with a thin layer of water one millimetre deep pouring into a one-litre bottle, and beside it a roof marked 100 square metres with '1,400 mm' of rain above and '1,40,000 litres' below.",
+   "art": "Left: a flat square one metre wide with a thin layer of water one millimetre deep pouring into a one-litre bottle. Right: a roof marked 100 square metres with 1,400 mm of rain above it and 1,40,000 litres below. Labels: 1 m, 1 mm, 1 litre.",
    "context": "This card gives the sum for how much rain falls on a roof, with real numbers from three Indian places.",
    "tier": "req"
   },
@@ -147,7 +147,7 @@
      "explanation": "They call rain 'palar pani' and prize it above all other water for drinking. The catchment around a tank is kept so clean that nobody walks on it with shoes."
     }
    ],
-   "art": "A raindrop's journey in three steps: forming clean in a cloud, falling through a smoky city sky, and running over a roof past a pigeon, then into a pot on a stove.",
+   "art": "A raindrop's journey in three steps, left to right: forming clean in a cloud, falling through a smoky city sky, and running over a roof past a pigeon into a pot on a stove. Short labels: CLEAN, SMOKY, ROOF.",
    "context": "This card asks if rainwater can be drunk, and gives what is agreed and what is still argued.",
    "tier": "opt"
   },
@@ -239,7 +239,7 @@
      "explanation": "Free or cheap electricity for pumps encourages over-pumping. They ask for villages to measure their own rain and groundwater and agree together which crops the water can support."
     }
    ],
-   "art": "A cut-away showing an old open well gone dry, a deeper borewell beside it reaching a lower blue line, and a still deeper one being drilled, with a small satellite overhead.",
+   "art": "A cut-away of the ground: an old open well gone dry, a deeper borewell beside it reaching a lower blue water line, and a still deeper one being drilled. A small satellite floats overhead. Short labels: WELL, BOREWELL, DEEPER.",
    "context": "This card gives the size of India's groundwater pumping and why harvesting alone is not enough.",
    "tier": "req"
   },
@@ -264,7 +264,7 @@
      "explanation": "A stepwell stores little rain itself. It gives access to groundwater. It worked only while the water table stayed within reach. Many stepwells are dry now because borewells nearby have pulled the water table far below the lowest step."
     }
    ],
-   "art": "A cut-away side view of a stepwell with seven levels of pillared halls and a long stairway going down, the water covering the bottom two levels, and a dotted line showing the higher monsoon level.",
+   "art": "A cut-away side view of a stepwell with seven levels of pillared halls and a long stairway going down. Water covers the bottom two levels, and a dotted line shows the higher monsoon level. Short label: MONSOON LEVEL.",
    "context": "This card explains how a stepwell works and credits the queens who built two of the greatest.",
    "tier": "rec"
   },
@@ -314,7 +314,7 @@
      "explanation": "From records and years of fieldwork in Tamil Nadu, he found that tanks were mostly controlled by local chiefs and dominant castes. Dalits often did the digging and were kept away from the water. He warns against remembering the old system as more equal than it was."
     }
    ],
-   "art": "A gentle slope seen from above with three lakes one below another, each held by a curved earth wall, channels joining them, and green paddy fields below each wall.",
+   "art": "A gentle slope seen from above with three lakes one below another, each held by a curved earth wall, channels joining them, and green paddy fields below each wall. Short label: ERI.",
    "context": "This card explains the tank chains of South India, and gives two views on how fairly they were run.",
    "tier": "opt"
   },
@@ -339,7 +339,7 @@
      "explanation": "A kund or kuin gives a family drinking water and no more. For farming and towns, they say, the desert needs canals and pipelines. The Indira Gandhi Canal now brings Himalayan river water into the Thar. Critics answer that the canal has also brought water-logging and salty soil."
     }
    ],
-   "art": "A cut-away of a saucer-shaped plastered ground sloping to a domed, covered underground tank, and beside it a very narrow well going down through sand to a white gypsum layer with drops beading on the well's sides.",
+   "art": "Two cut-aways side by side. Left: a saucer-shaped plastered ground sloping to a domed covered underground tank, labelled KUND. Right: a very narrow well going down through sand to a white gypsum layer with drops beading on its sides, labelled KUIN.",
    "context": "This card explains two desert methods, one for rain and one for hidden moisture, and credits the people who recorded them.",
    "tier": "rec"
   },
@@ -364,7 +364,7 @@
      "explanation": "They measured Ladakh's artificial ice stores and found them useful for a village in spring. But the stores are too small to replace the shrinking natural glaciers that feed them. They studied Ladakh's 'artificial glaciers' and warned against calling such ice stores a cure for climate change."
     }
    ],
-   "art": "Three scenes: split-bamboo channels branching along a slope with drops falling at the roots of vines, a hillside with forest, ponds, a cattle yard and rice terraces in order from top to bottom, and a tall ice cone in a brown mountain valley.",
+   "art": "Three small scenes: split-bamboo channels branching along a slope with drops falling at the roots of vines; a hillside with forest, ponds, a cattle yard and rice terraces in order from top to bottom; and a tall ice cone in a brown mountain valley.",
    "context": "This card shows how hill and mountain peoples of India catch and slow water, each in a way that fits their land.",
    "tier": "opt"
   },
@@ -389,7 +389,7 @@
      "explanation": "Some signs hold up. Termites need damp soil and their mounds are often found above shallow groundwater or along cracks in rock. Other signs have not been confirmed. The old text is a set of field observations worth testing, and not a guarantee."
     }
    ],
-   "art": "A plan of a walled Harappan city with a row of large rectangular rock-cut reservoirs along its edge, two small streams with dams leading into them, and a stone bowl rain gauge in the corner.",
+   "art": "A plan view of a walled Harappan city with a row of large rectangular rock-cut reservoirs along its edge, two small streams with dams leading into them, and a stone bowl rain gauge in one corner. Short label: DHOLAVIRA.",
    "context": "This card gives the oldest evidence of rainwater harvesting in India, with the texts and inscriptions that record it.",
    "tier": "opt"
   },
@@ -454,7 +454,7 @@
      "explanation": "Only large reservoirs can carry water from a good year into a bad one and supply big cities. Small tanks often dry up in exactly the drought years when they are needed most."
     }
    ],
-   "art": "A river seen from above flowing from hills to a town, with many small ponds on the upstream streams and one large dam near the town, and question marks on the stretch of river between them.",
+   "art": "A river seen from above flowing from hills to a town, with many small ponds on the upstream streams and one large dam near the town. Question marks float over the stretch of river between them. Short labels: UPSTREAM, DOWNSTREAM.",
    "context": "This card sets out two real arguments: whether harvesting upstream harms those downstream, and whether small works or big dams serve better.",
    "tier": "rec"
   },
@@ -504,7 +504,7 @@
      "explanation": "Zhengzhou had spent heavily on sponge features, and nearly a year's worth of rain fell in about three days. The city flooded badly. They conclude that sponge design handles ordinary storms well and that extreme storms still need large drains and flood channels."
     }
    ],
-   "art": "A city street with a rooftop garden, paving blocks with grass in the gaps, a sunken park holding a shallow pool of rainwater, and a ring-lined recharge well beside a building's down-pipe.",
+   "art": "A city street with a rooftop garden, paving blocks with grass in the gaps, a sunken park holding a shallow pool of rainwater, and a ring-lined recharge well beside a building's down-pipe. Short labels: RECHARGE WELL, SPONGE PARK.",
    "context": "This card shows how rainwater harvesting is being built into modern cities, and where its limits have been found.",
    "tier": "opt"
   }
@@ -1064,7 +1064,7 @@
    "term": "sponge city",
    "meaning": "A city designed so that most rain soaks in where it falls, through parks, ponds and paving that lets water through.",
    "example": "China began building sponge cities from about 2014.",
-   "art": "A city street with a wetland park, a pond and paving with gaps."
+   "art": "A city street seen from the side with a wetland park, a pond and paving blocks with grass in the gaps, rain falling and soaking in where it lands. Short labels: PARK, POND, GAPS."
   },
   {
    "term": "evaporation",
@@ -1540,7 +1540,7 @@
      "think": "If rain lands on clay or solid rock, can it still be caught? How?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Fast water, slow water: a model roof, a tank and three kinds of ground\": steel plate or a flat tray, hardback book or two thin books, plastic bottle of 1 or 2 litres, second plastic bottle of 1 or 2 litres, three more plastic bottles of 1 or 2 litres, clear straight-sided steel or plastic tumbler, small cup or a tea glass. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a steel plate, a hardback book, five plastic bottles (one with cap, one cut lengthways), a clear tumbler, a small cup, a bowl of sand or rava and a bowl of soil."
   },
   {
    "id": "e2",
@@ -1690,7 +1690,7 @@
      "think": "A bare hillside loses soil and water together. What could a village do about it?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Bare soil or covered soil: how much rain runs off a slope?\": two flat trays or two plastic box lids, damp garden or pot soil, handful of dry leaves, half-bottle gutter from the first experiment, clear tumbler with ten tenth marks, rain-maker bottle with the holed cap, book. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: two flat trays with damp soil, a handful of dry leaves, a half-bottle gutter, a clear tumbler with ten tenth marks, a rain-maker bottle with holed cap, a book, a spoon and a clock."
   },
   {
    "id": "e3",
@@ -1840,7 +1840,7 @@
      "think": "Who else uses the water under your house?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"A water table in a jar: how rain raises the water in a well\": tall clear plastic jar or a bottle with its top cut off, clean sand, small cup and the rain-maker bottle with the holed cap, ruler with millimetres, spoon with a thin handle, roll of tape and a marker, big tray. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a tall clear plastic jar filled ten centimetres deep with clean sand, a small cup, a rain-maker bottle with holed cap, a ruler, a thin-handled spoon, tape, a marker and a big tray."
   }
  ],
  "activities": [
@@ -1956,7 +1956,7 @@
      "think": "If a heavy shower brings 20 millimetres, how many buckets of 10 litres fall on that roof?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Make a rain gauge and test it with a watering can\": clear, ruler with millimetres, 1 litre plastic bottle, chalk or masking tape, metre ruler, floor or terrace that can get wet. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a clear straight-sided jar, a ruler with millimetres, a 1 litre plastic bottle, a watering can, masking tape, a metre ruler, and a small wet patch of floor."
   },
   {
    "id": "a2",
@@ -2047,7 +2047,7 @@
      "think": "What would you change in your street so more rain soaked in?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Where does one cup of water go? A walk with a cup\": small cup or a tea glass, bottle of water, pot of soil or a patch of garden soil, notebook and a pencil, clock or phone with seconds. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a small tea glass, a bottle of water, a pot of soil, a notebook with a pencil, and a phone showing a seconds timer."
   },
   {
    "id": "a3",
@@ -2156,7 +2156,7 @@
      "think": "What would you do to keep your roof cleaner?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Dusty roof, first flush and a bottle filter\": steel plate or tray, spoon of fine dust, two small cups and two clear tumblers, plastic bottle, handful each of small gravel and sand, jug of water with a pinch of soil and a crushed leaf stirred in, pinch of washed charcoal from a cold fire. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a steel plate with a spoon of dust, two small cups and two clear tumblers, a bottle cut in half with cloth and rubber band, gravel and sand in small bowls, a jug of muddy water with a crushed leaf, a pinch of charcoal."
   },
   {
    "id": "a4",
@@ -2252,7 +2252,7 @@
      "think": "What would you do to open a shut-out well to everyone?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"A stepwell in a tub: reaching water at any level\": deep plastic tub or a bucket cut open on one side by a grown-up, 5 small books, clothes peg or a small toy, jug of water, string and a small cup, tape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a deep plastic tub cut open on one side, five small books of equal height stacked as steps, a clothes peg, a jug of water, a string with a small cup, a roll of tape."
   },
   {
    "id": "a5",
@@ -2326,7 +2326,7 @@
      "think": "If the rain came evenly all year, would we need tanks?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"A year of hours on a paper strip: the long wait between rains\": long strip of paper, ruler, calculator or paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a long strip of paper about ninety centimetres made of taped sheets, a ruler, a blue pencil, a black pencil, a calculator and a sheet of paper for sums."
   },
   {
    "id": "a6",
@@ -2405,7 +2405,7 @@
      "think": "Who looks after the water in your street today?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Ask an elder: where did water come from here?\": paper and coloured pencils, grown-up who has lived in the same town or village. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a sheet of paper with a hand-drawn map of a village, a pot of coloured pencils, a stone well drawing on the paper, and a cup of tea beside it. No people."
   },
   {
    "id": "a7",
@@ -2489,7 +2489,7 @@
      "think": "Why is catching rain worth doing in both wet and dry places?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"How much rain could your home catch?\": measuring tape, paper, numbers. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a measuring tape, a small scale model house of paper drawn with a roof outline, a pencil, a calculator, and three cards: CHENNAI, JAISALMER, MAWSYNRAM."
   }
  ],
  "projects": [
@@ -2641,7 +2641,7 @@
      "think": "Which part would break first on a real house, and how would you check it?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Build a whole rooftop system: roof, gutter, first-flush, filter and tank\": steel plate, plastic bottle cut lengthways, cut bottle top with cloth, two clear bottles or jars, measuring cup or tea glass, tape, paper and coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a steel plate for a roof, a plastic bottle cut lengthways as a gutter, a cut bottle top with cloth, gravel and sand as a filter, two clear jars, a tea glass, a rain-maker bottle, a ruler, tape, scissors and coloured pencils."
   },
   {
    "id": "p2",
@@ -2792,7 +2792,7 @@
      "think": "How might a farmer use this idea in a dry season?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Which soil stays damp longer: bare or covered with leaves?\": two identical steel bowls or plastic tubs, garden or pot soil, handful of dry leaves, small cup, ruler, sunny windowsill or a spot near a fan. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: two identical steel bowls filled five centimetres deep with soil, a handful of dry leaves beside one, a small cup, a ruler, a pencil and notebook, and a fan or sunny window corner."
   }
  ],
  "challenges": [
@@ -2888,7 +2888,7 @@
     "Run a cotton thread from the roof's low corner into the gutter, so drops follow the thread and cannot miss."
    ],
    "your_turn": "Build your own best roof. What did you change that helped most? Do you think any roof could catch every drop?",
-   "art": "A tidy flat-lay on a plain table of everything for \"Catch the most: a model roof that gives nine tenths of the rain to the tank\": steel plate, plastic bottles, tape, clear tumbler with ten marks, books, tray. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a steel plate, a cut plastic bottle, a roll of tape, cardboard, plastic bags, foil, a clear tumbler with ten marks, a small cup, a rain-maker bottle, a stack of books and a tray."
   },
   {
    "id": "ch2",
@@ -2973,7 +2973,7 @@
     "Lay a sponge or a rolled cloth along the low edge to soak up run-off and let it go slowly."
    ],
    "your_turn": "Design the yard you would like at your school. Where would the water go in a heavy storm? Who would look after it?",
-   "art": "A tidy flat-lay on a plain table of everything for \"A yard that does not flood: make a model courtyard soak up a storm\": tray or a plastic lid, damp soil, foil or card, cardboard strips, half-bottle gutter, book. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a tray with damp soil, sand, small gravel and torn dry leaves in small bowls, foil for a path, cardboard strips, cloth, plastic cups, a half-bottle gutter, a tumbler with ten marks, a rain-maker bottle."
   },
   {
    "id": "ch3",
@@ -3058,7 +3058,7 @@
     "Put a small container inside a bigger one with a lid, so the air between is damp and still."
    ],
    "your_turn": "Design your own store for four days. What would you add? Do you think any store loses nothing at all?",
-   "art": "A tidy flat-lay on a plain table of everything for \"Keep the tank full: lose the least water in four days\": three or four containers of different shapes, plastic bag, ruler, water and a small cup, sunny window or a fan. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a wide plate, a narrow tall glass and a bowl, each with water, covers of a plastic bag, lid, foil and cloth, a ruler, a pencil, tape, a small cup, and a small fan."
   }
  ],
  "worksheets": [

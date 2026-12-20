@@ -26,61 +26,61 @@
    "term": "Planet",
    "meaning": "A big world that goes round a star. The word comes from the Greek for 'wanderer', because planets drift among the fixed stars from night to night.",
    "example": "Mars, Jupiter and Venus are planets that can be seen without a telescope.",
-   "art": "A night sky with fixed stars and a bright planet with a dotted line showing where it was on the nights before."
+   "art": "A night sky with fixed small stars and a bright planet, with a dotted line showing where the planet was on the earlier nights. Labels: fixed stars, planet moves."
   },
   {
    "term": "Retrograde motion",
    "meaning": "The time when a planet seems to stop, slide backwards among the stars for a few weeks, and then go forward again.",
    "example": "Mars seems to move backwards for about two months, about every 26 months.",
-   "art": "A zigzag loop drawn among the stars, with a planet at the middle of the loop."
+   "art": "A zigzag loop drawn among the stars, with a planet at the middle of the loop and an arrow showing forward, backwards, then forward again. Label: retrograde."
   },
   {
    "term": "Epicycle",
    "meaning": "A small circle on a big circle. Ptolemy used epicycles to explain why planets seem to loop in the sky.",
    "example": "In Ptolemy's model, Mars sat on a small circle, and the small circle itself went round the Earth.",
-   "art": "A big circle round the Earth and a small circle riding on it, with a planet on the small circle and a looped path."
+   "art": "The Earth at the centre. A big circle round it, and a small circle riding on the big circle. A planet sits on the small circle and its path forms loops. Labels: big circle, epicycle, planet."
   },
   {
    "term": "Geocentric",
    "meaning": "Having the Earth at the centre. A geocentric model says that the Sun, Moon and planets go round the Earth.",
    "example": "Ptolemy's model of the sky was geocentric.",
-   "art": "The Earth in the middle with the Sun, Moon and planets on circles round it."
+   "art": "The Earth in the middle with the Moon, Sun and planets on circles round it. Labels: Earth in the centre, Sun, Moon, planets."
   },
   {
    "term": "Heliocentric",
    "meaning": "Having the Sun at the centre. A heliocentric model says that the planets, including the Earth, go round the Sun.",
    "example": "Copernicus put the Sun at the centre in 1543.",
-   "art": "The Sun in the middle with the Earth and other planets on circles round it."
+   "art": "The Sun in the middle with the Earth and other planets on circles round it. Labels: Sun in the centre, Earth, planets."
   },
   {
    "term": "Ellipse",
    "meaning": "A shape like a stretched circle, an oval. It has two special points inside it called foci.",
    "example": "Each planet goes round the Sun on an ellipse, with the Sun at one focus.",
-   "art": "An oval with two dots marked inside it and a loop of string round them."
+   "art": "An oval with two dots marked inside it joined by a loop of string. A pencil pulls the string tight and draws the oval. Labels: ellipse, focus, focus."
   },
   {
    "term": "Arcminute",
    "meaning": "A very small angle. There are 60 arcminutes in one degree. The Moon is about 30 arcminutes wide in the sky.",
    "example": "Tycho Brahe measured the places of planets to about one arcminute without a telescope.",
-   "art": "A circle divided into degrees, with one degree enlarged into 60 tiny parts."
+   "art": "A circle divided into degrees, with one degree enlarged into 60 tiny parts in a magnified bubble. Labels: 1 degree, 60 arcminutes."
   },
   {
    "term": "Quadrant",
    "meaning": "A tool for measuring how high something is in the sky. It is a quarter of a circle with a scale of degrees and a way to sight along an edge.",
    "example": "Tycho Brahe had a huge brass quadrant, with a radius of about two metres.",
-   "art": "A quarter-circle of wood and brass with a sighting edge and a hanging weight on a thread."
+   "art": "A quarter-circle of wood and brass with a degree scale, a sighting edge and a plumb weight hanging on a thread. Labels: scale, sight, weight."
   },
   {
    "term": "Astrolabe",
    "meaning": "A round brass instrument, often hand-sized, for measuring the height of the Sun or a star and for working out the time and the direction.",
    "example": "Mahendra Suri wrote the first surviving Sanskrit book on the astrolabe about 1370.",
-   "art": "A round brass disc with a ring to hang it, a rotating pointer and engraved scales."
+   "art": "A round brass disc with a ring at the top to hang it, a rotating pointer across its centre and engraved scales around the rim. Label: astrolabe."
   },
   {
    "term": "Gnomon",
    "meaning": "The part of a sundial that casts the shadow. It can be a stick, a wall or a stone stairway.",
    "example": "The stairway of the great Samrat Yantra in Jaipur is a gnomon.",
-   "art": "A tilted stick on a flat plate with its shadow falling across hour lines."
+   "art": "A tilted stick standing on a flat plate, with its shadow falling across hour lines. Labels: gnomon, shadow, hour lines."
   },
   {
    "term": "Latitude",
@@ -92,7 +92,7 @@
    "term": "Local noon",
    "meaning": "The moment when the Sun is highest in the sky at your place, and shadows point exactly north or south.",
    "example": "Local noon in Kolkata comes about an hour before local noon in Jaipur.",
-   "art": "A stick at midday with its shortest shadow lying along a north-south line."
+   "art": "A vertical stick at midday with its shortest shadow lying along a straight north-south line drawn on the ground. Labels: stick, shortest shadow, north, south."
   },
   {
    "term": "Standard time",
@@ -104,13 +104,13 @@
    "term": "Precision",
    "meaning": "How closely repeated readings of the same thing agree with each other. Small spread means high precision.",
    "example": "Ten readings of an angle that all lie between 26 and 28 degrees are more precise than ten that lie between 20 and 34.",
-   "art": "Two dartboards, one with darts bunched together and one with darts scattered."
+   "art": "Two dartboards. The left with darts bunched together but away from the centre; the right with darts scattered. Labels: close together, spread out."
   },
   {
    "term": "Phases of Venus",
    "meaning": "Venus changes its lit shape like the Moon, from a thin crescent to nearly full, and it also changes its size as it gets closer or farther.",
    "example": "Galileo saw this through his telescope in 1610.",
-   "art": "A row of Venus shapes from a big thin crescent to a small full disc."
+   "art": "A row of Venus shapes from a big thin crescent to a small full disc, with sizes changing across the row. Labels: crescent big, half, full small."
   },
   {
    "term": "Parallax",
@@ -122,13 +122,13 @@
    "term": "Model",
    "meaning": "A way of picturing how something works, which can be tested against what we see. Models can be drawn, built or written as numbers.",
    "example": "Ptolemy's circles and Kepler's ellipses are two models of the planets.",
-   "art": "A small cardboard model of the Sun and planets on circles next to a drawing of the same circles."
+   "art": "A small cardboard model of the Sun and planets on circles, next to a drawing of the same circles on paper. Label: model."
   },
   {
    "term": "Leap year",
    "meaning": "A year with an extra day, 29 February, added to keep the calendar in step with the seasons.",
    "example": "2024 was a leap year. 1900 was not.",
-   "art": "A calendar page for February with a 29th day circled in red."
+   "art": "A February calendar page with the 29th day circled in red. A small sun symbol above shows a year of 365 days with one extra. Label: leap year."
   }
  ],
  "explanations": [
@@ -502,7 +502,7 @@
    "A girl, a small boy and their grandmother at the gate of the Jantar Mantar in Jaipur, with huge pale stone stairways and curved bowls behind them.",
    "The great stone sundial with its tall stairway and curved scales, and a woman in a green sari pointing at the sloping edge.",
    "A girl crouching close to a curved stone scale, looking at a dark shadow band with a fuzzy, blurred edge.",
-   "A grandmother holding up her phone, with the shadow's middle touching the noon line on the stone beside her.",
+   "PERSON: A grandmother holding up a phone beside a great curved stone sundial at Jantar Mantar in Jaipur, with the middle of the shadow touching the noon line marked on the stone.",
    "A girl in a lamp-lit room writing in a notebook, and on the page a small drawing of a still stone dial and a turning Earth."
   ]
  },

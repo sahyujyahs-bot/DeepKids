@@ -86,25 +86,25 @@
    "term": "Atom",
    "meaning": "The smallest piece of an element. It has a tiny centre with protons, and electrons around it.",
    "example": "A water molecule has 3 atoms: 1 oxygen and 2 hydrogen.",
-   "art": "A small centre with a few dots around it."
+   "art": "An atom picture: a small round centre with a plus sign, and a few small dots drawn around it on one ring. Notebook style, white background, flat colours. Label: atom."
   },
   {
    "term": "Electron",
    "meaning": "A very tiny particle with a minus electric charge. Electrons move around the centre of every atom.",
    "example": "An oxygen atom has 8 electrons.",
-   "art": "A small centre marked plus, with dots marked minus around it."
+   "art": "A small centre marked with a plus sign. Around it, several dots each marked with a minus sign sit on a ring. Notebook style, flat colours. Label: electrons."
   },
   {
    "term": "Shell",
    "meaning": "A layer around the centre of an atom where electrons sit. The first shell holds 2 electrons, and the next two hold 8 each.",
    "example": "An oxygen atom has 2 electrons in its first shell and 6 in its second.",
-   "art": "A small centre with two rings around it, two dots on the inner ring and six on the outer ring."
+   "art": "An oxygen atom picture: a small centre with two rings around it. The inner ring has 2 dots, the outer ring has 6 dots. Notebook style, flat colours. Labels: 2, 6."
   },
   {
    "term": "Molecule",
    "meaning": "A group of atoms joined by sharing pairs of electrons. It is the smallest piece of a substance such as water.",
    "example": "A water molecule, H2O, is one oxygen atom joined to two hydrogen atoms.",
-   "art": "One large ball with two small balls attached to it at an angle."
+   "art": "A water molecule: one large red ball for oxygen with two small white balls attached by sticks at an angle, both on the same side. Notebook style, flat colours. Label: H2O."
   }
  ],
  "explanations": [
@@ -1209,7 +1209,7 @@
   "art": [
    "A Madurai flat on Deepavali morning, with a grandmother and a boy, and a first-aid box on a high shelf.",
    "A grandmother washing a boy's scraped knee under a kitchen tap.",
-   "Two clear glasses on a kitchen counter, one with white froth over a raw potato slice, one with a soft cooked potato piece and no froth.",
+   "Two clear glasses side by side on a kitchen counter. The left glass has white froth rising over a raw potato slice. The right glass has a soft, cooked potato piece and no froth. Plain tiled wall behind.",
    "A boy on a balcony at night holding a sparkler, his grandmother holding his wrist, and an iron grill with rust along the bottom bar."
   ]
  },

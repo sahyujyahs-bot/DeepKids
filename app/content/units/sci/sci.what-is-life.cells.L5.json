@@ -45,13 +45,13 @@
    "term": "Sample",
    "meaning": "A sample is a small part that you count or measure, so that you can work out the whole.",
    "example": "You count the chana in one spoonful. That spoonful is your sample of the whole tumbler.",
-   "art": "One level tablespoon of chana tipped onto a steel plate, next to a full tumbler of chana."
+   "art": "One level tablespoon of chana tipped onto a steel plate, drawn as a small heap of pale chickpeas, standing beside a full steel tumbler of chana. Labels: 'sample' on the plate and 'whole' on the tumbler."
   },
   {
    "term": "Red blood cell",
    "meaning": "A red blood cell is a small disc-shaped cell that carries oxygen in your blood. A grown red blood cell has no nucleus.",
    "example": "More than 8 out of every 10 of your own cells are red blood cells.",
-   "art": "A stream of red disc-shaped cells with dimpled centres moving through a narrow tube."
+   "art": "Red blood cells drawn as dimpled red discs, thin in the middle, flowing in a line through a narrow tube with arrows showing the direction. One cell enlarged on the side to show its shape and no nucleus. Label: 'red blood cell'."
   },
   {
    "term": "Cell division",
@@ -75,19 +75,19 @@
    "term": "Capillary",
    "meaning": "A capillary is the thinnest kind of blood tube. Its wall is one cell thick, so food and oxygen can pass through to the cells nearby.",
    "example": "Press your fingernail and it goes pale, because you pushed the blood out of the capillaries under it.",
-   "art": "A very thin tube with red blood cells passing through in single file, and body cells packed close on both sides."
+   "art": "A very thin tube running across the page, with red blood cells passing through one by one in single file. On both sides, body cells packed tightly against the tube wall. A small arrow marks oxygen and food passing through the wall. Label: 'capillary'."
   },
   {
    "term": "Microbe",
    "meaning": "A microbe is a living being too small to see with your eyes alone. Most microbes are a single cell.",
    "example": "Bacteria and yeasts are microbes.",
-   "art": "A drop of water with three kinds of tiny single cells in it: rods, balls and an oval yeast with a bud."
+   "art": "A round drop of water drawn large and clear, with three kinds of single cells inside it: rod-shaped cells, round ball cells and one oval yeast cell with a small bud on its side. A label for each: 'rod', 'ball', 'yeast'."
   },
   {
    "term": "Bacterium",
    "meaning": "A bacterium is a single-celled living being with no nucleus. Many are called bacteria. Most bacteria are about ten times smaller across than your own cells.",
    "example": "The bacteria in curd turn milk sour and thick.",
-   "art": "A group of rod-shaped and ball-shaped bacteria next to a much larger human cheek cell, to show the difference in size."
+   "art": "A group of rod-shaped and ball-shaped bacteria drawn small, beside a much larger flat human cheek cell with its nucleus. A bar under both with ten bacteria across the cell width. Labels: 'bacteria', 'cheek cell'."
   },
   {
    "term": "Microbiome",
@@ -99,25 +99,25 @@
    "term": "Large intestine",
    "meaning": "The large intestine is the wide last part of your food tube. Food that your own body could not digest ends up there. Most of your microbes live in it.",
    "example": "The fibre from a banana or from sambar vegetables reaches your large intestine, and bacteria there feed on it.",
-   "art": "A simple drawing of the food tube inside a body, with the wide last loop coloured and labelled 'large intestine'."
+   "art": "A simple outline of a body with the whole food tube drawn inside it, from the mouth to the end. The wide last loop round the edge is coloured orange and labelled 'large intestine'. The rest of the tube is pale pink."
   },
   {
    "term": "Fibre",
    "meaning": "Fibre is the part of plant food that your own body has no way to break down. Many gut bacteria can break it down.",
    "example": "Whole ragi, dal, banana, guava and vegetables are rich in fibre.",
-   "art": "A banana-leaf plate with ragi mudde, dal, a guava and beans poriyal."
+   "art": "A banana-leaf plate on a plain table with ragi mudde in the middle, a heap of dal, a ripe guava cut in half, and beans poriyal. Each food drawn large and distinct, with warm colours. A single label: 'fibre-rich foods'."
   },
   {
    "term": "Plaque",
    "meaning": "Plaque is the soft, sticky coat that grows on teeth. It is made of living bacteria and the glue they make.",
    "example": "The furry feeling on your teeth in the morning is plaque.",
-   "art": "A close view of two front teeth with a pale, soft layer along the gum line."
+   "art": "A close view of two front teeth at the gum line, with a pale, soft, slightly fuzzy layer along the edge at the gum. A tiny magnified circle beside it shows many bacteria in a sticky coat. Label: 'plaque'."
   },
   {
    "term": "Biofilm",
    "meaning": "A biofilm is a layer of microbes who stick to a surface and to each other, inside a slime that they make themselves.",
    "example": "Plaque on teeth and the slippery layer inside a water bottle that is not washed are both biofilms.",
-   "art": "A side view of a surface with bacteria of several shapes packed in layers inside a clear slime."
+   "art": "A side view of a surface with bacteria of several shapes, rods, balls and curved ones, packed in layers inside a clear slime. A thin glassy line shows the slime edge. A small water bottle icon in the corner. Label: 'biofilm'."
   },
   {
    "term": "Germ-free",
@@ -129,7 +129,7 @@
    "term": "Micrometre",
    "meaning": "A micrometre is one thousandth of a millimetre. Scientists use it to measure cells.",
    "example": "A red blood cell is about 8 micrometres across. A bacterium is about 1 or 2.",
-   "art": "A ruler's one-millimetre gap zoomed in and divided into a thousand tiny parts, with a red blood cell covering eight of them."
+   "art": "A ruler's one-millimetre gap zoomed in, the gap divided into one thousand tiny equal parts shown as fine ticks. A red blood cell drawn on top covering eight of the parts. A small bracket marks one micrometre. Labels: '1 millimetre', 'red blood cell'."
   }
  ],
  "explanations": [
@@ -223,7 +223,7 @@
     "The smell of a sweaty shirt is made by skin bacteria feeding on sweat. Fresh sweat has almost no smell."
    ],
    "perspectives": [],
-   "art": "An outline of a body with a thick band of coloured dots in the large intestine, some in the mouth and on the skin, and none in the heart, muscles and brain.",
+   "art": "A body outline with a thick band of coloured dots in the large intestine, a few dots in the mouth and on the skin, and no dots in the heart, muscles or brain. A small key: one dot is bacteria. Pale body colour so dots stand out.",
    "tier": "rec"
   },
   {
@@ -237,7 +237,7 @@
     "Idli, dosa, curd, kanji and dhokla are made by microbes, and each brings living microbes or the things they made into your gut."
    ],
    "perspectives": [],
-   "art": "A cut-away view of the gut wall, with bacteria on the inside breaking long plant threads into small pieces that pass into the wall's cells.",
+   "art": "A cut-away of the gut wall. On the inside, bacteria are breaking long plant threads into short small pieces. The small pieces pass into the wall cells through arrows. Labels: 'fibre', 'bacteria', 'gut wall cell'.",
    "tier": "rec"
   },
   {
@@ -319,7 +319,7 @@
     "Shops sell 'probiotic' drinks that promise a better mood. The evidence for such promises is weak so far."
    ],
    "perspectives": [],
-   "art": "A simple body outline with a dotted line running both ways between the brain and the gut, and a question mark beside it.",
+   "art": "A simple body outline with the brain and the gut drawn in colour. A dotted two-way line runs along the vagus nerve between them with small arrows both ways. A large question mark beside the line. Label: 'vagus nerve'.",
    "tier": "opt"
   }
  ],
@@ -487,9 +487,9 @@
   "art": [
    "A woman in an 1880s dress at a wooden table, drawing with a fine pen beside a brass microscope, with glass plates stacked near her.",
    "A glass plate held up to a sunny window by a man's hand, its jelly melted into a grey puddle that runs to one edge.",
-   "A kitchen shelf by a window with a row of red and gold fruit jellies standing firm in bright sun.",
-   "Two dishes on a window sill in full sun: one with a melted runny layer, one with a firm red jelly keeping its shape.",
-   "A clear firm plate seen from above with separate small round dots, white, yellow and one pale pink.",
+   "A kitchen shelf by a sunny window in 1881 with a row of red and gold fruit jellies in flat glass dishes, each standing firm and holding its shape in bright light. A pot and a wooden spoon beside it. Warm sunlight.",
+   "Two shallow dishes on a window sill in full sun. In the left dish a melted, runny layer of gelatine, in the right dish a firm red jelly keeping its shape. Hot sun rays from the window, labels 'melted' and 'firm'.",
+   "A clear firm jelly plate seen from above with separate small round dots spread over it, white, yellow and one pale pink, each dot a bacterial colony. A drawn ring marks the plate edge, a small pen beside it. Labelled 'one dot, one colony'.",
    "A modern laboratory worker in Chennai wiping a cotton swab across a round plate of clear jelly."
   ]
  },

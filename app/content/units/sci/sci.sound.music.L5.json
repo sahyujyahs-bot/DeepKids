@@ -831,7 +831,7 @@
    "term": "Pitch",
    "meaning": "How high or low a note sounds. More shakes each second give a higher pitch.",
    "example": "A short, tight rubber band gives a higher pitch than a long, loose one.",
-   "art": "A high note and a low note on a staircase."
+   "art": "A staircase with a high note at the top and a low note at the bottom, each shown as a small note and a wave. Shorter wave at the top. Labels: high, low."
   },
   {
    "term": "Energy",
@@ -849,7 +849,7 @@
    "term": "Tension",
    "meaning": "How tightly a string is pulled. A tighter string gives a higher note.",
    "example": "Turning the peg of a veena string tighter raises its note.",
-   "art": "A veena peg with an arrow showing the turn."
+   "art": "A veena head with a tuning peg and a curved arrow showing it turn, beside a taut string drawn as a straight line, with a high-note wave. Label: tighter, higher."
   },
   {
    "term": "Stiffness",
@@ -873,37 +873,37 @@
    "term": "Shruti",
    "meaning": "A small step of pitch in old Indian writing on music, finer than the twelve steps of a harmonium.",
    "example": "Old writers on music spoke of 22 shrutis in an octave.",
-   "art": "A staircase with small steps between the big ones."
+   "art": "A staircase of twelve big steps for one octave, with some smaller steps drawn between the big ones, labelled shruti, and a harmonium beside it. Label: shruti."
   },
   {
    "term": "Scale",
    "meaning": "A set of notes picked from the twelve steps of an octave, with a pattern of gaps between them.",
    "example": "Sa re ga ma pa dha ni is a scale of seven notes.",
-   "art": "Dots along a line with numbers for the gaps."
+   "art": "A line with dots for seven notes, numbers on the gaps between the dots, with Sa re ga ma pa dha ni below it. Labels: scale."
   },
   {
    "term": "Komal",
    "meaning": "A lowered form of a note in Indian music, a step below the usual form.",
    "example": "Komal re is a little lower than re.",
-   "art": "A note dropping one step."
+   "art": "A note dropping one step on a short staircase, a small arrow pointing down, with the note re marked komal. Label: komal re. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "Tivra",
    "meaning": "The raised form of ma in Indian music.",
    "example": "Tivra ma is a little higher than ma.",
-   "art": "A note rising one step."
+   "art": "A note rising one step on a short staircase, a small arrow pointing up, with the note ma marked tivra. Label: tivra ma. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "Raga",
    "meaning": "A set of notes and a way of using them, with favourite phrases and slides, that gives a piece of Indian music its own feel.",
    "example": "Bilawal and Bhoopali are ragas of Hindustani music.",
-   "art": "A singer with a tambura and a few phrases drawn in the air."
+   "art": "PERSON: A singer sitting with a tambura behind her, a few wavy phrases drawn in the air above her. Simple stage scene. Label: raga. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "Pentatonic",
    "meaning": "A scale of five notes in an octave.",
    "example": "The five black keys of a harmonium make a pentatonic scale.",
-   "art": "Five dots in an octave."
+   "art": "A line with five dots across one octave, five black keys of a harmonium drawn under them. Label: pentatonic. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "Melakarta",
@@ -933,7 +933,7 @@
    "term": "Veena",
    "meaning": "A long-necked Indian string instrument with frets, played by plucking.",
    "example": "The Thanjavur veena is made in Thanjavur in Tamil Nadu.",
-   "art": "A veena with frets and strings."
+   "art": "A long-necked Thanjavur veena with frets and four main strings, a round body and a gourd at the end, lying on a mat. Labels: frets, strings."
   },
   {
    "term": "Chord",
@@ -945,7 +945,7 @@
    "term": "Beat",
    "meaning": "One steady tap of the count that keeps the time of a piece of music.",
    "example": "You tap your foot once for each beat of a song.",
-   "art": "A foot tapping in time."
+   "art": "A foot drawn tapping a floor beside a row of numbered beat marks, each tap marked with a small arrow. A short curved tune line above. Label: beat."
   },
   {
    "term": "Tala",
@@ -969,19 +969,19 @@
    "term": "Konnakol",
    "meaning": "Speaking drum syllables aloud, such as ta ka di mi, to count and play rhythms.",
    "example": "A drummer says 'ta ka di mi' to practise four strokes in a beat.",
-   "art": "A mouth saying syllables beside a drum."
+   "art": "A mouth speaking syllables ta ka di mi in a bubble, beside a drum with four marks on its skin. Arrows join each syllable to a stroke. Label: konnakol."
   },
   {
    "term": "Tihai",
    "meaning": "An ending in which a phrase is played three times so that the last stroke lands exactly on sam.",
    "example": "A phrase of 3 beats played three times with no rest lands on sam in a cycle of 8.",
-   "art": "Three phrases and a dot on sam."
+   "art": "Three small phrase boxes in a row and a dot on sam, with a cycle of eight beats marked as a circle, the third phrase ending exactly on sam. Label: tihai."
   },
   {
    "term": "Mora",
    "meaning": "The Carnatic name for a three-fold ending, like a tihai.",
    "example": "A mora ends a piece by landing on the first beat of the cycle.",
-   "art": "Three short phrases and an arrow to the first beat."
+   "art": "Three short phrases in a row ending in an arrow that curves back to the first beat of the cycle, a drum beside. Label: mora."
   },
   {
    "term": "Pallavi",
@@ -1635,7 +1635,7 @@
     }
    ],
    "record": "Write how many times you noticed the missing beat out of four, and one sentence about how it felt.",
-   "art": "A tidy flat-lay on a plain table of everything for \"The missing beat: who notices it?\": phone with a free metronome app, helper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A tidy flat-lay on a plain table of everything for the missing beat: a phone with a free metronome app open, a small drum, a notebook and a pencil. Bright, simple, clear notebook style."
   }
  ],
  "projects": [

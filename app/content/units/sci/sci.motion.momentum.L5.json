@@ -580,8 +580,8 @@
    "If a rupee buys less each year, how would you compare an old account with a new one? What might physicists do about light that loses energy?"
   ],
   "art": [
-   "A shopkeeper kneeling with a torch pointed under a shelf where a coin shines, with a thick credit book open on the counter above.",
-   "Two ten-year-olds at a carrom board, a striker sliding to a stop in a puff of powder.",
+   "A small shop floor: a torch lying on the ground, its beam pointed under a low shelf where a coin shines. On the counter above, a thick open credit book and a heap of glass bangles sorted by colour.",
+   "Top view of a square carrom board with pockets at the corners, a striker sliding to a stop, a puff of white powder behind it, and a few black and white coins in the centre. Neat and bright.",
    "An old account book with a faded red cover and a new one side by side on a wooden counter."
   ]
  },
@@ -647,7 +647,7 @@
    "Which of your own movements today would be hardest to follow to the end, and why?",
    "If the rules of the world could change tomorrow, what in your day would stop being reliable first?"
   ],
-  "art": "Two toy cars drawn with opposite arrows that curve to join into one loop, a small mark at the balance point between them, and the Moon in the sky above."
+  "art": "Two toy cars on a table starting still, then driven apart: one moves right, one left, with equal arrows of opposite sign, plus and minus. A small mark at the balance point between them. The Moon in the sky above. Label: total zero."
  },
  "open_questions": [
   {
@@ -851,13 +851,13 @@
    "term": "Spin",
    "meaning": "Turning round and round on the spot.",
    "example": "A Kathak dancer's chakkar is a spin.",
-   "art": "A simple labelled drawing for this word: A Kathak dancer's chakkar is a spin."
+   "art": "PERSON: A Kathak dancer seen from above spinning on the spot in a flared skirt, one foot planted at the centre, with a circular arrow around her and her arms held out. Simple stage floor. Label: spin."
   },
   {
    "term": "Chakkar",
    "meaning": "A fast run of turns on the spot in Kathak dance.",
    "example": "A Kathak dancer pulls her arms in during a chakkar to turn faster.",
-   "art": "A dancer turning with her arms drawn in."
+   "art": "PERSON: Two views of a Kathak dancer in a chakkar: left with arms spread and a slow curved arrow, right with arms pulled in close to the body and a longer faster arrow. Labels: slow, fast."
   },
   {
    "term": "Pambaram",
@@ -899,13 +899,13 @@
    "term": "Symmetry",
    "meaning": "A change that leaves something looking or working the same, which this lesson also calls a sameness.",
    "example": "A kolam looks the same after a quarter turn, so a quarter turn is one of its symmetries.",
-   "art": "A simple labelled drawing for this word: A kolam looks the same after a quarter turn, so a quarter turn is one of its symmetries."
+   "art": "A four-sided kolam drawn in white dots and loops on dark ground, with a small curved arrow showing it turned a quarter turn, and a second identical copy beside it labelled the same. Label: quarter turn."
   },
   {
    "term": "Kolam",
    "meaning": "A pattern drawn with rice flour at a doorstep in South India, often with matching sides.",
    "example": "Many kolams look exactly the same after a quarter turn.",
-   "art": "A kolam of dots and loops with four matching sides."
+   "art": "A square kolam of white rice-flour dots joined by looping lines, four matching sides, drawn at a doorstep with a small brass lamp beside it and a pinch bowl of rice flour. Bright and simple."
   },
   {
    "term": "Noether's theorem",
@@ -917,7 +917,7 @@
    "term": "Electric charge",
    "meaning": "A property of matter that makes some things attract and others push apart.",
    "example": "Rubbing a balloon on hair moves charge from the hair to the balloon.",
-   "art": "A simple labelled drawing for this word: A balloon rubbed on hair gains charge, and the hair loses exactly as much."
+   "art": "A red balloon rubbed against a strand of hair, with small plus and minus signs: minus signs moving from hair to balloon, the hair left with plus signs. Two parts of the picture side by side, labelled hair, balloon."
   },
   {
    "term": "Neutrino",

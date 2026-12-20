@@ -32,7 +32,7 @@
    "term": "Pole Star",
    "meaning": "The bright star closest to the north celestial pole. In English it is called Polaris. In Sanskrit it is Dhruva, which means fixed or firm. It seems to stay still while all other stars circle it.",
    "example": "You can find the Pole Star by following a line from Pulaha through Kratu, the two pointer stars of the Saptarishi.",
-   "art": "The seven stars of the Saptarishi with a dotted line through the two end stars of the bowl pointing to a single star."
+   "art": "The seven stars of the Saptarishi drawn as a big dipper-shaped bowl with a handle. A dotted line passes through the two end stars of the bowl and points up to one single bright star, labelled Pole Star (Dhruva)."
   },
   {
    "term": "Horizon and altitude",
@@ -56,7 +56,7 @@
    "term": "Ecliptic",
    "meaning": "The path the Sun seems to follow through the stars during a year. The Moon and the planets stay close to this path too. The constellations along it are the zodiac.",
    "example": "In January the Sun lies in front of the stars of Sagittarius, so those stars are hidden by daylight.",
-   "art": "A great circle drawn across the sky with twelve constellation pictures along it and the Sun at one point on it."
+   "art": "A large tilted ring drawn across a dark starry sky. Twelve small constellation pictures sit evenly along the ring. A bright yellow Sun sits at one point on the ring. Labels: ecliptic, zodiac."
   },
   {
    "term": "Parallax",
@@ -68,7 +68,7 @@
    "term": "Baseline",
    "meaning": "The distance between the two places you look from when you measure parallax. A longer baseline gives a bigger shift, which is easier to measure.",
    "example": "For your thumb, the baseline is the gap between your eyes, about 6 centimetres. For a star, it is the width of the Earth's orbit, about 300 million kilometres.",
-   "art": "A long line between two dots labelled eye and eye for a thumb, and a much longer line across the Earth's orbit for a star."
+   "art": "Two small drawings. Top: a thumb held out with two eyes and a short baseline between them. Bottom: the Sun with the Earth at two opposite places on its orbit, a very much longer baseline between them and a star far above. Label: baseline."
   },
   {
    "term": "Triangulation",
@@ -86,13 +86,13 @@
    "term": "True brightness",
    "meaning": "How much light a star really gives out, whatever its distance. Astronomers call this luminosity and compare it with the Sun's.",
    "example": "Sirius gives out about 25 times as much light as the Sun. Rigel gives out tens of thousands of times as much.",
-   "art": "A row of stars of different sizes, each with a number below showing how many Suns of light it gives out."
+   "art": "A row of five stars of clearly different sizes standing on a line, from a small one to a large blue one. Under each star is a number saying how many Suns of light it gives out. A small yellow Sun at the left marked 1 for comparison."
   },
   {
    "term": "Magnitude",
    "meaning": "A number for how bright a star looks. A smaller number means a brighter star. About 130 years before the Common Era, the Greek astronomer Hipparchus put stars into six classes, from 1 for the brightest to 6 for the faintest.",
    "example": "The Pole Star has a magnitude of about 2. The faintest stars you can see in a dark place are about 6.",
-   "art": "A scale from 1 to 6 with bright and faint stars along it, and a downward arrow from bright to faint."
+   "art": "A scale printed as a horizontal ruler numbered 1 to 6. Bright stars sit near the 1 end and faint stars near the 6 end. A downward arrow under the ruler runs from bright to faint. Labels: brightest, faintest."
   },
   {
    "term": "Star colour and temperature",
@@ -116,7 +116,7 @@
    "term": "Precession",
    "meaning": "The slow wobble of the Earth's axis, like the wobble of a spinning top. It makes the north celestial pole trace a circle in the sky once in about 26,000 years.",
    "example": "About 4,700 years ago, a star called Thuban was nearest the north pole. In about 12,000 years it will be Vega.",
-   "art": "A spinning top tilted and wobbling, with its axis drawing a circle against a background of stars."
+   "art": "A spinning top tilted to one side and wobbling. The top of its axis traces a circle in the air above it, drawn against a background of small stars. A curved arrow shows the slow circling."
   }
  ],
  "explanations": [

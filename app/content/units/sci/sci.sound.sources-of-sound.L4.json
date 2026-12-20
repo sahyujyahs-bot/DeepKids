@@ -51,7 +51,7 @@
    "term": "Timbre",
    "meaning": "The quality of a sound, which tells a flute from a violin even when both play the same note. It comes from which overtones are strong and which are weak. Say it TAM-ber.",
    "example": "A bansuri and a veena can play the same note, and you can still tell which is which.",
-   "art": "A flute and a veena playing the same note, with two different bar charts of overtones beside them."
+   "art": "Two panels side by side. Left, a bansuri flute; right, a veena; both labelled with the same note. Under each, its own bar chart of overtones, tall and short bars in different patterns. Label: same note, different timbre."
   },
   {
    "term": "Resonance",
@@ -69,7 +69,7 @@
    "term": "Edge tone",
    "meaning": "A tone made when a stream of air hits a sharp edge. The air swirls to one side, then the other, and each swirl pushes the air around it.",
    "example": "A whistle, a bansuri and a bottle you blow across all make edge tones.",
-   "art": "A thin stream of air from lips hitting the sharp edge of a bottle's mouth, with small swirls drawn on either side."
+   "art": "Close side view of a bottle mouth. A thin stream of air from pursed lips crosses the open top and meets its sharp edge, swirling alternately up and down, with small round swirls drawn on each side of the edge."
   },
   {
    "term": "Vortex",
@@ -93,19 +93,19 @@
    "term": "Shock wave",
    "meaning": "A very strong pressure pulse that moves faster than sound. It is heard as a crack or a boom.",
    "example": "Thunder is a shock wave from the sudden heating of the air by lightning.",
-   "art": "A lightning bolt in the sky with a bright ring of squeezed air spreading from it."
+   "art": "A dark stormy sky over a Tamil village roof. A jagged lightning bolt strikes down, with a bright ring of squeezed air spreading outward from the bolt in widening circles. Label: shock wave."
   },
   {
    "term": "Vocal tract",
    "meaning": "The space above your vocal folds: the throat, the mouth and the nose. It shapes the buzz from your vocal folds into the sounds of speech.",
    "example": "When you change your mouth from 'ee' to 'oo', you change the shape of your vocal tract.",
-   "art": "A side view of a head with the throat, mouth and nose space shaded."
+   "art": "Side-view cross-section of a child's head in profile, mouth open. Throat, mouth and nose space shaded pale orange as one connected passage. Small label at the throat: vocal folds. Label over the shaded part: vocal tract."
   },
   {
    "term": "Vowel",
    "meaning": "A speech sound made with the mouth open, like 'ee', 'aa' or 'oo'. Each vowel has its own mouth shape, and the shape decides which overtones are strong.",
    "example": "Sing one note and change the mouth from 'ee' to 'oo'. The note stays the same and the vowel changes.",
-   "art": "Three mouth shapes drawn side by side, wide for 'ee', open for 'aa' and round for 'oo'."
+   "art": "Three round faces side by side in profile, simple line drawings of the mouth only: a wide flat mouth, an open tall mouth, and a small round mouth. Labels beneath: ee, aa, oo. Same musical note symbol above all three."
   },
   {
    "term": "Nodal line",
@@ -117,7 +117,7 @@
    "term": "Noise",
    "meaning": "A sound that mixes many pitches with no steady note. A hiss, a clap and the crash of waves are noise.",
    "example": "Air let out of a tyre makes a hiss, which is noise. A tuning fork makes a pure note, which is not noise.",
-   "art": "A pure note drawn as one smooth wave, beside a noise drawn as a jumble of many different wiggly lines."
+   "art": "Two panels. Left, a tuning fork with one smooth single sine wave beside it, labelled pure note. Right, a tyre valve letting air out, with a jumble of many tangled wiggly lines beside it, labelled noise."
   }
  ],
  "explanations": [
@@ -463,10 +463,10 @@
    "Where in your home might wind or breath across an opening make a sound?"
   ],
   "art": [
-   "A grand old Chettinad house with tall pillars and an open courtyard in the evening, and a long verandah with six big clay jars along the wall.",
+   "A grand old Chettinad house at evening: tall carved wooden pillars around an open courtyard under the sky, and a long back verandah. Six large clay rainwater jars stand in a row along the verandah wall, taller than a child.",
    "A girl with a torch and a notebook beside an old man, shining the light into the mouth of a tall clay jar.",
    "A girl leaning over a clay jar and blowing across its mouth, with an old watchman puffing his cheeks beside her.",
-   "The verandah at dusk in the south wind, with three jars glowing and faint curved sound lines rising from their mouths."
+   "The back verandah at dusk with a warm south wind shown as soft arrows. Six tall clay jars stand along the wall; three of them glow faintly, with curved sound lines rising from their open mouths into the dark."
   ]
  },
  "roots": {

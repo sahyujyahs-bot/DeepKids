@@ -610,7 +610,7 @@
   ],
   "art": [
    "A dim back room lined with forty clay pots with mud lids, an old woman lifting one lid while a girl and a younger boy look in.",
-   "A flooded paddy field under grey rain, with one strip of very tall rice plants holding their top leaves above the water.",
+   "A flooded paddy field under grey rain, with one strip of very tall rice plants holding their top leaves above the water while the rice in the other strips is bent under it.",
    "A woman officer kneeling in the mud beside a few short green rice plants, with brown flattened field behind her and an old farmer standing by."
   ]
  },
@@ -773,7 +773,7 @@
    "term": "Species",
    "meaning": "One kind of living being, such as dogs, mango trees or house crows.",
    "example": "A Rajapalayam hound and a Pomeranian are both dogs, so they are one species.",
-   "art": "A simple labelled drawing of this scene: A Rajapalayam hound and a Pomeranian are both dogs, so they are one species."
+   "art": "A Rajapalayam hound, tall and white, and a Pomeranian, small and fluffy, standing side by side, with a bracket over both. Labels: ONE SPECIES, RAJAPALAYAM, POMERANIAN."
   },
   {
    "term": "Variation",
@@ -845,7 +845,7 @@
    "term": "Generation",
    "meaning": "All the members of a family line who are at the same step from a common ancestor.",
    "example": "You, your cousins and your friends' siblings may be one generation, and your grandparents are another.",
-   "art": "A simple labelled drawing of this scene: You, your cousins and your friends' siblings may be one generation, and your grandparents are another."
+   "art": "PERSON: a simple family diagram in three rows. Top row: grandparents. Middle row: parents. Bottom row: cousins and friends' siblings drawn in a line, with a bracket around them. Label: ONE GENERATION."
   },
   {
    "term": "Gene",
@@ -905,7 +905,7 @@
    "term": "Identical twins",
    "meaning": "Two people who grew from one fertilised egg cell, so they start with the same genes.",
    "example": "Identical twins can still differ, for example in height or in a scar.",
-   "art": "A simple labelled drawing of this scene: Identical twins can still differ, for example in height or in a scar."
+   "art": "PERSON: two identical twin children standing side by side looking the same, except that one has a small scar on her knee and is a little taller. Labels: SAME GENES, DIFFERENT."
   },
   {
    "term": "Surroundings",
@@ -917,7 +917,7 @@
    "term": "Mutation",
    "meaning": "A change in the letters of DNA.",
    "example": "A seedless orange began as a mutation on one branch.",
-   "art": "A simple labelled drawing of this scene: A seedless orange began as a mutation on one branch."
+   "art": "An orange tree with many branches, one branch carrying seedless oranges and the rest carrying oranges with seeds, with a small arrow to the odd branch. Label: MUTATION."
   },
   {
    "term": "Haemoglobin",
@@ -935,25 +935,25 @@
    "term": "Malaria",
    "meaning": "An illness that mosquitoes spread, which makes people very ill with fever.",
    "example": "Malaria was once common in the hills of the Nilgiris.",
-   "art": "A simple labelled drawing of this scene: Malaria was once common in the hills of the Nilgiris."
+   "art": "A misty hill of the Nilgiris with tea slopes, and a mosquito drawn large beside it. A small thermometer showing fever sits in the corner. Labels: MALARIA, MOSQUITO."
   },
   {
    "term": "Variety",
    "meaning": "A kind within a species that people grow or keep, such as a kind of rice or banana.",
    "example": "Nendran and Poovan are two varieties of banana.",
-   "art": "A simple labelled drawing of this scene: Nendran and Poovan are two varieties of banana."
+   "art": "Two banana bunches side by side: a Nendran, long and thick with ridged angular fruit, and a Poovan, short and plump with yellow fruit. Both on one banana plant outline. Labels: NENDRAN, POOVAN."
   },
   {
    "term": "Fungus",
    "meaning": "A living being, such as a mushroom, a mould or yeast, that is neither a plant nor an animal.",
    "example": "A fungus in the soil can kill banana plants.",
-   "art": "A simple labelled drawing of this scene: A fungus in the soil can kill banana plants."
+   "art": "A banana plant in soil with its leaves wilting, and under the ground, white fungus threads spreading round the roots, shown in a cut-away. Label: FUNGUS."
   },
   {
    "term": "Virus",
    "meaning": "A tiny package of genes that can copy only inside a living cell.",
    "example": "A virus was once destroying rice across Asia.",
-   "art": "A simple labelled drawing of this scene: A virus was once destroying rice across Asia."
+   "art": "A rice plant in a paddy field with leaves yellowing and stunted, and a zoom-in circle showing a tiny virus particle on a leaf cell. Label: VIRUS."
   },
   {
    "term": "Mitochondria",

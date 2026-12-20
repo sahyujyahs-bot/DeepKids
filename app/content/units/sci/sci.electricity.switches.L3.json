@@ -47,7 +47,7 @@
    ],
    "perspectives": [],
    "one_view": "These are agreed names, so there is one view.",
-   "art": "A tap marked 'closed: no water' beside a switch marked 'closed: current flows', and a drawbridge up beside an open switch.",
+   "art": "Two pairs of pictures. A tap marked closed: no water beside a switch marked closed: current flows. Below, a drawbridge raised beside an open switch with a gap. Notebook style.",
    "context": "This card sorts out two words that often confuse people: open and closed.",
    "tier": "req"
   },
@@ -63,7 +63,7 @@
    ],
    "perspectives": [],
    "one_view": "Which common materials carry the current of a small cell is easily tested and agreed.",
-   "art": "A paper clip switch with a hair-thin gap shown in a magnifying circle, and a row of test objects below sorted into 'bulb lights' and 'bulb stays dark'.",
+   "art": "Left, a paper clip switch with a hair-thin gap, shown in a zoom circle. Right, a row of test objects in two groups: a coin, key and foil under bulb lights, and plastic, rubber and paper under bulb stays dark.",
    "context": "This card explains why a tiny gap is enough, and sorts materials into those that carry current and those that stop it.",
    "tier": "req"
   },
@@ -93,7 +93,7 @@
    ],
    "perspectives": [],
    "one_view": "This is a building method, so there is one view. Other good designs exist, and the child is free to invent one.",
-   "art": "A step picture of the paper clip switch: two split pins in card, the clip hooked on one, foil strips leading to an AA cell and a torch bulb.",
+   "art": "A paper clip switch in step form: two split pins pushed through a card 3 cm apart, a paper clip hooked on one, foil strips leading to an AA cell and a small torch bulb. Numbered steps 1 to 3.",
    "context": "This card shows how to make a real switch at home, with a small cell only and never the wall socket.",
    "tier": "rec"
   },
@@ -132,7 +132,7 @@
    ],
    "perspectives": [],
    "one_view": "These are kinds of switch that can be seen and taken apart, so there is one view.",
-   "art": "Six small drawings in a row: a bell push, a rocker switch, a slide switch, a float in a tank, a reed switch with a magnet, and a street light with a sensor.",
+   "art": "Six small drawings in a row: a bell push, a rocker switch, a slide switch, a float in a tank, a reed switch with a magnet, and a street light with a sensor. Each with a short label.",
    "context": "This card shows the many kinds of switch, which all still only open or close a gap.",
    "tier": "rec"
   },
@@ -219,7 +219,7 @@
    ],
    "perspectives": [],
    "one_view": "This is the wiring rule that electricians follow for safety, so there is one view.",
-   "art": "Two simple drawings of a lamp and switch: one with the switch on the live wire and the lamp holder marked safe, one with the switch on the neutral wire and the holder marked with a warning sign.",
+   "art": "Two simple drawings of a lamp and switch side by side. The left has the switch on the live wire and the lamp holder marked safe. The right has the switch on the neutral wire and a warning sign on the holder.",
    "context": "This card says simply why the place of a switch matters in a home, though it does not matter in a small cell loop.",
    "tier": "rec"
   },
@@ -325,7 +325,7 @@
      "explanation": "The old Chinese book builds its 64 figures from stacks of six lines, each either broken or unbroken. Leibniz wrote out counting with only 0 and 1, and noticed that the 64 figures match the numbers 0 to 63 written that way."
     }
    ],
-   "art": "Two paper clip switches in a row feeding a bulb labelled AND, a pair side by side labelled OR, and a strip of long and short marks beside the digits 1 and 0.",
+   "art": "Three small panels: two paper clip switches in a row feeding a bulb labelled AND, a pair side by side labelled OR, and a strip of long and short marks beside the digits 1 and 0.",
    "context": "This card shows how switches, joined together, become the working parts of a computer.",
    "tier": "opt"
   },
@@ -765,7 +765,7 @@
    "term": "Electron",
    "meaning": "A tiny particle, far too small to see, that carries a little electric charge. In a metal wire the current is made of electrons drifting round the loop.",
    "example": "The electrons are already in the foil all the way round, and they all start to move together when you close the switch.",
-   "art": "A strip of foil with a magnifying circle showing small dots moving together."
+   "art": "A strip of metal foil with a magnifying circle zoomed in on it. Inside the circle, a long row of small dots all drift the same way together, each with a short arrow. Label: electrons."
   },
   {
    "term": "Volt",
@@ -849,7 +849,7 @@
    "term": "Reed switch",
    "meaning": "A switch with two thin metal strips in a small sealed tube. A magnet brought near makes the strips touch.",
    "example": "A door alarm may have a reed switch on the frame and a magnet on the door.",
-   "art": "A small glass tube with two metal strips and a magnet beside it."
+   "art": "A small sealed glass tube holding two thin metal strips that nearly touch inside it. A bar magnet lies beside the tube, with the strips bending towards each other. Label: reed switch."
   },
   {
    "term": "Sensor",
@@ -891,13 +891,13 @@
    "term": "Transistor",
    "meaning": "A tiny switch with no moving parts, made from a crystal such as silicon. A small signal decides whether current can pass.",
    "example": "The chip in a phone holds crores of transistors, each switching on and off many times in a second.",
-   "art": "A phone chip with a zoom circle showing a grid of tiny switches."
+   "art": "A phone chip, a small square with metal legs, with a round zoom circle on it. Inside the circle, a neat grid of tiny square switches. Notebook style. Label: transistors."
   },
   {
    "term": "Semiconductor",
    "meaning": "A material, such as silicon, that carries current only under certain conditions. Transistors are made from semiconductors.",
    "example": "A small signal changes the conditions in a silicon crystal, so it lets the current pass or stops it.",
-   "art": "A small grey silicon crystal with a magnifying circle."
+   "art": "A small grey silicon crystal with a glossy surface and angular edges, shown beside a magnifying circle zoomed in to its pattern of tiny regular dots. Plain background. Label: silicon."
   },
   {
    "term": "Amplifier",
@@ -915,7 +915,7 @@
    "term": "Gene",
    "meaning": "A stretch of DNA that carries the instructions for making one part of a living being. A cell can switch a gene on or off.",
    "example": "A bacterium switches on the genes for digesting milk sugar only when milk sugar is around.",
-   "art": "A strand of DNA with one section highlighted and a small switch above it."
+   "art": "A long twisted strand of DNA with one stretch highlighted in bright orange. Above the highlighted stretch hangs a small toggle switch pointing up. Notebook style. Label: gene."
   },
   {
    "term": "DNA",
@@ -927,19 +927,19 @@
    "term": "Protein",
    "meaning": "A large molecule that does much of the work in a cell. Some proteins sit on DNA and switch genes off.",
    "example": "In the bacterium that digests milk sugar, a protein sits on the DNA and blocks the gene until milk sugar arrives.",
-   "art": "A small folded shape sitting on a strand of DNA."
+   "art": "A long strand of DNA drawn as a twisted ladder, with a small folded blob of protein sitting on one stretch of it, like a rider on a rope. Notebook style. Label: protein."
   },
   {
    "term": "Bacterium",
    "meaning": "A living being made of a single cell, too small to see without a microscope. The plural is bacteria.",
    "example": "A bacterium called E. coli lives in the guts of many animals and can feed on milk sugar.",
-   "art": "A tiny rod-shaped cell magnified with small hairs on it."
+   "art": "A single rod-shaped bacterium, large and magnified, pale green, with many tiny hairs covering it. Plain background with a small scale circle in the corner. Label: bacterium."
   },
   {
    "term": "Nerve cell",
    "meaning": "A cell that carries signals through the body of an animal. It sends a signal by opening and closing tiny gates in its skin.",
    "example": "When you touch something hot, nerve cells carry the signal to your brain in a fraction of a second.",
-   "art": "A nerve cell with a long fibre and small gates on its skin."
+   "art": "One nerve cell with a round body, many small branches and a long thin fibre. Along the fibre's skin, small gates are drawn, some open and some shut. Notebook style. Label: gates."
   },
   {
    "term": "Digital",
@@ -969,7 +969,7 @@
    "term": "Mover",
    "meaning": "The part of a switch that brings the contacts together or moves them apart.",
    "example": "In a paper clip switch, the clip is the mover.",
-   "art": "A paper clip hooked on a pin and swinging towards a second pin."
+   "art": "A paper clip hooked on one split pin in a card, its free end swinging in an arc towards a second pin. A curved dotted arrow shows the movement. Plain background. Label: mover."
   },
   {
    "term": "Foil",
@@ -981,13 +981,13 @@
    "term": "Mineral",
    "meaning": "A hard, natural material found in the ground, such as quartz, galena or salt. Rocks are made of minerals.",
    "example": "Jagadish Chandra Bose used crystals of a mineral called galena to detect radio waves.",
-   "art": "A grey, shiny lump of galena crystal on a tray beside a magnifying glass."
+   "art": "A grey, shiny lump of galena crystal with square faces sits on a small tray beside a magnifying glass. A little metal point rests on the crystal. Plain background. Label: galena."
   },
   {
    "term": "Evolution",
    "meaning": "The slow change in living beings over many generations, as those that suit their surroundings leave more young. It explains how living things come to have features such as a Venus flytrap's trap.",
    "example": "Over a very long time, plants whose leaves could catch insects found food in poor soil, and so their kind spread.",
-   "art": "A row of Venus flytraps, from a small simple leaf to a toothed trap, with an arrow of time beneath."
+   "art": "A row of three Venus flytraps from left to right: a small simple leaf, a half-toothed leaf and a full toothed trap. A long arrow beneath the row points right, labelled time."
   },
   {
    "term": "Ammeter",
@@ -1005,7 +1005,7 @@
    "term": "Molecule",
    "meaning": "A group of atoms joined together. Some molecules are tiny, and some, like DNA, are very long.",
    "example": "A molecule of water is made of three atoms joined together.",
-   "art": "Three small circles joined in a V shape."
+   "art": "Three small circles joined in a V shape: a big red circle at the bottom point and two small white circles at the ends of the V. Notebook style. Label: molecule."
   }
  ],
  "warm": {

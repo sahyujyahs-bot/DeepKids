@@ -826,7 +826,7 @@
    "term": "cochlear implant",
    "meaning": "A device placed inside the ear in an operation. It sends electrical signals straight to the hearing nerve.",
    "example": "A child may receive a cochlear implant when her hair cells cannot send signals.",
-   "art": "A cut-away ear showing a thin wire inside the cochlea."
+   "art": "A cut-away ear showing a thin wire inside the cochlea, the implant coil behind the ear and a thin line to the hearing nerve. Labels: cochlea, wire."
   },
   {
    "term": "Deaf",
@@ -850,7 +850,7 @@
    "term": "tinnitus",
    "meaning": "A ringing, buzzing or hissing heard in the ear when no sound is outside.",
    "example": "After a loud function, a boy hears a thin ringing in bed at night. That is tinnitus.",
-   "art": "A head with a thin wavy line inside one ear."
+   "art": "A head with a thin wavy line drawn inside one ear, no outside sound waves, a quiet room window and a bed. Label: tinnitus. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "hidden hearing loss",
@@ -868,7 +868,7 @@
    "term": "acoustic reflex",
    "meaning": "The ear's automatic tightening of a tiny muscle when a loud sound arrives. It lowers the sound that reaches the inner ear.",
    "example": "When a loud lorry passes, your acoustic reflex tightens in about a tenth of a second.",
-   "art": "A tiny muscle pulling on a small ear bone."
+   "art": "A cut-away ear showing a tiny muscle pulling on a small ear bone, with an arrow showing loud sound arriving and a smaller arrow going on. Labels: muscle, bone, loud sound."
   },
   {
    "term": "eardrum",
@@ -958,7 +958,7 @@
    "term": "earplug",
    "meaning": "A small soft plug that fits in the ear canal and lowers the sound that reaches the ear.",
    "example": "A drummer pushes foam earplugs gently into her ears before practice.",
-   "art": "A pair of foam earplugs beside an ear."
+   "art": "A pair of foam earplugs beside an ear drawn in side view, with an arrow showing one pushed gently into the ear canal. Sound waves outside drawn smaller after the plug. Label: earplug."
   },
   {
    "term": "ear muff",
@@ -1036,13 +1036,13 @@
    "term": "playback",
    "meaning": "Playing a recorded sound to animals to see how they respond.",
    "example": "Scientists hid a loudspeaker in the grass and played back a leopard alarm call to vervet monkeys.",
-   "art": "A hidden loudspeaker in grass with monkeys looking towards it."
+   "art": "A hidden loudspeaker in tall grass, with sound lines leaving it, and a group of vervet monkeys looking towards it with raised heads. A tree behind them. Label: playback."
   },
   {
    "term": "alarm fatigue",
    "meaning": "Becoming so used to frequent warnings that you stop responding to them.",
    "example": "A nurse who hears hundreds of beeps a shift may stop noticing a real one. That is alarm fatigue.",
-   "art": "A nurse surrounded by many small beeping symbols."
+   "art": "PERSON: A nurse at a hospital bed surrounded by many small beeping symbols, one different alarm among them. A monitor on the wall. Label: alarm fatigue."
   },
   {
    "term": "silence",

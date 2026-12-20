@@ -385,7 +385,7 @@
      "explanation": "Several of these plants are used as medicines after long purifying steps and in tiny measured doses, by trained practitioners only. The texts themselves list them as poisons."
     }
    ],
-   "art": "Five plants drawn clearly for recognition: an oleander branch in flower, a datura flower and spiky fruit, red-and-black gunja seeds in a pod, a castor leaf with seed capsule, and a red-and-yellow flame lily, each with a small 'look only' eye symbol.",
+   "art": "Five plants drawn clearly for recognition: an oleander branch in flower, a datura flower with spiky fruit, red-and-black gunja seeds in a pod, a castor leaf with seed capsule, and a red-and-yellow flame lily. Each has a small 'look only' eye symbol.",
    "context": "This card names poisonous plants a child may pass every day in India, and the one rule that keeps them harmless.",
    "tier": "opt"
   },
@@ -870,13 +870,13 @@
    "term": "Route",
    "meaning": "The way a substance enters a body: swallowed, breathed in, through the skin, or injected.",
    "example": "A medicine for diabetes is injected, because the stomach would digest it.",
-   "art": "Four arrows entering a body outline, each labelled with a way in."
+   "art": "Four arrows entering a body outline, each with its label: 'swallowed' at the mouth, 'breathed in' at the nose, 'through the skin' at an arm, and 'injected' at a shoulder with a syringe."
   },
   {
    "term": "Liver",
    "meaning": "A large organ that changes many medicines and poisons into forms that the body can remove.",
    "example": "Blood passes through the liver, which changes a medicine bit by bit.",
-   "art": "A body outline with the liver coloured on the right side."
+   "art": "A body outline with the liver coloured on the body's right side below the ribs, and a tablet icon beside it with an arrow to the liver and out again as smaller pieces. Label: 'liver'."
   },
   {
    "term": "Kidney",
@@ -918,7 +918,7 @@
    "term": "Venom",
    "meaning": "A poison that an animal delivers by a bite or a sting.",
    "example": "A cobra pushes venom in through hollow teeth.",
-   "art": "A cobra's fangs drawn large, with a thin line of venom."
+   "art": "A cobra's head with the hood spread and mouth open, with the two hollow fangs drawn large and a thin drop of venom at one tip. A magnified circle shows a fang with a channel through it."
   },
   {
    "term": "Antivenom",
@@ -1044,7 +1044,7 @@
    "term": "Pressure",
    "meaning": "A push on a surface or on the inside of something, spread over its area.",
    "example": "Divers who breathe pure oxygen under high pressure can come to harm.",
-   "art": "A diver with arrows pressing in from all sides."
+   "art": "PERSON: A diver deep in water with arrows pressing in from all sides on the body, and a depth line at the side. Label: 'pressure'. Simple figure."
   }
  ],
  "games": [

@@ -68,13 +68,13 @@
    "term": "Kilowatt-hour",
    "meaning": "The energy a 1,000 watt appliance uses in one hour. An electricity bill calls it one unit. It is 3.6 million joules.",
    "example": "A 1,000 watt iron left on for one hour uses one unit.",
-   "art": "A clothes iron with a clock showing one hour and a bill with the word unit circled."
+   "art": "A clothes iron with its plug in, beside a clock showing one hour, and a bill with the word UNIT circled in red. A small arrow joins the clock to the circled word. Label: 1 UNIT."
   },
   {
    "term": "Energy meter",
    "meaning": "The box on the wall that counts how much electrical energy your home has used. Newer ones have a small light that blinks.",
    "example": "The light on the meter blinks faster when you switch on a geyser.",
-   "art": "A white energy meter box on a wall with a small red light blinking."
+   "art": "A white energy meter box on a wall with a small red light blinking, glowing circle lines round the light. A wire runs into the box from above. Label: ENERGY METER."
   },
   {
    "term": "Rating plate",
@@ -145,7 +145,7 @@
     "One unit of electricity is about as much energy as 9 chapatis.",
     "A litre of petrol holds about 75 times as much energy as one chapati."
    ],
-   "art": "A ladder standing against a wall with rungs labelled with an apple, a bottle, a cell, a phone, a chapati, an electricity unit and a petrol can.",
+   "art": "A ladder standing against a wall, with each rung carrying a small picture: an apple, a bottle, a cell, a phone, a chapati, an electricity unit and a petrol can. Smallest at the bottom, biggest at the top.",
    "perspectives": [],
    "definition": "Everyday things hold very different amounts of energy, from one joule to millions of joules. If you line them up like the rungs of a ladder, each rung is about ten times the one below.",
    "tier": "rec"

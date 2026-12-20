@@ -2357,31 +2357,31 @@
    "term": "Atom",
    "meaning": "The smallest piece of an element. It has a centre with protons and, around it, the same number of electrons.",
    "example": "A hydrogen atom has one proton and one electron.",
-   "art": "A centre with a few dots circling it."
+   "art": "A hydrogen atom: a small centre with one plus sign and one ring carrying one orange dot. Labels: 1 proton, 1 electron."
   },
   {
    "term": "Shell",
    "meaning": "A layer where electrons sit around the centre of an atom. The first holds 2, the next two hold 8 each.",
    "example": "Carbon has 6 electrons: 2 in the first shell and 4 in the second.",
-   "art": "Rings around a centre with dots on them."
+   "art": "A carbon atom with a small centre and two rings, 2 dots on the inner ring and 4 on the outer ring. Label: carbon, 2 and 4."
   },
   {
    "term": "Outer electron",
    "meaning": "An electron in the outermost shell of an atom. These are the ones that make bonds.",
    "example": "Sodium has one outer electron.",
-   "art": "The outer ring of an atom with its dots in a brighter colour."
+   "art": "A sodium atom with dots 2, 8 and 1; the single outermost dot is bright red. Label: one outer electron."
   },
   {
    "term": "Ion",
    "meaning": "An atom or group of atoms that has gained or lost electrons, so it has an electric charge.",
    "example": "A sodium ion has lost one electron and has one plus charge.",
-   "art": "An atom with a plus or minus sign beside it."
+   "art": "A sodium atom with a plus sign at its top corner, rings holding 2 and 8 dots, and one dot leaving by an arrow. Label: sodium ion."
   },
   {
    "term": "Bond",
    "meaning": "What holds atoms together. In a molecule it is a pair of shared electrons.",
    "example": "In water, oxygen shares one pair with each of two hydrogens.",
-   "art": "Two atoms with a pair of dots between them."
+   "art": "A water molecule: a red oxygen ball with two small white hydrogen balls, each joined to it by a pair of dots. Label: shared pairs."
   }
  ],
  "experiments": [

@@ -135,37 +135,37 @@
    "term": "Proton",
    "meaning": "A tiny particle in the nucleus of an atom. The number of protons decides which element the atom is.",
    "example": "Hydrogen has 1 proton and oxygen has 8.",
-   "art": "A tiny nucleus with one dot for each proton, and a name label."
+   "art": "A very small nucleus drawn as a cluster of balls, each marked with a plus sign, one for each proton. A name label with an arrow points to the cluster. Example drawn: hydrogen with one proton. Label: PROTON."
   },
   {
    "term": "Electron",
    "meaning": "A tiny particle that sits around the nucleus of an atom. An atom has as many electrons as protons.",
    "example": "A sodium atom has 11 electrons.",
-   "art": "An atom drawn as dots on rings around a middle ball."
+   "art": "A sodium atom diagram: a small centre with three circles round it, with 2 dots on the first circle, 8 on the second and 1 on the third. The centre is marked with plus signs. Label: ELECTRON."
   },
   {
    "term": "Shell",
    "meaning": "A layer around the nucleus where electrons sit. The first shell holds 2 electrons, and the second and third hold 8 each for the first 20 elements.",
    "example": "Oxygen has 2 electrons in its first shell and 6 in its second.",
-   "art": "Three rings around a middle ball, with 2, 8 and 1 dots on them."
+   "art": "An oxygen atom diagram: a small centre with two circles around it, with 2 dots on the inner circle and 6 on the outer. The circles are drawn clear and evenly spaced. Labels: 2, 6."
   },
   {
    "term": "Outer electron",
    "meaning": "An electron in the outermost shell of an atom, also called a valence electron. It decides how the atom joins with others.",
    "example": "Sodium has 1 outer electron and chlorine has 7.",
-   "art": "An atom with its outer ring dots coloured red and the inner dots blue."
+   "art": "A flat atom diagram: the dots on the outer ring coloured bright red, and the dots on the inner rings coloured blue. A short arrow points at the red dots. Label: OUTER ELECTRONS."
   },
   {
    "term": "Ion",
    "meaning": "An atom that has gained or lost electrons, so it has an electric charge.",
    "example": "Sodium loses one electron and becomes a sodium ion, with charge plus 1.",
-   "art": "A sodium atom giving one dot to a chlorine atom, and a plus and a minus sign above the two."
+   "art": "A sodium atom on the left giving one dot by a curved arrow to a chlorine atom on the right. Above the sodium a plus sign, above the chlorine a minus sign. Labels: Na+, Cl-."
   },
   {
    "term": "Shared pair",
    "meaning": "Two electrons that two atoms hold together. Sharing pairs joins atoms into a molecule.",
    "example": "Each hydrogen atom in water shares one pair with the oxygen atom.",
-   "art": "Two balls with two dots between them."
+   "art": "Two round atoms touching, with two dots drawn in the space between them, circled together as a pair. The left atom is red and the right one white. Label: SHARED PAIR."
   }
  ],
  "explanations": [

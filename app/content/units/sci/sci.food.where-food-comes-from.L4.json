@@ -261,7 +261,7 @@
      "explanation": "She showed that women do much of India's farm work but own little of the land. She argues that farms and families do better when women hold land in their own names."
     }
    ],
-   "art": "A plate of rice in the centre with eleven small figures standing in a circle around it, each holding the tool of their job.",
+   "art": "PERSON: A plate of rice in the centre with eleven small figures standing in a circle around it, each holding a tool of their job, such as a seed pot, plough, sickle, flail, lorry wheel, mill sack, scale and ladle. Simple figures.",
    "context": "This card adds up the people in the journey, so that 'many people' becomes a number you can count.",
    "tier": "rec"
   },
@@ -604,8 +604,8 @@
   ],
   "art": [
    "A girl at a table holding one grain of rice on her open palm, with a woman beside her holding a steel dabba.",
-   "A line of small scenes running backwards across the page: a kitchen tin, a shop sack, a lorry, a mill, a harvested field, a flooded field with seedlings.",
-   "A long row of rice plants fading into the distance, each one growing from a seed dropped by the one behind, ending in a wild grass at the edge of a marsh."
+   "A line of small panels running right to left across the page, each a step further back from a plate of rice: a kitchen tin, a shop sack, a lorry, a rice mill, a harvested field, and a flooded field with green seedlings. Thin arrows between them.",
+   "A long row of rice plants fading into the distance, each growing from a seed dropped by the plant before. Full-headed rice in front, thinner and wilder further back, ending in a wild grass at the edge of a marsh with reeds and water."
   ]
  },
  "how_we_found_out": {
@@ -840,7 +840,7 @@
    "term": "Harvest",
    "meaning": "To cut or gather a crop when it is ripe. The word also means the crop that was gathered.",
    "example": "Paddy is harvested when the heads turn golden and bend over.",
-   "art": "Workers cutting golden rice stalks with sickles."
+   "art": "A paddy field of golden rice heads bending over, with a bundle of cut stalks tied with straw and a curved sickle lying across it in the foreground. No people. Bright flat colours."
   },
   {
    "term": "Threshing",
@@ -894,19 +894,19 @@
    "term": "Mandi",
    "meaning": "A market where farmers sell their crop in large amounts.",
    "example": "A farmer brings sacks of paddy to the mandi, where traders bid for them.",
-   "art": "A busy market yard with sacks and weighing scales."
+   "art": "A mandi yard: rows of paddy sacks, a large iron weighing scale with one sack on it, a trader's low desk with an open ledger, and a bullock cart at the edge. Label: 'mandi'."
   },
   {
    "term": "Ration shop",
    "meaning": "A shop where the government sells rice, wheat and some other foods at a low price to families with a ration card.",
    "example": "Many families collect rice from a ration shop each month.",
-   "art": "A small shop with sacks of rice and a long queue."
+   "art": "A ration shop front: stacked rice sacks inside, a hand scale and a ration card on the counter, and a queue of cloth bags and steel vessels lined up on the ground outside. Label: 'ration shop'."
   },
   {
    "term": "Wholesaler",
    "meaning": "A trader who buys goods in very large amounts and sells them by the sack to shops.",
    "example": "A wholesaler buys a lorry of rice from a mill and sells it by the sack to shopkeepers.",
-   "art": "A trader with stacks of sacks selling to a shopkeeper."
+   "art": "A wholesaler's godown: tall stacks of rice sacks, a lorry at the front unloading sacks, and a small tally board by the door. An arrow leads from the stacks to a handcart carrying a few sacks, labelled 'to shops'."
   },
   {
    "term": "Supply chain",

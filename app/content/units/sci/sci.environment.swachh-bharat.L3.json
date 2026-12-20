@@ -134,7 +134,7 @@
    ],
    "perspectives": [],
    "one_view": "What rots with air and without air has been measured many times, and scientists agree on it.",
-   "art": "One banana peel at the top with two arrows: one to a compost pot with a small plant growing, one to the inside of a huge rubbish mountain with bubbles of gas rising and a thin line of smoke.",
+   "art": "One banana peel at the top with two arrows. Left arrow to a compost pot with a small plant growing. Right arrow into a huge rubbish mountain with gas bubbles rising and a thin line of smoke.",
    "context": "This card shows why sending wet waste to a dump is harmful, by following one peel down two paths.",
    "tier": "rec"
   },
@@ -226,7 +226,7 @@
      "explanation": "The Harappan script has not been read, so we do not know if cleaning was shared by all, paid work, or forced on one group. Good drains tell us about engineering. They do not tell us whether the system was fair."
     }
    ],
-   "art": "A Harappan street seen from above with brick houses, a small pipe from each house wall, and a brick drain along the street covered with stone slabs, one slab lifted to show water flowing.",
+   "art": "A Harappan street from above: brick houses, a small pipe from each house wall, and a brick drain along the street covered with stone slabs. One slab is lifted to show water flowing.",
    "context": "This card shows that planned drains and toilets are an ancient achievement of this land, and says what we do not know about them.",
    "tier": "opt"
   },
@@ -470,7 +470,7 @@
      "explanation": "Plastic is cheap, light and keeps food dry. Leaf plates and paper cost more and leak. They ask that affordable replacements come before fines."
     }
    ],
-   "art": "A banana leaf with a meal, a clay kulhad of tea, a steel tiffin and a cloth bag on one side, and on the other a pile of plastic plates, cups, spoons and bags.",
+   "art": "A banana leaf with a meal, a clay kulhad of tea, a steel tiffin and a cloth bag on one side. On the other side, a pile of plastic plates, cups, spoons and bags.",
    "context": "This card explains why making less waste beats recycling, shows Indian ways of doing it, and gives the argument about bans.",
    "tier": "rec"
   },
@@ -779,7 +779,7 @@
    "term": "solid waste",
    "meaning": "Everything solid that people throw away.",
    "example": "Peels, wrappers, broken pots and old shoes are all solid waste.",
-   "art": "A heap of peels, wrappers, a broken pot and a worn chappal on newspaper."
+   "art": "A heap of solid waste on a sheet of newspaper: peels, plastic wrappers, a broken clay pot and a worn chappal. Plain background, bright colours. Label: solid waste."
   },
   {
    "term": "wet waste",
@@ -827,7 +827,7 @@
    "term": "fungi",
    "meaning": "Living beings such as mushrooms and moulds. They feed on dead plants and animals and break them down.",
    "example": "The white fuzz on an old chapati is a fungus feeding on the chapati.",
-   "art": "A stale chapati with white fuzzy threads and a small mushroom beside the chapati."
+   "art": "A stale chapati on a plate with white fuzzy threads spreading across it. A small mushroom grows beside the chapati. Close-up, bright light. Label: fungus."
   },
   {
    "term": "methane",
@@ -863,7 +863,7 @@
    "term": "faeces",
    "meaning": "The solid waste that a body passes out after food. Many families call it potty or latrine waste.",
    "example": "Faeces carries germs, so it must be kept away from water and food.",
-   "art": "A plain side view of a toilet pan with a bucket and a mug beside it."
+   "art": "A plain side view of a toilet pan on a floor, with a plastic bucket and a mug beside it. White tiles, no people. Notebook style, flat colours."
   },
   {
    "term": "diarrhoea",
@@ -881,13 +881,13 @@
    "term": "open defecation",
    "meaning": "Passing faeces in fields, roadsides, rivers or other open places instead of a toilet.",
    "example": "Where there is no toilet at home, a family may go to a field, and the germs can wash into a well.",
-   "art": "A wide empty field at dawn with a well downhill and a dotted line of rain running to it."
+   "art": "A wide empty field at dawn with a well on lower ground at the edge. A dotted line shows rain running downhill from the field to the well. Label: well."
   },
   {
    "term": "twin-pit toilet",
    "meaning": "A toilet joined to two pits that are used one at a time. The resting pit turns the waste into safe, dry manure.",
    "example": "When the first pit is full, the family turns the pipe to the second pit and lets the first rest.",
-   "art": "A cutaway drawing of a toilet pan with a pipe leading to two brick-lined pits."
+   "art": "A cutaway drawing of a toilet pan, with a pipe leading from it to two brick-lined pits side by side underground. One pit is shaded as in use, one as resting. Labels: pit 1, pit 2."
   },
   {
    "term": "manure",
@@ -923,7 +923,7 @@
    "term": "Harappan civilisation",
    "meaning": "A group of cities in the north-west of the Indian subcontinent. They were at their height from about 2600 BCE to 1900 BCE.",
    "example": "Mohenjo-daro, Harappa, Lothal and Dholavira were Harappan cities with covered brick drains.",
-   "art": "A narrow baked-brick lane with a drain along it covered by flat brick slabs."
+   "art": "A narrow baked-brick lane with a drain running along it, covered by flat brick slabs. Brick houses line both sides. Warm brick colours, no people. Label: Harappan."
   },
   {
    "term": "saliva",
@@ -947,7 +947,7 @@
    "term": "litter",
    "meaning": "Waste left lying in a shared place instead of in a bin.",
    "example": "A chips packet on a pavement is litter.",
-   "art": "A pavement with a chips packet, a bottle and a cup, and a bin three steps away."
+   "art": "A pavement with a chips packet, a bottle and a paper cup lying on it. A bin stands three steps away. Dotted steps lead from the litter to the bin. Notebook style."
   },
   {
    "term": "shared place",
@@ -983,7 +983,7 @@
    "term": "manual scavenging",
    "meaning": "Cleaning human waste by hand from toilets, drains or tanks, with no safe equipment. It has been against the law since 1993.",
    "example": "A man who goes down a blocked sewer with no mask or harness is doing manual scavenging, which the law forbids.",
-   "art": "A closed manhole cover with a safety sign and a machine hose beside it."
+   "art": "A closed manhole cover with a safety sign beside it. A sewer cleaning machine with a long hose stands nearby. A mask and harness hang on the sign pole. Plain street scene, no people."
   },
   {
    "term": "caste",
@@ -1013,7 +1013,7 @@
    "term": "vulture",
    "meaning": "A large bird who feeds on dead animals. In India, vultures once cleaned away dead cattle within hours.",
    "example": "Vultures can strip a dead cow to the bones within about an hour.",
-   "art": "A group of vultures standing around a carcass at the edge of a field."
+   "art": "A group of vultures standing around a carcass at the edge of a field. Their bare heads and large wings are clear. Dry grass and a thorny bush behind them. Daytime."
   },
   {
    "term": "refuse",

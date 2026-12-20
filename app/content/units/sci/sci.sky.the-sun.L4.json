@@ -26,43 +26,43 @@
    "term": "Core",
    "meaning": "The very centre of the Sun, where hydrogen joins into helium and makes energy. It is about 15 million degrees Celsius.",
    "example": "Almost all of the Sun's energy is made in its core, which reaches about a quarter of the way out from the centre.",
-   "art": "A cut-open Sun with a small bright orange core in the middle."
+   "art": "A yellow-orange Sun cut open like an orange. In the very middle a small bright orange core. The wider layers around it are paler yellow. Label: core."
   },
   {
    "term": "Radiative zone",
    "meaning": "The thick layer around the core where energy moves outwards as light. The light is taken in and sent out again, over and over.",
    "example": "Energy takes thousands of years to cross this zone, because it keeps changing direction.",
-   "art": "A cut-open Sun with a wide middle layer and a zigzag arrow going outwards."
+   "art": "A Sun cut open. Around the small core a wide middle layer is drawn. A zigzag arrow starts at the core and goes outward through it, turning at each step. Label: radiative zone."
   },
   {
    "term": "Convection",
    "meaning": "Hot material rising, cooling and sinking again, so that it goes round in a loop.",
    "example": "Water in a pot on the stove rises in the middle, spreads out, cools and sinks at the edge.",
-   "art": "A pot of water with arrows rising in the middle and sinking at the sides."
+   "art": "A pot of water on a flame with arrows rising in the middle, bending outward at the top and sinking down at the sides in a loop. Bubbles and steam on top. Label: convection."
   },
   {
    "term": "Convection zone",
    "meaning": "The outer layer inside the Sun, where hot gas boils upwards in huge loops.",
    "example": "The Sun's convection zone is the outer third of the Sun, from the surface down.",
-   "art": "A cut-open Sun with arrows looping in the outer layer."
+   "art": "A Sun cut open. In its outer layer big looping arrows go up in some places and down in others like boiling soup. The inside is a smooth glow. Label: convection zone."
   },
   {
    "term": "Photosphere",
    "meaning": "The layer we call the Sun's surface. It is where the gas becomes clear enough for light to escape into space. It is about 5,500 degrees Celsius.",
    "example": "Every normal picture of the Sun shows the photosphere. It is only a few hundred kilometres thick.",
-   "art": "A close-up of the Sun's bright surface covered in tiny grains."
+   "art": "A close-up of the Sun's bright surface in orange and yellow, covered in tiny grains like a grainy skin. A small ruler on the edge shows the grains are small beside the Sun. Label: photosphere."
   },
   {
    "term": "Granule",
    "meaning": "One bubble of hot gas rising at the Sun's surface. A granule is about 1,000 kilometres wide, and it lasts about ten minutes.",
    "example": "A close-up of the Sun looks like boiling rice or a pot of dal, with thousands of granules.",
-   "art": "A close-up of the Sun's surface like a bubbling pot, with bright bubbles and dark lanes."
+   "art": "A close-up of the Sun's surface like a boiling pot. Bright yellow bubbles rise, each with darker lanes between them. A few arrows show gas rising in the bubbles and sinking in the dark lanes. Label: granules."
   },
   {
    "term": "Chromosphere",
    "meaning": "A thin layer above the photosphere. It glows pinkish red and can be seen only when the Moon covers the Sun in an eclipse.",
    "example": "In a total solar eclipse, a thin red rim shows round the edge of the Moon. That is the chromosphere.",
-   "art": "The black Moon covering the Sun, with a thin pink-red rim showing round it."
+   "art": "A black Moon disc covering the Sun in a total eclipse, with a thin pink-red rim of glow showing all round the edge of the Moon. Dark sky and a few stars. Label: chromosphere."
   },
   {
    "term": "Corona",
@@ -74,7 +74,7 @@
    "term": "Plasma",
    "meaning": "A gas so hot that its atoms are broken apart into tiny charged pieces, so it can carry electricity and is pushed and pulled by magnets.",
    "example": "The Sun is made of plasma. A bolt of lightning also turns the air into plasma for a moment.",
-   "art": "A glowing ball of gas with tiny plus and minus signs inside it."
+   "art": "A glowing ball of hot gas with small plus and minus signs drifting all through it. Small arrows show the pieces moving apart. A magnet beside it bends a thin stream. Label: plasma."
   },
   {
    "term": "Sunspot",
@@ -92,7 +92,7 @@
    "term": "Solar cycle",
    "meaning": "The rise and fall in the number of sunspots, over about 11 years on average.",
    "example": "In a year of many spots, the Sun is busy with flares. In a year of few spots, it is quiet.",
-   "art": "A wavy line graph of sunspot numbers going up and down over many years."
+   "art": "A wavy line graph with years along the bottom and sunspot numbers up the side. The line rises and falls in waves over many years, repeating. A small mark shows the average gap between peaks. Label: solar cycle."
   },
   {
    "term": "Solar flare",
@@ -110,7 +110,7 @@
    "term": "Solar wind",
    "meaning": "A steady stream of charged pieces flowing outwards from the Sun's corona in every direction.",
    "example": "The solar wind passes the Earth at about 400 kilometres in every second.",
-   "art": "Arrows streaming out from the Sun and flowing round the Earth."
+   "art": "A Sun at the left with arrows streaming out of it in every direction, thin and yellow. Some arrows curve round a small blue Earth on the right and pass on. Label: solar wind."
   },
   {
    "term": "Aurora",
@@ -122,19 +122,19 @@
    "term": "Space weather",
    "meaning": "Changes in the Sun's wind and eruptions that can affect the Earth, its satellites and its power lines.",
    "example": "A strong space storm can disturb a compass and radio signals.",
-   "art": "A small satellite near the Earth with a wave of glowing gas heading for it."
+   "art": "A small satellite near a blue Earth. A big wave of glowing gas from the Sun at the left is heading towards it. A small power line on the Earth shows a spark. Label: space weather."
   },
   {
    "term": "Spectrum",
    "meaning": "All the colours that light is made of, spread out in a row.",
    "example": "A rainbow is a spectrum of sunlight made by raindrops.",
-   "art": "A band of colours from red to violet."
+   "art": "A glass prism at the left. A white ray goes in and a band of colours from red to violet comes out on a screen at the right. The colours are evenly spaced. Label: spectrum."
   },
   {
    "term": "Spectral line",
    "meaning": "A thin bright or dark line in a spectrum. Each kind of atom makes its own pattern of lines.",
    "example": "Dark lines in the Sun's spectrum tell us which atoms are in the Sun.",
-   "art": "A rainbow band crossed by many thin dark lines."
+   "art": "A rainbow band from red to violet crossed by many thin dark lines of different widths. Small atom shapes beside some of the lines. Label: spectral lines."
   },
   {
    "term": "Atmosphere",
@@ -492,7 +492,7 @@
   "art": [
    "A dark room at the observatory with a round white table, a bright picture of the Sun on it with three dark spots, and a girl on a stool beside her mother.",
    "A girl holding an orange with a round sticker up to a desk lamp, turning it on a pencil, while a tall man in a grey coat watches.",
-   "A misty hillside at Kodaikanal with the observatory tower rising out of cloud.",
+   "A misty hillside in Kodaikanal with pine trees and clouds rolling in. A white observatory tower with a dome stands out of the cloud on the top of the ridge. The sky is pale grey. Label: Kodaikanal Solar Observatory.",
    "The white table at dawn with a thin dark scratch at the eastern edge of the Sun's picture, and the girl and her mother leaning over it."
   ]
  },
@@ -556,7 +556,7 @@
    "In the Glowing Fog experiment, the edge of the milky water was only how far you could see. What other edges are like that?",
    "Are you inside the Sun's atmosphere, or beside it? Does the answer change how you feel about the Sun?"
   ],
-  "art": "A glass of milky water lit from below with a fuzzy glowing top, beside a picture of the Sun with its wind streaming out past a small Earth."
+  "art": "A glass of milky water lit from below with a fuzzy glowing top, beside a drawing of the Sun with its wind streaming out as faint lines past a small blue Earth. Hand reaching into the glow is not drawn. Labels: glowing fog, solar wind."
  },
  "how_we_found_out": {
   "story": "In the 1950s, many scientists pictured the Sun's outer atmosphere as a calm shell that hung round the Sun and thinned out with distance. Space between the planets was thought to be empty. But comet tails always point away from the Sun, even when the comet is moving away from it. In 1951 Ludwig Biermann said that something must be flowing out from the Sun and pushing them. In 1958 Eugene Parker, a young American physicist, worked out that gas as hot as the corona cannot stay still. It must stream outwards as a wind. Some experts doubted him. Parker later said that two experts who judged his paper advised against publishing it, but the journal's editor, the Indian-born astrophysicist Subrahmanyan Chandrasekhar, decided to publish it. In 1962 the spacecraft Mariner 2 measured a steady wind of charged pieces on its way to Venus. The wind was real, and space was not empty.",

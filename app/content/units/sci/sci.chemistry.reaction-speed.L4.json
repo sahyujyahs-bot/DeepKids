@@ -116,25 +116,25 @@
    "term": "Electron shell",
    "meaning": "A ring around the middle of an atom that holds electrons. The first shell holds 2, the next holds 8, and the third holds 8 for the first 20 atoms.",
    "example": "Sodium has 11 electrons: 2 in the first shell, 8 in the second and 1 in the third.",
-   "art": "A small plus centre with three rings around it, holding 2, 8 and 1 dots."
+   "art": "A sodium atom diagram: a small centre marked with a plus sign and three circles around it, holding 2, 8 and 1 dots. The circles are drawn as clear rings. Labels: 2, 8, 1."
   },
   {
    "term": "Proton",
    "meaning": "A tiny part in the middle of an atom that carries a plus charge. An atom has as many protons as electrons, so its charge is zero.",
    "example": "Sodium has 11 protons in the middle and 11 electrons around it.",
-   "art": "A small centre with plus signs, and minus dots in rings around it."
+   "art": "A flat atom diagram: a small centre filled with plus signs, and minus dots in rings around it, as many dots as plus signs, such as sodium with 11 of each. Labels: PROTON, ELECTRON."
   },
   {
    "term": "Ion",
    "meaning": "An atom that has lost or gained electrons, so it has a charge. Losing electrons makes it plus, and gaining makes it minus.",
    "example": "Sodium in baking soda is Na+, a sodium atom that gave away its one outer electron.",
-   "art": "A round atom with a plus sign, and a dot leaving from its outer ring."
+   "art": "A round sodium atom with a plus sign at its top right and a dot leaving from its outermost ring on an arrow, drifting away to the right. Labels: Na+, ELECTRON."
   },
   {
    "term": "Molecule",
    "meaning": "Two or more atoms joined by shared pairs of electrons, and moving as one piece.",
    "example": "Water is a molecule of one oxygen atom and two hydrogen atoms. Oxygen in the air is a molecule of two oxygen atoms.",
-   "art": "Three round atoms joined by short bars, in the shape of a bent water molecule."
+   "art": "A water molecule model: three round atoms joined by short bars, one big red oxygen ball and two small white hydrogen balls, in a bent boomerang shape. Labels: O, H, H."
   }
  ],
  "explanations": [

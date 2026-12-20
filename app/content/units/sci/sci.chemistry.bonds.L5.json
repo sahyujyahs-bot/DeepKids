@@ -2256,19 +2256,19 @@
    "term": "Shell",
    "meaning": "One ring of electrons around the centre of an atom. The first shell holds 2 electrons, the second holds up to 8 and the third up to 8 for the first 20 atoms.",
    "example": "Oxygen has 8 electrons: 2 in the first shell and 6 in the second.",
-   "art": "An atom drawn as a round centre with rings around it, and a few dots on each ring."
+   "art": "An oxygen atom: a small centre with two rings; 2 dots on the inner ring and 6 on the outer ring. Label: oxygen, 2 and 6."
   },
   {
    "term": "Outer electron",
    "meaning": "An electron in the outermost shell of an atom. Outer electrons are the ones that make bonds.",
    "example": "Carbon has 4 outer electrons, so it can share four pairs.",
-   "art": "An atom with its outermost ring of dots in a brighter colour."
+   "art": "A carbon atom with 2 grey dots on the inner ring and its 4 outer dots in a bright red ring. Label: 4 outer electrons."
   },
   {
    "term": "Ion",
    "meaning": "An atom that has gained or lost electrons, so it has a charge.",
    "example": "A sodium atom that loses one electron becomes a sodium ion, Na plus.",
-   "art": "A round atom with a plus or minus sign at its top corner and its rings drawn around it."
+   "art": "Left: a sodium atom with 2, 8 and 1 dots. An arrow shows its outer dot leaving. Right: sodium ion with 2 and 8 dots and a plus sign at its top corner. Labels: Na, Na plus."
   }
  ],
  "experiments": [

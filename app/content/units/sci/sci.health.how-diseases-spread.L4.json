@@ -293,7 +293,7 @@
      "explanation": "The review could not show whether masks themselves work, because many people in the trials did not wear them. She said that reading the review as proof that masks do not work is wrong."
     }
    ],
-   "art": "A laboratory machine blowing mist through a mask on one side, and a busy market with masks worn well, worn loosely and not worn on the other side.",
+   "art": "Two sides. Left: a laboratory machine blowing mist through a mask. Right: a busy market with some masks worn well, some worn loosely and some not worn at all. Labels: 'machine test', 'whole town'.",
    "context": "This card gives the open argument about masks in real communities, with the evidence each side uses.",
    "tier": "opt"
   },
@@ -416,7 +416,7 @@
      "explanation": "The ants are responding to chemical signals from the fungus by fixed rules shaped by evolution. They see no need to speak of sensing and deciding."
     }
    ],
-   "art": "A cut-away ant nest with two ants grooming a third, a honeybee carrying a pale grub out of a hive, and a leaf with a ringed brown spot.",
+   "art": "A cut-away ant nest with two ants grooming a third, a honeybee carrying a pale grub out of a hive, and a leaf with a ringed brown spot. Short labels: 'ants', 'honeybee', 'plant'.",
    "context": "This card shows that ants, bees, monkeys and plants also break chains of infection.",
    "tier": "opt"
   },
@@ -1040,7 +1040,7 @@
    "term": "Evolution",
    "meaning": "The slow change in living beings over many generations, which shapes how bodies and behaviour fit their lives.",
    "example": "Over a very long time, ants who groomed their nestmates did better, so the habit spread through ant nests.",
-   "art": "A line of ants changing shape across a long stretch of time."
+   "art": "Three groups of ants from left to right along a long time arrow: first a few ants walking apart, then some grooming each other, then a full nest of ants grooming. Label on the arrow: 'many generations'."
   },
   {
    "term": "Particle",

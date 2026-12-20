@@ -526,9 +526,9 @@
    "A body feels the air without numbers. What does a number let you do that a feeling cannot? What does a feeling tell you that a number cannot?"
   ],
   "art": [
-   "A split picture: Ammu on a tiled terrace in Fort Kochi with damp clothes on a line, and Stanzin in the sun in Leh with bare brown mountains behind, both holding phones and thermometers that read 29.",
+   "PERSON: A split picture. Left: Ammu on a tiled terrace in Fort Kochi with damp clothes on a line. Right: Stanzin in the sun in Leh with bare brown mountains behind. Both hold phones and thermometers that read 29.",
    "Mariamma chechi at her fish stall pointing at the sky with one hand and pressing her knee with the other.",
-   "Aunty Angmo in a Ladakhi kitchen lifting the lid of a pressure cooker, with a puffed-up packet of banana chips on the shelf."
+   "PERSON: Aunty Angmo in a Ladakhi kitchen lifting the lid of a pressure cooker on the stove, with a puffed-up packet of banana chips on the shelf behind her. Warm wooden kitchen."
   ]
  },
  "how_we_found_out": {
@@ -682,37 +682,37 @@
    "term": "Weather",
    "meaning": "What the air is like at one place at one time: how hot, how wet, how still or windy.",
    "example": "The weather in Madurai at noon today is hot, dry and still.",
-   "art": "A street scene at noon with a hot sky, a few clouds and washing hanging still."
+   "art": "A street scene at noon with a hot bright sky, a few white clouds, and washing hanging still on a line between two houses, with no wind. A thermometer at the corner. Label: weather, here and now."
   },
   {
    "term": "Gas",
    "meaning": "A kind of matter with no shape of its own, made of tiny particles that fly about and spread out to fill whatever holds them.",
    "example": "The air in a balloon spreads out to fill the whole balloon.",
-   "art": "A balloon with tiny dots flying around inside it."
+   "art": "A balloon with many tiny dots flying around inside it, drawn with short arrows showing they move in all directions, filling the whole balloon. Label: gas particles."
   },
   {
    "term": "Molecule",
    "meaning": "A group of atoms joined together, far too small to see. Air is made of molecules.",
    "example": "One molecule of water is two hydrogen atoms and one oxygen atom joined together.",
-   "art": "A tiny three-ball model of a water molecule beside a sugar cube for scale."
+   "art": "A tiny three-ball model of one water molecule, one large oxygen ball with two small hydrogen balls, drawn beside a sugar cube for scale. Labels: water molecule, sugar cube. The molecule is far smaller."
   },
   {
    "term": "Nitrogen",
    "meaning": "The gas that makes up about 78 of every 100 molecules in air.",
    "example": "Nitrogen fills most of the air in your room, and you breathe it in and out without using it.",
-   "art": "A room with a large share of the air dots coloured blue to show nitrogen."
+   "art": "A room drawn as a box, full of air dots, with most of the dots coloured blue, about 78 of every 100, to show nitrogen, and a few other colours. Label: nitrogen, most of the air."
   },
   {
    "term": "Oxygen",
    "meaning": "The gas that makes up about 21 of every 100 molecules in air, and the one most living beings use to breathe.",
    "example": "Your body takes oxygen from each breath, and a leaf gives it back to the air.",
-   "art": "A small share of the air dots coloured red inside a lung, and the same red dots leaving a leaf."
+   "art": "A small share of the air dots coloured red, about 21 of every 100, inside a lung drawn on the left, and the same red dots leaving a green leaf on the right. Labels: oxygen, lung, leaf."
   },
   {
    "term": "Temperature",
    "meaning": "A number for how fast the molecules of something are moving, on average. Faster molecules mean a higher temperature.",
    "example": "A cup of hot tea has a higher temperature than a cup of cool water, because its molecules move faster.",
-   "art": "Two cups side by side with fast and slow arrows on their molecules."
+   "art": "Two cups side by side: a hot tea cup with long fast arrows on its molecules, and a cool water cup with short slow arrows. Labels: hot, fast; cool, slow."
   },
   {
    "term": "Heat",
@@ -724,25 +724,25 @@
    "term": "Energy",
    "meaning": "A word scientists use for a number they can calculate, which stays the same through every change. Science has no final answer yet to what energy is.",
    "example": "A moving cricket ball, a hot cup of tea and a stretched spring all have energy, in different forms.",
-   "art": "A cricket ball, a hot cup and a stretched spring with the word energy joining them."
+   "art": "A cricket ball, a hot cup of tea and a stretched spring, drawn in a row, each joined by a line to the word energy in the centre. A small label under each object: moving, hot, stretched."
   },
   {
    "term": "Degree Celsius",
    "meaning": "The unit on most thermometers in India. Water freezes at 0 degrees Celsius and boils at 100 degrees Celsius at sea level.",
    "example": "A weather report says 33 degrees Celsius in Chennai, and your body stays near 37 degrees.",
-   "art": "A thermometer with marks for 0, 37 and 100 degrees and the words freezing, body and boiling."
+   "art": "A thermometer with marks for 0, 37 and 100 degrees and the words freezing, body and boiling beside them. A small drop of ice at the bottom and steam at the top. Clean notebook drawing."
   },
   {
    "term": "Absolute zero",
    "meaning": "The lowest temperature there can be, about minus 273 degrees Celsius, where molecules move as slowly as they ever can.",
    "example": "Nothing has ever been cooled all the way to absolute zero, though scientists have come very close.",
-   "art": "A thermometer going down to the bottom, with a line labelled the lowest possible."
+   "art": "A thermometer going down to the very bottom of its scale, with a line at the bottom labelled the lowest possible, about minus 273 degrees. A small sleeping molecule with a slow arrow beside it."
   },
   {
    "term": "Kelvin",
    "meaning": "A temperature scale that starts at absolute zero, so it has no minus numbers. Water freezes at about 273 kelvin.",
    "example": "A scientist writing 300 kelvin for a warm room, which is about 27 degrees Celsius.",
-   "art": "Two thermometers side by side, one in degrees Celsius and one in kelvin."
+   "art": "Two thermometers side by side. The left one in degrees Celsius reads 27, the right one in kelvin reads about 300. Labels: degrees Celsius, kelvin. A small warm room in between."
   },
   {
    "term": "Average",
@@ -754,25 +754,25 @@
    "term": "Water vapour",
    "meaning": "Water in the form of a gas. It is single water molecules flying about in the air, and you cannot see it.",
    "example": "The air in your room has water vapour in it right now, even though the room looks dry.",
-   "art": "A room with a few blue dots of water molecules among the air dots."
+   "art": "A room box with a few blue dots of water molecules scattered among the many pale air dots. A small label: water vapour. A glass of water sits on a table in the room."
   },
   {
    "term": "Humidity",
    "meaning": "The amount of water vapour in the air.",
    "example": "In Kochi in July the humidity is high, so wet clothes stay wet for days.",
-   "art": "A damp coastal street and a dry desert street with different numbers of blue dots in the air."
+   "art": "A damp coastal street on the left with many blue dots in the air, and a dry desert street on the right with only a few blue dots. Labels: humid, dry. A palm tree and a camel."
   },
   {
    "term": "Evaporation",
    "meaning": "The change of a liquid into a gas, as the fastest molecules at the surface escape into the air.",
    "example": "A wet floor dries because its water evaporates into the air.",
-   "art": "A wet patch on a floor with small blue dots rising from it."
+   "art": "A wet patch on a floor with small blue dots rising from it and drifting into the air, with a smaller patch beside it a little later. Label: evaporation."
   },
   {
    "term": "Relative humidity",
    "meaning": "The amount of water vapour in the air, written as a percentage of the most that the air could hold at that temperature.",
    "example": "At 50 per cent relative humidity the air holds half of the vapour it could hold.",
-   "art": "A box of air with a measuring jug filled halfway."
+   "art": "A box of air with a measuring jug filled halfway beside it, to show half of the most the air could hold. Labels: 50 per cent, the most it could hold."
   },
   {
    "term": "Cubic metre",
@@ -784,13 +784,13 @@
    "term": "Dew point",
    "meaning": "The temperature to which air must be cooled for its water vapour to begin turning into liquid drops.",
    "example": "If a room's dew point is 22 degrees, a steel tumbler colder than 22 degrees will get drops on the outside.",
-   "art": "A tumbler of cold water with drops on the outside and a thermometer note saying below the dew point."
+   "art": "A tumbler of cold water with drops on its outside, standing on a table, with a thermometer beside it. A note on the thermometer: below the dew point. Label: dew point."
   },
   {
    "term": "Condensation",
    "meaning": "The change of a gas into a liquid, as the molecules slow down and stick together. It is the opposite of evaporation.",
    "example": "The drops on the outside of a cold tumbler are water vapour that has condensed.",
-   "art": "A cold tumbler with drops, and arrows showing vapour coming in from the air."
+   "art": "A cold tumbler with drops on its outside, and arrows showing vapour coming in from the air onto the glass. A small label: vapour condenses on the cold glass."
   },
   {
    "term": "Sweat",
@@ -802,19 +802,19 @@
    "term": "Wet-bulb temperature",
    "meaning": "The lowest temperature that a wet surface can be cooled to by evaporation in moving air, shown by a thermometer wrapped in wet cloth.",
    "example": "In very dry air the wet thermometer reads far below the ordinary one, and in very humid air they read almost the same.",
-   "art": "Two thermometers, one bare and one wrapped in a wet cloth, with different readings."
+   "art": "Two thermometers side by side, one bare with a high reading and one with its bulb wrapped in a wet cloth with a lower reading. Labels: bare, wet cloth. The difference is clear."
   },
   {
    "term": "Air pressure",
    "meaning": "The push of air on a surface. At sea level it is about the weight of 1 kilogram on every square centimetre.",
    "example": "The air pressing on a notebook page is why the page is hard to lift flat off a table.",
-   "art": "Arrows of air pressing in on all sides of a notebook lying on a table."
+   "art": "Arrows of air pressing in on all sides of a notebook lying on a table, drawn as many thin arrows pointing in from above and the sides. Label: air pressure. A pencil beside the notebook."
   },
   {
    "term": "Square centimetre",
    "meaning": "The area of a square that is one centimetre long and one centimetre wide, about the size of a fingernail.",
    "example": "A fingernail covers about one square centimetre, and a page of a long notebook covers about 620.",
-   "art": "A fingernail drawn beside a one-centimetre square."
+   "art": "A fingernail drawn beside a one-centimetre square of the same size, with a ruler beneath marking one centimetre, and a long notebook page drawn small beside them. Labels: fingernail, 1 square centimetre."
   },
   {
    "term": "Barometer",
@@ -826,25 +826,25 @@
    "term": "Mercury",
    "meaning": "A heavy, silvery metal that is liquid at room temperature and is poisonous. The first barometers used it.",
    "example": "Torricelli's tube held mercury about 76 centimetres high.",
-   "art": "A long glass tube standing in a dish of mercury, drawn in a book."
+   "art": "A long glass tube standing in a dish of mercury, with the mercury column inside at about 76 centimetres, drawn in a book illustration style. Labels: mercury, 76 cm."
   },
   {
    "term": "Hectopascal",
    "meaning": "The unit that weather reports use for air pressure. Average pressure at sea level is about 1013 hectopascals.",
    "example": "A weather report may say the pressure is 1008 hectopascals in Chennai.",
-   "art": "A dial with the number 1013 marked at the middle."
+   "art": "A round dial with a needle, with the number 1013 marked at the middle and the unit hectopascal printed on its face. A label: average at sea level."
   },
   {
    "term": "Sea level",
    "meaning": "The height of the sea's surface, from which the heights of land are measured.",
    "example": "Kochi is at about sea level, and Leh is about 3,500 metres above it.",
-   "art": "A coast with a flat line at the sea's surface and a mountain town marked high above it."
+   "art": "A coast with a flat line at the sea's surface, labelled sea level, and a mountain town marked high above it by a long arrow with its height in metres. Labels: Kochi, Leh."
   },
   {
    "term": "Pressure cooker",
    "meaning": "A pot with a tight lid that traps steam, so the pressure inside rises and the water gets hotter than 100 degrees Celsius.",
    "example": "Dal cooks quickly in a pressure cooker, and cooks slowly in an open pot in Leh.",
-   "art": "A pressure cooker with a whistle and arrows of steam pushing against the lid."
+   "art": "A pressure cooker with a whistle on its lid and arrows of steam pushing against the lid from inside, on a gas stove, with a small label: steam trapped, water hotter than 100."
   },
   {
    "term": "High and low pressure",
@@ -868,25 +868,25 @@
    "term": "Cloud base",
    "meaning": "The flat bottom of a cloud, at the height where rising air has cooled to its dew point.",
    "example": "On a summer afternoon, a row of heaped clouds all have flat bottoms at about the same height.",
-   "art": "A row of clouds with a flat bottom line, and a measuring arrow from the ground."
+   "art": "A row of puffy clouds in the afternoon sky, all with flat bottoms along one straight line, and a long measuring arrow from the ground up to that line. Labels: cloud base, height."
   },
   {
    "term": "Hygrometer",
    "meaning": "An instrument that measures humidity.",
    "example": "A hair hygrometer uses a stretched hair that gets a little longer in humid air.",
-   "art": "A hair held on a frame with a pointer on a scale."
+   "art": "A single hair held on a frame, with one end fixed and the other attached to a pointer moving over a scale. Labels: hair, pointer, humidity scale. Notebook style."
   },
   {
    "term": "Forecast",
    "meaning": "A statement about what the weather will probably be in the coming hours or days, made from measurements of the air today.",
    "example": "A forecast says there is a good chance of rain tomorrow in Mangaluru.",
-   "art": "A phone screen showing a week of small weather pictures."
+   "art": "A phone screen showing a week of small weather pictures in a row, Monday to Sunday, with a sun, a cloud and a raincloud, with small numbers for temperature. Label: forecast."
   },
   {
    "term": "Gravity",
    "meaning": "The pull that makes things fall towards the Earth, and that holds the air to the planet. Science can measure it very exactly, but has no final answer yet to what gravity is.",
    "example": "Gravity pulls the whole column of air above you down, and that weight is the air pressure.",
-   "art": "A thin layer of air around the Earth, with arrows pointing down towards the ground."
+   "art": "A thin layer of air drawn as a pale blue band round a round Earth, with small arrows pointing down towards the ground, showing gravity holding it. A label: air, held by gravity."
   }
  ],
  "experiments": [

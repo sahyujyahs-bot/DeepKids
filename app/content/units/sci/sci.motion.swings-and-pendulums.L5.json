@@ -512,8 +512,8 @@
   "art": [
    "A large empty hall under a dome with a brass ball on a long wire swinging over a ring of small wooden pegs, a few of them knocked flat.",
    "A girl looking up through binoculars at the top of the wire, and a guide sitting on a bench with a banana.",
-   "An old watchman in a doorway holding a steel tumbler of tea, with stars drawn faintly above the roof behind him.",
-   "The brass ball at the end of its swing above a falling peg, with the dome above opening onto a sky full of stars and far galaxies."
+   "PERSON: An old watchman in a doorway holding a steel tumbler of tea, with faint stars above the roof behind him, and a pendulum ball hanging in the entrance behind him. Quiet night scene.",
+   "A brass ball hanging on a long wire at the end of its swing above a small falling peg, a dome above opening onto a sky full of stars and far galaxies. A ring of magnets at the top. Museum hall."
   ]
  },
  "how_we_found_out": {
@@ -958,7 +958,7 @@
    "term": "Model",
    "meaning": "A simplified picture or rule that we use to understand something and to make predictions.",
    "example": "The four-times rule is a model of a pendulum.",
-   "art": "A simple drawing of a pendulum beside a real one."
+   "art": "Two views side by side. Left: a real pendulum, a brass bob on a string. Right: a simple diagram drawing of the same pendulum with a straight line, a dot, and an arc. Label: real, model."
   },
   {
    "term": "Law of nature",

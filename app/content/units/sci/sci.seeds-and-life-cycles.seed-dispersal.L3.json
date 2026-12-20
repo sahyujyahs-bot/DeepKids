@@ -73,7 +73,7 @@
      "explanation": "Many tests support it, mostly in wet tropical forests. Other tests find a weak effect or none. How much it shapes a forest, compared with light and water, is not settled."
     }
    ],
-   "art": "A tall tree with many small beetles and fungus spots on the seedlings right below, and a healthy seedling of the same kind far to one side.",
+   "art": "A tall tree with many small beetles and fungus spots on the seedlings right below it, and a healthy seedling of the same kind far to one side in clear space. Simple, bright.",
    "context": "This card gives a second, still-tested reason for seeds to travel: escaping the parent's insects and fungi.",
    "tier": "opt"
   },
@@ -89,7 +89,7 @@
    ],
    "perspectives": [],
    "one_view": "The meanings of 'fruit' and 'seed' used here are the ones all botanists share.",
-   "art": "A row of very different fruits cut open to show their seeds: a tomato, a pea pod, a drumstick, a coconut and a ber.",
+   "art": "A row of five fruits cut open to show seeds: a tomato, a pea pod, a drumstick, a coconut and a ber. Each on its own, bright, simple, plain background.",
    "context": "This card tells a fruit from a seed, and shows that the fruit is built for a way of travelling.",
    "tier": "req"
   },
@@ -106,7 +106,7 @@
    ],
    "perspectives": [],
    "one_view": "How a tuft of hairs slows a seed's fall has been measured in wind tunnels, and scientists agree on it.",
-   "art": "An erukku pod split open on a roadside plant, with flat brown seeds drifting away on tufts of white silk.",
+   "art": "An erukku pod split open on a roadside plant, with flat brown seeds drifting away on tufts of white silk. Blue sky behind, simple, bright.",
    "context": "This card shows the first way of travelling by wind: seeds with parachutes of hair.",
    "tier": "req"
   },
@@ -122,7 +122,7 @@
    ],
    "perspectives": [],
    "one_view": "The shapes and the flight of these fruits are plainly observed. People differ only in which trees they know.",
-   "art": "A dry drumstick pod split into three with three-winged seeds lifting out, and beside it a five-winged sal fruit spinning as it falls.",
+   "art": "A dry drumstick pod split into three, with three-winged seeds lifting out, and beside it a five-winged sal fruit spinning as it falls. Bright, simple.",
    "context": "This card shows the second way of travelling by wind: wings that spin or glide.",
    "tier": "req"
   },
@@ -138,7 +138,7 @@
    ],
    "perspectives": [],
    "one_view": "That coconuts and mangrove seedlings float and stay alive is tested and agreed. Whether coconuts crossed whole oceans alone is argued, and comes next.",
-   "art": "A coconut cut in half to show the fibrous husk, the hard shell and the white seed, and a whole coconut floating on a wave.",
+   "art": "A coconut cut in half to show the fibrous husk, hard shell and white seed, and beside it a whole coconut floating on a wave. Blue sea, bright, simple.",
    "context": "This card shows how a fruit is built to float, using the coconut and mangrove seedlings.",
    "tier": "req"
   },
@@ -356,7 +356,7 @@
    ],
    "perspectives": [],
    "one_view": "The return of plants to Krakatau was recorded visit by visit, and scientists agree on what arrived and roughly how.",
-   "art": "A bare grey island of ash with the first few ferns and a sprouting coconut on the shore, and green land far away across the sea.",
+   "art": "A bare grey island of ash with the first few ferns and a sprouting coconut on the shore. Far away across the sea lies green land. Simple, wide view.",
    "context": "This card shows that rare long journeys matter most, using an island that lost all plants and regained them.",
    "tier": "opt"
   },
@@ -372,7 +372,7 @@
    ],
    "perspectives": [],
    "one_view": "That one plant can use several carriers is plainly observed. The point of this card is about how we sort, and no scientist claims the five groups are strict.",
-   "art": "A castor seed shown in two steps: flying out of a spiky fruit that has just split, then being carried away by an ant.",
+   "art": "A castor seed in two steps: first flying out of a spiky fruit that has just split; then being carried away by a small ant. Arrows between steps. Simple, bright.",
    "context": "This card warns that 'wind, water, animals, bursting, people' are sorting labels, and that real seeds mix them.",
    "tier": "rec"
   },
@@ -387,7 +387,7 @@
    ],
    "perspectives": [],
    "one_view": "These inventions and their sources are recorded by the inventors themselves.",
-   "art": "Three pairs side by side: a burr and a hook-and-loop strap, a wide-winged seed and an early glider, a spinning sal fruit and a tiny winged sensor.",
+   "art": "Three pairs side by side: a burr and a hook-and-loop strap, a wide-winged seed and an early glider, a spinning sal fruit and a tiny winged sensor. Bright, simple, labelled pairs.",
    "context": "This card shows how the shapes of travelling seeds have been copied in inventions.",
    "tier": "opt"
   },
@@ -431,7 +431,7 @@
      "explanation": "They agree that nobody can yet say exactly what makes a set of molecules alive. They use working definitions, and argue about them."
     }
    ],
-   "art": "A huge banyan with hanging roots, and in the foreground an open palm holding a split fig with seeds like dust, one seed shown enlarged with a tiny embryo inside.",
+   "art": "A huge banyan tree with hanging roots, and in the foreground an open palm holding a split fig with seeds like dust. One seed is shown enlarged with a tiny embryo inside.",
    "context": "This card gives an ancient Indian question about the seed, and says what science can and cannot yet answer.",
    "tier": "opt"
   }
@@ -573,11 +573,11 @@
    "The barbet never knew about the tree on the tank. Have you ever carried a seed without knowing?"
   ],
   "art": [
-   "A small peepal seedling with three heart-shaped leaves growing from a crack high on a concrete water tank on a terrace.",
-   "A green coppersmith barbet with a red forehead perched on top of the tank.",
+   "A small peepal seedling with three heart-shaped leaves growing from a crack high on a concrete water tank on a terrace. Bright sky behind, simple. No people.",
+   "A green coppersmith barbet with a red forehead perched on top of a concrete water tank. Bright sky behind, simple, clear close view of the bird.",
    "A woman among tomato plants in paint buckets pointing up at the bird, with two children and a plumber looking up.",
    "A girl easing a seedling's roots out of a crack with a spoon while a man holds a chisel beside her.",
-   "A paint bucket holding the seedling, standing by a door, ready to be carried out."
+   "A paint bucket holding a small peepal seedling, standing by a door ready to be carried out. Soil in the bucket, simple, bright. No people."
   ]
  },
  "how_we_found_out": {
@@ -782,7 +782,7 @@
    "term": "Fungi",
    "meaning": "Fungi are living beings such as moulds and mushrooms. Some live on and in the soil, and some harm plants.",
    "example": "White fuzz on old bread is a kind of fungus.",
-   "art": "A mushroom and a patch of white mould on bread."
+   "art": "A mushroom standing on the left and a patch of white mould on bread on the right. Simple, close view, plain background, clear. Plain, uncluttered background, one clear subject."
   },
   {
    "term": "Fruit",
@@ -836,7 +836,7 @@
    "term": "DNA",
    "meaning": "DNA is the long molecule inside every cell that carries the instructions for building a living being.",
    "example": "A coconut's DNA tells scientists which coconuts are related.",
-   "art": "A twisted ladder shape glowing inside a small cell."
+   "art": "A small round cell with a twisted ladder shape (DNA) glowing inside it, one label 'DNA'. Simple, clear, bright, plain background. Plain, uncluttered background, one clear subject."
   },
   {
    "term": "Juicy fruit",
@@ -866,7 +866,7 @@
    "term": "Ripening",
    "meaning": "Ripening is the change in a fruit from hard, green and sour to soft, coloured and sweet.",
    "example": "A green banana ripens on a shelf over a few days.",
-   "art": "A banana shown green, yellow-green and yellow in three stages."
+   "art": "A banana drawn three times in a row: green, yellow-green and yellow, with arrows between them to show ripening. Simple, bright, plain background. Plain, uncluttered background, one clear subject."
   },
   {
    "term": "Signal",
@@ -884,7 +884,7 @@
    "term": "Burr",
    "meaning": "A burr is a fruit covered in tiny hooks that catch on fur and clothes.",
    "example": "A burr sticks to a goat's coat and falls off far away.",
-   "art": "A spiky burr stuck in a goat's fur."
+   "art": "A spiky burr stuck in a goat's fur, close view. The goat's brown coat is shown in detail around the burr. Simple, clear. Plain, uncluttered background, one clear subject."
   },
   {
    "term": "Hook",
@@ -902,7 +902,7 @@
    "term": "Sense",
    "meaning": "To sense is to notice what is around you. Plants sense light, water and touch.",
    "example": "A plant senses when her seeds are ready and when the air is dry.",
-   "art": "A plant with small arrows pointing from the Sun and the rain towards her."
+   "art": "A plant with small arrows pointing towards it from the Sun above and the rain from a cloud. The plant is green, in soil. Simple, bright."
   },
   {
    "term": "Introduced plant",
@@ -938,7 +938,7 @@
    "term": "Glider",
    "meaning": "A glider is a flying thing without an engine. It glides on moving air.",
    "example": "An alsomitra seed glides through the air like a tiny glider.",
-   "art": "A winged seed gliding through a forest."
+   "art": "A single winged seed gliding through a forest, trees behind it and faint trail lines showing its slow spin. Simple, bright. Plain, uncluttered background, one clear subject."
   },
   {
    "term": "Seed ball",
@@ -1502,7 +1502,7 @@
      }
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Slow Fallers: which seed stays in the air longer?\": pinch of cotton wool, mustard seed or a moong seed, strip of paper about 10 centimetres long and 2 centimetres wide, small ball of the same size of paper, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, top view: a pinch of cotton wool, a mustard seed, a paper strip about 10 by 2 cm, a small paper ball, a sheet of paper and a pencil. Each apart, bright notebook style."
   },
   {
    "id": "a2",
@@ -1582,7 +1582,7 @@
      "think": "Why do burrs not offer any food to the animals they ride on?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Hooks and Burrs: how does a hook catch?\": hook-and-loop strip from a shoe, woollen or fluffy sock or cloth, magnifying glass, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, top view: a hook-and-loop strip from a shoe, a fluffy sock, a magnifying glass, a pencil and a sheet of paper. Each apart and easy to tell. Bright, simple notebook style."
   },
   {
    "id": "a3",
@@ -1662,7 +1662,7 @@
      }
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Fruit Colours: raw and ripe, side by side\": one raw fruit and one ripe fruit of the same kind, paper and crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, top view: one raw green mango and one ripe yellow mango side by side, a sheet of paper and a few crayons. Each apart and easy to tell. Bright, simple notebook style."
   },
   {
    "id": "a4",
@@ -1758,7 +1758,7 @@
      }
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Plant a Seed: the last carrier\": small pot, handful of soil from a plant pot or a bag of potting soil, 5 or 6 methi, spoon of water, label made from paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, top view: a small pot, a heap of soil, five methi seeds on a small plate, a spoon, a cup of water and a paper label. Each apart and easy to tell. Bright, simple notebook style."
   }
  ],
  "projects": [
@@ -1923,7 +1923,7 @@
      }
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Crowded Cup, Roomy Cup: two weeks of moong\": 23 moong seeds from the kitchen, two small cups or katoris of the same size, soil, water, two paper labels: 'crowded' and 'roomy'. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, top view: a heap of moong seeds, two small cups of the same size, a bowl of soil, a jug of water and two paper labels 'crowded' and 'roomy'. Bright, simple notebook style."
   }
  ],
  "challenges": [
@@ -2003,7 +2003,7 @@
      "think": "If you were a plant, which design would you choose for a windy hilltop? What would change for a seed that lands in a river?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"The Longest-Flying Seed: design a seed that stays in the air\": one paper clip per design, sheet of paper, tissue paper or a thin cloth, thread, clock or phone with a stopwatch. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, top view: a paper clip, a sheet of paper, a piece of tissue paper, a spool of thread, and a phone showing a stopwatch. Each apart and easy to tell. Bright, simple notebook style."
   }
  ],
  "quiz": [

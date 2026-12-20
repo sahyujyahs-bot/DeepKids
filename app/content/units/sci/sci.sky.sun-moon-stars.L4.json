@@ -4,7 +4,7 @@
  "level": 4,
  "summary": {
   "text": "Pongal comes on almost the same date every year, but Eid comes about 11 days earlier each year, and Diwali swings back and forth. Why? In this lesson you count the Moon's months along a year of squares and find that they do not fit. The day, the Moon's month and the year come from three separate movements, and people have joined them in different ways. You will learn to read a festival date as a message about the Sun, the Moon and the stars.",
-  "art": "A night terrace with a thin crescent Moon low in the west after sunset, a row of festival lamps, and a long paper strip of squares with Moon marks on it."
+  "art": "A night terrace with a thin crescent Moon low in the west after sunset and a row of festival lamps on the wall. On a table lies a long paper strip of squares, with small Moon marks in some of the squares."
  },
  "intro": {
   "hook": "Ask the people at home: on what date was Diwali last year, and on what date is it this year? Now ask the same about Pongal or Makar Sankranti. One festival moved and the other stayed. Who decides?",
@@ -753,61 +753,61 @@
    "term": "Day",
    "meaning": "One full turn of the Earth, from one sunrise to the next.",
    "example": "The Sun rises, sets and rises again. That is one day.",
-   "art": "The Earth spinning with a small flag on it and a Sun on one side"
+   "art": "The Earth as a blue ball with a small red flag on it, a curved arrow showing it spinning, and a yellow Sun on one side. The flag is on the lit side facing the Sun. Labels: one turn, day."
   },
   {
    "term": "Moon month",
    "meaning": "The time from one new Moon to the next, about 29 and a half days. It is also called a lunar month.",
    "example": "A thin curve grows into a round Moon and thins again. That is one Moon month.",
-   "art": "Eight Moon shapes in a ring from new to full and back"
+   "art": "Eight Moon shapes in a ring, from a dark new Moon through crescent, half and full, and back to a thin crescent. A small arrow along the ring shows the order. Label: one Moon month."
   },
   {
    "term": "Year",
    "meaning": "The time the Earth takes to go once round the Sun, about 365 and a quarter days.",
    "example": "The hot months, the rains and the cool months come round again in one year.",
-   "art": "The Earth at four places on a ring round the Sun, with the seasons named"
+   "art": "A yellow Sun in the middle and a small Earth drawn at four places on a ring round it, each with a season name beside it. A curved arrow shows the direction. Label: one year."
   },
   {
    "term": "Horizon",
    "meaning": "The far line where the land or the sea seems to meet the sky.",
    "example": "From a terrace you watch the Sun come up at the horizon.",
-   "art": "A flat horizon with a small Sun rising behind a line of coconut palms"
+   "art": "A flat horizon line over a plain with a small orange Sun just rising behind a row of coconut palms. The sky is pale yellow above and the land dark green. Label: horizon."
   },
   {
    "term": "Solstice",
    "meaning": "One of the two days in a year when the Sun's rising point stops sliding along the horizon and turns back.",
    "example": "Around 21 December the rising point stops moving south and starts to move north.",
-   "art": "A horizon with an arrow that turns round at one end"
+   "art": "A long horizon line with a Sun marked at a point on it. An arrow slides along the horizon to one end and there turns back the other way. Label: the rising point turns round."
   },
   {
    "term": "Equinox",
    "meaning": "One of the two days in a year when the Sun rises almost exactly in the east, and day and night are nearly equal.",
    "example": "This happens near 21 March and near 23 September.",
-   "art": "A horizon with a Sun rising at the exact middle point marked east"
+   "art": "A horizon line with a small Sun rising exactly at the middle point, marked east, with a compass mark below. The day and night halves of a clock face shown equal beside it. Label: east."
   },
   {
    "term": "Uttarayana",
    "meaning": "The half of the year when the Sun's rising point moves north, from about 21 December to about 21 June.",
    "example": "Many families mark the start of Uttarayana in January with Makar Sankranti.",
-   "art": "A horizon with the sunrise point drawn moving to the right"
+   "art": "A horizon line with the sunrise point drawn at three marks moving to the right, each mark a little further right than the last, with an arrow to the right. Label: the rising point moves north."
   },
   {
    "term": "Dakshinayana",
    "meaning": "The half of the year when the Sun's rising point moves south, from about 21 June to about 21 December.",
    "example": "In October the Sun rises a little further south each morning.",
-   "art": "A horizon with the sunrise point drawn moving to the left"
+   "art": "A horizon line with the sunrise point drawn at three marks moving to the left, each a little further left than the last, with an arrow to the left. Label: the rising point moves south."
   },
   {
    "term": "Leap year",
    "meaning": "A year with one extra day, 29 February, added so the calendar keeps up with the seasons.",
    "example": "The year 2024 had 366 days.",
-   "art": "A February page with a 29th square in a different colour"
+   "art": "A February calendar page with squares in a grid. The twenty-eight ordinary squares are white and one extra square, the 29th, is coloured gold at the end. Label: 29 February."
   },
   {
    "term": "New Moon (Amavasya)",
    "meaning": "The day the Moon is between us and the Sun, so the side we see is dark and we cannot see the Moon.",
    "example": "Diwali is kept on an Amavasya night, when the sky is at its darkest.",
-   "art": "A dark sky with a row of lit lamps below"
+   "art": "A very dark sky with no Moon, and a row of lit clay lamps glowing on a ledge below it. The lamps are small flames in warm yellow. Label: Amavasya, the new Moon night."
   },
   {
    "term": "Full Moon (Purnima)",
@@ -825,97 +825,97 @@
    "term": "Tithi",
    "meaning": "One of the 30 steps of the Moon's month in Indian calendars. A tithi is a little shorter than a day.",
    "example": "Ganesh Chaturthi is on the fourth tithi of the bright half.",
-   "art": "A ring of 30 small Moons with numbers"
+   "art": "A ring of thirty small Moons, each with a number from 1 to 30, running round in order. A small arrow shows the direction. In the centre a label: tithi. The Moons grow bright then thin along the ring."
   },
   {
    "term": "Paksha",
    "meaning": "One half of the Moon's month in Indian calendars, with 15 tithis in it.",
    "example": "The bright half, Shukla paksha, runs from the new Moon to the full Moon.",
-   "art": "A ring of Moons with the bright half in gold and the dark half in blue"
+   "art": "A ring of Moons with the bright half of the ring in gold and the dark half in blue. The gold half runs from new Moon to full Moon, and the blue half runs back. Labels: Shukla paksha, Krishna paksha."
   },
   {
    "term": "Nakshatra",
    "meaning": "One of the 27 parts of the Moon's path across the stars, each named for a star group.",
    "example": "Onam's main day is the day the Moon stands in the nakshatra called Thiruvonam.",
-   "art": "A ring of star groups with the Moon sitting at one of them"
+   "art": "A ring of star groups in a dark sky, with a small Moon sitting at one of them. A short curved arrow shows the Moon moving along the ring. Label: the Moon in a nakshatra."
   },
   {
    "term": "Rashi",
    "meaning": "One of the 12 star groups behind the Sun's path. The Sun seems to pass through one rashi in each solar month.",
    "example": "Pongal comes when the Sun enters the rashi called Makara.",
-   "art": "A ring of 12 star groups with a Sun in front of one of them"
+   "art": "A ring of twelve star groups, each drawn as a small star shape, with a yellow Sun placed in front of one of them. Labels: twelve rashis, the Sun in one."
   },
   {
    "term": "Panchang",
    "meaning": "A traditional Indian almanac that lists the days, tithis, nakshatras and festival dates of a year.",
    "example": "Many families look at the panchang to find the date of a festival.",
-   "art": "An open almanac with columns of dates and small Moon marks"
+   "art": "An open book, an almanac, with columns of dates and small Moon marks beside each date. A brass pen lies on the page and a flower beside the book. Label: panchang."
   },
   {
    "term": "Lunar calendar",
    "meaning": "A calendar whose months follow the Moon and which adds no extra month.",
    "example": "The Hijri calendar is a lunar calendar.",
-   "art": "A strip of 12 Moon months ending before the year line"
+   "art": "A strip with twelve Moon months drawn as small Moons in a row, ending before a marked line at the end of the strip, which is the year line. Label: 12 Moon months fall short of the year."
   },
   {
    "term": "Solar calendar",
    "meaning": "A calendar built on the Sun's year, with months not tied to the Moon's shapes.",
    "example": "The calendar on your wall and the Tamil and Malayalam calendars are solar calendars.",
-   "art": "A year ring split into 12 equal months with a Sun in the middle"
+   "art": "A ring split into twelve equal months, each a different colour, with a yellow Sun in the middle. The Moon is not drawn on the ring. Label: solar calendar."
   },
   {
    "term": "Lunisolar calendar",
    "meaning": "A calendar whose months follow the Moon and which adds an extra month now and then, to stay with the seasons.",
    "example": "Indian festival calendars and the Chinese, Jewish and Tibetan calendars are lunisolar.",
-   "art": "Three years of Moon months with a thirteenth month in one of them"
+   "art": "Three rows of Moon months, one for each of three years. Twelve small Moons in the first two rows, and a gold thirteenth Moon added at the end of the third row. Label: an extra month."
   },
   {
    "term": "Adhika masa (extra month)",
    "meaning": "The extra Moon month that Indian calendars add about once in 32 or 33 months.",
    "example": "A year with an extra month has about 384 days instead of 354.",
-   "art": "A row of months with one extra month in a different colour"
+   "art": "A row of months drawn as small boxes in a line, all one colour, except one extra box in a different colour set in the row. Label: adhika masa, the extra month."
   },
   {
    "term": "Hijri calendar",
    "meaning": "The Islamic calendar, which counts 12 Moon months and adds no extra month.",
    "example": "Its year is 354 or 355 days, so Ramzan comes about 11 days earlier each year.",
-   "art": "A crescent moving backwards round a year wheel"
+   "art": "A year wheel with the seasons marked, and a crescent Moon drawn at three places going round the wheel backwards, each place a little earlier. A curved arrow runs against the seasons. Label: Hijri months slide back."
   },
   {
    "term": "Saka calendar",
    "meaning": "The year count used in India's National Calendar, whose year begins on the day after the March equinox.",
    "example": "The National Calendar's first month, Chaitra, begins on 22 March, or on 21 March in a leap year.",
-   "art": "A government page with a Saka date at the top"
+   "art": "A government page with a letterhead at the top, and a line reading Saka date near the top edge, beside the Ashoka-lion stamp. The rest of the page shows a few lines of printed text. Label: Saka date."
   },
   {
    "term": "Tide",
    "meaning": "The slow rise and fall of the sea along a coast. Most coasts have two high tides and two low tides a day.",
    "example": "Boats lie on the mud at low tide and float again at high tide.",
-   "art": "A harbour at high tide and again at low tide"
+   "art": "Two small drawings of the same harbour. Left: high tide, with boats floating at the quay and water high on the steps. Right: low tide, with the water low and the steps dry. Labels: high tide, low tide."
   },
   {
    "term": "Spring tide",
    "meaning": "A very high high tide and a very low low tide, at new Moon and full Moon. It has nothing to do with the season spring.",
    "example": "At a spring tide the sea runs far out, and fishing boats rest on the mud.",
-   "art": "A beach with the sea far out and boats on the sand"
+   "art": "A beach with the sea far out and fishing boats lying on the wet sand. A very large gap between the sea edge and the high-tide mark. Label: spring tide, low water."
   },
   {
    "term": "Gravity",
    "meaning": "The pull between things that have mass, such as the Earth and the Moon. Science has no final definition of gravity: we can measure its pull very exactly, and nobody yet knows what gravity is at its deepest level.",
    "example": "The Moon's gravity pulls the sea into bulges, and that makes the tides. What do you think gravity might be?",
-   "art": "The Earth and the Moon with arrows pulling towards each other"
+   "art": "The Earth drawn large on the left and the Moon drawn smaller on the right. Two arrows pull between them, one from each toward the other. Label: gravity, pull between two things."
   },
   {
    "term": "Axis",
    "meaning": "The straight line, through the Earth from the north pole to the south pole, that the Earth spins around.",
    "example": "A spinning top turns around its axis.",
-   "art": "A tilted Earth with a line through it"
+   "art": "A tilted Earth as a blue ball with a straight line through it from the north pole to the south pole, tilted to one side. A small curved arrow shows the Earth spinning round the line. Label: axis."
   },
   {
    "term": "Precession",
    "meaning": "The very slow swing of the Earth's axis, like a wobbling top, once in about 26,000 years.",
    "example": "It has moved Makar Sankranti about 24 days away from the December solstice.",
-   "art": "A tilted spinning top drawing a slow circle with its axis"
+   "art": "A tilted spinning top whose axis draws a slow circle in the air above it. Beside it a small drawing of the sky with a dotted circle. Label: precession, a wobble."
   },
   {
    "term": "Eclipse",
@@ -927,19 +927,19 @@
    "term": "Shadow",
    "meaning": "The dark shape behind a thing that blocks light.",
    "example": "A stick's shadow is long in the early morning and short at noon.",
-   "art": "A stick with a long shadow and a short shadow"
+   "art": "A tall stick in the ground drawn twice. In the morning picture the stick makes a long shadow on the ground. In the noon picture the stick makes a short shadow. Sun low then high. Labels: morning, noon."
   },
   {
    "term": "Astronomy",
    "meaning": "The science that measures and explains the Sun, Moon, planets and stars.",
    "example": "Astronomers can print the time of every eclipse for centuries ahead.",
-   "art": "A telescope pointing at the Moon"
+   "art": "A telescope on a stand pointing at a large Moon in a dark sky with a few stars. A small star-shaped lens end is at the front. A tripod holds it. Label: astronomy."
   },
   {
    "term": "Astrology",
    "meaning": "The practice of reading a person's character or future from where the Sun, Moon and planets stood at birth. It is a different thing from astronomy.",
    "example": "Jyotisha is the Indian tradition of astrology.",
-   "art": "A birth chart drawn as a square with planet marks"
+   "art": "A birth chart drawn as a square with a smaller square inside. Planet marks sit in the boxes. Beside it a pencil and a small paper. Label: astrology, different from astronomy."
   },
   {
    "term": "Njattuvela",
@@ -957,13 +957,13 @@
    "term": "Planetarium",
    "meaning": "A dome or room in which a machine shows the night sky, so people can study it indoors.",
    "example": "A planetarium can show only the Milky Way, so scientists can test what an animal steers by.",
-   "art": "A round dome with stars on the ceiling"
+   "art": "A round dome seen from the inside with white stars painted on the dark ceiling. A few rows of seats sit below under the dome. Label: planetarium."
   },
   {
    "term": "Fossil",
    "meaning": "The remains or the print of a living being from long ago, kept in rock.",
    "example": "A fossil coral still shows the thin lines that the coral grew each day.",
-   "art": "A stone with the print of a coral on it"
+   "art": "A flat piece of stone with the print of a coral on it, with thin lines marked in the coral. A small magnifying glass beside it. Label: fossil coral."
   },
   {
    "term": "Coral",
@@ -975,13 +975,13 @@
    "term": "Molecule",
    "meaning": "A very small bundle of atoms joined together. Atoms are the tiny building blocks of everything.",
    "example": "A drop of water is made of countless water molecules, each with two hydrogen atoms and one oxygen atom.",
-   "art": "A tiny bundle of three joined balls"
+   "art": "A tiny bundle of three joined balls, one large and two small, with the large ball in the middle. A water drop is drawn beside it, much larger than the bundle. Label: molecule."
   },
   {
    "term": "Atomic clock",
    "meaning": "A very exact clock that keeps time by counting the tiny vibrations of atoms.",
    "example": "Atomic clocks show that the day grows longer by about 2 thousandths of a second each century.",
-   "art": "A box clock with a ring of tiny dots labelled atoms"
+   "art": "A box-shaped clock with a round face and a ring of tiny dots inside it. Small arrows show the dots vibrating. Label: atoms, the vibrations counted."
   }
  ],
  "games": [

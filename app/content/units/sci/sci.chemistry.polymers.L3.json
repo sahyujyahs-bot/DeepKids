@@ -104,19 +104,19 @@
    "term": "Electron",
    "meaning": "An electron is a tiny piece with a minus charge. Electrons move around the centre of every atom, in layers called shells.",
    "example": "A hydrogen atom has one electron. An oxygen atom has eight.",
-   "art": "A big ball with plus in the middle and tiny dots moving round it in rings."
+   "art": "A big ball with a plus sign in the middle. Tiny blue dots with minus signs move round it along several rings, each dot with a small curved arrow. Notebook style, plain background. Label: electrons."
   },
   {
    "term": "Shell",
    "meaning": "A shell is one of the layers where an atom's electrons sit. The first shell holds 2 electrons. The next two hold 8 each.",
    "example": "Carbon has 6 electrons. 2 sit in the first shell and 4 in the second.",
-   "art": "A ball with plus in the middle, two rings round it and dots sitting on the rings."
+   "art": "An atom picture: a ball with a plus sign in the middle, two rings round it. The inner ring holds 2 dots, the outer ring 4 dots. Dots sit on the rings. Label: shells."
   },
   {
    "term": "Ion",
    "meaning": "An ion is an atom or a group of atoms with a charge, because it has gained or lost electrons.",
    "example": "A sodium atom that gives away one electron becomes a sodium ion, with a plus charge.",
-   "art": "A sodium atom with its outer dot floating away, and a plus sign beside it."
+   "art": "A sodium atom with its outer dot floating away from the outer ring, shown with a dotted arrow. A plus sign sits beside the atom, and the floating dot carries a minus sign. Notebook style."
   }
  ],
  "explanations": [
@@ -2113,10 +2113,10 @@
   ],
   "art": [
    "A row of tall rubber trees on a hillside near Kottayam at dawn, a grandmother with a torch and two children.",
-   "A thin curl of bark peeling from a groove, white latex dripping into a coconut shell.",
-   "A grandmother in gloves stirring latex in a flat aluminium tray.",
+   "A rubber tree trunk before dawn with a thin slanting groove cut around the bark and a thin curl of bark peeling at the groove. White latex drips from the groove's lower end into a half coconut shell held by a wire.",
+   "PERSON: An elderly woman in gloves stirs thick white latex in a wide, flat aluminium tray with a wooden stick. Plain shed corner, a coconut shell on the floor. Simple scene.",
    "A girl lifting a round of idiyappam from a plate, the strings hanging together, a small boy watching.",
-   "Thin ribbed rubber sheets hanging to dry in a smoky shed."
+   "A smoky shed with wooden poles near the roof. Thin, ribbed, pale-brown rubber sheets hang over the poles in a row to dry. Grey smoke drifts up from a small fire at the back."
   ]
  },
  "games": [

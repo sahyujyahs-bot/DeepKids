@@ -761,7 +761,7 @@
    "term": "Molecule",
    "meaning": "Two or more atoms joined together.",
    "example": "An ammonia molecule is one nitrogen atom with three hydrogen atoms.",
-   "art": "Balls joined into a small cluster."
+   "art": "A molecule model of ammonia: one nitrogen ball in blue with three smaller hydrogen balls in white joined to it by short sticks, drawn in a small cluster. Labels: 'nitrogen', 'hydrogen'."
   },
   {
    "term": "Ammonia",
@@ -833,7 +833,7 @@
    "term": "Watt",
    "meaning": "The unit of power. One watt is one joule each second.",
    "example": "An LED bulb uses about 9 watts.",
-   "art": "A bulb with the number 9 beside it."
+   "art": "A single LED bulb lit on a table with a small label '9 watts', and a stopwatch beside it showing one second with a small energy spark. Simple objects, clear colours."
   },
   {
    "term": "Power",
@@ -875,7 +875,7 @@
    "term": "Diabetes",
    "meaning": "A condition in which the body has trouble controlling the sugar in the blood. High blood sugar can damage the tiny blood vessels of the retina.",
    "example": "About 10 crore people in India live with diabetes.",
-   "art": "A fingertip blood test beside a sugar cube."
+   "art": "A fingertip with a drop of blood being touched by a blood-glucose test strip, beside a white sugar cube on a saucer. Labels: 'blood sugar', 'sugar'."
   },
   {
    "term": "Lidar",
@@ -893,7 +893,7 @@
    "term": "Designator",
    "meaning": "A tool that marks a target with an invisible spot that a bomb or missile steers towards.",
    "example": "A bomb with a sensor in its nose steers towards the spot that a designator makes.",
-   "art": "A spot on a building and a bomb curving towards it."
+   "art": "A building with a small bright spot of invisible light on its wall from a hand-held designator on the left, and a bomb curving through the air towards that spot. Labels: 'spot', 'designator'."
   },
   {
    "term": "Drone",
@@ -905,7 +905,7 @@
    "term": "Directed-energy weapon",
    "meaning": "A weapon that damages its target with a beam, such as a high-power laser, and not with a bullet or an explosion.",
    "example": "A laser that heats a drone until it fails is a directed-energy weapon.",
-   "art": "A beam going from a machine to a drone."
+   "art": "A high-power laser on a vehicle sending a thin straight beam across the sky to a small drone with smoke starting from its wing. Label: 'directed energy'."
   },
   {
    "term": "Free-electron laser",
@@ -965,7 +965,7 @@
    "term": "Particle",
    "meaning": "A very small piece of matter or of light.",
    "example": "An electron is a particle.",
-   "art": "A tiny dot in a drawing."
+   "art": "A circle with a tiny dot in its centre, and a magnified circle beside it showing the same dot as a small ball, with a ruler mark showing how small it is. Label: 'particle'."
   },
   {
    "term": "Mineral",

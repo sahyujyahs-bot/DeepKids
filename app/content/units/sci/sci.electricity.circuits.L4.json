@@ -942,13 +942,13 @@
    "term": "Contact",
    "meaning": "The place where two parts touch, so that charge can pass.",
    "example": "A dirty cell end can make a poor contact, and the torch flickers.",
-   "art": "A cell end touching a bulb tip with a small spark of light."
+   "art": "A cell end touching a bulb tip, with a small spark of light at the point where they meet. Both parts drawn large and clear, the cell silver and the bulb glowing. Label: CONTACT."
   },
   {
    "term": "Net push",
    "meaning": "The push that is left over after pushes that point opposite ways have cancelled.",
    "example": "Three cells with one turned round have a net push of one cell.",
-   "art": "Arrows of three cells with one pointing the other way and one arrow left over."
+   "art": "Three arrows, one for each cell, placed in a row: two pointing right and one pointing left. The left-pointing arrow cancels one of the right ones, leaving one arrow drawn bold and left over. Label: NET PUSH."
   },
   {
    "term": "Mass",

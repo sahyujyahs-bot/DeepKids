@@ -852,7 +852,7 @@
    "term": "Protein",
    "meaning": "A kind of molecule made by cells. Proteins build, move and signal in a body.",
    "example": "The PER protein builds up through the day and switches off its own gene.",
-   "art": "A coiled chain of beads."
+   "art": "A long string of coloured beads folded into a compact coil, with a curved arrow going back to switch off a short strip drawn beside it. Labels: protein, gene."
   },
   {
    "term": "Feedback loop",
@@ -882,7 +882,7 @@
    "term": "Melatonin",
    "meaning": "The hormone that the brain releases in the dark, which tells the body that night has begun.",
    "example": "Bright light late at night can delay it.",
-   "art": "A moon-shaped drop in the blood."
+   "art": "A blood vessel in cross-section with a few red cells and a pale yellow crescent-moon-shaped drop floating among them, against a small dark window with a star. Label: melatonin."
   },
   {
    "term": "Chronotype",
@@ -936,7 +936,7 @@
    "term": "Hibernation",
    "meaning": "A deep sleep through the cold season, with the body cooled and slowed.",
    "example": "Himalayan marmots sleep underground for more than half the year.",
-   "art": "A marmot curled in a burrow."
+   "art": "A cut-away of a Himalayan marmot curled in a round nest chamber in a burrow under snow, with the entrance tunnel above. Label: hibernation."
   },
   {
    "term": "Aestivation",
@@ -1014,7 +1014,7 @@
    "term": "Caesium atom",
    "meaning": "A kind of atom whose vibrations are counted by the most exact clocks. One second is 9,192,631,770 of them.",
    "example": "An atomic clock counts the vibrations of caesium atoms.",
-   "art": "A tiny ball with a ring of waves."
+   "art": "A caesium atom drawn as a ball with rings of wavy lines around it, with an arrow to a small clock face. Labels: caesium, atomic clock."
   },
   {
    "term": "Reaction time",
@@ -1044,7 +1044,7 @@
    "term": "Conductor",
    "meaning": "A person who leads an orchestra and keeps all the players together.",
    "example": "The brain's clock keeps the body's clocks together, as a conductor keeps a band together.",
-   "art": "A conductor with a baton."
+   "art": "PERSON: An orchestra conductor with baton raised, in front of small clock faces on music stands. Simple scene. Label: the brain's clock."
   },
   {
    "term": "Energy",

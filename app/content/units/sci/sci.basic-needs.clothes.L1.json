@@ -519,7 +519,7 @@
   ],
   "art": [
    "A fish stall with fish lying on crushed ice, and at the back a big lump wrapped in a grey blanket and a sack.",
-   "Two pieces of ice: one melting to a puddle on a steel plate, one being rolled into the corner of a blanket.",
+   "Two pieces of ice side by side: on the left one melting into a puddle on a steel plate, on the right one rolled up in the corner of a thick woollen blanket, still whole.",
    "Two children walking home with a cloth bag, one of them holding up a steel flask and looking puzzled."
   ]
  },
@@ -2054,7 +2054,7 @@
      "parent": "Cotton soaks up sweat so that it can dry and cool us. A raincoat keeps water out, but it also keeps sweat in. The test shows a drop of water, and not a whole rainy day."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Which cloth lets water through? Cotton, a raincoat piece and wool\": piece of an old cotton cloth, piece of raincoat cloth, piece of a woollen sock or sweater, teaspoon, 3 steel plates, small cup of water, clock or phone timer. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: three small pieces of cloth in a row, old cotton, raincoat cloth and wool from a sock, three steel plates, a teaspoon, a small cup of water and a phone timer."
   }
  ],
  "activities": [
@@ -2135,7 +2135,7 @@
      "parent": "Who wears what is a custom. Customs differ from place to place and change over time."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Whose clothes? Home clothes that anyone can wear\": paper and a pencil, crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a sheet of paper with crayons and a pencil, with a drawn row of simple clothes such as a kurta, a shirt and a dupatta that anyone can wear."
   },
   {
    "id": "a2",
@@ -2237,7 +2237,7 @@
      "wait": "Leave the cotton cloth to dry for a few hours, then fold it"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Care labels: how to wash and keep cotton and silk\": small cotton cloth, bucket of water and a bar of soap, washing line or a hanger, scrap of silk cloth, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a small cotton cloth and a silk scrap, a bucket of water with a bar of soap, a hanger and a washing line, a paper with a pencil to write care labels."
   },
   {
    "id": "a3",
@@ -2329,7 +2329,7 @@
      "parent": "A magnifying glass helps if you have one. Fibres are the thin strands. Twisting them is spinning. Crossing threads is weaving."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Weave a paper cloth, and pull a thread from a real one\": 2 sheets of coloured paper of different colours, scissors, ruler and a pencil, sticky tape, old cotton cloth with a frayed edge. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: two sheets of coloured paper cut into strips and woven in a small paper mat, scissors, ruler, tape, and an old cotton cloth with a frayed edge and a pulled thread."
   },
   {
    "id": "a4",
@@ -2407,7 +2407,7 @@
      "parent": "Synthetic fibres are made from oil, which is pumped out of the ground. Nothing in a factory begins from nothing."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Label detectives: where did my clothes begin?\": 5 pieces of clothing that have labels, 3 sheets of paper marked Plant. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: five clothes with their labels showing in a row, and three sheets of paper marked Plant, Animal and Made by people, ready for sorting them."
   }
  ],
  "projects": [
@@ -2536,7 +2536,7 @@
      "parent": "If all five days had the same weather, compare with a different place, as above. The diary shows that people choose clothes for the weather. It does not show everything, because custom and comfort also matter."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"My weather and clothes diary\": notebook or sheets of paper stapled together, pencil and crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Top-down flat-lay on a plain pale table, bright notebook style, each thing laid apart and easy to tell apart, no people: a notebook open to a weekly weather and clothes chart, with a pencil and crayons, drawn sun, cloud and rain symbols on the page."
   }
  ],
  "challenges": [

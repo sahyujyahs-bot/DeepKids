@@ -44,13 +44,13 @@
    "term": "Density",
    "meaning": "How heavy a thing is for its size. A dense thing packs a lot of material into a small space.",
    "example": "A steel nut is much denser than a wooden block of the same size. The Earth is denser than Saturn.",
-   "art": "Two boxes of the same size, one filled with steel nuts and one with cotton wool, on the two sides of a balance."
+   "art": "A two-pan balance level in the middle of the picture. On the left pan a small box packed with steel nuts sits low; on the right pan a box of the same size filled with cotton wool sits high. Label: same size, different weight."
   },
   {
    "term": "Core",
    "meaning": "The centre of a planet. The Earth's core is made mostly of iron and nickel, and it is hot and very heavy.",
    "example": "The Earth's inner core is solid iron and nickel, about as hot as the surface of the Sun.",
-   "art": "A cut-open Earth with a small bright ball at the middle, a larger ring of glowing metal around it, and layers of rock outside."
+   "art": "The Earth cut open like a cut apple, showing layers. At the centre a small bright orange solid ball, around it a wider ring of glowing orange liquid, then thick brown rock and a thin crust. Labels: inner core, outer core."
   },
   {
    "term": "Crater",
@@ -68,49 +68,49 @@
    "term": "Greenhouse effect",
    "meaning": "The way some gases in the air let sunlight in but slow down the heat trying to leave, so the planet's surface becomes warmer.",
    "example": "The greenhouse effect warms the Earth by about 33 degrees Celsius. On Venus, it makes the ground hotter than an oven.",
-   "art": "Sunlight arriving at a planet as yellow arrows, and orange heat arrows trying to leave but bouncing back from a layer of air."
+   "art": "A blue-green planet seen from the side with a thin pale layer of air around it. Yellow arrows come in from the Sun on the left and reach the ground. Orange heat arrows rise from the ground and are turned back down by the air layer."
   },
   {
    "term": "Ellipse",
    "meaning": "A stretched circle, shaped like an oval. Every planet moves round the Sun on a path that is an ellipse, though for most planets it is nearly a circle.",
    "example": "You get an ellipse if you tilt a round plate and look at it from the side.",
-   "art": "A round plate tilted so its rim looks like an oval, next to the Sun with a planet on an oval path."
+   "art": "Left: a round plate tilted so that its rim looks like a stretched oval. Right: a yellow Sun with a small planet on an oval path round it, the oval only a little stretched. Same oval shape in both, joined by a short arrow."
   },
   {
    "term": "Astronomical unit",
    "meaning": "The average distance from the Earth to the Sun, which is about 150 million kilometres. Astronomers use it as a measuring stick for the solar system. It is written AU.",
    "example": "Jupiter is about 5.2 astronomical units from the Sun. That is 5.2 times as far as the Earth.",
-   "art": "A ruler with a Sun at one end and the Earth at the 1 mark, Mars at 1.5 and Jupiter far along at 5.2."
+   "art": "A long wooden ruler lying flat. A yellow Sun sits at the zero end. Small planets stand on it: Earth at the 1 mark, Mars at 1.5 and a large banded Jupiter far along at 5.2. Marks 0 to 5 printed on the ruler."
   },
   {
    "term": "Light travel time",
    "meaning": "The time light takes to travel from one place to another. Radio signals from spacecraft travel at the same speed as light. Light needs about 8 minutes and 20 seconds to come from the Sun to the Earth.",
    "example": "Sunlight takes about 4 hours to reach Neptune. A message to Mars takes between 3 and 22 minutes, depending on where Mars is.",
-   "art": "A ray of light leaving the Sun with small clocks along the way showing 8 minutes at the Earth and 4 hours at Neptune."
+   "art": "A thin yellow ray running from the Sun on the left across the whole picture. Two small round clocks sit on the ray: one near a small blue Earth reading 8 minutes, a second near a faint blue Neptune far to the right reading 4 hours."
   },
   {
    "term": "Frost line",
    "meaning": "The distance from the young Sun beyond which water could freeze into ice. Closer in, it was too warm and only rock and metal could be solid.",
    "example": "Scientists think the frost line was somewhere between 3 and 5 times as far from the Sun as the Earth. Jupiter formed beyond it.",
-   "art": "A young Sun with a dusty disc round it, a dotted circle marking the frost line, and ice crystals only outside the circle."
+   "art": "A young yellow Sun at the centre with a flat dusty brown disc spread round it. A dotted circle marks the frost line. Inside the circle only brown rock grains; outside it white ice crystals mixed with the grains. Label: frost line."
   },
   {
    "term": "Rotation",
    "meaning": "Spinning round on its own axis, like a top. One full rotation is a day. A day is a different length on each planet.",
    "example": "Jupiter rotates once in just under 10 hours. Venus takes 243 Earth days to rotate once.",
-   "art": "A planet with a line through its middle, a curved arrow showing it spinning, and a small flag on its surface."
+   "art": "A round planet with a straight line through its middle from top to bottom as its axis. A curved arrow around the planet shows it spinning. A small red flag stands on its surface. Labels: axis, spin."
   },
   {
    "term": "Magnetic field",
    "meaning": "The invisible region round a planet where its magnetism can be felt. The Earth's magnetic field is made by its moving liquid iron core. It helps to turn aside the fast particles blowing out from the Sun.",
    "example": "A compass needle points north because of the Earth's magnetic field.",
-   "art": "The Earth with curved lines of magnetic field bending away a stream of particles from the Sun."
+   "art": "The Earth in the middle with a bar-magnet style field: blue curved lines looping from pole to pole round it. From the Sun on the left, a stream of small yellow dots comes in and is bent aside by the curved lines, passing round the planet."
   },
   {
    "term": "Scale model",
    "meaning": "A smaller copy of something in which every size or distance is made smaller by the same amount. A good model for the solar system must shrink sizes and distances together.",
    "example": "A map is a scale model. In a model where the Sun is 14 centimetres wide, the Earth is a 1 millimetre grain 15 metres away.",
-   "art": "A tiny grain beside a large disc, with a long measuring tape stretching between them."
+   "art": "A big yellow ball and a small blue ball drawn on a page, with a long measuring tape stretched between them. Beside it a note: shrink sizes and distances by the same amount. The tape is far longer than the balls are wide."
   },
   {
    "term": "Orbiter and rover",

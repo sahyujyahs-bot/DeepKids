@@ -700,115 +700,115 @@
    "term": "Atom",
    "meaning": "A tiny building block of all matter. Atoms are far too small to see.",
    "example": "Everything you can touch, from a coin to a coconut, is made of atoms.",
-   "art": "A tiny ball with a small centre and a cloud around it."
+   "art": "A tiny ball with a small dark centre and a faint cloud around it, drawn large on a plain background. A label points to the centre: nucleus. Another points to the cloud: electrons."
   },
   {
    "term": "Molecule",
    "meaning": "A group of two or more atoms joined together, which moves about as one piece.",
    "example": "A water molecule is three atoms joined: two hydrogens and one oxygen.",
-   "art": "Three balls joined in a bent shape."
+   "art": "Three balls joined by short sticks in a bent V shape: a large red one and two small white ones. Labels: oxygen and hydrogen. Caption: molecule. A drop of water sits beside it."
   },
   {
    "term": "Element",
    "meaning": "A kind of atom, with its own number of protons. Hydrogen, oxygen, carbon and nitrogen are elements.",
    "example": "Pure copper is made of one element only.",
-   "art": "Four boxes labelled with hydrogen, oxygen, carbon and nitrogen."
+   "art": "Four boxes in a row, each holding a coloured ball and a label. Hydrogen is white, oxygen red, carbon black and nitrogen blue. Boxes are the same size. Caption: elements."
   },
   {
    "term": "Compound",
    "meaning": "A substance made of two or more kinds of atom joined together.",
    "example": "Water is a compound of hydrogen and oxygen.",
-   "art": "A drop of water with a hydrogen and an oxygen symbol beside it."
+   "art": "A single drop of water drawn large, with two small symbols beside it: H for hydrogen and O for oxygen, joined to the drop by thin lines. Caption: compound."
   },
   {
    "term": "Formula",
    "meaning": "The letters and small numbers that tell which atoms are in a molecule and how many of each.",
    "example": "The formula of water is H2O. The small 2 says there are two hydrogens.",
-   "art": "H2O written in large letters with the 2 circled."
+   "art": "H2O written in large letters on a plain card, with the small 2 circled in red. A label with an arrow points to the circled 2: two hydrogens. A drop of water is drawn below."
   },
   {
    "term": "Hydrogen",
    "meaning": "The lightest atom. A gas made of hydrogen atoms burns easily.",
    "example": "Two hydrogens join to oxygen in every molecule of water.",
-   "art": "A small white ball marked H."
+   "art": "A small white ball marked with the letter H. A short caption reads hydrogen, with a light wisp of a gas drawn beside it. Plain background."
   },
   {
    "term": "Oxygen",
    "meaning": "An atom that makes two bonds. The oxygen in the air is a gas of pairs of oxygen atoms.",
    "example": "You breathe in oxygen, and a fire needs it to keep burning.",
-   "art": "A red ball marked O."
+   "art": "A red ball marked with the letter O, with two short stick marks coming from it to show two bonds. A short caption reads oxygen. A breathing face is not shown. Plain background."
   },
   {
    "term": "Carbon",
    "meaning": "An atom that makes four bonds and can join to other carbon atoms in chains and rings.",
    "example": "Charcoal, diamond and the sugar in a mango all hold carbon.",
-   "art": "A black ball marked C with four sticks."
+   "art": "A black ball marked with the letter C, with four sticks pointing out in four directions. A small lump of charcoal and a mango sit beside it. Label: carbon, four bonds."
   },
   {
    "term": "Nitrogen",
    "meaning": "An atom that makes three bonds. About 78 of every 100 molecules in air are nitrogen.",
    "example": "Air is mostly nitrogen, in pairs of atoms.",
-   "art": "A blue ball marked N with three sticks."
+   "art": "A blue ball marked with the letter N, with three sticks pointing out from it. A small label reads nitrogen, three bonds. A pair of joined blue balls is drawn beside it as in air."
   },
   {
    "term": "Electron",
    "meaning": "A very light particle with a negative electric charge, found around the centre of an atom.",
    "example": "Two atoms share a pair of electrons to make a bond.",
-   "art": "A tiny dot with a minus sign near a ball."
+   "art": "A tiny dot with a minus sign drawn near a much larger ball marked with a nucleus. A short curved arrow shows the dot circling it. Label: electron. Plain background."
   },
   {
    "term": "Bond",
    "meaning": "A join between two atoms. The word covalent means that the join is made by sharing electrons.",
    "example": "Each hydrogen atom makes one bond, oxygen two, nitrogen three and carbon four.",
-   "art": "Two balls joined by a short stick."
+   "art": "Two balls joined by one short stick, drawn large, a red ball and a white ball. A label points to the stick: bond. Plain background."
   },
   {
    "term": "Covalent bond",
    "meaning": "A join between two atoms made by a pair of electrons that the two atoms share.",
    "example": "The two hydrogens in a water molecule are each joined to the oxygen by a covalent bond.",
-   "art": "Two balls with a shared cloud between them."
+   "art": "Two balls with a shared cloud between them, shaded softly, with two small dots with minus signs inside the shared cloud. Label: covalent bond, sharing electrons."
   },
   {
    "term": "Double bond",
    "meaning": "A join in which two pairs of electrons are shared, so two atoms are joined by two sticks.",
    "example": "In carbon dioxide, each oxygen is joined to the carbon by a double bond.",
-   "art": "Two balls joined by two parallel sticks."
+   "art": "Two balls, a black carbon and a red oxygen, joined by two parallel sticks. A label points to the pair of sticks: double bond. A second oxygen is drawn on the other side of the carbon."
   },
   {
    "term": "Electric charge",
    "meaning": "A property that some tiny parts of things have. It can be positive or negative.",
    "example": "The oxygen end of a water molecule is slightly negative.",
-   "art": "A ball with a plus sign on one side and a minus on the other."
+   "art": "A single ball with a plus sign on its left side and a minus sign on its right side. Small shading shows the minus side is darker. Label: electric charge."
   },
   {
    "term": "Polar molecule",
    "meaning": "A molecule with a slightly positive end and a slightly negative end.",
    "example": "Water is a polar molecule because it is bent, so its two sides do not cancel.",
-   "art": "A bent water molecule with a plus on the hydrogen side and a minus on the oxygen side."
+   "art": "A bent water molecule with a plus sign on the hydrogen side and a minus sign on the oxygen side. The red oxygen is shaded darker on its side. Label: polar molecule."
   },
   {
    "term": "Hydrogen bond",
    "meaning": "The pull between the positive hydrogen end of one water molecule and the negative oxygen end of the next.",
    "example": "Hydrogen bonds hold water molecules to each other, which is why water is a liquid.",
-   "art": "Three water molecules joined by dotted lines."
+   "art": "Three water molecules drawn close together, joined by dotted lines from a hydrogen of one to the oxygen of the next. Labels: hydrogen bond on a dotted line, and water on a molecule."
   },
   {
    "term": "Surface tension",
    "meaning": "The pull of molecules on each other at the surface of a liquid, which makes the surface act like a stretched skin.",
    "example": "Surface tension holds the dome of water on a coin.",
-   "art": "A dome of water on a coin with arrows pulling inwards."
+   "art": "A coin on a table with a dome of water standing on top of it. Small arrows at the surface of the dome point inward along the surface, showing the pull. Label: surface tension."
   },
   {
    "term": "Soap",
    "meaning": "A substance whose molecules have a head that is attracted to water and a tail that is attracted to oil.",
    "example": "Soap weakens the water's skin, and lifts oil away when you wash.",
-   "art": "A long soap molecule with a round head and a wavy tail."
+   "art": "A long soap molecule drawn as a round head on the left and a wavy tail on the right. The head is marked loves water, the tail is marked loves oil. Plain white background."
   },
   {
    "term": "Dense",
    "meaning": "How much matter there is in a given space. A dense thing is heavy for its size.",
    "example": "Ice is less dense than water, so it floats.",
-   "art": "Two boxes of the same size, one packed tight and one loose."
+   "art": "Two boxes of the same size side by side. The left box is packed tight with many small balls, the right box is loose with a few balls. Labels: dense and not dense."
   },
   {
    "term": "Crystal",
@@ -820,25 +820,25 @@
    "term": "Ozone",
    "meaning": "A gas whose molecule is three oxygen atoms joined, written O3. A thin layer of it high in the air absorbs harmful sunlight.",
    "example": "Ozone is made of the same atoms as the oxygen you breathe, yet it is a different substance.",
-   "art": "Three red balls joined in a bent shape."
+   "art": "Three red balls joined in a bent V shape. A caption reads ozone, O3. Beside it, a pair of red balls joined with a caption reading oxygen, O2. High above the Earth sits a thin layer of ozone."
   },
   {
    "term": "Ultraviolet light",
    "meaning": "Light of a colour beyond violet that our eyes cannot see. It can harm skin and eyes.",
    "example": "Sunlight holds ultraviolet light, and a layer of ozone absorbs most of it.",
-   "art": "A band of sunlight with a stripe beyond violet."
+   "art": "A band of sunlight showing red to violet, with a stripe beyond violet drawn dotted. A thin ozone layer above a small Earth absorbs it. Label: ultraviolet light."
   },
   {
    "term": "Chemical reaction",
    "meaning": "A change in which bonds break and new bonds form, so the same atoms end up joined in a new way.",
    "example": "When hydrogen burns, the atoms join to make water.",
-   "art": "Two hydrogen molecules and one oxygen molecule turning into two water molecules."
+   "art": "Two hydrogen molecules and one oxygen molecule on the left, with an arrow to two water molecules on the right. The atoms are drawn as white and red balls joined by sticks. Label: chemical reaction."
   },
   {
    "term": "Isomer",
    "meaning": "One of two or more molecules that have exactly the same atoms, joined in different ways. Isomers are different substances.",
    "example": "Ethanol and dimethyl ether are isomers, both made of 2 carbons, 6 hydrogens and 1 oxygen.",
-   "art": "Two clay models built from the same balls in different arrangements."
+   "art": "Two clay models on a table, built from the same two black, six white and one red balls but with different arrangements of sticks. A label under each: ethanol and dimethyl ether. Caption: isomers."
   },
   {
    "term": "Mirror-image molecule",
@@ -850,49 +850,49 @@
    "term": "Model",
    "meaning": "A picture, a rule or a set of sums that we use to explain something and to make predictions.",
    "example": "A clay ball-and-stick model shows which atoms are joined, and leaves out colour and motion.",
-   "art": "A clay model of water on a table."
+   "art": "A clay ball-and-stick model of a water molecule on a table. A short caption points at the sticks: shows which atoms are joined. Another note says colour and motion are left out."
   },
   {
    "term": "Methane",
    "meaning": "A molecule with one carbon joined to four hydrogens. It is the main gas in gobar gas.",
    "example": "Methane is CH4. Gobar gas burns because it is mostly methane.",
-   "art": "One black ball with four white balls joined to it."
+   "art": "One black ball with four white balls joined to it by four sticks, spread in a pyramid shape. A small gobar gas stove flame burns next to it. Label: methane, CH4."
   },
   {
    "term": "Polymer",
    "meaning": "A very long molecule made of many small units joined end to end.",
    "example": "Polythene is a polymer made of thousands of small units.",
-   "art": "A long chain of beads."
+   "art": "A long chain of identical beads strung end to end, drawn curling across the page. A short caption reads polymer. A polythene bag is drawn small beside it."
   },
   {
    "term": "Protein",
    "meaning": "A long chain of amino acids that folds into an exact shape and does a job in a living cell.",
    "example": "Haemoglobin is a protein who carries oxygen in your blood.",
-   "art": "A twisted chain of beads folded into a shape."
+   "art": "A twisted chain of beads folded into a rounded shape, with some beads coloured differently. A small red blood cell is drawn beside it. Label: protein, haemoglobin."
   },
   {
    "term": "Amino acid",
    "meaning": "One of the small units from which proteins are built.",
    "example": "A protein is a chain of amino acids, joined like beads.",
-   "art": "A bead with a small hook on each side."
+   "art": "A single bead with a small hook on each side so that it can join to others. A short chain of three joined beads is drawn beside it. Label: amino acid."
   },
   {
    "term": "DNA",
    "meaning": "The long molecule inside a cell that holds the instructions for building and running a living being.",
    "example": "DNA are long paired chains. Rosalind Franklin took the X-ray picture that revealed their double coil.",
-   "art": "A twisted ladder."
+   "art": "A twisted ladder drawn as a double coil running up the page, with rungs between two coiled strands. A small cell is drawn beside it. Label: DNA."
   },
   {
    "term": "Collagen",
    "meaning": "A protein that gives skin and tendons their strength, made of three chains wound like a rope.",
    "example": "G. N. Ramachandran and Gopinath Kartha worked out the structure of collagen at Madras in 1954.",
-   "art": "Three strands wound into a rope."
+   "art": "Three strands wound together into a rope, drawn large. A small drawing of skin and a tendon sits beside it. Label: collagen, three chains."
   },
   {
    "term": "Ethylene",
    "meaning": "A small gas molecule that a ripening banana gives off, which makes nearby fruit ripen faster.",
    "example": "An unripe mango in a bag with a ripe banana usually ripens sooner.",
-   "art": "A banana with small arrows going out to a mango."
+   "art": "A ripe yellow banana lying next to a green unripe mango in a paper bag, with small arrows going out from the banana to the mango. Label: ethylene."
   },
   {
    "term": "X-ray",
@@ -904,49 +904,49 @@
    "term": "X-ray crystallography",
    "meaning": "A method of finding where the atoms sit in a crystal, from the pattern of spots that X-rays make after passing through it.",
    "example": "Dorothy Hodgkin used it to find the structure of penicillin and insulin.",
-   "art": "X-rays passing through a crystal onto a spotted screen."
+   "art": "A beam of X-rays passing through a small crystal and landing on a screen, where a pattern of spots is drawn. A source box is on the left. Label: X-ray crystallography."
   },
   {
    "term": "Reductionism",
    "meaning": "The view that a whole can be fully explained by the laws of its parts.",
    "example": "A reductionist says that water's behaviour follows from hydrogen and oxygen alone.",
-   "art": "A machine taken apart into small pieces."
+   "art": "A small machine, like a clock, taken apart into small pieces laid out on a table in a neat row. A label reads parts. A question mark sits over the whole clock outline."
   },
   {
    "term": "Emergence",
    "meaning": "The view that a whole can have behaviour that must be studied in its own right, and cannot be guessed from the parts alone.",
    "example": "One water molecule is not wet. Wetness appears only with very many molecules.",
-   "art": "A single drop of water beside a river."
+   "art": "A single drop of water beside a flowing river. The drop is small and the river is wide, both blue. Labels: one molecule is not wet, many molecules are. Short plain captions."
   },
   {
    "term": "Heavy water",
    "meaning": "Water whose hydrogens are a heavier kind of hydrogen.",
    "example": "In a mix of heavy and ordinary water, hydrogens swap places so that most molecules soon hold one of each kind.",
-   "art": "Two glasses of water with different coloured dots."
+   "art": "Two glasses of water side by side, one with white dots and one with grey dots, mixed in the same way. Arrows show hydrogens swapping places. Labels: ordinary hydrogen and heavy hydrogen."
   },
   {
    "term": "Vibration",
    "meaning": "A quick movement to and fro.",
    "example": "Water molecules in steam vibrate and bounce about all the time.",
-   "art": "A ball moving quickly back and forth."
+   "art": "A water molecule model with small double-headed arrows round each atom showing a quick movement to and fro. A cloud of steam is drawn beside it. Label: vibration."
   },
   {
    "term": "Pressure",
    "meaning": "How hard something pushes on each patch of a surface.",
    "example": "Air pressing on a drop of water on a coin helps to keep it rounded.",
-   "art": "Arrows pressing in on a drop of water."
+   "art": "A drop of water on a coin with arrows pressing in on it from all sides, from the air around. The drop stays rounded. Label: pressure."
   },
   {
    "term": "Quantum",
    "meaning": "The word for the rules that govern the very small, such as atoms and electrons.",
    "example": "Quantum physics describes a molecule as a shared cloud of electrons.",
-   "art": "A cloud shape around several small dots."
+   "art": "A cloud shape around several small dots, drawn soft and shaded, like a shared cloud of electrons around a molecule's nuclei. Label: quantum. Plain background."
   },
   {
    "term": "Energy",
    "meaning": "The word for what makes things move, heat or shine. Science has no final definition of it, only rules for calculating it.",
    "example": "Burning hydrogen gives out energy as heat and light.",
-   "art": "A flame with small arrows going out."
+   "art": "A small flame of hydrogen burning in the air with small arrows of light and heat going out from it. A tiny tumbler of water sits beside it. Label: energy given out."
   }
  ],
  "experiments": [

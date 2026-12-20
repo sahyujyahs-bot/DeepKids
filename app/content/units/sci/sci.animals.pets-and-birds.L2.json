@@ -111,7 +111,7 @@
      "explanation": "They agree the cows were calmer. They say we cannot be sure that a cow's 'friend' means what the word means for people, and prefer to say 'preferred partner'."
     }
    ],
-   "art": "Two cows standing close with their heads together in a field, and a single parrot in a cage looking out at a flock flying past.",
+   "art": "Two cows standing close with their heads together in a field, and a single parrot in a cage looking out at a flock of parrots flying past in the sky. A short label under each: TOGETHER, ALONE.",
    "context": "This card looks at the fifth need, company, which is the one most often forgotten.",
    "tier": "req"
   },
@@ -127,7 +127,7 @@
    ],
    "perspectives": [],
    "one_view": "These signs have been described by vets and animal trainers from watching very many animals. Single animals can differ, so always watch the whole body.",
-   "art": "Three dogs in a row: one loose and wagging, one stiff with tail high and teeth showing, one crouched with tail tucked, each with a one-word label.",
+   "art": "Three dogs in a row: one loose and wagging, labelled FRIENDLY; one stiff with tail high and teeth showing, labelled KEEP AWAY; one crouched with tail tucked, labelled SCARED. Each against a plain background.",
    "context": "This card teaches how to read a dog and a cat, and how to meet an unknown dog safely.",
    "tier": "rec"
   },
@@ -201,7 +201,7 @@
      "explanation": "They answer that a bird built to fly with a flock cannot live fully in a small box, however kindly fed. Each bird bought also means more birds taken from nests."
     }
    ],
-   "art": "A flock of green parakeets flying over a town at sunset, and below them an empty cage with its door open.",
+   "art": "A flock of green parakeets flying over a town at sunset, and below them an empty cage with its door open, hanging from a branch. Warm orange sky. Short label: FREE.",
    "context": "This card explains why keeping wild birds is against the law, and gives the view of people whose work depends on it.",
    "tier": "rec"
   },
@@ -228,7 +228,7 @@
      "explanation": "For generations they have let pelicans and painted storks nest in the trees of their village. They do not feed the birds. They protect the trees, and use the droppings to enrich their fields."
     }
    ],
-   "art": "A shallow clay dish with a flat stone and a sparrow standing on it, on a shaded wall, with a hibiscus plant beside it.",
+   "art": "A shallow clay dish of water with a flat stone in it and a sparrow standing on the stone, set on a shaded wall, with a hibiscus plant beside it. Short label: SHADE, WATER, STONE.",
    "context": "This card says how to help free birds, and gives both sides of the argument about feeding them.",
    "tier": "opt",
    "quiz": [
@@ -301,7 +301,7 @@
      "explanation": "This idea is widely repeated. Studies so far have not shown that towers are the cause, and sparrows are doing well in many places that have towers."
     }
    ],
-   "art": "An old tiled-roof house with sparrows going in and out of gaps, beside a smooth glass building with one sparrow looking for a place to land.",
+   "art": "An old tiled-roof house with sparrows going in and out of gaps in the roof, beside a smooth glass building with one sparrow looking for a place to land. Short labels: OLD, NEW.",
    "context": "This card shows a puzzle about a bird everyone knows, where scientists have ideas and no final answer.",
    "tier": "opt"
   }
@@ -406,7 +406,7 @@
    "How would you decide if an animal you find needs your help or needs to be left alone?"
   ],
   "art": [
-   "A young myna with a very short tail on the ground under a mango tree, mouth wide open, as a grown myna lands with a caterpillar.",
+   "A young myna with a very short tail on the ground under a mango tree, mouth wide open and wings shaking, as a grown myna lands with a green caterpillar in her beak. Dappled shade, fallen mango leaves.",
    "A boy standing still between a crouching black cat and a small bird, with two mynas calling from a branch above.",
    "A shoe box lid filled with water on a shaded wall, and a hibiscus bush with a small bird's tail showing among the leaves."
   ]
@@ -1547,7 +1547,7 @@
      "think": "Why should you tell a grown-up even if the bite is small?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"How long is 15 minutes? Practise what to do after a bite\": clock or timer, paper and pencil, piece of soap. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a wall clock or kitchen timer showing 15 minutes, a pad of paper and a pencil, and a bar of soap."
   },
   {
    "id": "a5",
@@ -1618,7 +1618,7 @@
      "think": "What would you want to know about the street before you decide?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Feed street dogs and pigeons or not? Argue both sides\": paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a sheet of paper split into two columns headed FOR and AGAINST, a pencil, a bowl of rice for pigeons and a steel bowl for a street dog."
   },
   {
    "id": "a6",
@@ -1918,7 +1918,7 @@
      "think": "What would you change about the dish to help more birds?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"The dish and its visitors: a week of watching\": water dish from the water-dish activity, flat stone, notebook and a pencil, ruler, marker pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a shallow clay water dish, a flat stone, a notebook with a pencil, a ruler and a marker pen."
   },
   {
    "id": "p2",

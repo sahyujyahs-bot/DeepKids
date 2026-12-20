@@ -345,7 +345,7 @@
      "explanation": "Maybe life has no sharp edge, like the colours of a rainbow. Red and yellow are clearly different, but nobody can point to where orange begins."
     }
    ],
-   "art": "Three scientists holding three different dictionaries, each one pointing at a different tricky case: a mule, a fire and a seed.",
+   "art": "Three panels side by side, each with one tricky case labelled and a small dictionary open beside it. Left: a mule. Middle: a candle flame. Right: a dry seed. Each dictionary has a different entry.",
    "context": "Scientists do not agree on one sentence that defines life. This card shows some of their best tries.",
    "tier": "opt"
   },
@@ -562,8 +562,8 @@
   "art": [
    "A Dutch brick house in Delft in a dry summer, with a woman on a ladder scraping red-brown dust from a lead gutter.",
    "An old man holding a tiny brass lens very close to his eye, and his daughter beside him with a bowl of dust.",
-   "Seen through the lens: brown lumps swelling in a water drop, and one stretching out a tail with two spinning wheels at their front.",
-   "A glass slip drying on a sunny windowsill, with a jug of rainwater beside it.",
+   "A drop of water seen through a lens with brown lumps swelling in it, and one lump stretching out a tail with two small wheels spinning at the front. Several more lumps around it are beginning to wake.",
+   "A glass slip drying on a sunny windowsill, with a brown stain on it, a jug of rainwater beside it and a small dropper. Warm sunlight comes through the window. Objects only.",
    "Rain drumming on a dark roof at night, and inside the gutter tiny wheel-animals waking up, glowing faintly."
   ]
  },
@@ -2199,7 +2199,7 @@
      "think": "Keep your tray. At the end of this lesson, sort it again. Will you change anything?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"The Mystery Tray\": tray or a big plate, pebble, 3 sheets of paper labelled ALIVE. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a tray with a pebble, a dry moong seed, a candle, a fresh leaf, a dry leaf, a spoon of salt, a toy car, a thread, a feather and bread, with three paper signs ALIVE, NOT ALIVE and ONCE ALIVE."
   },
   {
    "id": "a2",
@@ -2323,7 +2323,7 @@
     }
    ],
    "problem": "A candle flame seems to do many things that living things do. In this trial, you test the flame against each sign of life, one at a time. Then you decide whether fire is alive.",
-   "art": "A tidy flat-lay on a plain table of everything for \"Put the Candle on Trial\": short candle on a steel plate, matchbox, clear glass tumbler, 2 steel spoons, second, sign cards from the game. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a short candle on a steel plate, a matchbox, a clear glass tumbler, two steel spoons, a second unlit candle and a card showing the signs of life."
   },
   {
    "id": "a3",
@@ -2421,7 +2421,7 @@
      }
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Water Bear Hunt (if you can find moss)\": small clump of dry moss from a wall, small bowl or a saucer of rainwater or bottled water, clear plastic lid or a steel plate with a dark bottom, dropper or a straw, phone microscope clip. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a small clump of dry moss, a saucer of water, a dark-bottomed plate, a dropper and a hand lens or phone microscope clip."
   },
   {
    "id": "a4",
@@ -2522,7 +2522,7 @@
      }
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Act It Out: A Day in the Life of a Virus\": cardboard box with a door cut in one side, about 20 building blocks or folded paper squares, folded paper with 'Make more of me' written on it, paper cap or a bowl as the virus coat. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a cardboard box with a door cut in one side, about twenty building blocks, a folded paper reading MAKE MORE OF ME, and a paper cap or a bowl."
   },
   {
    "id": "a5",
@@ -2604,7 +2604,7 @@
      "think": "If someone built a robot that could find its own food, repair itself and build copies, would you call it alive?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Is My Toy Robot Alive?\": battery toy that moves or makes sounds, pet, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a battery toy robot, a potted tulsi plant, a sheet of paper and a pencil."
   },
   {
    "id": "a6",
@@ -2685,7 +2685,7 @@
      }
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Draw the Line\": long piece of string or a dupatta, two paper signs: SURELY ALIVE and SURELY NOT ALIVE, 12 small paper cards: a stone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a long piece of string or dupatta stretched across a table, two paper signs reading SURELY ALIVE and SURELY NOT ALIVE at its ends, and twelve small cards in a row beneath."
   }
  ],
  "projects": [
@@ -2855,7 +2855,7 @@
     }
    ],
    "safety": "A grown-up heats the soil in a pan. The pan and soil stay hot for a while: let them cool fully before children touch them.",
-   "art": "A tidy flat-lay on a plain table of everything for \"Design a Life Detector for Mars\": paper and colour pencils, shoebox, 3 big spoons of soil from a plant pot, 2 small plastic bottles. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: paper and colour pencils, a shoebox model robot, two small cups of soil (one heated), two small plastic bottles, two balloons, sugar and a jug of warm water."
   },
   {
    "id": "c2",
@@ -2946,7 +2946,7 @@
      "think": "A farmer's best seeds grow into plants that suit her fields. If an old kind of seed is lost, nobody can ever grow that kind again. Why might it matter to keep old kinds of seeds alive?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Keep a Seed Asleep for a Year\": moong or wheat seeds, small glass jars with lids, cotton cloth, dried neem leaves. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a bowl of moong seeds, small glass jars with lids, a cotton cloth, a sheet of newspaper and dried neem leaves."
   }
  ],
  "videos": [

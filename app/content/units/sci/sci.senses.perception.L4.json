@@ -45,7 +45,7 @@
    "term": "Necker cube",
    "meaning": "A drawing of a cube made only with lines, so that it can be read as pointing in two ways. It flips by itself as you look. It is named after the Swiss scientist Louis Albert Necker.",
    "example": "Look at the cube for half a minute, and it will flip from one reading to the other.",
-   "art": "A cube drawn with all twelve edges visible, with two arrows showing which corner can seem to point towards you."
+   "art": "A Necker cube drawn with all twelve edges visible and no shading. Two small arrows show that either of two corners can seem to point towards you. Labels: this corner front, or this corner front."
   },
   {
    "term": "Attention",
@@ -57,19 +57,19 @@
    "term": "Inattentional blindness",
    "meaning": "Missing something clear and large because your attention is on something else. It happens to people with good eyesight too.",
    "example": "People counting passes of a ball in a video often miss a person in a gorilla suit who walks through.",
-   "art": "A video screen with players passing a ball and a small gorilla in the corner, and a viewer staring at the ball."
+   "art": "A TV screen showing a ball-passing game, with a small gorilla walking through at one corner. An eye in front is drawn with a gaze line fixed on the ball. Labels: ball, gorilla missed."
   },
   {
    "term": "Change blindness",
    "meaning": "Not noticing a big change in a scene because something hid the moment of change, such as a blink or a flash.",
    "example": "A cloth passes in front of your face. While it hides your view, the person in front of you swaps places with someone else, and you do not notice.",
-   "art": "Two photos of the same street scene that differ in one big thing, with a blank grey picture between them."
+   "art": "Two pictures of the same street scene, differing in one big thing such as a parked red auto-rickshaw; between them, a blank grey picture. Labels: before, flash, after."
   },
   {
    "term": "Expectation",
    "meaning": "What the brain thinks is likely before it looks. Expectation speeds up seeing, and also makes you miss things that do not fit.",
    "example": "You read 'Paris in the the spring' and often miss the doubled word.",
-   "art": "A sign reading Paris in the the spring with a pair of eyes skipping over the second word."
+   "art": "A card reading Paris in the the spring, with the doubled word the underlined in red. A small dotted eye path skips quickly over the second the. Label: expectation."
   },
   {
    "term": "Search image",
@@ -81,7 +81,7 @@
    "term": "Grouping",
    "meaning": "The brain's habit of joining nearby, similar or connected bits into one thing. The German scientist Max Wertheimer described it in the 1920s. It is also called a Gestalt rule.",
    "example": "Dots in a tight cluster look like one shape, though each dot is separate.",
-   "art": "A page of dots in rows with some dots drawn closer together, forming clear groups."
+   "art": "A page of dots in rows. Some dots drawn close together form two or three clear groups, circled loosely; spaced dots remain separate. Labels: close dots look like one shape."
   },
   {
    "term": "Figure and ground",
@@ -93,7 +93,7 @@
    "term": "Illusory contour",
    "meaning": "An edge that you see although nothing is drawn there. The brain makes the edge to complete a shape.",
    "example": "In the ghost triangle, you see white edges that are not on the paper.",
-   "art": "Three black circles with wedges cut out and three corners of lines, with a white triangle seen between them."
+   "art": "Three black circles each with a wedge cut out, facing each other, and three open corners made of lines, together forming a clear white triangle seen between them although no edges are drawn. Label: ghost triangle."
   },
   {
    "term": "Pareidolia",
@@ -117,7 +117,7 @@
    "term": "Colour constancy",
    "meaning": "The brain's habit of seeing the colour of a thing as steady, though the colour of the light changes. It allows a banana to look yellow indoors and outdoors.",
    "example": "A white shirt looks white both in sunshine and under a yellow bulb.",
-   "art": "A white shirt in two pictures, one in blue-white daylight and one in yellow lamp light, both labelled white."
+   "art": "The same white shirt on a hanger drawn twice. Left in cool blue-white daylight beside a window; right in yellow lamp light. A label under each says white."
   },
   {
    "term": "Umwelt",
@@ -129,7 +129,7 @@
    "term": "Top-down and bottom-up",
    "meaning": "Two directions of seeing. Bottom-up starts with the signals from the eyes. Top-down starts with what the brain already knows and expects. Seeing uses both together.",
    "example": "You find a friend in a crowd faster because you expect to see them wearing a blue shirt.",
-   "art": "Two arrows on a brain, one going up from the eyes and one coming down from the memory, meeting in the middle."
+   "art": "A simple brain with two arrows. One arrow going up from an eye is labelled signals from eyes. One arrow coming down from a thought bubble is labelled what I know. They meet in the middle."
   }
  ],
  "explanations": [
@@ -486,10 +486,10 @@
    "Why might a hunter that has been eating one kind of prey walk past a different kind?"
   ],
   "art": [
-   "A forest guard in a khaki cap, his granddaughter and her aunt in front of a dripping guava bush at morning, the aunt holding a phone.",
+   "PERSON: A retired forest guard in a khaki cap standing before a dripping green guava bush in morning light, his granddaughter beside him and her aunt holding up a phone to time him.",
    "The old man looking closely at a snail, two ants and a small caterpillar on the guava leaves, with an X beside each.",
    "A girl on the veranda step with a plate of idli, pointing with a fork at the bush, her grandfather turning to look at her.",
-   "A close-up of a leaf with a small brown bite-like patch at its edge, and six thin flat legs just visible under it.",
+   "A close-up of a green leaf with a small brown bite-like patch at its edge. Under the leaf, six thin, flat legs just visible, belonging to a leaf insect that looks exactly like the leaf. Rain drops on the leaf.",
    "The old man walking down a village road carrying an umbrella in the sunshine, his granddaughter beside him laughing."
   ]
  },
@@ -1750,7 +1750,7 @@
     }
    ],
    "safety": "Hot tea can scald. Use warm tea in a cup that a grown-up carries and places, away from small children, or just talk about a hot cup instead. Leave the fan and the lamp as they are, on or off, and do not touch the lamp.",
-   "art": "A tidy flat-lay on a plain table of everything for \"One Room, Four Worlds\": paper, room with a window and five things in it, grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A flat-lay on a plain table of the things for the activity: a notebook and pencils, a cup of warm tea, a flower, a plate of food, a fan and a lamp, plus a drawn table of five things and four animals. Clear and tidy."
   },
   {
    "id": "a6",

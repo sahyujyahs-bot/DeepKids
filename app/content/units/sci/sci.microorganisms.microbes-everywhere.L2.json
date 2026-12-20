@@ -294,9 +294,9 @@
    "The third slice grew one spot, though nobody touched it. Where could that spot have come from?"
   ],
   "art": [
-   "Ammamma stirring a spoon of curd into a clay pot of warm milk in a Kerala kitchen at night, Nila and Kannan watching.",
-   "Nila lifting the lid of the clay pot in the morning to find thick white curd.",
-   "Three small boxes with potato slices: one spotty with soil, one with fingertip spots, one almost clean, and Nila pointing at them for Kannan."
+   "PERSON: A grandmother stirring a spoon of curd into a clay pot of warm milk in a Kerala kitchen at night, a small lamp on the shelf and two children watching from the doorway. Simple scene, no detailed faces.",
+   "PERSON: A child lifting the lid of a clay pot on a kitchen shelf in the morning light to find thick white curd, sunlight through the window and the pot tilted a little. Simple scene, no detailed face.",
+   "PERSON: Three small clear boxes in a row on a kitchen counter with a potato slice in each: the first spotty with soil, the second with fingertip marks and the third almost clean. A child points at them. Simple scene."
   ]
  },
  "experiments": [
@@ -1605,7 +1605,7 @@
      "caption": "2. Count the spots for four days, and compare."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Keep the Slice Clean\": boiled potato and a clean knife, small clear boxes with lids, things from the kitchen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: a boiled potato with a clean knife, three small clear boxes with lids, a bowl of salt, a lemon cut in half, a small pot of turmeric and a zip bag. Each item easy to tell apart."
   }
  ],
  "worksheets": [

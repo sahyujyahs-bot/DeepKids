@@ -81,7 +81,7 @@
    ],
    "perspectives": [],
    "one_view": "What these places do is plain to see in any neighbourhood, and no second view is needed.",
-   "art": "A small grocery shop with sacks of rice and jars on the counter, a shopkeeper weighing dal, and a vegetable cart outside.",
+   "art": "A small Indian grocery shop front: open sacks of rice and dal and glass jars on the counter, a shopkeeper weighing dal on a two-pan balance, a vegetable cart outside with tomatoes and brinjals, and a signboard reading Shop.",
    "context": "This card looks at the places where a neighbourhood gets its food and daily goods.",
    "tier": "req"
   },
@@ -932,7 +932,7 @@
      "think": "How do you tell someone where your home is, if you cannot name any other place?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"The Find-the-Spoon Test: what must a direction say?\": spoon, room with a few pieces of furniture, paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: a steel spoon beside a simple top-view sketch of a room on paper with a chair, a table, a cupboard and a fridge drawn as boxes, and a pencil. A small cross marks where the spoon is hidden."
   },
   {
    "id": "e2",
@@ -1060,7 +1060,7 @@
     }
    ],
    "safety": "Star jumps are gentle exercise. If your child has a heart or breathing condition, or feels unwell, use 20 slow steps on the spot, or skip the jumps and only count the heartbeat.",
-   "art": "A tidy flat-lay on a plain table of everything for \"The Heartbeat Test: does slow breathing calm the body?\": clock or a phone timer with seconds, paper and pencil, chair and a clear patch of floor. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: a round clock with a second hand, a sheet of paper with a table of three rows (calm, after star jumps, after slow breathing) and a pencil. A folded mat on the floor and a chair stand beside the table."
   }
  ],
  "games": [
@@ -1417,7 +1417,7 @@
      "adult": false
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Say where I live: address, landmarks and a phone number\": card or a piece of paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: a plain card with five lines in order from top to bottom (door number, street, area, city, PIN code) written as simple boxes, two small landmark drawings, a temple and a shop, and a pencil beside it."
   },
   {
    "id": "a3",
@@ -1554,7 +1554,7 @@
      "think": "Why does the helper need to know where you are first?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Call for help: practise what to say with a toy phone\": toy phone or a paper phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A red toy phone and a paper phone cut out from card with its buttons drawn, side by side on a table. Beside them a card with three small icons in a row: a name tag, a house pin, a first-aid cross."
   },
   {
    "id": "a5",
@@ -1628,7 +1628,7 @@
      ]
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Lost in the market: stop, stay, choose, tell\": cushions, few paper slips. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Play market set on a floor: four cushions as stalls with toy fruits on them, a small toy doll standing among them, and three paper slips lying in front reading Stop, Stay, Tell. Top-down view, notebook style."
   },
   {
    "id": "a6",
@@ -1750,7 +1750,7 @@
      "think": "When might you use slow breathing this week?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Calm the alarm: a slow-breathing game with a tissue\": tissue or a small piece of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A single white tissue floating in the air above a table with a curved dotted arrow showing a slow outbreath towards it, and a second folded tissue lying on the table. Simple clear notebook style."
   },
   {
    "id": "a8",
@@ -1812,7 +1812,7 @@
      "think": "Who in your neighbourhood has never been thanked?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"How neighbours help: a list and one small act\": paper and pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: a sheet of paper headed Neighbours help with a list of four lines, each with a small drawing: a bucket, a key, a bowl of food, a medicine strip. A pencil and a star beside one line."
   },
   {
    "id": "a9",
@@ -1883,7 +1883,7 @@
      "think": "How many people touch a card on the way?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Write and post a card: address and PIN code in a real envelope\": postcard or a folded sheet and an envelope, stamp, pen. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: a blank postcard with address lines and six small PIN code boxes, a stamp, a pen, a long white envelope, and a small red Indian letterbox drawn in the corner of the table. Each item clearly separate."
   }
  ],
  "projects": [

@@ -579,7 +579,7 @@
   ],
   "art": [
    "A hospital corridor with a girl whose arm rests on a pillow, her uncle beside her with a school bag, and a nurse pointing a forehead thermometer.",
-   "An X-ray picture on a computer screen showing two forearm bones with a thin dark crack near the wrist.",
+   "An X-ray picture on a computer screen in a dim hospital room showing two forearm bones with a thin dark crack near the wrist. Label: 'X-ray'.",
    "The same girl drawn three ways in a row: as her eyes see her, as a pale skeleton in mist, and as a bright thermal glow.",
    "Pigeons on a window ledge with a phone tower on a far hill behind them."
   ]
@@ -1010,7 +1010,7 @@
    "term": "Space",
    "meaning": "We use the word space for the room between things, which light can cross. Nobody knows yet if space is a thing of its own or only the room between things. What would you test to find out?",
    "example": "Light from the Sun crosses space to reach the Earth.",
-   "art": "The Sun and the Earth with a dark gap between them and a ray crossing it."
+   "art": "The Sun on the left and Earth on the right with a wide dark gap between them and a single ray crossing it. Label: 'space'."
   }
  ],
  "activities": [

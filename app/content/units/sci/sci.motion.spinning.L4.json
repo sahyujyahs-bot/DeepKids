@@ -26,25 +26,25 @@
    "term": "Circular motion",
    "meaning": "Moving round and round in a circle. A thing in circular motion changes its direction every moment.",
    "example": "A stone whirled on a string, and a car going round a roundabout, are in circular motion.",
-   "art": "A stone on a string moving in a circle, with small arrows along the circle showing the changing direction."
+   "art": "A stone on a string moving in a circle seen from above, with small arrows along the circle showing the direction changing at each point, and the string drawn from the centre to the stone."
   },
   {
    "term": "Centre",
    "meaning": "The middle point of a circle. Every point on the circle is the same distance from it.",
    "example": "The centre of a merry-go-round is the post in the middle.",
-   "art": "A merry-go-round seen from above with a dot at the centre and a line to the edge."
+   "art": "A merry-go-round seen from above as a large circle with a dot at the centre marked 'centre' and a straight line from the dot to the edge, with horses drawn at equal distances around the edge."
   },
   {
    "term": "Radius",
    "meaning": "The distance from the centre of a circle to its edge. A small radius means a tight circle, and a big radius means a wide circle.",
    "example": "A string 40 centimetres long makes a circle with a radius of 40 centimetres.",
-   "art": "A circle with a line from the centre to the edge labelled radius, and a tape measure beside it."
+   "art": "A circle with a line from the centre to the edge labelled 'radius', and a tape measure laid along the line marked '40 centimetres', with a small circle for a tight bend and a wide circle for a wide bend beside it."
   },
   {
    "term": "Tangent",
    "meaning": "A straight line that just touches a circle at one point, and points the way a thing on the circle is moving at that moment.",
    "example": "Sparks from a grinding wheel fly off along tangents.",
-   "art": "A circle with a straight line touching it at one point and a spark flying along that line."
+   "art": "A circle with a straight line touching it at one point and a spark flying along that line, drawn as a grinding wheel with a tool at its edge, labelled 'tangent'."
   },
   {
    "term": "Centripetal force",
@@ -62,7 +62,7 @@
    "term": "Inertia",
    "meaning": "The way every thing keeps doing what it is doing. A moving thing goes in a straight line at the same speed until a force changes it.",
    "example": "A coin on a spinning turntable wants to go straight on, and slides off when the friction is not enough.",
-   "art": "A coin leaving the edge of a turntable along a straight line."
+   "art": "A coin leaving the edge of a turntable along a straight line away from the circle, with a dotted circle for the turntable and a straight arrow for the coin's path, labelled 'goes straight on'."
   },
   {
    "term": "Tension",
@@ -74,31 +74,31 @@
    "term": "Friction",
    "meaning": "The grip between two surfaces that touch. It works against sliding.",
    "example": "Friction between a tyre and the road gives a car the pull it needs to take a bend.",
-   "art": "A car tyre on a road with a small arrow pointing inward at the contact point on a bend."
+   "art": "A car tyre on a road seen from above on a bend, with a small arrow pointing inward at the contact point labelled 'friction' and a dotted curve of the road ahead, with a car body above."
   },
   {
    "term": "Gravity",
    "meaning": "The pull between things because they have mass. The Earth's gravity pulls everything towards the ground, and holds the Moon in its path.",
    "example": "Gravity pulls a dropped tumbler down, and holds the Moon near the Earth.",
-   "art": "The Earth with an arrow of gravity pulling the Moon and a stone."
+   "art": "The Earth drawn as a blue ball with an arrow of gravity pulling the Moon towards it and a stone falling towards it, with the Moon drawn in its path and the Sun small in one corner."
   },
   {
    "term": "Orbit",
    "meaning": "The path of one thing going round another because of gravity.",
    "example": "The Moon is in orbit round the Earth, and the Earth is in orbit round the Sun.",
-   "art": "The Sun, the Earth and the Moon, with a ring showing each orbit."
+   "art": "The Sun in the centre, the Earth in a ring around it and the Moon in a smaller ring around the Earth, with orbit rings drawn as dotted circles and each labelled."
   },
   {
    "term": "Mass",
    "meaning": "How much matter a thing has. More mass means a bigger pull is needed to turn it.",
    "example": "A heavy stone on a string pulls harder on your hand than a light one at the same speed.",
-   "art": "A heavy stone and a light bag whirling on equal strings, with a longer arrow for the heavy stone."
+   "art": "A heavy stone and a light bag whirling on equal strings from two hands, with a longer arrow along the string for the heavy stone and a short arrow for the light bag, labelled 'heavy pulls more'."
   },
   {
    "term": "Turn",
    "meaning": "One full trip round a circle, back to the start. Scientists also say a revolution.",
    "example": "A bag that goes round 10 times in 10 seconds makes one turn every second.",
-   "art": "A bag on a string with a dotted circle and a counter showing 1, 2 and 3 turns."
+   "art": "A bag on a string with a dotted circle showing its path, and a small counter beside it showing 1, 2 and 3 turns with an arrow, with a start mark on the circle."
   },
   {
    "term": "Centrifuge",
@@ -110,13 +110,13 @@
    "term": "Banked bend",
    "meaning": "A bend in a road or a railway line that is tilted, with the outside edge higher than the inside edge. The tilt makes part of the push of the ground point towards the middle of the bend.",
    "example": "On many railway curves, the outer rail is raised a little.",
-   "art": "A railway curve seen end-on, with the outer rail higher than the inner rail and a train leaning slightly in."
+   "art": "A railway curve seen end-on, with the outer rail higher than the inner rail and a train leaning slightly in, and a small arrow of the push of the ground pointing towards the middle of the bend."
   },
   {
    "term": "Speed",
    "meaning": "How far a thing moves in a certain time, such as metres every second.",
    "example": "A bag that goes round a circle 2 metres long in 1 second has a speed of 2 metres per second.",
-   "art": "A bag on a circle with a stopwatch showing 1 second and an arrow of its speed."
+   "art": "A bag on a string moving round a circle with a stopwatch beside it showing 1 second, and a short arrow of its speed along the circle, labelled 'one trip in 1 second'."
   }
  ],
  "explanations": [

@@ -380,7 +380,7 @@
      "explanation": "Body paint, songs, dances, baskets, wooden carvings and drawings in sand leave nothing behind. Stone and shell are a tiny, hard part of what people made. So the first art we find is certainly not the first art."
     }
    ],
-   "art": "A piece of red ochre with criss-cross lines, a string of small shell beads, and a cave wall with a painted pig and three small figures.",
+   "art": "A piece of red ochre with criss-cross lines, a string of small shell beads, and a cave wall with a painted pig and three small figures. Each is drawn separately and labelled.",
    "context": "This card dates the beginnings of art and symbols, and shows why the old 'sudden start in Europe' story fell.",
    "tier": "opt"
   },
@@ -1029,7 +1029,7 @@
    "term": "Neanderthal",
    "meaning": "A kind of human who lived in Europe and western Asia until about 40,000 years ago. Neanderthals were cousins of our species and not our ancestors.",
    "example": "Most people outside Africa carry about 1 to 2 of every 100 parts of their DNA from Neanderthals.",
-   "art": "A sturdy human figure standing in a cold, rocky landscape."
+   "art": "PERSON: a sturdy, short, broad-chested human figure with a heavy brow, wrapped in furs and standing in a cold rocky landscape with snow patches. A wooden spear leans nearby. Label: NEANDERTHAL."
   },
   {
    "term": "Denisovan",
@@ -1059,7 +1059,7 @@
    "term": "ice age",
    "meaning": "A long cold period when huge sheets of ice cover much of the land. The last one ended about 12,000 years ago.",
    "example": "During the last ice age so much water was frozen that the sea stood about 120 metres lower.",
-   "art": "A coastline with thick ice on the north and a lower sea line far out."
+   "art": "A coastline map view with thick white ice on the north and a lower sea line far out beyond the present shore, marked by a dashed line. The land stretches further out. Labels: ICE, OLD SEA LINE."
   },
   {
    "term": "sea level",

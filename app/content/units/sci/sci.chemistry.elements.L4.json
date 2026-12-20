@@ -111,31 +111,31 @@
    "term": "Electron",
    "meaning": "A tiny particle with a minus charge that moves around the centre of an atom.",
    "example": "A hydrogen atom has 1 electron. A carbon atom has 6.",
-   "art": "A small ball circling a bigger ball at the centre of an atom."
+   "art": "A hydrogen atom: one small ball drawn in the middle, and a much smaller dot on a circle around it with a minus sign and a curved arrow. Beside it a carbon atom with 6 dots. Label: ELECTRON."
   },
   {
    "term": "Shell",
    "meaning": "One layer of electrons around the centre of an atom. The first shell holds 2, and the second and third hold 8.",
    "example": "Oxygen has 8 electrons: 2 in the first shell and 6 in the second.",
-   "art": "An atom drawn as rings around a centre, with dots on each ring."
+   "art": "An oxygen atom diagram: a small centre, an inner circle with 2 dots and an outer circle with 6 dots, evenly spaced. The two circles labelled. Labels: SHELL 1, SHELL 2."
   },
   {
    "term": "Valence electron",
    "meaning": "An electron in the outer shell of an atom. It is the one that meets other atoms.",
    "example": "Sodium has 1 outer electron and chlorine has 7.",
-   "art": "An atom with its outer ring of dots coloured red."
+   "art": "A flat atom diagram: a small centre with two circles, the inner circle holding grey dots and the outer circle holding dots coloured bright red. An arrow points to the red dots. Label: OUTER ELECTRONS."
   },
   {
    "term": "Ion",
    "meaning": "An atom that has lost or gained electrons, so it carries a charge.",
    "example": "Sodium gives up 1 electron and becomes Na+. Chlorine takes it and becomes Cl−.",
-   "art": "Two circles, one marked plus and one marked minus, side by side."
+   "art": "Two round atom diagrams side by side: the left one marked with a plus sign at its top right, the right one marked with a minus sign. A small arrow shows one dot moving from left to right. Labels: Na+, Cl-."
   },
   {
    "term": "Molecule",
    "meaning": "A group of atoms joined by sharing electrons.",
    "example": "Water, H2O, is two hydrogen atoms joined to one oxygen atom.",
-   "art": "Two small balls joined to one larger ball."
+   "art": "A water molecule model: one large red ball in the middle and two smaller white balls joined to it by short sticks, bent like a boomerang. Labels: O, H, H."
   }
  ],
  "explanations": [
@@ -1490,7 +1490,7 @@
    "Name three things in your home that would leave black if they burnt, and one that would not."
   ],
   "art": [
-   "A grandmother in a Kerala house lighting a brass oil lamp on a red floor, with a small bronze plate resting upside down on three steel tumblers above the flame.",
+   "A brass oil lamp with a lit flame on a red floor in a Kerala house. Above the flame, a small bronze plate rests upside down on three steel tumblers, and black soot gathers on its underside.",
    "A boy of six lying on his stomach, looking up at a patch of soft black on the underside of the bronze plate.",
    "A girl of nine dropping grains of white salt on the rim of the lamp, beside a wick with a black tip.",
    "A grandmother putting one small black dot on the cheek of a sleeping baby, while a boy on a stool watches."

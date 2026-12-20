@@ -662,7 +662,7 @@
    "Your cells cooperate all day without your asking. Is that cooperation something you do, or something you are?",
    "When a person's own cells are changed and returned as medicine, where does the person end and the medicine begin?"
   ],
-  "art": "A single strip of tablets in the foreground, and behind it a long line of faint figures of all ages stretching back to the horizon."
+  "art": "PERSON: A single strip of tablets in the foreground, and behind it a long line of faint, soft figures of all ages stretching back to the horizon. Pale colours; the strip is sharp, the figures are simple outlines."
  },
  "open_questions": [
   {
@@ -1003,7 +1003,7 @@
    "term": "Prakriti",
    "meaning": "In Ayurveda, a person's own make-up, which a physician examines before choosing a treatment.",
    "example": "Siddha and Unani medicine also teach that people differ and treatment should follow the person.",
-   "art": "A physician feeling a pulse."
+   "art": "PERSON: A physician seated beside a patient, holding the patient's wrist with three fingers to feel the pulse, with a small clay lamp and bottles of herbs on the table. Simple scene."
   },
   {
    "term": "Trial",
@@ -1021,7 +1021,7 @@
    "term": "Comparison group",
    "meaning": "A second group in a trial who do not get the new treatment, so the two can be compared.",
    "example": "Without a comparison group, a doctor cannot tell a treatment's effect from a person's own ups and downs.",
-   "art": "Two groups of figures side by side, one marked."
+   "art": "PERSON: Two groups of simple figures standing side by side, the left group tinted green and given a small pill-shaped mark, the right group left plain. A bracket over each. Labels: 'new treatment', 'comparison group'."
   },
   {
    "term": "Consent",

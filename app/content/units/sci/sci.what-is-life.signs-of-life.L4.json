@@ -38,7 +38,7 @@
    "term": "Exception",
    "meaning": "A case that does not fit a rule.",
    "example": "A mule almost never has young. She is an exception to 'living things make young'.",
-   "art": "A row of identical ducks with one rabbit in the middle, circled."
+   "art": "A long row of identical yellow rubber ducks floating in a line, with one small brown rabbit sitting in the middle of the row and a bright circle drawn round the rabbit. Label the circled one: exception."
   },
   {
    "term": "Metabolism",
@@ -56,7 +56,7 @@
    "term": "Cell membrane",
    "meaning": "The thin skin around every cell. It decides what goes in and what stays out.",
    "example": "The skin around each beetroot cell keeps the red colour inside until the beetroot is heated.",
-   "art": "A beetroot cell drawn as a round room with a thin wall and red dots inside."
+   "art": "One beetroot cell drawn as a round room with a thin wall, the wall coloured bright to show the cell membrane, and small red dots kept inside it. A small arrow bounces off the wall from outside. Label: cell membrane."
   },
   {
    "term": "Energy",
@@ -74,37 +74,37 @@
    "term": "Crystal",
    "meaning": "A solid whose tiny parts are stacked in a repeating pattern.",
    "example": "Salt grains are tiny cubes, and mishri, the rock sugar, is made of sugar crystals.",
-   "art": "A close-up of salt grains as small cubes, next to a piece of mishri on a thread."
+   "art": "On the left, a heap of salt grains enlarged to show tiny cubes stacked in a neat pattern. On the right, a piece of mishri rock sugar hanging on a thread, with its flat-sided crystals visible. Label: crystals."
   },
   {
    "term": "Dormant",
    "meaning": "Alive but resting, with almost nothing going on.",
    "example": "A dry seed in a jar is dormant until water arrives.",
-   "art": "A dry moong seed in a jar with a small 'zzz' beside the jar."
+   "art": "A glass jar with a screw lid holding a few dry moong seeds, a small 'zzz' written beside the jar, and a drop of water drawn above it with an arrow pointing down to the seeds. Label: dormant."
   },
   {
    "term": "Thermostat",
    "meaning": "A part that senses the temperature and switches heating or cooling on and off to keep it steady.",
    "example": "The thermostat inside a fridge switches the cooling on when the inside gets too warm.",
-   "art": "A fridge with its door open, showing a small dial and a thermometer inside."
+   "art": "A white fridge with its door open, showing a small round dial and a thermometer on the inside wall, and a few cool blue arrows. A small label on the dial: thermostat."
   },
   {
    "term": "Virus",
    "meaning": "A tiny package of instructions inside a protein coat. It can make copies only inside a living cell.",
    "example": "The virus that causes a cold.",
-   "art": "A round virus with spikes on her coat, drawn next to a much bigger cell."
+   "art": "A round virus with short spikes on its protein coat, drawn small, beside a much bigger cell with a nucleus. A thin arrow shows the virus going into the cell. Labels: virus, cell."
   },
   {
    "term": "Darwinian evolution",
    "meaning": "Change over many generations. Young are a little different from their parents, and the differences that help them survive are passed on.",
    "example": "Bacteria that survive an antibiotic have young who also survive it.",
-   "art": "A line of bacteria in four generations, with a few turning dark and the dark ones increasing."
+   "art": "Four generations of bacteria in rows from top to bottom, each row larger than the one above. In each row a few bacteria are dark, and the dark ones become more numerous row by row. Label: generations."
   },
   {
    "term": "Self-sustaining",
    "meaning": "Keeps going and repairs itself, as long as there is food and energy, without anyone rebuilding it.",
    "example": "A bacterium in curd keeps going on milk sugar. A robot needs a person to build and mend it.",
-   "art": "A bacterium eating at a milk-sugar table, next to a robot with a toolbox beside it."
+   "art": "On the left, a bacterium sitting at a small table holding a drop of milk sugar. On the right, a robot with a toolbox beside it, with a person's hand-drawn spanner above it. Labels: bacterium, robot."
   },
   {
    "term": "Regeneration",
@@ -122,7 +122,7 @@
    "term": "Combustion",
    "meaning": "Burning. Fuel joins with oxygen from the air and gives out heat and light.",
    "example": "A candle flame is wax gas burning.",
-   "art": "A candle flame with arrows for wax gas coming in and air coming in, and heat and light going out."
+   "art": "A burning candle with a bright flame. Arrows for wax gas and air come in towards the flame from below and the sides. Arrows for heat and light go out upwards and outwards. Label: combustion."
   }
  ],
  "explanations": [

@@ -42,7 +42,7 @@
      "explanation": "They find not one sense of touch but many kinds of sensors, each for a different thing: pressure, stretch, heat, cold and pain. The body has thousands of kinds of sensors in all, and touch is a group of them."
     }
    ],
-   "art": "A zoomed-in drawing of a fingertip crowded with small dots for sensors, beside a patch of skin from the back with the dots far apart.",
+   "art": "Two side-by-side patches of skin: left, a fingertip crowded with many small dots for sensors, right, a patch of skin from the back with the dots far apart. Labels: fingertip, back. Bright and simple.",
    "context": "This card explains how skin feels touch, and why a fingertip feels more than the back does.",
    "tier": "opt",
    "quiz": [
@@ -565,13 +565,13 @@
    "term": "Sensor",
    "meaning": "A sensor is a tiny part of the body that notices something and sends a signal about it. Your skin has thousands.",
    "example": "Some sensors in your skin notice a light press. Others notice heat or cold.",
-   "art": "A close-up of skin with small round sensors."
+   "art": "A big close-up cut-through of skin with a layer of small round sensors under the surface, each with a thin thread leading downward. A fingertip sits above. Labels: skin, sensors. Bright and simple."
   },
   {
    "term": "Nerve",
    "meaning": "A nerve is a thin thread in the body that carries signals between the skin and the brain.",
    "example": "When you touch a hot cup, a nerve carries the signal to your brain very fast.",
-   "art": "A thin line from a fingertip to a brain."
+   "art": "A thin bold line (a nerve) running from a fingertip pressing a feather, up the arm to a simple drawn brain, with small arrows along it showing a signal travelling upward. Labels: fingertip, nerve, brain."
   },
   {
    "term": "Signal",
@@ -589,7 +589,7 @@
    "term": "Tickle",
    "meaning": "To tickle is to touch lightly so that the skin feels itchy and a person may laugh. Laughing is something the body does by itself.",
    "example": "A feather stroked on the sole of your foot can tickle.",
-   "art": "A feather near a bare foot."
+   "art": "A soft white feather held just above a bare foot, with the feather touching the sole lightly and small wavy lines around the foot showing the tickly feeling. Plain background, bright and simple."
   },
   {
    "term": "My body",
@@ -679,7 +679,7 @@
    "term": "Consent",
    "meaning": "Consent means a person says yes to a touch, freely. If they say no, or do not answer, the answer is no.",
    "example": "'May I hug you?' 'Not today.' 'Okay.'",
-   "art": "Two friends asking and answering with a smile."
+   "art": "PERSON: Two friends facing each other, one holding out open hands asking with a smiling face, the other answering with a nod and a smile. Simple scene, a small speech bubble marked yes. Plain background."
   },
   {
    "term": "Ask first",
@@ -691,7 +691,7 @@
    "term": "Molecule",
    "meaning": "A molecule is a tiny group of atoms joined together. It is far too small to see.",
    "example": "A smell is made of molecules that float from a flower to your nose.",
-   "art": "A few small balls joined together by short sticks."
+   "art": "Three small coloured balls joined together by short sticks to make one tiny group, with a magnifying circle around it and a label molecule. A single grain of sand drawn beside it much bigger for scale."
   },
   {
    "term": "Pressure",
@@ -983,7 +983,7 @@
      }
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"The Two Points Test: where does your skin feel two touches?\": two pencils, ruler, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: two pencils with the rubber ends facing up and laid parallel 1 cm apart, a ruler beside them, a sheet of paper with a results table of two columns (one, two), and a third pencil on top of the paper."
   },
   {
    "id": "e2",
@@ -1083,7 +1083,7 @@
      }
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"My Touch, Your Touch: do the two strokes feel the same?\": soft feather, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: one soft feather lying beside a sheet of paper with a table of two columns, My touch and Your touch, with ratings 1 to 5 in boxes, and a pencil. Plain table, bright and simple."
   }
  ],
  "activities": [
@@ -1161,7 +1161,7 @@
      }
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Other Ways to Say Hello: my body, my choice of greeting\": grown-up or a friend. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "PERSON: Three small pictures in a row showing ways to say hello without a hug: a wave, a namaste with hands joined, and a high five, each with a small smiling child with no detailed face. Notebook style."
   },
   {
    "id": "a2",
@@ -1389,7 +1389,7 @@
      }
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"My Help Card: 112 and Childline 1098\": small card or a piece of paper, pencil or a pen, your street name and a well-known place near home. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: a small blank card with two big numbers written on it, 112 and 1098, and lines for street name and a well-known place, a pen beside it, and a small drawing of a phone. Bright and simple."
   },
   {
    "id": "a5",
@@ -1470,7 +1470,7 @@
      }
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"If I Am Lost in a Market: stay and ask\": sheet of paper, crayons or a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A crayon drawing on a sheet of paper of a busy market with stalls of fruit and vegetables, a bus stop and a shop with a sign, and circles marking a shop counter and a police booth to ask. Crayons beside the sheet."
   }
  ],
  "projects": [
@@ -1643,7 +1643,7 @@
      "think": "If you could not say it at the time, how could you tell later?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"A Way to Say Stop Without a Voice\": paper and a pencil, crayons, trusted grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: a sheet of paper with a drawn hand signal sketch beside a coloured card that says STOP, crayons laid in a row, a pencil and a small drawing of a hand held up with a palm. Notebook style."
   }
  ],
  "quiz": [

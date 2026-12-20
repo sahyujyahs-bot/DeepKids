@@ -31,7 +31,7 @@
     "Your voice starts in your throat, where two small folds vibrate as air passes between them."
    ],
    "one_view": "That sounds begin with vibrations is measured and agreed.",
-   "art": "A drum with grains of rice jumping on the skin, and a blurred rubber band stretched over a box.",
+   "art": "A drum with grains of rice jumping on the skin with small motion lines, and beside it a blurred rubber band stretched over a box being plucked, with small curved arrows to and fro. Labels: drum, rubber band.",
    "context": "This card says what a vibration is, so that the next cards can follow the vibration on its journey.",
    "perspectives": [],
    "tier": "req"
@@ -128,7 +128,7 @@
     "Cupping a hand behind your ear gathers more of a faint sound, as an elephant's large ear flap does."
    ],
    "one_view": "How sound spreads and is absorbed is measured and agreed.",
-   "art": "Two rooms side by side: a bare room with sound lines bouncing everywhere, and a furnished room with sound lines sinking into curtains and cushions.",
+   "art": "Two rooms side by side: left, a bare room with sound lines bouncing everywhere between hard walls, and right, a furnished room with curtains and cushions where sound lines sink in and fade. Labels: bare room, soft room.",
    "context": "This card explains the two reasons a sound gets fainter: spreading out and being absorbed.",
    "perspectives": [],
    "tier": "rec"
@@ -168,7 +168,7 @@
     "A megaphone, which is a cone held to the mouth, sends more of the voice in one direction, so the voice sounds louder there."
    ],
    "one_view": "Loudness and how to measure it are agreed among scientists.",
-   "art": "A steel plate tapped gently with small waves, and the same plate struck hard with large waves, with a simple decibel scale beside them.",
+   "art": "A steel plate tapped gently with a small hammer showing small waves, and the same plate struck hard showing large waves, with a simple vertical loudness scale beside them with a low and a high mark.",
    "context": "This card says what makes a sound loud or soft, and names the unit for loudness.",
    "perspectives": [],
    "tier": "rec"
@@ -193,7 +193,7 @@
      "explanation": "Musicians name pitches sa, ri, ga, ma, pa, da, ni. The singer chooses where sa sits, and every other note is placed by ear from it. Science counts shakes each second. Music listens for how the notes fit together."
     }
    ],
-   "art": "A mosquito with tight, close waves beside a big drum with wide, slow waves.",
+   "art": "A mosquito with tight close waves coming from her wings, beside a big drum with wide slow waves coming from its skin. A label fast shake, high sound under the mosquito and slow shake, low sound under the drum.",
    "context": "This card says what makes a sound high or low, and shows that pitch and loudness are different.",
    "tier": "rec"
   },
@@ -287,7 +287,7 @@
      "explanation": "Mimamsa thinkers held that sound always exists, and that speaking or striking only uncovers it for a while. Nyaya thinkers disagreed. They said that each sound is newly made and then ends."
     }
    ],
-   "art": "A tree falling in an empty forest with wavy lines spreading out, and a large question mark where a listener would stand.",
+   "art": "A tree falling in an empty forest with wavy lines spreading out from the trunk, and a large question mark where a listener would stand, with a tiny empty footprint on the ground. Soft green colours.",
    "context": "This card shows that the word 'sound' is used in two ways, and that people have argued about it for a very long time.",
    "tier": "opt"
   }
@@ -550,7 +550,7 @@
    "term": "Eardrum",
    "meaning": "A thin skin deep in the ear that shakes when a sound reaches it.",
    "example": "When a drum is struck, your eardrum shakes in the same pattern as the drum's sound.",
-   "art": "A drawing of an ear with a thin skin drawn across the ear's inside."
+   "art": "A simple cross-section drawing of an ear with the ear canal and a thin skin stretched across the inside of the canal, marked with an arrow and label eardrum, and small wavy lines entering the canal."
   },
   {
    "term": "Air",
@@ -610,7 +610,7 @@
    "term": "Reflect",
    "meaning": "To bounce back from a surface.",
    "example": "A ball reflects off a wall, and a sound reflects off a hard wall too.",
-   "art": "A ball hitting a wall and bouncing back."
+   "art": "A ball hitting a wall and bouncing back along a dotted line, with a second row of three curved sound lines hitting the wall and coming back as an echo, labels: ball, wall, echo."
   },
   {
    "term": "Echo",
@@ -640,13 +640,13 @@
    "term": "Decibel",
    "meaning": "A unit that measures how loud a sound is.",
    "example": "A whisper is a few decibels and a loud road is many more.",
-   "art": "A scale with a whisper at the bottom and a horn at the top."
+   "art": "A tall vertical scale with a whisper at the bottom marked by a tiny speech bubble and a loud horn at the top with big sound lines, with a few ticks between them. Label: decibels. Simple bold picture."
   },
   {
    "term": "Pitch",
    "meaning": "How high or low a sound is. A faster shake gives a higher pitch.",
    "example": "A mosquito's whine is high pitched and thunder is low pitched.",
-   "art": "A mosquito at the top of a ladder and thunder at the bottom."
+   "art": "A mosquito flying at the top of a tall ladder with fast tight waves coming from her wings, and a thundercloud at the bottom with slow wide waves. Labels: high pitch, low pitch."
   },
   {
    "term": "High",
@@ -664,7 +664,7 @@
    "term": "Path",
    "meaning": "The way a sound takes from where it starts to your ear.",
    "example": "A sound can take the path of the air, a table or a string.",
-   "art": "A drum and an ear with three different lines joining them."
+   "art": "A drum on the left and an ear on the right with three different lines joining them: one straight through the air, one through a long string, one through a block of wood. Labels: air, string, wood."
   },
   {
    "term": "Deaf",
@@ -676,13 +676,13 @@
    "term": "Hearing aid",
    "meaning": "A small device worn at the ear that makes sounds bigger for a person who needs more sound.",
    "example": "A hearing aid helps a grandparent hear the voices at the dinner table.",
-   "art": "A small hearing aid behind an ear."
+   "art": "A side view of an ear with a small hearing aid hooked behind it, with a thin tube going into the ear and small sound lines entering a small microphone on the hearing aid. Label: hearing aid."
   },
   {
    "term": "Hair cells",
    "meaning": "Tiny cells deep in the ear that sense shakes and send signals to the brain.",
    "example": "Hair cells in your ear sense a bell's ring and tell the brain.",
-   "art": "A drawing of tiny hairs bending inside a curled ear shape."
+   "art": "A cross-section drawing of a curled snail-shaped part of the ear with rows of tiny hairs inside bending in one direction under wavy sound lines, with small signal arrows leading out. Label: hair cells."
   },
   {
    "term": "Noise",
@@ -706,7 +706,7 @@
    "term": "Sensor",
    "meaning": "A part of a body or a machine that senses something, such as sound, heat or light.",
    "example": "The ear is a sensor for the shakes in the air.",
-   "art": "An ear with an arrow showing sound going in."
+   "art": "A simple ear drawing with a bold arrow showing sound going into the ear canal, and a small sensor symbol marked at the inner end of the canal. Labels: sound, sensor."
   }
  ],
  "games": [
@@ -1121,7 +1121,7 @@
      "think": "What else would you test to be surer? Would a machine measure it better than your ears?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"The Spoon Bell Test: does the path change the sound?\": steel spoon, about 1 metre of thin cotton string, table with a firm edge, pencil and a 30 centimetre ruler, small piece of tape, plastic zip bag with about one cup of water, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: a steel spoon tied to the middle of a one metre cotton string, a table edge with a ruler, a sealed zip bag of water, a small piece of tape and a pencil, and a sheet of paper with a results table."
   }
  ],
  "activities": [
@@ -1252,7 +1252,7 @@
      "think": "Is there a sound with nothing shaking? How would you find out?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Find the shake: five sounds, five ways to feel it\": steel tumbler, steel spoon, rubber band, steel plate, 10 grains of rice. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: a steel tumbler, a steel spoon, a rubber band, a steel plate and ten rice grains on the plate in five small groups, with small wavy lines drawn near each. Each item easy to tell apart."
   },
   {
    "id": "a2",
@@ -1350,7 +1350,7 @@
      "think": "What else could carry a shake from one cup to the other? What about a wire or a long stick?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"String telephone: does the string need to be tight?\": 2 paper or plastic cups, about 3 metres of cotton thread, pencil, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: two paper cups each with a small hole in the base and a long cotton thread running between them, a pencil, a sheet of paper and a 3 metre length marked with a tape measure. Each item clear."
   },
   {
    "id": "a3",
@@ -1453,7 +1453,7 @@
      "think": "Who else needs a quiet place, such as a baby, a dog or a person who is ill? How could you help?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Ring or hush: clap in different rooms, and make your ear-care cards\": bathroom or a bare room, 3 pieces of paper and crayons, pillow. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: a pillow, three sheets of paper with ear-care sketches, crayons in a row, and two small room drawings, a bare bathroom with tiles and a bedroom with bed and curtains. Each item easy to tell apart."
   }
  ],
  "projects": [
@@ -1712,7 +1712,7 @@
     "Hang the ticking source by a string in the middle, so it touches no wall."
    ],
    "your_turn": "Design your own quiet place and test it with the same ticking source. Draw it, count the steps and say why you think it works. A different design can be just as good.",
-   "art": "A tidy flat-lay on a plain table of everything for \"The quiet box: keep a ticking sound from reaching a listener\": shoebox or a small cardboard box with a lid, steady ticking source, pillow cover or cloth, tape and scissors, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: an open shoebox with a lid, a wind-up kitchen timer, a pillow cover, newspaper, cotton wool, a sponge and an egg tray in a row, tape, scissors, paper and a pencil. Each item easy to tell apart."
   }
  ],
  "worksheets": [

@@ -622,8 +622,8 @@
   ],
   "art": [
    "A crowded kitchen at Pongal with a pot on the stove, an aunt and an uncle each pointing at themselves, and a girl looking from one to the other.",
-   "A grandmother shelling groundnuts without looking up, saying something that makes everyone turn.",
-   "A cracked phone screen showing a dark video in which a torch beam lights a goat calmly eating a banana leaf in a kitchen.",
+   "PERSON: A grandmother sitting on a low stool shelling groundnuts into a steel plate without looking up, her mouth open mid-sentence; behind her a man in his doorway and a child turn their heads. Warm kitchen yard scene.",
+   "A cracked phone screen leaning on a table, showing a dark video: a torch beam lights a goat calmly eating a banana leaf in a kitchen corner. Phone drawn large, the cracks crossing a corner of the screen.",
    "Three people of different ages singing together with the same open mouths, and young coconut palms taller than the roof outside the window."
   ]
  },
@@ -953,13 +953,13 @@
    "term": "Testing effect",
    "meaning": "The finding that calling a memory up strengthens it more than reading the material again.",
    "example": "Saying out what was on a page works better than rereading it.",
-   "art": "A closed book and a mouth speaking."
+   "art": "Two panels. Left: an open book with eyes drawn reading it again, labelled reread. Right: the same book closed with a mouth saying words out loud and a small glowing stronger pathway in a head outline, labelled recall."
   },
   {
    "term": "Oral tradition",
    "meaning": "Knowledge kept and passed on by speaking and listening, without writing.",
    "example": "Reciters of the Vedas kept long texts exact for thousands of years.",
-   "art": "A line of reciters sitting in a circle."
+   "art": "PERSON: A circle of reciters sitting cross-legged on a mat, a palm-leaf manuscript lying unused in the middle, speech lines rising from each mouth and joining into one wavy band above them. Simple scene."
   },
   {
    "term": "External memory",
@@ -977,7 +977,7 @@
    "term": "Leading question",
    "meaning": "A question that puts an answer into the person's mind.",
    "example": "'Was the scooter red?' puts 'red' into the memory.",
-   "art": "A speech bubble with a word being dropped into a head."
+   "art": "PERSON: Two people facing each other. One asks with a speech bubble 'Was the scooter red?'; an arrow carries the word red from the bubble into a head outline of the other, where a red scooter picture forms. Labelled leading question."
   },
   {
    "term": "Smriti",

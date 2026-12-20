@@ -661,8 +661,8 @@
    "Nobody planned the spider's web, and the web works. How can that be?"
   ],
   "art": [
-   "A six-legged robot walking across red mud with three feet down in a triangle, and a small wheeled robot stuck in a rut behind it.",
-   "A wide golden web hung with raindrops between a verandah post and a coffee bush, with a dry leaf pressing one thread so that it stretches.",
+   "A six-legged robot walking across red mud with three feet down in a triangle, and a small wheeled robot tilted in a rut behind it. Green coffee bushes in the background and rain clouds.",
+   "A wide golden spider's web hung with raindrops between a verandah post and a coffee bush, with a dry leaf pressing one thread so that the thread stretches. Label: 'thread stretches'.",
    "A girl on a three-legged stool on a stone verandah beside a cane chair, looking down a muddy path towards a shed."
   ]
  },
@@ -937,7 +937,7 @@
    "term": "Vortex",
    "meaning": "A swirl of water or air.",
    "example": "Water flowing past a post breaks into vortices, first on the left and then on the right.",
-   "art": "A simple drawing for: Water flowing past a post breaks into vortices, first on the left and then on the right."
+   "art": "A top view of water flowing from the left past a round post with swirls (vortices) peeling off alternately on the left and the right in a line behind it. Labels: 'post', 'vortex', 'water flow'."
   },
   {
    "term": "Protein",
@@ -1003,7 +1003,7 @@
    "term": "Pupa",
    "meaning": "The stage between caterpillar and moth, spent inside the cocoon.",
    "example": "Eri cocoons are open at one end, so the moth can leave before the silk is spun.",
-   "art": "A simple drawing for: Eri cocoons are open at one end, so the moth can leave before the silk is spun."
+   "art": "A cut-open eri cocoon showing the open end at the tip and a moth leaving, beside an ordinary closed cocoon for comparison. Labels: 'open end', 'moth'. Plain background."
   },
   {
    "term": "DNA",
@@ -1075,7 +1075,7 @@
    "term": "Pressure",
    "meaning": "How hard something pushes on a given area.",
    "example": "Pressing your thumb on a balloon raises the pressure on the rubber under your thumb.",
-   "art": "A simple drawing for: Pressing your thumb on a balloon raises the pressure on the rubber under your thumb."
+   "art": "A balloon with a thumb pressing on its skin, and a close-up circle showing the rubber under the thumb pulled in with small arrows pushing in. Label: 'more pressure under the thumb'."
   }
  ],
  "experiments": [

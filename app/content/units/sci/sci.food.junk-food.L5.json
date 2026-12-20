@@ -892,7 +892,7 @@
    "term": "Flavourist",
    "meaning": "A chemist who mixes flavours.",
    "example": "A flavourist builds the 'tomato' or 'cheese' taste of a snack.",
-   "art": "A simple labelled drawing of this scene: A flavourist builds the 'tomato' or 'cheese' taste of a snack."
+   "art": "A laboratory bench with small glass bottles, a dropper and a strip of paper being sniffed, and beside it a packet of tomato-flavoured chips with a red tomato drawn on it. A tiny arrow from a bottle to the packet. Label: 'flavour'. No people."
   },
   {
    "term": "Microbe",
@@ -916,7 +916,7 @@
    "term": "Ultra-processed food",
    "meaning": "A factory product made mostly from parts taken out of foods, with flavours, colours and other substances that home kitchens do not use. Scientists still argue about how useful this group is.",
    "example": "Many packet snacks and fizzy drinks are called ultra-processed.",
-   "art": "A simple labelled drawing of this scene: Many packet snacks and fizzy drinks are called ultra-processed."
+   "art": "A table showing packet snacks and a fizzy-drink bottle on one side, and on the other side raw foods: a potato, a tomato and a pod of corn. A bracket over the packets with the label 'ultra-processed'. Clear flat colours."
   },
   {
    "term": "Bliss point",
@@ -928,7 +928,7 @@
    "term": "Craving",
    "meaning": "A strong wish for a particular food.",
    "example": "A craving for something salty may come on a long afternoon.",
-   "art": "A simple labelled drawing of this scene: A craving for something salty may come on a long afternoon."
+   "art": "A school bag and a clock showing mid-afternoon, with a small thought bubble above them holding a bowl of salty roasted peanuts, and a drawn empty stomach shape below. Label: 'craving'. Simple notebook style, objects only."
   },
   {
    "term": "Addiction",
@@ -940,13 +940,13 @@
    "term": "Marketing",
    "meaning": "Everything a company does to make people want and buy a product, apart from making it.",
    "example": "Bright packets, cartoons and cricket stars are marketing.",
-   "art": "A simple labelled drawing of this scene: Bright packets, cartoons and cricket stars are marketing."
+   "art": "A brightly coloured snack packet at the centre, with a cartoon face, a cricket bat and a star drawn on it, and small label arrows pointing to each: 'cartoon', 'cricketer', 'bright colours'. Plain background."
   },
   {
    "term": "Advert",
    "meaning": "A message that is paid for, to make you want something.",
    "example": "A cricketer drinking a cola in a TV advert is paid to do it.",
-   "art": "A simple labelled drawing of this scene: A cricketer drinking a cola in a TV advert is paid to do it."
+   "art": "PERSON: A television set showing a cricketer in a blue shirt holding up a bottle of cola, with a small rupee note drawn beside the screen to show he is paid. Label: 'advert'. Simple scene."
   },
   {
    "term": "Claim",
@@ -1000,7 +1000,7 @@
    "term": "Saliva",
    "meaning": "The wet liquid in the mouth that washes acid away and puts mineral back on teeth.",
    "example": "Saliva helps your teeth recover between snacks.",
-   "art": "A simple labelled drawing of this scene: Saliva helps your teeth recover between snacks."
+   "art": "A single clean tooth drawn large in cut-away, with a few small drops labelled 'saliva' washing over its surface and tiny mineral dots settling on it. A small arrow from a drop to the tooth. Calm colours."
   },
   {
    "term": "Bacteria",
@@ -1030,7 +1030,7 @@
    "term": "Sweetener",
    "meaning": "A substance that tastes sweet but holds little or no energy, used instead of sugar.",
    "example": "Many 'diet' drinks use a sweetener.",
-   "art": "A simple labelled drawing of this scene: Many 'diet' drinks use a sweetener."
+   "art": "A glass bottle of 'diet' drink beside a small pile of sugar spoonfuls and a tiny pinch of white powder drawn as the sweetener, joined by an equals-like sweet taste symbol (a smiling tongue). Labels: 'sugar', 'sweetener'."
   },
   {
    "term": "Tax",
@@ -1367,7 +1367,7 @@
      "think": "Why would a maker choose a small serving size?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Label detective: reading the back of a packet\": two packets with labels from your kitchen, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table: two packets of biscuits with their back labels turned up and lines of small print visible, a blank sheet of paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1712,7 +1712,7 @@
      "think": "If you could change one small thing about your snack pattern, what would it be, and who might help you?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Snack notes: a week of looking, with no judging\": notebook or paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table: an open notebook with a week's grid of empty boxes drawn on the page, and a pencil lying across it, with a few small snack packets and a banana at the edge. Bright, simple, clear notebook style, objects only."
   }
  ],
  "challenges": [

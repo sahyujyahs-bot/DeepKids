@@ -2293,31 +2293,31 @@
    "term": "Shell",
    "meaning": "A layer around the middle of an atom where electrons sit. The first shell holds 2 electrons, and the next two hold 8 each.",
    "example": "An oxygen atom has 2 electrons in its first shell and 6 in its second.",
-   "art": "A small centre with two rings around it, two dots on the inner ring and six on the outer ring."
+   "art": "Flat atom diagram on plain paper: a small blue centre with two thin rings round it; 2 orange dots on the inner ring and 6 on the outer ring. Label: oxygen, 2 and 6."
   },
   {
    "term": "Valence electron",
    "meaning": "An electron in the outermost shell of an atom. These are the electrons that meet other atoms and make bonds.",
    "example": "Carbon has 4 valence electrons and oxygen has 6.",
-   "art": "An atom with its outer ring of dots coloured and the inner dots left grey."
+   "art": "Two atoms side by side: carbon with 2 grey dots inside and 4 coloured outer dots, and oxygen with 2 grey dots inside and 6 coloured outer dots. Label: outer electrons."
   },
   {
    "term": "Covalent bond",
    "meaning": "A bond made when two atoms share a pair of electrons.",
    "example": "In a hydrogen molecule, H2, two hydrogen atoms share one pair of electrons.",
-   "art": "Two overlapping circles with two dots drawn in the part where they overlap."
+   "art": "Two small circles overlapping, each a hydrogen atom, with two dots drawn in the overlapping part between them. Label: shared pair, H2."
   },
   {
    "term": "Proton",
    "meaning": "A tiny particle with a plus charge in the middle of an atom. An atom has as many electrons as protons.",
    "example": "Carbon has 6 protons, so a carbon atom has 6 electrons.",
-   "art": "A small centre with six plus signs, and six dots around it."
+   "art": "A carbon atom: a small centre showing six plus signs, with 2 dots on an inner ring and 4 dots on an outer ring. Labels: 6 protons, 6 electrons."
   },
   {
    "term": "Chemical equation",
    "meaning": "A short way to write a reaction: the starting substances, an arrow, and the new substances. Each side has the same atoms.",
    "example": "2 H2 + O2 → 2 H2O says two hydrogen molecules and one oxygen molecule make two water molecules.",
-   "art": "Two balls joined to a larger ball, then an arrow, then two water molecules."
+   "art": "Left: two hydrogen molecules (each two small white balls joined) and one oxygen molecule (two red balls joined). A big arrow. Right: two water molecules, each a red ball with two small white balls. Label: 2 H2 + O2 → 2 H2O."
   }
  ],
  "experiments": [

@@ -5113,37 +5113,37 @@
    "term": "shell",
    "meaning": "A ring of space around the nucleus where electrons sit. The first shell holds 2 electrons and the next two hold 8 each.",
    "example": "Nitrogen has 2 electrons in its first shell and 5 in its second.",
-   "art": "An atom drawn as a dot with rings around it."
+   "art": "A nitrogen atom: a small centre with two rings, 2 dots on the inner ring and 5 on the outer ring. Label: nitrogen, 2 and 5."
   },
   {
    "term": "outer electron",
    "meaning": "An electron in the last shell of an atom. It is the one that takes part in bonds.",
    "example": "Sodium has 1 outer electron and chlorine has 7.",
-   "art": "The outermost ring of an atom with its dots coloured red."
+   "art": "Two atoms side by side, sodium with 1 outer dot and chlorine with 7, each outermost ring coloured red. Labels: sodium 1, chlorine 7."
   },
   {
    "term": "ion",
    "meaning": "An atom or a group of atoms with a plus or minus charge, because it has lost or gained electrons.",
    "example": "Sodium that has lost an electron is the plus ion Na⁺.",
-   "art": "An atom with a small plus or minus sign at its top right."
+   "art": "A sodium atom with a small plus sign at its top right after one outer dot has left, shown as a faint arrow going away. Label: Na plus."
   },
   {
    "term": "bond",
    "meaning": "A pair of electrons shared between two atoms, which holds the atoms together.",
    "example": "Two hydrogen atoms share one pair and make a hydrogen molecule.",
-   "art": "Two atoms with a pair of dots between them."
+   "art": "Two hydrogen atoms touching, each a small white circle, with two dots in the part between them. Label: shared pair."
   },
   {
    "term": "proton",
    "meaning": "A tiny piece in the nucleus of every atom that carries a plus charge.",
    "example": "A hydrogen atom has one proton.",
-   "art": "A small plus sign in the middle of an atom."
+   "art": "A hydrogen atom: a small centre showing one plus sign, with one ring holding one orange dot. Label: one proton."
   },
   {
    "term": "nucleus",
    "meaning": "The tiny centre of an atom, which holds its protons.",
    "example": "A nitrogen nucleus holds 7 protons.",
-   "art": "A small round centre with rings of electrons around it."
+   "art": "A tiny blue nucleus drawn enlarged with seven plus signs inside, set in the middle of a large nitrogen atom with two faint rings. Labels: nucleus, 7 protons."
   }
  ],
  "experiments": [

@@ -142,7 +142,7 @@
      "explanation": "Folding also protects the leaves from damage by heavy rain, strong wind or cold nights."
     }
    ],
-   "art": "A goat sniffing at a touch-me-not whose leaves have just folded, showing the small prickles on the stem.",
+   "art": "A goat sniffing at a touch-me-not plant whose leaves have just folded, with small prickles drawn on the stem. A small arrow points from the goat to the folded leaves. Labels: touch-me-not, prickles. Bright and simple.",
    "tier": "rec"
   },
   {
@@ -298,12 +298,12 @@
    "The touch-me-not folds fast and the moong turns slowly. How are they the same?"
   ],
   "art": [
-   "Nila lifting an upside-down steel vessel to find twelve pale, straight moong shoots in a katori.",
-   "Siddharth pointing at the shoots all leaning towards a bright kitchen window.",
-   "Nila sticking a red bindi on the side of the katori, then turning it round.",
+   "PERSON: A girl lifting an upside-down steel vessel off a katori to find twelve pale, straight moong shoots standing in the soil, with an older woman beside her at a kitchen counter. Simple scene, no detailed faces.",
+   "PERSON: A boy pointing at a katori on a kitchen counter where twelve pale green moong shoots all lean towards a bright window, with a girl at his side. Simple scene, no detailed faces.",
+   "PERSON: A girl pressing a red bindi on the side of a katori of moong shoots that faces the window glass, then turning it halfway round so the bindi faces the room. Simple scene, no detailed face.",
    "Close-up of the shoots bent into wiggly S shapes, their tips pointing at the window.",
-   "Siddharth touching the tip of a touch-me-not leaf on an empty plot, while Nila and Ammamma watch.",
-   "The three of them sitting on a low wall by a bus stop, waiting for the leaflets to open."
+   "PERSON: A boy touching the tip of a touch-me-not leaf very gently with one finger on an empty plot, while a girl and an older woman watch from beside him. The leaflets are folding in pairs. Simple scene.",
+   "PERSON: Three people, a boy, a girl and an older woman, sitting on a low wall by a bus stop, with a small touch-me-not plant at their feet waiting for its leaflets to open. Simple scene, no detailed faces."
   ]
  },
  "experiments": [
@@ -1319,7 +1319,7 @@
      }
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Turn the Pot: a week with a windowsill plant\": potted plant that lives by a window or on a balcony, bindi or a small sticker, phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: a potted plant on a windowsill with a red bindi stuck on its pot on the window side, a phone beside it, a sheet of paper with a table of days and a pencil. Window light from the left. Each item clear."
   }
  ],
  "challenges": [
@@ -1412,7 +1412,7 @@
      }
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Straight Shoots by a Window\": cup of young moong shoots, white paper or card, kitchen foil, steel plate, small cardboard box, sticky tape and scissors. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: a cup of young moong shoots, a sheet of white paper, kitchen foil, a steel plate, a small cardboard box with a window cut in it, a roll of sticky tape and scissors. Each item easy to tell apart."
   }
  ],
  "worksheets": [

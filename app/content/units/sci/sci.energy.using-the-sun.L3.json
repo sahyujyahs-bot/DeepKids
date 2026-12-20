@@ -359,7 +359,7 @@
      "explanation": "They count the mining, making, transport and waste. Even so, solar electricity harms the air many times less than coal electricity. But they warn that old panels will pile up as waste unless recycling is planned now."
     }
    ],
-   "art": "A wide solar park in a desert with a great Indian bustard flying near power lines on one side and a herder with goats on the other, and in a corner a house with panels on its roof.",
+   "art": "A wide solar park in a desert with a great Indian bustard flying near power lines on one side and a herder with goats on the other, and in a corner a small house with panels on its roof.",
    "context": "This card looks honestly at what solar energy costs, and at the people and other beings who pay for it.",
    "tier": "opt"
   },
@@ -749,7 +749,7 @@
    "term": "watt",
    "meaning": "A measure of how fast energy arrives or is used.",
    "example": "A small LED bulb uses about 10 watts. Noon sunlight brings about 1,000 watts to every square metre of ground.",
-   "art": "A small LED bulb marked 10 W beside a bright terrace square marked 1,000 W."
+   "art": "A small LED bulb marked 10 W standing beside a bright terrace square in full sun marked 1,000 W. The terrace square is much larger than the bulb. Notebook style. Labels: 10 W, 1,000 W."
   },
   {
    "term": "square metre",
@@ -821,7 +821,7 @@
    "term": "solar water heater",
    "meaning": "A rooftop device that heats water with sunlight and keeps the hot water in a wrapped tank.",
    "example": "Many homes in Bengaluru and Pune get their bathing water from a solar water heater on the roof.",
-   "art": "A slanted rooftop panel with glass tubes and a round tank across the top."
+   "art": "A slanted rooftop panel with a row of glass tubes running down it, and a round wrapped tank lying across its top. Blue sky and a flat roof edge. Label: solar water heater."
   },
   {
    "term": "electricity",
@@ -851,7 +851,7 @@
    "term": "silicon",
    "meaning": "A grey material made from quartz sand. It is used in solar cells and in computer chips.",
    "example": "Most sand on the beach holds quartz, the mineral that silicon is made from.",
-   "art": "A handful of sand beside a shiny grey slice of silicon."
+   "art": "A handful of pale quartz sand heaped on one side. Beside it, a shiny grey slice of silicon with a mirror finish. A small arrow points from the sand to the slice. Label: silicon."
   },
   {
    "term": "solar panel",
@@ -881,7 +881,7 @@
    "term": "solar park",
    "meaning": "A large area covered with solar panels that send electricity into the wires of a region.",
    "example": "Bhadla Solar Park in the Thar desert of Rajasthan covers about 56 square kilometres.",
-   "art": "Rows and rows of solar panels on flat desert land under a bright sky."
+   "art": "Rows and rows of solar panels on flat desert land under a bright sky, running to the horizon, with a few low shrubs between them and a thin wire pole. Label: solar park."
   },
   {
    "term": "basking",
@@ -911,7 +911,7 @@
    "term": "neutrino",
    "meaning": "A very tiny particle made in the Sun's centre that passes through almost everything.",
    "example": "About 6,000 crore neutrinos from the Sun pass through your fingernail every second, and you feel none of them.",
-   "art": "A fingernail with faint dotted lines passing straight through it."
+   "art": "A fingernail drawn large at the end of a fingertip, with faint dotted lines passing straight through it from the Sun side to the other side. Tiny dots show particles. Label: neutrinos."
   },
   {
    "term": "eclipse",
@@ -929,7 +929,7 @@
    "term": "fossil fuel",
    "meaning": "A fuel such as coal, oil or gas that formed from the remains of living beings buried for millions of years.",
    "example": "Cooking gas in a cylinder is a fossil fuel. It holds sunlight that plants caught long ago.",
-   "art": "A gas cylinder beside a plant with an arrow from the Sun to the plant."
+   "art": "A cooking gas cylinder standing beside a green plant. A long arrow runs from the Sun to the plant, and another arrow from the plant to the cylinder. Notebook style. Label: fossil fuel."
   },
   {
    "term": "ultraviolet",
@@ -941,7 +941,7 @@
    "term": "chloroplast",
    "meaning": "A tiny green part inside a plant cell. It uses light to make sugar from air and water.",
    "example": "The green of a leaf is the colour of the chloroplasts inside its cells.",
-   "art": "A cut leaf with one cell enlarged to show small green ovals inside."
+   "art": "A leaf shown cut open, with one cell enlarged in a zoom circle. Inside the cell, many small green ovals are drawn with a pale outline. Notebook style. Label: chloroplast."
   },
   {
    "term": "pigment",

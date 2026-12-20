@@ -965,7 +965,7 @@
    "term": "Sarpanch",
    "meaning": "The head of a gram panchayat, also called a president or pradhan.",
    "example": "The sarpanch chairs the panchayat meeting.",
-   "art": "A simple labelled drawing that shows sarpanch as in the example."
+   "art": "PERSON: A woman sarpanch seated at the head of a village meeting under a tree, with villagers sitting on mats and a small board reading 'gram panchayat'. Label: 'sarpanch'."
   },
   {
    "term": "Ward",
@@ -989,13 +989,13 @@
    "term": "Mayor",
    "meaning": "The head of a municipal corporation.",
    "example": "The mayor chairs the council of a big city.",
-   "art": "A simple labelled drawing that shows mayor as in the example."
+   "art": "PERSON: A mayor in a formal sash seated at the head of a council room table, with councillors on each side and a city skyline in the window. Label: 'mayor'."
   },
   {
    "term": "Councillor",
    "meaning": "A person elected by one ward to a town or city council.",
    "example": "A councillor speaks for her ward.",
-   "art": "A simple labelled drawing that shows councillor as in the example."
+   "art": "PERSON: A councillor standing and speaking to a council meeting while holding up a map of her ward, with other seated councillors listening. Label: 'councillor'."
   },
   {
    "term": "Fundamental Right",

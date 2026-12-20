@@ -27,19 +27,19 @@
    "term": "Chemical reaction",
    "meaning": "A change in which substances turn into new substances. The atoms stay the same, but they end up with new partners.",
    "example": "Lemon juice and hot milk react. They make curds and whey, which are new substances.",
-   "art": "Two cups labelled 'before' pouring into one bowl labelled 'after', with the contents of the bowl looking different from both cups."
+   "art": "Two cups labelled BEFORE, one holding milk and one holding lemon juice, pouring into one bowl labelled AFTER. The bowl holds white lumps floating in pale liquid, looking different from both cups."
   },
   {
    "term": "Reactant",
    "meaning": "A substance that you start with in a reaction. It is used up as the reaction goes on.",
    "example": "In making curds, the reactants are the milk protein and the acid in lemon juice. In 2 H2 + O2 → 2 H2O, hydrogen and oxygen are the reactants.",
-   "art": "A glass of milk and half a lemon on the left of an arrow."
+   "art": "On the left, a steel glass of white milk and half a lemon on a plate, with a big arrow pointing right toward an empty space. These are the starting substances. Label: REACTANTS."
   },
   {
    "term": "Product",
    "meaning": "A new substance that a reaction makes.",
    "example": "When plaster of Paris sets, the product is a hard solid called gypsum.",
-   "art": "An arrow pointing to a hard white block that has been tipped out of a paper cup."
+   "art": "A big arrow pointing from the left to a hard white block, shaped like a paper cup, tipped out of a cup onto a plate. The block is smooth and solid with chalky edges. Label: PRODUCT."
   },
   {
    "term": "Bond",
@@ -63,49 +63,49 @@
    "term": "Swapping reaction",
    "meaning": "A reaction in which substances exchange parts. Chemists also call it a displacement reaction.",
    "example": "Soap and vinegar swap parts. They make a white fatty solid and a salt that stays dissolved. An iron nail also takes the place of copper in copper sulphate: Fe + CuSO4 → Cu + FeSO4.",
-   "art": "Two pairs of dancers on the left of an arrow, and the same four dancers with changed partners on the right."
+   "art": "Left, two pairs of partners joined hand in hand, a pair of circles marked A-B and C-D. A big arrow. Right, the same four circles with new partners, A-D and C-B. Label: SWAP."
   },
   {
    "term": "Burning",
    "meaning": "A fast reaction between a fuel and oxygen that gives out heat and light. Chemists also call it combustion.",
    "example": "Candle wax burns with oxygen from the air and makes carbon dioxide and water. Propane in cooking gas does the same: C3H8 + 5 O2 → 3 CO2 + 4 H2O.",
-   "art": "A candle flame with arrows of air coming in at the base and arrows of gas rising from the top."
+   "art": "A single candle flame in the middle: thin arrows of air curving in at the base of the flame, and wavy arrows of gas rising from the top. A small wax candle below. Labels: AIR IN, GAS OUT."
   },
   {
    "term": "Fuel",
    "meaning": "A substance that can burn. Most fuels contain carbon and hydrogen.",
    "example": "Wax, wood, cooking gas, petrol and dry leaves are fuels.",
-   "art": "A candle, a small pile of firewood, a gas cylinder and a dry leaf in a row."
+   "art": "Four fuels in a row on a table: a candle, a small pile of firewood, a red gas cylinder and a dry leaf. Each stands clear of the others. Label: FUELS."
   },
   {
    "term": "Precipitate",
    "meaning": "A solid that forms inside a liquid during a reaction. It forms because one product does not dissolve in water.",
    "example": "The white bits that appear when vinegar is added to soap water are a precipitate.",
-   "art": "A clear glass of liquid with a cloud of white specks forming in the middle and settling slowly."
+   "art": "A clear glass of liquid at the centre. Inside, a cloud of white specks forms in the middle and some settle slowly to the bottom of the glass. A few specks drawn falling. Label: PRECIPITATE."
   },
   {
    "term": "Curds",
    "meaning": "The soft white solid that comes out of milk when an acid is added. Curds are mostly milk protein and fat.",
    "example": "Paneer is made by pressing the curds from hot milk and lemon juice.",
-   "art": "A cloth strainer holding soft white lumps over a steel bowl."
+   "art": "A cloth strainer held over a steel bowl, with soft white lumps of curds sitting in the cloth. A few drops of thin liquid fall into the bowl below. Label: CURDS."
   },
   {
    "term": "Whey",
    "meaning": "The thin, pale yellow-green liquid left after the curds come out of milk. It is mostly water, with milk sugar and minerals.",
    "example": "After paneer is strained, the liquid left in the bowl is whey.",
-   "art": "A steel bowl of thin, pale yellow-green liquid beside a strainer of white curds."
+   "art": "A steel bowl holding thin, pale yellow-green liquid, with a cloth strainer of white curds placed beside the bowl. A small arrow points to the liquid. Label: WHEY."
   },
   {
    "term": "Casein",
    "meaning": "The main protein in milk. It floats in milk as tiny clusters that are too small to see.",
    "example": "Lemon juice makes the casein clusters stick together, and they become curds.",
-   "art": "A circle showing a zoomed-in view of milk, with many tiny round clusters floating apart from each other."
+   "art": "A glass of milk with a circle zooming into it: inside the circle, many tiny round clusters float well apart from each other in a thin liquid. Each cluster is a pale round blob. Label: CASEIN."
   },
   {
    "term": "Used up",
    "meaning": "A reactant is used up when none of it is left to react. Then the reaction stops.",
    "example": "Once all the casein has become curds, more lemon juice makes no more curds.",
-   "art": "An empty cup beside a half-full cup, with a full stop sign between them."
+   "art": "An empty cup standing beside a half-full cup, with a red stop sign drawn between them. A little arrow from the half-full cup is crossed out. The cups are the same size. Label: USED UP."
   },
   {
    "term": "Plaster of Paris",
@@ -123,37 +123,37 @@
    "term": "Atom",
    "meaning": "The tiny piece that every substance is made of. It has a nucleus with protons, and electrons in shells around it.",
    "example": "A water molecule is made of one oxygen atom and two hydrogen atoms.",
-   "art": "A ball in the middle with small dots circling it in rings."
+   "art": "A flat atom diagram: a small ball in the middle marked with plus signs, and thin rings around it holding tiny dots, with a few dots on each ring. The centre is tiny next to the rings. Label: ATOM."
   },
   {
    "term": "Electron",
    "meaning": "A tiny piece of an atom with a minus charge. It moves around the nucleus, and the outer ones make the bonds.",
    "example": "In water, the oxygen shares two of its electrons, one with each hydrogen.",
-   "art": "One small dot on the outer ring of a drawn atom."
+   "art": "An atom diagram with a small centre and two rings. On the outer ring one dot is drawn bigger and bright with a minus sign, and another atom touches it. Label: ELECTRON."
   },
   {
    "term": "Shell",
    "meaning": "A ring of places around the nucleus where electrons sit. The first holds 2, the second 8 and the third 8 for the first twenty elements.",
    "example": "Oxygen has 8 electrons: 2 in the first shell and 6 in the second.",
-   "art": "Rings around a nucleus, with 2 dots in the first ring and 6 in the second."
+   "art": "An oxygen atom diagram: a small centre with two rings around it. The inner ring holds 2 dots and the outer ring holds 6 dots. Labels: 2, 6."
   },
   {
    "term": "Outer electron",
    "meaning": "An electron in the outermost shell of an atom. Chemists also call it a valence electron. It decides how the atom bonds.",
    "example": "Sodium has 1 outer electron, so it gives it away easily. Chlorine has 7, so it takes 1.",
-   "art": "A drawn atom with its outer ring of dots coloured red."
+   "art": "A flat atom diagram: a small centre, an inner ring of grey dots and an outer ring whose dots are coloured red. An arrow points to the red dots. Label: OUTER ELECTRONS."
   },
   {
    "term": "Ion",
    "meaning": "An atom with a charge, because it has lost or gained electrons. It has plus charge if it lost electrons, and minus charge if it gained them.",
    "example": "Calcium loses 2 electrons and becomes the ion Ca2+, which makes hard water.",
-   "art": "A calcium atom with two outer dots flying away, then the same atom marked 2 plus."
+   "art": "A calcium atom with two outer dots flying away on arrows, then a second drawing of the same atom without them, marked 2+ at its top right. Plus signs on the centre. Labels: Ca, Ca2+."
   },
   {
    "term": "Molecule",
    "meaning": "A group of atoms joined by shared pairs of electrons, which acts as one piece.",
    "example": "A water molecule is one oxygen and two hydrogens. A carbon dioxide molecule is one carbon and two oxygens.",
-   "art": "Three balls joined by short sticks, as a model of water."
+   "art": "A water model made of three balls joined by short sticks: one big red ball in the middle and two small white balls, bent like a boomerang. Labels: O, H, H."
   }
  ],
  "explanations": [
@@ -1839,7 +1839,7 @@
   ],
   "art": [
    "A girl of nine in a dim shed with six tied gunny sacks, rain dripping through one corner of the palm-leaf roof.",
-   "Two clay pots side by side on the ground: in one a white lump sits still in water, in the other a lump is cracking apart under a cloud of steam.",
+   "Two clay pots side by side on sandy ground. In the left pot a white lump sits still in water. In the right pot a white lump is cracking apart, with steam rising from the water around it.",
    "A large mason jumping back from a steaming pot with a coconut shell in his hand, while a girl and her grandmother watch.",
    "A girl with her palm flat on a white plastered wall at dusk, with a small round kiln glowing behind her and the sea beyond."
   ]

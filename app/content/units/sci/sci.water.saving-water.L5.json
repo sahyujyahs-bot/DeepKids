@@ -627,9 +627,9 @@
    "The storks and the fish have no voice at the meeting. Should the meeting think of them, and how?"
   ],
   "art": [
-   "Two girls sitting at the far ends of one school bench, looking away from each other.",
+   "PERSON: Two girls sitting at the far ends of one school bench in a classroom, each looking away from the other, with a gap between them and a window showing a dry tank outside.",
    "A tall woman with an iron key at her waist, her hand on an old stone overflow wall topped with a row of sandbags, a dry cracked channel below and two girls watching.",
-   "A chain of tanks stepping down a gentle slope into the distance, with painted storks wading in the nearest one."
+   "A chain of tanks stepping down a gentle slope into the distance, each with a stone overflow wall, and painted storks wading in the nearest tank. Green fields below the lowest tank, soft evening light."
   ]
  },
  "how_we_found_out": {
@@ -1156,7 +1156,7 @@
    "term": "Sewage",
    "meaning": "Used water that carries waste from toilets.",
    "example": "A treatment plant cleans sewage before the water is released.",
-   "art": "A pipe leading from a toilet to a plant."
+   "art": "A toilet pipe running underground to a sewage treatment plant with three tanks in a row, and a clean water pipe leaving to a river. Labels: 'sewage', 'treatment plant', 'clean water'."
   },
   {
    "term": "Treatment plant",

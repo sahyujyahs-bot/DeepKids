@@ -33,31 +33,31 @@
    "term": "Germination percentage",
    "meaning": "Out of every 100 seeds you test, the number that sprout. A packet that says 80 percent means that 80 of every 100 seeds sprouted in the seller's test.",
    "example": "If 24 of 30 moong seeds sprout, that is 80 of every 100, or 80 percent.",
-   "art": "A grid of 100 small circles with 80 of them coloured green and 20 left empty."
+   "art": "A grid of 100 small circles, 10 by 10, with 80 coloured green and 20 left empty. Beside it, a seed packet labelled 80 percent. Labels: sprouted, did not sprout."
   },
   {
    "term": "Germination rate",
    "meaning": "How fast seeds sprout. Seeds with a fast rate show roots early. Seeds with a slow rate take many days.",
    "example": "Moong in a warm kitchen has a fast rate. Tamarind has a slow rate.",
-   "art": "Two clocks, one showing moong sprouting after one day and one showing tamarind sprouting after many days."
+   "art": "Two clock faces side by side. Left: a moong sprout with a white root beside a clock showing one day passed. Right: a tamarind seed, still unsprouted, beside a clock showing many days passed. Labels: fast, slow."
   },
   {
    "term": "Dormancy",
    "meaning": "When a seed is alive and has water, warmth and air, but still does not sprout. The seed is holding back until the right sign comes.",
    "example": "Apple seeds are dormant until they have been through weeks of cold.",
-   "art": "A seed lying in damp soil, with a closed padlock drawn on the seed coat."
+   "art": "A seed lying in damp soil with water drops, a warm sun and air arrows around it, and a closed padlock drawn on its coat. The seed has not sprouted. Label: holding back."
   },
   {
    "term": "Scarification",
    "meaning": "Rubbing, scratching or thinning a hard seed coat so that water can get in. The word comes from scar.",
    "example": "Rubbing a tamarind seed on rough sandpaper lets water in.",
-   "art": "A tamarind seed being rubbed on a nail file, with a dull patch on its shiny coat."
+   "art": "A tamarind seed held on a rough nail file, with a dull rubbed patch on its glossy brown coat and a few fine scrapings below. An arrow shows water drops now passing through the patch. Label: scarification."
   },
   {
    "term": "Cold chill",
    "meaning": "A spell of cold that some seeds need before they will wake. Scientists call it stratification.",
    "example": "Apple seeds wake much better after weeks in a cold place such as a fridge.",
-   "art": "Apple seeds in a damp tissue inside a bag on a fridge shelf."
+   "art": "Apple seeds resting in a damp tissue folded inside a clear zip bag, placed on a fridge shelf. A small thermometer shows cold; a small label says weeks. Label: cold chill."
   },
   {
    "term": "Hormone",
@@ -87,7 +87,7 @@
    "term": "Chlorophyll",
    "meaning": "The green substance in leaves that catches sunlight so the plant can make food.",
    "example": "A seedling grown in the dark has almost no chlorophyll, so they are pale.",
-   "art": "A magnified green leaf cell with many small green discs inside."
+   "art": "A magnified green leaf cell with many small green discs inside it. One disc is circled in a magnified bubble with sun rays falling on it. Label: chlorophyll."
   },
   {
    "term": "Pale search seedling",
@@ -99,31 +99,31 @@
    "term": "Sample",
    "meaning": "A small part that stands for a bigger whole. A bigger sample gives a steadier answer.",
    "example": "A seed lab tests 400 seeds to say how well a whole sack will sprout.",
-   "art": "A handful of seeds taken out of a big sack and set on a tray."
+   "art": "A big open jute sack of seeds on the left. A small handful taken out and spread on a steel tray on the right, with an arrow from sack to tray. Labels: whole sack, sample."
   },
   {
    "term": "Moisture content",
    "meaning": "How much of a seed's weight is water. A dry seed in a jar might be about one-tenth water.",
    "example": "Chana kept in a damp monsoon kitchen slowly takes in water, and the moisture content of the chana rises.",
-   "art": "A seed with a small water drop drawn inside the seed, and a scale beside the seed showing a percentage."
+   "art": "A seed drawn as a cross-section with a small blue water drop inside it, and beside it a scale marked with a percentage. A dry chana jar stands near, labelled dry seed."
   },
   {
    "term": "Seed bank",
    "meaning": "A safe store of many kinds of seeds, kept dry and cold so that they stay alive for many years.",
    "example": "India has a national seed bank in New Delhi. Farmers like Rahibai Popere keep village seed banks of old local crops.",
-   "art": "A cold room with rows of labelled jars and packets on steel shelves."
+   "art": "A cold room with rows of labelled jars and sealed packets on steel shelves, a small frost symbol on the wall and a thermometer. Labels: seed bank, cold and dry."
   },
   {
    "term": "Dry-keeping seed",
    "meaning": "A seed that stays alive when dried and kept cold. Scientists call this an orthodox seed.",
    "example": "Moong, chana, wheat and rice can be dried and stored for years.",
-   "art": "A jar of dry chana on a shelf, with a calendar showing many years."
+   "art": "A sealed glass jar of dry chana on a shelf, with a calendar beside it showing many years of pages. A snowflake sign shows it is cold and dry. Labels: dry-keeping seed, years."
   },
   {
    "term": "Wet-keeping seed",
    "meaning": "A kind of seed that dies on drying out, so these seeds must be sown fresh. Scientists call this a recalcitrant seed.",
    "example": "Jackfruit and cocoa seeds are wet-keeping seeds.",
-   "art": "A jackfruit seed in damp soil, and a shrivelled dried one beside the first with a cross."
+   "art": "Two panels. Left: a fresh jackfruit seed in damp soil with a small sprout. Right: a shrivelled dried one beside it with a red cross. Labels: sown fresh, dried and dead."
   }
  ],
  "explanations": [
@@ -494,7 +494,7 @@
    "A girl in a mud-walled village in the Thar desert, kneeling in sand beside a row of yellow seedlings and holding up a single plump bajra seed.",
    "A steel plate on a windowsill with a damp cloth and thirty bajra seeds, some with white tails, and a cat watching.",
    "A field of dune sand after the first rain, with thin green blades in rows and a farmer in a turban standing at the edge.",
-   "The same field after the second rain, wet and dark, with a few new green blades pushing up between brown dead ones."
+   "The same field of Thar desert sand after the second rain, wet and dark brown, with a few bright new green bajra blades pushing up between the dry, fallen brown ones. A low sandy horizon."
   ]
  },
  "games": [
@@ -3996,7 +3996,7 @@
    "If a group needs its slow members as well as its quick ones, is 'late' a fair word?",
    "Are the thirty seeds on your plate thirty separate seeds, or one crop that wakes in thirty ways?"
   ],
-  "art": "A plate of thirty seeds in three rows, with white tails growing longer from the first row to the last, and a long line joining them like a slanted staircase."
+  "art": "A plate of thirty bajra seeds in three rows. Seeds in the first row have short white tails, the second longer, the third the longest. A slanted line joins the three rows like a staircase going up. Labels: early, later, last."
  },
  "how_we_found_out": {
   "story": "Many people once thought that a seed which had not sprouted by the end of the season was dead, and that a field cleared of weeds was clean. Charles Darwin, an English naturalist, tested this in a simple way. He took three spoonfuls of mud from the edge of a pond and kept the mud covered in his study. He sowed nothing in it. Over six months, he pulled up each plant that grew from the mud and counted them. He counted 537 plants, of many kinds, from only three spoonfuls. The mud was full of seeds that had been lying there alive and waiting, some for a long time. He wrote this in his book On the Origin of Species, published in 1859. It showed that a seed which does not sprout is often not dead. The seed is waiting for their sign. Seed scientists now call this hidden store of seeds in the soil a soil seed bank.",

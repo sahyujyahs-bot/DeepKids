@@ -118,7 +118,7 @@
    ],
    "perspectives": [],
    "one_view": "This follows from the definitions. It matters because most real disagreements are about what to count.",
-   "art": "A kabaddi match with three small scoreboards above it: points (one team up, one down), fitness (both up), and bruises (both down).",
+   "art": "PERSON: A kabaddi match on a court with two teams. Above it three small scoreboards: points, with one team up and one down; fitness, with both up; bruises, with both down. Each scoreboard has simple arrows.",
    "context": "This card warns that 'zero-sum' is only true of a chosen count, which the later cards use again and again.",
    "tier": "opt"
   },
@@ -210,7 +210,7 @@
    ],
    "perspectives": [],
    "one_view": "These partnerships are measured and agreed. Whether they are as friendly as they look is the next card.",
-   "art": "A cut-away of soil showing a tree root wrapped in fine fungal threads with sugar arrows going down and mineral arrows going up, and beside it a dal plant with small round lumps on the roots.",
+   "art": "A cut-away of soil showing a tree root wrapped in fine fungal threads, with sugar arrows going down and mineral arrows going up. Beside it a dal plant with small round lumps on its roots.",
    "context": "This card gives the biological word for a win-win between species, with examples from Indian fields and trees.",
    "tier": "req"
   },
@@ -252,7 +252,7 @@
    ],
    "perspectives": [],
    "one_view": "The bacterial origin of mitochondria and chloroplasts is supported by their DNA and is accepted across biology.",
-   "art": "A large round cell taking in a small rod-shaped bacterium, then a second picture of the same cell with many bean-shaped mitochondria inside.",
+   "art": "A large round cell taking in a small rod-shaped bacterium on the left, then on the right the same cell with many bean-shaped mitochondria inside. A curved arrow joins the two pictures. Labels: two billion years ago, now.",
    "context": "This card shows that the cells of every animal and plant are the result of an ancient win-win.",
    "tier": "opt"
   },
@@ -332,7 +332,7 @@
    ],
    "perspectives": [],
    "one_view": "This is standard physics and biology. It is here because people often think win-win must mean getting something from nothing.",
-   "art": "The Earth with a broad arrow of sunlight coming in and a broad arrow of heat going out, and in between a tree and a fungus passing small parcels to each other.",
+   "art": "The Earth as a ball with a broad yellow arrow of sunlight coming in and a broad orange arrow of heat going out. In between, a tree and a fungus passing small parcels to each other with short arrows. Label: sunlight in, heat out.",
    "context": "This card joins the two halves of the lesson: strict balance in physics and growing totals among living beings.",
    "tier": "req"
   },
@@ -382,7 +382,7 @@
      "explanation": "A king's neighbour is his natural enemy, and the neighbour's neighbour is his natural friend. Power is a fixed quantity that rulers divide."
     }
    ],
-   "art": "Two paintings of the same forest side by side: one showing chases and fights, the other showing shared nests, grooming and roots joined underground.",
+   "art": "Two paintings of the same forest side by side. Left: animals chasing and fighting among trees. Right: animals sharing a nest, grooming each other, and tree roots joined underground by white fungal threads. Labels: fight, partnership.",
    "context": "This card gives the long argument over whether struggle or cooperation describes the world better.",
    "tier": "opt"
   },
@@ -545,7 +545,7 @@
   ],
   "art": [
    "A mango stall at a village market with a woman seller, a girl helper and a customer holding a mango to his nose.",
-   "A small sum written on a scrap of paper: 40 + 30 = 70, with a mango beside it.",
+   "A small sum written on a scrap of paper: 40 + 30 = 70, with a ripe mango lying beside it on a wooden stall. The paper is slightly crumpled with a pencil next to it.",
    "A girl holding up a stringy yellow mango stone, with a faint row of a bat, a monkey and an elephant behind her each carrying a mango."
   ]
  },
@@ -724,13 +724,13 @@
    "term": "Total",
    "meaning": "The total is the sum of what everyone holds. Adding the total before and after is how you test a game.",
    "example": "One child has 7 chana and another has 13, so the total is 20.",
-   "art": "Two piles of chana with a plus sign and the number 20."
+   "art": "Two small piles of chana on a plate: seven chickpeas on the left and thirteen on the right, with a plus sign between them. Below, an equals sign and a bracket joining both piles marked 20. Label: total."
   },
   {
    "term": "Fixed pie",
    "meaning": "A fixed pie is a total that cannot grow, so a bigger piece for one means a smaller piece for another.",
    "example": "One dosa cut into two pieces is a fixed pie.",
-   "art": "A dosa cut into two unequal pieces."
+   "art": "One round dosa drawn on a plate and cut by a curved line into two unequal pieces, a big piece and a small piece. A dotted line shows the whole circle stays the same size. Labels: bigger piece, smaller piece."
   },
   {
    "term": "Win-win",
@@ -754,7 +754,7 @@
    "term": "Negative-sum",
    "meaning": "A negative-sum game is another name for lose-lose, where the total shrinks.",
    "example": "A jammed crossing where every driver loses twenty minutes.",
-   "art": "A road crossing with cars blocking each other and a downward arrow."
+   "art": "A road crossing seen from above with cars stuck in all four lanes, nose to nose, and a long red downward arrow beside it. Each car has a small clock showing time lost. Label: everyone loses."
   },
   {
    "term": "Swap",
@@ -766,7 +766,7 @@
    "term": "Trade",
    "meaning": "Trade is the exchange of things between people, usually in a market or shop.",
    "example": "A seller of mangoes and a buyer who wants mangoes trade rupees for fruit.",
-   "art": "A mango seller and a buyer at a stall."
+   "art": "PERSON: A mango stall at a market with a pile of yellow mangoes in a basket. A seller sits behind it and a buyer stands in front holding out a rupee note, with a mango passing the other way. Two small arrows between them."
   },
   {
    "term": "Cooperation",
@@ -778,7 +778,7 @@
    "term": "Game theory",
    "meaning": "Game theory is the mathematics of choices where your result depends on what other people choose.",
    "example": "If you share a snack only if your friend does, your result depends on your friend's choice. Mathematicians call that a game.",
-   "art": "Two players across a table, each with a hidden choice."
+   "art": "PERSON: Two players sit at a table facing each other, each with a hand hidden under a cloth, so their choice is a secret. A question mark floats above each cloth. Simple flat drawing. Label: your result depends on theirs."
   },
   {
    "term": "Prisoner's dilemma",
@@ -790,7 +790,7 @@
    "term": "Repeated game",
    "meaning": "A repeated game is one that the same players play again and again, so each choice affects how the other treats you next time.",
    "example": "Two neighbours who see each other every day.",
-   "art": "Two neighbours greeting each other over a fence on several days."
+   "art": "PERSON: Two neighbours greeting each other with folded hands over a low fence, drawn three times in a row, with a small sun, cloud and moon above each to show different days. Simple flat scene."
   },
   {
    "term": "Tit for Tat",
@@ -802,7 +802,7 @@
    "term": "Reputation",
    "meaning": "A reputation is what other people have come to expect from you because of what you did before.",
    "example": "A shopkeeper who always gives the right change has a good reputation.",
-   "art": "A shopkeeper with a halo of coins."
+   "art": "PERSON: A small shopkeeper behind a counter with a ring of gold coins drawn like a halo around the head. A jar of change is on the counter, and a customer's hand takes the right change. Simple scene."
   },
   {
    "term": "Reciprocity",
@@ -814,49 +814,49 @@
    "term": "Mutualism",
    "meaning": "A mutualism is a lasting partnership between two different kinds of living beings, in which each gets something from the other.",
    "example": "A fungus brings water to a tree's roots and the tree gives the fungus sugar.",
-   "art": "A tree root with a fungus wrapped around the root and arrows both ways."
+   "art": "A cut-away of soil showing a tree root with fine white fungal threads wrapped around it. A curved arrow of sugar goes down from the root to the fungus, and an arrow of water goes up from the threads to the root. Label: mutualism."
   },
   {
    "term": "Fungus",
    "meaning": "A fungus is a living being such as a mushroom, a mould or a yeast. Fungi are neither plants nor animals.",
    "example": "Mushrooms after the monsoon are the fruit of a fungus who lives in the soil.",
-   "art": "A mushroom with fine threads going into the soil."
+   "art": "A mushroom on the soil surface with a thin stalk and a cap, and below the soil line a fan of fine white threads spreading into the earth in all directions. A thin line shows soil level. Label: fungus."
   },
   {
    "term": "Rhizobia",
    "meaning": "Rhizobia are bacteria who live in lumps on the roots of beans and pulses. They take nitrogen from the air and give it to the plant.",
    "example": "The lumps on the roots of a groundnut or chana plant are full of rhizobia.",
-   "art": "A root with lumps and tiny bacteria inside."
+   "art": "A cut-away of a pulse plant root, such as chana, with round pale lumps along it. One lump is cut open to show hundreds of tiny capsule-shaped bacteria inside. Labels: lump, rhizobia."
   },
   {
    "term": "Nitrogen",
    "meaning": "Nitrogen is a gas that makes up most of the air. Plants need nitrogen in a form they can use to build their bodies.",
    "example": "Rhizobia change nitrogen from the air into a form a bean plant can use.",
-   "art": "A plant with arrows from air into the root lumps."
+   "art": "A pulse plant with a thin arrow of air, labelled nitrogen, coming from the air into the round lumps on its roots under the soil. Small arrows from the lumps lead up into the plant. Label: nitrogen."
   },
   {
    "term": "Lichen",
    "meaning": "A lichen is a partnership of a fungus and a tiny alga, or sometimes a bacterium, living together as one body on a rock or tree bark.",
    "example": "The grey-green patches on an old wall or tree trunk are lichens.",
-   "art": "A tree trunk with a patch of lichen and a magnified view."
+   "art": "A close view of a tree trunk with a grey-green patch of lichen on the bark. A magnified circle beside it shows green algae cells held in white fungal threads. Labels: lichen, fungus, alga."
   },
   {
    "term": "Alga",
    "meaning": "An alga is a tiny living being who uses sunlight to make food, like a plant. Algae live in water, on rocks and inside some other beings.",
    "example": "The green slime in a pond is made of algae.",
-   "art": "A drop of pond water with tiny green algae."
+   "art": "A single drop of pond water enlarged in a circle on a dark background, with several tiny green round and chain-shaped algae floating in it. A small pond is shown at the corner for size. Label: algae."
   },
   {
    "term": "Mitochondria",
    "meaning": "Mitochondria are tiny bean-shaped parts inside most cells that release energy from food. They began as free-living bacteria.",
    "example": "Each cell in your muscle holds hundreds of mitochondria.",
-   "art": "A cell with small bean shapes inside."
+   "art": "A large oval cell shown cut open, with several small bean-shaped mitochondria inside, each with a wavy inner fold. They are drawn orange against pale cytoplasm. Label: mitochondria."
   },
   {
    "term": "Bacterium",
    "meaning": "A bacterium is a living being with one cell, too small to see without a microscope. Many bacteria are harmless or useful.",
    "example": "Bacteria in curd turn milk into curd.",
-   "art": "A magnified bacterium drawn as a small capsule."
+   "art": "A drop of curd on a spoon with a magnified circle beside it showing a few small capsule-shaped bacteria. A tiny scale bar sketch shows they are too small to see by eye. Label: bacterium."
   },
   {
    "term": "Predator",
@@ -886,13 +886,13 @@
    "term": "Energy",
    "meaning": "Energy is a number that physicists calculate for moving things, hot things, food, sunlight and fuel. Science has no final definition of what energy is. We use the word for a quantity that stays the same in every change, and nobody yet knows why it does.",
    "example": "A falling ball turns the energy of height into the energy of motion, and then into heat and sound.",
-   "art": "A ball falling from a shelf with labelled arrows."
+   "art": "A ball resting on a shelf at the top, then the same ball falling past, with labelled arrows: energy of height shrinking and energy of motion growing. The ball is drawn three times along a dotted path. Labels: height, motion."
   },
   {
    "term": "Conservation of energy",
    "meaning": "The conservation of energy is the finding that the total amount of energy stays the same in every change. Energy only passes from one thing to another or changes form.",
    "example": "When a ball falls, the total energy before and after is the same.",
-   "art": "A ball at the top and at the bottom of a drop with the same total written beside each."
+   "art": "A ball at the top of a drop and the same ball at the bottom. Beside each ball is a box with two bars: height energy and motion energy. The bars swap sizes but the total length of the two bars stays the same. Label: same total."
   },
   {
    "term": "Zero-sum thinking",
@@ -904,7 +904,7 @@
    "term": "Cooperative",
    "meaning": "A cooperative is a business or group that people own and run together, sharing the gains.",
    "example": "Anand's milk cooperative in Gujarat is owned by farmers.",
-   "art": "Farmers carrying milk cans to a collection centre."
+   "art": "PERSON: Farmers carrying shiny steel milk cans on shoulders and bicycles along a village road to a small collection centre with a sign. A cow stands behind them. Simple flat scene."
   },
   {
    "term": "Parasite",

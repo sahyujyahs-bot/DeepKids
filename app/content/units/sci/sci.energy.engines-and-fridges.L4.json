@@ -353,7 +353,7 @@
    ],
    "perspectives": [],
    "one_view": "The chemistry of CFCs and ozone was disputed by industry in the 1970s and early 1980s and is now accepted by all scientists. Molina and Rowland shared a Nobel Prize for it in 1995.",
-   "art": "The Earth seen from above the South Pole with a thin pale patch in a blue shield layer, an old fridge on a scrap heap with a wisp rising from it, and a table of delegates signing a paper.",
+   "art": "Three small scenes: the Earth seen from above the South Pole with a thin pale patch in a blue shield layer; an old fridge on a scrap heap with a wisp rising from it; a table of delegates signing a paper.",
    "context": "This card tells how the gas chosen for fridges thinned the ozone layer, who found out, and what was done.",
    "tier": "rec"
   },
@@ -528,9 +528,9 @@
    "Ilango asks where the heat went after the ice melted. Is there anywhere that heat can go and not be anywhere?"
   ],
   "art": [
-   "A round white building on a sunny beach road, with a flower seller seated by the gate beside a basket and a clay pot, and a grey air-conditioner box on a small room behind her blowing wavy hot air.",
+   "PERSON: a round white building on a sunny beach road, with a flower seller seated by the gate beside a basket of flowers and a clay pot. A grey air-conditioner box behind her blows wavy hot air.",
    "A close view of coils of white jasmine under a lifted wet cloth, with a girl's hand touching the cool underside.",
-   "A faded old-style picture of workers sawing blocks of ice from a frozen pond under bare winter trees, with a sailing ship in the distance."
+   "A faded old-style picture of workers sawing blocks of ice from a frozen pond under bare winter trees, with a sailing ship in the distance. Blocks stacked at the edge. Sepia colours."
   ]
  },
  "how_we_found_out": {
@@ -852,7 +852,7 @@
    "term": "Muscle",
    "meaning": "A part of the body that pulls and makes the body move. Muscles turn the energy of food into movement.",
    "example": "Your leg muscle pulls when you walk.",
-   "art": "A leg with a muscle drawn."
+   "art": "PERSON: a simple drawing of a bent leg with its thigh muscle shown as a red band, and a small arrow showing the muscle pulling. Beside it a bowl of rice and dal. Label: MUSCLE."
   },
   {
    "term": "Heat pump",
@@ -936,7 +936,7 @@
    "term": "Electric motor",
    "meaning": "A machine that turns electricity into movement using magnets, with no hot side and cold side.",
    "example": "A ceiling fan has an electric motor.",
-   "art": "A fan with a coil and magnet."
+   "art": "A ceiling fan, drawn with a cut-away motor in the middle that shows a coil of copper wire and a magnet. A plug lead goes up to it. Labels: COIL, MAGNET."
   },
   {
    "term": "Carbon dioxide",

@@ -62,25 +62,25 @@
    "term": "Stomach acid",
    "meaning": "A strong acid, called hydrochloric acid, that cells in the stomach wall make on purpose. It starts the digestion of protein and kills many germs that arrive with food.",
    "example": "The acid in an empty stomach is about pH 1 to 2, strong enough to sting a cut.",
-   "art": "A cut-open stomach showing a pool of acid in the middle and a thick layer of slimy mucus along the wall."
+   "art": "A cut-open stomach showing a pool of acid in the middle and a thick layer of slimy mucus along the wall. Labels: 'acid', 'mucus', 'wall'. Yellow acid, clear mucus, pink wall."
   },
   {
    "term": "Enzyme",
    "meaning": "A natural helper made by living cells that speeds up one kind of change, such as breaking food into smaller pieces. Each enzyme works best at its own pH.",
    "example": "The enzyme pepsin, in the stomach, breaks the protein in dal, egg and paneer into smaller pieces.",
-   "art": "A big protein chain being cut into small pieces by a pair of scissors labelled pepsin."
+   "art": "A big protein chain being cut into small pieces by a pair of scissors labelled 'pepsin'. The chain in colour, the cut pieces drifting away. A bowl of dal at the edge."
   },
   {
    "term": "Mucus",
    "meaning": "A thick, slippery, wet coating made by cells. Mucus protects the soft inside of the stomach, the nose and the throat.",
    "example": "The mucus in the stomach holds a little base, so the stomach wall stays close to neutral even when the middle of the stomach is full of acid.",
-   "art": "A thin slice of stomach wall with a coloured layer of mucus between the wall and the acid."
+   "art": "A thin slice of stomach wall with a coloured layer of mucus between the wall and the acid. Labels: 'acid', 'mucus', 'wall'. A small base marker in the mucus layer."
   },
   {
    "term": "Heartburn",
    "meaning": "A burning feeling in the chest that happens when stomach acid splashes up into the food pipe, which has no mucus shield.",
    "example": "A very big, oily meal can make acid splash up when you lie down straight after eating.",
-   "art": "A body outline with a food pipe and a stomach, and a few drops of acid splashing up into the pipe."
+   "art": "A body outline with a food pipe and a stomach, and a few drops of acid splashing up into the pipe. A small person-free burning mark on the chest. Labels: 'acid', 'food pipe'."
   },
   {
    "term": "Antacid",
@@ -98,49 +98,49 @@
    "term": "Bicarbonate",
    "meaning": "A gentle base, with the formula HCO3−. Cooking soda is sodium bicarbonate. Your own body also makes bicarbonate to protect the stomach wall and to neutralise acid after the stomach.",
    "example": "Fruit salt such as Eno holds bicarbonate and a dry acid. It fizzes in water, because the two meet and react.",
-   "art": "A packet of cooking soda and a tiny drawing of the stomach wall releasing bubbles of bicarbonate."
+   "art": "A packet of cooking soda beside a spoon, and a tiny drawing of the stomach wall releasing bubbles of bicarbonate on its inner side. Labels: 'cooking soda', 'bicarbonate'."
   },
   {
    "term": "Helicobacter pylori",
    "meaning": "A spiral-shaped bacterium that lives in the stomachs of more than half of all people. Most of the time it does no harm. Sometimes it causes sore patches, called ulcers.",
    "example": "Barry Marshall and Robin Warren showed in the 1980s that this bacterium causes most stomach ulcers.",
-   "art": "A spiral-shaped bacterium drawn big, burrowing into the mucus of a stomach wall."
+   "art": "A spiral-shaped bacterium drawn large, burrowing into the clear mucus layer of a stomach wall, drawn as a cut-away. Wall in pink, mucus in pale blue. Labels: 'Helicobacter pylori', 'mucus', 'wall'."
   },
   {
    "term": "Ulcer",
    "meaning": "A sore patch in the stomach wall or the first part of the small intestine, where the protective layer has worn away.",
    "example": "Some painkillers, taken often on an empty stomach, can thin the mucus until an ulcer forms.",
-   "art": "A cut-away of the stomach wall with a small crater-shaped sore in the lining."
+   "art": "A cut-away of the stomach wall with a small crater-shaped sore in the lining, the mucus layer worn away at that spot. Labels: 'ulcer', 'mucus gone'."
   },
   {
    "term": "Atom",
    "meaning": "The smallest piece of an element. It has a middle called the nucleus, with electrons moving around it.",
    "example": "One atom of hydrogen has 1 proton and 1 electron.",
-   "art": "An atom drawn as a small dot in the middle with rings around it and tiny dots on the rings."
+   "art": "An atom drawn as a small dot in the middle with two rings around it and tiny dots on the rings, as a simple diagram on a plain background. Labels: 'nucleus', 'electrons', 'shells'."
   },
   {
    "term": "Electron",
    "meaning": "A tiny particle with a minus charge that moves around the middle of an atom.",
    "example": "A chlorine atom has 17 electrons. An atom has as many electrons as protons.",
-   "art": "A nucleus with rings, and tiny dots marked minus on the rings."
+   "art": "A nucleus drawn in the middle with rings around it, and tiny dots marked with a minus sign on the rings. Labels: 'nucleus', 'electron, minus'."
   },
   {
    "term": "Shell",
    "meaning": "A layer around an atom's middle where electrons are. The first shell holds 2 electrons, the second 8, and the third up to 8 in the first 20 elements.",
    "example": "Oxygen has 8 electrons: 2 in the first shell and 6 in the second.",
-   "art": "Three rings around a nucleus with 2, 8 and 1 dots, for sodium."
+   "art": "Three rings around a small nucleus, drawn for sodium, with two dots on the inner ring, eight on the middle ring and one on the outer ring. A number beside each ring. Label: 'sodium'."
   },
   {
    "term": "Ion",
    "meaning": "An atom or group of atoms that has gained or lost electrons, so it carries a charge.",
    "example": "Chlorine gains 1 electron and becomes the chloride ion, Cl−. A hydrogen atom that loses its electron is a hydrogen ion, H+.",
-   "art": "A chlorine atom with 17 dots, next to chloride with 18 dots and a small minus sign."
+   "art": "A chlorine atom with 17 dots, next to a chloride ion with 18 dots and a small minus sign. An arrow shows one dot added. Labels: 'chlorine', 'chloride'."
   },
   {
    "term": "Molecule",
    "meaning": "Atoms joined by sharing electrons, so that they move as one piece.",
    "example": "A water molecule is 1 oxygen and 2 hydrogens, sharing 2 pairs of electrons.",
-   "art": "A water particle drawn as a big circle with two small circles on it and dots in between."
+   "art": "A water molecule drawn as a big circle with two small circles on it and dots in between them as shared pairs. Labels: 'oxygen', 'hydrogen', 'shared'."
   }
  ],
  "explanations": [
@@ -534,7 +534,7 @@
     "Butterfly pea flower tea is blue, turns purple in lemon juice and turns green in soapy water."
    ],
    "perspectives": [],
-   "art": "A dye particle drawn in two shapes with a hydrogen ion attached to one, and two glasses beside them in different colours.",
+   "art": "A dye particle drawn in two shapes, one with a hydrogen ion attached and one without, and two glasses beside them in different colours. Arrows between shapes. Labels: 'HIn', 'In-'.",
    "tier": "req",
    "more": [
     "A dye particle is far too big to draw atom by atom here, so we call it HIn. The picture below is the change of its hydrogen ion, H+, going on and coming off.",
@@ -3741,7 +3741,7 @@
    "If pure water holds acid and base in equal balance, what does it mean to call water neutral?",
    "Is a balance something that just stays still, or does it take work to keep bringing things back?"
   ],
-  "art": "A body outline split into rooms of different colours, with a glass of plain water at the centre holding equal red and blue dots."
+  "art": "A body outline split into rooms of different colours: stomach, blood, small intestine. A glass of plain water at the centre holding equal red and blue dots. Labels: 'stomach', 'blood', 'water'."
  },
  "games": [
   {

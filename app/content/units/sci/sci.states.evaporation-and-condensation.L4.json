@@ -27,49 +27,49 @@
    "term": "Evaporation",
    "meaning": "Liquid turning into gas at its surface. The fastest particles leave first.",
    "example": "A wet streak on a steel plate dries because its water evaporates.",
-   "art": "A wet streak on a plate with wavy arrows rising from it."
+   "art": "A steel plate with a wet streak on it and wavy arrows rising from the streak into the air. A faded older streak beside it, smaller. Label: evaporation."
   },
   {
    "term": "Condensation",
    "meaning": "Gas turning back into liquid, often when it touches something cooler.",
    "example": "Drops form on the underside of a pot lid when the vapour from the dal meets the cooler lid.",
-   "art": "A pot lid with drops under it, and arrows of vapour rising to meet it."
+   "art": "A cooking pot with a lid. Drops of water hang under the lid; arrows of vapour rise from the dal to meet the cooler lid. Label: condensation."
   },
   {
    "term": "Water vapour",
    "meaning": "Water as an invisible gas, mixed in the air.",
    "example": "The air in your room carries water vapour even when it feels dry.",
-   "art": "A clear room drawn with a few tiny dots floating in the air."
+   "art": "A clear room drawn from the side with a few tiny dots floating in the air, spread through the space, and nothing else visible. Label: water vapour, invisible."
   },
   {
    "term": "Volatile",
    "meaning": "A liquid is volatile if it evaporates easily and fast at normal room warmth.",
    "example": "Alcohol in hand sanitiser is volatile. Coconut oil is not.",
-   "art": "Two drops on a plate, one with many arrows rising and one with almost none."
+   "art": "Two drops on a steel plate side by side. Over the first drop, many arrows rise; over the second, almost none. Labels: warm, fast; cool, slow."
   },
   {
    "term": "Relative humidity",
    "meaning": "How full of water vapour the air is, compared with the most it can carry at its temperature. It is written as a percentage.",
    "example": "Air at 70 per cent humidity carries seven tenths of the most vapour it can carry at that temperature.",
-   "art": "A cup drawn as a tall glass filled to the 70 per cent mark with blue dots."
+   "art": "A tall glass filled to the 70 per cent mark with blue dots, a line marking 70 and a dotted line near the top marking the most it can hold. Label: 70 per cent humidity."
   },
   {
    "term": "Saturated air",
    "meaning": "Air that carries all the water vapour it can at its temperature. Its relative humidity is 100 per cent.",
    "example": "Fog forms when air near the ground becomes saturated.",
-   "art": "A glass drawn completely full of blue dots with a line marked 100 per cent."
+   "art": "A tall glass filled completely with blue dots up to a line marked 100 per cent. Label: saturated air. Small dots fill every part of the glass up to the 100 per cent line, drawn evenly, with a faint mist round the rim of the glass."
   },
   {
    "term": "Dew point",
    "meaning": "The temperature to which air must be cooled for it to become saturated. Anything colder than this gets drops of water on it.",
    "example": "If the dew point is 24 degrees, a steel glass at 20 degrees gets mist and a glass at 28 degrees stays dry.",
-   "art": "A thermometer with a mark at 24 degrees and two glasses, a cold one misted and a warm one dry."
+   "art": "A thermometer with a mark at 24 degrees, and two glasses beside it: a cold one covered in tiny drops, and a warm one dry. Labels: 20, mist; 28, dry."
   },
   {
    "term": "Boiling point",
    "meaning": "The temperature at which a liquid boils. For water it is 100 degrees Celsius at sea level and lower on a hill.",
    "example": "Water boils at about 92 degrees at Ooty, which is about 2,200 metres high.",
-   "art": "A pan of bubbling water with a thermometer reading 100 beside a hill with a thermometer reading 92."
+   "art": "A pan of bubbling water with a thermometer reading 100 beside a hill with a pan and a thermometer reading 92. Labels: sea level; Ooty."
   },
   {
    "term": "Pressure",
@@ -81,31 +81,31 @@
    "term": "Latent heat",
    "meaning": "The heat that goes into turning a liquid into a gas, or comes out when a gas turns back into a liquid. It does not change the temperature.",
    "example": "Boiling away 1 kilogram of water takes more than five times as much heat as warming it from freezing to boiling.",
-   "art": "A pan on a stove with a thermometer stuck at 100 degrees while a large flame arrow goes into the water."
+   "art": "A pan on a stove with a thermometer stuck at 100 degrees while a large flame arrow goes into the water. Water bubbles and rising steam. Label: heat goes in, temperature stays."
   },
   {
    "term": "Refrigerant",
    "meaning": "The special liquid inside a fridge or air conditioner that evaporates to take heat in and condenses to give heat out.",
    "example": "In a fridge, the refrigerant evaporates in pipes inside the cold box and condenses in pipes at the back.",
-   "art": "A loop of pipe with a cold part labelled evaporates and a warm part labelled condenses."
+   "art": "A loop of pipe drawn as an oval. A cold part on one side labelled evaporates, a warm part on the other labelled condenses. Arrows round the loop show the flow."
   },
   {
    "term": "Hygroscopic",
    "meaning": "Able to pull water vapour out of the air. Salt, sugar and jaggery are hygroscopic.",
    "example": "Table salt gets damp on a rainy day, because it pulls water from the air.",
-   "art": "A small dish of salt with tiny drops forming on the grains and dots arriving from the air."
+   "art": "A small dish of salt with tiny drops forming on the grains, and dots arriving from the damp air shown by short arrows. A rain cloud outside the window. Label: hygroscopic."
   },
   {
    "term": "Sublimation",
    "meaning": "A solid turning directly into a gas, without becoming a liquid first.",
    "example": "A camphor tablet slowly shrinks in the open without leaving any liquid.",
-   "art": "A camphor tablet with a smell shown as wavy lines rising and no puddle beneath."
+   "art": "A camphor tablet lying on a dish with wavy lines of smell rising from it, and no puddle beneath. A smaller faded tablet beside it for later. Label: sublimation."
   },
   {
    "term": "Frost",
    "meaning": "Ice that forms directly from water vapour, on a surface colder than zero degrees.",
    "example": "White frost on the walls of a freezer is made from water vapour in the air.",
-   "art": "The inside of a freezer with white feathery frost on the wall and arrows from the air."
+   "art": "The inside of a freezer with white feathery frost on the wall and arrows from the air going to it. A tray of ice below. Label: frost."
   },
   {
    "term": "Wet-bulb temperature",
@@ -117,7 +117,7 @@
    "term": "Cloud base",
    "meaning": "The flat lower edge of a cloud, where rising air has cooled to its dew point.",
    "example": "On a hot afternoon, fair-weather clouds have flat bottoms at the same height.",
-   "art": "A row of white clouds with flat dark bottoms along the same level over a green field."
+   "art": "A row of white fair-weather clouds with flat dark bottoms all along the same level, over a green field with a coconut tree. A horizontal dotted line at the base. Label: cloud base."
   }
  ],
  "explanations": [

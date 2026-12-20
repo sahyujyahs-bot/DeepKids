@@ -237,7 +237,7 @@
      "explanation": "Pig cells carry viruses in their DNA. A pig virus was found in the first heart patient. The risk of passing a new disease to people is thought to be small, but it is not zero, and it would affect people who never agreed to the trial."
     }
    ],
-   "art": "A pig standing in a clean, bare indoor pen looking towards the viewer, with a faint outline of a human heart drawn in the corner.",
+   "art": "A pig standing in a clean, bare indoor pen looking towards us, with a faint outline of a human heart drawn in the upper corner and a thin dotted arrow from the pig to the heart.",
    "context": "This card describes the trials of pig organs in people and sets out the medical and ethical arguments.",
    "tier": "opt"
   },
@@ -268,7 +268,7 @@
    ],
    "perspectives": [],
    "one_view": "These treatments are in regular use for the conditions described. Growing thicker tissues with their own blood vessels is harder and is still being worked on.",
-   "art": "A shallow laboratory dish holding a thin, glistening sheet of skin being lifted with tweezers, beside a close view of an eye with a clear cornea.",
+   "art": "A shallow laboratory dish holding a thin, glistening sheet of skin being lifted with tweezers, and beside it a close view of an eye with a clear cornea. Labels: 'skin sheet', 'cornea'.",
    "context": "This card gives two real uses of laboratory-grown tissue: skin for burns and a new surface for the eye.",
    "tier": "rec"
   },
@@ -309,7 +309,7 @@
    ],
    "perspectives": [],
    "one_view": "These treatments are approved for particular conditions. Which patient should have which treatment is decided by that person and their doctors.",
-   "art": "A drip bag of cells flowing back into a patient's arm, with a magnified view of one T cell carrying a new hook-shaped receptor.",
+   "art": "A drip bag of cells with a tube running into a patient's bent arm at a bedside, and a magnified circle showing one T cell carrying a new hook-shaped receptor. Labels: 'T cell', 'new receptor'.",
    "context": "This card describes treatments that repair or re-equip a person's own cells, with patients who went first.",
    "tier": "opt"
   },
@@ -728,7 +728,7 @@
    "term": "Scar",
    "meaning": "A quick patch of tough tissue that closes a wound, without the full form and work of the original skin.",
    "example": "A scar on a knee after a fall does not grow hair or sweat as the skin around it does.",
-   "art": "A knee with a pale scar beside normal skin."
+   "art": "A close-up of a knee: a pale, smooth, shiny scar patch with no hairs, beside normal skin with fine hairs and pores. Labels: 'scar', 'skin'."
   },
   {
    "term": "Regeneration",
@@ -812,7 +812,7 @@
    "term": "Malaria",
    "meaning": "An illness caused by a parasite carried by some mosquitoes.",
    "example": "A mosquito carries the malaria parasite from one person to another.",
-   "art": "A mosquito on an arm with a parasite drawn as a small dot."
+   "art": "A mosquito with long legs standing on a bare forearm, with a magnified circle on its mouthpart showing a tiny crescent-shaped parasite. A small red drop of blood at the bite."
   },
   {
    "term": "Trial",
@@ -836,7 +836,7 @@
    "term": "Skin graft",
    "meaning": "A thin sheet of skin taken from one place on a person's body and placed on another place, such as a burn.",
    "example": "A thin sheet from the thigh covers a burn on an arm.",
-   "art": "A thin sheet of skin lifted from a thigh and laid on an arm."
+   "art": "Two body outlines side by side: on the left a thin sheet of skin lifted from a thigh with forceps; on the right the same sheet laid over a burned patch on an arm. An arrow joins them. Label: 'skin graft'."
   },
   {
    "term": "Prosthesis",
@@ -860,7 +860,7 @@
    "term": "Organ",
    "meaning": "A body part with a particular job, such as the heart, a kidney or the liver.",
    "example": "A kidney cleans the blood.",
-   "art": "A body outline with heart, kidneys and liver marked."
+   "art": "A body outline showing the heart in red, two bean-shaped kidneys in brown and the liver in dark brown on the body's right side. Each has a small label: 'heart', 'kidneys', 'liver'."
   },
   {
    "term": "Transplant",

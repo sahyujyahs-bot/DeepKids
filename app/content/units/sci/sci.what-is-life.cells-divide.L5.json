@@ -110,7 +110,7 @@
    "term": "Necrosis",
    "meaning": "Necrosis is the death of cells by injury, such as a burn, a crush or a loss of blood supply. The cells swell and burst, and the place becomes red and sore.",
    "example": "The skin under a bad burn dies by necrosis. Nobody planned it, and the body has to clean it up.",
-   "art": "A swollen cell bursting open with its contents leaking, beside neighbouring cells that look irritated."
+   "art": "A skin patch with one cell swollen like a balloon, its wall torn and contents spilling out, in a red sore area. Neighbouring cells beside it look puffy and inflamed with a few small red dots between them. Label: 'necrosis'."
   },
   {
    "term": "Checkpoint",
@@ -188,7 +188,7 @@
     "A cell with one unattached chromosome waits at the checkpoint, sometimes for hours."
    ],
    "perspectives": [],
-   "art": "A dividing cell in which one pair of chromosomes is moving to the same side together while all the other pairs separate.",
+   "art": "A dividing cell with chromosome pairs lined up. Most pairs are being pulled apart, one chromosome to each end, but one pair is being pulled together to the same end. Spindle threads shown as fine lines. Label: 'both go to one side'.",
    "tier": "rec"
   },
   {
@@ -216,7 +216,7 @@
     "A bone marrow donor's own marrow grows back within a few weeks."
    ],
    "perspectives": [],
-   "art": "A hip bone with marrow sending out red blood cells, beside an eye seen from the front with a ring of stem cells marked around the edge of the cornea.",
+   "art": "Two panels. Left: a cut-through hip bone showing red marrow, with round red blood cells streaming out. Right: a front view of an eye with a ring of small stem cells marked at the edge of the clear cornea. Labels: 'marrow', 'cornea edge'.",
    "tier": "rec"
   },
   {
@@ -270,7 +270,7 @@
      "explanation": "A cell senses her own state and her neighbours, and decides. The colony or the body is the living being, and the cell acts as part of that being. Seen this way, the puzzle only comes from counting each cell as a separate life."
     }
    ],
-   "art": "A colony of bacteria in which one infected cell has broken apart, with a ring of healthy sister cells around the gap.",
+   "art": "A flat colony of rod-shaped bacteria in a circle. In the middle one cell has broken apart with a few pieces floating, and a ring of intact healthy sister cells around the gap. A small arrow points from the gap to the ring. Pale background.",
    "tier": "opt"
   }
  ],
@@ -430,12 +430,12 @@
    "Why did Ammini lower the water and add a slope at the end?"
   ],
   "art": [
-   "A rain-soaked back veranda in the hills of Kerala with an old bronze uruli full of water, weed and small black tadpoles.",
+   "A rain-soaked back veranda of a hill house in Wayanad, Kerala, rain falling beyond the roof edge. In the middle an old cracked bronze uruli full of water, green weed and a handful of small black tadpoles. A flat stone inside it and a saucer with a ruler beside.",
    "A girl of ten reading the tail of a tadpole against an ink ruler drawn on the bottom of a white saucer.",
    "The girl pouring water from the uruli through a tea strainer into a bucket, while a small boy holds a torch.",
    "The girl and the boy on a veranda step with an open notebook showing a column of numbers: 14, 11, 8, 5.",
    "An older woman among orchids on coconut husks, with the girl holding up one hand with the fingers spread against grey rain.",
-   "A tiny toad with a stub of a tail sitting halfway up a broken roof tile that slopes out of the uruli."
+   "A tiny toad with a short stub of a tail sitting halfway up a broken clay roof tile that slopes out of an old bronze uruli on a wet veranda. Rain drops around, a few tadpoles still in the water below. Close side view."
   ]
  },
  "games": [

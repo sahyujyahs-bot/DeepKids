@@ -737,43 +737,43 @@
    "term": "Vibration",
    "meaning": "A quick movement to and fro.",
    "example": "A plucked string moves to and fro many times each second. That vibration is what makes the sound.",
-   "art": "A string drawn as a blur with arrows on both sides."
+   "art": "A string drawn as a blur at the middle with a sharp line on each side showing how far it moves. Small arrows on both sides show the to-and-fro movement. Label: vibration."
   },
   {
    "term": "Note",
    "meaning": "A sound made by a steady, regular vibration, so that we can say how high or low it is.",
    "example": "The sound of a plucked veena string is a note. A dropped steel plate makes only noise.",
-   "art": "A single plucked string with a musical note drawn beside it."
+   "art": "A single plucked string with a musical note drawn beside it, with sound lines going out. A hand plucking with a finger from below. Label: note."
   },
   {
    "term": "Noise",
    "meaning": "A sound made by a vibration that is not steady, so it has no clear pitch.",
    "example": "A dropped steel plate clangs. You cannot sing the sound back as a note.",
-   "art": "A steel plate falling with jagged lines around it."
+   "art": "A steel plate falling through the air with jagged lines around it showing a clang. A question mark beside it shows that the sound has no clear note. Label: noise."
   },
   {
    "term": "Pitch",
    "meaning": "How high or low a note sounds.",
    "example": "A mosquito's whine has a high pitch. A bullock cart's creak has a low pitch.",
-   "art": "Two arrows, one high and one low, beside a mosquito and a bell."
+   "art": "Two arrows, one pointing up and one pointing down. A mosquito sits by the upward arrow and a brass bell sits by the downward arrow. Labels: high pitch, low pitch."
   },
   {
    "term": "Frequency",
    "meaning": "The number of vibrations in one second.",
    "example": "A string that goes to and fro 240 times each second has a frequency of 240.",
-   "art": "A string with a clock showing one second and the number 240."
+   "art": "A string vibrating to and fro, with a small clock showing one second beside it and the number 240 printed next to the clock. Arrows show 240 to-and-fro movements in that second. Label: frequency."
   },
   {
    "term": "Hertz",
    "meaning": "The unit for counting frequency. One hertz is one vibration each second.",
    "example": "A voice at 200 hertz vibrates 200 times each second.",
-   "art": "A small dial reading 200 hertz."
+   "art": "A small round dial with a pointer on a scale reading 200, and the word hertz under it. A little wavy line sits above the dial. Label: 200 hertz."
   },
   {
    "term": "String",
    "meaning": "A thin, tight cord that vibrates when plucked, bowed or struck.",
    "example": "A veena has a few steel strings that a player plucks.",
-   "art": "A veena with four strings over a bridge."
+   "art": "A veena shown from the side with four strings over a bridge, and two large gourds at the ends of the long neck. The strings are drawn bright against the wood. Label: veena."
   },
   {
    "term": "Fret",
@@ -785,73 +785,73 @@
    "term": "Bridge",
    "meaning": "The raised part that holds a string up at one end and lets it vibrate.",
    "example": "A tambura string rests on a wide, curved bridge.",
-   "art": "A string lifted on a small wooden bridge."
+   "art": "A string lifted at one end on a small wooden bridge. The string rises over the bridge and the part past it is free to vibrate. Label: bridge."
   },
   {
    "term": "Air column",
    "meaning": "The air inside a tube. In a flute or a nadaswaram the air column vibrates.",
    "example": "Opening a finger hole on a flute shortens the air column and raises the note.",
-   "art": "A flute with a line showing the air inside."
+   "art": "A bamboo flute with a line drawn inside it showing the air column. Wavy lines in the air column show it vibrating. Small finger holes along the flute. Label: air column."
   },
   {
    "term": "Drum skin",
    "meaning": "The stretched skin of a drum, which vibrates when it is hit.",
    "example": "Tightening the skin of a mridangam raises its note.",
-   "art": "A mridangam with arrows showing its skin moving."
+   "art": "A mridangam drum lying on its side with arrows on its skin showing the skin moving in and out. Small sound lines come from it. Label: drum skin."
   },
   {
    "term": "Octave",
    "meaning": "The step from a note to the note with twice its frequency. It sounds like the same note, higher.",
    "example": "If sa is 240 hertz, upper sa is 480 hertz, one octave higher.",
-   "art": "Two musical notes, one with the same name an octave above the other."
+   "art": "Two musical notes written on a line, one with the same name as the other but higher. A curved bracket joins them marked with an arrow upward. Labels: sa, upper sa, octave."
   },
   {
    "term": "Sa and upper sa",
    "meaning": "Sa is the home note of Indian music. Upper sa is the same note one octave higher, with double the frequency.",
    "example": "A child and a grown-up singing the same song often sing sa and upper sa without noticing.",
-   "art": "A staircase of eight notes from sa to upper sa."
+   "art": "A staircase of eight steps, each carrying a note with its name: sa, ri, ga, ma, pa, dha, ni, upper sa. An arrow runs up the staircase. Label: sa to upper sa."
   },
   {
    "term": "Pa",
    "meaning": "The note that sits at two-thirds of a string, with 1.5 times the frequency of sa.",
    "example": "If sa is 240 hertz, pa is 360 hertz.",
-   "art": "A string with two-thirds of it marked in colour."
+   "art": "A string drawn horizontally with two-thirds of it marked in colour from one end. A small label marks the coloured part and the plain part. Label: pa at two-thirds of the string."
   },
   {
    "term": "Ratio",
    "meaning": "A way to compare two numbers by saying how many times one fits in the other. We write it with a colon.",
    "example": "Pa and sa have the ratio 3 to 2, because pa has 3 vibrations while sa has 2.",
-   "art": "Two bars of lengths 3 and 2 side by side."
+   "art": "Two bars, one three units long and the other two units long, lying side by side. The numbers 3 and 2 printed beside them with a colon between. Label: ratio 3 to 2."
   },
   {
    "term": "Fraction",
    "meaning": "A part of a whole, such as one half or two-thirds.",
    "example": "Stopping a string at two-thirds of its length gives pa.",
-   "art": "A string with halves, thirds and quarters marked."
+   "art": "A string drawn three times: one marked at one half, one at one third, and one at one quarter. Each marked part is coloured. Label: fractions of a string."
   },
   {
    "term": "Overtone",
    "meaning": "A note that sounds inside a larger note, with a frequency that is a whole number of times higher.",
    "example": "A string sounding at 240 hertz also gives overtones at 480 and 720 hertz.",
-   "art": "A ladder of faint lines above one strong line."
+   "art": "A ladder of faint lines above one strong line at the bottom, like steps in a stair. The lines are spaced evenly and grow fainter as they go up. Label: overtones."
   },
   {
    "term": "Harmonic",
    "meaning": "Another word for an overtone that is a whole number of times the lowest frequency.",
    "example": "Touching a string lightly at its middle lets you hear the second harmonic, a bell-like upper sa.",
-   "art": "A string with a loop in each half."
+   "art": "A string drawn with a loop in each half, a node in the middle where the string is touched lightly, and the loops moving opposite ways. Label: second harmonic."
   },
   {
    "term": "Timbre",
    "meaning": "The quality of a sound that lets you tell a veena from a flute when both play the same note at the same loudness.",
    "example": "You know a friend's voice on the phone by its timbre.",
-   "art": "A veena and a flute with different wavy lines above them."
+   "art": "A veena at the left and a flute at the right, each with a different wavy line drawn above it. The wave shapes are different but both have the same height. Labels: veena, flute."
   },
   {
    "term": "Voice box",
    "meaning": "The small organ in your throat that holds two folds which vibrate when you sing or speak.",
    "example": "Put a hand on your throat and say 'mmm' to feel your voice box.",
-   "art": "A cut-away throat showing two folds of skin."
+   "art": "A cutaway of a throat in side view showing two small folds of skin, the voice box, with a tiny gap between them. Air arrows pass through. Label: voice box."
   },
   {
    "term": "Vowel",
@@ -869,13 +869,13 @@
    "term": "Drone",
    "meaning": "A long, steady note that is held under the music while the tune moves above it.",
    "example": "A tambura sounds the drone in a Carnatic concert.",
-   "art": "A tambura with waves going out of it."
+   "art": "A tambura standing upright with its long neck and round body, with sound waves going out of it in rings. A small label marks the steady long note. Label: drone."
   },
   {
    "term": "Tambura",
    "meaning": "A long-necked instrument with four strings that sounds the drone.",
    "example": "A tambura sounds sa and pa together all through a song.",
-   "art": "A tambura beside a singer."
+   "art": "A tambura beside a singer shown only from the shoulders up. The tambura sounds a steady drone under the singer. Four strings drawn clearly on the long neck. Label: tambura."
   },
   {
    "term": "Sruti",
@@ -887,19 +887,19 @@
    "term": "Jivari",
    "meaning": "The buzzing richness of a tambura or a veena. It comes from a thread under the string at the bridge.",
    "example": "Moving the thread a few millimetres makes the tambura sound dull or bright.",
-   "art": "A thread under a string on a wide bridge."
+   "art": "A thread running under a string at a wide curved bridge. The thread touches the bridge and the string, with tiny buzzing lines at the contact. Label: jivari thread."
   },
   {
    "term": "Mridangam",
    "meaning": "A drum of South India, played on both sides, with a black patch of paste at the middle of its right skin.",
    "example": "The patch makes the mridangam give a clear note instead of a thud.",
-   "art": "A mridangam with its black patch circled."
+   "art": "A mridangam drum with a black patch drawn at the middle of its right skin, circled in red. Small sound lines come from the patch. Label: black patch."
   },
   {
    "term": "Beats",
    "meaning": "The slow wobbles in loudness when two notes of nearly the same frequency sound together.",
    "example": "A note of 240 hertz and one of 243 hertz make 3 beats each second.",
-   "art": "A wavy line that swells and fades three times."
+   "art": "A wavy line whose loudness swells and fades three times, drawn as a line with three fat parts. A small clock beside it shows one second. Label: beats, three in a second."
   },
   {
    "term": "Tuning",
@@ -911,7 +911,7 @@
    "term": "Equal temperament",
    "meaning": "A way of tuning in which an octave is cut into twelve exactly equal steps. Every note is slightly off the simple ratios.",
    "example": "A harmonium is tuned this way, so its pa is a little away from the exact 3 to 2.",
-   "art": "A keyboard with twelve equal steps marked."
+   "art": "A keyboard with twelve equal steps marked by small numbers and bracket marks of the same width. A curved arrow runs up the steps. Label: twelve equal steps."
   },
   {
    "term": "Harmonium",
@@ -923,43 +923,43 @@
    "term": "Gamaka",
    "meaning": "A controlled swing of pitch round a note, used in Indian music.",
    "example": "A singer may swing the ga of a raga over a small range.",
-   "art": "A wavy arrow around one note."
+   "art": "A wavy arrow swinging around one note on a line, up and down, like a small curl. The note sits in the middle of the curl. Label: gamaka."
   },
   {
    "term": "Raga",
    "meaning": "A set of notes together with rules for how to move among them, such as which phrases and swings to use.",
    "example": "Two ragas can use the same notes and still sound very different.",
-   "art": "A path through five notes with arrows."
+   "art": "A path through five notes with arrows between them, some going up and some going down, drawn as a small map. Notes are named with letters. Label: raga."
   },
   {
    "term": "Scale",
    "meaning": "A set of notes in order, going up in steps from one note to the same note an octave higher.",
    "example": "Sa, ri, ga, ma, pa, dha and ni form a scale before upper sa.",
-   "art": "A row of seven notes on a line."
+   "art": "A row of seven notes written on a line, going up in steps from left to right. A final eighth note, upper sa, sits at the end. Label: scale."
   },
   {
    "term": "Consonance",
    "meaning": "The smooth, settled sound of two notes together.",
    "example": "Sa and pa sound settled together to most people. Scientists argue how much of this is learnt.",
-   "art": "Two notes drawn side by side with a smooth line."
+   "art": "Two notes drawn side by side with a smooth curved line joining them, in soft colours. The line suggests a settled sound. Label: consonance."
   },
   {
    "term": "Nitric oxide",
    "meaning": "A gas that your body makes in the nose and in blood vessels. Humming raises the amount in the nose.",
    "example": "A person humming 'mmm' for a minute has more nitric oxide in the nose air.",
-   "art": "A nose with tiny dots of gas inside."
+   "art": "A side view of a nose with tiny dots of gas inside the nasal space, with a few darker dots among them. Small arrows show gas moving in and out. Label: nitric oxide."
   },
   {
    "term": "Mantra",
    "meaning": "A word, syllable or short phrase that is spoken or chanted again and again.",
    "example": "Om is a syllable chanted in many traditions.",
-   "art": "A chain of repeating sound waves."
+   "art": "A chain of repeating sound waves drawn as a line of equal curves, with a small mouth at one end saying a syllable. The waves repeat evenly. Label: chanting, mantra."
   },
   {
    "term": "Inner ear",
    "meaning": "The small coiled organ deep inside the head that turns vibrations into signals for the brain.",
    "example": "Different places along the inner ear respond to different frequencies.",
-   "art": "A cutaway of a coiled organ in the ear."
+   "art": "A cutaway of a coiled organ in the ear, shaped like a snail shell, with fine lines along the coil. A small arrow shows sound going into the coil. Label: inner ear."
   },
   {
    "term": "Veena",
@@ -971,19 +971,19 @@
    "term": "Atom",
    "meaning": "A tiny building block of all matter.",
    "example": "The air that carries sound is made of tiny atoms and molecules.",
-   "art": "A tiny ball with a cloud around it."
+   "art": "A tiny ball with a cloud of fuzzy dots around it, drawn at large size beside a ruler mark. The ball is much smaller than the cloud. Label: atom."
   },
   {
    "term": "Molecule",
    "meaning": "Two or more atoms joined together.",
    "example": "Air is mostly molecules of nitrogen and oxygen.",
-   "art": "Two joined balls in a cloud."
+   "art": "Two joined balls inside a small cloud, labelled as a molecule. A small label says nitrogen. Air around them is drawn as light dots. Label: molecule."
   },
   {
    "term": "Pressure",
    "meaning": "How hard something pushes on each patch of a surface.",
    "example": "Sound is a back-and-forth change in the pressure of the air.",
-   "art": "Air particles pressing on a drum skin."
+   "art": "A drum skin with air particles drawn as dots pressing on it from one side. Arrows show the dots pushing the skin and the skin bouncing back. Label: pressure."
   },
   {
    "term": "Energy",
@@ -995,7 +995,7 @@
    "term": "Spectrum",
    "meaning": "A picture that shows how strong each frequency is in a sound.",
    "example": "A phone app can draw the spectrum of your voice as a ladder of lines.",
-   "art": "A phone screen showing a ladder of vertical lines."
+   "art": "A phone screen showing a ladder of vertical lines of different heights, taller on the left and shorter on the right. A small microphone sits at the bottom of the screen. Label: spectrum."
   }
  ],
  "experiments": [
@@ -1331,7 +1331,7 @@
      "think": "One note, three sounds. What is in a note that lets your mouth change it?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"One Note, Three Vowels: aa, oo, mm\": mirror, helper who can hum. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A tidy flat-lay on a plain table: a hand mirror and a phone showing a drone app, with a notebook and pencil beside them. Bright, simple notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a2",
@@ -1397,7 +1397,7 @@
      "parent": "If humming is hard, use two phones with a free tone generator app, one at 440 hertz and one at 443. You should hear 3 wobbles each second. Musicians tune strings until the wobble slows and stops."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Two Hums, One Wobble: hear beats\": helper who can hum a steady note. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A tidy flat-lay on a plain table: a notebook, a pencil and a small clock for counting wobbles. Bright, simple notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a3",
@@ -1525,7 +1525,7 @@
      "think": "The halves were already vibrating inside the open note. How could you hear them without the whole string?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"The Bell Note: a light touch on a real string\": veena. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A tidy flat-lay on a plain table: a veena with its strings, and a small cloth beside it. Bright, simple notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   }
  ],
  "projects": [

@@ -552,7 +552,7 @@
   "art": [
    "A very large round clay pot with a red-thread triangle marked on it from the top to the widest part, standing under a neem tree, and a girl holding a set square against one corner.",
    "A boy sitting on the ground beside a flat clay slab with three small triangles scratched on it, staring at the pot.",
-   "A single ant walking along the rim of the pot against the evening sky."
+   "A single ant walking along the rim of a huge round clay pot against an orange evening sky. The ant is drawn small but clear, and the curve of the pot is large behind it."
   ]
  },
  "how_we_found_out": {
@@ -616,7 +616,7 @@
    "The two straight lines on the ball met without anything pushing them. Have you ever come close to someone without either of you deciding to?",
    "If the space between two things has a shape that both of them make, are they really two separate things?"
   ],
-  "art": "A cut-away clay pot with the same soft blue inside and outside, and through its open mouth a glimpse of stars on a gently curved grid."
+  "art": "A cut-away clay pot with the same soft blue inside and outside. Through its open mouth, a glimpse of stars drawn over a gently curved grid, as if the space inside were curved. A few small ants on the rim."
  },
  "open_questions": [
   {
@@ -720,7 +720,7 @@
    "term": "Dimension",
    "meaning": "A direction you can measure along. Any place in a room needs three measurements, so space is said to have three dimensions.",
    "example": "To say where a fly is, you give how far along the wall, how far up, and how far out from the wall.",
-   "art": "A fly in a room with three arrows along the wall, up the wall and out from the wall."
+   "art": "A fly hovering in the middle of a room. Three bold arrows from the fly: one along the wall, one up the wall, one straight out from the wall. Labels on arrows: along, up, out."
   },
   {
    "term": "Distance",
@@ -732,37 +732,37 @@
    "term": "Light-year",
    "meaning": "The distance that light travels in one year. It is about 9.5 lakh crore kilometres.",
    "example": "The nearest star after the Sun is about 4.2 light-years away.",
-   "art": "A beam of light crossing a dark sky between the Sun and a star, with a ruler marked in years."
+   "art": "A beam of light drawn crossing a dark sky from a small Sun on the left to a faint star on the right. Under it, a ruler marked in years, with tick labels. Label: light-year."
   },
   {
    "term": "Straight line",
    "meaning": "The shortest path between two points. A tight thread shows one.",
    "example": "A thread pulled tight between two pins on a board is a straight line.",
-   "art": "Two pins on a board with a taut thread between them."
+   "art": "Two pins pressed into a wooden board with a tight thread stretched straight between them. A looser curved thread beside it for comparison. Labels: straight line, longer path."
   },
   {
    "term": "Parallel lines",
    "meaning": "Straight lines that start side by side and keep the same distance apart for ever. On a flat surface they never meet.",
    "example": "The two rails of a railway track are parallel lines.",
-   "art": "Two railway rails running side by side into the distance on flat ground."
+   "art": "Two railway rails running side by side across flat ground and meeting at a vanishing point in the distance, with sleepers across. Small equal-distance arrows between the rails. Label: parallel lines."
   },
   {
    "term": "Square corner",
    "meaning": "The corner of a book or a door. It measures 90 degrees.",
    "example": "The corner of this page is a square corner, and a folded sheet of paper makes one.",
-   "art": "A book corner with a small square drawn in it."
+   "art": "The corner of a closed book, drawn large, with a small square mark in the corner. A short note: 90 degrees. The book lying flat on a table."
   },
   {
    "term": "Degree",
    "meaning": "A unit for measuring how wide a corner is. A square corner is 90 degrees, and a full turn is 360 degrees.",
    "example": "Two square corners placed side by side make a straight edge of 180 degrees.",
-   "art": "Two square corners side by side along a straight line, marked 90 and 90."
+   "art": "A straight line along the bottom. Two square corners drawn side by side on top of it, each marked with a small square. Labels beneath: 90, 90, together 180 degrees."
   },
   {
    "term": "Triangle",
    "meaning": "A shape with three straight sides and three corners.",
    "example": "The roof frame of a house, a samosa seen from the side and a slice of pizza are triangles.",
-   "art": "A samosa, a roof frame and a pizza slice with their three corners marked."
+   "art": "Three objects in a row, each with its three corners marked by dots: a samosa seen from the side, a roof frame of a house, and a slice of pizza. Labels: triangle."
   },
   {
    "term": "Great circle",
@@ -786,25 +786,25 @@
    "term": "Curvature",
    "meaning": "How much a surface or a space differs from flat. It can be found from measurements made entirely inside the surface.",
    "example": "A football has curvature, and a tabletop has none that you can measure.",
-   "art": "A flat sheet beside a ball with the words flat and curved."
+   "art": "Two surfaces side by side: a flat sheet of paper lying on a table and a round ball sitting next to it. Small ruler lines drawn across both. Labels: flat, curved."
   },
   {
    "term": "Flat",
    "meaning": "A surface or a space with no curvature. On it, a triangle's corners add up to 180 degrees.",
    "example": "A tabletop and a sheet of paper are flat.",
-   "art": "A tabletop with a triangle drawn on it and the sum 180 beside it."
+   "art": "A flat tabletop in tilted view with a triangle drawn on it, its three corners marked by small arcs. Beside it the sum: 180 degrees. Label: flat."
   },
   {
    "term": "Saddle shape",
    "meaning": "A curved surface where lines that start parallel spread apart, and a triangle's corners add up to less than 180 degrees.",
    "example": "The frilly edge of a kale leaf is a saddle-like surface.",
-   "art": "A frilly kale leaf with a small triangle drawn on one ruffle."
+   "art": "A frilly kale leaf with a ruffled edge, with a small triangle drawn on one ruffle by dotted lines. Its three corners marked with small arcs. Label: saddle shape."
   },
   {
    "term": "Geometry",
    "meaning": "The study of shapes, lines, angles and distances. The word comes from words for measuring the Earth.",
    "example": "Using a rope to lay out a square corner for a house is geometry.",
-   "art": "A mason using a stretched rope to mark a square corner on the ground."
+   "art": "A mason standing on bare ground at a house site, pulling a taut rope between pegs to mark a square corner. Pegs and a small square mark at the corner. Label: geometry."
   },
   {
    "term": "Triangulation",
@@ -816,25 +816,25 @@
    "term": "Mass",
    "meaning": "How much matter a thing has. Mass is why something is hard to start or stop moving.",
    "example": "A full water bucket has more mass than an empty one.",
-   "art": "Two buckets, one full and one empty, on a scale."
+   "art": "A balance scale. On the left pan a full water bucket sinks low; on the right pan an empty bucket rises. Labels: more mass, less mass."
   },
   {
    "term": "Gravity",
    "meaning": "The pull between things because of their mass. Science can measure it very exactly, but has no final answer yet to what gravity is.",
    "example": "Gravity makes a dropped mango fall to the ground.",
-   "art": "A mango falling from a tree towards the ground with an arrow pointing down."
+   "art": "A ripe mango falling from a mango tree towards the ground, with a bold arrow pointing down beside it. The Earth drawn as a hint at the bottom. Label: gravity pulls it."
   },
   {
    "term": "Orbit",
    "meaning": "The curved path of one thing going round another because of gravity.",
    "example": "The Moon goes in an orbit round the Earth.",
-   "art": "The Earth with a ring around it and the Moon on the ring."
+   "art": "The Earth drawn as a blue ball with a thin curved ring around it, and the Moon placed as a small grey ball on the ring. A tiny arrow shows the Moon's direction. Label: orbit."
   },
   {
    "term": "General relativity",
    "meaning": "Einstein's theory of 1915 that mass and energy bend space and time, and that this bending is what we call gravity.",
    "example": "General relativity says a planet follows the straightest path in the space and time that the Sun has bent.",
-   "art": "A ball on a ball-shaped curve with a planet's path drawn as a gentle curve."
+   "art": "A stretched rubber sheet with a heavy ball sinking into it, making a dip. A smaller planet rolls round the dip along a gentle curved path. Label: bent space."
   },
   {
    "term": "Eclipse",
@@ -846,31 +846,31 @@
    "term": "Arcsecond",
    "meaning": "A very small angle. It is one part in 3,600 of a degree.",
    "example": "One arcsecond is the width of a one-rupee coin seen from about two and a half kilometres away.",
-   "art": "A coin drawn far away with a very narrow angle marked."
+   "art": "A one-rupee coin drawn very small, far away at the end of a long measured distance on the ground. Two thin lines from a viewer's eye to the coin edges form a very narrow angle. Label: arcsecond."
   },
   {
    "term": "Black hole",
    "meaning": "A place where gravity is so strong that nothing, not even light, can get out.",
    "example": "Two black holes that spiral together send ripples through space.",
-   "art": "Two dark discs circling each other with ripples spreading out."
+   "art": "Two dark discs circling each other close together in a spiral, with concentric ripples spreading outward in widening rings. Label: two black holes. A faint starry background, and a small arrow shows the direction of their spin."
   },
   {
    "term": "Gravitational wave",
    "meaning": "A ripple in the shape of space and time, sent out when huge masses speed up or collide. It travels at the speed of light.",
    "example": "In 2015 a gravitational wave from two black holes squeezed and stretched the arms of an instrument by a tiny amount.",
-   "art": "Concentric ripples spreading from two spiralling dark discs, passing an L-shaped instrument."
+   "art": "Concentric ripples spreading from two spiralling dark discs and passing an L-shaped instrument with two long arms. The arms are slightly squeezed and stretched. Label: gravitational wave."
   },
   {
    "term": "Laser",
    "meaning": "A narrow beam of light of one colour that stays together over long distances.",
    "example": "A laser pointer makes a thin red line of light across a room.",
-   "art": "A thin beam of red light running along a long straight tube."
+   "art": "A thin red laser beam running along the length of a long straight tube, with a small laser pointer at one end and a mirror at the other. Label: laser."
   },
   {
    "term": "Proton",
    "meaning": "A tiny particle at the centre of a hydrogen atom. It is far smaller than anything you can see.",
    "example": "The arms of the LIGO instrument changed by a length hundreds of times smaller than a proton.",
-   "art": "A hydrogen atom with a tiny centre dot labelled proton."
+   "art": "A hydrogen atom drawn as a huge faint fuzzy cloud with a tiny dot at its centre, labelled proton. A small arrow near the dot. A big contrast in size."
   },
   {
    "term": "Galaxy",
@@ -882,37 +882,37 @@
    "term": "Wavelength",
    "meaning": "The length of one wave of light, from one crest to the next. It sets the colour.",
    "example": "Red light has a longer wavelength than blue light.",
-   "art": "A wavy line with one wave marked from crest to crest, in red and blue."
+   "art": "A wavy line in red with one wave marked from crest to crest by a double arrow, and a second shorter wave in blue underneath with its own double arrow. Labels: longer, red; shorter, blue."
   },
   {
    "term": "Expansion of the universe",
    "meaning": "The growing of the distances between far-apart galaxies. The farther apart two galaxies are, the faster the distance between them grows.",
    "example": "Today the gap between two galaxy groups that are crores of light-years apart is slowly widening.",
-   "art": "Dots on a strip of paper with the gaps between them growing."
+   "art": "A strip of paper with dots on it, then the same strip stretched out with the gaps between the dots growing larger. An arrow between the strips. Label: space stretches."
   },
   {
    "term": "Observable universe",
    "meaning": "The part of the universe from which light has had time to reach us. Beyond it there is surely more universe that we cannot yet see.",
    "example": "The edge of the observable universe is about 4,600 crore light-years away in every direction.",
-   "art": "A small circle around the Earth, labelled what we can see, inside a bigger faded space."
+   "art": "A small circle around the Earth labelled what we can see, inside a bigger faded circle that fades out into the paper. Label on the faded space: more we cannot yet see."
   },
   {
    "term": "Quantum gravity",
    "meaning": "The name for a theory, not yet found, that would join Einstein's bent space and time with quantum physics, the physics of the very small.",
    "example": "Physicists do not yet have a tested quantum theory of gravity.",
-   "art": "Two puzzle pieces, one labelled bent space and one labelled the very small, not fitting."
+   "art": "Two puzzle pieces side by side, one labelled bent space and one labelled the very small, with edges that do not fit together. A small gap between them."
   },
   {
    "term": "Planck length",
    "meaning": "A length so small that Einstein's theory and quantum physics are expected to clash there. It is about a millionth of a billionth of a billionth of a billionth of a centimetre.",
    "example": "No instrument can look at anything as small as the Planck length.",
-   "art": "A tiny dot with the words far too small to see beside a speck of dust."
+   "art": "A tiny dot with the words far too small to see beside a speck of dust drawn much larger. A magnifying circle holds the dot. Arrow pointing to it."
   },
   {
    "term": "Akasha",
    "meaning": "An old Indian word that means the sky in everyday speech. In the old philosophies it means all-filling space, from which sound and beings come.",
    "example": "Some Indian schools of thought called akasha a substance, and others disagreed.",
-   "art": "A clay pot with open sky above it and the same blue inside and out."
+   "art": "A clay pot with an open round mouth, the sky drawn above it, and the same soft blue inside the pot and outside. A few bird silhouettes high up. Label: akasha."
   },
   {
    "term": "Grid cell",
@@ -924,13 +924,13 @@
    "term": "Vibration",
    "meaning": "A quick back-and-forth movement of something, such as a plucked string.",
    "example": "A plucked guitar string vibrates and makes a sound.",
-   "art": "A guitar string drawn as a blurred band above and below its resting line."
+   "art": "A guitar string stretched between two points, drawn as a blurred band above and below its resting line, with a fainter dashed line along the middle. Label: vibration."
   },
   {
    "term": "Molecule",
    "meaning": "A group of atoms joined together, far too small to see.",
    "example": "One molecule of water is two hydrogen atoms and one oxygen atom joined together.",
-   "art": "A tiny three-ball model of a water molecule beside a grain of sand for scale."
+   "art": "A tiny three-ball model of a water molecule, one large ball and two small balls, in a circle of magnification, beside a grain of sand drawn much bigger. Label: water molecule."
   }
  ],
  "experiments": [

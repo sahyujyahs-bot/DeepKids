@@ -422,7 +422,7 @@
     "A coir doormat is made from the husk of a coconut."
    ],
    "perspectives": [],
-   "art": "A table with a mustard flower and a bottle of oil, a clove, a pod of toor, a coir mat, a cotton boll and a piece of sugarcane.",
+   "art": "A table with seven things: a mustard flower, a bottle of oil, a clove, a pod of toor, a coir mat, a cotton boll and a piece of sugarcane, each on its own with a short label.",
    "context": "This card tells which part of the plant each everyday product comes from.",
    "tier": "rec"
   },
@@ -453,7 +453,7 @@
     "Wash your hands after handling plants you do not know."
    ],
    "perspectives": [],
-   "art": "A kaner shrub with pink flowers and a clear 'do not eat' sign drawn as a crossed-out mouth, no words.",
+   "art": "A kaner shrub with pink flowers, and beside it a clear sign: a mouth with a red cross over it, no words. Bright, simple, clear colours, plain background.",
    "context": "This card is a safety card. It is about plants that are poisonous.",
    "tier": "opt"
   },
@@ -468,7 +468,7 @@
     "A sunny tiled roof can get too hot to touch, while a wall covered by a climber stays much cooler."
    ],
    "perspectives": [],
-   "art": "A hot road with a thermometer in the sun showing a high red level, and a second thermometer in a tree's shade showing a lower level.",
+   "art": "Two panels. Left: a hot road in sun with a thermometer showing a high red level. Right: the shade under a tree with a second thermometer showing a lower level. Simple, bright.",
    "context": "This card explains how a tree keeps their own leaves cool in the sun, and why that makes it cooler under a tree.",
    "tier": "rec"
   },
@@ -675,12 +675,12 @@
    "The book was the governor's idea, but the plant knowledge was Itty Achuden's. Whose name do you think should be on the cover?"
   ],
   "art": [
-   "A busy Kochi harbour in the 1600s, with Dutch sailing ships being loaded with sacks of pepper.",
+   "A busy Kochi harbour in the 1600s with Dutch sailing ships being loaded with sacks of pepper. Wooden quay, palm trees, bright sky, simple. Show sacks and ships clearly.",
    "Itty Achuden, an old healer with a bundle of palm-leaf books, walking through a garden with a girl carrying baskets.",
-   "A young Dutch painter frowning at his drawing of a jackfruit tree with strings of green berries.",
+   "PERSON: A young Dutch painter frowning at his drawing of a jackfruit tree with strings of green berries. Easel and paints beside him. Simple, bright, close view.",
    "The girl's hand on the jackfruit bark, next to a thin pepper stem gripping the bark with tiny roots.",
-   "A drawing of a pepper vine alone on a page, with a single strip of bark at the edge.",
-   "An old printed book open at a page of Malayalam letters."
+   "A drawing of a pepper vine alone on a page, with a single strip of bark at the edge. Simple, clean, close view of the page and drawn vine, plain background.",
+   "An old printed book lying open on a table at a page of Malayalam letters. Brown aged paper, an old candle beside it. Close view, simple."
   ]
  },
  "roots": {
@@ -746,7 +746,7 @@
    "Is any plant useless? If so, useless to whom?",
    "If a tree and a climber both reach the top, which one did more work?"
   ],
-  "art": "A tall tree, a vine climbing their trunk, a shrub, a herb and a creeper, each holding their leaves up to the same sunlight in a different way."
+  "art": "A tall tree, a climbing vine on its trunk, a shrub, a small herb and a creeper, all in one scene, each holding its leaves up to the same sunlight in a different way. Simple, bright."
  },
  "games": [
   {
@@ -2225,7 +2225,7 @@
      "parent": "Mint, tulsi and curry leaf are used for their leaves. Coriander gives leaves and seeds."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Plan a Herbal Garden\": paper and pencils or crayons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, top view: a few sheets of paper, a pencil, and a box of crayons, each apart and easy to tell. Bright, simple notebook style. Objects only, neatly laid out."
   },
   {
    "id": "a8",

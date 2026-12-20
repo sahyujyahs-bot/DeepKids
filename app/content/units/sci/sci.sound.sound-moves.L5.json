@@ -541,8 +541,8 @@
   ],
   "art": [
    "A white observatory dome in mist, with two children on a wall and a woman beside them with a tripod.",
-   "A far ridge in cloud with a thin ripple of sound crossing the valley and returning.",
-   "A Sun with soft outlines showing it swelling and shrinking, with a small telescope beside it."
+   "A far ridge in cloud with a thin ripple of sound crossing the valley and returning as a fainter ripple. A lightning bolt over the ridge and a clock showing nineteen seconds.",
+   "A Sun with soft outlines showing it swelling and shrinking, with a small telescope beside it. Inner wavy ripples show it ringing. Label: Sun rings like a bell."
   ]
  },
  "how_we_found_out": {
@@ -754,7 +754,7 @@
    "term": "Ultrasound",
    "meaning": "Sound too high for people to hear, above about 20,000 hertz.",
    "example": "A car's reversing sensor sends out ultrasound and listens for the echo.",
-   "art": "A bumper with sound lines going to a wall."
+   "art": "A car's rear bumper with sound lines going out to a wall and returning as echo lines, a small sensor circle on the bumper. Label: ultrasound."
   },
   {
    "term": "Echolocation",
@@ -778,13 +778,13 @@
    "term": "Radio wave",
    "meaning": "A wave of electric and magnetic pushes that can cross empty space. It is in the same family as light and is not sound.",
    "example": "Astronauts outside a spacecraft talk to each other by radio waves.",
-   "art": "A helmet with waves leaving it."
+   "art": "An astronaut helmet in space with waves leaving it toward a spacecraft, dark empty space between. Label: radio wave, not sound. Bright, simple notebook style, each part easy to tell apart."
   },
   {
    "term": "Sonification",
    "meaning": "Changing numbers from measurements into pitch or loudness so that they can be heard.",
    "example": "A graph of the Sun's brightness can be played as a tune, with brighter as a higher note.",
-   "art": "A graph with a note beside each point."
+   "art": "A graph of the Sun's brightness with a small musical note beside each point, higher notes for brighter points. A speaker icon at the right. Label: sonification."
   },
   {
    "term": "Galaxy",

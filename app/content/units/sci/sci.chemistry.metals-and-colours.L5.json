@@ -201,7 +201,7 @@
    "term": "Bronze",
    "meaning": "An alloy of copper with a little tin, harder than either metal.",
    "example": "The Swamimalai bronze images are cast from bronze.",
-   "art": "A small bronze image."
+   "art": "A small dark golden bronze image of a dancing figure inside a ring of flames, on a stone base. Beside it a lump of reddish copper and a smaller lump of silvery tin. Labels: bronze, copper, tin."
   },
   {
    "term": "Ore",
@@ -243,19 +243,19 @@
    "term": "Proton",
    "meaning": "A tiny piece in the centre of an atom, the nucleus, that carries a plus charge. An atom has as many protons as electrons.",
    "example": "Sodium has 11 protons and 11 electrons.",
-   "art": "A small ball in the middle with 11 plus signs and 11 dots around it."
+   "art": "A sodium atom: a small blue centre with 11 plus signs, with 2, 8 and 1 orange dots on three rings. Labels: 11 protons, 11 electrons."
   },
   {
    "term": "Shell",
    "meaning": "One of the layers where an atom's electrons sit around its centre. In the first 20 elements the shells hold 2, 8 and 8.",
    "example": "Sodium has 2, then 8, then 1 electron in its shells. The 1 in the outer shell is the one it gives away.",
-   "art": "Rings around a dot with small dots on each ring."
+   "art": "A sodium atom with three rings of 2, 8 and 1 dots; the single outer dot is red. Label: the 1 it gives away."
   },
   {
    "term": "Ion",
    "meaning": "An atom that has lost or gained electrons, so it has a charge. Losing electrons makes it plus. Gaining them makes it minus.",
    "example": "Salt is made of sodium ions, Na+, and chloride ions, Cl−.",
-   "art": "An atom with a plus sign and one dot missing from its outer ring."
+   "art": "A sodium atom with a plus sign and one dotted empty place on its outer ring, where a dot used to be. Label: Na plus."
   }
  ],
  "explanations": [

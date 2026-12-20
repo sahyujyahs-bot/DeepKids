@@ -711,7 +711,7 @@
    "term": "Plumb line",
    "meaning": "A weight on a string. The string hangs along the direction of gravity, which is the direction called down.",
    "example": "A mason holds a plumb line against a wall to check that the wall is upright.",
-   "art": "A mason holding a weight on a thread beside a wall."
+   "art": "A brick wall with a weight on a thread hanging straight beside it, the thread running parallel to the wall's upright edge. A small arrow pointing down is labelled 'down'. Label: 'plumb line'."
   },
   {
    "term": "Sideways speed",
@@ -753,19 +753,19 @@
    "term": "Weightless",
    "meaning": "Feeling no weight, because nothing pushes on you. The word is used for free fall, but gravity still pulls on you.",
    "example": "Astronauts on the space station feel weightless, though the Earth's pull on them is nearly as strong as on the ground.",
-   "art": "An astronaut floating beside a spoon in mid-air."
+   "art": "PERSON: An astronaut floating in the middle of a station cabin with a spoon floating in mid-air beside them and no floor line. Small arrows around. Label: 'weightless'. Simple figure."
   },
   {
    "term": "Astronaut",
    "meaning": "A person who travels to space.",
    "example": "Rakesh Sharma went up in 1984. Sunita Williams spent about nine months on the station from June 2024.",
-   "art": "An astronaut in a suit beside a station window."
+   "art": "PERSON: An astronaut in a white suit and helmet beside a space station window, with the curve of the blue Earth visible outside. Simple figure."
   },
   {
    "term": "Inner ear",
    "meaning": "The small organ deep inside your head that helps you balance. Tiny grains in it press on hair-like sensors and tell your brain which way is down.",
    "example": "In free fall the grains press on nothing, and many astronauts feel sick for a few days.",
-   "art": "A cutaway of an ear showing a coil and tiny grains."
+   "art": "A cut-away of the inner ear: a snail-shaped coil beside three loops, and tiny grains resting on a patch of hair-like sensors with a magnified circle. Label: 'grains'."
   },
   {
    "term": "Ellipse",
@@ -795,7 +795,7 @@
    "term": "Fossil",
    "meaning": "The remains or marks of a living being from long ago, kept in rock.",
    "example": "Fossil corals about 40 crore years old show daily growth lines that can be counted.",
-   "art": "A stone with ridged lines of a fossil coral."
+   "art": "A flat stone with a fossil coral set in it showing fine ridged growth lines, and a magnified circle where the lines are being counted with small tick marks. Label: 'fossil coral'."
   },
   {
    "term": "Eclipse",
@@ -849,31 +849,31 @@
    "term": "Spawning",
    "meaning": "Releasing eggs and sperm into the water, so that new beings can begin.",
    "example": "On the reef, many kinds of coral spawn together on a few nights after the full Moon.",
-   "art": "Small pink dots rising from a reef at night."
+   "art": "A coral reef at night under dark water, with a stream of small pink dots rising from the coral heads, and a pale full moon above the water surface. Label: 'spawning'."
   },
   {
    "term": "Atom",
    "meaning": "A tiny building block of all matter. Everything you can touch is made of atoms.",
    "example": "Samples of Moon rock are made of atoms, and some of them are oxygen atoms.",
-   "art": "A tiny ball with a cloud around it."
+   "art": "A grey chunk of Moon rock with a zoom line to one atom drawn as a small ball with a hazy cloud around it, labelled 'O'. Label for the picture: 'atom'."
   },
   {
    "term": "Particle",
    "meaning": "A very tiny piece of matter or energy, much smaller than a grain of sand.",
    "example": "Quantum physicists describe an electron as a particle, or as a ripple.",
-   "art": "A cloud of dots of different sizes."
+   "art": "A single grain of sand drawn large on the left, and on the right a cloud of dots of very different tiny sizes, all far smaller than the grain. An arrow between them is labelled 'much smaller'."
   },
   {
    "term": "Quantum",
    "meaning": "The word for the rules that govern the very small, such as atoms and particles.",
    "example": "Physicists are looking for a quantum theory of gravity. Nobody has found it yet.",
-   "art": "A glowing speck with ripples around it."
+   "art": "A glowing speck at the centre with rings of ripples spreading around it, and a magnified circle drawn on an atom beside it. Label: 'quantum: the very small'."
   },
   {
    "term": "Electron",
    "meaning": "A very tiny particle with a negative electric charge. Every atom has electrons.",
    "example": "Moving electrons carry the current in a wire.",
-   "art": "A small dot with a minus sign beside an atom."
+   "art": "A small dot with a minus sign in a circle beside an atom drawn as a ball with a few more such dots around it. Label: 'electron'."
   },
   {
    "term": "Model",
@@ -885,7 +885,7 @@
    "term": "Meteor",
    "meaning": "A streak of light made when a small rock rushes into the air and burns.",
    "example": "A shooting star is a meteor.",
-   "art": "A bright streak across a dark sky."
+   "art": "A bright streak with a fiery tail across a dark night sky above a palm tree silhouette, with a few stars, a tiny rock at the head of the streak. Label: 'meteor'."
   },
   {
    "term": "Comet",
@@ -897,7 +897,7 @@
    "term": "Friction",
    "meaning": "The rubbing grip between two things that touch, which slows things.",
    "example": "A car needs its engine because friction and air keep slowing it.",
-   "art": "A car tyre pressing on a road."
+   "art": "A car tyre pressing on a road with a magnified circle showing rough rubber and rough road gripping each other. A small arrow marked 'friction' on the tyre and an arrow of air against the car front."
   },
   {
    "term": "Seed",

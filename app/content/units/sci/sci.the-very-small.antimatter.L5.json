@@ -4,7 +4,7 @@
  "level": 5,
  "summary": {
   "text": "A banana on the kitchen shelf gives off a particle of antimatter about once every hour or two. Within a moment that particle meets an electron, and both vanish in a flash of light too faint to notice. Every kind of particle has such an opposite twin, and the young universe should have made matter and antimatter in equal amounts. If it had, they would have wiped each other out, and there would be no stars, no bananas and no you. In this lesson you learn what antimatter is, how hospitals use it, and why its near absence is one of the biggest unsolved puzzles in science.",
-  "art": "A banana on a steel shelf with one tiny dot leaving it, meeting another tiny dot, and two small rays of light flying off in opposite directions."
+  "art": "A banana on a steel kitchen shelf. One tiny dot leaves it, meets another tiny dot, and at the meeting point two small rays of light fly off in opposite directions. Labels: 'banana', 'antimatter dot', 'electron', 'faint flash'."
  },
  "intro": {
   "hook": "Take 5 steps forward and 5 steps back. Where are you? Now take 6 steps forward and 5 steps back. What is left over?",
@@ -84,7 +84,7 @@
      "explanation": "Several leading physicists thought the extra solution was a fault that showed the equation was wrong. A sum that predicts an unseen particle looked like a mistake until the particle was found."
     }
    ],
-   "art": "A blackboard showing a square-root sum with two arrows, plus 2 and minus 2, and below it an equation with two arrows, one to an electron and one to a shadowy 'anti-electron' with a question mark.",
+   "art": "A blackboard showing a square-root sum with two arrows to 'plus 2' and 'minus 2'. Below it, Dirac's equation with two arrows: one to 'electron', one to a shadowy 'anti-electron?' in a dotted outline. Chalk look, short labels.",
    "context": "This card tells how antimatter was predicted from mathematics before anyone saw it."
   },
   {
@@ -133,7 +133,7 @@
     "A paper clip weighs about 1 gram. The energy stored in that mass, if it could all be released, would match what a large power station makes in a day. No known process on Earth releases it, because there is no paper clip of antimatter to meet it."
    ],
    "perspectives": [],
-   "art": "A balance with one gram of matter and one gram of antimatter on the pans, and beside it a small town of 40,000 lit houses under a calendar showing one year.",
+   "art": "A balance with one gram of matter on one pan and one gram of antimatter on the other, a bright flash between them. Beside it a small town of lit houses under a calendar page marked 'one year'. Labels: 'matter', 'antimatter', 'flash'.",
    "context": "This card connects the flash of annihilation to the rule that mass is stored energy.",
    "one_view": "That mass is stored energy, and how much, has been measured in nuclear reactions and in annihilation, and physicists agree on it."
   },
@@ -156,7 +156,7 @@
      "explanation": "For practical work, energy is whatever can be made to heat, move or light something, and the amount can be measured to many decimal places. They need no deeper account to use it."
     }
    ],
-   "art": "A cricket ball in flight, a hot tawa and a lit lamp, each with a number beside it, and a total at the bottom that stays the same.",
+   "art": "A cricket ball in flight, a hot tawa on a stove and a lit lamp, each with a small number tag beside it, and at the bottom a bar labelled 'total stays the same'. Arrows turn the ball's number into heat in the ground.",
    "context": "This card says plainly where science has no final definition: what energy is."
   },
   {
@@ -267,7 +267,7 @@
    ],
    "perspectives": [],
    "one_view": "The amounts made and the energy costs are published by CERN, and no physicist disputes them.",
-   "art": "A film poster of a glowing jar on one side, and on the other a room-sized magnet with an arrow pointing to an empty-looking spot labelled 'a few atoms'.",
+   "art": "Two scenes: on the left a film poster showing a glowing jar blowing up a city, on the right a room-sized magnet and an arrow pointing to a tiny spot labelled 'a few atoms'. Labels: 'in films', 'in a real laboratory'.",
    "context": "This card sets the film stories about antimatter beside the real amounts."
   },
   {
@@ -404,7 +404,7 @@
      "explanation": "Particles and antiparticles are both ripples in fields. Many physicists take the fields as the real things. Philosophers of physics point out that nobody can say what a field is made of either."
     }
    ],
-   "art": "Three small panels: a row of seats with one empty seat, a wavy line with an arrow pointing backward along a clock, and a sheet with one bump upward and one dip downward.",
+   "art": "Three small panels: a row of seats with one empty seat labelled 'hole'; a wavy line with an arrow pointing backward along a clock labelled 'backward in time'; and a sheet with one bump up and one dip down labelled 'opposite ripple'.",
    "context": "This card shows that even the question 'what is an antiparticle?' has several answers, and says where science runs out."
   },
   {
@@ -563,7 +563,7 @@
   "art": [
    "A girl drawing a white kolam on a wet stone step at dawn, with a steel plate standing on edge showing the kolam's reflection.",
    "A woman scientist in a 1950s laboratory beside a tall metal flask wrapped in frost.",
-   "A snail climbing a damp wall with a silver trail, and a steel plate beside it showing the same snail with the shell coiling the other way."
+   "A snail climbing a damp wall with a silver trail, and beside it a steel plate showing the mirror-image snail with its shell coiling the other way. Labels: 'snail', 'in the mirror'. Early-morning blue light."
   ]
  },
  "how_we_found_out": {
@@ -877,7 +877,7 @@
    "term": "PET scan",
    "meaning": "A hospital scan that uses positrons given out by a sugar solution to map which cells are busiest.",
    "example": "Doctors use a PET scan to find some cancers and to study the heart and the brain.",
-   "art": "A patient on a table moving through a ring of detectors."
+   "art": "PERSON: A patient lying on a hospital bed sliding through a ring-shaped PET scanner lined with small detectors. Beside it a glowing syringe of sugar solution on a tray. Labels: 'PET scanner', 'detectors', 'sugar solution'."
   },
   {
    "term": "Cyclotron",

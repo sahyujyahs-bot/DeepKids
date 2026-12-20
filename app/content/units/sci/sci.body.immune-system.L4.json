@@ -62,7 +62,7 @@
    "term": "T cell",
    "meaning": "A white blood cell that helps run the fight. Helper T cells give orders. Killer T cells destroy body cells that a virus has taken over.",
    "example": "Killer T cells find a cell with a virus hiding inside and break it open.",
-   "art": "A round cell touching a larger cell with a small virus inside, and a small arrow showing the larger cell breaking open."
+   "art": "A round T cell touching a larger body cell with a small virus visible inside it. A small arrow shows the larger cell breaking open. Labels: 'killer T cell', 'infected cell'."
   },
   {
    "term": "Lymph node",
@@ -92,7 +92,7 @@
    "term": "Booster",
    "meaning": "An extra dose of a vaccine that reminds the body, so its memory is stronger or lasts longer.",
    "example": "The extra tetanus dose for older children.",
-   "art": "A calendar with a small arrow and a second syringe, and a taller bar showing stronger memory."
+   "art": "A wall calendar with a small arrow pointing to a later date, a second syringe beside it, and two bars beside it, the second bar taller than the first. Labels: 'booster', 'stronger memory'."
   },
   {
    "term": "Herd protection",
@@ -482,7 +482,7 @@
   "art": [
    "A young woman in a long apron milking a brown cow with a white star on her forehead, in an English cowshed in spring.",
    "A hand with a few blisters held out to a doctor in a dark coat, who holds a small glass.",
-   "Two brown cows with white stars side by side at a gate, one with a small notch in her ear.",
+   "Two brown cows with white stars on their foreheads side by side at a farm gate, one with a small notch in her ear. Green English field and a stone wall behind, a milk pail near the gate.",
    "A young boy rolling up his sleeve, a doctor's hands, and a woman in an apron watching from the doorway."
   ]
  },

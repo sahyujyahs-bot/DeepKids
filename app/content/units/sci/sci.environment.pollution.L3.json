@@ -92,7 +92,7 @@
    "term": "Decibel",
    "meaning": "The unit for how loud a sound is. A bigger number means a louder sound.",
    "example": "A quiet room has a small decibel number, and a very loud cracker has a huge one.",
-   "art": "A meter with a needle moving from a quiet whisper to a loud horn."
+   "art": "A round meter with a needle swinging from left to right. The left end shows a whisper icon and the right end a loud horn. Arrow shows the needle moving. Notebook style. Label: decibel."
   }
  ],
  "explanations": [
@@ -239,7 +239,7 @@
     "A farmer's field with too much chemical spray: the bees stay away and the earthworms are few.",
     "A shopkeeper gives away a thin polythene bag, and it ends in the drain."
    ],
-   "art": "Two scales: on one side a gas stove, a tractor and a plastic bag, on the other side smoke, noise and a blocked drain.",
+   "art": "A balance scale. On the left pan: a gas stove, a tractor and a plastic bag. On the right pan: smoke, noise and a blocked drain. The pans are about level. Notebook style.",
    "perspectives": [
     {
      "who": "Many farmers",
@@ -262,7 +262,7 @@
     "Your sticky card on the sill and the one in the dabba, compared by counting specks.",
     "A school measures the noise at the gate at 8 in the morning and at noon."
    ],
-   "art": "A phone showing an AQI number, a sound meter, and a sticky card with a few specks.",
+   "art": "Three objects in a row: a phone showing an AQI number, a round sound meter with a needle, and a sticky card with a few dark specks on it. Plain background. Labels: air, sound, specks.",
    "perspectives": [],
    "tier": "rec"
   },
@@ -286,7 +286,7 @@
      "explanation": "A real room is not a sealed box. To clean the air as much as ordinary airflow through windows and doors does, a room would need to be packed with plants, far more than anyone keeps. Plants are good for people in other ways, but they are not an air filter."
     }
    ],
-   "art": "A small sealed glass box with one plant inside, next to a real living room with two pot plants and an open window with air arrows flowing through.",
+   "art": "Left, a small sealed glass box with one plant inside. Right, a real living room with two pot plants and an open window, with air arrows flowing in and out through it. Notebook style.",
    "tier": "opt"
   }
  ],
@@ -403,7 +403,7 @@
    "What else could a family do with old things on Bhogi, instead of burning them?"
   ],
   "art": [
-   "A city lane at dawn on Bhogi, with small bonfires and grey smoke rising between blocks of flats.",
+   "A city lane at dawn on Bhogi: small bonfires burning in the lane and grey smoke rising between blocks of flats. The main road with a bus and an auto is visible beyond the lane.",
    "Two children at a window, one holding a magnifying glass over a grey card with black specks.",
    "A boy holding up a grey tissue and making a face, while his cousin laughs.",
    "The two children walking round the flats with a cloth bag full of old clothes and mats."

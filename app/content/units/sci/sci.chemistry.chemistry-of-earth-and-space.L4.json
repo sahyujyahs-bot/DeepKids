@@ -45,7 +45,7 @@
    "term": "Argon",
    "meaning": "A gas that makes up nearly 1 part in every 100 parts of air. It reacts with nothing at all.",
    "example": "Welders blow argon over hot metal to keep the oxygen of the air away from it.",
-   "art": "A welder's torch with a small cloud of gas drawn around the bright spot."
+   "art": "A close view of a welder's torch at a steel joint. A bright spot glows at the tip, and a soft pale-blue cloud of gas spreads around it, covering the hot metal. Small arrows show air kept away. Label: ARGON."
   },
   {
    "term": "Carbon dioxide",
@@ -123,37 +123,37 @@
    "term": "Atom",
    "meaning": "The tiny building block of everything. It has a centre with protons and neutrons, and electrons around it. It has as many electrons as protons.",
    "example": "One atom of oxygen has 8 protons and 8 electrons.",
-   "art": "A small ball with a dark centre and a few dots circling it in rings."
+   "art": "A flat atom diagram: a small dark centre marked with plus signs, and rings around it with dots on them, as many dots as plus signs. The centre is tiny. Label: ATOM."
   },
   {
    "term": "Electron",
    "meaning": "A tiny particle with minus charge that sits around the centre of an atom. Atoms join by moving or sharing electrons.",
    "example": "The 1 outer electron of sodium is the one it gives to chlorine in salt.",
-   "art": "One atom with rings, and dots on each ring."
+   "art": "A flat atom diagram with one dot highlighted: a small centre, rings around it, and one outer dot drawn large and bright with a minus sign, an arrow pointing off to a second atom. Label: ELECTRON."
   },
   {
    "term": "Shell",
    "meaning": "A ring around the centre of an atom where electrons sit. The first shell holds 2 electrons, the second holds 8 and the third holds 8 for the first 20 atoms.",
    "example": "Argon has 2, 8 and 8 electrons, so its three shells are full.",
-   "art": "Three rings around a centre, with 2, 8 and 8 dots."
+   "art": "An argon atom diagram: a small centre and three circles around it, with 2 dots on the first, 8 on the second and 8 on the third, evenly spaced. All three circles drawn full. Labels: 2, 8, 8."
   },
   {
    "term": "Bond",
    "meaning": "A pair of electrons shared by two atoms, or a pull between a plus ion and a minus ion. It holds the atoms together.",
    "example": "In water, each hydrogen shares one pair with oxygen.",
-   "art": "Two atoms touching, with two dots between them."
+   "art": "Two round atoms touching, with two dots drawn in the space between them, the pair circled by a small ring. One atom red, one white. Label: BOND."
   },
   {
    "term": "Molecule",
    "meaning": "A group of atoms joined by shared pairs of electrons. It acts as one piece.",
    "example": "A water molecule is one oxygen and two hydrogen atoms.",
-   "art": "Three round atoms joined in a bent shape."
+   "art": "A water molecule model: one large red ball in the middle and two small white balls joined to it by short sticks, bent like a boomerang. Labels: O, H, H."
   },
   {
    "term": "Ion",
    "meaning": "An atom or group of atoms that has gained or lost electrons, so it carries a charge.",
    "example": "Sodium loses 1 electron and becomes the plus ion Na+.",
-   "art": "Two atoms, one with a plus sign and one with a minus sign, side by side."
+   "art": "Two atoms side by side: the left one is shown with one fewer dot and a bold plus sign at its top right, the right one with one extra dot and a minus sign. A small arrow shows a dot moving from left to right. Labels: Na+, Cl-."
   }
  ],
  "explanations": [

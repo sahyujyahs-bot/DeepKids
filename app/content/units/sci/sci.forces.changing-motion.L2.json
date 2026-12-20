@@ -73,7 +73,7 @@
    "term": "Air resistance",
    "meaning": "Air resistance is the push of air against something that moves through it. It slows the moving thing down. The wider the thing is, the more air it pushes against.",
    "example": "A sheet of paper falls slowly because the air pushes up against its wide flat shape. The same sheet crumpled into a ball drops fast.",
-   "art": "A flat sheet of paper and a crumpled ball falling side by side, with small arrows pushing up on the flat sheet."
+   "art": "Two things falling side by side from the same height: a flat sheet of paper and a tightly crumpled paper ball. Small upward arrows under the flat sheet show air pushing up, and none under the ball. Labels: flat, crumpled."
   }
  ],
  "explanations": [
@@ -309,7 +309,7 @@
   "art": [
    "A grandmother in a cotton saree sprinkling white powder on a square carrom board on the floor of a small Chennai flat, while rain streams down the window behind her.",
    "A boy of 8 flicking the striker hard, with black and white coins scattering across the board.",
-   "A top view of a carrom board, with the striker's path drawn as an arrow going to the side frame and bouncing off at a slant to a black coin near a pocket, past the red queen.",
+   "A top view of a carrom board with four pockets: the striker's path drawn as an arrow going to the side frame, bouncing off at a slant to a black coin near a pocket and passing the red queen in the centre.",
    "A girl and a boy at a window in the evening, watching an auto-rickshaw turn left at a wet street corner."
   ]
  },
@@ -481,7 +481,7 @@
      }
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"The Bend Wall: where does the marble go when the wall ends?\": marble, large steel plate with a rim, strip of thin card cut from a cereal box or shoe box, big sheet of newspaper or chart paper, 3 or 4 steel tumblers or small heavy books, cellotape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: a steel plate with a rim, a marble, a long curved strip of card standing as a wall held by steel tumblers on a sheet of newspaper, a roll of cellotape and scissors. Each item easy to tell apart."
   },
   {
    "id": "e2",
@@ -705,7 +705,7 @@
     }
    ],
    "safety": "Let go of the stretched band with your hand pointing away from faces.",
-   "art": "A tidy flat-lay on a plain table of everything for \"Foil Shapes: squash, bend, twist and stretch\": sheet of kitchen foil about the size of a notebook page, hair rubber band, sheet of paper with two columns: STAYS and SPRINGS BACK. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: a squashed ball of kitchen foil, a foil sheet bent in half, a hair rubber band stretched between two fingertips at the table edge, and a paper with two columns labelled STAYS and SPRINGS BACK."
   },
   {
    "id": "a2",
@@ -772,7 +772,7 @@
      "parent": "With the cap on, the squeezed air pushes outwards on the plastic, so the bottle springs back at once. Air is invisible, but it can push."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"The Bottle Squeeze: cap on or cap off?\": empty thin plastic water bottle. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Two empty thin plastic water bottles side by side on a table: one open with the cap off beside it, one capped and slightly squashed with small arrows pressing in. Plain table, bright simple notebook style."
   },
   {
    "id": "a3",
@@ -862,7 +862,7 @@
      "parent": "The wall pushed the ball. A wall pushes back on anything that pushes it."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Bounce Off the Wall: which way does the ball go?\": rubber ball or a tennis ball, smooth floor next, paper slips and cellotape, steel tumbler lying on its side. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay seen from above: a rubber ball by a wall, two arrows on the floor marked with paper slips and tape, one straight and one at a slant, bouncing off the wall at the other slant, and a steel tumbler lying on its side as a target."
   },
   {
    "id": "a4",
@@ -926,7 +926,7 @@
      "kid": "Count the marks in each column."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Change Spotter: a tally from the window and the kitchen\": sheet of paper with three columns: SHAPE, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: a sheet of paper with three columns headed SHAPE, SPEED and DIRECTION with a few tally marks in each, a pencil, and a small drawing of a kitchen window with a pot on the stove beside it."
   }
  ],
  "games": [
@@ -1280,7 +1280,7 @@
      ]
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"My Force Book: shape, speed and direction\": 2 sheets of paper folded in half and stapled or stitched into a small book, crayons or sketch pens, ball. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: a small hand-made book of two folded sheets with three page labels Shape, Speed, Direction, crayons beside it, a ball, a crumple of foil and a rolled newspaper stick. Each item easy to tell apart."
   },
   {
    "id": "p1x",
@@ -1408,7 +1408,7 @@
      }
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Design a Catapult: does a bigger bend throw further?\": plastic spoon, ice-cream sticks, rubber bands, ball of paper the size of a marble, measuring tape or a ruler, table, chart paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A spoon catapult on a table: a plastic spoon fixed on a stack of ice-cream sticks with rubber bands, a small paper ball in the spoon bowl, a measuring tape laid out in front, and a sheet of chart paper with a pencil beside it."
   }
  ],
  "challenges": [
@@ -1490,7 +1490,7 @@
      }
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Round the Bend: get the ball into the tumbler\": ball or a marble, steel tumbler lying on its side, big book standing up, strips of card from an old box, small books and tumblers, cellotape. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Top view on a floor: a steel tumbler lying on its side at the top right, a big book standing up in the straight path between it and a rolling ball at the bottom left, and curved strips of card held by small books forming a bend."
   }
  ],
  "worksheets": [

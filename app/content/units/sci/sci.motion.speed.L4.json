@@ -30,7 +30,7 @@
    "term": "Friction",
    "meaning": "The rubbing between two things that touch, which slows a sliding thing down.",
    "example": "A toy car rolled over a rug stops sooner than on a tiled floor, because the rug rubs against it more.",
-   "art": "A toy car rolling over a rug and a tiled floor."
+   "art": "A toy car rolling on a rug on the left, stopping soon with a short dotted path, and on a tiled floor on the right, rolling far with a long dotted path, labelled 'rug' and 'tiles'."
   },
   {
    "term": "Distance",
@@ -90,19 +90,19 @@
    "term": "Velocity",
    "meaning": "Speed together with the direction of travel. Two things with the same speed but different directions have different velocities.",
    "example": "A bus going 40 kilometres per hour towards the north and a bus going 40 kilometres per hour towards the south have the same speed but different velocities.",
-   "art": "Two buses on a road, one with an arrow pointing north and one pointing south, both labelled 40 kilometres per hour."
+   "art": "Two buses on a long straight road, one with an arrow pointing north and one with an arrow pointing south, both labelled '40 kilometres per hour', with a compass in the corner."
   },
   {
    "term": "Reference point",
    "meaning": "The thing that a speed is measured against.",
    "example": "A passenger asleep in a moving bus has no speed measured against the seat, and 40 kilometres per hour measured against the road.",
-   "art": "A bus with a sleeping passenger, one arrow to the seat marked 0 and one arrow to a roadside tree marked 40."
+   "art": "A bus with a passenger asleep on a seat inside. One short arrow to the seat marked '0' and one long arrow to a roadside tree marked '40', seen from the side in a simple cutaway."
   },
   {
    "term": "Relative speed",
    "meaning": "A speed measured against something that is moving too.",
    "example": "Two buses side by side at 60 kilometres per hour have a relative speed of zero. From one of them, the other seems to stand still.",
-   "art": "Two buses side by side with a passenger looking across at the other bus."
+   "art": "Two buses side by side on a road, drawn alongside, with a window view of the other bus looking still from inside, both labelled '60 kilometres per hour' and 'relative speed 0'."
   },
   {
    "term": "Relativity",
@@ -120,7 +120,7 @@
    "term": "Electromagnetic wave",
    "meaning": "One of a family of waves that includes radio waves, microwaves, visible light and X-rays. All of them travel at the speed of light in empty space.",
    "example": "The light from a lamp and the signal from a phone tower are both electromagnetic waves.",
-   "art": "A lamp and a phone tower with wavy lines of different lengths."
+   "art": "A bulb lamp and a mobile phone tower, each with wavy lines streaming outward in different lengths, a label 'light' beside the lamp and 'radio' beside the tower, and a line of speed arrows labelled 'same speed'."
   },
   {
    "term": "Radio wave",
@@ -138,7 +138,7 @@
    "term": "Time dilation",
    "meaning": "The slowing of a moving clock, as seen by someone who is not moving along with it.",
    "example": "Clocks in navigation satellites are corrected every day, because they tick a little differently from clocks on the ground.",
-   "art": "A satellite above the Earth with a small clock, and a clock on the ground below."
+   "art": "A navigation satellite above the Earth with a small clock on it, and a small clock on the ground below, the two clocks showing slightly different times, with a tiny correction arrow between them."
   },
   {
    "term": "Mass",
@@ -174,7 +174,7 @@
    "term": "Particle",
    "meaning": "A very tiny piece of matter. Atoms, and the smaller pieces inside them such as protons, neutrons and electrons, are particles.",
    "example": "A proton is a particle inside an atom.",
-   "art": "A tiny dot inside a bigger ring of dots."
+   "art": "A tiny dot with a plus sign inside a bigger ring of tiny dots with minus signs, drawn as an atom, with a magnified circle from a speck and labels 'proton' and 'electron'."
   },
   {
    "term": "Atom",
@@ -192,7 +192,7 @@
    "term": "Neutrino",
    "meaning": "A tiny particle with very little mass that passes through almost everything.",
    "example": "Billions of neutrinos from the Sun pass through your thumbnail every second, and you never feel them.",
-   "art": "A thumb with many faint arrows passing straight through it."
+   "art": "A thumb with many faint arrows passing straight through it, coming from the Sun in the corner, with a label 'neutrinos' and the arrows leaving the other side unchanged."
   },
   {
    "term": "Large Hadron Collider",
@@ -210,25 +210,25 @@
    "term": "Ether",
    "meaning": "A still, invisible substance, the same everywhere, that was once guessed to carry light.",
    "example": "Michelson and Morley looked for an 'ether wind' in 1887 and found none.",
-   "art": "A wind of dots blowing across a light beam."
+   "art": "A wind of small dots blowing steadily across a straight beam of light, with an arrow showing the wind direction and a faint question mark, labelled 'ether wind?' and 'light beam'."
   },
   {
    "term": "Dark matter",
    "meaning": "Unseen matter that is guessed to add extra pull, by gravity, to galaxies. No particle of it has been found directly.",
    "example": "The outer stars of galaxies orbit faster than the matter we can see allows.",
-   "art": "A galaxy inside a faint ring of cloud."
+   "art": "A spiral galaxy inside a larger faint ring of cloud drawn as a pale halo, with a label 'dark matter' on the halo and arrows showing outer stars moving faster than expected."
   },
   {
    "term": "Dark energy",
    "meaning": "The name for whatever is making the expansion of the universe speed up. Nobody knows what it is.",
    "example": "The Planck satellite's measurements put dark energy at about 68 parts in 100 of everything in the universe.",
-   "art": "A pie of the universe, with a very big slice marked dark energy."
+   "art": "A round pie chart of the universe with a very big slice of about 68 parts out of 100 marked 'dark energy' and a smaller slice marked 'matter', and a question mark by the large slice."
   },
   {
    "term": "Gravitational lensing",
    "meaning": "The bending of light by something very heavy, such as a whole cluster of galaxies. It works like a lens.",
    "example": "Astronomers see far galaxies stretched into curved arcs when a heavy cluster sits in front of them.",
-   "art": "A heavy galaxy cluster bending the light of a far galaxy into an arc."
+   "art": "A heavy cluster of galaxies in the middle of the picture, with the light of a far galaxy behind it bent into a curved arc around the cluster and a telescope on the Earth at the bottom."
   },
   {
    "term": "Galaxy",
@@ -258,7 +258,7 @@
    "term": "Gene",
    "meaning": "A short stretch of the instructions inside a cell that tells it how to make one part, such as a protein.",
    "example": "A gene for making a protein that carries oxygen is switched on in the cells that make red blood.",
-   "art": "A long coil with one short stretch highlighted."
+   "art": "A long coil of DNA with one short stretch highlighted bright gold, an arrow from that stretch to a small oxygen-carrying protein shape, and a label 'gene' on the gold stretch."
   },
   {
    "term": "Tectonic plate",
@@ -276,7 +276,7 @@
    "term": "Vibration",
    "meaning": "A quick back-and-forth shaking. Sound is made by vibrations.",
    "example": "When someone taps the far end of a long metal railing, the railing vibrates and you hear the tap through it.",
-   "art": "A railing with small wavy lines along its length."
+   "art": "A long metal railing at a station with small wavy lines along its length, and a hand-sized hammer tapping the far end, with sound arrows travelling along the railing towards an ear at the near end."
   },
   {
    "term": "Reaction time",
@@ -288,13 +288,13 @@
    "term": "Quantum",
    "meaning": "A word for the physics of the very small, of atoms and the pieces inside them, where the rules are strange.",
    "example": "Quantum physics is how scientists explain why atoms hold together at all.",
-   "art": "An atom zoomed in, with a small question mark beside it."
+   "art": "An atom zoomed in as a circle with a very small centre and a fuzzy cloud around it, with a small question mark beside it and the label 'quantum'."
   },
   {
    "term": "Entanglement",
    "meaning": "A link between two particles made together, so that measuring one tells you what the other will show, however far apart they are. It cannot be used to send a message.",
    "example": "Two entangled photons are sent to two cities. Each city sees a random list of ups and downs, and the lists match perfectly when the cities compare them by phone.",
-   "art": "Two cities far apart, each with a detector and a list of ups and downs, joined by a phone call."
+   "art": "Two cities far apart, each with a small detector box and a list of ups and downs written beside it, with the two lists matching, joined by a phone call line and a short note 'cannot send a message'."
   }
  ],
  "explanations": [
@@ -961,7 +961,7 @@
   "art": [
    "A boy with a folded newspaper raised above a bunch of bananas, a fly already in the air, and a girl watching from the step of a tiny watch-repair shop.",
    "A woman with a watchmaker's lens holding a small blinking lamp, with a wall of clocks behind her all showing slightly different times.",
-   "A wet lane wall with a snail beside a chalk mark, and across the lane a peepal sapling growing from a crack in an old brick wall."
+   "A wet lane wall in Madurai with a snail beside a chalk mark on the wall, and across the lane a young peepal sapling growing from a crack in an old brick wall, no people."
   ]
  },
  "how_we_found_out": {
@@ -2554,7 +2554,7 @@
      "think": "If you could move for 20 claps, what would happen to the arrows?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Walk, tiptoe and hop: how far in ten claps?\": chappals or soft toys, clear path of about 5 metres. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A tidy flat-lay of two pairs of chappals laid out on a clear floor path as markers, a soft toy and a hall corner, with a straight path of about 5 metres drawn as a simple line of dashes along the floor."
   },
   {
    "id": "a2",

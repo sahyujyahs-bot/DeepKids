@@ -4,7 +4,7 @@
  "level": 4,
  "summary": {
   "text": "A fan, a bus and a gas stove all need energy, and we say it comes from coal, wind, water or the Sun. But where did the coal, the wind and the river get it? In this lesson you build a small water wheel and test whether water that falls farther can lift more. You trace each source back to where its energy started, learn to count energy in watts and units, and find out why a power station needs a spinning wheel. Then you ask what saving energy really saves.",
-  "art": "A small water wheel made from a plastic bottle and spoons turning under a stream of water and lifting a string of paper clips, with a Sun, a wind turbine, a dam and a lump of coal drawn small in the corners."
+  "art": "A small water wheel made from a plastic bottle and spoons turning under a stream of water, lifting a string of paper clips. A Sun, a wind turbine, a dam and a lump of coal are drawn small in the corners."
  },
  "intro": {
   "hook": "Switch on a fan and watch it spin. Something is pushing those blades round. Follow that push backwards along the wire, out of the house and across the country. Where does the trail end?",
@@ -519,9 +519,9 @@
    "The back rows get slower wind because of the front rows. Can you think of other things where one person's taking changes what reaches the next?"
   ],
   "art": [
-   "A windy village yard with bent banana plants, a grandmother on a stool pouring paddy from a flat basket so the husk blows sideways, and three white wind turbines in the field behind.",
+   "A windy village yard with bent banana plants, three white wind turbines in the field behind, and a grandmother's stool with a flat basket of paddy tipped so the husk blows sideways in the wind.",
    "A technician in a helmet beside a jeep at the foot of a turbine tower, talking to a girl and a boy who is holding his cap on.",
-   "A wide view of hundreds of turbines in rows stretching to a gap in blue hills, with husk blowing across the foreground."
+   "A wide view of hundreds of white turbines in rows stretching to a gap in blue hills, with paddy husk blowing across the foreground in the wind. A dusty road runs between the rows."
   ]
  },
  "how_we_found_out": {
@@ -922,7 +922,7 @@
    "term": "Rebound effect",
    "meaning": "When a machine becomes cheaper to run, people may use it more, and some of the saving is taken back.",
    "example": "A family that changes to efficient bulbs may leave them on longer.",
-   "art": "A scale tipping back after a saving."
+   "art": "A pair of scales tipping back toward the heavier side after a small saving: an efficient bulb on one pan and a bulb left on all night on the other. A small arrow shows the saving taken back. Label: REBOUND."
   },
   {
    "term": "Energy poverty",
@@ -952,7 +952,7 @@
    "term": "Mass",
    "meaning": "How much matter something holds. A kilogram measures mass.",
    "example": "A rice packet of 1 kilogram has a mass of 1 kilogram.",
-   "art": "A packet on a scale."
+   "art": "A packet of rice marked 1 kg standing on the pan of a kitchen scale, the needle pointing at 1. The packet is clear and flat. Label: MASS."
   },
   {
    "term": "Pressure",

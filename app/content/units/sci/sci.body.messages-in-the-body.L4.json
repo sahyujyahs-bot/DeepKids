@@ -33,7 +33,7 @@
    "term": "Nerve",
    "meaning": "A bundle of many nerve fibres wrapped together, like the wires inside a cable.",
    "example": "A nerve runs behind your elbow. When you bump it, your little finger tingles.",
-   "art": "A cut-open cable showing many thin threads inside, next to a drawing of an arm with a line running down it."
+   "art": "A cut-open cable showing many thin threads inside, next to a drawing of an arm with a line running down it, to show a nerve. Labels: 'cable', 'nerve'. Simple line style."
   },
   {
    "term": "Nerve signal",
@@ -69,7 +69,7 @@
    "term": "Reflex arc",
    "meaning": "The path that a reflex message takes. It runs from a sensor to the spinal cord or brain stem, and out to a muscle or gland.",
    "example": "Your fingertip touches a hot pot. A signal runs up an arm nerve to the spinal cord. Then it runs back down an arm nerve to an arm muscle. That whole path is one reflex arc.",
-   "art": "A simple line drawing of an arm and backbone with arrows going from a fingertip to the backbone and back to the upper arm."
+   "art": "A simple line drawing of an arm and backbone. Arrows go from a fingertip to the backbone and back to the muscle in the upper arm, in a loop. Labels: 'sensor', 'spinal cord', 'muscle'."
   },
   {
    "term": "Hormone",
@@ -105,7 +105,7 @@
    "term": "ADH",
    "meaning": "A hormone that tells the kidneys to save water. It is released by a small gland under the brain.",
    "example": "On a hot day you have more ADH in your blood. So you make less urine, and the urine is darker.",
-   "art": "Two kidneys with a small gland drawn under the brain above them, and a dotted arrow running from the gland down to the kidneys."
+   "art": "Two kidneys with a small gland drawn under the brain above them, and a dotted arrow running from the gland down to the kidneys. Labels: 'gland', 'ADH', 'kidneys'."
   }
  ],
  "explanations": [

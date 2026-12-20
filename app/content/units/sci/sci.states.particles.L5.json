@@ -733,7 +733,7 @@
    "term": "Brownian motion",
    "meaning": "The endless, jerky movement of tiny specks in a liquid or a gas, caused by moving particles hitting them.",
    "example": "Under a microscope, tiny fat drops in milk-and-water tremble without stopping.",
-   "art": "A simple drawing: Under a microscope, tiny fat drops in milk-and-water tremble without stopping."
+   "art": "Magnified circle showing a few tiny round fat drops in milk-and-water, each with short zigzag trail lines showing a jerky tremble, and small water-particle dots hitting them from different sides. Labels: 'fat drop', 'water particles'."
   },
   {
    "term": "Microscope",
@@ -751,13 +751,13 @@
    "term": "Current",
    "meaning": "A flow of water or air from one place to another.",
    "example": "A slow current rises along a tumbler's wall if the wall is warmer than the water.",
-   "art": "A simple drawing: A slow current rises along a tumbler's wall if the wall is warmer than the water."
+   "art": "A glass tumbler of water with a warm wall, drawn in red tint on the left. Slow arrows curve upward along the warm wall and sink down through the middle. A thin thread of dye marks the flow. Label: 'warm wall'."
   },
   {
    "term": "Mixture",
    "meaning": "Two or more substances together, with their particles mixed.",
    "example": "Sweet tea is a mixture of water, tea and sugar.",
-   "art": "A simple drawing: Sweet tea is a mixture of water, tea and sugar."
+   "art": "A steel tumbler of sweet tea in the middle, with three arrows to a zoomed circle showing three kinds of particles mixed: water (blue), tea (brown) and sugar (white). A teaspoon of sugar and a tea leaf beside it. Short labels."
   },
   {
    "term": "Melting",
@@ -865,13 +865,13 @@
    "term": "Scanning tunnelling microscope",
    "meaning": "A tool with a very sharp needle that feels a surface and builds a picture in which single atoms show as bumps.",
    "example": "It was invented in 1981 in Switzerland, and pictures of single atoms followed within a few years.",
-   "art": "A simple drawing: It was invented in 1981 in Switzerland, and pictures of single atoms followed within a few years."
+   "art": "A very sharp needle tip hovering just above a surface of atoms drawn as a row of round bumps, with a wavy line behind it showing the bumps traced out on a screen. Labels: 'sharp needle', 'single atoms as bumps'."
   },
   {
    "term": "Field",
    "meaning": "In physics, something that fills all of space and can have a value at every place, such as a magnetic field.",
    "example": "A magnet's field makes iron filings line up even where the magnet does not touch them.",
-   "art": "A simple drawing: A magnet's field makes iron filings line up even where the magnet does not touch them."
+   "art": "A bar magnet lying under a sheet of paper, with iron filings sprinkled over it forming curved lines that run from one end to the other, even far from the magnet. Labels: 'magnet', 'iron filings', 'field'."
   },
   {
    "term": "Life",
@@ -901,7 +901,7 @@
    "term": "Friction",
    "meaning": "The rubbing between two things that touch, which slows them down.",
    "example": "Rubbing your palms together warms them because of friction.",
-   "art": "A simple drawing: Rubbing your palms together warms them because of friction."
+   "art": "PERSON: Two open palms pressed together and rubbed, with small wavy red heat lines rising between them and tiny arrows showing the rubbing back and forth. Labels: 'rub', 'friction', 'warm'."
   }
  ],
  "quiz": [

@@ -726,7 +726,7 @@
    "term": "Metres per second",
    "meaning": "A unit of speed. A mover with this speed covers that many metres in each second.",
    "example": "A fast walk of 1.5 metres per second covers 1.5 metres every second.",
-   "art": "A walker with a label of 1.5 metres per second."
+   "art": "PERSON: A person walking briskly along a straight road, with marks on the ground one metre apart and a clock showing one second. Label: 1.5 metres each second. Simple side view."
   },
   {
    "term": "Kilometres per hour",
@@ -756,7 +756,7 @@
    "term": "Top speed",
    "meaning": "The highest speed a mover reaches, perhaps only for a moment.",
    "example": "A sprinter's top speed is reached in the middle of the race.",
-   "art": "A runner with a speed needle at the highest point in the middle of a race."
+   "art": "PERSON: A sprinter mid-race on a track, a speed dial above showing the needle at its highest point, with the start, the middle and the finish marked on the track. Label: top speed in the middle."
   },
   {
    "term": "Steady speed",
@@ -852,7 +852,7 @@
    "term": "Level flight",
    "meaning": "Flying along without climbing or diving.",
    "example": "A common swift in level flight beats only their own wings for power.",
-   "art": "A swift flying straight across the sky."
+   "art": "A common swift flying straight and level across a pale sky, wings stretched, with a thin straight arrow along her path and parallel faint lines behind. Nothing else in the sky. Label: level flight."
   },
   {
    "term": "Sprint",
@@ -882,13 +882,13 @@
    "term": "Muscle",
    "meaning": "A part of an animal's body that shortens to make a movement.",
    "example": "The muscles of a runner's legs push on the ground.",
-   "art": "A leg with muscles drawn in red."
+   "art": "A cut-away of a runner's leg showing the thigh and calf muscles in red, shortened on one side, with a foot pushing on the ground and an arrow showing the ground push. Labels: muscle, shortens."
   },
   {
    "term": "Quick fuel",
    "meaning": "The store of energy in muscle that can be used at once, but that lasts only seconds.",
    "example": "A sprinter runs out of quick fuel after about ten seconds of full effort.",
-   "art": "A runner with a fuel gauge running low."
+   "art": "PERSON: A sprinter at full effort on a track beside a battery-like bar nearly empty, a stopwatch beside it showing about ten seconds. Labels: quick fuel, about 10 s."
   },
   {
    "term": "Spring",
@@ -990,7 +990,7 @@
    "term": "Caesium",
    "meaning": "A soft metal. The atoms of one kind of caesium beat at a very steady rate, and the second is defined by counting these beats.",
    "example": "An atomic clock counts the beats of caesium atoms.",
-   "art": "A tiny jar of metal with a clock."
+   "art": "A small glass jar with a dull silver-gold metal inside, labelled caesium, and a round clock face beside it with tiny beat marks around the edge. A thin line from the jar to the clock. Simple, labelled."
   },
   {
    "term": "Atomic clock",
@@ -1008,7 +1008,7 @@
    "term": "Mass",
    "meaning": "How much stuff a thing is made of, measured in grams or kilograms.",
    "example": "A packet of sugar has a mass of 1 kilogram, and a lorry has a mass of many tonnes.",
-   "art": "A packet of sugar and a lorry side by side."
+   "art": "Side by side on a flat road: a small packet of sugar labelled 1 kilogram and a big lorry labelled many tonnes. Both drawn with the same ground line to show the huge difference in size."
   },
   {
    "term": "Pressure",

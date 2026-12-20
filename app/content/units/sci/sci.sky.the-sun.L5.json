@@ -1014,7 +1014,7 @@
    "term": "Atom",
    "meaning": "A tiny building block of all matter, with a heavy centre and light particles around it.",
    "example": "Hydrogen and helium are different atoms.",
-   "art": "A small ball with a dark centre and a hazy cloud."
+   "art": "A hydrogen atom and a helium atom drawn side by side: each a tiny dark centre with a hazy cloud, the helium centre bigger. Labels: hydrogen, helium. Notebook style."
   },
   {
    "term": "Nucleus",
@@ -1134,13 +1134,13 @@
    "term": "Sound waves",
    "meaning": "Waves of squeezing and stretching that travel through a material.",
    "example": "The Sun's surface rises and falls about once every five minutes because of sound waves.",
-   "art": "A ripple pattern on a ball with curved rays inside."
+   "art": "A round Sun with ripple rings on its surface and a small up-and-down arrow at the edge showing it rising and falling. A clock beside it showing about five minutes. Label: sound waves."
   },
   {
    "term": "Helioseismology",
    "meaning": "The study of the inside of the Sun from the rise and fall of its surface, which sound waves cause.",
    "example": "Helioseismology showed that the Sun's boiling layer starts about 70 percent of the way out.",
-   "art": "A Sun with ripples and curved rays bouncing inside."
+   "art": "A cutaway of the Sun with curved rays bouncing inside it, and a 70 percent mark of the radius showing where the boiling layer starts. Ripples on the surface. Label: helioseismology."
   },
   {
    "term": "Magnetism",
@@ -1182,19 +1182,19 @@
    "term": "Wolf's sunspot number",
    "meaning": "A number for how busy the Sun is, found as 10 times the number of spot groups plus the number of single spots.",
    "example": "3 groups and 8 spots give a Wolf number of 38.",
-   "art": "A small table with groups, spots and the sum."
+   "art": "A small table with three groups of spots, a count of eight single spots and a sum: 3 groups times 10 plus 8 equals 38. Beside it a Sun with spots. Labels: groups, spots, Wolf number."
   },
   {
    "term": "Dynamo",
    "meaning": "Anything that makes a magnetic field from motion, and the Sun's turning, boiling plasma is thought to work as one.",
    "example": "The Earth's moving liquid core is also a dynamo.",
-   "art": "Spinning arrows making curved field lines."
+   "art": "A spinning ball of plasma with arrows spinning round it, curved field lines being wound around the middle like thread. Label: dynamo. Second small picture of the Earth with its liquid core."
   },
   {
    "term": "Tachocline",
    "meaning": "A thin layer inside the Sun where the spin changes sharply, which may do much of the winding of the field.",
    "example": "The tachocline lies at the base of the boiling layer.",
-   "art": "A thin ring below the Sun's boiling layer with arrows of different speeds."
+   "art": "A cut-away Sun with a thin ring drawn just below the boiling layer, with arrows of different lengths above and below it showing different speeds. Label: tachocline."
   },
   {
    "term": "Total solar irradiance",
@@ -1224,7 +1224,7 @@
    "term": "Reconnection",
    "meaning": "The snapping and rejoining of magnetic field lines into a simpler shape, which lets go stored energy.",
    "example": "Two loops with opposite directions pushed together reconnect.",
-   "art": "Two opposite loops meeting, cutting and joining in a new shape."
+   "art": "Two magnetic loops with opposite directions pushed together, meeting in the middle, cutting and joining into a new smoother shape, with a small burst of light. Three steps left to right."
   },
   {
    "term": "X-rays",
@@ -1236,7 +1236,7 @@
    "term": "Superflare",
    "meaning": "A flare hundreds or thousands of times stronger than the biggest flares seen on the Sun in modern times.",
    "example": "Some stars like the Sun have had superflares, and tree rings hint that the Sun may have had them too.",
-   "art": "A star with a huge burst of light leaping from its edge."
+   "art": "A star with a huge burst of light leaping from its edge, much larger than a small normal flare drawn beside it. A tree-ring slice below with one dark ring. Label: superflare."
   },
   {
    "term": "Solar wind",
@@ -1266,13 +1266,13 @@
    "term": "Solar abundance problem",
    "meaning": "The puzzle that two careful methods give different shares of heavy atoms in the Sun.",
    "example": "One method gives about 1.3 percent heavy atoms and the other about 1.7 percent.",
-   "art": "Two scales on a balance that show different numbers."
+   "art": "Two balance scales side by side, one reading 1.3 percent and one reading 1.7 percent, each over a small Sun. A question mark between them. Label: two methods, two answers."
   },
   {
    "term": "Monsoon",
    "meaning": "The season of rain-bearing winds that most Indian farms depend on.",
    "example": "The summer monsoon brings rain to Kerala in early June.",
-   "art": "Rain clouds over a green field with arrows from the sea."
+   "art": "Rain clouds over a green Kerala field, with wind arrows blowing in from the sea and a coconut tree bending. A small calendar showing early June. Label: monsoon."
   }
  ],
  "experiments": [

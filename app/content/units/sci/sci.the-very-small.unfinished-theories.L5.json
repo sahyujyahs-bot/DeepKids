@@ -145,7 +145,7 @@
      "explanation": "Perhaps quantum theory is the one that must give way. Penrose proposes that gravity itself forces a mix of two places to settle into one, so that large things never show quantum behaviour."
     }
    ],
-   "art": "An electron drawn as a faint double image in two places, with a rubber grid around it bending towards both places at once and a large question mark.",
+   "art": "An electron drawn as a faint double image in two places, with a rubber-sheet grid around it bending towards both places at once, and a large question mark above. Labels: 'electron in two places', 'bent space', 'which bend?'.",
    "context": "This card states the central problem of the lesson in plain words.",
    "tier": "req"
   },
@@ -256,7 +256,7 @@
      "explanation": "Physicists have trusted mathematical beauty as a guide, and beauty is a human taste. Nature is not obliged to share it."
     }
    ],
-   "art": "A balance with a tall pile of mathematics books on one pan and an empty laboratory bench on the other, with two groups of scientists pointing at opposite pans.",
+   "art": "A balance with a tall pile of mathematics books on one pan and an empty laboratory bench on the other, with two groups of small scientists pointing at opposite pans. Labels: 'mathematics', 'no experiment so far'.",
    "context": "This card gives the honest debate about string theory, with the strongest case on each side.",
    "tier": "rec"
   },
@@ -491,7 +491,7 @@
      "explanation": "Who really knows, and who can say, where this creation came from? The gods came afterwards. The hymn leaves the question open on purpose."
     }
    ],
-   "art": "A long staircase of books rising into cloud, with a small figure climbing, and at the foot an old palm-leaf manuscript open beside a modern notebook, both showing a question mark.",
+   "art": "PERSON: A long staircase of books rising into cloud, with a small figure climbing, and at the foot an old palm-leaf manuscript open beside a modern notebook, both showing a question mark. Labels: 'final theory?'.",
    "context": "This card asks if physics can ever be finished, and sets modern and ancient views side by side.",
    "tier": "opt"
   }

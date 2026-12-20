@@ -594,7 +594,7 @@
    "A girl sitting in a doorway at dusk, studying the back of a ten-rupee note held close to her face.",
    "Children crowded round a school desk pointing at a banknote, one girl standing a little apart.",
    "A girl at a blackboard writing three round upright letters in the Ol Chiki script while classmates watch in silence.",
-   "A flower seller with closed eyes running her thumb along the edge of a banknote, baskets of jasmine beside her.",
+   "PERSON: A flower seller with closed eyes running her thumb along the edge of a banknote, baskets of jasmine beside her on a pavement. Warm morning light.",
    "A notebook page with an empty panel drawn by Phulmani, and one hand-written line in her own script inside it."
   ]
  },
@@ -769,7 +769,7 @@
    "term": "National symbol",
    "meaning": "A flag, song, picture or object that a country has chosen to stand for itself.",
    "example": "The Lion Capital at Sarnath, drawn as the emblem, is one of India's national symbols.",
-   "art": "A flag, an emblem and a book of the Constitution laid on a table."
+   "art": "A tidy table with a small Indian tricolour flag, a framed picture of the lion emblem and a closed book with 'Constitution' on its cover, laid out neatly. Plain background. Labels: 'flag', 'emblem', 'Constitution'."
   },
   {
    "term": "Republic",
@@ -805,7 +805,7 @@
    "term": "Fraternity",
    "meaning": "Treating one another as kin, like brothers and sisters.",
    "example": "The Preamble promises fraternity to all citizens.",
-   "art": "Two neighbours handing each other a plate of food over a wall."
+   "art": "PERSON: Two neighbours on either side of a low garden wall, one handing a plate of food over the wall to the other, both smiling. Houses and a tree behind. Label: 'fraternity'."
   },
   {
    "term": "Fundamental Duties",
@@ -835,19 +835,19 @@
    "term": "Emblem",
    "meaning": "A picture used as the sign of a country or a group.",
    "example": "The lion emblem is printed on every banknote, coin and passport.",
-   "art": "A drawing of three lions on a round base."
+   "art": "A flat drawing of three lions sitting on a round base with a wheel on it in the middle, and a small horse and bull on either side. Label: 'emblem'. Clean black-and-gold drawing."
   },
   {
    "term": "Lion Capital",
    "meaning": "The carved top of a stone pillar set up at Sarnath by the emperor Ashoka about 250 BCE. The national emblem is drawn from it.",
    "example": "The Lion Capital has four lions sitting back to back, and a flat drawing shows only three.",
-   "art": "A carved stone with four lions on a round base with wheels."
+   "art": "A carved stone pillar top with four lions sitting back to back on a round base carved with a wheel, horse, bull, elephant and lion. A small second drawing beside it shows the flat three-lion version. Labels: 'four lions', 'flat drawing: three'."
   },
   {
    "term": "Motto",
    "meaning": "A short saying that sums up what a group stands for.",
    "example": "The emblem carries the motto 'Satyameva Jayate', meaning truth alone prevails.",
-   "art": "A banner with a short line of writing under an emblem."
+   "art": "A banner with a short line of writing in Devanagari script beneath the lion emblem, with the English words 'Satyameva Jayate' under it. Label: 'motto'. Clean flat drawing."
   },
   {
    "term": "Anthem",
@@ -895,7 +895,7 @@
    "term": "Script",
    "meaning": "A set of written signs. One script can write many languages, and one language can be written in more than one script.",
    "example": "Hindi, Marathi, Nepali and Sanskrit all use the Devanagari script.",
-   "art": "A row of letter shapes from several scripts."
+   "art": "A row of letter shapes from several scripts side by side in separate boxes: Devanagari, Tamil, Bengali, Gurmukhi and Latin, each with a short sample of the word 'India'. Label: 'script'."
   },
   {
    "term": "Official language",
@@ -931,13 +931,13 @@
    "term": "Security feature",
    "meaning": "A part of a banknote that is easy to check and very hard to copy.",
    "example": "A watermark and a thread through the sheet are security features.",
-   "art": "A note held to the light showing a pale portrait."
+   "art": "A banknote held up against a bright window light with a pale portrait showing in the paper and a thin vertical thread through the sheet. Labels: 'watermark', 'thread'."
   },
   {
    "term": "Watermark",
    "meaning": "A pale picture made in the paper by changing the thickness of the sheet, so that it shows when held to the light.",
    "example": "No printer can add a watermark after the sheet is made.",
-   "art": "A note held up to a window with a faint portrait glowing."
+   "art": "A banknote held up to a sunny window with a faint pale portrait of a person glowing in the thin part of the paper. Label: 'watermark'. Simple close-up."
   },
   {
    "term": "Calligrapher",
@@ -949,7 +949,7 @@
    "term": "Classical dance",
    "meaning": "A dance form that the national academy for music and dance recognises as classical. There are eight on its list.",
    "example": "Bharatanatyam, Kathak and Odissi are on the list, and the list leaves out hundreds of forms.",
-   "art": "Dancers in three different poses side by side."
+   "art": "PERSON: Three dancers side by side in three different classical poses, one in Bharatanatyam, one in Kathak, one in Odissi, each in a bright costume against a plain stage. Labels with each form's name."
   },
   {
    "term": "Hereditary",
@@ -991,7 +991,7 @@
    "term": "Conductor",
    "meaning": "A person who sells tickets on a bus, or who leads an orchestra by moving their hands.",
    "example": "A bus conductor handles many notes in a day.",
-   "art": "A bus conductor with a ticket machine and a handful of notes."
+   "art": "PERSON: A bus conductor holding a hand ticket machine and a handful of coloured banknotes, with a leather bag across his shoulder and the bus aisle behind him."
   },
   {
    "term": "Pressure",
@@ -1003,7 +1003,7 @@
    "term": "Panel",
    "meaning": "A flat section of a design set apart for a purpose.",
    "example": "A note's back has a small language panel with fifteen lines of writing.",
-   "art": "A banknote with one small rectangle outlined."
+   "art": "The back of an Indian banknote with a small language panel marked by a bright outlined rectangle, the panel holding fifteen lines of tiny writing. Label: 'language panel'."
   },
   {
    "term": "Numeral",

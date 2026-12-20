@@ -4,7 +4,7 @@
  "level": 5,
  "summary": {
   "text": "A plastic pen rubbed on dry hair lifts bits of paper without touching them. That same push and pull, called electric charge, holds every atom together. In this lesson you build atoms from three bowls of beads, and find that gold and oxygen differ only in their counts. You measure how empty an atom is with a hair and a hall, and ask why your hand still cannot pass through a table. Then you open the proton itself, meet the quarks inside, and reach questions that nobody has answered yet.",
-  "art": "A wide room with a single hair-thin speck at its centre, a faint mist of dots filling the whole room, and three small bowls of red, white and black beads at the door."
+  "art": "A wide empty hall with a single hair-thin speck at its centre, a faint mist of dots filling the whole hall, and three small bowls of red, white and black beads at the door. Labels: 'nucleus', 'electrons', 'protons, neutrons, electrons'."
  },
  "intro": {
   "hook": "Take a grain of rice, a drop of water and a speck of gold. They look nothing alike. Yet at the very bottom, each one is built from the same three kinds of piece. How can only three pieces make so many different things?",
@@ -354,7 +354,7 @@
      "explanation": "Blau developed the method of catching particle tracks in photographic plates, which Powell's group used. She was nominated for the Nobel Prize several times and never received it."
     }
    ],
-   "art": "Two red beads with small arrows pushing them apart, held together by thick short bands that also wrap two white beads beside them.",
+   "art": "Two red beads with small arrows pushing them apart, held together by thick short bands that also wrap two white beads beside them. Labels: 'two protons push apart', 'strong force holds them', 'neutrons'.",
    "context": "This card asks why a nucleus full of protons holds together, and names the force that does it.",
    "tier": "opt"
   },
@@ -378,7 +378,7 @@
      "explanation": "They used this same sum to explain how a uranium nucleus splits. The pieces weigh less than the uranium nucleus, and the missing mass matched the huge energy that was measured. Otto Hahn alone received the Nobel Prize for the discovery, and Meitner was left out."
     }
    ],
-   "art": "A balance with four loose beads on one pan and the same four beads tied into a single small ball on the other pan, which is tipping slightly lighter.",
+   "art": "A balance with four loose beads on one pan and the same four beads tied into a single small ball on the other pan, which tips slightly lighter. A faint spark leaves the tied ball. Labels: 'separate', 'joined', 'missing mass went out as energy'.",
    "context": "This card shows how a sum of masses reveals the energy that holds a nucleus together.",
    "tier": "opt"
   },
@@ -461,7 +461,7 @@
      "explanation": "Her experiment on cobalt atoms showed that the weak force tells left from right, which no other force does. Tsung-Dao Lee and Chen-Ning Yang, who had proposed the test, received the Nobel Prize that year. Wu did not."
     }
    ],
-   "art": "A white bead of one up and two down beads, with an arrow flipping one down bead to up, and a tiny black bead and a faint neutrino leaving.",
+   "art": "A neutron drawn as a white bead of one up and two down beads, with an arrow flipping one down bead to up, making a proton. A tiny black bead and a faint neutrino leave. Labels: 'neutron', 'proton', 'electron', 'neutrino'.",
    "context": "This card shows what really changes when a neutron turns into a proton.",
    "tier": "opt",
    "quiz": [
@@ -488,7 +488,7 @@
      "explanation": "Several of the observed pentaquarks have almost exactly the energy of two clumps just touching, one with three quarks and one with two. That fits a loosely bound pair better than a tight bag."
     }
    ],
-   "art": "Five small quark beads drawn in a tight bag on the left, and a three-bead clump touching a two-bead clump on the right, with a question mark between them.",
+   "art": "Five small quark beads in a tight bag on the left, and on the right a three-bead clump touching a two-bead clump, with a question mark between them. Labels: 'one bag?', 'or a pair of clumps?', 'pentaquark'.",
    "context": "This card shows that three quarks in a proton is one pattern among several, and tells where physicists disagree.",
    "tier": "opt"
   },
@@ -540,7 +540,7 @@
      "explanation": "The young universe held nearly equal matter and antimatter, and today almost only matter is left. That could happen only if some process changed the count of quarks. So something like proton decay may be real, and too slow to have been seen."
     }
    ],
-   "art": "A huge water tank deep under a mountain, lined with round light sensors, with a tiny question mark in the middle of the water.",
+   "art": "A huge water tank deep under a mountain, lined with rows of round light sensors, with a tiny question mark floating in the middle of the water. Labels: 'water tank', 'light sensors', 'does a proton ever fall apart?'.",
    "context": "This card says how long protons last, how that is measured, and what physicists argue about.",
    "tier": "opt",
    "quiz": [
@@ -712,9 +712,9 @@
    "When Rukmini sweeps the kolam away, what exactly has gone, and what is left?"
   ],
   "art": [
-   "Kayal and Rukmini in a bead stall in Madurai, with three steel bowls of red, white and black beads.",
-   "A kolam of fifteen dots with a long flour line, drawn on a temple step at dawn.",
-   "Hamida holding a single red bead in her palm, with the temple tower behind her."
+   "PERSON: Kayal and Rukmini in a bead stall under the east tower of the Meenakshi temple in Madurai. Three steel bowls of red, white and black beads sit on the counter between them. Warm morning light.",
+   "A kolam of fifteen white flour dots joined by one long flour line, drawn on a stone temple step at dawn, with a small bowl of rice flour beside it and the temple tower dimly behind.",
+   "PERSON: Hamida, a girl, holding a single red bead in her open palm, with the Meenakshi temple tower behind her in bright morning light. Simple scene, her face looking at the bead."
   ]
  },
  "how_we_found_out": {
@@ -908,7 +908,7 @@
    "term": "Atom",
    "meaning": "An atom is the tiny piece of a material such as gold, iron or oxygen, built from protons, neutrons and electrons.",
    "example": "A grain of rice, a drop of water and a speck of gold are each made of atoms of a few kinds.",
-   "art": "A simple labelled picture for the word 'Atom': A grain of rice, a drop of water and a speck of gold are each made of atoms of a few kinds."
+   "art": "Three items in a row, each with an arrow to a zoom circle of dots: a grain of rice, a drop of water and a speck of gold. Each circle shows a different mix of tiny atom spheres. Labels: 'rice', 'water', 'gold', 'atoms'."
   },
   {
    "term": "Proton",
@@ -932,7 +932,7 @@
    "term": "Nucleus",
    "meaning": "The nucleus is the tiny centre of an atom, where the protons and neutrons are packed together.",
    "example": "In an atom stretched across an 8 metre hall, the nucleus of hydrogen is as thin as one hair.",
-   "art": "A simple labelled picture for the word 'Nucleus': In an atom stretched across an 8 metre hall, the nucleus of hydrogen is as thin as one hair."
+   "art": "A long hall seen from one end, with a faint cloud of dots filling it and a hair-thin speck at the centre pointed out by an arrow. Labels: 'atom stretched across an 8 metre hall', 'nucleus: as thin as a hair'."
   },
   {
    "term": "Element",
@@ -956,7 +956,7 @@
    "term": "Ampere",
    "meaning": "An ampere is the unit for measuring an electric current, in charge passing each second.",
    "example": "A phone charger that gives one ampere moves about 6 billion billion electrons each second.",
-   "art": "A simple labelled picture for the word 'Ampere': A phone charger that gives one ampere moves about 6 billion billion electrons each second."
+   "art": "A phone charger plugged into a socket with a cable to a phone. Inside the cable, a stream of small blue balls with minus signs flows along an arrow. Labels: 'one ampere', 'electrons moving each second'."
   },
   {
    "term": "Ion",
@@ -980,13 +980,13 @@
    "term": "Field",
    "meaning": "A field is how a push or pull reaches out into the space around a thing, strong near it and weak far away.",
    "example": "A magnet makes a field that you can see by the way iron filings line up.",
-   "art": "A simple labelled picture for the word 'Field': A magnet makes a field that you can see by the way iron filings line up."
+   "art": "A bar magnet under a sheet of paper with iron filings lined up in curved arcs from pole to pole, thick lines near the magnet and fainter further away. Labels: 'magnet', 'iron filings', 'field: strong near, weak far'."
   },
   {
    "term": "Microwave",
    "meaning": "A microwave is a radio wave of short length, the kind used in kitchen ovens and in some telescopes.",
    "example": "In 1947 microwaves were used to measure the hydrogen atom's small shift.",
-   "art": "A simple labelled picture for the word 'Microwave': In 1947 microwaves were used to measure the hydrogen atom's small shift."
+   "art": "A short wavy radio wave entering a box labelled 'hydrogen atom', with a small meter beside it showing a tiny shift in a needle. A kitchen microwave oven drawn small on the left. Labels: 'microwave', 'tiny shift'."
   },
   {
    "term": "Energy",
@@ -998,19 +998,19 @@
    "term": "White dwarf",
    "meaning": "A white dwarf is the Earth-sized core left when a star like the Sun dies, with its atoms pressed close.",
    "example": "A teaspoon of white dwarf would weigh several tonnes.",
-   "art": "A simple labelled picture for the word 'White dwarf': A teaspoon of white dwarf would weigh several tonnes."
+   "art": "A steel teaspoon holding a tiny heap of white dwarf, drawn as a small glowing white pebble, and beside it a stack of heavy tonne weights. Behind, a small Earth-sized white star. Labels: 'white dwarf', 'a teaspoon weighs several tonnes'."
   },
   {
    "term": "Neutron star",
    "meaning": "A neutron star is the core of a dead star that has been squeezed until its electrons and protons became neutrons.",
    "example": "A neutron star is only about 20 kilometres wide and has more mass than the Sun.",
-   "art": "A simple labelled picture for the word 'Neutron star': A neutron star is only about 20 kilometres wide and has more mass than the Sun."
+   "art": "A tiny bright ball about twenty kilometres wide drawn beside the outline of a city, with the large yellow Sun drawn far bigger above it. Labels: 'neutron star', 'about 20 km wide', 'more mass than the Sun'."
   },
   {
    "term": "Pulsar",
    "meaning": "A pulsar is a spinning neutron star that sweeps a beam of radio waves round like a lighthouse.",
    "example": "The Giant Metrewave Radio Telescope near Pune listens to pulsars.",
-   "art": "A simple labelled picture for the word 'Pulsar': The Giant Metrewave Radio Telescope near Pune listens to pulsars."
+   "art": "A spinning small star at the centre with two narrow beams of radio waves sweeping round like a lighthouse, and the Giant Metrewave Radio Telescope near Pune, a field of white dishes, catching the beam. Labels: 'pulsar', 'beam', 'GMRT'."
   },
   {
    "term": "Isotope",
@@ -1046,7 +1046,7 @@
    "term": "Neutrino",
    "meaning": "A neutrino is a very light particle with no charge that hardly ever bumps into anything.",
    "example": "Billions of neutrinos from the Sun pass through your thumbnail every second.",
-   "art": "A simple labelled picture for the word 'Neutrino': Billions of neutrinos from the Sun pass through your thumbnail every second."
+   "art": "The Sun on the left with many tiny faint dots streaming towards a thumbnail on the right, passing straight through it and out the other side. Labels: 'Sun', 'neutrinos', 'thumbnail'."
   },
   {
    "term": "Quark",
@@ -1070,37 +1070,37 @@
    "term": "Weak force",
    "meaning": "The weak force is a force that can turn a down quark into an up quark.",
    "example": "The weak force is at work when a free neutron turns into a proton.",
-   "art": "A simple labelled picture for the word 'Weak force': The weak force is at work when a free neutron turns into a proton."
+   "art": "A neutron drawn as three beads, up, down, down, with one down bead glowing as the weak force turns it to up. It becomes a proton: up, up, down. Small arrows show a tiny electron and neutrino leaving. Labels: 'weak force', 'neutron', 'proton'."
   },
   {
    "term": "Antiquark",
    "meaning": "An antiquark is the twin of a quark, with the opposite charge.",
    "example": "A pion is made of a quark and an antiquark.",
-   "art": "A simple labelled picture for the word 'Antiquark': A pion is made of a quark and an antiquark."
+   "art": "A pion drawn as a pair of beads, a quark bead and an antiquark bead with opposite charge signs, held together by a short band. A faint mirror line between them shows the antiquark as the quark's twin. Labels: 'quark', 'antiquark', 'pion'."
   },
   {
    "term": "Pion",
    "meaning": "A pion is a particle made of one quark and one antiquark, made when fast particles from space strike the air.",
    "example": "Pions are made in showers high above the Earth, and each lasts only a tiny part of a second.",
-   "art": "A simple labelled picture for the word 'Pion': Pions are made in showers high above the Earth, and each lasts only a tiny part of a second."
+   "art": "A fast particle from space striking air high above Earth, with a shower of small pion beads fanning downward, each fading quickly. Labels: 'fast particle from space', 'air', 'pions', 'each lasts a tiny part of a second'."
   },
   {
    "term": "Pentaquark",
    "meaning": "A pentaquark is a particle that seems to be made of five quarks, and scientists argue about how the five are held.",
    "example": "Detectors at CERN saw signs of pentaquarks in 2015.",
-   "art": "A simple labelled picture for the word 'Pentaquark': Detectors at CERN saw signs of pentaquarks in 2015."
+   "art": "A cluster of five coloured quark beads inside one bag, with a question mark and two dotted ways of grouping them: a three-and-two split and a tight bag. Labels: 'pentaquark', 'five quarks', 'how are they held?'."
   },
   {
    "term": "Gluon",
    "meaning": "A gluon is a particle that carries the strong force between quarks.",
    "example": "Part of the spin of a proton is thought to come from its gluons.",
-   "art": "A simple labelled picture for the word 'Gluon': Part of the spin of a proton is thought to come from its gluons."
+   "art": "A proton drawn as three quark beads joined by wavy springy lines. Small arrows spin around the proton showing its spin, some arrows riding on the springy lines. Labels: 'quark', 'gluon', 'part of the spin'."
   },
   {
    "term": "Radius",
    "meaning": "The radius is the distance from the centre of a round thing to its edge, and for an atom it is only a rough number.",
    "example": "A proton has a radius of about 0.84 femtometres.",
-   "art": "A simple labelled picture for the word 'Radius': A proton has a radius of about 0.84 femtometres."
+   "art": "A round proton drawn as a circle with a straight line from its centre to its edge marked 'radius'. Beside it a bigger, fuzzy atom cloud with a dashed 'rough' radius line. Labels: 'radius', 'proton', 'atom: only a rough number'."
   },
   {
    "term": "Femtometre",
@@ -1112,7 +1112,7 @@
    "term": "Nanometre",
    "meaning": "A nanometre is one billionth of a metre, or a millionth of a millimetre.",
    "example": "Red light from hydrogen has a wavelength of 656 nanometres.",
-   "art": "A simple labelled picture for the word 'Nanometre': Red light from hydrogen has a wavelength of 656 nanometres."
+   "art": "A red wavy light wave coming from a glowing hydrogen tube, with one crest-to-crest length marked by a double arrow, over a ruler of very fine ticks. Labels: 'hydrogen', 'red light', 'wavelength: 656 nanometres'."
   },
   {
    "term": "Wavelength",
@@ -1124,7 +1124,7 @@
    "term": "Radioactive",
    "meaning": "A radioactive atom has a nucleus that can change by itself and send out rays or particles.",
    "example": "Carbon-14 is radioactive, and carbon-12 is not.",
-   "art": "A simple labelled picture for the word 'Radioactive': Carbon-14 is radioactive, and carbon-12 is not."
+   "art": "Two atoms side by side. On the left carbon-14, with a nucleus shaking and sending out a ray and a small particle. On the right carbon-12, nucleus calm and still. Labels: 'carbon-14: radioactive', 'carbon-12: steady'."
   },
   {
    "term": "Radiation",
@@ -1154,19 +1154,19 @@
    "term": "Space (empty space)",
    "meaning": "Space is the room where things can sit and move, and science has no final answer on what space is.",
    "example": "Between the nucleus and the electrons, the space holds no pieces of matter, yet it holds fields.",
-   "art": "A simple labelled picture for the word 'Space (empty space)': Between the nucleus and the electrons, the space holds no pieces of matter, yet it holds fields."
+   "art": "A tiny nucleus dot at the centre, a faint cloud of electrons around the edge, and between them a wide gap with no beads but faint curved field lines. Labels: 'nucleus', 'electrons', 'no pieces of matter, only fields'."
   },
   {
    "term": "Paramanu",
    "meaning": "Paramanu is the Sanskrit word for the smallest piece of matter in the old Indian schools of Vaisheshika and Jain thought.",
    "example": "Kanada's school taught that the world is made of paramanu.",
-   "art": "A simple labelled picture for the word 'Paramanu': Kanada's school taught that the world is made of paramanu."
+   "art": "An old palm-leaf manuscript with lines of Sanskrit script, and above it a tiny, uncuttable dot with rays, drawn inside a drop of water. Labels: 'paramanu', 'Kanada's school', 'smallest piece of matter'."
   },
   {
    "term": "Kolam",
    "meaning": "A kolam is a pattern drawn on the ground with rice flour, built from dots and lines.",
    "example": "A kolam of fifteen dots stays a pattern even if you cannot pick up the pattern itself.",
-   "art": "A simple labelled picture for the word 'Kolam': A kolam of fifteen dots stays a pattern even if you cannot pick up the pattern itself."
+   "art": "A kolam of fifteen white dots, each a hand apart, joined by one long flour line, drawn on a dark temple step. Faint dotted lines beside it show the same pattern as a drawing that cannot be picked up. Labels: 'kolam', 'a pattern'."
   }
  ],
  "experiments": [

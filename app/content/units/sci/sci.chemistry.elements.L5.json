@@ -2713,8 +2713,8 @@
    "Which map would you use for which job: five great elements, or 118 kinds of atom?"
   ],
   "art": [
-   "Preethi miss at a chalkboard in a rainy Chennai classroom, pointing at the empty last box in the first column of the table.",
-   "Marguerite Perey at a laboratory bench in Paris in 1939, with a small glass dish and a counting instrument.",
+   "A chalkboard in a rainy Chennai classroom drawn with the periodic table in white chalk; the empty last box in the first column, under caesium, is ringed. Rain streaks on the window. No people.",
+   "A laboratory bench in Paris with a small glass dish and a counting instrument with a dial, a notebook and pencil beside them, grey light from a window. No people.",
    "A tiny glowing dot in the centre of a laser trap, with a label reading a few thousand francium atoms."
   ]
  },
@@ -3140,19 +3140,19 @@
    "term": "Molecule",
    "meaning": "A molecule is a group of atoms joined by sharing electrons.",
    "example": "A water molecule is two hydrogen atoms and one oxygen atom.",
-   "art": "A picture of a water molecule, with the shared electrons."
+   "art": "A water molecule: a red oxygen ball with two small white hydrogen balls, each joined by a pair of dots. Labels: oxygen, hydrogen, shared electrons."
   },
   {
    "term": "Bond",
    "meaning": "A bond is a pair of electrons shared by two atoms, which holds them together.",
    "example": "In a hydrogen molecule, two atoms share one pair.",
-   "art": "Two atoms with a pair of dots between them."
+   "art": "Two hydrogen atoms touching, with two dots drawn between them as the shared pair. Label: one bond."
   },
   {
    "term": "Valence electron",
    "meaning": "A valence electron is another name for an outer electron, one in the outermost shell.",
    "example": "Sodium has one valence electron.",
-   "art": "An atom with its outer shell ringed."
+   "art": "A sodium atom with dots 2, 8 and 1 on three rings; the outermost ring is ringed in red. Label: valence electron."
   }
  ],
  "experiments": [

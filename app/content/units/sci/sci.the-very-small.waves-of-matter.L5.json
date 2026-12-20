@@ -117,7 +117,7 @@
      "explanation": "They expect a real limit set by nature, above which wave behaviour stops. Experiments with larger objects are the way to find out."
     }
    ],
-   "art": "A staircase of objects by size: electron, neutron, atom, football molecule, 2,000-atom molecule, each with small stripes beneath, and beyond them a virus and a dust grain with question marks.",
+   "art": "A staircase of objects by size: electron, neutron, atom, football molecule, 2,000-atom molecule, each with small interference stripes beneath, and beyond them a virus and a dust grain with question marks instead of stripes. Short labels.",
    "context": "This card shows that matter waves are a general rule, and marks the edge of what has been tested.",
    "tier": "opt"
   },
@@ -140,7 +140,7 @@
      "explanation": "Wigner suggested that only a conscious mind completes a measurement. He moved away from the idea in the 1970s. A small number of writers still hold it, and no experiment supports it."
     }
    ],
-   "art": "A two-slit wall with a tiny photon bouncing off an electron at one slit, two plain bands on the screen, and a laboratory with nobody in it.",
+   "art": "A two-slit wall with a tiny photon bouncing off an electron at one slit, two plain bands on a screen behind, and an empty laboratory with nobody in it. Labels: 'two slits', 'detector records which slit', 'no stripes'.",
    "context": "This card says what 'observing' means in these experiments and corrects a widespread myth.",
    "tier": "rec"
   },
@@ -163,7 +163,7 @@
      "explanation": "Born said the wave is not the electron. It tells the chance of finding the electron at each place. This became the standard reading, and the next card explains it."
     }
    ],
-   "art": "A veena string showing its first three vibration patterns, beside a nucleus with an electron wave drawn in three allowed patterns round it.",
+   "art": "A veena string showing its first three vibration patterns, drawn as one, two and three humps, beside a nucleus with an electron wave drawn in three allowed patterns around it. Labels: 'veena string', 'electron wave round nucleus'.",
    "context": "This card introduces the equation at the centre of quantum theory and the wave function it describes.",
    "tier": "req"
   },
@@ -312,7 +312,7 @@
    ],
    "perspectives": [],
    "one_view": "Tunnelling in memory chips and microscopes is engineering fact. Its part in some enzymes is established, and its wider role in biology is still being worked out.",
-   "art": "Three small pictures: a memory cell with electrons passing through a thin layer onto an island, a needle tip above a row of atoms with electrons crossing the gap, and an enzyme with a hydrogen nucleus passing through a barrier.",
+   "art": "Three small pictures: a phone memory cell with electrons passing through a thin layer onto an island, a needle tip above a row of atoms with electrons crossing the gap, and an enzyme with a hydrogen nucleus passing through a barrier. Short labels.",
    "context": "This card shows where tunnelling is used by engineers and by living cells.",
    "tier": "opt"
   },
@@ -381,7 +381,7 @@
      "explanation": "In his relational view, a particle has properties only in relation to something else that it interacts with. There is no view from nowhere, so there is no single account of 'what really happened' for everyone."
     }
    ],
-   "art": "A physicist at a table of dials and meters with a notebook of odds, and a blank space where the electron would be drawn.",
+   "art": "PERSON: A physicist at a table of dials and meters with a notebook of odds, and a blank space where the electron would be drawn. Labels: 'instruments', 'odds', 'wave function: a tool for prediction'.",
    "context": "This card gives the first and most taught explanation, with its strength and its weak point.",
    "tier": "opt"
   },
@@ -404,7 +404,7 @@
      "explanation": "They say that no one can visit or test the other branches, and that it is hard to say what 'chance' means if every outcome happens. For them these are reasons to look elsewhere."
     }
    ],
-   "art": "A single road that forks into two at a detector, with the same small figure walking down each fork and looking at a different reading.",
+   "art": "PERSON: A single road that forks into two at a detector, with the same small figure walking down each fork and looking at a different reading, one showing 'up' and one 'down'. Labels: 'one world splits', 'both outcomes happen'.",
    "context": "This card gives the second explanation: keep only Schrödinger's equation and accept branching.",
    "tier": "rec"
   },

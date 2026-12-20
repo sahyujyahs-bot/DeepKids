@@ -89,7 +89,7 @@
     "Animals store glucose in a similar branched chain called glycogen, kept in the liver and the muscles."
    ],
    "one_view": "That starch is a chain of glucose units is shown by breaking it down and finding only glucose, and chemists agree on it.",
-   "art": "A row of six-sided glucose rings joined into a chain that winds into a coil, and a second chain that branches like a tree, both inside a rice grain.",
+   "art": "A rice grain cut open showing two kinds of chain made of six-sided glucose rings: one chain winds into a coil, and a second branches like a tree. Labels: 'coil', 'branches'.",
    "context": "This card explains what starch is and why a chain of sugar units is not sweet.",
    "perspectives": [],
    "tier": "req"
@@ -532,7 +532,7 @@
    "A girl drawing a looping kolam on wet ground at dawn in front of a blue door.",
    "A small shop counter with two packets, one labelled rice flour and one labelled stone powder, and a boy pointing at the cheaper one.",
    "A woman holding a small brown bottle over two steel spoons, one with a brown drop and one with a blue-black spot.",
-   "A line of ants crossing a kolam, ignoring the bright half and carrying grains away from the paler half, with a sparrow pecking at a corner."
+   "A kolam on swept ground: the bright white half in stone powder with no ants, and the paler half in rice flour with a line of ants carrying grains away. A sparrow pecks at one corner."
   ]
  },
  "how_we_found_out": {
@@ -706,7 +706,7 @@
    "term": "Carbohydrate",
    "meaning": "The family of molecules that includes sugars and starch. Plants make them from air, water and sunlight.",
    "example": "Rice, bread and a spoon of sugar are mostly carbohydrate.",
-   "art": "A plate with rice, a roti and a sugar bowl."
+   "art": "A steel plate with a mound of rice, a roti, and a small bowl of sugar, laid out on a table, with one bracket over all three labelled 'carbohydrate'. Bright flat colours."
   },
   {
    "term": "Sugar",
@@ -778,7 +778,7 @@
    "term": "Fibre",
    "meaning": "The part of plant food that our bodies cannot digest, mostly cellulose. It helps food move through the gut.",
    "example": "The tough strings in a drumstick are fibre.",
-   "art": "A drumstick with its strings pulled out."
+   "art": "A drumstick pod cut open, with its tough long strings pulled out and lying beside it on a wooden board, a few strings still attached to the pod. Plain background. Label: 'fibre'."
   },
   {
    "term": "Glycogen",
@@ -838,7 +838,7 @@
    "term": "Essential amino acid",
    "meaning": "One of the nine amino acids that the human body cannot make and must get from food.",
    "example": "Rice with dal gives all nine in good shares.",
-   "art": "Nine beads arriving on a fork from a plate of rice and dal."
+   "art": "A fork carrying nine round beads in nine different colours, arriving from a plate of rice and dal on a table. Each bead is a different colour. Label: 'nine essential amino acids'."
   },
   {
    "term": "Keratin",
@@ -868,7 +868,7 @@
    "term": "Denature",
    "meaning": "To lose the folded shape of a protein through heat or acid, so that the protein can no longer do the job.",
    "example": "Cooking an egg denatures the proteins in the egg white.",
-   "art": "A folded chain loosening and tangling in a pan."
+   "art": "Two panels. Left: a protein drawn as a neat folded chain in a pan above a flame. Right: the same chain loosened and tangled, beside a cooked egg white. Labels: 'folded', 'denatured'."
   },
   {
    "term": "Pulse",
@@ -898,7 +898,7 @@
    "term": "Digestion",
    "meaning": "The way your body cuts food into smaller molecules that it can use.",
    "example": "Digestion cuts starch into glucose and proteins into amino acids.",
-   "art": "A mouth, a tube and arrows showing food being cut into small pieces."
+   "art": "A mouth, food pipe and stomach outline, with a starch chain being cut into short glucose pieces and a protein chain being cut into amino acid pieces by small scissors. Labels: 'starch', 'protein'."
   },
   {
    "term": "Microbe",

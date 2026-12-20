@@ -96,7 +96,7 @@
      "explanation": "Mutation breeding has a record of about a hundred years of use. Newer tools have a short record and should earn trust in the same way, over time."
     }
    ],
-   "art": "A tray of seeds under a beam, and beside it a field with thousands of seedlings and one taller plant circled.",
+   "art": "Left: a tray of seeds under a beam of rays. Right: a field with thousands of small seedlings in rows and one taller plant circled in red. A label above the beam: 'many random changes at once'.",
    "context": "This card describes a widely used method that is older and rougher than genetic engineering, and that most people have never heard of.",
    "tier": "rec"
   },
@@ -112,7 +112,7 @@
    ],
    "perspectives": [],
    "one_view": "Natural gene transfer between species has been shown directly by reading DNA. How common it is in animals is still being measured.",
-   "art": "A sweet potato vine with a cut on the stem, tiny bacteria at the wound, and an arrow showing a short piece of DNA passing from a bacterium into a plant cell.",
+   "art": "A sweet potato vine with a cut on the stem, tiny rod-shaped bacteria crowded at the wound, and a magnified plant cell with a short DNA piece passing in from one bacterium along an arrow.",
    "context": "This card shows that moving a gene between species was not invented by humans.",
    "tier": "opt"
   },
@@ -165,7 +165,7 @@
    ],
    "perspectives": [],
    "one_view": "The science is agreed. The story is also a reminder that prizes name three people at most, and that discoveries need more hands than that.",
-   "art": "A glowing green jellyfish at the top, an arrow to a short DNA ribbon, and an arrow to a tiny see-through worm with a few bright green cells.",
+   "art": "A glowing green jellyfish at the top, an arrow to a short DNA ribbon, and an arrow to a tiny see-through worm with a few bright green cells. Short labels: 'jellyfish', 'gene', 'worm'.",
    "context": "This card explains where the glow in glowing fish comes from, and who was left out of the prize.",
    "tier": "rec"
   },
@@ -215,7 +215,7 @@
      "explanation": "A spray is used now and then. A Bt crop makes the protein all season on crores of plants, which pushes the insects to become resistant much faster and could spoil Bt for everyone."
     }
    ],
-   "art": "A cotton boll with a caterpillar approaching, a cut-away leaf showing tiny protein shapes inside, and a small soil bacterium below linked by an arrow.",
+   "art": "A cotton boll with a caterpillar approaching, a cut-away leaf showing tiny protein shapes inside it, and a small soil bacterium below linked to the leaf by an arrow. Labels: 'protein', 'soil bacterium'.",
    "context": "This card explains how an insect-resistant crop works, the second example this lesson must teach.",
    "tier": "rec"
   },
@@ -242,7 +242,7 @@
      "explanation": "Whatever the harvest, farmers became dependent on bought seed each year and lost their own cotton varieties, including the native desi cottons that suited dry land."
     }
    ],
-   "art": "A cotton field split in two halves, one side labelled 2005 with full white bolls and few spray cans, the other labelled 2018 with pink caterpillars in the bolls and more spray cans.",
+   "art": "A cotton field split down the middle. Left half labelled 2005: full white open bolls and one spray can. Right half labelled 2018: pink caterpillars in the bolls and many spray cans.",
    "context": "This card looks at India's own long experience with a gene-altered crop, where careful people read the evidence differently.",
    "tier": "rec"
   },
@@ -270,7 +270,7 @@
      "explanation": "Hunger and poor diets come from poverty. A varied plate and fair wages address the cause, and one altered grain does not."
     }
    ],
-   "art": "Three plates in a row, holding a purple brinjal, yellow mustard flowers and a bowl of golden-yellow rice, each with a small pause sign above.",
+   "art": "Three plates in a row on a table, holding a purple brinjal, yellow mustard flowers and a bowl of golden-yellow rice. Each plate has a small pause sign (two bars) above it.",
    "context": "This card presents three crops where both the hopes and the worries are serious, and where India had to decide.",
    "tier": "opt"
   },
@@ -364,7 +364,7 @@
      "explanation": "Most people with sickle cell disease live where even basic care is hard to get. A treatment that costs crores of rupees will not reach them unless public bodies make it cheaply."
     }
    ],
-   "art": "A hospital scene with a bag of cells going from a patient to a small laboratory bench and back again, and outside the window a distant forest village.",
+   "art": "PERSON: A hospital scene. A seated patient with a tube to a bag of cells, an arrow to a small laboratory bench with a flask and an arrow back again. Through a window, a distant forest village with huts. Simple figures.",
    "context": "This card describes gene editing as a real medicine, and the gap between those it could help and those who can get it.",
    "tier": "opt",
    "quiz": [
@@ -460,7 +460,7 @@
      "explanation": "Each edit should be judged by what it does to the animal's own life. Hornlessness and disease resistance may help the animal. Edits for faster growth often harm."
     }
    ],
-   "art": "A pig in a clean indoor pen looking at the viewer, and on the wall behind a waiting list of names beside a drawing of a kidney.",
+   "art": "A pig in a clean indoor pen looking straight out at us. On the wall behind it hangs a waiting-list board with rows of names, and next to it a drawing of a kidney.",
    "context": "This card sets the hopes of patients beside the lives of the animals who are changed for them.",
    "tier": "opt"
   },
@@ -694,7 +694,7 @@
    "Is there anything you would never change in a living being, even if you could?",
    "What do we owe to people who are not born yet?"
   ],
-  "art": "A single grain of rice on an open palm, with a faint line of figures behind it: a wild grass, rain, and farmers of many generations."
+  "art": "PERSON: A single grain of rice on an open palm, drawn large. Behind it, faint fading images: a wild grass at a marsh edge, rain falling, and rows of farmer silhouettes from many generations. Simple scene."
  },
  "open_questions": [
   {
@@ -832,19 +832,19 @@
    "term": "Variety",
    "meaning": "One kind of a crop, with its own traits, such as Pokkali rice or Mattu Gulla brinjal.",
    "example": "India's farmers have bred more than two thousand kinds of brinjal.",
-   "art": "A row of brinjals of many colours and shapes."
+   "art": "A row of five brinjals of different colours and shapes: long purple, round green-white, small striped, big dark purple and small round. Each rests on a leaf. Label: 'varieties'."
   },
   {
    "term": "Hybrid",
    "meaning": "A plant or animal whose parents were two different varieties. Saved seed from a hybrid often does not grow true.",
    "example": "Bt cotton seed is a hybrid, so farmers buy fresh seed each year.",
-   "art": "Two different flowers with an arrow to a third."
+   "art": "Two different flowers, one purple and one yellow, each with an arrow pointing to a third flower between them in a mixed colour. A small seed packet beside the third flower is marked 'hybrid'."
   },
   {
    "term": "Radiation",
    "meaning": "Energy that travels as rays or tiny particles. Strong radiation can break DNA.",
    "example": "Gamma rays on seeds can cause many mutations at once.",
-   "art": "Small rays touching a seed."
+   "art": "A tray of dry seeds below a boxy machine sending down a beam of wavy rays that touch the seeds. One seed shows a small spark mark. Label: 'radiation'."
   },
   {
    "term": "Mutation breeding",
@@ -910,7 +910,7 @@
    "term": "Bt",
    "meaning": "Short for Bacillus thuringiensis, a soil bacterium whose protein kills certain caterpillars.",
    "example": "Bt cotton makes the protein in every leaf.",
-   "art": "A cotton plant with a small leaf and a caterpillar stopping to eat."
+   "art": "A cotton plant with a leaf and bolls, a pink caterpillar stopped still beside a bitten leaf, and a tiny rod-shaped bacterium in the soil with an arrow to the leaf. Label: 'Bt'."
   },
   {
    "term": "Caterpillar",
@@ -922,19 +922,19 @@
    "term": "Resistance",
    "meaning": "The ability of a living being to survive something that once harmed them, such as a poison or a protein.",
    "example": "Pink bollworms in India became resistant to the Bt protein.",
-   "art": "A caterpillar chewing a leaf unharmed."
+   "art": "Two cotton leaves side by side, each with a small protein symbol. Left: a caterpillar curled and still. Right: a caterpillar chewing happily. Labels: 'harmed', 'resistant'."
   },
   {
    "term": "Refuge",
    "meaning": "A patch of plants that do not make the Bt protein, planted near Bt plants so that susceptible insects survive and mate with resistant ones.",
    "example": "Where refuges were planted, resistance was slowed for many years.",
-   "art": "A field with a border of different green plants."
+   "art": "A field seen from above: a large block of dark green Bt cotton plants surrounded by a border strip of light green plants that do not make the protein. Labels: 'Bt', 'refuge'."
   },
   {
    "term": "Transgenic",
    "meaning": "Carrying a gene that was added from another species.",
    "example": "Bt cotton is transgenic, and a plant with letters changed in the plant's own genes is not.",
-   "art": "A plant with a small gene piece from another organism drawn on its leaf."
+   "art": "A plant with a leaf. A magnified circle on the leaf shows a DNA ribbon in one colour with a short piece in another colour inserted, and an arrow from a small bacterium icon to the piece. Label: 'added gene'."
   },
   {
    "term": "Gene editing",
@@ -1000,7 +1000,7 @@
    "term": "Somatic",
    "meaning": "Of the body cells, other than eggs and sperm. A somatic edit ends with one person.",
    "example": "Editing a patient's blood cells is a somatic edit.",
-   "art": "A body outline with a few cells highlighted."
+   "art": "A body outline with a few cells in the blood highlighted in orange and a magnified circle showing them. Below, tiny egg and sperm cells are drawn with a cross over them. Label: 'body cells'."
   },
   {
    "term": "Germline",
@@ -1018,7 +1018,7 @@
    "term": "Gene drive",
    "meaning": "A genetic change built so that nearly all of an animal's young inherit the change, instead of the usual half.",
    "example": "A gene drive in mosquitoes could spread through a wild population within dozens of generations.",
-   "art": "A mosquito with a spreading wave of dots behind it."
+   "art": "Two rows of mosquito young. Top: half of the young are marked with the change. Bottom: nearly all are marked. Labels: 'usual: half', 'gene drive: nearly all'."
   },
   {
    "term": "Ecosystem",
@@ -1030,13 +1030,13 @@
    "term": "Patent",
    "meaning": "A legal right that lets only the inventor sell an invention for about 20 years.",
    "example": "The cutting tool of CRISPR is covered by patents, fought over in courts.",
-   "art": "A certificate with a seal and a small seed."
+   "art": "A formal certificate with a gold seal and ribbon, a tiny seed on a small stand beside it, and a small calendar with the words 'about 20 years'. Plain background."
   },
   {
    "term": "Royalty",
    "meaning": "A payment made to the owner of a patent each time the invention is used.",
    "example": "A public institute can give seed to farmers without royalty.",
-   "art": "A coin with an arrow to a certificate."
+   "art": "A seed packet with an arrow to a coin and a second arrow from the coin to a certificate, labelled 'patent owner'. Beside it a second packet with a crossed-out coin, labelled 'public institute: no royalty'."
   },
   {
    "term": "Consent",
@@ -1048,7 +1048,7 @@
    "term": "Regulation",
    "meaning": "Rules made by a government to decide what may be done, by whom, and how it is checked.",
    "example": "Countries disagree on whether edited crops need the same rules as other gene-altered crops.",
-   "art": "A scale with a stamp and a list of rules."
+   "art": "A government desk with a rubber stamp, an open rule book with a list of tick-boxes, and two crates labelled 'edited crop' and 'gene-altered crop' with a question mark between them."
   },
   {
    "term": "Biotechnology",

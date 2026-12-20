@@ -358,7 +358,7 @@
    ],
    "perspectives": [],
    "one_view": "These uses are established medical practice. Doctors weigh the small dose from a scan against what the scan can find.",
-   "art": "A patient lying in a ring-shaped scanner with two thin lines leaving one point in the body in opposite directions and meeting the ring.",
+   "art": "PERSON: A patient lying in a ring-shaped scanner, with two thin lines leaving one point in the body in opposite directions and meeting the ring. A small lead container labelled 'technetium-99m' on a trolley beside it.",
    "context": "This card shows unstable nuclei at work in hospitals, and how their half-lives shape the way they are supplied.",
    "tier": "rec"
   },
@@ -890,7 +890,7 @@
    "term": "Tracer",
    "meaning": "A small amount of an unstable nucleus put into the body or a machine to follow where it goes.",
    "example": "Technetium-99m is a tracer that shows how the heart pumps.",
-   "art": "A glowing dot following a path through the body."
+   "art": "A tiny glowing dot drawn along a path through a body outline, from a vein in the arm up to the heart, where the dot gathers and lights it. A small detector panel beside the chest. Labels: 'tracer', 'heart', 'technetium-99m'."
   },
   {
    "term": "Nuclear waste",

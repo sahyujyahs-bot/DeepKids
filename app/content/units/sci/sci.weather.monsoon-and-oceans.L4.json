@@ -613,7 +613,7 @@
   ],
   "art": [
    "A slate-grey sea and a beach of upturned boats, with a girl and a boy sitting on a hull and a woman drawing a curved line in the wet sand.",
-   "A cloud of golden-brown dragonflies over the beach, all facing into the wind.",
+   "A cloud of golden-brown dragonflies over the beach, all facing into the wind, with a grey sea and upturned boats below. Small arrows show the wind direction.",
    "A boy's open palm catching the first heavy raindrop, with rain-hidden hills behind."
   ]
  },
@@ -796,19 +796,19 @@
    "term": "Season",
    "meaning": "A part of the year with its own usual weather.",
    "example": "Many families in India talk of a hot season, a rainy season and a cooler season.",
-   "art": "Three small pictures of one street in a hot, a rainy and a cool time of year."
+   "art": "Three small pictures of the same street side by side: a hot season with a bright Sun and dry dust, a rainy season with dark clouds and puddles, and a cooler season with soft light and leaves. Labels: hot, rainy, cool."
   },
   {
    "term": "Southwest",
    "meaning": "The direction halfway between south and west.",
    "example": "A southwest wind comes from the southwest and blows towards the northeast.",
-   "art": "A compass with the southwest arm coloured in."
+   "art": "A compass drawn as a circle with the north, south, east and west marks, and the arm between south and west coloured in orange with an arrow pointing to the northeast. Label: southwest."
   },
   {
    "term": "Northeast",
    "meaning": "The direction halfway between north and east.",
    "example": "A northeast wind comes from the northeast and blows towards the southwest.",
-   "art": "A compass with the northeast arm coloured in."
+   "art": "A compass drawn as a circle with the north, south, east and west marks, and the arm between north and east coloured in blue with an arrow pointing to the southwest. Label: northeast."
   },
   {
    "term": "Heat",
@@ -820,7 +820,7 @@
    "term": "Temperature",
    "meaning": "How hot or cold something is, measured in degrees Celsius.",
    "example": "A cool room is about 25 degrees Celsius and the sea off Kochi is about 30.",
-   "art": "A thermometer with a red column and the numbers 25 and 30 marked."
+   "art": "A thermometer with a red column rising to between two marks, 25 and 30, labelled on its scale in degrees Celsius. A note beside it: cool room, sea off Kochi. Clean notebook drawing."
   },
   {
    "term": "Air pressure",
@@ -850,13 +850,13 @@
    "term": "Evaporation",
    "meaning": "Water turning into an invisible gas called water vapour.",
    "example": "A wet patch on a steel plate gets smaller and smaller, and the water goes into the air.",
-   "art": "A wet patch on a plate with tiny arrows rising from it."
+   "art": "A wet patch on a steel plate, with small curly arrows rising from it into the air, and a second plate with a smaller patch beside it. A label: water goes into the air."
   },
   {
    "term": "Water vapour",
    "meaning": "Water as an invisible gas in the air.",
    "example": "In June in Kochi the air already holds so much water vapour that washing dries slowly.",
-   "art": "A room with faint dots floating in the air above a steaming kettle and a washing line."
+   "art": "A room where faint dots float in the air above a steaming kettle, with a washing line of clothes hanging damp near it. A small label: water vapour. A window shows a rainy Kochi sky."
   },
   {
    "term": "Somali jet",
@@ -874,7 +874,7 @@
    "term": "Windward side",
    "meaning": "The side of a mountain that faces the wind.",
    "example": "The sea side of the Western Ghats is the windward side and gets very heavy rain.",
-   "art": "A cross-section of a mountain with wind arrows hitting the left slope and cloud and rain on it."
+   "art": "A cross-section of a mountain: wind arrows blowing from the left onto the left slope, with cloud and heavy rain falling there, and dry land on the right side. Labels: windward side, rain."
   },
   {
    "term": "Rain shadow",
@@ -904,31 +904,31 @@
    "term": "Onset",
    "meaning": "The start of the rainy season in a place.",
    "example": "The onset of the monsoon over Kerala is usually about 1 June.",
-   "art": "A calendar page with a rain cloud over the first of June."
+   "art": "A calendar page for June with a large rain cloud over the first of June circled, and a map pin showing Kerala at the corner. Label: onset, about 1 June."
   },
   {
    "term": "Active spell",
    "meaning": "A run of days in the monsoon when rain falls over much of the country.",
    "example": "In an active spell, rivers in Odisha can rise within days.",
-   "art": "A sky full of grey cloud over a river that is rising."
+   "art": "A sky full of grey cloud over a swollen brown river that is rising up its banks, with rain falling in streaks and a farm near the water. Label: active spell, rivers rise."
   },
   {
    "term": "Break",
    "meaning": "A run of days in the monsoon season when the rain stops over most of the country.",
    "example": "In a break, the sky over central India is blue and hot for a week or more.",
-   "art": "A blue sky over a dry field with a calendar showing several crossed-out days."
+   "art": "A blue sky over a dry cracked field with a calendar beside it showing several days crossed out in a row. A bright Sun and no cloud. Label: break, no rain."
   },
   {
    "term": "Low",
    "meaning": "A large spinning storm of rain and wind that forms over the sea and moves inland.",
    "example": "Many lows form over the Bay of Bengal in the monsoon and bring rain to central India.",
-   "art": "A satellite-style swirl of cloud over the Bay of Bengal."
+   "art": "A satellite-style view of a white swirl of cloud over the Bay of Bengal, with the coast of India as dark land to the left. Label: low."
   },
   {
    "term": "Depression",
    "meaning": "A low that has grown stronger and can water a path hundreds of kilometres wide.",
    "example": "A depression moving over Odisha can bring a week of rain.",
-   "art": "A bigger swirl of cloud moving over eastern India."
+   "art": "A bigger swirl of cloud drawn as a spiral of thick white bands moving over eastern India, with arrows pointing inland across Odisha and a wide band of rain beneath. Label: depression."
   },
   {
    "term": "Northeast monsoon",
@@ -946,19 +946,19 @@
    "term": "Tibetan Plateau",
    "meaning": "A very high, wide area of land north of the Himalayas, about 4 to 5 kilometres above the sea.",
    "example": "Some scientists say the heat of the Tibetan Plateau helps to drive the monsoon.",
-   "art": "A cross-section from the Indian Ocean up the Himalayas to a flat high plateau."
+   "art": "A cross-section drawing from the Indian Ocean on the left, rising up India and the Himalayas as a tall ridge, to a flat high plateau on the right. Labels: ocean, Himalayas, Tibetan Plateau."
   },
   {
    "term": "Sea surface temperature",
    "meaning": "How warm the top layer of the sea is.",
    "example": "Tall rain clouds form easily over a tropical sea when its surface is warmer than about 28 degrees Celsius.",
-   "art": "A thermometer dipped into the top of a wave."
+   "art": "A thermometer dipped into the top of a sea wave, with the reading near 28 marked, and the Sun above. A boat nearby on the water. Label: sea surface temperature."
   },
   {
    "term": "Fresh water",
    "meaning": "Water with almost no salt in it, such as rain and river water.",
    "example": "River water pouring into the Bay of Bengal floats on top of the salty sea.",
-   "art": "A river mouth with a thin pale layer floating over darker sea."
+   "art": "A river mouth meeting the sea, with a thin pale layer of river water floating over the darker salty sea and a line showing the two layers. Labels: fresh water, salty sea."
   },
   {
    "term": "Ocean current",
@@ -970,31 +970,31 @@
    "term": "Somali Current",
    "meaning": "The strong ocean current along the coast of Somalia that flows north in summer and south in winter.",
    "example": "The Somali Current is among the fastest currents in any open ocean.",
-   "art": "The coast of Somalia with a thick arrow in the sea running north."
+   "art": "The east coast of Africa, Somalia, drawn as a coast on the left, with a thick arrow in the sea beside it running north, and small waves. Label: Somali Current, summer."
   },
   {
    "term": "Upwelling",
    "meaning": "Cold water from deep in the sea rising to the surface when wind pushes the surface water away from a coast.",
    "example": "In summer, upwelling off southwest India brings cold, rich water to the top.",
-   "art": "A cross-section of the sea with wind pushing surface water away and deep water rising."
+   "art": "A cross-section of the sea beside a coast. Wind arrows blow along the surface pushing surface water away from the shore. Deep cold water rises up on arrows. Labels: wind, surface water pushed, deep water rises."
   },
   {
    "term": "Nutrient",
    "meaning": "A substance that a living being needs in order to grow.",
    "example": "Deep sea water holds many nutrients that tiny drifting plants use.",
-   "art": "Tiny dots rising from deep water towards a green layer."
+   "art": "Tiny dots rising on arrows from deep dark water towards a green layer near the sea surface, where small plant cells crowd. A label: nutrients. A boat above."
   },
   {
    "term": "Phytoplankton",
    "meaning": "Tiny plants that drift in the sea and are food for many sea animals.",
    "example": "When phytoplankton multiply, the sea off Kerala looks greener from space.",
-   "art": "A drop of sea water magnified to show tiny green cells."
+   "art": "A single drop of sea water magnified inside a circle, showing many tiny green round cells. A label: phytoplankton. Next to it, a small flask of green sea water."
   },
   {
    "term": "Chakara",
    "meaning": "A calm, muddy patch of sea near the Kerala shore after the first monsoon storms, where fish and prawns crowd.",
    "example": "Fishers near Alappuzha know chakara by its calm water and its fish.",
-   "art": "Fishing boats near the shore around a calm, muddy-brown patch of sea."
+   "art": "Fishing boats near the Kerala shore on a calm, muddy-brown patch of sea, with fish leaping in it and gulls overhead, and coconut palms on the shore. Label: chakara."
   },
   {
    "term": "El Niño",
@@ -1036,13 +1036,13 @@
    "term": "Long-range forecast",
    "meaning": "A forecast made weeks or months ahead of how much rain a season will bring.",
    "example": "Each April the weather office gives a long-range forecast for the June to September rain.",
-   "art": "A calendar with April and June to September marked and an arrow between them."
+   "art": "A calendar with April and June to September marked, with an arrow between them. Labels: April forecast, June to September rain. A small rain cloud over the second block."
   },
   {
    "term": "Average",
    "meaning": "One number that stands for many numbers, found by adding them and dividing by how many there are.",
    "example": "Two children with 10 laddus and 0 laddus have an average of 5 each.",
-   "art": "Two plates with 10 and 0 laddus and the number 5 above."
+   "art": "Two plates side by side: one with 10 laddus, the other with none. Above them a bracket with the number 5 and the label: average. Orange laddus, white plates."
   },
   {
    "term": "Computer model",
@@ -1054,25 +1054,25 @@
    "term": "Kharif crop",
    "meaning": "A crop sown with the summer rains, such as rice, ragi, jowar, bajra, cotton and groundnut.",
    "example": "A farmer sows ragi as a kharif crop when the first lasting rain arrives.",
-   "art": "A field with young ragi plants under a rain cloud."
+   "art": "A field with young green ragi plants in rows under a dark rain cloud, with raindrops falling and a few farmer's tools. Label: ragi, kharif crop."
   },
   {
    "term": "Rain-fed land",
    "meaning": "Farmland with no canal or well, which depends on rain alone.",
    "example": "About half of India's farmland is rain-fed.",
-   "art": "A farm with no canal in sight and a rain cloud above."
+   "art": "A dry farm with a field and no canal or well in sight, under a rain cloud, with a farmer's hut. A label: rain-fed land. A dotted line for a missing canal."
   },
   {
    "term": "Eri",
    "meaning": "A tank, built in Tamil Nadu long ago, that catches monsoon run-off and spills into the next tank.",
    "example": "A chain of eris holds the water of one downpour for the dry months.",
-   "art": "A row of tanks on a slope, each spilling into the next."
+   "art": "A row of village tanks on a slope, each at a lower level than the one before, with water spilling from one into the next by a small channel. Label: eri, chain of tanks."
   },
   {
    "term": "Johad",
    "meaning": "A small earth dam in Rajasthan that holds monsoon run-off so that it soaks down and refills wells.",
    "example": "A village builds a johad across a gully before the rains.",
-   "art": "A curved earth wall across a gully with water behind it."
+   "art": "A curved earth wall across a gully with a pool of water behind it and some grass growing beside. Rain clouds above. A label: johad. Arrows show water soaking down to a well."
   },
   {
    "term": "Millet",
@@ -1096,7 +1096,7 @@
    "term": "Almanac",
    "meaning": "A yearly book of dates and sky signs, used to plan work such as sowing.",
    "example": "Many farmers use the star calendar in an almanac to choose a day for sowing.",
-   "art": "An open book with a calendar and small star drawings."
+   "art": "An open book showing a calendar with rows of dates on the left page and small star drawings on the right. A farmer's seed bag next to it. Label: almanac."
   },
   {
    "term": "Migration",
@@ -1114,19 +1114,19 @@
    "term": "Cloud seeding",
    "meaning": "Putting tiny particles into a cloud, from a plane or the ground, to try to make more rain fall.",
    "example": "Cloud seeding can work only on a cloud that already holds water.",
-   "art": "A small plane releasing a trail of particles into a cloud."
+   "art": "A small plane flying near a cloud, releasing a trail of tiny particles into the cloud, with a few drops forming. A label: cloud seeding, only a cloud that holds water."
   },
   {
    "term": "Mass",
    "meaning": "The amount of material in something, which we measure in kilograms.",
    "example": "A kilogram of sand and a kilogram of water have the same mass, though the sand takes up less room.",
-   "art": "A balance scale with a bag of sand on one side and a bag of water on the other, level."
+   "art": "A balance scale with a bag of sand on one side and a bag of water on the other, level. Labels: 1 kg sand, 1 kg water. The sand bag is smaller than the water bag."
   },
   {
    "term": "Fossil",
    "meaning": "The remains or marks of a living being from long ago, kept in rock.",
    "example": "Scientists read the age of the first monsoon partly from fossil leaves and teeth found in old soils.",
-   "art": "A fossil leaf pressed in a grey stone."
+   "art": "A fossil leaf pressed in grey stone, drawn flat with its veins visible, on a table, with a small magnifier beside it. Label: fossil leaf."
   },
   {
    "term": "Cyclone",

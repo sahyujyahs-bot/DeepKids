@@ -187,7 +187,7 @@
      "explanation": "They spun discs with most of the air pumped away and found that the discs stopped in about the same time. They concluded that rolling friction between the rim and the surface matters more than the air."
     }
    ],
-   "art": "A steel plate rolling on its rim close to the floor, with sound lines getting closer together, and a small graph of rattle speed climbing and then dropping to zero.",
+   "art": "A steel plate spun on its rim on a floor, shown three times: upright, then leaning and rolling in a circle, then lying flat. Curved sound lines grow closer together. Beside it a small graph of rattle speed climbing steeply then dropping to zero.",
    "context": "This card gives a puzzle from the kitchen floor that scientists still argue about: what stops a spun plate so suddenly.",
    "tier": "opt"
   },
@@ -689,7 +689,7 @@
    "term": "friction",
    "meaning": "Friction is the rubbing between two things that touch. It slows moving things and makes a little heat.",
    "example": "Rub your palms together fast, and they get hot.",
-   "art": "A clear drawing that shows this: rub your palms together fast, and they get hot."
+   "art": "Two open palms pressed together and rubbing, with short back-and-forth arrows between them and small wavy heat lines rising from the hands. Label: 'friction makes heat'."
   },
   {
    "term": "spring",
@@ -719,19 +719,19 @@
    "term": "lathe",
    "meaning": "A lathe is a machine that spins a piece of wood so that a tool can shape it round.",
    "example": "Toy makers in Channapatna shape tops on a lathe.",
-   "art": "A clear drawing that shows this: toy makers in Channapatna shape tops on a lathe."
+   "art": "A simple wooden lathe: a piece of wood spinning between two ends, a chisel resting on a bar shaping it round, curls of wood falling, and a finished Channapatna top beside it. Label: 'lathe'."
   },
   {
    "term": "lac",
    "meaning": "Lac is a hard, shiny colouring made from a sticky resin that tiny lac insects make on trees.",
    "example": "Many Channapatna toys are coloured with lac.",
-   "art": "A clear drawing that shows this: many Channapatna toys are coloured with lac."
+   "art": "A coloured lac stick pressed against a spinning wooden top, which is covered in smooth bright bands of red, yellow and green. A few lac sticks lie beside it. Label: 'lac'."
   },
   {
    "term": "liquid",
    "meaning": "A liquid flows and takes the shape of whatever holds it.",
    "example": "Water poured from a jug takes the shape of the tumbler.",
-   "art": "A clear drawing that shows this: water poured from a jug takes the shape of the tumbler."
+   "art": "A jug pouring water into a tall tumbler. The water in the jug is curved, the water in the tumbler has the tumbler's shape, and a small round bowl of water beside it shows the same water in a round shape."
   },
   {
    "term": "solid",
@@ -749,7 +749,7 @@
    "term": "wobble",
    "meaning": "A wobble is a small, uneven tilting from side to side while something turns.",
    "example": "A top wobbles just before it falls over.",
-   "art": "A clear drawing that shows this: a top wobbles just before it falls over."
+   "art": "A spinning top shown three times from left to right: upright and steady, then leaning with a small wavering circle at its tip, then lying on its side. Curved arrows between them. Label: 'wobble'."
   },
   {
    "term": "blade",
@@ -785,7 +785,7 @@
    "term": "stable",
    "meaning": "A thing is stable if a small push lifts its centre of gravity, so it falls back to where it was.",
    "example": "A doll with a heavy round base rocks back upright.",
-   "art": "A clear drawing that shows this: a doll with a heavy round base rocks back upright."
+   "art": "A round-bottomed wooden doll with a heavy base, shown tilted with a curved arrow, and beside it the same doll rocking back upright. A small dot marks its centre of gravity, higher when tilted. Label: 'stable'."
   },
   {
    "term": "unstable",
@@ -833,13 +833,13 @@
    "term": "model",
    "meaning": "A model is a small or simple copy of a thing, used to study it.",
    "example": "Ship makers tow a model ship a few metres long through a tank of water.",
-   "art": "A clear drawing that shows this: ship makers tow a model ship a few metres long through a tank of water."
+   "art": "A long water tank with a small model ship hull, a few metres long, towed along it by a rope, with ripples behind. Beside it a small drawing of a full-size ship. Label: 'model'."
   },
   {
    "term": "engineer",
    "meaning": "An engineer uses the rules of how things work to make something that does a job.",
    "example": "An engineer designs a bridge, a ship or a toy.",
-   "art": "A clear drawing that shows this: an engineer designs a bridge, a ship or a toy."
+   "art": "A drawing table with a blueprint sheet showing a bridge, a ship hull and a spinning top, a set square, a pencil and a ruler beside it. No people. Label: 'engineer's plan'."
   },
   {
    "term": "play",
@@ -857,13 +857,13 @@
    "term": "centrifuge",
    "meaning": "A centrifuge is a machine that spins a tube fast so that the heavier parts move to the outer end.",
    "example": "A paper centrifuge can separate the parts of a drop of blood.",
-   "art": "A clear drawing that shows this: a paper centrifuge can separate the parts of a drop of blood."
+   "art": "A flat paper disc threaded on two strings, shown spinning with curved arrows. A magnified tube on the disc shows the heavier dark part moved to the outer end and the clear part near the centre. Label: 'paper centrifuge'."
   },
   {
    "term": "pressure",
    "meaning": "Pressure is how hard something pushes on each bit of the surface it touches.",
    "example": "Water deep in the sea pushes on a diver more than water near the top.",
-   "art": "A clear drawing that shows this: water deep in the sea pushes on a diver more than water near the top."
+   "art": "PERSON: Side view of the sea with one diver near the surface with a few short arrows pressing in and a second diver deeper with many long arrows pressing on the body. A depth line at the side."
   },
   {
    "term": "mineral",

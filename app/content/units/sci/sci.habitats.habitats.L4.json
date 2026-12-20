@@ -739,7 +739,7 @@
    "term": "Biome",
    "meaning": "A very large habitat found in many parts of the world, with similar temperature, rainfall and plants.",
    "example": "The rainforests of the Western Ghats and the Amazon are the same biome.",
-   "art": "A simple labelled drawing for this card: the rainforests of the Western Ghats and the Amazon are the same biome."
+   "art": "Two panels joined by an equals sign: left a Western Ghats rainforest with tall trees and a hornbill; right an Amazon rainforest with tall trees and a macaw. A bracket over both is labelled 'one biome'."
   },
   {
    "term": "Tropical rainforest",
@@ -751,7 +751,7 @@
    "term": "Savanna",
    "meaning": "A biome of tall grasses with scattered trees, hot all year with a long dry season.",
    "example": "India's dry grasslands and Africa's savannas look alike.",
-   "art": "A simple labelled drawing for this card: india's dry grasslands and Africa's savannas look alike."
+   "art": "Two panels joined by an equals sign: left an Indian dry grassland with blackbuck, tall grass and a few acacia trees; right an African savanna with giraffes and an umbrella thorn tree. Labels: 'India', 'Africa'."
   },
   {
    "term": "Taiga",
@@ -793,7 +793,7 @@
    "term": "Estuary",
    "meaning": "A place where a river meets the sea and fresh water and salt water mix.",
    "example": "Chilika in Odisha is a lake where river water and sea water meet.",
-   "art": "A simple labelled drawing for this card: chilika in Odisha is a lake where river water and sea water meet."
+   "art": "A lagoon seen from above: a river with brown fresh water enters on the left, the sea with blue salt water on the right, a narrow channel between, and a middle where the colours mix. Labels: 'river', 'sea', 'Chilika'."
   },
   {
    "term": "Mangrove",
@@ -811,7 +811,7 @@
    "term": "Tinai",
    "meaning": "One of the five landscapes named in old Tamil poems: mountains, forest and pasture, farmland, seashore and dry land.",
    "example": "Kurinji, the mountain tinai, is named after a shrub who flowers on hillsides.",
-   "art": "A simple labelled drawing for this card: kurinji, the mountain tinai, is named after a shrub who flowers on hillsides."
+   "art": "A mountain hillside covered in blue-purple kurinji shrubs in flower, with misty mountains behind, a few small stones in front and a pale sky. The shrubs grow thick on the slope. Label: 'kurinji'."
   },
   {
    "term": "Microhabitat",
@@ -865,13 +865,13 @@
    "term": "Migration",
    "meaning": "A regular journey that animals make from one place to another and back, with the seasons.",
    "example": "Amur falcons travel from East Asia to southern Africa each year.",
-   "art": "A simple labelled drawing for this card: amur falcons travel from East Asia to southern Africa each year."
+   "art": "A simple map outline with East Asia at the top right and southern Africa at the bottom left, and a long curved arrow with small falcon icons leading from the first to the second. Labels: 'East Asia', 'southern Africa', 'Amur falcons'."
   },
   {
    "term": "Succession",
    "meaning": "The slow change in which beings occupy a place over years, with earlier arrivals preparing the ground for later ones.",
    "example": "Grass and ferns came first on the ash of Krakatau, and a forest followed.",
-   "art": "A simple labelled drawing for this card: grass and ferns came first on the ash of Krakatau, and a forest followed."
+   "art": "Three panels on dark ash from left to right: bare grey ash with a distant smoking volcano; grass tufts and ferns; a green forest with tall trees. Labels: 'ash', 'grass and ferns', 'forest'."
   },
   {
    "term": "Lichen",
@@ -889,7 +889,7 @@
    "term": "Disturbance",
    "meaning": "A sudden event, such as a flood, fire or storm, that removes living beings from part of a habitat.",
    "example": "The yearly flood is a disturbance in Kaziranga.",
-   "art": "A simple labelled drawing for this card: the yearly flood is a disturbance in Kaziranga."
+   "art": "A flooded grassland: brown river water spreading across half of it, grass partly under water, a one-horned rhino standing on higher ground and a small tree. Label: 'flood'."
   },
   {
    "term": "Habitat loss",
@@ -937,19 +937,19 @@
    "term": "Restoration",
    "meaning": "Work that helps a damaged habitat recover, usually by returning its conditions and its own plants.",
    "example": "Cutting a new opening to the sea helped Chilika recover.",
-   "art": "A simple labelled drawing for this card: cutting a new opening to the sea helped Chilika recover."
+   "art": "A lagoon with a fresh cut channel to the sea shown as a new gap in a sand bar, arrows showing sea water flowing in, and reeds regrowing along the shore. Labels: 'new opening', 'sea'."
   },
   {
    "term": "Native plant",
    "meaning": "A plant who grew in a place before people brought others in.",
    "example": "Native rainforest trees are planted on damaged patches in the Anamalai hills.",
-   "art": "A simple labelled drawing for this card: native rainforest trees are planted on damaged patches in the Anamalai hills."
+   "art": "A damaged hillside patch with bare soil where young saplings are planted in a row, each with a small tag, and a ring of tall native rainforest trees behind. Label: 'native trees'."
   },
   {
    "term": "Umwelt",
    "meaning": "A German word for surroundings. It names the world that each animal senses and lives in.",
    "example": "A tick's Umwelt is made of heat, one chemical smell and touch.",
-   "art": "A simple labelled drawing for this card: a tick's Umwelt is made of heat, one chemical smell and touch."
+   "art": "A tick on the tip of a grass blade with three arrows into it: warm wavy heat lines from below, one smell cloud and a touch mark. The rest of the world around her is blank white. Label: 'Umwelt'."
   },
   {
    "term": "Edge",

@@ -99,13 +99,13 @@
    "term": "Semiconductor",
    "meaning": "A material that conducts a little, and whose conducting can be changed by heat, light, a push or tiny amounts of other atoms.",
    "example": "Silicon is a semiconductor. The chips in a phone and the cells in a solar panel are made of it.",
-   "art": "A grey computer chip beside a blue solar panel and a red LED."
+   "art": "A grey computer chip beside a blue solar panel and a red LED, all lying on a table. A small arrow from each to the label showing they share one material. Label: SILICON."
   },
   {
    "term": "Superconductor",
    "meaning": "A material that, when made cold enough, has no resistance at all.",
    "example": "The magnets inside a hospital MRI scanner are coils of superconducting wire kept very cold.",
-   "art": "A small magnet floating above a dark disc in a dish of misty, very cold liquid."
+   "art": "A small magnet floating above a dark disc in a dish of misty, very cold liquid. Cold vapour rises from the dish, and the magnet hovers with nothing touching it. Label: SUPERCONDUCTOR."
   }
  ],
  "explanations": [
@@ -134,7 +134,7 @@
      "explanation": "He also made two boxes, but different ones. Things that pulled dust when rubbed, such as amber and glass, he called electrics. Metals did not, so people thought metals had no electricity in them. Today we know metals are full of free charge."
     }
    ],
-   "art": "A long horizontal scale drawn like a ruler. At the far left a silver ring and a copper wire, then a steel spoon, a pencil, a cup of sea water, a cup of tap water, a wet stick, a fingertip, a dry stick, and at the far right a rubber glove and a glass marble.",
+   "art": "A long horizontal scale like a ruler. Far left: a silver ring and copper wire, then a steel spoon, a pencil, a cup of sea water, a cup of tap water, a wet stick, a fingertip, a dry stick. Far right: rubber glove and glass marble.",
    "tier": "req"
   },
   {
@@ -298,7 +298,7 @@
      "explanation": "All cells, not only nerves, talk to each other with patterns of voltage. In his laboratory, changing these patterns made flatworms grow a head at each end. He argues that bodies use electricity to remember and decide what shape to be."
     }
    ],
-   "art": "A nerve fibre drawn like a wire with fatty beads of insulation along it, next to a real wire with a plastic coat, and below them a touch-me-not with folded leaves and a small wavy signal line running down the stalk.",
+   "art": "A nerve fibre drawn like a wire with fatty beads of insulation along it, beside a real wire with a plastic coat. Below, a touch-me-not plant with folded leaves and a wavy signal line running down its stalk.",
    "tier": "rec"
   }
  ],

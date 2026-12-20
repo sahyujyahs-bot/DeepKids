@@ -558,7 +558,7 @@
   "art": [
    "A glowing white cloth at night with the black shadow of a leaping deer among trees made of points of light, and children watching from the ground.",
    "Behind the cloth: a girl holding a flat red-and-brown leather deer on a stick, lamps on a beam above, a woman puppeteer beside her.",
-   "A moth with spread wings resting on the lit cloth among the shadow trees."
+   "A moth with spread wings resting on a lit white cloth among the dark shadow shapes of trees, a flame lamp glowing behind the cloth from the other side. The moth's own shadow is seen faintly."
   ]
  },
  "how_we_found_out": {
@@ -722,13 +722,13 @@
    "term": "Appearance",
    "meaning": "How a thing looks, sounds or feels to someone.",
    "example": "A spoon in water looks bent. That is its appearance.",
-   "art": "A spoon in a tumbler of water seen from the side."
+   "art": "A steel tumbler of water seen from the side with a spoon standing in it, the part under the water looking bent at the surface. A small eye on the left looks at it. Label: appearance."
   },
   {
    "term": "Reality",
    "meaning": "A working word for how a thing is, whether or not anyone is looking. Science has no final definition of it.",
    "example": "The spoon in the tumbler is straight, and that is how it really is.",
-   "art": "A straight spoon lifted out of the water."
+   "art": "A straight steel spoon lifted clear out of the tumbler of water and held up, plainly straight, with drops falling from it. Beside it the tumbler. Label: how it really is."
   },
   {
    "term": "Perceive",
@@ -746,19 +746,19 @@
    "term": "Mirage",
    "meaning": "A shimmering picture, such as a pool of water on a hot road, made by light bending through hot air. It can be photographed, and there is no water.",
    "example": "On a hot road near Salem a pool seems to shine ahead and is dry when you arrive.",
-   "art": "A shiny patch on a hot road in the distance."
+   "art": "A long grey road in the heat with a shiny blue patch like a pool shimmering far ahead, wavy heat lines above the tarmac, and dry dust close by in front. Label the patch: mirage."
   },
   {
    "term": "Shadow",
    "meaning": "The dark patch where an object blocks light.",
    "example": "A ball held in a torch beam makes a round shadow on the wall.",
-   "art": "A ball between a torch and a wall."
+   "art": "A torch on the left shining a beam on a ball in the middle, with a round dark shadow of the ball on a plain wall on the right. Label the dark patch: shadow."
   },
   {
    "term": "Outline",
    "meaning": "The line around the edge of a shape.",
    "example": "The outline of a tumbler seen from the front is a rectangle.",
-   "art": "A tumbler with a dotted line around its edge."
+   "art": "A steel tumbler seen from the front with a dotted line drawn around its edge, so the dotted outline forms a plain rectangle. Label the dotted line: outline."
   },
   {
    "term": "Philosopher",
@@ -770,13 +770,13 @@
    "term": "Thought story",
    "meaning": "A story made up to help people think about a question, and not meant as a report of something that happened.",
    "example": "Plato's cave is a thought story about shadows.",
-   "art": "A cave with shadows on its wall."
+   "art": "A cave drawn from inside, with people shapes turned to the wall in the dark, and moving shadows of animals and pots cast on the rock wall by a fire behind them. Label: Plato's cave."
   },
   {
    "term": "Retina",
    "meaning": "The layer at the back of the eye that senses light.",
    "example": "The picture that falls on your retina is flat and upside down.",
-   "art": "A cut-open eye with a small picture on its back wall."
+   "art": "A human eye cut open from the side, showing the lens at the front and on the back wall a small flat upside-down picture of a tree. Label the back wall: retina."
   },
   {
    "term": "Light",
@@ -788,19 +788,19 @@
    "term": "Electromagnetic waves",
    "meaning": "A family of waves that includes radio waves, microwaves, infrared, visible light, ultraviolet and X-rays.",
    "example": "Radio waves from phone towers are electromagnetic waves, and so is the light you see.",
-   "art": "A band of waves from long radio waves to short X-rays."
+   "art": "A long band drawn left to right in order: long radio waves with wide ripples, then microwaves, infrared, a small rainbow strip of visible light, ultraviolet and short X-rays with tight ripples. Each section is labelled."
   },
   {
    "term": "Infrared",
    "meaning": "A kind of light with waves a little longer than red light. It carries heat, and the eye does not sense it.",
    "example": "A TV remote sends infrared light to the TV.",
-   "art": "A remote with invisible waves reaching a television."
+   "art": "A TV remote pointing at a television across a room, with dotted invisible waves drawn reaching the television. A small label above the waves: infrared."
   },
   {
    "term": "Ultraviolet",
    "meaning": "A kind of light with waves a little shorter than violet light. The human eye does not sense it, and honeybees do.",
    "example": "Many flowers carry ultraviolet marks that point to the nectar.",
-   "art": "A flower with a dark centre that shows only in ultraviolet."
+   "art": "A yellow flower seen two ways side by side: on the left plain yellow, on the right its centre shows a dark ring in a pale purple glow, marks that guide a honeybee. Labels: to our eyes, to a bee in ultraviolet."
   },
   {
    "term": "X-ray",
@@ -812,13 +812,13 @@
    "term": "Vibration",
    "meaning": "A quick to-and-fro movement.",
    "example": "A guitar string vibrates when it is plucked, and the air carries the vibration as sound.",
-   "art": "A string drawn as a blurred band."
+   "art": "A guitar string plucked, drawn as a blurred band showing its quick to-and-fro movement, with small curved lines in the air beside it carrying the sound. Label: vibration."
   },
   {
    "term": "Pitch",
    "meaning": "How high or low a sound is. A high pitch has many vibrations each second.",
    "example": "A whistle has a higher pitch than a drum.",
-   "art": "A tall wave and a short wave labelled high and low."
+   "art": "Two waves one above the other: a tall dense wave with many crests, labelled high pitch, and a wide slow wave with few crests, labelled low pitch. A small whistle and drum beside them."
   },
   {
    "term": "Umwelt",
@@ -830,67 +830,67 @@
    "term": "Wavelength",
    "meaning": "The length of one wave of light, which can be measured.",
    "example": "Red light has a longer wavelength than blue light.",
-   "art": "Two waves of different length side by side."
+   "art": "Two waves of different length drawn one above the other: a long red wave with wide crests and a short blue wave with tight crests. A double-ended arrow across one crest of each shows its wavelength. Labels: red, blue."
   },
   {
    "term": "Colour",
    "meaning": "What a seeing being experiences when light of certain wavelengths reaches her or his eyes. Where colour lives is still argued over.",
    "example": "A ripe tomato looks red to a person in daylight.",
-   "art": "A tomato with rays of light going to an eye."
+   "art": "A ripe red tomato in the daylight with rays of light going from it to an eye on the right, and short labels. Label the tomato: red. Plain background."
   },
   {
    "term": "Cone",
    "meaning": "A cell in the eye that senses colour. Human eyes have three kinds of cone.",
    "example": "Cones work best in bright light, and in dim light colours fade.",
-   "art": "An eye with three small cones in its back layer."
+   "art": "A human eye cut open, with its back layer enlarged to show three kinds of small cone-shaped cells in red, green and blue. Label: cones."
   },
   {
    "term": "Instrument",
    "meaning": "A tool that detects something our senses cannot, or detects it more exactly.",
    "example": "A thermometer is an instrument for measuring heat.",
-   "art": "A thermometer in a cup of water."
+   "art": "A glass thermometer standing in a steel cup of warm water, with the red line risen to a mark on its scale. Label: instrument."
   },
   {
    "term": "Microscope",
    "meaning": "An instrument that makes very small things look large enough to see.",
    "example": "Under a microscope, a drop of pond water is full of living beings.",
-   "art": "A microscope looking at a drop of water."
+   "art": "A school microscope looking down at a glass slide, with a circle enlarged from it showing a drop of pond water full of tiny swimming living beings of different shapes. Label: microscope."
   },
   {
    "term": "Telescope",
    "meaning": "An instrument that makes far-off things look near and clear.",
    "example": "A telescope shows the craters of the Moon, which the eye alone cannot separate.",
-   "art": "A telescope pointed at a night sky."
+   "art": "A telescope on a stand pointed at a night sky full of stars, with a circle enlarged from it showing the cratered Moon. Label: telescope."
   },
   {
    "term": "Atom",
    "meaning": "A particle far too small to see. Everything we touch is made of atoms.",
    "example": "A table is made of an enormous number of atoms.",
-   "art": "A table zoomed in to dots."
+   "art": "A wooden table at the left, with a circle zoomed into its surface and then into a second circle showing neat rows of tiny round dots. Label the dots: atoms."
   },
   {
    "term": "Nucleus",
    "meaning": "The tiny, heavy centre of an atom.",
    "example": "The nucleus is far smaller than the whole atom around it.",
-   "art": "A small dot at the middle of a large cloud."
+   "art": "A large faint cloud with a very small dark dot at its middle, drawn to show the dot far smaller than the whole. Label the dot: nucleus."
   },
   {
    "term": "Electron",
    "meaning": "A very small particle, much lighter than the nucleus, that moves around the nucleus of an atom.",
    "example": "Electrons in your hand and in a table push each other away, so your hand rests on the table.",
-   "art": "A tiny dot circling a nucleus."
+   "art": "One tiny dot, the electron, circling a small central nucleus on a dotted track, with an arrow showing its path. Label: electron, and nucleus."
   },
   {
    "term": "Electric force",
    "meaning": "A push or pull between things that carry electric charge. Two electrons push each other apart.",
    "example": "Electric force is why your hand rests on a table and does not sink in.",
-   "art": "Two dots with arrows pushing them apart."
+   "art": "Two round dots each marked with a minus sign, with arrows pushing them away from each other. Label: electrons push apart."
   },
   {
    "term": "Solid",
    "meaning": "Describes a thing that holds its shape and does not flow, such as a table or a stone.",
    "example": "A steel almirah is solid, and water is not.",
-   "art": "A block of wood beside a puddle."
+   "art": "A steel almirah standing on the floor with a clear straight outline, beside a puddle of water spread on the ground. Label the almirah: solid."
   },
   {
    "term": "Model",
@@ -908,7 +908,7 @@
    "term": "Evidence",
    "meaning": "What you have seen, measured or counted that helps show whether an idea is right.",
    "example": "A photograph of the same planet from two telescopes is evidence that it is there.",
-   "art": "A notebook beside a magnifying glass."
+   "art": "A planet drawn as a pale ring-bearing sphere in a night sky, with two telescopes of different sizes on either side, each showing the same picture on a small screen. Label the pictures: evidence."
   },
   {
    "term": "Real",
@@ -926,49 +926,49 @@
    "term": "Simulation",
    "meaning": "A world or event imitated inside a computer.",
    "example": "A flight simulator imitates flying so that pilots can practise.",
-   "art": "A computer screen showing a cockpit view."
+   "art": "A computer screen showing the view from an aeroplane cockpit, with a runway ahead and dials below. A person's hands are not drawn. Label: simulator."
   },
   {
    "term": "Pramana",
    "meaning": "A trusted way of knowing in Indian philosophy. Perception, called pratyaksha, is accepted by every school.",
    "example": "Seeing a mango with your own eyes is knowing by perception.",
-   "art": "An eye, a book and a lamp as three ways of knowing."
+   "art": "A hand holding a ripe yellow mango, with an eye drawn above it and a line of sight from the eye to the mango. Label the line: pratyaksha, seeing for yourself."
   },
   {
    "term": "Evolution",
    "meaning": "The slow change in living beings over many generations, as those whose features help them survive leave more young.",
    "example": "Evolution shaped the eyes of bees, owls and people differently.",
-   "art": "Several different eyes along a branching tree."
+   "art": "Three different eyes along a branching tree: a bee's eye with many small facets, an owl's large round eye and a human eye. Each sits on its own branch. Label the tree: evolution."
   },
   {
    "term": "Interface",
    "meaning": "The part of a device that you use, which hides how it works inside.",
    "example": "The green circle for calls on a phone is an interface. It hides the chips and signals.",
-   "art": "A phone with a green button and chips behind it."
+   "art": "A phone with a bright green call button on the screen, and behind it a few small chips and wires drawn faintly in the back panel. Label the button: interface."
   },
   {
    "term": "Quantum physics",
    "meaning": "The science of atoms and the even smaller particles inside them.",
    "example": "Quantum physics describes how electrons build up bands behind two narrow slits.",
-   "art": "A cloud-like atom and a dot-by-dot band pattern."
+   "art": "Two narrow slits in a barrier with small dots passing through them and landing on a wall behind, where the dots build up into several vertical bands, one by one. Label: bands from dots."
   },
   {
    "term": "Detector",
    "meaning": "A device that senses something and records it, such as which slit a particle goes through.",
    "example": "A smoke detector senses smoke and sounds an alarm.",
-   "art": "A small device on a ceiling with a light on it."
+   "art": "A small round smoke detector fixed to a ceiling with a small red light on it, and a thin curl of smoke rising towards it. Label: detector."
   },
   {
    "term": "Display",
    "meaning": "A device that produces an appearance, such as motion or colour, from something simpler, such as still pictures or dots of three colours.",
    "example": "A film is a row of still pictures that you see as motion.",
-   "art": "A screen with small coloured dots magnified."
+   "art": "A film strip of several still pictures of a ball in different places on the left, and a screen on the right showing the ball as one moving picture. A small corner shows coloured dots magnified. Label: display."
   },
   {
    "term": "Gravity",
    "meaning": "The pull between things that have mass, which pulls things towards the Earth. Science describes how it acts very well and has no final account of why.",
    "example": "Gravity pulls a dropped spoon to the floor.",
-   "art": "A spoon falling towards a floor with an arrow."
+   "art": "A steel spoon falling from a table edge towards a stone floor, with a thick arrow pointing straight down and a dotted track beside it. Label the arrow: gravity."
   },
   {
    "term": "Eclipse",
@@ -980,7 +980,7 @@
    "term": "Molecule",
    "meaning": "A group of atoms joined together, too small to see.",
    "example": "A drop of water holds a very large number of water molecules.",
-   "art": "Three joined circles making one water molecule."
+   "art": "Three joined circles making one water molecule: one large red circle for oxygen with two smaller white circles joined to it. Label: one water molecule. Plain background."
   }
  ],
  "experiments": [

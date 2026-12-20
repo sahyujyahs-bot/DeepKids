@@ -348,7 +348,7 @@
      "explanation": "They found no steady chimney flow. The Sun heats one side of the mound and then another as the day goes on. The air in the tunnels circulates one way at night and the other way by day. It is more like a lung than a chimney. The building works well, they say, but the termites' own method is different and less well understood."
     }
    ],
-   "art": "A cut-away courtyard house with cool air entering low and hot air leaving from the open court, beside a cut-away termite mound with tunnels and small two-way arrows.",
+   "art": "A cut-away courtyard house with cool air entering low through a doorway and warm air rising out of the open court at the top, drawn with arrows. Beside it a cut-away termite mound with tunnels and small two-way arrows. Labels: 'cool in', 'hot out'.",
    "context": "This card shows people and termites both using the rise of hot air, and a correction to a popular story about mounds.",
    "tier": "opt",
    "quiz": [
@@ -441,7 +441,7 @@
     "Dust devils on Mars have cleaned the solar panels of rovers and given them more power."
    ],
    "one_view": "These winds are measured by spacecraft and telescopes. The observations are agreed, though the causes on Venus and Neptune are still studied.",
-   "art": "Four planets in a row with wind arrows: Mars with a small dust whirl, Venus with a fast high band, Jupiter with stripes and a red oval, Neptune with long streaks.",
+   "art": "Four panels, one planet each with wind arrows: Mars small and red with a thin dust whirl, Venus yellow with a fast high band, Jupiter striped with a red oval storm, Neptune blue with long streaks. A name under each. Equal-sized circles are not to scale.",
    "context": "This card checks the lesson's ideas on other worlds, and ends on a wind that science cannot yet explain.",
    "perspectives": [],
    "tier": "opt"
@@ -774,13 +774,13 @@
    "term": "Air pressure",
    "meaning": "The push caused by the weight of all the air above a place.",
    "example": "You feel air pressure in your ears when a lift goes up quickly.",
-   "art": "A simple labelled drawing of this scene: you feel air pressure in your ears when a lift goes up quickly."
+   "art": "A tall column of air drawn as faint stacked layers rising above a small hill village, with many small downward arrows pressing on the ground. A ground-level label: 'air pushes down'. Arrow lengths equal all round a small flat box."
   },
   {
    "term": "Tonne",
    "meaning": "A weight of 1,000 kilograms.",
    "example": "A small car weighs a little more than one tonne.",
-   "art": "A simple labelled drawing of this scene: a small car weighs a little more than one tonne."
+   "art": "A small hatchback car standing on a large flat weighbridge platform with a plain dial beside it pointing a little past a mark labelled '1 tonne'. Beside it, one stack of ten rice sacks marked '100 kg' each, to show the size."
   },
   {
    "term": "Expand",
@@ -810,7 +810,7 @@
    "term": "Thermal",
    "meaning": "A column of rising warm air.",
    "example": "A black kite circles on a thermal over a warm road without flapping.",
-   "art": "A simple labelled drawing of this scene: a black kite circles on a thermal over a warm road without flapping."
+   "art": "A black kite with wings spread, no flapping, circling in a spiral above a hot tar road shimmering with wavy rising lines. Faint arrows spiral upward inside a pale orange column of warm air. Label: 'thermal'. Blue sky, small trees at the edge."
   },
   {
    "term": "High pressure",
@@ -852,19 +852,19 @@
    "term": "Equator",
    "meaning": "The imaginary line round the middle of the Earth, halfway between the North Pole and the South Pole.",
    "example": "Kanyakumari is about 8 degrees north of the Equator.",
-   "art": "A simple labelled drawing of this scene: kanyakumari is about 8 degrees north of the Equator."
+   "art": "A simple globe seen from the side, a bold dashed line round its middle labelled 'Equator'. A small red dot on India's southern tip labelled 'Kanyakumari' with a thin arc showing it sits a little north of the line. Colours: blue sea, green land."
   },
   {
    "term": "Latitude",
    "meaning": "How far north or south of the Equator a place is, in degrees.",
    "example": "Delhi is at about 29 degrees north latitude.",
-   "art": "A simple labelled drawing of this scene: delhi is at about 29 degrees north latitude."
+   "art": "A side view of the Earth as a circle, with the Equator as a horizontal line through the middle. A slanted line from the centre rises to a point in the north labelled 'Delhi', with a small angle arc marked '29 degrees'. Simple flat colours."
   },
   {
    "term": "Coriolis effect",
    "meaning": "The turning of the path of moving air, as seen from the ground, because the Earth is spinning.",
    "example": "The winds round a cyclone in the Bay of Bengal turn anticlockwise because of the Coriolis effect.",
-   "art": "A simple labelled drawing of this scene: the winds round a cyclone in the Bay of Bengal turn anticlockwise because of the Coriolis effect."
+   "art": "Top view of a cyclone over the Bay of Bengal: a big white spiral cloud with a clear small eye, curved arrows turning anticlockwise round it. India's east coast at the left edge, blue sea. Label: 'anticlockwise'. A small spinning globe icon in a corner."
   },
   {
    "term": "Hadley cell",
@@ -876,49 +876,49 @@
    "term": "Trade winds",
    "meaning": "Steady winds that blow towards the Equator from the north-east in the north and the south-east in the south.",
    "example": "Sailors used the trade winds to cross oceans.",
-   "art": "A simple labelled drawing of this scene: sailors used the trade winds to cross oceans."
+   "art": "A wooden sailing ship with square sails full, crossing a wide blue ocean, with long steady arrows blowing from the upper right to the lower left behind it. Small label on the arrows: 'trade winds'. A faint dotted line shows the ship's route."
   },
   {
    "term": "Rain belt",
    "meaning": "The band of tall rain clouds near the Equator, where the winds of the two halves meet.",
    "example": "The rain belt moves north over India in the summer.",
-   "art": "A simple labelled drawing of this scene: the rain belt moves north over India in the summer."
+   "art": "A side map of Asia in two panels: left panel winter, right panel summer. In each, a wide band of tall dark rain clouds drawn over the sea, lower in the left panel and higher over India in the right. Labels: 'rain belt', 'India'."
   },
   {
    "term": "Monsoon",
    "meaning": "A wind system that turns round between seasons, bringing a wet season and a dry season.",
    "example": "The monsoon brings most of India's rain from June to September.",
-   "art": "A simple labelled drawing of this scene: the monsoon brings most of India's rain from June to September."
+   "art": "Map of India with two big arrows: a thick blue arrow from the south-west sea blowing onto the land, with rain clouds over it, and a thin pale arrow from the north-east, dry. Labels: 'wet wind June to September', 'dry wind'. Green coast, brown inland."
   },
   {
    "term": "South-west monsoon",
    "meaning": "The summer monsoon wind, blowing from the south-west over India from about June to September.",
    "example": "The south-west monsoon waters Kerala, Karnataka and Mumbai.",
-   "art": "A simple labelled drawing of this scene: the south-west monsoon waters Kerala, Karnataka and Mumbai."
+   "art": "Map of south India's west coast with a thick blue arrow coming from the south-west sea. Heavy rain clouds over the coast. Three dots marked 'Kerala', 'Karnataka', 'Mumbai' along the coast, and the Western Ghats drawn as a dark ridge behind them."
   },
   {
    "term": "North-east monsoon",
    "meaning": "The winter monsoon wind, blowing from the north-east over India from about October to December.",
    "example": "The north-east monsoon brings most of Tamil Nadu's rain.",
-   "art": "A simple labelled drawing of this scene: the north-east monsoon brings most of Tamil Nadu's rain."
+   "art": "Map of south-east India with a blue arrow blowing from the north-east, across the Bay of Bengal onto the Tamil Nadu coast. Grey rain clouds over the coast and a dot marked 'Tamil Nadu'. A palm tree bends in the wind. Calm blue sea."
   },
   {
    "term": "Water vapour",
    "meaning": "Water as a gas. It is in the air all around you, and you cannot see it.",
    "example": "Monsoon wind from the sea is full of water vapour.",
-   "art": "A simple labelled drawing of this scene: monsoon wind from the sea is full of water vapour."
+   "art": "A sea surface under sun with thin wavy lines rising from the water into the air, a wind arrow blowing from the sea towards a palm-lined coast. A clear glass of water beside it with a few pale dots in the air above. Label: 'water vapour'."
   },
   {
    "term": "Plateau",
    "meaning": "A large, high, flat area of land.",
    "example": "The Tibetan Plateau is a huge, high plain north of the Himalaya.",
-   "art": "A simple labelled drawing of this scene: the Tibetan Plateau is a huge, high plain north of the Himalaya."
+   "art": "A side profile landscape: India's plains at left, the tall jagged white Himalaya in the middle, and behind it a wide high flat plain with yaks and small lakes. A flat dashed level line across the plain top. Label: 'Tibetan Plateau'."
   },
   {
    "term": "Jet stream",
    "meaning": "A narrow band of very fast wind high above the ground.",
    "example": "A flight from Delhi to Tokyo is faster with the jet stream behind it.",
-   "art": "A simple labelled drawing of this scene: a flight from Delhi to Tokyo is faster with the jet stream behind it."
+   "art": "A globe-like map with Delhi and Tokyo marked, a curved flight line between them, and a thin fast ribbon of arrows high above running the same way as the plane. A small aeroplane above the ribbon. Labels: 'jet stream', 'Delhi', 'Tokyo'."
   },
   {
    "term": "Wind turbine",
@@ -930,7 +930,7 @@
    "term": "Wind farm",
    "meaning": "A group of wind turbines built together where the wind is strong.",
    "example": "The wind farm at Muppandal is one of the largest in India.",
-   "art": "A simple labelled drawing of this scene: the wind farm at Muppandal is one of the largest in India."
+   "art": "A row of tall white wind turbines with long three-bladed rotors turning on a dry Tamil Nadu hill-plain, with palm trees and a thin road. Strong wind arrows blowing across them from the left. Label: 'Muppandal'. Blue sky, a few clouds."
   },
   {
    "term": "Pass",
@@ -954,25 +954,25 @@
    "term": "Dhow",
    "meaning": "A wooden sailing ship used for centuries on the Indian Ocean.",
    "example": "Dhows still carry goods between Gujarat and East Africa.",
-   "art": "A simple labelled drawing of this scene: dhows still carry goods between Gujarat and East Africa."
+   "art": "A wooden dhow with one tall triangular slanting sail on a calm blue sea, loaded with sacks and wooden crates, with a small coast on each side of the picture. Labels: 'Gujarat' on the left, 'East Africa' on the right, with a dotted route between."
   },
   {
    "term": "Navigator",
    "meaning": "A person who finds the way for a ship or an aeroplane.",
    "example": "A navigator on a dhow reads the stars and the season of the winds.",
-   "art": "A simple labelled drawing of this scene: a navigator on a dhow reads the stars and the season of the winds."
+   "art": "PERSON: A navigator seated at the front of a wooden dhow at night, looking up at a sky of stars, one hand on a rope. Beside him a small drawing of wind arrows with a calendar leaf. Simple flat scene, lantern glow."
   },
   {
    "term": "Migration",
    "meaning": "The regular journey of living beings from one place to another at a set season.",
    "example": "Amur falcons gather in Nagaland and cross the Arabian Sea in a migration.",
-   "art": "A simple labelled drawing of this scene: amur falcons gather in Nagaland and cross the Arabian Sea in a migration."
+   "art": "A map of Amur falcon migration: small grey falcons with red legs on a wire in Nagaland at the top left, a dotted arrow across the Arabian Sea to the right, ending at a coast marked 'Africa'. Labels: 'Nagaland', 'Arabian Sea'."
   },
   {
    "term": "Turbulence",
    "meaning": "The breaking up of a smooth flow of air into swirls of many sizes.",
    "example": "The bumps felt in an aeroplane are turbulence.",
-   "art": "A simple labelled drawing of this scene: the bumps felt in an aeroplane are turbulence."
+   "art": "A side view of an aeroplane flying from calm smooth air on the left into a patch of messy swirls of many sizes on the right, with the plane tilting slightly. Smooth straight arrows before, curly loops after. Label: 'turbulence'."
   },
   {
    "term": "Equation",
@@ -984,7 +984,7 @@
    "term": "Cyclone",
    "meaning": "A huge spinning storm over a warm sea, with strong wind and heavy rain.",
    "example": "A cyclone over the Bay of Bengal can bring heavy rain to the east coast.",
-   "art": "A simple labelled drawing of this scene: a cyclone over the Bay of Bengal can bring heavy rain to the east coast."
+   "art": "A top view of a cyclone as a white spiral over the Bay of Bengal, heading to the east coast of India. Heavy rain drawn as dark slanting lines on the coast, palm trees bending, a small town on the shore. Label: 'cyclone'."
   },
   {
    "term": "Dust devil",
@@ -1008,13 +1008,13 @@
    "term": "Mineral",
    "meaning": "A solid, natural substance that rock is made of.",
    "example": "Salt, quartz and limestone are minerals.",
-   "art": "A simple labelled drawing of this scene: salt, quartz and limestone are minerals."
+   "art": "Three mineral samples on a plain table, each with a short label: a pile of white salt crystals 'salt', a clear six-sided crystal 'quartz', a grey-white lumpy stone 'limestone'. Each drawn large and simple with a few facet lines."
   },
   {
    "term": "Circuit",
    "meaning": "A closed path that something travels round and back to the start.",
    "example": "An electric current flows round a circuit, and the air in a convection loop travels round a closed path.",
-   "art": "A simple labelled drawing of this scene: an electric current flows round a circuit, and the air in a convection loop travels round a closed path."
+   "art": "Two small diagrams side by side. Left: a loop of wire with a battery and a bulb, arrows going round it. Right: a box of air with a candle at the bottom, arrows rising from the warm side and sinking on the cool side. Label each 'closed path'."
   },
   {
    "term": "Energy",

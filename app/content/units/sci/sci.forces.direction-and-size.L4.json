@@ -305,7 +305,7 @@
      "explanation": "Roots sense the direction of the Earth's pull and decide which way to grow. Most biologists describe the settling grains and the plant hormones that follow. How the plant turns that signal into a decision to bend is still being worked out, and some scientists call it an automatic response."
     }
    ],
-   "art": "A sideways seed with the root curving down and the shoot curving up, a zoom into a root-tip cell with grains settled at the bottom, and a group of ants pulling a crumb with small arrows that add to one larger arrow.",
+   "art": "Three panels. Left: a seed lying sideways, the root curving down and the shoot curving up. Middle: zoom into a root-tip cell with small dark starch grains settled at its bottom. Right: ants pulling a crumb, their small arrows joining into one larger arrow.",
    "context": "This card shows that sensing and adding forces by direction is done by roots, skin, muscles and ants.",
    "tier": "opt"
   },
@@ -357,7 +357,7 @@
      "explanation": "Both were right about something. Vectors are easier for forces. Quaternions are better for turning things. There is no single correct way to write down direction."
     }
    ],
-   "art": "Three portraits in a row labelled Hamilton 1843, Grassmann 1844 and Gibbs and Heaviside 1880s, with letters flying between two of them.",
+   "art": "PERSON: Three framed portrait sketches in a row, labelled 'Hamilton 1843', 'Grassmann 1844', 'Gibbs and Heaviside 1880s', with folded letters flying in curved arrows from the first frame to the last. Simple faces.",
    "context": "This card tells how the mathematics of arrows was invented, and the argument scientists had about it.",
    "tier": "opt"
   },
@@ -666,7 +666,7 @@
    "term": "Size of a force",
    "meaning": "How hard a push or a pull is. We measure it in newtons.",
    "example": "Pressing a doorbell takes a force of about 1 newton. Lifting a school bag takes about 30 newtons.",
-   "art": "A doorbell and a school bag with their numbers in newtons."
+   "art": "A doorbell button on a wall and a heavy school bag on the floor side by side. A short arrow marked '1 newton' beside the doorbell and a much longer arrow marked '30 newtons' beside the bag."
   },
   {
    "term": "Direction",
@@ -798,7 +798,7 @@
    "term": "Energy",
    "meaning": "What is needed to make things move, change or warm up. Scientists use it well, but have no final definition.",
    "example": "A rider uses energy from her food to push a cycle along.",
-   "art": "A cyclist with a small glow around the legs."
+   "art": "A steel plate of idli and sambar beside a bicycle. An arrow from the plate to the pedals and a second arrow from the pedals to a rolling wheel. Label: 'energy from food'."
   },
   {
    "term": "Quaternion",

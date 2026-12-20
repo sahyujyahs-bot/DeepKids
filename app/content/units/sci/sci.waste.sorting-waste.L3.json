@@ -62,7 +62,7 @@
    "term": "Mixed waste",
    "meaning": "Wet, dry and dangerous waste thrown together in one bag or bin.",
    "example": "One plastic bag holding sambar, newspaper, a battery and a broken glass.",
-   "art": "A torn plastic bag with sambar leaking out over newspaper, a battery and broken glass."
+   "art": "A torn plastic bag lying on a floor, with sambar leaking out over newspaper, a battery and broken glass. All these mixed waste items are tangled together. Short label: MIXED WASTE."
   },
   {
    "term": "Recycle",
@@ -110,7 +110,7 @@
    "term": "Zero-waste village",
    "meaning": "A village where almost nothing goes to a dump, because everyone sorts, composts and reuses their waste together.",
    "example": "Silluk in Arunachal Pradesh has bamboo dustbins, compost pits and a cleaning morning every week.",
-   "art": "A tidy village lane with a bamboo dustbin and a compost pit."
+   "art": "A tidy village lane in Arunachal hills with a bamboo dustbin by a house and a compost pit beside it, with plants growing near. A broom leans on a wall. Short labels: BAMBOO BIN, COMPOST."
   }
  ],
  "explanations": [
@@ -166,7 +166,7 @@
     "Clean newspapers from a sorted blue bin are sold by weight to the kabadiwala.",
     "A bag of mixed waste goes to the dumping ground, where it can rot, smell and burn."
    ],
-   "art": "Three paths from a home: a green bin to a compost pot with a plant growing, a blue bin to a kabadiwala's cart and a paper mill, and a mixed bag to a smoking garbage mountain.",
+   "art": "Three paths from a home. Top: a green bin leading to a compost pot with a plant growing. Middle: a blue bin leading to a kabadiwala's cart and a paper mill. Bottom: a mixed bag leading to a smoking garbage heap.",
    "perspectives": [],
    "tier": "req"
   },
@@ -407,7 +407,7 @@
    "A girl looking out of a flat window in Kochi at a grey, smoky sky, her mother pushing a towel under the balcony door.",
    "An uncle dropping fish bones, newspaper, a milk packet, a broken glass and a battery into one big plastic bag after dinner.",
    "A woman in a green uniform and a face mask, with gloves on, lifting a curry-soaked newspaper that tears, while a girl and her uncle watch on the landing.",
-   "A kitchen corner with a steel bucket labelled WET, a cardboard box labelled DRY and a biscuit tin with a red cross on the lid.",
+   "A kitchen corner with a steel bucket with a lid labelled WET, a cardboard box labelled DRY, and a biscuit tin with a red cross on its lid. Beside them a bundle of newspaper wrapped around broken glass, labelled BROKEN GLASS.",
    "The uncle proudly handing the woman a bundle of clean newspapers and folded cardboard, while she weighs it on a hanging scale."
   ]
  },
@@ -1932,7 +1932,7 @@
      }
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Sorting Week: a tally of mistakes\": tally sheet stuck on the wall by the bins, spoon or gloves. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: a tally sheet with columns for mistakes, a pencil on a string, stuck on a wall beside three bins, and a pair of gloves and a spoon on the floor."
   },
   {
    "id": "a3",
@@ -2255,7 +2255,7 @@
      }
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"A Bin That Fits a Small Kitchen\": cardboard boxes, old plastic or steel containers with lids, tape and string, ruler and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay on a plain table, bright notebook style, objects only: cardboard boxes, old plastic and steel containers with lids, a roll of tape, string, a ruler and a pencil."
   },
   {
    "id": "c2",

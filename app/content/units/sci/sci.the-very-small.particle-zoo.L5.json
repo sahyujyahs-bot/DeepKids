@@ -371,7 +371,7 @@
    ],
    "perspectives": [],
    "one_view": "The discovery has been confirmed by both experiments many times over with far more data.",
-   "art": "A large hall with a huge barrel-shaped detector several storeys tall and small human figures beside it, and a screen showing a graph with one small bump circled.",
+   "art": "PERSON: A large hall with a huge barrel-shaped detector several storeys tall, small human figures beside it for scale, and a screen showing a graph with one small bump circled. Labels: 'detector', 'CERN, 2012', 'Higgs bump'.",
    "context": "This card tells how the Higgs boson was found and names India's part.",
    "tier": "opt"
   },
@@ -890,7 +890,7 @@
    "term": "Force carrier",
    "meaning": "A particle that is passed between two things to make a force between them.",
    "example": "The photon carries the electromagnetic force.",
-   "art": "Two skaters passing a ball between them."
+   "art": "Two particles, drawn as blue and orange balls, exchanging a small glowing packet between them while arrows show them pushed apart by the swap. A wavy line joins the three. Labels: 'photon passed between', 'electromagnetic force'."
   },
   {
    "term": "Photon",

@@ -84,7 +84,7 @@
      "explanation": "The poet asks how the first beginning came about, and ends by saying that perhaps nobody knows. The hymn keeps the question open, and so does science."
     }
    ],
-   "art": "On one side a drying pool with small bubbles, on the other a dark sea-floor chimney full of tiny rock pockets, and a question mark between them.",
+   "art": "Two panels with a question mark between them. Left: a drying pool in sunshine with small fatty bubbles in it. Right: a dark sea-floor chimney with tiny rock pockets in it holding chemicals. Both labelled 'two ideas'.",
    "context": "This card asks where the very first line between inside and outside came from, and says plainly that it is unknown.",
    "tier": "opt"
   },
@@ -123,7 +123,7 @@
    ],
    "perspectives": [],
    "one_view": "The tagging and cutting system has been measured in hundreds of kinds of bacteria. It is a chemical way of telling self from other.",
-   "art": "A loop of DNA with small flags on it beside a strand without flags being snipped by scissors-shaped proteins.",
+   "art": "Two loops of DNA. Left: a loop with small round flags attached, safe. Right: a strand with no flags being snipped in two by scissors-shaped proteins, with a small virus shape beside it, labelled 'tagged' and 'untagged'.",
    "context": "This card shows that telling self from other is done at the level of molecules, inside a single cell.",
    "tier": "req"
   },
@@ -176,7 +176,7 @@
      "explanation": "The differences in root growth are small. Unequal plant size or pot conditions could cause them, and some repeats found nothing. More and better-controlled tests are needed."
     }
    ],
-   "art": "Two see-through pots: in one, two seedlings with tangled thick fine roots, in the other, two seedlings with calmer roots leaning apart.",
+   "art": "Two see-through pots in cross section: in the left pot two seedlings with many tangled fine roots, in the right pot two seedlings with fewer calmer roots leaning apart, labelled 'strangers' and 'relatives'.",
    "context": "This card takes the question of self and kin to plants, where the evidence is real and still disputed.",
    "tier": "opt"
   },
@@ -363,7 +363,7 @@
      "explanation": "Every large living being is a partnership. Asking which partner is the 'real' individual misses how life is built."
     }
    ],
-   "art": "Three panels: an ant colony drawn inside the outline of one large ant, a lichen on a rock split into three coloured layers, and a banyan with many trunks under one canopy.",
+   "art": "Three panels: an ant colony of lines of ants drawn inside the outline of one large ant, a crusty lichen on a rock split into three coloured layers, and a banyan tree with many trunks under one canopy.",
    "context": "This card shows that even counting 'one' living being depends on a rule that people choose.",
    "tier": "rec"
   },
@@ -742,13 +742,13 @@
    "term": "Nanometre",
    "meaning": "A millionth of a millimetre. A cell membrane is only about 5 to 10 nanometres thick.",
    "example": "Many thousands of membranes stacked up are only as thick as one sheet of paper.",
-   "art": "A sheet of paper edge-on with a tiny stack of lines beside it."
+   "art": "A sheet of paper seen edge-on as a thin line, with a magnified circle beside it showing many thousands of very thin membrane layers stacked up to match the paper's thickness, labelled 'one sheet' and 'many membranes'."
   },
   {
    "term": "Protein",
    "meaning": "A large molecule that does a job in a living being.",
    "example": "Proteins set in a membrane act as doorways and pumps.",
-   "art": "A folded ribbon shape with a small door drawn in it."
+   "art": "A cut-away of a cell membrane as two rows of fatty round heads with tails, with one large protein shape embedded through both rows with a small channel through the middle like a door, labelled 'membrane' and 'protein'."
   },
   {
    "term": "Channel",
@@ -784,13 +784,13 @@
    "term": "Enzyme",
    "meaning": "A protein that speeds up one job in a living cell, such as tagging or cutting a molecule.",
    "example": "One enzyme in a bacterium sticks tags on the bacterium's own DNA.",
-   "art": "A folded shape with a small pocket holding a short thread."
+   "art": "A DNA ladder shown as a long twisted strip with a larger enzyme shape sitting on it and sticking small round tag flags onto the strip at a few spots, labelled 'enzyme' and 'tags'."
   },
   {
    "term": "Restriction enzyme",
    "meaning": "An enzyme in a bacterium that cuts DNA at certain spots if the spots carry no tag.",
    "example": "The bacterium's own tagged DNA is safe, and untagged virus DNA is cut to pieces.",
-   "art": "A pair of scissors cutting a thread that has no coloured tag."
+   "art": "A DNA strip with coloured tags on it left safe, and a second DNA strip with no tags, being cut in two by scissors-shaped enzyme pieces at the untagged spots, labelled 'tagged' and 'untagged'."
   },
   {
    "term": "CRISPR",
@@ -808,7 +808,7 @@
    "term": "Kin",
    "meaning": "Relatives, who share a family line.",
    "example": "Sea rocket plants grown beside their own brothers and sisters make fewer fine roots than those beside strangers.",
-   "art": "Two plants with entwined roots and a third plant at a distance."
+   "art": "Two clay pots of sea rocket seedlings: in one pot two seedlings grown from the same mother with few thin roots, in the other pot two unrelated seedlings with many fine tangled roots, with a label 'kin' on the first."
   },
   {
    "term": "Sponge",
@@ -838,7 +838,7 @@
    "term": "Mitochondria",
    "meaning": "Small parts inside larger cells that make usable energy. They are the descendants of bacteria who moved into larger cells very long ago.",
    "example": "Mitochondria still carry a small loop of DNA of their own.",
-   "art": "A bean-shaped part with folded lines inside."
+   "art": "A large round cell with a smaller bean-shaped part inside it with folded lines in its inside, with a small loop of DNA in the bean shape, labelled 'mitochondrion', and an arrow to a small bacterium beside the cell."
   },
   {
    "term": "Immune system",
@@ -886,7 +886,7 @@
    "term": "Microchimerism",
    "meaning": "Having a small number of cells from another person alive in your body, such as cells passed between mother and child in pregnancy.",
    "example": "A mother may carry cells from her child for many years.",
-   "art": "A body outline with a few differently coloured dots among many."
+   "art": "A mother's body outline and a child's body outline side by side, each with a few small dots in a different colour among many ordinary dots, and arrows showing dots crossing between the two outlines."
   },
   {
    "term": "Proprioception",
@@ -898,7 +898,7 @@
    "term": "Body map",
    "meaning": "The brain's running picture of where your body is, rebuilt every moment from fresh signals.",
    "example": "After two still minutes, the map of an unseen hand begins to drift.",
-   "art": "A head drawn with a small body outline inside it."
+   "art": "A head drawn from the side with a small outline of a whole body inside it, the body's hands outlined in dots on the picture drawn faint at the edges, a label 'body map' with a faint drift arrow at one hand."
   },
   {
    "term": "Phantom limb",
@@ -910,13 +910,13 @@
    "term": "Mirror test",
    "meaning": "A test in which an animal is marked where the mark shows only in a mirror. If the animal inspects the mark on their own body, they are said to recognise themselves.",
    "example": "A chimpanzee touched a dab of dye on their eyebrow after seeing the mirror.",
-   "art": "A chimpanzee looking into a mirror and touching her eyebrow."
+   "art": "A chimpanzee sitting in front of a standing mirror, one hand touching a small dab of dye on her eyebrow, with the mirror showing the same chimpanzee with the dab on the same eyebrow."
   },
   {
    "term": "Superorganism",
    "meaning": "A colony of many animals that acts like one being, such as an ant colony.",
    "example": "An ant colony finds food, builds and defends as one.",
-   "art": "A line of ants carrying food to a nest, drawn inside a large outline."
+   "art": "A line of ants carrying food crumbs to a nest hole, drawn inside a large pale outline of one big ant, as if the whole colony were a single body, with a label 'colony as one'."
   },
   {
    "term": "Lichen",
@@ -958,7 +958,7 @@
    "term": "Evolution",
    "meaning": "The slow change of living beings over many generations, as families that do better leave more descendants.",
    "example": "Mitochondria began as bacteria who moved into larger cells, a change that took very long.",
-   "art": "A line of small drawings of cells changing slowly from left to right."
+   "art": "A row of small drawings of a cell changing slowly from left to right: a simple round bacterium, then a larger cell holding a small bacterium inside it, then a larger cell with a bean-shaped part, with an arrow of time below."
   },
   {
    "term": "Soul",

@@ -102,7 +102,7 @@
      "explanation": "Indian, Arab and East African sailors were crossing on the monsoon long before any Greek ship came. The Greek book records the moment when Greeks learned of it, and not the moment of discovery."
     }
    ],
-   "art": "A wooden uru with a full sail crossing a blue sea, with curved arrows for the south-west and north-east monsoon winds.",
+   "art": "An Indian wooden uru (large boat) with one full cloth sail crossing a blue sea. Two curved arrows in the sky are labelled south-west monsoon wind and north-east monsoon wind. A small river boat floats nearby carried by the current.",
    "context": "This card shows two sources of push that need no fuel, and credits the sailors who mastered the monsoon.",
    "tier": "opt"
   },
@@ -151,7 +151,7 @@
    ],
    "perspectives": [],
    "one_view": "Almost all scientists who study rocks agree on this origin. A small group has argued otherwise, and their case is given under the views that challenge.",
-   "art": "A slice through the Earth in three panels: tiny beings floating in an ancient sea, layers of mud pressing down, and an oil well today reaching a dark pool.",
+   "art": "Three panels side by side showing a slice of the Earth. Panel 1: tiny floating sea beings in an ancient sea. Panel 2: layers of mud pressing on them. Panel 3: an oil well reaching a dark pool underground. Labels: long ago, buried, today.",
    "context": "This card follows petrol and diesel back to their source and corrects the common belief that oil is made from dinosaurs.",
    "tier": "req"
   },
@@ -175,7 +175,7 @@
      "explanation": "New methods keep finding and reaching more oil. The world will stop burning oil because of the harm it does and because better things replace it, long before the last drop is gone."
     }
    ],
-   "art": "A long sunbeam drawn as a ribbon that passes through an ancient sea, down into dark rock, up an oil well, into a petrol pump and out of a scooter as a small glow.",
+   "art": "A long yellow sunbeam drawn as a ribbon that starts at the Sun, passes through an ancient sea, goes down into dark rock, rises up an oil well, runs into a petrol pump and ends as a small glow from a scooter.",
    "context": "This card explains why fossil fuels are limited, which is the first reason for saving them.",
    "tier": "opt"
   },
@@ -223,7 +223,7 @@
      "explanation": "The gain was soon swallowed. The number of private cars and two-wheelers kept rising, and smoke from lorries, dust, factories and burning waste grew as well. A cleaner fuel helps, and it cannot make up for many more vehicles."
     }
    ],
-   "art": "A Delhi street with a green CNG bus and a green-and-yellow auto, clear air behind them, and a faded picture of an old bus trailing black smoke.",
+   "art": "A Delhi street scene: a green CNG bus and a green-and-yellow auto on a clear road with blue sky behind them, and a faded small picture in a frame of an old bus trailing thick black smoke. Labels: CNG, 2002.",
    "context": "This card explains the third road fuel and tells how citizens, scientists and a court changed a city's fuel.",
    "tier": "opt",
    "quiz": [
@@ -399,7 +399,7 @@
      "explanation": "Village roads are quieter and the air is cleaner. But a sick person may wait hours for a vehicle, and a girl may leave school because it is too far to walk. India's rural roads programme, begun in 2000, was started for this reason."
     }
    ],
-   "art": "A picture split down the middle: on one side a crowded city crossing with signals, a flyover and a metro, on the other a village road with a tractor, a bullock cart, cyclists and a goat crossing.",
+   "art": "A picture split down the middle by a line. Left: a crowded city crossing with signals, a flyover, a metro and many cars. Right: a village road with a tractor, a bullock cart, cyclists and a goat crossing. Labels: city, village.",
    "context": "This card delivers the board point of comparing traffic in cities and villages, without treating either as the better place.",
    "tier": "opt",
    "quiz": [
@@ -430,7 +430,7 @@
      "explanation": "Ants avoid jams because each ant adjusts to the others. When the trail is crowded they slow slightly, and they stop joining the trail when it is too full. No ant tries to get ahead of the rest."
     }
    ],
-   "art": "A circular track seen from above with 22 small cars, most evenly spaced and a tight clump of five on one side with a backward arrow, and beside it a twig bridge with ants crossing in tidy lanes.",
+   "art": "Left: a circular track seen from above with 22 small cars, most evenly spaced and a tight clump of five on one side with a backward arrow. Right: a twig bridge with ants crossing in tidy lanes. Labels: cars, ants.",
    "context": "This card explains a city jam with a real experiment, and compares it with how ants manage a crowded path.",
    "tier": "opt"
   },
@@ -458,7 +458,7 @@
      "explanation": "He counted crores of working animals in India and argued for better carts, harnesses and animal health care. In his view the animals did a large share of the country's haulage and were being ignored."
     }
    ],
-   "art": "Two bullocks resting in the shade of a neem tree at noon, yoke lifted off, drinking from a trough while the cart stands beside them.",
+   "art": "Two bullocks resting in the shade of a neem tree at noon with the yoke lifted off, drinking from a stone trough, while the wooden cart stands beside them. Strong sunlight outside the shade, bright flat colours.",
    "context": "This card treats working animals as beings with needs, and gives the law that protects them.",
    "tier": "opt"
   },
@@ -689,7 +689,7 @@
   "art": [
    "Two girls on cycles on a narrow road between coconut trees, stopped by a peacock standing in the middle.",
    "A woman mechanic sitting on the ground beside a red tractor, spanner in hand, with a grey bullock and a cart of coconuts behind her and two girls listening.",
-   "A notebook page with three words in a column, 'today', 'this year', 'long ago', and small drawings beside them of a solar panel, a bullock and a tractor."
+   "A notebook page with three words down the left, today, this year, long ago. Beside them small drawings: a solar panel by today, a bullock by this year and a tractor by long ago. Ruled lines and a pencil."
   ]
  },
  "how_we_found_out": {
@@ -854,13 +854,13 @@
    "term": "muscle power",
    "meaning": "Movement made by the muscles of a person or another animal.",
    "example": "A cycle rickshaw driver uses muscle power to pedal three passengers.",
-   "art": "Strong legs pedalling a cycle rickshaw."
+   "art": "PERSON: A simple side view of a cycle rickshaw on a street, the rider's strong legs on the pedals and the passenger seat behind, with a small arrow from the legs to the wheel. Bright flat colours, no detailed face."
   },
   {
    "term": "bullock cart",
    "meaning": "A cart with two wheels or four that bullocks pull.",
    "example": "In many villages a bullock cart still carries sugarcane or hay.",
-   "art": "Two bullocks pulling a cart of hay."
+   "art": "Two white bullocks yoked together pulling a two-wheeled wooden cart piled with hay along a dusty lane, with a few coconut palms behind. Side view, the yoke and rope clearly visible."
   },
   {
    "term": "cycle rickshaw",
@@ -1130,7 +1130,7 @@
    "term": "village",
    "meaning": "A small place where fewer people live, often with fields around it.",
    "example": "In a village, you may see more cycles, tractors and bullock carts than buses.",
-   "art": "A village road with fields."
+   "art": "A quiet village road of packed earth with green paddy fields on both sides, a few small tiled houses, a bullock cart in the distance and coconut palms on the horizon. Wide, simple, bright view."
   },
   {
    "term": "tractor",
@@ -1148,7 +1148,7 @@
    "term": "migration",
    "meaning": "A long yearly journey that animals make to find food or a safe place to live.",
    "example": "Amur falcons fly from Siberia to Nagaland every year.",
-   "art": "A flock of falcons flying over hills."
+   "art": "A flock of about eight falcons flying in a loose line over green hills, wings spread, with a small arrow along the line showing the direction of their long journey. Sky blue, hills in layers."
   },
   {
    "term": "wheel",
@@ -1494,7 +1494,7 @@
      "parent": "If four coins stop the balloon, that is a result, not a failure. It shows that this much air cannot move that much weight."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"A load on the rocket: does a heavy balloon go as far?\": balloon rocket string, 4 one-rupee coins, school ruler of 30 centimetres, sticky notes, two spare balloons. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: a balloon rocket string with a straw and a balloon taped to it, four one-rupee coins in a row, a 30 cm ruler, a few sticky notes, and two spare balloons. Each item clearly separate on a plain table."
   }
  ],
  "activities": [
@@ -1583,7 +1583,7 @@
      "think": "Where did the push in your finger come from?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"What will make the toy car go?\": toy car, clear floor, hardback book. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: a toy car in the middle of a clear floor with a hardback book leaned against another book as a slope, a small steel katori and a chappal beside it as stand-ins, and a short rule line marking 2 metres."
   },
   {
    "id": "a2",
@@ -1693,7 +1693,7 @@
      "parent": "If no one is free to count, count at two different times of day instead, such as morning and evening. Then compare those two tallies."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Five-minute traffic count from a window or a gate\": window, clipboard or a hard book with paper and a pencil, phone or a watch that can time 5 minutes. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: a clipboard holding paper with a tally table of columns for scooter, bus, cycle and auto, a pencil, a phone showing a 5 minute timer, and a small drawing of a window looking onto a road. Notebook style."
   },
   {
    "id": "a3",
@@ -1818,7 +1818,7 @@
      "think": "Which of your boats did the most work, and how do you know?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Wind in a sail: a paper boat that moves by breath\": wide steel tray, boat made from a piece of thick paper, paper squares of different sizes, toothpick, drinking straw, towel. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A wide steel tray holding 3 cm of water, with a small paper boat carrying a toothpick mast and a square paper sail fixed with clay. Beside it: two other paper squares of different sizes, a straw and a folded towel."
   },
   {
    "id": "a4",
@@ -2012,7 +2012,7 @@
      "think": "If every driver switched off at every long wait, how much would a city save in a year?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"The railway gate or signal: how many engines are switched off?\": railway gate, paper and pencil, watch or phone. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: a small drawing of a railway gate closed across a road with scooters and a bus waiting, a sheet of paper with columns Engine on and Engine off, a pencil and a watch showing minutes."
   }
  ],
  "projects": [
@@ -2380,7 +2380,7 @@
     "Ask a shop to deliver the medicine along with its other deliveries."
    ],
    "your_turn": "Draw the map of your own errands for one day. Find a plan that uses fewer engine kilometres. Which plan would your family really choose?",
-   "art": "A tidy flat-lay on a plain table of everything for \"Plan the errands: do the day with the fewest engine kilometres\": sheet of paper and a pencil, ruler, 5 small coloured paper squares or beads. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Flat-lay: a sheet of paper with a hand-drawn map of five stops joined by dotted lines from home, five small coloured squares or beads placed as the stops, a 30 cm ruler and a pencil. Notebook style."
   }
  ],
  "games": [
