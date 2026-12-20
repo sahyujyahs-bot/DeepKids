@@ -58831,6 +58831,25 @@ const tutPicHtml = (n) => {
         .map((q) => `<b>${esc(q)}</b>`)
         .join("")}</div>`;
 };
+// the pictures and equations IAm has shown, in order; the board above the chat holds one at a time, with arrows to go back
+const tutBoardList = () => [...new Set(TUT.chat.flatMap((m) => m.show || []))];
+function tutBoardDraw() {
+  const L = tutBoardList(),
+    board = document.querySelector("#fxTutor .tutboard");
+  if (L.length !== TUT.boardN) TUT.at = L.length - 1; // a new picture comes up at once
+  TUT.boardN = L.length;
+  TUT.at = Math.max(0, Math.min(TUT.at ?? 0, L.length - 1));
+  board.hidden = !L.length;
+  const key = L.join() + ":" + TUT.at;
+  if (L.length && board.dataset.key !== key) {
+    board.dataset.key = key;
+    board.innerHTML = `${L.length > 1 ? `<div class="row tutnav"><button class="btn line sm" data-tut="prev" aria-label="Earlier picture" ${TUT.at ? "" : "disabled"}>◀</button><span class="xs muted">${TUT.at + 1} of ${L.length}</span><button class="btn line sm" data-tut="next" aria-label="Later picture" ${TUT.at < L.length - 1 ? "" : "disabled"}>▶</button></div>` : ""}<div class="tutpic">${tutPicHtml(L[TUT.at])}</div>`;
+  }
+}
+// the chat follows what IAm is saying, unless the child has scrolled up to read; scrolling back to the bottom picks it up again
+const tutFollow = (box) => {
+  if (box.dataset.up !== "1") box.scrollTop = 1e9;
+};
 const tutShowing = (text) => String(text).match(/^\s*\W{0,3}SHOW\W{0,3}\s*:\s*(.*)$/im)?.[1];
 const tutText = (id, max = 3000) => tutCards(id).join(" ").slice(0, max);
 // what a part is, in a sentence: its own "what we are doing, and why" line, else its opening words
@@ -58907,6 +58926,7 @@ const TUT_METHOD = `You are teaching this child one DeepKids unit by talking, li
 - Games: play in talk (you ask, they answer, you keep score). Stories: tell the story in your own storyteller words, a few sentences at a time; pause for a question only at an exciting moment.
 - Optional parts: you know them all. Offer one when it fits, in a sentence or two (what it is and why it might be fun), and ask first; if they say no, accept cheerfully. Use one when a question or confusion fits it, or swap one in if they dislike the activity you're on.
 - Understanding is the aim, not getting through. If they don't understand, try another way. Use the unit's facts; say when something isn't known; never say something false to keep it simple.
+- Be honest about what science knows. Some things science can't define any deeper: electric charge, energy, mass, time, gravity, life. When the child asks what one IS, or you reach one, say so plainly and on your own: "Science has no deeper definition of charge. It's a basic property we know by what it does and how we measure it", then tell what we do know: what it does, how it is measured, and the ideas people have, saying which is which. Never make up a definition or call one thing another: a force is the push or pull, charge is a property of tiny particles that causes forces, and charge is not a push or a pull. If you aren't sure, say you aren't sure. If the child corrects you and is right, say so, thank them, and put it right at once.
 - If they tell you they are tired, bored or want to stop, say it's fine and that you'll remember where you got to.
 - Some cards are marked [picture N: what it shows] (a picture, drawing, table or chart) or [equation N: the equations]. When one would help the child right now, put the line SHOW: N before your SAY line and it appears on their screen as you talk. Refer to it in your words ("look at the picture"). At most two at a time, never one twice, and never read out the marker or its number.
 - Write {name} where you'd say the child's first name; it will be filled in for you.`;
@@ -59151,7 +59171,7 @@ function tutLive(text) {
   }
   const p = document.querySelector(`#fxTutor .fxm[data-i="${T.live.i}"]`);
   if (p) p.textContent = tutShown(T.chat[T.live.i], T.live.i);
-  document.querySelector("#fxTutor .fxmsgs").scrollTop = 1e9;
+  tutFollow(document.querySelector("#fxTutor .fxmsgs"));
 }
 // give the voice the sentences it does not have yet; if it was waiting for more, it carries on
 function tutFeed(sy, text) {
@@ -59187,15 +59207,13 @@ function tutLiveEnd() {
 function tutDraw() {
   const T = TUT,
     d = document.getElementById("fxTutor"),
-    box = d.querySelector(".fxmsgs");
+    box = d.querySelector(".fxmsgs"),
+    was = box.scrollTop;
   box.innerHTML =
-    T.chat
-      .map(
-        (m, i) =>
-          `<p class="fxm ${m.r}" data-i="${i}">${esc(tutShown(m, i))}</p>${(m.show || []).map((n) => `<div class="fxm ai tutpic">${tutPicHtml(n)}</div>`).join("")}`,
-      )
-      .join("") + (T.busy && !T.live ? '<p class="fxm ai fxwait">…</p>' : "");
-  box.scrollTop = 1e9;
+    T.chat.map((m, i) => `<p class="fxm ${m.r}" data-i="${i}">${esc(tutShown(m, i))}</p>`).join("") +
+    (T.busy && !T.live ? '<p class="fxm ai fxwait">…</p>' : "");
+  box.dataset.up === "1" ? (box.scrollTop = was) : tutFollow(box);
+  tutBoardDraw();
   d.classList.toggle("iamthink", T.busy);
   tutCredits();
   tutPauseDraw();
@@ -59272,12 +59290,17 @@ function tutCredits() {
   TUT.from ??= left;
   el.innerHTML = `<b>${left} credits left</b><span>${Math.max(0, TUT.from - left)} used now</span>`;
 }
+const tutScrolled = (e) => {
+  const b = e.currentTarget;
+  b.dataset.up = b.scrollHeight - b.scrollTop - b.clientHeight > 60 ? "1" : "0";
+};
 function tutSend() {
   const d = document.getElementById("fxTutor"),
     ta = d.querySelector("textarea"),
     q = ta.value.trim();
   if (!q) return;
   ta.value = "";
+  d.querySelector(".fxmsgs").dataset.up = "0";
   tutTurn(q);
 }
 
@@ -59298,7 +59321,7 @@ function tutGrow(sy = TUT?.say) {
   const p = document.querySelector(`#fxTutor .fxm[data-i="${sy?.i}"]`);
   if (!p) return;
   p.textContent = tutShown(TUT.chat[sy.i], sy.i, sy);
-  p.parentElement.scrollTop = 1e9;
+  tutFollow(p.parentElement);
 }
 // stop speaking and listening; a line that was half said shows in full
 function tutStopTalk() {
@@ -59620,15 +59643,21 @@ function tutDialog() {
   d.id = "fxTutor";
   d.className = "fxchat";
   d.innerHTML = `<div class="fxcbox"><div class="fxchead">${iamFace("big")}<b>IAm</b><span class="tutcr xs muted"></span><button class="fxx" data-tut="pause"></button><button class="fxx" data-tut="mute"></button><button class="fxx" data-tut="x" aria-label="Pause the lesson">✕</button></div>
+    <div class="tutboard" hidden></div>
     <div class="fxmsgs"></div>
     <div class="fxcin">${TUT_RECOGNISE ? '<button class="fxb tutmic" data-tut="mic" aria-label="Talk to IAm" aria-pressed="false">🎤</button>' : ""}<textarea rows="2" placeholder="${TUT_RECOGNISE ? "Talk or type here…" : "Type here…"}"></textarea><button class="fxb" data-tut="send">Send</button></div></div>`;
   document.body.appendChild(d);
+  d.querySelector(".fxmsgs").addEventListener("scroll", tutScrolled);
   d.addEventListener("click", (e) => {
     const b = e.target.closest("[data-tut]");
     if (e.target === d || b?.dataset.tut === "x") d.close();
     if (b?.dataset.tut === "send") tutSend();
     if (b?.dataset.tut === "go") tutBegin();
     if (b?.dataset.tut === "mic") tutMicTap();
+    if (b?.dataset.tut === "prev" || b?.dataset.tut === "next") {
+      TUT.at += b.dataset.tut === "prev" ? -1 : 1;
+      tutBoardDraw();
+    }
     if (b?.dataset.tut === "pause") (TUT?.paused ? tutResume : tutPause)();
     if (b?.dataset.tut === "mute") tutMuteTap();
     if (b?.dataset.tut === "hear") tutSample(tutGoogle() ? "iam" : "phone");
@@ -59708,6 +59737,9 @@ function fxTutor(u) {
   FXU = u;
   FXALL = FXALL?.sections && FXU === u ? FXALL : fxCards(u);
   TUT = { u, flow: tutFlow(u), chat: [], txt: {} };
+  d.querySelector(".tutboard").hidden = true;
+  delete d.querySelector(".tutboard").dataset.key;
+  d.querySelector(".fxmsgs").dataset.up = "0";
   d.querySelector(".fxmsgs").innerHTML =
     `<div class="fxm ai tutok"><b>${M?.ts ? "Welcome back!" : "IAm will teach this unit by talking with your child."}</b>
     <br>A reply takes a credit or so; the count at the top shows what is left. What your child says and types is sent to Claude, an AI model made by Anthropic, through DeepKids, and is saved so you can read it. IAm speaks aloud in a voice made by Google: the words he says, including your child's first name when he greets them, are sent to Google to be spoken. If you use the microphone, your phone's browser turns the voice into words (Chrome sends the sound to Google to do this). We don't tell Claude your child's name: it is filled in on your phone. Nothing is kept by Claude for training.
