@@ -13699,7 +13699,7 @@ function myBooksTab() {
     subj = ui.mbSubj || S.subjects[0] || "sci";
   const form = `<section class="card r-you tint"><span class="eyebrow">Add your notes or study material</span>
     <p class="sm">Your own notes, a study guide, a workbook chapter: a PDF (up to 10 MB) or photos of the pages. DeepKids reads it, puts each part with the matching lesson in your plan, and makes steps, words to know, a worksheet and questions from it. The questions join Quick quiz and the refresher. Books and games you own go under HomeShelf.</p>
-    <label class="btn soft sm" style="cursor:pointer;justify-self:start">${icon("plus")}Choose a PDF or photos<input type="file" id="mbFile" accept="application/pdf,image/*" multiple hidden></label>
+    <label class="btn soft sm" style="cursor:pointer;justify-self:start">${icon("plus")}Choose a PDF or photos<input type="file" id="mbFile" accept=".pdf,application/pdf,image/*" multiple hidden></label>
     ${
       f.length
         ? `<p class="xs">${f.map((x) => esc(x.name)).join(", ")}</p>
@@ -13735,9 +13735,23 @@ function myBooksTab() {
   return `<section class="sec">${form}${list}</section>`;
 }
 // a phone's file picker often gives a PDF with no type, so the name counts too
-const isPdf = (f) => f.type === "application/pdf" || /\.pdf$/i.test(f.name);
-function onMyBookFiles(files) {
-  ui.mbFiles = [...files].filter((f) => isPdf(f) || f.type.startsWith("image/"));
+const isPdf = (f) => f.type === "application/pdf";
+// some phones' file pickers (Drive, Files) give no type: read it from the file's ending, and say it on the file
+const MB_TYPES = {
+  pdf: "application/pdf",
+  jpg: "image/jpeg",
+  jpeg: "image/jpeg",
+  png: "image/png",
+  webp: "image/webp",
+  heic: "image/heic",
+  gif: "image/gif",
+};
+const mbTyped = (f) =>
+  f.type ? f : new File([f], f.name, { type: MB_TYPES[f.name.split(".").pop().toLowerCase()] || "" });
+function onMyBookFiles(input) {
+  const files = [...input.files].map(mbTyped);
+  input.value = ""; // choosing the same file again must still count as a change
+  ui.mbFiles = files.filter((f) => isPdf(f) || f.type.startsWith("image/"));
   if (files.length && !ui.mbFiles.length) toast("DeepKids reads PDFs and photos of pages. Choose one of those.", 6000);
   const big = ui.mbFiles.find((f) => isPdf(f) && f.size > MB_MAX_PDF);
   if (big) {
@@ -61585,7 +61599,7 @@ initDrag();
 addEventListener("change", yearStartChange);
 addEventListener("input", ptitleInput);
 document.addEventListener("change", (e) => {
-  if (e.target.id === "mbFile") onMyBookFiles(e.target.files);
+  if (e.target.id === "mbFile") onMyBookFiles(e.target);
   if (e.target.id === "tutPitch" || e.target.id === "tutRate") {
     voxTune(e.target.id === "tutPitch" ? "pitch" : "rate", +e.target.value);
     e.target.nextElementSibling.textContent = (+e.target.value).toFixed(2);

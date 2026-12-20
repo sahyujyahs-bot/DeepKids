@@ -9641,6 +9641,11 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   gap: 28px;
   max-width: 760px;
 }
+.setstack {
+  display: grid;
+  gap: 14px;
+  max-width: 760px;
+}
 .profsplit {
   display: grid;
   grid-template-columns: 280px minmax(0, 1fr);
@@ -9755,6 +9760,19 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 .tutopt.on {
   border-color: var(--peri);
 }
+.tutboard {
+  flex: none;
+  max-height: 42%;
+  overflow-y: auto;
+  padding: 10px 16px;
+  border-bottom: 1px solid var(--line);
+  background: var(--sunk);
+}
+.tutnav {
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
 .tutpic {
   white-space: normal;
 }
@@ -9765,7 +9783,9 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 .tutpic img,
 .tutpic svg {
   max-width: 100%;
+  max-height: 22vh;
   height: auto;
+  object-fit: contain;
 }
 .tuteq {
   display: grid;
@@ -13010,6 +13030,8 @@ function gcMap(o) {
     allDay,
   };
 }
+// the next 60 days, as Google wants them
+const gcSpan = () => [new Date(parse(today)).toISOString(), new Date(parse(addDays(today, 60))).toISOString()];
 async function gcInput(cal) {
   let props = {};
   try {
@@ -13028,8 +13050,7 @@ async function gcInput(cal) {
   if (cid && cal) inp[cid] = cal;
   const a = pick(/^time_?min$/i) || pick(/^(start|from|after)|min_?time|start_?time/i) || "timeMin",
     b = pick(/^time_?max$/i) || pick(/^(end|to|until|before)|max_?time|end_?time/i) || "timeMax";
-  inp[a] = new Date(parse(today)).toISOString();
-  inp[b] = new Date(parse(addDays(today, 60))).toISOString();
+  [inp[a], inp[b]] = gcSpan();
   const mx = pick(/max|limit|page_?size/i);
   if (mx) inp[mx] = 250;
   const se = pick(/single|expand/i);
@@ -13040,8 +13061,10 @@ async function gcInput(cal) {
 }
 async function gcSync(manual) {
   if (!ACC) return;
-  const m = await mcpH();
-  if (!m) {
+  // on the website the gcal function reads the calendar with the key kept when the family allowed it; in claude.ai the connector does
+  const web = window.DK_PLATFORM?.name === "web",
+    m = web ? null : await mcpH();
+  if (!web && !m) {
     S.cal = { ...(S.cal || {}), err: "nomcp" };
     if (manual) render();
     return;
@@ -13049,6 +13072,27 @@ async function gcSync(manual) {
   ui.gcBusy = true;
   if (manual) render();
   try {
+    if (web) {
+      const [timeMin, timeMax] = gcSpan(),
+        r = await window.DK_PLATFORM.gcal({ action: "sync", cals: S.cal?.cals, timeMin, timeMax }),
+        seen = new Set(),
+        all = r.events
+          .map(gcMap)
+          .filter((e) => e && !seen.has(e.id) && seen.add(e.id))
+          .sort((a, b) => (a.date < b.date ? -1 : 1))
+          .slice(0, 400);
+      S.cal = { ...(S.cal || {}), list: r.list, cals: r.cals, on: true, ev: all, at: Date.now(), err: "" };
+      if (manual) {
+        sfx("ok");
+        toast(
+          all.length
+            ? `${all.length} events from Google Calendar`
+            : "Connected. Nothing on your calendar in the next 60 days.",
+        );
+      }
+      commit();
+      return;
+    }
     if (!S.cal?.list) {
       try {
         const r = await m.callTool(GOOGLE_CAL, "list_calendars", {});
@@ -13095,11 +13139,53 @@ async function gcSync(manual) {
     }
     commit();
   } catch (e) {
-    S.cal = { ...(S.cal || {}), err: e?.code || "upstream_error" };
+    // a family that took the access away in Google goes back to the Connect button
+    S.cal = {
+      ...(S.cal || {}),
+      on: web && e?.code === "needs_reauth" ? false : S.cal?.on,
+      err: e?.code || "upstream_error",
+    };
     if (manual) render();
   } finally {
     ui.gcBusy = false;
     if (manual) render();
+  }
+}
+// "Add to Google Calendar" on a class, outing or reminder, once the calendar is linked on the website; a weekly one repeats there too
+const gcAddBtn = (e) =>
+  window.DK_PLATFORM?.name !== "web" || !S.cal?.on || !e.start
+    ? ""
+    : e.gcal
+      ? `<span class="xs muted">✓ In Google Calendar</span>`
+      : `<button class="link sm" data-act="evgcal" data-id="${e.id}" ${ui.gcBusy ? "disabled" : ""}>Add to Google Calendar</button>`;
+async function gcAdd(e) {
+  if (!e || ui.gcBusy) return;
+  const first =
+    e.rep === "weekly"
+      ? [0, 1, 2, 3, 4, 5, 6].map((i) => addDays(today, i)).find((d) => (e.days || []).includes(parse(d).getDay()))
+      : e.date;
+  ui.gcBusy = true;
+  render();
+  try {
+    await window.DK_PLATFORM.gcal({
+      action: "add",
+      title: e.title.replace(/^⏰ /, ""),
+      date: first || today,
+      start: e.start,
+      end: e.end || clock24(toMins(e.start) + 60),
+      days: e.rep === "weekly" ? e.days : [],
+      tz: Intl.DateTimeFormat().resolvedOptions().timeZone,
+    });
+    e.gcal = true;
+    sfx("ok");
+    toast("Added to Google Calendar");
+    commit();
+  } catch (x) {
+    if (x?.code === "needs_reauth") S.cal = { on: false, err: "needs_reauth" };
+    toast(x?.code === "needs_reauth" ? "Connect Google Calendar again to allow adding" : "Couldn't add it. Try again.");
+  } finally {
+    ui.gcBusy = false;
+    render();
   }
 }
 const GCERR = {
@@ -13107,7 +13193,7 @@ const GCERR = {
   server_not_connected: "Add Google Calendar in claude.ai Settings → Connectors, then tap Connect again.",
   selection_required:
     "Pick which Google Calendar account to use in the prompt claude.ai shows, then tap Connect again.",
-  needs_reauth: "Google Calendar needs signing in again: claude.ai Settings → Connectors → Google Calendar.",
+  needs_reauth: "Google Calendar needs connecting again. Tap Connect Google Calendar.",
   not_in_manifest: "DeepKids needs your OK to read your calendar. Tap Connect and choose Allow.",
   approval_required: "DeepKids needs your OK to read your calendar. Tap Connect and choose Allow.",
   consent_required: "DeepKids needs your OK to read your calendar. Tap Connect and choose Allow.",
@@ -13187,9 +13273,6 @@ function parseICS(txt) {
   return out.slice(0, 80);
 }
 function calendarCard() {
-  // on the website, Google Calendar waits for Google sign-in scopes; the artifact links it through claude.ai connectors
-  if (window.DK_PLATFORM?.name === "web")
-    return `<section class="card"><div class="row" style="flex-wrap:nowrap;gap:12px">${blob("var(--sky)", 14, "happy", "", 'width="46" height="46"')}<div><h3 class="fs5">Your calendars</h3><p class="xs muted">Live Google Calendar linking is coming soon. For now, bring in a calendar file: you choose what to keep.</p></div></div><p class="xs muted">Google Calendar on a computer: Settings → Import & export → Export, then unzip. Apple Calendar on a Mac: File → Export.</p><label class="btn soft sm" style="cursor:pointer;justify-self:start">${icon("plus")}Choose an .ics file<input type="file" id="icsFile" accept=".ics,text/calendar" hidden></label></section>`;
   const C = S.cal || {},
     busy = ui.gcBusy,
     err = C.err
@@ -13203,8 +13286,8 @@ function calendarCard() {
     ${L.length > 1 ? `<div class="col" style="gap:6px"><span class="xs muted">Calendars to show</span><div class="row">${L.map((c) => `<button class="chip" aria-pressed="${(C.cals || []).includes(c.id)}" data-act="gccal" data-id="${esc(c.id)}">${esc(c.name)}</button>`).join("")}</div></div>` : ""}
     ${err}<div class="row"><button class="btn soft sm" data-act="gcsync" ${busy ? "disabled" : ""}>${busy ? "Refreshing…" : "Refresh now"}</button><button class="link sm" data-act="gcoff">Unlink</button></div>${ics}</section>`;
   }
-  return `<section class="card"><div class="row" style="flex-wrap:nowrap;gap:12px">${blob("var(--sky)", 14, "happy", "", 'width="46" height="46"')}<div><h3 class="fs5">Link your calendar</h3><p class="xs muted">Classes, tuitions, outings and busy times flow in by themselves and stay up to date. DeepKids only reads your calendar; it never changes it.</p></div></div>
-    <button class="btn accent sm self-start" data-act="gcsync" ${busy ? "disabled" : ""}>${busy ? "Connecting…" : "Connect Google Calendar"}</button>${err}<p class="xs muted">First time: claude.ai asks you to add Google Calendar under Settings → Connectors and to allow DeepKids to read it.</p>${ics}</section>`;
+  return `<section class="card"><div class="row" style="flex-wrap:nowrap;gap:12px">${blob("var(--sky)", 14, "happy", "", 'width="46" height="46"')}<div><h3 class="fs5">Link your calendar</h3><p class="xs muted">Classes, tuitions, outings and busy times flow in by themselves and stay up to date. DeepKids reads your calendar and only adds something when you tell it to.</p></div></div>
+    <button class="btn accent sm self-start" data-act="gcsync" ${busy ? "disabled" : ""}>${busy ? "Connecting…" : "Connect Google Calendar"}</button>${err}<p class="xs muted">${window.DK_PLATFORM?.name === "web" ? "Google asks once to let DeepKids read your calendar. After that it stays linked." : "First time: claude.ai asks you to add Google Calendar under Settings → Connectors and to allow DeepKids to read it."}</p>${ics}</section>`;
 }
 const PREP_KW = [
   "magnifying glass",
@@ -13372,9 +13455,14 @@ const fxAIRow = () =>
 /* What this file's buttons do, by their data-act name; the click handler in 21-actions.js calls ACT[name](button, event, name, b.dataset.k) */
 Object.assign(ACT, {
   gcsync(b, e, a, k) {
-    gcSync(true);
+    // on the website, the first tap goes to Google to ask; coming back, the app syncs by itself (22-startup.js)
+    if (window.DK_PLATFORM?.name !== "web" || S.cal?.on) return gcSync(true);
+    window.DK_PLATFORM.gcalLink
+      ? window.DK_PLATFORM.gcalLink()
+      : toast("Sign in with Google first, then link your calendar.");
   },
   gcoff(b, e, a, k) {
+    window.DK_PLATFORM?.gcal?.({ action: "unlink" }).catch(() => {});
     S.cal = { on: false };
     sfx("flip");
     toast("Calendar unlinked");
@@ -23439,7 +23527,7 @@ function myBooksTab() {
     subj = ui.mbSubj || S.subjects[0] || "sci";
   const form = `<section class="card r-you tint"><span class="eyebrow">Add your notes or study material</span>
     <p class="sm">Your own notes, a study guide, a workbook chapter: a PDF (up to 10 MB) or photos of the pages. DeepKids reads it, puts each part with the matching lesson in your plan, and makes steps, words to know, a worksheet and questions from it. The questions join Quick quiz and the refresher. Books and games you own go under HomeShelf.</p>
-    <label class="btn soft sm" style="cursor:pointer;justify-self:start">${icon("plus")}Choose a PDF or photos<input type="file" id="mbFile" accept="application/pdf,image/*" multiple hidden></label>
+    <label class="btn soft sm" style="cursor:pointer;justify-self:start">${icon("plus")}Choose a PDF or photos<input type="file" id="mbFile" accept=".pdf,application/pdf,image/*" multiple hidden></label>
     ${
       f.length
         ? `<p class="xs">${f.map((x) => esc(x.name)).join(", ")}</p>
@@ -23475,9 +23563,23 @@ function myBooksTab() {
   return `<section class="sec">${form}${list}</section>`;
 }
 // a phone's file picker often gives a PDF with no type, so the name counts too
-const isPdf = (f) => f.type === "application/pdf" || /\.pdf$/i.test(f.name);
-function onMyBookFiles(files) {
-  ui.mbFiles = [...files].filter((f) => isPdf(f) || f.type.startsWith("image/"));
+const isPdf = (f) => f.type === "application/pdf";
+// some phones' file pickers (Drive, Files) give no type: read it from the file's ending, and say it on the file
+const MB_TYPES = {
+  pdf: "application/pdf",
+  jpg: "image/jpeg",
+  jpeg: "image/jpeg",
+  png: "image/png",
+  webp: "image/webp",
+  heic: "image/heic",
+  gif: "image/gif",
+};
+const mbTyped = (f) =>
+  f.type ? f : new File([f], f.name, { type: MB_TYPES[f.name.split(".").pop().toLowerCase()] || "" });
+function onMyBookFiles(input) {
+  const files = [...input.files].map(mbTyped);
+  input.value = ""; // choosing the same file again must still count as a change
+  ui.mbFiles = files.filter((f) => isPdf(f) || f.type.startsWith("image/"));
   if (files.length && !ui.mbFiles.length) toast("DeepKids reads PDFs and photos of pages. Choose one of those.", 6000);
   const big = ui.mbFiles.find((f) => isPdf(f) && f.size > MB_MAX_PDF);
   if (big) {
@@ -62610,7 +62712,7 @@ const evRow = (e) =>
         .join(
           "",
         )}</div><div class="row"><button class="btn sm" data-act="ted" data-id="">Close</button><button class="link sm err" data-act="evdel" data-id="${e.id}">Remove</button></div></div>`
-    : `<div class="pk ${e.start ? "" : "warn"}"><span class="eyebrow">${esc(EVK[e.kind] || "Plan")}${e.src === "gcal" ? " · Google Calendar" : ""}</span><b>${esc(e.title)}</b><p class="sm">${esc(evLine(e))}${e.who === "kid" ? ` · ${esc(S.child || "child")} alone` : e.who === "both" ? " · together" : ""}</p>${e.start ? "" : `<p class="xs err">Add a time so the day plan can work around it.</p>`}${e.src === "gcal" ? "" : `<div class="row"><button class="link sm" data-act="ted" data-id="${e.id}">Change</button></div>`}</div>`;
+    : `<div class="pk ${e.start ? "" : "warn"}"><span class="eyebrow">${esc(EVK[e.kind] || "Plan")}${e.src === "gcal" ? " · Google Calendar" : ""}</span><b>${esc(e.title)}</b><p class="sm">${esc(evLine(e))}${e.who === "kid" ? ` · ${esc(S.child || "child")} alone` : e.who === "both" ? " · together" : ""}</p>${e.start ? "" : `<p class="xs err">Add a time so the day plan can work around it.</p>`}${e.src === "gcal" ? "" : `<div class="row"><button class="link sm" data-act="ted" data-id="${e.id}">Change</button>${gcAddBtn(e)}</div>`}</div>`;
 // Planner → Plans added: what is still to come (classes, outings, appointments, reminders, to-dos)
 function plansAdded() {
   const E = evSorted().filter((e) => e.rep === "weekly" || !e.date || e.date >= today),
@@ -63581,6 +63683,9 @@ Object.assign(ACT, {
       commit();
     }
   },
+  evgcal(b, e, a, k) {
+    gcAdd((S.events || []).find((x) => x.id === b.dataset.id));
+  },
   evdel(b, e, a, k) {
     S.events = (S.events || []).filter((x) => x.id !== b.dataset.id);
     ui.ted = "";
@@ -64270,6 +64375,7 @@ const PROF = {
   parent: ["Parent", () => `${pname() || "You"} · wake-up and prep times, languages at home`],
   plan: ["Plan settings", () => `${trackName()} · subjects, timetable and pace`],
   app: ["App settings", () => "Walkthrough, sounds, calendar link, your data"],
+  voice: ["Voice", () => "How IAm sounds, reading aloud, AI Tutor credits"],
   sub: ["Subscription", () => "Your plan and AI credits"],
 };
 // the interests: the ones added (tap × to remove), then ours to add with a tap, and a box for any other
@@ -64306,7 +64412,7 @@ function profPlan() {
 }
 // one row of the Profile menu: the hub on a phone, the left menu on a wide screen
 const profRow = ([p, [name, sub]], now) =>
-  `<button class="menurow" data-act="profile" data-p="${p}" ${now === p ? 'aria-current="true"' : ""}>${p === "child" ? kidBlob("", "happy", 'width="40" height="40"') : p === "parent" ? youBlob("", "happy", 'width="40" height="40"') : icon(p === "sub" ? "spark" : "grid")}<span><b>${name}</b><br><span class="xs muted">${esc(sub())}</span></span>${icon("next")}</button>`;
+  `<button class="menurow" data-act="profile" data-p="${p}" ${now === p ? 'aria-current="true"' : ""}>${p === "child" ? kidBlob("", "happy", 'width="40" height="40"') : p === "parent" ? youBlob("", "happy", 'width="40" height="40"') : icon(p === "sub" ? "spark" : p === "voice" ? "sound" : "grid")}<span><b>${name}</b><br><span class="xs muted">${esc(sub())}</span></span>${icon("next")}</button>`;
 // a guest sees the sign-in first; once signed in, the log-in sits under Subscription
 const profMenu = (now) =>
   `${window.DK_PLATFORM?.guest ? accountCard() : ""}${Object.entries(PROF)
@@ -64318,7 +64424,14 @@ function profileView() {
     k = PROF[ui.prof] ? ui.prof : wide ? "child" : "";
   setSheetTitle(k ? PROF[k][0] : "Profile");
   if (!k) return `<div class="profnav">${profMenu("")}</div>`;
-  const body = { child: profChild, parent: parentView, plan: profPlan, app: appSetBody, sub: subBody }[k]();
+  const body = {
+    child: profChild,
+    parent: parentView,
+    plan: profPlan,
+    app: appSetBody,
+    voice: voiceBody,
+    sub: subBody,
+  }[k]();
   // a wide screen keeps the menu on the left and opens each part on the right
   if (wide)
     return `<div class="profsplit"><nav class="profnav" aria-label="Profile">${profMenu(k)}</nav><div class="profmain">${body}</div></div>`;
@@ -67570,16 +67683,23 @@ function phoneVoiceTune() {
     .join("")}
     <p class="xs muted">To change the voice itself, a man's or a woman's, open your phone's Settings, search "text-to-speech", and pick a voice for English (India) under the engine's gear icon.</p>`;
 }
-// IAm teaching a whole unit by talking has its own credits: the family picks the phone's voice or IAm's deep voice, hears each, sees what a unit costs, and tops up once for either
+// IAm teaching a whole unit by talking has its own credits; here is what is left, how he sounds now, and the one top-up
 function tutorCard(P) {
-  const first = P.tutorPacks?.[0],
+  return `<section class="card"><span class="eyebrow">AI Tutor credits · IAm teaching a unit</span><b class="h4">${P.tutorCredits > 0 ? `${P.tutorCredits} left` : "None yet"}</b><p class="xs muted">When IAm teaches a whole unit by talking, he thinks, answers and speaks. This uses its own credits, apart from the ones above.</p>
+    <p class="sm">His voice now: <b>${S.tutorPhone ? "the phone's voice" : "IAm's deep voice"}</b></p>
+    <div class="row wrap"><button class="btn accent" data-act="tutorup" ${ui.bill?.busy ? "disabled" : ""}>Top up AI Tutor credits</button><button class="btn line" data-act="profile" data-p="voice">Change voice</button></div></section>`;
+}
+// Profile → Voice: how IAm sounds when he teaches, hear each, see what a unit costs, and read-aloud
+function voiceBody() {
+  const P = window.DK_PLATFORM?.plus?.() || {},
+    first = P.tutorPacks?.[0],
     rs = (v) => (first ? ` (about ₹${Math.round((TUT_UNIT_CREDITS[v] * first.inr) / first.credits)})` : ""),
     opt = (v, title, blurb) =>
-      `<div class="tutopt${!!S.tutorPhone === (v === "phone") ? " on" : ""}"><b>${title}</b><p class="xs muted">${blurb}</p><p class="sm">A whole unit takes about <b>${TUT_UNIT_CREDITS[v]} credits</b>${rs(v)}.</p>${v === "phone" ? phoneVoiceTune() : ""}${v === "iam" ? `<div class="row wrap">${TUT_STYLES.map((x) => `<button class="chip" data-act="tutstyle" data-s="${x.id}" aria-pressed="${tutStyle() === x}">${x.name}</button>`).join("")}</div><p class="xs muted">Tap one to hear it and choose it.</p>` : ""}<div class="row"><button class="btn line sm" data-act="tutsample" data-v="${v}">▶ Hear it</button><button class="btn soft sm" data-act="tutchoose" data-v="${v}">${!!S.tutorPhone === (v === "phone") ? "Chosen ✓" : "Choose"}</button></div></div>`;
-  return `<section class="card"><span class="eyebrow">AI Tutor credits · IAm teaching a unit</span><b class="h4">${P.tutorCredits > 0 ? `${P.tutorCredits} left` : "None yet"}</b><p class="xs muted">When IAm teaches a whole unit by talking, he thinks, answers and speaks. This uses its own credits, apart from the ones above. Pick how he sounds:</p>
+      `<section class="card tutopt${!!S.tutorPhone === (v === "phone") ? " on" : ""}"><b class="h5">${title}</b><p class="xs muted">${blurb}</p><p class="sm">A whole unit takes about <b>${TUT_UNIT_CREDITS[v]} credits</b>${rs(v)}.</p>${v === "phone" ? phoneVoiceTune() : ""}${v === "iam" ? `<div class="row wrap">${TUT_STYLES.map((x) => `<button class="chip" data-act="tutstyle" data-s="${x.id}" aria-pressed="${tutStyle() === x}">${x.name}</button>`).join("")}</div><p class="xs muted">Tap one to hear it and choose it.</p>` : ""}<div class="row wrap"><button class="btn line sm" data-act="tutsample" data-v="${v}">▶ Hear it</button><button class="btn soft sm" data-act="tutchoose" data-v="${v}">${!!S.tutorPhone === (v === "phone") ? "Chosen ✓" : "Choose"}</button></div></section>`;
+  return `<div class="setstack">${window.DK_PLATFORM ? `<section class="card"><span class="eyebrow">AI Tutor credits</span><b class="h4">${P.tutorCredits > 0 ? `${P.tutorCredits} left` : "None yet"}</b><p class="xs muted">IAm teaching a whole unit by talking uses these. Pick how he sounds below.</p><button class="btn accent self-start" data-act="tutorup" ${ui.bill?.busy ? "disabled" : ""}>Top up AI Tutor credits</button></section>` : ""}
     ${opt("phone", "The phone's voice", "IAm thinks and answers, and your phone's own voice reads it out. Cheapest.")}
     ${opt("iam", "IAm's deep voice", "The same, in IAm's own deep, steady voice. It costs more because the voice is made as he speaks. Only the words he says are sent to make the voice, with your child's first name when he greets them.")}
-    <button class="btn accent self-start" data-act="tutorup" ${ui.bill?.busy ? "disabled" : ""}>Top up AI Tutor credits</button></section>`;
+    <section class="card"><label class="zrow"><input type="checkbox" data-act="autoread" ${S.autoRead ? "checked" : ""}><span><b class="sm">Read each lesson step aloud</b><br><span class="xs muted">Or tap 🔊 on any screen to hear it</span></span></label></section></div>`;
 }
 // what the family's credits paid for, by lesson, by IAm chat and by everything else; only what and how much, never the words
 function usageBody() {
@@ -67614,17 +67734,27 @@ function usageBody() {
     )
     .join("")}</div>`;
 }
-async function billingDo(fn, m) {
+const PAID_THANKS = "Payment received. Thank you!";
+// what a parent is told when a payment did not finish: if the money was taken but we could not confirm it yet, never say "nothing was charged"
+const payFailMsg = (e) =>
+  e?.code === "paid_unconfirmed"
+    ? "Your payment went through, but we could not confirm it yet. Wait a minute and open the app again. If it still does not show, email sahyujyahs@gmail.com."
+    : "That didn't go through. Nothing was charged.";
+async function billingDo(fn, m, thanks) {
   ui.bill = { busy: true, m };
   renderSheet();
-  let ok = false;
+  let ok = false,
+    err;
   try {
     ok = await fn();
   } catch (e) {
-    ok = false;
+    err = e;
   }
-  ui.bill = ok ? null : { err: "That didn't go through. Nothing was charged." };
-  if (ok) sfx("win");
+  ui.bill = ok ? null : { err: payFailMsg(err) };
+  if (ok) {
+    sfx("win");
+    if (thanks) toast(thanks);
+  }
   render();
   if (ui.sheet) renderSheet();
 }
@@ -67719,15 +67849,18 @@ async function plusGo() {
     return;
   }
   if (P?.upgrade) {
-    let ok = false;
+    let ok = false,
+      err;
     try {
       ok = await P.upgrade({ kind: "ai" });
-    } catch (e) {}
+    } catch (e) {
+      err = e;
+    }
     if (ok) {
       await afterUpgrade();
       return;
     }
-    toast("Payment didn't go through. Nothing was charged.");
+    toast(payFailMsg(err));
     return;
   }
   S.plusWait = S.plusWait || Date.now();
@@ -68228,13 +68361,13 @@ Object.assign(ACT, {
     renderSheet();
   },
   tutorup() {
-    billingDo(() => window.DK_PLATFORM.upgrade({ kind: "tutor" }));
+    billingDo(() => window.DK_PLATFORM.upgrade({ kind: "tutor" }), null, PAID_THANKS);
   },
   subscribe(b, e, a, k) {
-    billingDo(() => window.DK_PLATFORM.subscribe(+b.dataset.m), +b.dataset.m);
+    billingDo(() => window.DK_PLATFORM.subscribe(+b.dataset.m), +b.dataset.m, PAID_THANKS);
   },
   switchplan(b, e, a, k) {
-    billingDo(() => window.DK_PLATFORM.switchPlan(+b.dataset.m), +b.dataset.m);
+    billingDo(() => window.DK_PLATFORM.switchPlan(+b.dataset.m), +b.dataset.m, PAID_THANKS);
   },
   cancelsub(b, e, a, k) {
     const st = window.DK_PLATFORM.plus?.()?.subscription?.status;
@@ -68540,6 +68673,25 @@ const tutPicHtml = (n) => {
         .map((q) => `<b>${esc(q)}</b>`)
         .join("")}</div>`;
 };
+// the pictures and equations IAm has shown, in order; the board above the chat holds one at a time, with arrows to go back
+const tutBoardList = () => [...new Set(TUT.chat.flatMap((m) => m.show || []))];
+function tutBoardDraw() {
+  const L = tutBoardList(),
+    board = document.querySelector("#fxTutor .tutboard");
+  if (L.length !== TUT.boardN) TUT.at = L.length - 1; // a new picture comes up at once
+  TUT.boardN = L.length;
+  TUT.at = Math.max(0, Math.min(TUT.at ?? 0, L.length - 1));
+  board.hidden = !L.length;
+  const key = L.join() + ":" + TUT.at;
+  if (L.length && board.dataset.key !== key) {
+    board.dataset.key = key;
+    board.innerHTML = `${L.length > 1 ? `<div class="row tutnav"><button class="btn line sm" data-tut="prev" aria-label="Earlier picture" ${TUT.at ? "" : "disabled"}>◀</button><span class="xs muted">${TUT.at + 1} of ${L.length}</span><button class="btn line sm" data-tut="next" aria-label="Later picture" ${TUT.at < L.length - 1 ? "" : "disabled"}>▶</button></div>` : ""}<div class="tutpic">${tutPicHtml(L[TUT.at])}</div>`;
+  }
+}
+// the chat follows what IAm is saying, unless the child has scrolled up to read; scrolling back to the bottom picks it up again
+const tutFollow = (box) => {
+  if (box.dataset.up !== "1") box.scrollTop = 1e9;
+};
 const tutShowing = (text) => String(text).match(/^\s*\W{0,3}SHOW\W{0,3}\s*:\s*(.*)$/im)?.[1];
 const tutText = (id, max = 3000) => tutCards(id).join(" ").slice(0, max);
 // what a part is, in a sentence: its own "what we are doing, and why" line, else its opening words
@@ -68616,6 +68768,7 @@ const TUT_METHOD = `You are teaching this child one DeepKids unit by talking, li
 - Games: play in talk (you ask, they answer, you keep score). Stories: tell the story in your own storyteller words, a few sentences at a time; pause for a question only at an exciting moment.
 - Optional parts: you know them all. Offer one when it fits, in a sentence or two (what it is and why it might be fun), and ask first; if they say no, accept cheerfully. Use one when a question or confusion fits it, or swap one in if they dislike the activity you're on.
 - Understanding is the aim, not getting through. If they don't understand, try another way. Use the unit's facts; say when something isn't known; never say something false to keep it simple.
+- Be honest about what science knows. Some things science can't define any deeper: electric charge, energy, mass, time, gravity, life. When the child asks what one IS, or you reach one, say so plainly and on your own: "Science has no deeper definition of charge. It's a basic property we know by what it does and how we measure it", then tell what we do know: what it does, how it is measured, and the ideas people have, saying which is which. Never make up a definition or call one thing another: a force is the push or pull, charge is a property of tiny particles that causes forces, and charge is not a push or a pull. If you aren't sure, say you aren't sure. If the child corrects you and is right, say so, thank them, and put it right at once.
 - If they tell you they are tired, bored or want to stop, say it's fine and that you'll remember where you got to.
 - Some cards are marked [picture N: what it shows] (a picture, drawing, table or chart) or [equation N: the equations]. When one would help the child right now, put the line SHOW: N before your SAY line and it appears on their screen as you talk. Refer to it in your words ("look at the picture"). At most two at a time, never one twice, and never read out the marker or its number.
 - Write {name} where you'd say the child's first name; it will be filled in for you.`;
@@ -68860,7 +69013,7 @@ function tutLive(text) {
   }
   const p = document.querySelector(`#fxTutor .fxm[data-i="${T.live.i}"]`);
   if (p) p.textContent = tutShown(T.chat[T.live.i], T.live.i);
-  document.querySelector("#fxTutor .fxmsgs").scrollTop = 1e9;
+  tutFollow(document.querySelector("#fxTutor .fxmsgs"));
 }
 // give the voice the sentences it does not have yet; if it was waiting for more, it carries on
 function tutFeed(sy, text) {
@@ -68896,15 +69049,13 @@ function tutLiveEnd() {
 function tutDraw() {
   const T = TUT,
     d = document.getElementById("fxTutor"),
-    box = d.querySelector(".fxmsgs");
+    box = d.querySelector(".fxmsgs"),
+    was = box.scrollTop;
   box.innerHTML =
-    T.chat
-      .map(
-        (m, i) =>
-          `<p class="fxm ${m.r}" data-i="${i}">${esc(tutShown(m, i))}</p>${(m.show || []).map((n) => `<div class="fxm ai tutpic">${tutPicHtml(n)}</div>`).join("")}`,
-      )
-      .join("") + (T.busy && !T.live ? '<p class="fxm ai fxwait">…</p>' : "");
-  box.scrollTop = 1e9;
+    T.chat.map((m, i) => `<p class="fxm ${m.r}" data-i="${i}">${esc(tutShown(m, i))}</p>`).join("") +
+    (T.busy && !T.live ? '<p class="fxm ai fxwait">…</p>' : "");
+  box.dataset.up === "1" ? (box.scrollTop = was) : tutFollow(box);
+  tutBoardDraw();
   d.classList.toggle("iamthink", T.busy);
   tutCredits();
   tutPauseDraw();
@@ -68981,12 +69132,17 @@ function tutCredits() {
   TUT.from ??= left;
   el.innerHTML = `<b>${left} credits left</b><span>${Math.max(0, TUT.from - left)} used now</span>`;
 }
+const tutScrolled = (e) => {
+  const b = e.currentTarget;
+  b.dataset.up = b.scrollHeight - b.scrollTop - b.clientHeight > 60 ? "1" : "0";
+};
 function tutSend() {
   const d = document.getElementById("fxTutor"),
     ta = d.querySelector("textarea"),
     q = ta.value.trim();
   if (!q) return;
   ta.value = "";
+  d.querySelector(".fxmsgs").dataset.up = "0";
   tutTurn(q);
 }
 
@@ -69007,7 +69163,7 @@ function tutGrow(sy = TUT?.say) {
   const p = document.querySelector(`#fxTutor .fxm[data-i="${sy?.i}"]`);
   if (!p) return;
   p.textContent = tutShown(TUT.chat[sy.i], sy.i, sy);
-  p.parentElement.scrollTop = 1e9;
+  tutFollow(p.parentElement);
 }
 // stop speaking and listening; a line that was half said shows in full
 function tutStopTalk() {
@@ -69329,15 +69485,21 @@ function tutDialog() {
   d.id = "fxTutor";
   d.className = "fxchat";
   d.innerHTML = `<div class="fxcbox"><div class="fxchead">${iamFace("big")}<b>IAm</b><span class="tutcr xs muted"></span><button class="fxx" data-tut="pause"></button><button class="fxx" data-tut="mute"></button><button class="fxx" data-tut="x" aria-label="Pause the lesson">✕</button></div>
+    <div class="tutboard" hidden></div>
     <div class="fxmsgs"></div>
     <div class="fxcin">${TUT_RECOGNISE ? '<button class="fxb tutmic" data-tut="mic" aria-label="Talk to IAm" aria-pressed="false">🎤</button>' : ""}<textarea rows="2" placeholder="${TUT_RECOGNISE ? "Talk or type here…" : "Type here…"}"></textarea><button class="fxb" data-tut="send">Send</button></div></div>`;
   document.body.appendChild(d);
+  d.querySelector(".fxmsgs").addEventListener("scroll", tutScrolled);
   d.addEventListener("click", (e) => {
     const b = e.target.closest("[data-tut]");
     if (e.target === d || b?.dataset.tut === "x") d.close();
     if (b?.dataset.tut === "send") tutSend();
     if (b?.dataset.tut === "go") tutBegin();
     if (b?.dataset.tut === "mic") tutMicTap();
+    if (b?.dataset.tut === "prev" || b?.dataset.tut === "next") {
+      TUT.at += b.dataset.tut === "prev" ? -1 : 1;
+      tutBoardDraw();
+    }
     if (b?.dataset.tut === "pause") (TUT?.paused ? tutResume : tutPause)();
     if (b?.dataset.tut === "mute") tutMuteTap();
     if (b?.dataset.tut === "hear") tutSample(tutGoogle() ? "iam" : "phone");
@@ -69417,6 +69579,9 @@ function fxTutor(u) {
   FXU = u;
   FXALL = FXALL?.sections && FXU === u ? FXALL : fxCards(u);
   TUT = { u, flow: tutFlow(u), chat: [], txt: {} };
+  d.querySelector(".tutboard").hidden = true;
+  delete d.querySelector(".tutboard").dataset.key;
+  d.querySelector(".fxmsgs").dataset.up = "0";
   d.querySelector(".fxmsgs").innerHTML =
     `<div class="fxm ai tutok"><b>${M?.ts ? "Welcome back!" : "IAm will teach this unit by talking with your child."}</b>
     <br>A reply takes a credit or so; the count at the top shows what is left. What your child says and types is sent to Claude, an AI model made by Anthropic, through DeepKids, and is saved so you can read it. IAm speaks aloud in a voice made by Google: the words he says, including your child's first name when he greets them, are sent to Google to be spoken. If you use the microphone, your phone's browser turns the voice into words (Chrome sends the sound to Google to do this). We don't tell Claude your child's name: it is filled in on your phone. Nothing is kept by Claude for training.
@@ -70382,16 +70547,16 @@ const setGrp = (id, t, sub, body, open) =>
   `<details class="card sgrp" ${open || ui.sopen === id ? "open" : ""}><summary><b>${t}</b><span class="xs muted">${sub}</span></summary><div class="sgbody">${body}</div></details>`;
 // Profile → App settings: the switches, then the calendar link, what was asked, and the family's data
 function appSetBody() {
-  return `<div class="card"><label class="zrow"><input type="checkbox" data-act="guidetoggle" ${S.guide?.on === false ? "" : "checked"}><span>Show tips on each screen</span></label><p class="xs muted">Turning it on again shows every screen's tips once more. The ? at the top shows the tips for the screen you're on at any time.</p><label class="zrow"><input type="checkbox" data-act="sndtoggle" ${soundOn ? "checked" : ""}><span><b class="sm">Sounds</b><br><span class="xs muted">Little chimes when things are done</span></span></label><label class="zrow"><input type="checkbox" data-act="autoread" ${S.autoRead ? "checked" : ""}><span><b class="sm">Read each lesson step aloud</b><br><span class="xs muted">Or tap 🔊 on any screen to hear it</span></span></label><label class="zrow"><input type="checkbox" data-act="stilltoggle" ${S.still ? "" : "checked"}><span>Moving cards, buttons and bars</span></label><p class="xs muted">Turn off for a calm, still app. Phones set to reduce motion are always still.</p></div>
+  return `<div class="setstack"><div class="card"><label class="zrow"><input type="checkbox" data-act="guidetoggle" ${S.guide?.on === false ? "" : "checked"}><span>Show tips on each screen</span></label><p class="xs muted">Turning it on again shows every screen's tips once more. The ? at the top shows the tips for the screen you're on at any time.</p><label class="zrow"><input type="checkbox" data-act="sndtoggle" ${soundOn ? "checked" : ""}><span><b class="sm">Sounds</b><br><span class="xs muted">Little chimes when things are done</span></span></label><label class="zrow"><input type="checkbox" data-act="stilltoggle" ${S.still ? "" : "checked"}><span>Moving cards, buttons and bars</span></label><p class="xs muted">Turn off for a calm, still app. Phones set to reduce motion are always still.</p></div>
   ${setGrp("cal", "Calendar link", S.cal?.on ? "Google Calendar linked" : "Not linked", calendarCard())}
   ${setGrp("iam", "What you asked IAm", "Kept privately for you; delete any time", iamLogCard())}
   ${setGrp("data", "Your data", "Save a copy, or bring one in from another device", dataBox())}
-<p class="xs muted">${syncMode === "account" ? `Everything is saved privately to your claude.ai account${lastSaved ? " · last saved " + new Date(lastSaved).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) : ""}. It follows you to any device where you're signed in.` : store ? "Couldn't reach your account just now. Saved on this device; it will retry." : "Saved in this browser only."}</p>`;
+<p class="xs muted">${syncMode === "account" ? `Everything is saved privately to your claude.ai account${lastSaved ? " · last saved " + new Date(lastSaved).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) : ""}. It follows you to any device where you're signed in.` : store ? "Couldn't reach your account just now. Saved on this device; it will retry." : "Saved in this browser only."}</p></div>`;
 }
 // Profile → Subscription: the membership, AI credits and the log-in
 function subBody() {
-  return `${billingBody()}${window.DK_PLATFORM?.guest ? "" : accountCard()}
-  ${setGrp("ai", "AI features", fxAIOn() ? "Unlocked" : "Locked", fxAIRow())}`;
+  return `<div class="setstack">${billingBody()}${window.DK_PLATFORM?.guest ? "" : accountCard()}
+  ${setGrp("ai", "AI features", fxAIOn() ? "Unlocked" : "Locked", fxAIRow())}</div>`;
 }
 // the last thing on the Profile: wipe this family and start again
 function delGrp() {
@@ -71173,8 +71338,9 @@ document.addEventListener(
   },
   true,
 );
-setTimeout(() => {
-  if (S?.cal?.on) gcSync(false);
+setTimeout(async () => {
+  if (await window.DK_PLATFORM?.gcalReturned?.()) gcSync(true);
+  else if (S?.cal?.on) gcSync(false);
 }, 5000);
 setInterval(() => {
   if (S?.cal?.on && !document.hidden && Date.now() - (S.cal.at || 0) > 15 * 6e4) gcSync(false);
@@ -71261,7 +71427,7 @@ initDrag();
 addEventListener("change", yearStartChange);
 addEventListener("input", ptitleInput);
 document.addEventListener("change", (e) => {
-  if (e.target.id === "mbFile") onMyBookFiles(e.target.files);
+  if (e.target.id === "mbFile") onMyBookFiles(e.target);
   if (e.target.id === "tutPitch" || e.target.id === "tutRate") {
     voxTune(e.target.id === "tutPitch" ? "pitch" : "rate", +e.target.value);
     e.target.nextElementSibling.textContent = (+e.target.value).toFixed(2);
