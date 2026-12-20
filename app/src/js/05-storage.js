@@ -289,6 +289,7 @@ function writeNow() {
   return p;
 }
 function save() {
+  _unitIdx = null;
   if (!ACC) return;
   lsSet(LSK(), JSON.stringify(S));
   if (!store) return;
@@ -296,6 +297,7 @@ function save() {
   saveTimer = setTimeout(writeNow, 600);
 }
 async function saveNow() {
+  _unitIdx = null;
   if (!ACC) return false;
   lsSet(LSK(), JSON.stringify(S));
   if (!store) return false;
