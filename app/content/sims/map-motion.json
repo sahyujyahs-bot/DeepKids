@@ -1,0 +1,55 @@
+{
+  "sci.motion.newtons-laws": [
+    {
+      "id": "friction-floor",
+      "title": "Why does a rolling ball stop?",
+      "why": "Roll the same ball on a towel, a doormat, a bare floor, ice and a floor with no friction, and see that friction is what stops the ball."
+    },
+    {
+      "id": "bag-cart",
+      "title": "The hanging bag cart",
+      "why": "Change the water in the bag or the load on the cart, one at a time, and time how quickly the cart speeds up."
+    }
+  ],
+  "sci.motion.momentum": [
+    {
+      "id": "collision-lab",
+      "title": "Two carts collide",
+      "why": "Set the mass, speed and bounciness of two carts and see that the total momentum is the same before and after every hit."
+    },
+    {
+      "id": "carrom-corner",
+      "title": "A glancing hit on the carrom board",
+      "why": "Aim a striker at a coin and see the two leave at a right angle when they are equally heavy, with momentum arrows that still add up."
+    },
+    {
+      "id": "spin-stool",
+      "title": "The spin stool: pull in and speed up",
+      "why": "Pull the weights in and the child spins faster though nobody pushes: the amount of spin is kept."
+    }
+  ],
+  "sci.motion.spinning": [
+    {
+      "id": "spinning-top",
+      "title": "Why a spinning top stays up",
+      "why": "Set the spin, slide the coins from the middle to the edge and change the floor, and see how long the top stands before it wobbles and falls."
+    },
+    {
+      "id": "spin-stool",
+      "title": "The spin stool: pull in and speed up",
+      "why": "Pull the weights in and the child spins faster though nobody pushes: the amount of spin is kept."
+    }
+  ],
+  "sci.forces.flight": [
+    {
+      "id": "wing-in-air",
+      "title": "A wing in the air",
+      "why": "Tilt a wing in moving air and see the air turned downward, the pressure lower above and higher below, the lift that results, and the stall when the tilt is too steep."
+    },
+    {
+      "id": "paper-plane-lab",
+      "title": "Paper plane lab",
+      "why": "Slide the clip to move the balance point, bend the back edges and throw: see a steady glide, a dive, or a swoop and stall, and that a heavy plane flies faster, not further."
+    }
+  ]
+}
