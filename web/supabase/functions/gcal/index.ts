@@ -1,5 +1,5 @@
 // DeepKids: Google Calendar link. A family links its calendar once; Google's long-lasting key for it is kept here (never in the
-// browser), and each sync trades it for a short pass, reads the next weeks of events, and sends them to the app. DeepKids only reads.
+// browser), and each sync trades it for a short pass, reads the next weeks of events, and sends them to the app. The family allows reading and adding events (calendar.events) and listing calendars.
 // The app sends { action: "save", refresh_token } once after Google's consent screen, then { action: "sync", cals, timeMin, timeMax }
 // whenever it refreshes, and { action: "unlink" } to stop.
 // Secrets (Supabase dashboard -> Edge Functions -> Secrets): GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET, the same OAuth client that
