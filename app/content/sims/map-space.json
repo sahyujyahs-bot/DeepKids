@@ -1,0 +1,27 @@
+{
+  "sci.sky.stars-and-galaxies": [
+    { "id": "star-life", "title": "A star's life", "why": "Choose a star's mass and slide through its life to see its colour, how long it lasts and how it ends." },
+    { "id": "milky-way", "title": "Our galaxy, from outside and from inside", "why": "Turn a map of the Milky Way, then look out from the Sun's place to see why it is a band in our sky." }
+  ],
+  "sci.story-of-universe.black-holes": [
+    { "id": "black-hole-swap", "title": "Squeeze the Sun into a black hole", "why": "Squeeze the Sun and watch the Earth keep to its path: a black hole does not suck things in from far away." },
+    { "id": "black-hole-orbit", "title": "Round a black hole", "why": "Send a probe past a black hole at different distances and speeds to see when it circles, escapes or crosses the edge." }
+  ],
+  "sci.story-of-universe.galaxies": [
+    { "id": "milky-way", "title": "Our galaxy, from outside and from inside", "why": "Turn a map of the Milky Way, then look out from the Sun's place to see why it is a band in our sky." },
+    { "id": "galaxy-shapes", "title": "Tilt a galaxy", "why": "Tilt each shape of galaxy from face-on to edge-on, then name a mystery galaxy seen from one side." }
+  ],
+  "sci.story-of-universe.galaxies-and-big-bang": [
+    { "id": "galaxy-shapes", "title": "Tilt a galaxy", "why": "Tilt each shape of galaxy from face-on to edge-on, then name a mystery galaxy seen from one side." },
+    { "id": "expanding-space", "title": "Space is stretching", "why": "Run the age of the universe forwards and back, and stand on different galaxies to see that there is no middle." }
+  ],
+  "sci.story-of-universe.big-bang": [
+    { "id": "expanding-space", "title": "Space is stretching", "why": "Run the age of the universe forwards and back, and stand on different galaxies to see that there is no middle." }
+  ],
+  "sci.sky.moons-asteroids-comets": [
+    { "id": "comet-tail", "title": "A comet's two tails", "why": "Move a comet round its long path to see its tails grow, point away from the Sun, and its speed change." }
+  ],
+  "sci.sky.birth-of-solar-system": [
+    { "id": "spinning-cloud", "title": "The cloud that spun faster", "why": "Shrink a cloud of gas and dust to see why it spins faster and goes flat, as the young solar system did." }
+  ]
+}
