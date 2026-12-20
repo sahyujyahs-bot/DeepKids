@@ -119,6 +119,10 @@
   "src": "media/img/sci.light.refraction.L5/setup.e1.3.webp",
   "drawn": true
  },
+ "story.3": {
+  "src": "media/img/sci.light.refraction.L5/story.3.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.light.refraction.L5/summary.webp",
   "drawn": true
@@ -201,6 +205,10 @@
  },
  "term.26": {
   "src": "media/img/sci.light.refraction.L5/term.26.webp",
+  "drawn": true
+ },
+ "term.27": {
+  "src": "media/img/sci.light.refraction.L5/term.27.webp",
   "drawn": true
  },
  "term.28": {

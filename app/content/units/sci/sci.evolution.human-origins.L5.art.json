@@ -47,6 +47,10 @@
   "src": "media/img/sci.evolution.human-origins.L5/flow.a1.webp",
   "drawn": true
  },
+ "flow.a2": {
+  "src": "media/img/sci.evolution.human-origins.L5/flow.a2.webp",
+  "drawn": true
+ },
  "flow.a3": {
   "src": "media/img/sci.evolution.human-origins.L5/flow.a3.webp",
   "drawn": true
@@ -65,6 +69,14 @@
  },
  "flow.e1": {
   "src": "media/img/sci.evolution.human-origins.L5/flow.e1.webp",
+  "drawn": true
+ },
+ "flow.e2": {
+  "src": "media/img/sci.evolution.human-origins.L5/flow.e2.webp",
+  "drawn": true
+ },
+ "flow.p1": {
+  "src": "media/img/sci.evolution.human-origins.L5/flow.p1.webp",
   "drawn": true
  },
  "intro": {
@@ -91,6 +103,14 @@
   "src": "media/img/sci.evolution.human-origins.L5/story.0.webp",
   "drawn": true
  },
+ "story.2": {
+  "src": "media/img/sci.evolution.human-origins.L5/story.2.webp",
+  "drawn": true
+ },
+ "story.6": {
+  "src": "media/img/sci.evolution.human-origins.L5/story.6.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.evolution.human-origins.L5/summary.webp",
   "credit": "120 · CC BY 2.5 · Wikimedia Commons"
@@ -106,6 +126,14 @@
  "term.11": {
   "src": "media/img/sci.evolution.human-origins.L5/term.11.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.12": {
+  "src": "media/img/sci.evolution.human-origins.L5/term.12.webp",
+  "drawn": true
+ },
+ "term.13": {
+  "src": "media/img/sci.evolution.human-origins.L5/term.13.webp",
+  "drawn": true
  },
  "term.14": {
   "src": "media/img/sci.evolution.human-origins.L5/term.14.webp",

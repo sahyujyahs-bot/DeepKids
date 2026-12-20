@@ -27,6 +27,10 @@
   "src": "media/img/sci.chemistry.bonds.L4/expl.5.webp",
   "drawn": true
  },
+ "expl.6": {
+  "src": "media/img/sci.chemistry.bonds.L4/expl.6.webp",
+  "drawn": true
+ },
  "expl.7": {
   "src": "media/img/sci.chemistry.bonds.L4/expl.7.webp",
   "drawn": true
@@ -241,6 +245,14 @@
  },
  "term.15": {
   "src": "media/img/sci.chemistry.bonds.L4/term.15.webp",
+  "drawn": true
+ },
+ "term.16": {
+  "src": "media/img/sci.chemistry.bonds.L4/term.16.webp",
+  "drawn": true
+ },
+ "term.17": {
+  "src": "media/img/sci.chemistry.bonds.L4/term.17.webp",
   "drawn": true
  },
  "term.2": {

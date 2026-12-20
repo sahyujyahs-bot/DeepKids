@@ -59,6 +59,10 @@
   "src": "media/img/sci.animals.animal-bodies.L4/flow.a4.webp",
   "drawn": true
  },
+ "flow.c1": {
+  "src": "media/img/sci.animals.animal-bodies.L4/flow.c1.webp",
+  "drawn": true
+ },
  "flow.e1": {
   "src": "media/img/sci.animals.animal-bodies.L4/flow.e1.webp",
   "drawn": true
@@ -273,6 +277,10 @@
  },
  "term.7": {
   "src": "media/img/sci.animals.animal-bodies.L4/term.7.webp",
+  "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.animals.animal-bodies.L4/term.8.webp",
   "drawn": true
  },
  "term.9": {

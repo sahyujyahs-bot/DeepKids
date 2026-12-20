@@ -7,6 +7,10 @@
   "src": "media/img/sci.planet-earth.landforms.L4/expl.1.webp",
   "drawn": true
  },
+ "expl.10": {
+  "src": "media/img/sci.planet-earth.landforms.L4/expl.10.webp",
+  "drawn": true
+ },
  "expl.11": {
   "src": "media/img/sci.planet-earth.landforms.L4/expl.11.webp",
   "drawn": true
@@ -55,8 +59,16 @@
   "src": "media/img/sci.planet-earth.landforms.L4/expl.5.webp",
   "drawn": true
  },
+ "expl.6": {
+  "src": "media/img/sci.planet-earth.landforms.L4/expl.6.webp",
+  "drawn": true
+ },
  "expl.7": {
   "src": "media/img/sci.planet-earth.landforms.L4/expl.7.webp",
+  "drawn": true
+ },
+ "expl.8": {
+  "src": "media/img/sci.planet-earth.landforms.L4/expl.8.webp",
   "drawn": true
  },
  "flow.a1": {
@@ -103,6 +115,10 @@
   "src": "media/img/sci.planet-earth.landforms.L4/term.15.webp",
   "credit": "Unknown, CC0, via Openverse (rawpixel)"
  },
+ "term.18": {
+  "src": "media/img/sci.planet-earth.landforms.L4/term.18.webp",
+  "drawn": true
+ },
  "term.22": {
   "src": "media/img/sci.planet-earth.landforms.L4/term.22.webp",
   "credit": "joakant, via Pixabay"
@@ -110,6 +126,10 @@
  "term.24": {
   "src": "media/img/sci.planet-earth.landforms.L4/term.24.webp",
   "credit": "doctor-a, via Pixabay"
+ },
+ "term.27": {
+  "src": "media/img/sci.planet-earth.landforms.L4/term.27.webp",
+  "drawn": true
  },
  "term.30": {
   "src": "media/img/sci.planet-earth.landforms.L4/term.30.webp",

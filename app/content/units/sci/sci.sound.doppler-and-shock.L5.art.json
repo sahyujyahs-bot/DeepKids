@@ -103,6 +103,14 @@
   "src": "media/img/sci.sound.doppler-and-shock.L5/flow.ch1.webp",
   "drawn": true
  },
+ "flow.e1": {
+  "src": "media/img/sci.sound.doppler-and-shock.L5/flow.e1.webp",
+  "drawn": true
+ },
+ "flow.e2": {
+  "src": "media/img/sci.sound.doppler-and-shock.L5/flow.e2.webp",
+  "drawn": true
+ },
  "flow.p1": {
   "src": "media/img/sci.sound.doppler-and-shock.L5/flow.p1.webp",
   "drawn": true
@@ -155,6 +163,10 @@
   "src": "media/img/sci.sound.doppler-and-shock.L5/term.12.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "term.13": {
+  "src": "media/img/sci.sound.doppler-and-shock.L5/term.13.webp",
+  "drawn": true
+ },
  "term.14": {
   "src": "media/img/sci.sound.doppler-and-shock.L5/term.14.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -177,6 +189,10 @@
  },
  "term.19": {
   "src": "media/img/sci.sound.doppler-and-shock.L5/term.19.webp",
+  "drawn": true
+ },
+ "term.2": {
+  "src": "media/img/sci.sound.doppler-and-shock.L5/term.2.webp",
   "drawn": true
  },
  "term.20": {

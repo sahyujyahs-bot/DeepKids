@@ -75,8 +75,16 @@
   "src": "media/img/sci.energy.energy-around-us.L5/flow.a2.webp",
   "drawn": true
  },
+ "flow.a3": {
+  "src": "media/img/sci.energy.energy-around-us.L5/flow.a3.webp",
+  "drawn": true
+ },
  "flow.a4": {
   "src": "media/img/sci.energy.energy-around-us.L5/flow.a4.webp",
+  "drawn": true
+ },
+ "flow.a5": {
+  "src": "media/img/sci.energy.energy-around-us.L5/flow.a5.webp",
   "drawn": true
  },
  "flow.a6": {

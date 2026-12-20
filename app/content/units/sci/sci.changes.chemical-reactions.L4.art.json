@@ -39,6 +39,10 @@
   "src": "media/img/sci.changes.chemical-reactions.L4/flow.a1.webp",
   "drawn": true
  },
+ "flow.a2": {
+  "src": "media/img/sci.changes.chemical-reactions.L4/flow.a2.webp",
+  "drawn": true
+ },
  "flow.a3": {
   "src": "media/img/sci.changes.chemical-reactions.L4/flow.a3.webp",
   "drawn": true
@@ -183,6 +187,10 @@
   "src": "media/img/sci.changes.chemical-reactions.L4/term.0.webp",
   "drawn": true
  },
+ "term.1": {
+  "src": "media/img/sci.changes.chemical-reactions.L4/term.1.webp",
+  "drawn": true
+ },
  "term.10": {
   "src": "media/img/sci.changes.chemical-reactions.L4/term.10.webp",
   "drawn": true
@@ -197,6 +205,30 @@
  },
  "term.13": {
   "src": "media/img/sci.changes.chemical-reactions.L4/term.13.webp",
+  "drawn": true
+ },
+ "term.14": {
+  "src": "media/img/sci.changes.chemical-reactions.L4/term.14.webp",
+  "drawn": true
+ },
+ "term.15": {
+  "src": "media/img/sci.changes.chemical-reactions.L4/term.15.webp",
+  "drawn": true
+ },
+ "term.16": {
+  "src": "media/img/sci.changes.chemical-reactions.L4/term.16.webp",
+  "drawn": true
+ },
+ "term.17": {
+  "src": "media/img/sci.changes.chemical-reactions.L4/term.17.webp",
+  "drawn": true
+ },
+ "term.18": {
+  "src": "media/img/sci.changes.chemical-reactions.L4/term.18.webp",
+  "drawn": true
+ },
+ "term.19": {
+  "src": "media/img/sci.changes.chemical-reactions.L4/term.19.webp",
   "drawn": true
  },
  "term.2": {

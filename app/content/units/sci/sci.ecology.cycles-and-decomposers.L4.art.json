@@ -195,6 +195,10 @@
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/setup.p1.3.webp",
   "drawn": true
  },
+ "story.3": {
+  "src": "media/img/sci.ecology.cycles-and-decomposers.L4/story.3.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/summary.webp",
   "credit": "NIAID · Public domain · Wikimedia Commons"
@@ -219,6 +223,10 @@
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/term.2.webp",
   "drawn": true
  },
+ "term.3": {
+  "src": "media/img/sci.ecology.cycles-and-decomposers.L4/term.3.webp",
+  "drawn": true
+ },
  "term.4": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/term.4.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -234,5 +242,13 @@
  "term.7": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L4/term.7.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.8": {
+  "src": "media/img/sci.ecology.cycles-and-decomposers.L4/term.8.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.ecology.cycles-and-decomposers.L4/term.9.webp",
+  "drawn": true
  }
 }

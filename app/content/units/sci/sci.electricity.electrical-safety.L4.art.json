@@ -27,6 +27,10 @@
   "src": "media/img/sci.electricity.electrical-safety.L4/expl.14.webp",
   "drawn": true
  },
+ "expl.15": {
+  "src": "media/img/sci.electricity.electrical-safety.L4/expl.15.webp",
+  "drawn": true
+ },
  "expl.16": {
   "src": "media/img/sci.electricity.electrical-safety.L4/expl.16.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -79,6 +83,10 @@
   "src": "media/img/sci.electricity.electrical-safety.L4/flow.a1.webp",
   "drawn": true
  },
+ "flow.a2": {
+  "src": "media/img/sci.electricity.electrical-safety.L4/flow.a2.webp",
+  "drawn": true
+ },
  "flow.a3": {
   "src": "media/img/sci.electricity.electrical-safety.L4/flow.a3.webp",
   "drawn": true
@@ -105,6 +113,14 @@
  },
  "setup.e1.1": {
   "src": "media/img/sci.electricity.electrical-safety.L4/setup.e1.1.webp",
+  "drawn": true
+ },
+ "story.2": {
+  "src": "media/img/sci.electricity.electrical-safety.L4/story.2.webp",
+  "drawn": true
+ },
+ "summary": {
+  "src": "media/img/sci.electricity.electrical-safety.L4/summary.webp",
   "drawn": true
  },
  "term.0": {
@@ -214,6 +230,10 @@
  "term.32": {
   "src": "media/img/sci.electricity.electrical-safety.L4/term.32.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.33": {
+  "src": "media/img/sci.electricity.electrical-safety.L4/term.33.webp",
+  "drawn": true
  },
  "term.34": {
   "src": "media/img/sci.electricity.electrical-safety.L4/term.34.webp",

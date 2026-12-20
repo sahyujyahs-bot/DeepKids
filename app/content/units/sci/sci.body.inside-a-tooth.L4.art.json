@@ -103,6 +103,10 @@
   "src": "media/img/sci.body.inside-a-tooth.L4/flow.a5.webp",
   "drawn": true
  },
+ "flow.a6": {
+  "src": "media/img/sci.body.inside-a-tooth.L4/flow.a6.webp",
+  "drawn": true
+ },
  "flow.ch1": {
   "src": "media/img/sci.body.inside-a-tooth.L4/flow.ch1.webp",
   "drawn": true
@@ -113,6 +117,10 @@
  },
  "flow.e2": {
   "src": "media/img/sci.body.inside-a-tooth.L4/flow.e2.webp",
+  "drawn": true
+ },
+ "flow.p1": {
+  "src": "media/img/sci.body.inside-a-tooth.L4/flow.p1.webp",
   "drawn": true
  },
  "intro": {
@@ -261,6 +269,10 @@
  },
  "term.36": {
   "src": "media/img/sci.body.inside-a-tooth.L4/term.36.webp",
+  "drawn": true
+ },
+ "term.37": {
+  "src": "media/img/sci.body.inside-a-tooth.L4/term.37.webp",
   "drawn": true
  },
  "term.38": {

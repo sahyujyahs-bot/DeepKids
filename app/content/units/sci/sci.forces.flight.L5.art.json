@@ -107,6 +107,10 @@
   "src": "media/img/sci.forces.flight.L5/setup.e2.2.webp",
   "drawn": true
  },
+ "summary": {
+  "src": "media/img/sci.forces.flight.L5/summary.webp",
+  "drawn": true
+ },
  "term.0": {
   "src": "media/img/sci.forces.flight.L5/term.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -225,6 +229,10 @@
  },
  "term.35": {
   "src": "media/img/sci.forces.flight.L5/term.35.webp",
+  "drawn": true
+ },
+ "term.36": {
+  "src": "media/img/sci.forces.flight.L5/term.36.webp",
   "drawn": true
  },
  "term.37": {

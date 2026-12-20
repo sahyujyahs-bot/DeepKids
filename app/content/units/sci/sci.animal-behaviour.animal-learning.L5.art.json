@@ -91,6 +91,14 @@
   "src": "media/img/sci.animal-behaviour.animal-learning.L5/flow.a1.webp",
   "drawn": true
  },
+ "flow.c1": {
+  "src": "media/img/sci.animal-behaviour.animal-learning.L5/flow.c1.webp",
+  "drawn": true
+ },
+ "flow.e1": {
+  "src": "media/img/sci.animal-behaviour.animal-learning.L5/flow.e1.webp",
+  "drawn": true
+ },
  "flow.e2": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L5/flow.e2.webp",
   "drawn": true
@@ -166,6 +174,10 @@
  "term.24": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L5/term.24.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.25": {
+  "src": "media/img/sci.animal-behaviour.animal-learning.L5/term.25.webp",
+  "drawn": true
  },
  "term.26": {
   "src": "media/img/sci.animal-behaviour.animal-learning.L5/term.26.webp",

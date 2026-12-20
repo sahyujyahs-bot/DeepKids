@@ -67,6 +67,10 @@
   "src": "media/img/sci.chemistry.reaction-speed.L4/flow.e2.webp",
   "drawn": true
  },
+ "flow.e3": {
+  "src": "media/img/sci.chemistry.reaction-speed.L4/flow.e3.webp",
+  "drawn": true
+ },
  "flow.p1": {
   "src": "media/img/sci.chemistry.reaction-speed.L4/flow.p1.webp",
   "drawn": true
@@ -261,6 +265,22 @@
  },
  "term.14": {
   "src": "media/img/sci.chemistry.reaction-speed.L4/term.14.webp",
+  "drawn": true
+ },
+ "term.15": {
+  "src": "media/img/sci.chemistry.reaction-speed.L4/term.15.webp",
+  "drawn": true
+ },
+ "term.16": {
+  "src": "media/img/sci.chemistry.reaction-speed.L4/term.16.webp",
+  "drawn": true
+ },
+ "term.17": {
+  "src": "media/img/sci.chemistry.reaction-speed.L4/term.17.webp",
+  "drawn": true
+ },
+ "term.18": {
+  "src": "media/img/sci.chemistry.reaction-speed.L4/term.18.webp",
   "drawn": true
  },
  "term.2": {

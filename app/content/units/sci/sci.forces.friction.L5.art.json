@@ -39,8 +39,16 @@
   "src": "media/img/sci.forces.friction.L5/expl.9.webp",
   "drawn": true
  },
+ "flow.a1": {
+  "src": "media/img/sci.forces.friction.L5/flow.a1.webp",
+  "drawn": true
+ },
  "flow.a2": {
   "src": "media/img/sci.forces.friction.L5/flow.a2.webp",
+  "drawn": true
+ },
+ "flow.a4": {
+  "src": "media/img/sci.forces.friction.L5/flow.a4.webp",
   "drawn": true
  },
  "flow.a5": {

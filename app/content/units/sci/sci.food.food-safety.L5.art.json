@@ -75,6 +75,10 @@
   "src": "media/img/sci.food.food-safety.L5/flow.a5.webp",
   "drawn": true
  },
+ "flow.c1": {
+  "src": "media/img/sci.food.food-safety.L5/flow.c1.webp",
+  "drawn": true
+ },
  "flow.c2": {
   "src": "media/img/sci.food.food-safety.L5/flow.c2.webp",
   "drawn": true
@@ -325,6 +329,10 @@
  },
  "term.6": {
   "src": "media/img/sci.food.food-safety.L5/term.6.webp",
+  "drawn": true
+ },
+ "term.7": {
+  "src": "media/img/sci.food.food-safety.L5/term.7.webp",
   "drawn": true
  },
  "term.8": {

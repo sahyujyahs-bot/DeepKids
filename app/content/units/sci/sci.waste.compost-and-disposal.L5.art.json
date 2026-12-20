@@ -63,6 +63,10 @@
   "src": "media/img/sci.waste.compost-and-disposal.L5/flow.a1.webp",
   "drawn": true
  },
+ "flow.a2": {
+  "src": "media/img/sci.waste.compost-and-disposal.L5/flow.a2.webp",
+  "drawn": true
+ },
  "flow.a3": {
   "src": "media/img/sci.waste.compost-and-disposal.L5/flow.a3.webp",
   "drawn": true
@@ -97,6 +101,10 @@
  },
  "flow.e3": {
   "src": "media/img/sci.waste.compost-and-disposal.L5/flow.e3.webp",
+  "drawn": true
+ },
+ "flow.p1": {
+  "src": "media/img/sci.waste.compost-and-disposal.L5/flow.p1.webp",
   "drawn": true
  },
  "intro": {

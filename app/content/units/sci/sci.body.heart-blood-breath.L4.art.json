@@ -39,6 +39,14 @@
   "src": "media/img/sci.body.heart-blood-breath.L4/expl.9.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "flow.a1": {
+  "src": "media/img/sci.body.heart-blood-breath.L4/flow.a1.webp",
+  "drawn": true
+ },
+ "flow.a2": {
+  "src": "media/img/sci.body.heart-blood-breath.L4/flow.a2.webp",
+  "drawn": true
+ },
  "flow.a3": {
   "src": "media/img/sci.body.heart-blood-breath.L4/flow.a3.webp",
   "drawn": true
@@ -65,6 +73,10 @@
  },
  "flow.e3": {
   "src": "media/img/sci.body.heart-blood-breath.L4/flow.e3.webp",
+  "drawn": true
+ },
+ "flow.p1": {
+  "src": "media/img/sci.body.heart-blood-breath.L4/flow.p1.webp",
   "drawn": true
  },
  "intro": {

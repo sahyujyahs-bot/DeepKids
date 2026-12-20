@@ -47,6 +47,10 @@
   "src": "media/img/sci.health.feelings-and-wellbeing.L5/flow.a1.webp",
   "drawn": true
  },
+ "flow.a2": {
+  "src": "media/img/sci.health.feelings-and-wellbeing.L5/flow.a2.webp",
+  "drawn": true
+ },
  "flow.a3": {
   "src": "media/img/sci.health.feelings-and-wellbeing.L5/flow.a3.webp",
   "drawn": true
@@ -55,8 +59,24 @@
   "src": "media/img/sci.health.feelings-and-wellbeing.L5/flow.a4.webp",
   "drawn": true
  },
+ "flow.a5": {
+  "src": "media/img/sci.health.feelings-and-wellbeing.L5/flow.a5.webp",
+  "drawn": true
+ },
  "flow.c1": {
   "src": "media/img/sci.health.feelings-and-wellbeing.L5/flow.c1.webp",
+  "drawn": true
+ },
+ "flow.c2": {
+  "src": "media/img/sci.health.feelings-and-wellbeing.L5/flow.c2.webp",
+  "drawn": true
+ },
+ "flow.e1": {
+  "src": "media/img/sci.health.feelings-and-wellbeing.L5/flow.e1.webp",
+  "drawn": true
+ },
+ "flow.e2": {
+  "src": "media/img/sci.health.feelings-and-wellbeing.L5/flow.e2.webp",
   "drawn": true
  },
  "flow.e3": {

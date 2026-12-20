@@ -199,6 +199,14 @@
   "src": "media/img/sci.ecology.interdependence.L4/setup.p1.2.webp",
   "drawn": true
  },
+ "story.0": {
+  "src": "media/img/sci.ecology.interdependence.L4/story.0.webp",
+  "drawn": true
+ },
+ "story.4": {
+  "src": "media/img/sci.ecology.interdependence.L4/story.4.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.ecology.interdependence.L4/summary.webp",
   "credit": "Jan Derk · Public domain · Wikimedia Commons"
@@ -231,6 +239,10 @@
   "src": "media/img/sci.ecology.interdependence.L4/term.4.webp",
   "drawn": true
  },
+ "term.5": {
+  "src": "media/img/sci.ecology.interdependence.L4/term.5.webp",
+  "drawn": true
+ },
  "term.6": {
   "src": "media/img/sci.ecology.interdependence.L4/term.6.webp",
   "drawn": true
@@ -241,6 +253,10 @@
  },
  "term.8": {
   "src": "media/img/sci.ecology.interdependence.L4/term.8.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.ecology.interdependence.L4/term.9.webp",
   "drawn": true
  }
 }

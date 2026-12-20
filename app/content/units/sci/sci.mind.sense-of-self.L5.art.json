@@ -83,6 +83,10 @@
   "src": "media/img/sci.mind.sense-of-self.L5/expl.9.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "flow.a1": {
+  "src": "media/img/sci.mind.sense-of-self.L5/flow.a1.webp",
+  "drawn": true
+ },
  "flow.a2": {
   "src": "media/img/sci.mind.sense-of-self.L5/flow.a2.webp",
   "drawn": true
@@ -93,6 +97,10 @@
  },
  "flow.ch1": {
   "src": "media/img/sci.mind.sense-of-self.L5/flow.ch1.webp",
+  "drawn": true
+ },
+ "flow.e1": {
+  "src": "media/img/sci.mind.sense-of-self.L5/flow.e1.webp",
   "drawn": true
  },
  "flow.p1": {

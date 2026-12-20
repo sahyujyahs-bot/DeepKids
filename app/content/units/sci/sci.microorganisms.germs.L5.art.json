@@ -79,6 +79,10 @@
   "src": "media/img/sci.microorganisms.germs.L5/expl.9.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "flow.a1": {
+  "src": "media/img/sci.microorganisms.germs.L5/flow.a1.webp",
+  "drawn": true
+ },
  "flow.a2": {
   "src": "media/img/sci.microorganisms.germs.L5/flow.a2.webp",
   "drawn": true
@@ -89,6 +93,18 @@
  },
  "flow.a4": {
   "src": "media/img/sci.microorganisms.germs.L5/flow.a4.webp",
+  "drawn": true
+ },
+ "flow.a5": {
+  "src": "media/img/sci.microorganisms.germs.L5/flow.a5.webp",
+  "drawn": true
+ },
+ "flow.a6": {
+  "src": "media/img/sci.microorganisms.germs.L5/flow.a6.webp",
+  "drawn": true
+ },
+ "flow.c1": {
+  "src": "media/img/sci.microorganisms.germs.L5/flow.c1.webp",
   "drawn": true
  },
  "flow.e2": {

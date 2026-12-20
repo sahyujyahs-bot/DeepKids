@@ -79,6 +79,10 @@
   "src": "media/img/sci.body.immune-system.L4/flow.c1.webp",
   "drawn": true
  },
+ "flow.c2": {
+  "src": "media/img/sci.body.immune-system.L4/flow.c2.webp",
+  "drawn": true
+ },
  "flow.e1": {
   "src": "media/img/sci.body.immune-system.L4/flow.e1.webp",
   "drawn": true
@@ -293,6 +297,10 @@
  },
  "term.5": {
   "src": "media/img/sci.body.immune-system.L4/term.5.webp",
+  "drawn": true
+ },
+ "term.6": {
+  "src": "media/img/sci.body.immune-system.L4/term.6.webp",
   "drawn": true
  },
  "term.7": {

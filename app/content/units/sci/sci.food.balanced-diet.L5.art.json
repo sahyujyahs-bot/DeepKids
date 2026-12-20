@@ -59,8 +59,16 @@
   "src": "media/img/sci.food.balanced-diet.L5/flow.a1.webp",
   "drawn": true
  },
+ "flow.a2": {
+  "src": "media/img/sci.food.balanced-diet.L5/flow.a2.webp",
+  "drawn": true
+ },
  "flow.a3": {
   "src": "media/img/sci.food.balanced-diet.L5/flow.a3.webp",
+  "drawn": true
+ },
+ "flow.a4": {
+  "src": "media/img/sci.food.balanced-diet.L5/flow.a4.webp",
   "drawn": true
  },
  "flow.a5": {
@@ -85,6 +93,10 @@
  },
  "flow.e3": {
   "src": "media/img/sci.food.balanced-diet.L5/flow.e3.webp",
+  "drawn": true
+ },
+ "flow.p1": {
+  "src": "media/img/sci.food.balanced-diet.L5/flow.p1.webp",
   "drawn": true
  },
  "intro": {
@@ -305,6 +317,10 @@
  },
  "term.5": {
   "src": "media/img/sci.food.balanced-diet.L5/term.5.webp",
+  "drawn": true
+ },
+ "term.6": {
+  "src": "media/img/sci.food.balanced-diet.L5/term.6.webp",
   "drawn": true
  },
  "term.7": {

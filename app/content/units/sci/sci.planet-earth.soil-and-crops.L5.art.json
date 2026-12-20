@@ -75,6 +75,14 @@
   "src": "media/img/sci.planet-earth.soil-and-crops.L5/expl.9.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "flow.a1": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L5/flow.a1.webp",
+  "drawn": true
+ },
+ "flow.a2": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L5/flow.a2.webp",
+  "drawn": true
+ },
  "flow.a3": {
   "src": "media/img/sci.planet-earth.soil-and-crops.L5/flow.a3.webp",
   "drawn": true
@@ -251,6 +259,10 @@
   "src": "media/img/sci.planet-earth.soil-and-crops.L5/term.35.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "term.36": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L5/term.36.webp",
+  "drawn": true
+ },
  "term.37": {
   "src": "media/img/sci.planet-earth.soil-and-crops.L5/term.37.webp",
   "drawn": true
@@ -323,6 +335,10 @@
   "src": "media/img/sci.planet-earth.soil-and-crops.L5/term.52.webp",
   "drawn": true
  },
+ "term.53": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L5/term.53.webp",
+  "drawn": true
+ },
  "term.54": {
   "src": "media/img/sci.planet-earth.soil-and-crops.L5/term.54.webp",
   "drawn": true
@@ -359,8 +375,16 @@
   "src": "media/img/sci.planet-earth.soil-and-crops.L5/term.61.webp",
   "drawn": true
  },
+ "term.62": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L5/term.62.webp",
+  "drawn": true
+ },
  "term.63": {
   "src": "media/img/sci.planet-earth.soil-and-crops.L5/term.63.webp",
+  "drawn": true
+ },
+ "term.64": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L5/term.64.webp",
   "drawn": true
  },
  "term.65": {

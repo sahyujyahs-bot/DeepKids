@@ -83,12 +83,20 @@
   "src": "media/img/sci.ecology.populations.L5/flow.a6.webp",
   "drawn": true
  },
+ "flow.c1": {
+  "src": "media/img/sci.ecology.populations.L5/flow.c1.webp",
+  "drawn": true
+ },
  "flow.c2": {
   "src": "media/img/sci.ecology.populations.L5/flow.c2.webp",
   "drawn": true
  },
  "flow.e1": {
   "src": "media/img/sci.ecology.populations.L5/flow.e1.webp",
+  "drawn": true
+ },
+ "flow.e2": {
+  "src": "media/img/sci.ecology.populations.L5/flow.e2.webp",
   "drawn": true
  },
  "flow.p1": {

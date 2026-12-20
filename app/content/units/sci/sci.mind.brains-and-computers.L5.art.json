@@ -63,6 +63,10 @@
   "src": "media/img/sci.mind.brains-and-computers.L5/flow.a1.webp",
   "drawn": true
  },
+ "flow.a2": {
+  "src": "media/img/sci.mind.brains-and-computers.L5/flow.a2.webp",
+  "drawn": true
+ },
  "flow.c1": {
   "src": "media/img/sci.mind.brains-and-computers.L5/flow.c1.webp",
   "drawn": true
@@ -73,6 +77,10 @@
  },
  "flow.e2": {
   "src": "media/img/sci.mind.brains-and-computers.L5/flow.e2.webp",
+  "drawn": true
+ },
+ "flow.p1": {
+  "src": "media/img/sci.mind.brains-and-computers.L5/flow.p1.webp",
   "drawn": true
  },
  "intro": {

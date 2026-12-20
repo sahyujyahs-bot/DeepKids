@@ -63,6 +63,10 @@
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/flow.e1.webp",
   "drawn": true
  },
+ "flow.p1": {
+  "src": "media/img/sci.chemistry.chemistry-in-industry.L4/flow.p1.webp",
+  "drawn": true
+ },
  "intro": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/intro.webp",
   "drawn": true
@@ -223,8 +227,44 @@
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/term.15.webp",
   "drawn": true
  },
+ "term.16": {
+  "src": "media/img/sci.chemistry.chemistry-in-industry.L4/term.16.webp",
+  "drawn": true
+ },
+ "term.17": {
+  "src": "media/img/sci.chemistry.chemistry-in-industry.L4/term.17.webp",
+  "drawn": true
+ },
+ "term.18": {
+  "src": "media/img/sci.chemistry.chemistry-in-industry.L4/term.18.webp",
+  "drawn": true
+ },
+ "term.19": {
+  "src": "media/img/sci.chemistry.chemistry-in-industry.L4/term.19.webp",
+  "drawn": true
+ },
  "term.2": {
   "src": "media/img/sci.chemistry.chemistry-in-industry.L4/term.2.webp",
+  "drawn": true
+ },
+ "term.20": {
+  "src": "media/img/sci.chemistry.chemistry-in-industry.L4/term.20.webp",
+  "drawn": true
+ },
+ "term.21": {
+  "src": "media/img/sci.chemistry.chemistry-in-industry.L4/term.21.webp",
+  "drawn": true
+ },
+ "term.22": {
+  "src": "media/img/sci.chemistry.chemistry-in-industry.L4/term.22.webp",
+  "drawn": true
+ },
+ "term.23": {
+  "src": "media/img/sci.chemistry.chemistry-in-industry.L4/term.23.webp",
+  "drawn": true
+ },
+ "term.24": {
+  "src": "media/img/sci.chemistry.chemistry-in-industry.L4/term.24.webp",
   "drawn": true
  },
  "term.3": {
