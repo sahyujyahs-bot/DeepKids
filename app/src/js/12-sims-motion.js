@@ -861,7 +861,7 @@ SIMS["spinning-top"] = {
         .multiply(qTurn.clone().setFromAxisAngle(Y, s.psi / 8));
       const a = Y.clone().applyQuaternion(top.quaternion);
       axis.set(a.x * 3.4, 0.08 + a.y * 3.4, a.z * 3.4, a.x * 1.7, a.y * 1.7, a.z * 1.7);
-      axisName.position.set(a.x * 5.6, 0.2 + a.y * 5.6, a.z * 5.6);
+      axisName.position.set(a.x * 4.3 + 1, a.y * 4.3, a.z * 4.3); // beside the arrow, clear of the numbers at the top left
       hud.set([
         `Spin: ${motNum(s.w / (2 * Math.PI), s.w < 30 ? 1 : 0)} turns a second`,
         `${fell ? "Stood" : "Standing"} for: ${motNum(t)} s`,
