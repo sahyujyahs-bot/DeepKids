@@ -1,0 +1,70 @@
+{
+  "sci.sound.sound-moves": [
+    {
+      "id": "sound-jar",
+      "title": "A ticking watch in a jar",
+      "why": "Pump the air out of a jar and hear the tick fade: sound needs something to travel through."
+    },
+    {
+      "id": "sound-echo",
+      "title": "Clap and echo: how far is the wall?",
+      "why": "Move a wall and time the echo to see how far and how fast sound goes."
+    }
+  ],
+  "sci.sound.sources-of-sound": [
+    {
+      "id": "sound-what-shakes",
+      "title": "What is shaking when you hear a sound?",
+      "why": "Slow down a fork, a string, a tabla skin and a flute to see what shakes in each."
+    }
+  ],
+  "sci.electricity.special-materials": [
+    {
+      "id": "band-gaps",
+      "title": "Bands and gaps: who lets electricity through?",
+      "why": "See why copper, silicon and diamond carry current so differently, and why diamond is clear."
+    }
+  ],
+  "sci.order-chaos.entropy": [
+    {
+      "id": "entropy-mix",
+      "title": "Why mixing happens by itself",
+      "why": "Lift a divider between red and blue particles and see why mixed is the most likely state, not a rule."
+    }
+  ],
+  "sci.order-chaos.order-and-chaos": [
+    {
+      "id": "double-pendulum-twins",
+      "title": "Two pendulums, one tiny difference",
+      "why": "Two almost identical pendulums swing together, then part: a tiny difference can grow into a big one."
+    }
+  ],
+  "sci.states.phase-maps": [
+    {
+      "id": "cold-boil",
+      "title": "Boiling water that is not hot",
+      "why": "Lower the air pressure and water boils at lower and lower temperatures, as it does up a mountain."
+    }
+  ],
+  "sci.planet-earth.maps-and-directions": [
+    {
+      "id": "contour-hill",
+      "title": "A hill and its contour lines",
+      "why": "Raise the water on a hill to see how contour lines make a map and show steep and gentle slopes."
+    }
+  ],
+  "sci.states.properties-of-water": [
+    {
+      "id": "lake-in-winter",
+      "title": "A lake in winter",
+      "why": "Watch a lake cool and freeze from the top, because water is heaviest at 4 °C and ice floats."
+    }
+  ],
+  "sci.water.rainwater-harvesting": [
+    {
+      "id": "rooftop-rain",
+      "title": "Catching the rain from a roof",
+      "why": "Change the roof size and rainfall to see how many litres a tank can catch."
+    }
+  ]
+}
