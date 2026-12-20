@@ -992,16 +992,17 @@ SIMS["capacitor-flash"] = {
             : "Nothing is joined, but the plates keep their charge: one has extra electrons, the other is missing the same number. Nothing was added: the charge is separated, not added.",
       );
     };
-    S.slider("Plate size", [0.5, 1, 0.7, 0.05], "", (v) => {
-      side = v;
+    // joined to the cell, the cell holds the push and the charge changes; on their own the plates keep their charge and
+    // the push across them changes (pull them apart and it rises)
+    const reshape = (change) => {
+      const held = volts * farads();
+      change();
+      if (mode === "off") volts = Math.min(held / farads(), 4 * CAP_VOLTS);
       drawPlates();
       update();
-    });
-    S.slider("Gap between plates", [0.2, 0.7, 0.4, 0.05], "", (v) => {
-      gap = v;
-      drawPlates();
-      update();
-    });
+    };
+    S.slider("Plate size", [0.5, 1, 0.7, 0.05], "", (v) => reshape(() => (side = v)));
+    S.slider("Gap between plates", [0.2, 0.7, 0.4, 0.05], "", (v) => reshape(() => (gap = v)));
     S.buttons([
       ["Charge", () => setMode("charge")],
       ["Disconnect", () => setMode("off")],
