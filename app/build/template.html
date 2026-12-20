@@ -9,16 +9,12 @@
 <style>
 /* DeepKids: the one stylesheet for the app. Design tokens are in :root (see app/content/DESIGN.md). */
 :root {
-  /* the type scale: every text size in the app is one of these (app/build/check_type_scale.py checks it) */
+  /* the type scale: every text size in the app is one of these four (app/build/check_type_scale.py checks it) */
   --tap: 44px;
-  --fs-1: 11px;
-  --fs-2: 12px;
-  --fs-3: 14px;
-  --fs-4: 16px;
-  --fs-5: 18px;
-  --fs-6: 22px;
-  --fs-7: 28px;
-  --fs-8: 34px;
+  --fs-small: 12px;
+  --fs-body: 15px;
+  --fs-head: 20px;
+  --fs-title: 26px;
   --tangD: #d9661a;
   --forestD: #3f8559;
   --skyA: #cfefe0;
@@ -46,10 +42,8 @@
   --bad: #c2271d;
   --rule: #dce0ea;
   --margin: #d7372b;
-  --display: "Mukta", system-ui, sans-serif;
   --poster: "Rozha One", Georgia, serif;
   --body: "Mukta", system-ui, sans-serif;
-  --hand: "Mukta", system-ui, sans-serif;
   --r: 8px;
   --r-lg: 12px;
   --r-xl: 14px;
@@ -99,7 +93,7 @@ h1,
 h2,
 h3,
 h4 {
-  font-family: var(--display);
+  font-family: var(--body);
   font-weight: 600;
   line-height: 1.12;
   margin: 0;
@@ -118,10 +112,10 @@ p {
   color: var(--muted);
 }
 .sm {
-  font-size: var(--fs-3);
+  font-size: var(--fs-body);
 }
 .xs {
-  font-size: var(--fs-2);
+  font-size: var(--fs-small);
 }
 .row {
   display: flex;
@@ -285,13 +279,13 @@ p {
   padding-block: 10px;
 }
 .hello b {
-  font: 600 var(--fs-5) var(--display);
+  font: 600 var(--fs-head) var(--body);
   display: block;
   line-height: 1.1;
 }
 .hello span {
   display: block;
-  font-size: var(--fs-3);
+  font-size: var(--fs-body);
   color: var(--muted);
 }
 nav.nav {
@@ -301,8 +295,8 @@ nav.nav {
   transform: translateX(-50%);
   bottom: calc(12px + env(safe-area-inset-bottom, 0));
   display: flex;
-  gap: 4px;
-  padding: 7px;
+  gap: 2px;
+  padding: 7px 4px;
   border-radius: 26px;
   background: var(--surface);
   box-shadow: 0 14px 34px -12px rgba(43, 35, 64, 0.45);
@@ -320,7 +314,7 @@ nav.nav button {
   justify-items: center;
   align-content: center;
   gap: 1px;
-  font: 600 var(--fs-2) var(--display);
+  font: 600 var(--fs-small) var(--body);
 }
 nav.nav button .ico {
   width: 23px;
@@ -442,14 +436,14 @@ main {
   color: color-mix(in srgb, var(--c) 45%, var(--ink));
 }
 .focus h2 {
-  font-size: clamp(23px, 5.6vw, 29px);
+  font-size: var(--fs-title);
   padding-right: 70px;
 }
 .focus .who {
   display: flex;
   align-items: center;
   gap: 6px;
-  font-size: var(--fs-3);
+  font-size: var(--fs-body);
   font-weight: 700;
   color: var(--muted);
 }
@@ -465,7 +459,7 @@ main {
   overflow: hidden;
 }
 .donecard h2 {
-  font-size: var(--fs-7);
+  font-size: var(--fs-title);
   padding-right: 80px;
 }
 .donecard .mascot {
@@ -501,7 +495,7 @@ main {
   align-items: center;
 }
 .tr .t {
-  font: 600 var(--fs-3) var(--display);
+  font: 600 var(--fs-body) var(--body);
   color: var(--muted);
   text-align: right;
   line-height: 1.1;
@@ -509,7 +503,7 @@ main {
 }
 .tr .t small {
   margin-left: 3px;
-  font-size: var(--fs-1);
+  font-size: var(--fs-small);
 }
 .r-both .tcard .ic,
 .tcard.r-both .ic {
@@ -520,10 +514,10 @@ main {
   display: grid;
 }
 .tcard .m b {
-  font: 600 var(--fs-4) var(--display);
+  font: 600 var(--fs-body) var(--body);
 }
 .tcard .m span {
-  font-size: var(--fs-2);
+  font-size: var(--fs-small);
   color: var(--muted);
   font-weight: 700;
 }
@@ -551,7 +545,7 @@ main {
   content: "🌿 ";
 }
 .brkline {
-  font-size: var(--fs-3);
+  font-size: var(--fs-body);
   color: var(--muted);
   font-weight: 700;
   padding: 4px 14px;
@@ -605,10 +599,10 @@ main {
   transform: rotate(2.5deg);
 }
 .joke .q {
-  font: 600 var(--fs-5) / 1.25 var(--display);
+  font: 600 var(--fs-head) / 1.25 var(--body);
 }
 .joke .tap {
-  font-size: var(--fs-3);
+  font-size: var(--fs-body);
   font-weight: 800;
   opacity: 0.75;
 }
@@ -616,7 +610,7 @@ main {
   opacity: 0.85;
 }
 .joke .a {
-  font-size: var(--fs-4);
+  font-size: var(--fs-body);
   padding: 10px 14px;
   border-radius: 16px;
   background: rgba(255, 255, 255, 0.9);
@@ -634,7 +628,7 @@ main {
   box-shadow: var(--lift);
 }
 .daybadge {
-  font: 700 var(--fs-5) var(--display);
+  font: 700 var(--fs-head) var(--body);
   width: 52px;
   height: 52px;
   border-radius: 16px;
@@ -647,7 +641,7 @@ main {
 }
 .daybadge small {
   display: block;
-  font: 700 var(--fs-1) var(--body);
+  font: 700 var(--fs-small) var(--body);
   letter-spacing: 0.06em;
 }
 textarea.inp {
@@ -698,7 +692,7 @@ dialog.sheet::backdrop {
   padding-bottom: 10px;
 }
 .shead h3 {
-  font-size: var(--fs-5);
+  font-size: var(--fs-head);
   flex: 1;
   min-width: 0;
 }
@@ -750,10 +744,10 @@ dialog.sheet::backdrop {
   place-items: center;
 }
 .stage h2 {
-  font-size: clamp(23px, 5.8vw, 30px);
+  font-size: var(--fs-title);
 }
 .stage .body {
-  font-size: var(--fs-4);
+  font-size: var(--fs-body);
 }
 .stage .body > * + * {
   margin-top: 12px;
@@ -816,7 +810,7 @@ dialog.sheet::backdrop {
   gap: 6px;
 }
 .finish h2 {
-  font-size: var(--fs-8);
+  font-size: var(--fs-title);
 }
 .chero .mascot {
   position: absolute;
@@ -826,7 +820,7 @@ dialog.sheet::backdrop {
   height: 130px;
 }
 .chero p {
-  font-size: var(--fs-3);
+  font-size: var(--fs-body);
   font-weight: 500;
   max-width: 68%;
 }
@@ -837,7 +831,7 @@ dialog.sheet::backdrop {
   align-items: start;
 }
 .idea .k {
-  font: 700 var(--fs-5) var(--display);
+  font: 700 var(--fs-head) var(--body);
   width: 38px;
   height: 38px;
   border-radius: 13px;
@@ -865,7 +859,7 @@ dialog.sheet::backdrop {
   color: rgba(255, 255, 255, 0.85);
 }
 .qcard h2 {
-  font-size: clamp(23px, 5.8vw, 30px);
+  font-size: var(--fs-title);
 }
 .qcard p {
   color: rgba(255, 255, 255, 0.95);
@@ -889,7 +883,7 @@ dialog.sheet::backdrop {
 }
 .voice .say b {
   display: block;
-  font: 600 var(--fs-3) var(--display);
+  font: 600 var(--fs-body) var(--body);
   letter-spacing: 0.04em;
   text-transform: uppercase;
   color: color-mix(in srgb, var(--c) 55%, var(--ink));
@@ -904,7 +898,7 @@ dialog.sheet::backdrop {
   gap: 4px;
 }
 .mission b {
-  font: 600 var(--fs-4) var(--display);
+  font: 600 var(--fs-body) var(--body);
 }
 /* the big ideas of a topic: a turmeric note, ink text */
 .oneness {
@@ -914,7 +908,7 @@ dialog.sheet::backdrop {
   color: var(--ink);
 }
 .oneness p {
-  font: 600 var(--fs-5) / 1.4 var(--display);
+  font: 600 var(--fs-head) / 1.4 var(--body);
   margin-top: 6px;
 }
 .oneness .eyebrow {
@@ -957,7 +951,7 @@ dialog.sheet::backdrop {
   overflow-wrap: anywhere;
 }
 .shoprow b {
-  font-size: var(--fs-4);
+  font-size: var(--fs-body);
   line-height: 1.3;
 }
 /* a phone: the Shop button goes under the item's name, so the name has the full width */
@@ -983,7 +977,7 @@ dialog.sheet::backdrop {
   overflow-wrap: anywhere;
 }
 .taskrow b {
-  font-size: var(--fs-4);
+  font-size: var(--fs-body);
   line-height: 1.3;
 }
 .taskrow.done b {
@@ -1049,7 +1043,7 @@ dialog.sheet::backdrop {
   min-width: 100%;
 }
 .grid th {
-  font: 600 var(--fs-3) var(--display);
+  font: 600 var(--fs-body) var(--body);
   text-align: left;
   padding: 8px;
   background: var(--sunk);
@@ -1077,7 +1071,7 @@ dialog.sheet::backdrop {
   background: var(--sunk);
   padding: 8px 14px;
   font-weight: 800;
-  font-size: var(--fs-3);
+  font-size: var(--fs-body);
 }
 .token.sel {
   background: var(--sun);
@@ -1103,7 +1097,7 @@ dialog.sheet::backdrop {
 }
 .bucket b {
   width: 100%;
-  font: 600 var(--fs-3) var(--display);
+  font: 600 var(--fs-body) var(--body);
 }
 .pad {
   width: 100%;
@@ -1124,7 +1118,7 @@ dialog.sheet::backdrop {
   padding: 10px 12px;
   background: var(--sunk);
   text-align: left;
-  font-size: var(--fs-3);
+  font-size: var(--fs-body);
   font-weight: 800;
 }
 .mitem.sel {
@@ -1162,7 +1156,7 @@ dialog.sheet::backdrop {
   border-radius: 14px;
   display: grid;
   place-items: center;
-  font: 700 var(--fs-7) var(--display);
+  font: 700 var(--fs-title) var(--body);
   background: var(--surface);
   box-shadow: inset 0 0 0 2px var(--line);
 }
@@ -1210,7 +1204,7 @@ dialog.sheet::backdrop {
   border-radius: 11px;
   background: var(--surface);
   box-shadow: 0 3px 0 var(--line);
-  font: 600 var(--fs-4) var(--display);
+  font: 600 var(--fs-body) var(--body);
   padding: 0 6px;
 }
 .kb button.hit {
@@ -1226,14 +1220,14 @@ dialog.sheet::backdrop {
 }
 .kb button.w {
   min-width: 60px;
-  font-size: var(--fs-3);
+  font-size: var(--fs-body);
 }
 .tfq {
   border-radius: var(--r-xl);
   padding: 28px 22px;
   background: var(--aqua);
   color: #2b2340;
-  font: 600 var(--fs-6) / 1.3 var(--display);
+  font: 600 var(--fs-head) / 1.3 var(--body);
   text-align: center;
   min-height: 160px;
   display: grid;
@@ -1246,7 +1240,7 @@ dialog.sheet::backdrop {
 }
 .tfrow .btn {
   height: 58px;
-  font-size: var(--fs-5);
+  font-size: var(--fs-head);
 }
 .btn.no {
   background: var(--bad);
@@ -1262,7 +1256,7 @@ dialog.sheet::backdrop {
   background: var(--bad);
 }
 .score {
-  font: 700 60px var(--display);
+  font: 700 60px var(--body);
   text-align: center;
   color: var(--tang);
   line-height: 1;
@@ -1280,7 +1274,7 @@ dialog.sheet::backdrop {
   box-shadow:
     0 4px 0 var(--line),
     inset 0 0 0 2px var(--line);
-  font: 600 var(--fs-5) var(--display);
+  font: 600 var(--fs-head) var(--body);
 }
 .oddgrid button.right {
   background: var(--good);
@@ -1305,11 +1299,11 @@ dialog.sheet::backdrop {
   display: grid;
   justify-items: center;
   gap: 2px;
-  font: 600 var(--fs-2) var(--display);
+  font: 600 var(--fs-small) var(--body);
   color: var(--muted);
 }
 .day b {
-  font: 600 var(--fs-6) var(--display);
+  font: 600 var(--fs-head) var(--body);
   color: var(--ink);
 }
 .day[aria-pressed="true"] {
@@ -1338,7 +1332,7 @@ dialog.sheet::backdrop {
   left: 0;
   right: 0;
   border-top: 2px dotted var(--line);
-  font: 600 var(--fs-1) var(--display);
+  font: 600 var(--fs-small) var(--body);
   color: var(--muted);
   padding: 2px 0 0 10px;
 }
@@ -1353,7 +1347,7 @@ dialog.sheet::backdrop {
   position: absolute;
   border-radius: 12px;
   padding: 3px 8px;
-  font-size: var(--fs-2);
+  font-size: var(--fs-small);
   font-weight: 800;
   line-height: 1.3;
   overflow: hidden;
@@ -1386,7 +1380,7 @@ dialog.sheet::backdrop {
   border-radius: 12px;
   border: 0;
   background: var(--sunk);
-  font: 600 var(--fs-3) var(--display);
+  font: 600 var(--fs-body) var(--body);
 }
 .dpick button[aria-pressed="true"] {
   background: var(--c, var(--ink));
@@ -1398,7 +1392,7 @@ dialog.sheet::backdrop {
 }
 .field label,
 .field > span {
-  font: 600 var(--fs-3) var(--display);
+  font: 600 var(--fs-body) var(--body);
   color: var(--muted);
 }
 .fgrid {
@@ -1432,7 +1426,7 @@ dialog.sheet::backdrop {
   border-radius: 50%;
   display: grid;
   place-items: center;
-  font: 700 var(--fs-6) var(--display);
+  font: 700 var(--fs-head) var(--body);
   background: var(--surface);
   color: var(--ink);
   box-shadow:
@@ -1454,13 +1448,13 @@ dialog.sheet::backdrop {
   animation: bob 1.6s ease-in-out infinite;
 }
 .node .lbl {
-  font: 600 var(--fs-3) / 1.15 var(--display);
+  font: 600 var(--fs-body) / 1.15 var(--body);
   background: color-mix(in srgb, var(--bg) 85%, transparent);
   padding: 2px 6px;
   border-radius: 8px;
 }
 .node .sub {
-  font-size: var(--fs-2);
+  font-size: var(--fs-small);
   color: var(--muted);
   font-weight: 700;
 }
@@ -1478,7 +1472,7 @@ dialog.sheet::backdrop {
   box-shadow: var(--lift);
 }
 .unit .no {
-  font: 700 var(--fs-4) var(--display);
+  font: 700 var(--fs-body) var(--body);
   width: 44px;
   height: 44px;
   border-radius: 14px;
@@ -1526,10 +1520,10 @@ dialog.sheet::backdrop {
 }
 /* the light tiles: ink stars on a sunlit sky */
 .skyt b {
-  font: 600 var(--fs-5) var(--display);
+  font: 600 var(--fs-head) var(--body);
 }
 .skyt em {
-  font: 700 var(--fs-7) / 1 var(--display);
+  font: 700 var(--fs-title) / 1 var(--body);
   font-style: normal;
   color: color-mix(in srgb, var(--c) 75%, #000);
 }
@@ -1544,10 +1538,10 @@ dialog.sheet::backdrop {
   margin: 2px 0 4px;
 }
 .skyt span {
-  font: 700 var(--fs-3) / 1.3 var(--body);
+  font: 700 var(--fs-body) / 1.3 var(--body);
 }
 .skyt small {
-  font: 500 var(--fs-2) / 1.3 var(--body);
+  font: 500 var(--fs-small) / 1.3 var(--body);
   color: var(--muted);
 }
 .skyt .ln line {
@@ -1646,7 +1640,7 @@ dialog.sheet::backdrop {
     box-shadow: var(--shadow, 0 4px 18px rgba(43, 35, 64, 0.08));
   }
   .obsn {
-    font-size: var(--fs-6);
+    font-size: var(--fs-head);
   }
   .obsl {
     display: grid;
@@ -1662,7 +1656,7 @@ dialog.sheet::backdrop {
     font-weight: 600;
   }
   .obmain h1 {
-    font-size: clamp(34px, 3.2vw, 46px);
+    font-size: var(--fs-title);
   }
   .obrow {
     grid-template-columns: minmax(0, 1fr) auto;
@@ -1689,10 +1683,10 @@ dialog.sheet::backdrop {
     cursor: pointer;
   }
   .trackcard b {
-    font: 700 var(--fs-5) var(--body);
+    font: 700 var(--fs-head) var(--body);
   }
   .trackcard span {
-    font-size: var(--fs-3);
+    font-size: var(--fs-body);
     color: var(--muted);
   }
   .trackcard[aria-pressed="true"] {
@@ -1705,7 +1699,7 @@ dialog.sheet::backdrop {
   }
 }
 .ob h1 {
-  font-size: clamp(30px, 7.6vw, 42px);
+  font-size: var(--fs-title);
 }
 .choices {
   display: grid;
@@ -1717,11 +1711,11 @@ dialog.sheet::backdrop {
 }
 .choice b {
   display: block;
-  font: 700 var(--fs-5) var(--body) !important;
+  font: 700 var(--fs-head) var(--body) !important;
   color: var(--ink) !important;
 }
 .choice span {
-  font-size: var(--fs-3);
+  font-size: var(--fs-body);
   color: var(--muted);
 }
 .ages {
@@ -1734,7 +1728,7 @@ dialog.sheet::backdrop {
   border-radius: var(--r-btn);
   border: 1.5px solid var(--rule);
   background: var(--surface);
-  font: 700 var(--fs-6) var(--display);
+  font: 700 var(--fs-head) var(--body);
 }
 .ages button[aria-pressed="true"] {
   background: var(--ink);
@@ -1780,7 +1774,7 @@ dialog.mini::backdrop {
   color: var(--bg);
   padding: 12px 20px;
   border-radius: var(--r-btn);
-  font: 600 var(--fs-4) var(--body);
+  font: 600 var(--fs-body) var(--body);
   text-align: center;
   animation: rise 0.25s;
   max-width: calc(100% - 32px);
@@ -1802,7 +1796,7 @@ dialog.mini::backdrop {
 }
 /* a note: one quiet line on a soft track. Also what an empty list says */
 .note {
-  font: 500 var(--fs-3) / 1.45 var(--body);
+  font: 500 var(--fs-body) / 1.45 var(--body);
   color: var(--muted);
   padding: 12px 14px;
   border-radius: 14px;
@@ -1814,7 +1808,7 @@ dialog.mini::backdrop {
   }
   .wt {
     height: 47px;
-    font-size: var(--fs-6);
+    font-size: var(--fs-head);
   }
   .kb button {
     min-width: 27px;
@@ -1914,7 +1908,7 @@ dialog.mini::backdrop {
 }
 .tag {
   display: inline-block;
-  font: 700 var(--fs-1) var(--display);
+  font: 700 var(--fs-small) var(--body);
   letter-spacing: 0.06em;
   text-transform: uppercase;
   margin-right: 6px;
@@ -1967,7 +1961,7 @@ dialog.mini::backdrop {
   );
 }
 .trkchip {
-  font: 700 var(--fs-3) var(--body);
+  font: 700 var(--fs-body) var(--body);
   padding: 3px 10px;
   border-radius: 999px;
   background: color-mix(in srgb, var(--good) 16%, var(--surface));
@@ -1989,7 +1983,7 @@ dialog.mini::backdrop {
   gap: 8px;
 }
 .ys-top b {
-  font: 400 var(--fs-8) / 1 var(--poster);
+  font: 400 var(--fs-title) / 1 var(--poster);
 }
 .ysbar {
   position: relative;
@@ -2009,7 +2003,7 @@ dialog.mini::backdrop {
   position: relative;
   display: grid;
   place-items: center;
-  font: 700 var(--fs-1) var(--body);
+  font: 700 var(--fs-small) var(--body);
   color: var(--ink);
   border-left: 1px solid color-mix(in srgb, var(--ink) 12%, transparent);
 }
@@ -2021,7 +2015,7 @@ dialog.mini::backdrop {
   flex-wrap: wrap;
   gap: 6px 14px;
   justify-content: center;
-  font-size: var(--fs-3);
+  font-size: var(--fs-body);
 }
 .callegend span {
   display: inline-flex;
@@ -2082,7 +2076,7 @@ dialog.mini::backdrop {
   text-align: left;
   padding: 4px 0 4px 10px;
   border-left: 3px solid var(--c, var(--line));
-  font-size: var(--fs-4);
+  font-size: var(--fs-body);
 }
 .wrow.ok {
   color: var(--muted);
@@ -2098,7 +2092,7 @@ dialog.mini::backdrop {
   text-align: left;
   padding: 4px 0 4px 10px;
   border-left: 3px solid var(--c);
-  font-size: var(--fs-4);
+  font-size: var(--fs-body);
 }
 .haveready {
   margin: 4px 0 0;
@@ -2108,7 +2102,7 @@ dialog.mini::backdrop {
   background: linear-gradient(140deg, color-mix(in srgb, var(--peri) 35%, var(--surface)), var(--surface));
 }
 .nightbar b {
-  font: 600 var(--fs-4) var(--display);
+  font: 600 var(--fs-body) var(--body);
 }
 .whos {
   display: flex;
@@ -2120,7 +2114,7 @@ dialog.mini::backdrop {
   border-radius: 999px;
   height: 38px;
   padding: 0 14px;
-  font: 600 var(--fs-3) var(--display);
+  font: 600 var(--fs-body) var(--body);
   background: var(--sunk);
 }
 .whos button[aria-pressed="true"] {
@@ -2156,7 +2150,7 @@ dialog.mini::backdrop {
   border-radius: 18px;
   padding: 10px 14px;
   background: color-mix(in srgb, var(--sun) 30%, var(--surface));
-  font: 700 var(--fs-4) var(--body);
+  font: 700 var(--fs-body) var(--body);
   color: var(--ink);
   width: 100%;
 }
@@ -2197,7 +2191,7 @@ dialog.mini::backdrop {
   gap: 4px;
 }
 .mhead span {
-  font: 600 var(--fs-2) var(--display);
+  font: 600 var(--fs-small) var(--body);
   color: var(--muted);
   text-align: center;
 }
@@ -2218,7 +2212,7 @@ dialog.mini::backdrop {
   gap: 3px;
 }
 .mday b {
-  font: 600 var(--fs-3) var(--display);
+  font: 600 var(--fs-body) var(--body);
 }
 .mday.out {
   opacity: 0.35;
@@ -2256,7 +2250,7 @@ dialog.mini::backdrop {
   gap: 4px;
 }
 .quote p {
-  font: 600 var(--fs-5) / 1.35 var(--display);
+  font: 600 var(--fs-head) / 1.35 var(--body);
 }
 .thumbs {
   display: grid;
@@ -2282,7 +2276,7 @@ dialog.mini::backdrop {
   border-radius: 14px;
   background: var(--sunk);
   color: var(--muted);
-  font-size: var(--fs-2);
+  font-size: var(--fs-small);
 }
 .rcardj {
   border-radius: 18px;
@@ -2292,7 +2286,7 @@ dialog.mini::backdrop {
   gap: 2px;
 }
 .rcardj b {
-  font: 700 var(--fs-6) var(--display);
+  font: 700 var(--fs-head) var(--body);
 }
 .webans {
   display: flex;
@@ -2365,7 +2359,7 @@ dialog.mini::backdrop {
   border-radius: 13px;
   display: grid;
   place-items: center;
-  font: 700 var(--fs-4) var(--display);
+  font: 700 var(--fs-body) var(--body);
   background: color-mix(in srgb, var(--c) 14%, #fff);
   color: color-mix(in srgb, var(--c) 75%, #000);
 }
@@ -2380,7 +2374,7 @@ dialog.mini::backdrop {
   display: grid;
   grid-template-columns: auto 1fr;
   gap: 4px 14px;
-  font-size: var(--fs-3);
+  font-size: var(--fs-body);
 }
 .kv span {
   color: var(--muted);
@@ -2398,7 +2392,7 @@ dialog.mini::backdrop {
   color: inherit;
 }
 .libcard b {
-  font: 600 var(--fs-5) var(--display);
+  font: 600 var(--fs-head) var(--body);
 }
 .libcard .ico {
   width: 28px;
@@ -2418,7 +2412,7 @@ dialog.mini::backdrop {
   padding-left: 20px;
   display: grid;
   gap: 4px;
-  font-size: var(--fs-3);
+  font-size: var(--fs-body);
 }
 .dsteps li span,
 .dsteps li i {
@@ -2443,7 +2437,7 @@ dialog.mini::backdrop {
   background: color-mix(in srgb, var(--c) 18%, var(--surface));
 }
 .qn {
-  font: 700 var(--fs-5) var(--display);
+  font: 700 var(--fs-head) var(--body);
   color: color-mix(in srgb, var(--c) 60%, var(--ink));
   text-align: center;
 }
@@ -2461,7 +2455,7 @@ dialog.mini::backdrop {
 }
 .btn.big {
   height: 54px;
-  font-size: var(--fs-5);
+  font-size: var(--fs-head);
   border-radius: 16px !important;
 }
 .nudge {
@@ -2476,7 +2470,7 @@ dialog.mini::backdrop {
   border-radius: 18px;
   padding: 8px 14px;
   background: color-mix(in srgb, var(--peri) 22%, var(--surface));
-  font: 600 var(--fs-4) var(--display);
+  font: 600 var(--fs-body) var(--body);
   color: var(--ink);
 }
 .tt.compact {
@@ -2489,7 +2483,7 @@ dialog.mini::backdrop {
   height: 18px;
 }
 .tt.compact .tcard .m b {
-  font-size: var(--fs-4);
+  font-size: var(--fs-body);
 }
 .morebtn,
 .menurow {
@@ -2508,13 +2502,13 @@ dialog.mini::backdrop {
   font: inherit;
 }
 .morebtn span:first-of-type {
-  font: 600 var(--fs-5) var(--display);
+  font: 600 var(--fs-head) var(--body);
 }
 .morebtn .xs {
   grid-column: 2;
 }
 .menurow b {
-  font: 600 var(--fs-5) var(--display);
+  font: 600 var(--fs-head) var(--body);
 }
 .sec > .menurow + .menurow {
   margin-top: -2px;
@@ -2596,7 +2590,7 @@ dialog.mini::backdrop {
 }
 .vst {
   justify-self: start;
-  font-size: var(--fs-2);
+  font-size: var(--fs-small);
   font-weight: 600;
   padding: 3px 10px;
   border-radius: 99px;
@@ -2631,7 +2625,7 @@ dialog.mini::backdrop {
   flex: none;
 }
 .rescard .pill {
-  font-size: var(--fs-1);
+  font-size: var(--fs-small);
 }
 .calt {
   display: grid;
@@ -2640,7 +2634,7 @@ dialog.mini::backdrop {
   text-align: center;
 }
 .calt b {
-  font: 600 var(--fs-5) var(--display);
+  font: 600 var(--fs-head) var(--body);
 }
 /* Library card lists (resources, worth buying, watch): cards side by side where there is room, with space between */
 .grid2 {
@@ -2668,7 +2662,7 @@ dialog.mini::backdrop {
 .chip.xs {
   white-space: normal;
   max-width: 100%;
-  font-size: var(--fs-2);
+  font-size: var(--fs-small);
   padding: 5px 10px;
   min-height: 0;
   height: auto;
@@ -2702,11 +2696,11 @@ dialog.mini::backdrop {
   display: none;
 }
 .hub summary b {
-  font: 600 var(--fs-4) var(--display);
+  font: 600 var(--fs-body) var(--body);
 }
 .hub summary::after {
   content: "›";
-  font-size: var(--fs-6);
+  font-size: var(--fs-head);
   color: var(--muted);
   transition: transform 0.2s;
 }
@@ -2736,7 +2730,7 @@ dialog.mini::backdrop {
   border-radius: 99px;
   background: var(--surface);
   box-shadow: inset 0 0 0 1.5px var(--line);
-  font: 600 var(--fs-3) var(--display);
+  font: 600 var(--fs-body) var(--body);
   color: var(--ink);
 }
 .secchip .n {
@@ -2746,10 +2740,10 @@ dialog.mini::backdrop {
   height: 20px;
   border-radius: 50%;
   background: var(--sunk);
-  font-size: var(--fs-1);
+  font-size: var(--fs-small);
 }
 .secchip small {
-  font: 500 var(--fs-1) var(--body, inherit);
+  font: 500 var(--fs-small) var(--body, inherit);
   color: var(--muted);
 }
 .secchip.on {
@@ -2770,7 +2764,7 @@ dialog.mini::backdrop {
 }
 .hrow .t {
   min-width: 64px;
-  font: 600 var(--fs-3) var(--display);
+  font: 600 var(--fs-body) var(--body);
   color: var(--muted);
 }
 .src {
@@ -2781,10 +2775,10 @@ dialog.mini::backdrop {
   margin-bottom: 10px;
 }
 .src b {
-  font: 600 var(--fs-4) var(--display);
+  font: 600 var(--fs-body) var(--body);
 }
 .src span {
-  font-size: var(--fs-3);
+  font-size: var(--fs-body);
   opacity: 0.8;
 }
 .src.book {
@@ -2804,7 +2798,7 @@ dialog.mini::backdrop {
   background: var(--surface);
 }
 .spent b {
-  font: 600 var(--fs-6) var(--display);
+  font: 600 var(--fs-head) var(--body);
 }
 .readbtn {
   margin-left: auto;
@@ -2812,11 +2806,11 @@ dialog.mini::backdrop {
   border-radius: 99px;
   background: var(--surface);
   box-shadow: inset 0 0 0 1.5px var(--line);
-  font: 600 var(--fs-3) var(--display);
+  font: 600 var(--fs-body) var(--body);
   color: var(--ink);
 }
 .stage .kind {
-  font: 600 var(--fs-4) var(--display);
+  font: 600 var(--fs-body) var(--body);
   color: color-mix(in srgb, var(--c) 55%, var(--ink));
   display: flex;
   align-items: center;
@@ -2842,7 +2836,7 @@ dialog #voxbar {
   bottom: 20px;
 }
 #voxbar .vt {
-  font: 600 var(--fs-2) var(--display);
+  font: 600 var(--fs-small) var(--body);
   padding: 0 6px;
   white-space: nowrap;
   min-width: 0; /* on a narrow screen the label gives way, never the buttons */
@@ -2855,7 +2849,7 @@ dialog #voxbar {
   border-radius: 50%;
   background: rgba(255, 255, 255, 0.12);
   color: #fff;
-  font-size: var(--fs-4);
+  font-size: var(--fs-body);
   display: grid;
   place-items: center;
   flex: none;
@@ -2883,7 +2877,7 @@ dialog #voxbar {
   border-radius: 50%;
   display: grid;
   place-items: center;
-  font-size: var(--fs-2);
+  font-size: var(--fs-small);
   content: "•";
   background: var(--sunk);
   font-weight: 700;
@@ -2920,7 +2914,7 @@ dialog #voxbar {
   color: #24553a;
 }
 .pts .ans {
-  font-size: var(--fs-3);
+  font-size: var(--fs-body);
   padding: 6px 10px;
   border-radius: 10px;
   background: #e3f3ec;
@@ -2957,7 +2951,7 @@ dialog #voxbar {
 }
 .fws h4 {
   margin: 0;
-  font-size: var(--fs-4);
+  font-size: var(--fs-body);
 }
 ol.fq {
   margin: 4px 0;
@@ -2987,7 +2981,7 @@ ol.fq {
 }
 table.ftab {
   border-collapse: collapse;
-  font-size: var(--fs-3);
+  font-size: var(--fs-body);
 }
 table.ftab td,
 table.ftab th {
@@ -3004,7 +2998,7 @@ table.ftab th {
   max-width: 88%;
   padding: 10px 14px;
   border-radius: 18px;
-  font-size: var(--fs-4);
+  font-size: var(--fs-body);
   line-height: 1.4;
 }
 .bub.cl {
@@ -3063,7 +3057,7 @@ table.ftab th {
   place-items: center;
   background: rgba(43, 35, 64, 0.06);
   font-weight: 700;
-  font-size: var(--fs-3);
+  font-size: var(--fs-body);
   color: inherit;
   text-decoration: none;
 }
@@ -3081,17 +3075,17 @@ table.ftab th {
   gap: 2px;
 }
 .tile b {
-  font: 700 var(--fs-6) var(--display);
+  font: 700 var(--fs-head) var(--body);
 }
 .tile span {
-  font-size: var(--fs-2);
+  font-size: var(--fs-small);
   color: rgba(43, 35, 64, 0.65);
 }
 .tlegend {
   display: flex;
   flex-wrap: wrap;
   gap: 6px 14px;
-  font-size: var(--fs-3);
+  font-size: var(--fs-body);
   margin-bottom: 8px;
 }
 .tlegend span {
@@ -3118,7 +3112,7 @@ table.ftab th {
   left: -44px;
   right: 0;
   border-top: 1px solid rgba(43, 35, 64, 0.1);
-  font-size: var(--fs-1);
+  font-size: var(--fs-small);
   color: rgba(43, 35, 64, 0.55);
   transform: translateY(-1px);
   line-height: 0;
@@ -3166,7 +3160,7 @@ table.ftab th {
   left: 0;
   right: 0;
   text-align: center;
-  font-size: var(--fs-1);
+  font-size: var(--fs-small);
   color: rgba(43, 35, 64, 0.6);
 }
 .tx.on {
@@ -3183,7 +3177,7 @@ table.ftab th {
   pointer-events: none;
   background: #2b2340;
   color: #fff;
-  font-size: var(--fs-2);
+  font-size: var(--fs-small);
   line-height: 1.45;
   padding: 8px 10px;
   border-radius: 10px;
@@ -3217,7 +3211,7 @@ table.ftab th {
 table.rtab {
   border-collapse: collapse;
   width: 100%;
-  font-size: var(--fs-3);
+  font-size: var(--fs-body);
 }
 table.rtab th,
 table.rtab td {
@@ -3227,11 +3221,11 @@ table.rtab td {
   vertical-align: top;
 }
 table.rtab th {
-  font-size: var(--fs-2);
+  font-size: var(--fs-small);
   color: rgba(43, 35, 64, 0.65);
 }
 .grade {
-  font: 700 var(--fs-4) var(--display);
+  font: 700 var(--fs-body) var(--body);
   padding: 4px 12px;
   border-radius: 99px;
   background: #fff0c9;
@@ -3250,7 +3244,7 @@ table.rtab th {
   padding: 20px 8px;
 }
 .exdone h2 {
-  font-size: var(--fs-7);
+  font-size: var(--fs-title);
   margin: 0;
 }
 .exq {
@@ -3258,7 +3252,7 @@ table.rtab th {
   gap: 12px;
 }
 .exqt {
-  font: 600 var(--fs-6) / 1.35 var(--display);
+  font: 600 var(--fs-head) / 1.35 var(--body);
   margin: 4px 0;
 }
 .exopt {
@@ -3270,7 +3264,7 @@ table.rtab th {
   border-radius: 18px;
   border: 2px solid rgba(43, 35, 64, 0.12);
   background: var(--surface);
-  font-size: var(--fs-5);
+  font-size: var(--fs-head);
   min-height: 56px;
   cursor: pointer;
 }
@@ -3313,7 +3307,7 @@ table.rtab th {
   outline-offset: 1px;
 }
 .ask.exp {
-  font-size: var(--fs-4);
+  font-size: var(--fs-body);
   line-height: 1.5;
 }
 .zrow {
@@ -3349,10 +3343,10 @@ table.rtab th {
   color: inherit;
 }
 .iopt b {
-  font: 600 var(--fs-5) var(--display);
+  font: 600 var(--fs-head) var(--body);
 }
 .iopt span {
-  font-size: var(--fs-3);
+  font-size: var(--fs-body);
   color: rgba(43, 35, 64, 0.65);
 }
 .iopt.green {
@@ -3525,7 +3519,7 @@ button.card:active,
   min-height: 40px;
   max-height: 160px;
   padding: 9px 6px;
-  font-size: var(--fs-4);
+  font-size: var(--fs-body);
   box-shadow: none;
   outline: 0;
 }
@@ -3543,7 +3537,7 @@ button.card:active,
   min-height: 96px;
   max-height: 240px;
   padding: 8px;
-  font-size: var(--fs-5);
+  font-size: var(--fs-head);
   line-height: 1.45;
 }
 .composer .cbtn,
@@ -3613,7 +3607,7 @@ button.card:active,
   border-radius: 999px;
   background: linear-gradient(90deg, #ece8fb, #f7f3e8);
   color: var(--peri);
-  font: 600 var(--fs-4) var(--body);
+  font: 600 var(--fs-body) var(--body);
   text-align: left;
   cursor: pointer;
 }
@@ -3630,7 +3624,7 @@ button.card:active,
   border-radius: 999px;
   background: var(--sun);
   color: var(--onbright);
-  font-size: var(--fs-3);
+  font-size: var(--fs-body);
   font-weight: 700;
 }
 /* Add by hand: a grid of kinds, then only the fields that kind needs */
@@ -3685,7 +3679,7 @@ button.card:active,
   z-index: 9999;
   pointer-events: none;
   transform: translate(-50%, -50%);
-  font: 700 var(--fs-4) var(--display);
+  font: 700 var(--fs-body) var(--body);
   color: var(--forest);
   background: #fff;
   padding: 6px 12px;
@@ -3756,7 +3750,7 @@ button.card:active,
   object-fit: contain;
 }
 .cemo {
-  font-size: var(--fs-8);
+  font-size: var(--fs-title);
 }
 .thingm {
   display: grid;
@@ -3789,7 +3783,7 @@ button.card:active,
   gap: 2px;
 }
 .lrow b {
-  font: 600 var(--fs-3) / 1.3 var(--body);
+  font: 600 var(--fs-body) / 1.3 var(--body);
 }
 @media (min-width: 700px) {
   .shelfgrid {
@@ -3830,11 +3824,11 @@ button.card:active,
 .upplay {
   position: absolute;
   color: #fff;
-  font-size: var(--fs-7);
+  font-size: var(--fs-title);
   text-shadow: 0 1px 4px #0008;
 }
 .upfile {
-  font: 700 var(--fs-4) var(--body);
+  font: 700 var(--fs-body) var(--body);
   color: var(--muted);
 }
 .foldhead {
@@ -3852,14 +3846,14 @@ button.card:active,
   display: none;
 }
 .sgrp summary b {
-  font: 600 var(--fs-5) var(--display);
+  font: 600 var(--fs-head) var(--body);
 }
 .sgrp summary::after {
   content: "›";
   position: absolute;
   right: 18px;
   top: 16px;
-  font-size: var(--fs-6);
+  font-size: var(--fs-head);
   transition: transform 0.2s;
   color: rgba(43, 35, 64, 0.4);
 }
@@ -3890,7 +3884,7 @@ button.card:active,
   position: absolute;
   right: -4px;
   top: -6px;
-  font-size: var(--fs-2);
+  font-size: var(--fs-small);
   background: #fff;
   border-radius: 50%;
   width: 18px;
@@ -3917,7 +3911,7 @@ button.card:active,
   border: 2px dashed rgba(43, 35, 64, 0.15);
 }
 .needai > .lk {
-  font-size: var(--fs-6);
+  font-size: var(--fs-head);
 }
 .needai > div {
   flex: 1;
@@ -3928,7 +3922,7 @@ button.card:active,
   gap: 8px;
   padding-left: 0;
   list-style: none;
-  font-size: var(--fs-4);
+  font-size: var(--fs-body);
 }
 .pluslist li {
   padding: 10px 12px;
@@ -3946,10 +3940,10 @@ button.card:active,
   background: var(--surface);
 }
 .trow b {
-  font: 600 var(--fs-4) var(--display);
+  font: 600 var(--fs-body) var(--body);
 }
 .tic {
-  font-size: var(--fs-6);
+  font-size: var(--fs-head);
   flex: none;
 }
 .qlist {
@@ -3967,7 +3961,7 @@ button.card:active,
   transition: box-shadow 0.15s;
 }
 .qrow2 b {
-  font: 600 var(--fs-4) var(--display);
+  font: 600 var(--fs-body) var(--body);
 }
 .qtitle {
   min-width: 0;
@@ -3994,7 +3988,7 @@ button.card:active,
 }
 .daydrag .t .dh {
   display: block;
-  font-size: var(--fs-5);
+  font-size: var(--fs-head);
   line-height: 1;
   margin-bottom: 4px;
 }
@@ -4005,7 +3999,7 @@ button.card:active,
 .dh {
   touch-action: none;
   cursor: grab;
-  font-size: var(--fs-6);
+  font-size: var(--fs-head);
   padding: 8px 6px;
   color: var(--muted);
   user-select: none;
@@ -4014,7 +4008,7 @@ button.card:active,
 .iconbtn.qb {
   width: var(--tap);
   height: var(--tap);
-  font-size: var(--fs-2);
+  font-size: var(--fs-small);
 }
 .qpick {
   display: inline-flex;
@@ -4051,7 +4045,7 @@ button.card:active,
   background: 0 0;
   border: 0;
   padding: 6px 0 0;
-  font: 600 var(--fs-3) var(--body, system-ui);
+  font: 600 var(--fs-body) var(--body, system-ui);
   color: var(--ink, #2b2340);
   opacity: 0.7;
   cursor: pointer;
@@ -4071,7 +4065,7 @@ button.card:active,
   display: inline-flex;
   gap: 5px;
   align-items: center;
-  font-size: var(--fs-2);
+  font-size: var(--fs-small);
   padding: 4px 10px;
   border-radius: 999px;
 }
@@ -4105,7 +4099,7 @@ button.card:active,
   text-align: left;
 }
 .addpick .e {
-  font-size: var(--fs-6);
+  font-size: var(--fs-head);
 }
 .addpick .m {
   display: grid;
@@ -4162,7 +4156,7 @@ button.card:active,
 .wft {
   border-collapse: collapse;
   width: 100%;
-  font-size: var(--fs-3);
+  font-size: var(--fs-body);
   margin: 6px 0;
 }
 .wft td,
@@ -4184,7 +4178,7 @@ button.card:active,
   border-top: 1px solid var(--line);
 }
 .pws b {
-  font: 600 var(--fs-4) var(--display);
+  font: 600 var(--fs-body) var(--body);
 }
 .wsframe {
   width: 100%;
@@ -4195,11 +4189,11 @@ button.card:active,
   margin-top: 8px;
 }
 .story h2 {
-  font: 600 var(--fs-6) / 1.2 var(--display);
+  font: 600 var(--fs-head) / 1.2 var(--body);
   margin: 0 0 10px;
 }
 .story p {
-  font: var(--fs-4) / 1.7 var(--body);
+  font: var(--fs-body) / 1.7 var(--body);
   margin: 0 0 12px;
 }
 .story p.first::first-letter {
@@ -4212,7 +4206,7 @@ button.card:active,
 .storyask {
   border-top: 1px solid var(--line);
   padding-top: 8px;
-  font-size: var(--fs-3);
+  font-size: var(--fs-body);
 }
 .trow .no,
 .topic .no {
@@ -4244,7 +4238,7 @@ button.card:active,
   min-width: 0;
 }
 .chero h1 {
-  font-size: var(--fs-7);
+  font-size: var(--fs-title);
   max-width: 72%;
   overflow-wrap: anywhere;
 }
@@ -4278,7 +4272,7 @@ button.card:active,
   border: 0;
   border-radius: 999px;
   padding: 10px 14px;
-  font: 700 var(--fs-3) var(--body);
+  font: 700 var(--fs-body) var(--body);
   background: #2b2340;
   color: #fff;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
@@ -4323,7 +4317,7 @@ button.card:active,
 .dked textarea {
   width: 100%;
   box-sizing: border-box;
-  font: var(--fs-4) / 1.45 var(--body);
+  font: var(--fs-body) / 1.45 var(--body);
   border: 2px solid #e6dfd2;
   border-radius: 12px;
   padding: 10px;
@@ -4340,7 +4334,7 @@ html:has(.fxdlg[open]) {
   border-radius: 50%;
   background: var(--sunk);
   color: var(--ink);
-  font: 700 var(--fs-4) var(--body);
+  font: 700 var(--fs-body) var(--body);
   flex: none;
 }
 .fximg {
@@ -4380,7 +4374,7 @@ html:has(.fxdlg[open]) {
   bottom: 0;
   max-width: 100%;
   padding: 2px 8px;
-  font-size: var(--fs-1);
+  font-size: var(--fs-small);
   line-height: 1.4;
   color: #fff;
   background: #0008;
@@ -4404,18 +4398,18 @@ html:has(.fxdlg[open]) {
   align-content: start;
 }
 .fxtxt h1 {
-  font-size: var(--fs-7);
+  font-size: var(--fs-title);
 }
 .fxtxt h2 {
-  font-size: var(--fs-6);
+  font-size: var(--fs-head);
 }
 .fxtxt h3 {
-  font-size: var(--fs-5);
+  font-size: var(--fs-head);
   margin-top: 6px;
 }
 .fxtxt p,
 .fxtxt li {
-  font-size: var(--fs-5);
+  font-size: var(--fs-head);
   line-height: 1.55;
 }
 .fxtxt ul {
@@ -4427,28 +4421,28 @@ html:has(.fxdlg[open]) {
 .fxsm,
 .fxtxt .fxsm,
 .fxtxt .fxsm li {
-  font-size: var(--fs-3);
+  font-size: var(--fs-body);
   color: var(--muted);
 }
 .fxhint {
-  font-size: var(--fs-3) !important;
+  font-size: var(--fs-body) !important;
   color: var(--muted);
   text-align: center;
 }
 .fxstory p {
   font:
-    500 var(--fs-5) / 1.7 Georgia,
+    500 var(--fs-head) / 1.7 Georgia,
     "Iowan Old Style",
     serif;
 }
 .fxkid {
-  font: 600 var(--fs-6) / 1.45 var(--display);
+  font: 600 var(--fs-head) / 1.45 var(--body);
 }
 .fxpo {
   background: var(--sunk);
   border-radius: 14px;
   padding: 10px 12px;
-  font-size: var(--fs-4) !important;
+  font-size: var(--fs-body) !important;
 }
 .fxadult {
   background: color-mix(in srgb, var(--gum) 25%, var(--surface));
@@ -4472,7 +4466,7 @@ html:has(.fxdlg[open]) {
   border-radius: var(--r-btn);
   background: var(--margin);
   color: #fff;
-  font: 700 var(--fs-4) var(--body);
+  font: 700 var(--fs-body) var(--body);
   text-decoration: none;
 }
 .fxb[aria-pressed="false"] {
@@ -4522,7 +4516,7 @@ html:has(.fxdlg[open]) {
   padding-left: 1.2em;
   display: grid;
   gap: 4px;
-  font-size: var(--fs-4);
+  font-size: var(--fs-body);
   line-height: 1.4;
 }
 .fxcats {
@@ -4534,7 +4528,7 @@ html:has(.fxdlg[open]) {
   padding: 6px 12px;
   border-radius: 99px;
   background: color-mix(in srgb, var(--aqua) 16%, var(--surface));
-  font-size: var(--fs-3);
+  font-size: var(--fs-body);
 }
 .fxtwo {
   display: grid;
@@ -4552,7 +4546,7 @@ html:has(.fxdlg[open]) {
   list-style: upper-alpha;
 }
 .fxlook summary {
-  font: 700 var(--fs-3) var(--body);
+  font: 700 var(--fs-body) var(--body);
   color: var(--aqua);
   cursor: pointer;
 }
@@ -4580,10 +4574,10 @@ html:has(.fxdlg[open]) {
   align-content: center;
 }
 .fxflip h2 {
-  font-size: var(--fs-7);
+  font-size: var(--fs-title);
 }
 .fxflip p {
-  font-size: var(--fs-5);
+  font-size: var(--fs-head);
 }
 .fxlistv {
   display: grid;
@@ -4609,7 +4603,7 @@ html:has(.fxdlg[open]) {
 }
 .fxjoke .fxbk2 {
   display: none;
-  font: 600 var(--fs-6) var(--display);
+  font: 600 var(--fs-head) var(--body);
   color: var(--tangD);
 }
 .fxjoke.on .fxbk2 {
@@ -4623,7 +4617,7 @@ html:has(.fxdlg[open]) {
   gap: 8px;
 }
 .fxqq {
-  font: 700 var(--fs-5) / 1.4 var(--body) !important;
+  font: 700 var(--fs-head) / 1.4 var(--body) !important;
 }
 .fxopt {
   text-align: left;
@@ -4631,7 +4625,7 @@ html:has(.fxdlg[open]) {
   background: var(--surface);
   border-radius: var(--r-lg);
   padding: 11px 14px;
-  font: 600 var(--fs-4) var(--body);
+  font: 600 var(--fs-body) var(--body);
 }
 .fxopt.ok {
   border-color: var(--good);
@@ -4650,7 +4644,7 @@ input.fxin {
   border: 1.5px solid var(--rule);
   border-radius: var(--r);
   padding: 11px 14px;
-  font: 600 var(--fs-4) var(--body);
+  font: 600 var(--fs-body) var(--body);
   background: var(--surface);
   box-shadow: none;
   flex: none;
@@ -4676,7 +4670,7 @@ input.fxin {
   position: absolute;
   margin: 0 0 4px 4px;
   color: #fff;
-  font: 600 var(--fs-1) var(--body);
+  font: 600 var(--fs-small) var(--body);
   pointer-events: none;
   white-space: nowrap;
 }
@@ -4733,7 +4727,7 @@ input.fxin {
   background: var(--surface);
   color: var(--ink);
   box-shadow: var(--lift);
-  font: 700 var(--fs-4) / 1 var(--body);
+  font: 700 var(--fs-body) / 1 var(--body);
   cursor: pointer;
 }
 .fxfab.lift .iam {
@@ -4766,12 +4760,12 @@ body.ai-locked .fxfab .iam::after {
   position: absolute;
   right: -4px;
   bottom: -2px;
-  font-size: var(--fs-5);
+  font-size: var(--fs-head);
 }
 .iamtag {
   background: var(--ink);
   color: #fff;
-  font: 700 var(--fs-2) var(--body);
+  font: 700 var(--fs-small) var(--body);
   border-radius: 999px;
   padding: 1px 10px;
 }
@@ -4927,7 +4921,7 @@ dialog .fxfab {
 }
 .fxchead .fxsm {
   flex: 1;
-  font-size: var(--fs-3);
+  font-size: var(--fs-body);
 }
 .tutoffer {
   position: fixed;
@@ -4971,7 +4965,7 @@ dialog .fxfab {
   max-width: 85%;
   padding: 10px 14px;
   border-radius: 18px;
-  font-size: var(--fs-4);
+  font-size: var(--fs-body);
   line-height: 1.5;
   white-space: pre-wrap;
 }
@@ -5012,7 +5006,7 @@ body:has(#fxTutor[open]) #fxFab {
   border-radius: 16px;
   padding: 10px 12px;
   resize: none;
-  font: 600 var(--fs-4) var(--body);
+  font: 600 var(--fs-body) var(--body);
   background: var(--surface);
 }
 .fxcin .fxb {
@@ -5035,7 +5029,7 @@ body:has(#fxTutor[open]) #fxFab {
   background: var(--surface);
   border-radius: 16px;
   padding: 12px 14px;
-  font-size: var(--fs-4);
+  font-size: var(--fs-body);
   box-shadow: var(--lift);
 }
 .fxneed a {
@@ -5054,7 +5048,7 @@ body:has(#fxTutor[open]) #fxFab {
   min-height: 96px;
   border-radius: 14px;
   padding: 10px;
-  font: 700 var(--fs-3) / 1.3 var(--body);
+  font: 700 var(--fs-body) / 1.3 var(--body);
   background: hsl(var(--h) 80% 93%);
   border: 2px solid hsl(var(--h) 55% 75%);
   display: grid;
@@ -5087,11 +5081,11 @@ body:has(#fxTutor[open]) #fxFab {
   min-height: 44px;
   border-radius: 50%;
   padding: 0;
-  font-size: var(--fs-6);
+  font-size: var(--fs-head);
 }
 .fxpieces.board .fxpc {
   min-height: 120px;
-  font-size: var(--fs-4);
+  font-size: var(--fs-body);
 }
 .fxcount {
   display: grid;
@@ -5105,7 +5099,7 @@ body:has(#fxTutor[open]) #fxFab {
 }
 .fxclab {
   min-width: 64px;
-  font: 700 var(--fs-3) var(--body);
+  font: 700 var(--fs-body) var(--body);
   color: var(--muted);
 }
 .fxcdots {
@@ -5182,7 +5176,7 @@ body:has(#fxTutor[open]) #fxFab {
   fill: var(--sun);
 }
 .fxbtxt {
-  font: 700 var(--fs-1) var(--body);
+  font: 700 var(--fs-small) var(--body);
   fill: var(--muted);
 }
 .fxwork {
@@ -5191,7 +5185,7 @@ body:has(#fxTutor[open]) #fxFab {
   padding: 10px 18px;
   text-align: right;
   font:
-    700 var(--fs-8) ui-monospace,
+    700 var(--fs-title) ui-monospace,
     "SFMono-Regular",
     Menlo,
     monospace;
@@ -5206,7 +5200,7 @@ body:has(#fxTutor[open]) #fxFab {
   color: var(--good);
 }
 .fxct {
-  font: 700 var(--fs-4) var(--display) !important;
+  font: 700 var(--fs-body) var(--body) !important;
   margin-bottom: 6px;
 }
 .fxsvgw {
@@ -5239,7 +5233,7 @@ body:has(#fxTutor[open]) #fxFab {
   gap: 6px;
 }
 .fxpie li {
-  font-size: var(--fs-3) !important;
+  font-size: var(--fs-body) !important;
 }
 .fxpie i {
   display: inline-block;
@@ -5255,7 +5249,7 @@ body:has(#fxTutor[open]) #fxFab {
 .fxtbl table {
   border-collapse: collapse;
   width: 100%;
-  font-size: var(--fs-2);
+  font-size: var(--fs-small);
   table-layout: fixed;
 }
 .fxtbl th,
@@ -5267,7 +5261,7 @@ body:has(#fxTutor[open]) #fxFab {
 }
 .fxtbl th {
   background: var(--sunk);
-  font-size: var(--fs-1);
+  font-size: var(--fs-small);
   overflow-wrap: normal;
 }
 .fxvid {
@@ -5331,7 +5325,7 @@ body:has(#fxTutor[open]) #fxFab {
 }
 .fxpic .fxat p,
 .fxtr .fxat p {
-  font-size: var(--fs-1);
+  font-size: var(--fs-small);
 }
 .fxat p {
   margin: 0;
@@ -5345,11 +5339,11 @@ body:has(#fxTutor[open]) #fxFab {
   fill: var(--sun);
 }
 .fxnt {
-  font: 700 var(--fs-2) var(--body);
+  font: 700 var(--fs-small) var(--body);
   fill: var(--ink);
 }
 .fxmt {
-  font: 700 var(--fs-4) var(--body);
+  font: 700 var(--fs-body) var(--body);
   fill: var(--ink);
 }
 .fxe {
@@ -5363,11 +5357,11 @@ body:has(#fxTutor[open]) #fxFab {
   stroke-width: 2;
 }
 .fxop {
-  font: 700 var(--fs-6) var(--body);
+  font: 700 var(--fs-head) var(--body);
   color: var(--muted);
 }
 .fxmove {
-  font: 700 var(--fs-1) / 1.3 var(--body);
+  font: 700 var(--fs-small) / 1.3 var(--body);
   color: var(--muted);
   max-width: 90px;
   text-align: center;
@@ -5377,7 +5371,7 @@ body:has(#fxTutor[open]) #fxFab {
 }
 .fxeqf {
   margin: 0;
-  font: 700 var(--fs-5) / 1.5 var(--body);
+  font: 700 var(--fs-head) / 1.5 var(--body);
   color: var(--ink);
 }
 .fxaudio {
@@ -5396,11 +5390,11 @@ body:has(#fxTutor[open]) #fxFab {
   box-shadow: var(--lift);
 }
 .fxsec p {
-  font: 600 var(--fs-5) / 1.5 var(--display) !important;
+  font: 600 var(--fs-head) / 1.5 var(--body) !important;
 }
 .fxchd {
   display: block;
-  font: 600 var(--fs-3) var(--body);
+  font: 600 var(--fs-body) var(--body);
   color: var(--tangD);
 }
 .fxsheet {
@@ -5411,7 +5405,7 @@ body:has(#fxTutor[open]) #fxFab {
 }
 .fxsheet pre {
   white-space: pre-wrap;
-  font-size: var(--fs-2);
+  font-size: var(--fs-small);
 }
 .fxexp {
   width: 100%;
@@ -5456,13 +5450,13 @@ body:has(#fxTutor[open]) #fxFab {
   max-height: none;
 }
 .fxsetrow figcaption {
-  font: 700 var(--fs-4) / 1.35 var(--body);
+  font: 700 var(--fs-body) / 1.35 var(--body);
 }
 .fxrefn {
   background: color-mix(in srgb, var(--sun) 30%, var(--surface));
   border-radius: 12px;
   padding: 9px 12px;
-  font: 700 var(--fs-4) var(--body) !important;
+  font: 700 var(--fs-body) var(--body) !important;
 }
 .fxrefn.ok {
   background: color-mix(in srgb, var(--good) 18%, var(--surface));
@@ -5475,14 +5469,14 @@ body:has(#fxTutor[open]) #fxFab {
   border-radius: 999px;
   background: color-mix(in srgb, var(--kc) 16%, var(--surface));
   color: color-mix(in srgb, var(--kc) 75%, #000);
-  font: 600 var(--fs-3) var(--body);
+  font: 600 var(--fs-body) var(--body);
   white-space: nowrap;
 }
 .fxroots .fxvoice b {
   color: #b0638c;
 }
 .fxcredit {
-  font-size: var(--fs-1);
+  font-size: var(--fs-small);
   opacity: 0.7;
   margin-top: 4px;
 }
@@ -5500,7 +5494,7 @@ body.ai-locked [data-fx="photo"]::after {
 }
 body {
   -webkit-font-smoothing: antialiased;
-  font: 400 var(--fs-5) / 1.55 var(--body);
+  font: 400 var(--fs-head) / 1.55 var(--body);
   color: var(--ink);
   background: var(--bg);
 }
@@ -5518,11 +5512,11 @@ strong {
   font-weight: 700;
 }
 .sech h3 {
-  font: 700 var(--fs-5) var(--body);
+  font: 700 var(--fs-head) var(--body);
 }
 .eyebrow,
 .fxeb {
-  font: 600 var(--fs-3) / 1.3 var(--body) !important;
+  font: 600 var(--fs-body) / 1.3 var(--body) !important;
   letter-spacing: 0 !important;
   text-transform: none !important;
   color: var(--muted) !important;
@@ -5589,7 +5583,7 @@ strong {
 }
 .tr .t,
 .tr .num {
-  font: 500 var(--fs-3) var(--body) !important;
+  font: 500 var(--fs-body) var(--body) !important;
   color: var(--muted);
 }
 /* ---- Shared components: each one is defined once, here (app/content/DESIGN.md, "Components") ---- */
@@ -5608,7 +5602,7 @@ strong {
   color: #fff;
   border-radius: var(--r-btn) !important;
   box-shadow: none !important;
-  font: 700 var(--fs-5) var(--body) !important;
+  font: 700 var(--fs-head) var(--body) !important;
   letter-spacing: 0.01em;
   background: var(--margin);
   transition:
@@ -5621,12 +5615,12 @@ strong {
 .btn.sm {
   min-height: 44px;
   padding: 5px 16px;
-  font-size: var(--fs-4) !important;
+  font-size: var(--fs-body) !important;
 }
 .btn.xs {
   min-height: var(--tap);
   padding: 4px 12px;
-  font-size: var(--fs-3) !important;
+  font-size: var(--fs-body) !important;
 }
 .btn.wide {
   flex: 1;
@@ -5649,7 +5643,7 @@ strong {
   background: 0 0;
   border: 0;
   padding: 0;
-  font: 600 var(--fs-4) var(--display);
+  font: 600 var(--fs-body) var(--body);
   color: var(--aqua);
   font-weight: 700;
   text-decoration: underline;
@@ -5663,7 +5657,7 @@ strong {
   white-space: nowrap;
   max-width: 100%;
   border-radius: 999px !important;
-  font: 600 var(--fs-3) var(--body) !important;
+  font: 600 var(--fs-body) var(--body) !important;
   background: var(--surface) !important;
   border: 1.5px solid var(--rule);
   color: var(--ink);
@@ -5676,7 +5670,7 @@ strong {
   color: var(--muted);
   white-space: nowrap;
   border-radius: 999px !important;
-  font: 600 var(--fs-3) var(--body) !important;
+  font: 600 var(--fs-body) var(--body) !important;
 }
 .pill.completed {
   background: var(--aqua) !important;
@@ -5704,7 +5698,7 @@ strong {
   padding: 0 16px;
   white-space: nowrap;
   border-radius: 11px !important;
-  font: 600 var(--fs-4) var(--body) !important;
+  font: 600 var(--fs-body) var(--body) !important;
   border: 0 !important;
   box-shadow: none !important;
   background: 0 0 !important;
@@ -5730,7 +5724,7 @@ strong {
   font-weight: 700;
   border-radius: var(--r) !important;
   border: 1.5px solid var(--rule) !important;
-  font: 500 var(--fs-5) var(--body) !important;
+  font: 500 var(--fs-head) var(--body) !important;
 }
 .inp:focus {
   outline: 2.5px solid var(--sun);
@@ -5764,7 +5758,7 @@ header.top .iconbtn {
   border-radius: 0 !important;
 }
 .nav button {
-  font: 600 var(--fs-3) var(--body) !important;
+  font: 600 var(--fs-body) var(--body) !important;
   border-radius: 0 !important;
   background: 0 0 !important;
 }
@@ -5818,11 +5812,11 @@ header.top .iconbtn {
 header.top .hello b {
   font-family: var(--poster) !important;
   font-weight: 400 !important;
-  font-size: var(--fs-6) !important;
+  font-size: var(--fs-head) !important;
 }
 .tcard b,
 .menurow b {
-  font: 700 var(--fs-5) / 1.25 var(--body) !important;
+  font: 700 var(--fs-head) / 1.25 var(--body) !important;
 }
 .menurow .ic {
   background: var(--sunbg) !important;
@@ -5864,7 +5858,7 @@ header.top .hello b {
   gap: 3px;
 }
 .fxcont b {
-  font: 700 var(--fs-5) / 1.2 var(--body);
+  font: 700 var(--fs-head) / 1.2 var(--body);
 }
 .fxbar {
   flex: 1;
@@ -5975,7 +5969,7 @@ header.top #snd {
 .fxempty p {
   margin: 0;
   padding: 10px 12px;
-  font: 500 var(--fs-3) var(--body) !important;
+  font: 500 var(--fs-body) var(--body) !important;
   color: var(--muted);
 }
 .ob .choice {
@@ -6011,7 +6005,7 @@ header.top #snd {
   border-radius: 18px;
 }
 .fxslide2 h2 {
-  font-size: var(--fs-7);
+  font-size: var(--fs-title);
   margin: 4px 0 0;
   padding: 0;
 }
@@ -6037,13 +6031,13 @@ header.top #snd {
   border-left: 1.5px solid color-mix(in srgb, var(--sun) 55%, transparent);
 }
 .fxpts b {
-  font: 700 var(--fs-1) / 1.2 var(--body);
+  font: 700 var(--fs-small) / 1.2 var(--body);
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--tang);
 }
 .fxpts span {
-  font: 500 var(--fs-3) / 1.35 var(--body);
+  font: 500 var(--fs-body) / 1.35 var(--body);
   color: var(--ink);
 }
 .fxdots {
@@ -6093,7 +6087,7 @@ header.top .wrap {
   margin-top: 10px;
 }
 .pickl {
-  font: 700 var(--fs-2) var(--body);
+  font: 700 var(--fs-small) var(--body);
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--muted);
@@ -6103,7 +6097,7 @@ header.top .wrap {
   margin-top: 0;
 }
 .fxsh {
-  font: 700 var(--fs-5) var(--body);
+  font: 700 var(--fs-head) var(--body);
   margin: 22px 0 4px;
 }
 .fxfold {
@@ -6148,7 +6142,7 @@ header.top .wrap {
 #fxcrumb {
   margin: 0 0 0 var(--rail, 0); /* the same left edge and width as the page below (a wide screen's side bar takes the left) */
   padding-top: 10px;
-  font: 500 var(--fs-3) var(--body);
+  font: 500 var(--fs-body) var(--body);
   color: var(--muted);
 }
 #fxcrumb .wrap {
@@ -6203,7 +6197,7 @@ header.top #backTop {
   border-radius: 9px;
   background: var(--tang);
   color: #fff;
-  font: 700 var(--fs-1) / 18px var(--body);
+  font: 700 var(--fs-small) / 18px var(--body);
   text-align: center;
 }
 @media (prefers-reduced-motion: no-preference) {
@@ -6235,7 +6229,7 @@ header.top #backTop {
   height: 26px;
   border: 2px solid var(--ink);
   border-radius: 50%;
-  font: 700 var(--fs-4) / 1 var(--body);
+  font: 700 var(--fs-body) / 1 var(--body);
   color: var(--ink);
 }
 #guide {
@@ -6252,7 +6246,7 @@ header.top #backTop {
   pointer-events: none;
 }
 #guide .gbub b {
-  font: 400 var(--fs-6) var(--poster);
+  font: 400 var(--fs-head) var(--poster);
 }
 #guide .gbub p {
   margin: 0;
@@ -6297,7 +6291,7 @@ header.top #backTop {
   color: #e6e1f5;
 }
 .rshead h2 {
-  font: 400 var(--fs-7) var(--poster);
+  font: 400 var(--fs-title) var(--poster);
   color: #fff;
 }
 .rsgrid {
@@ -6331,7 +6325,7 @@ header.top #backTop {
   padding: 12px 14px 14px;
 }
 .rsbody b {
-  font: 600 var(--fs-5) / 1.25 var(--display);
+  font: 600 var(--fs-head) / 1.25 var(--body);
 }
 .rstop {
   display: grid;
@@ -6345,7 +6339,7 @@ header.top #backTop {
   border-radius: var(--r-lg);
 }
 .rstop h2 {
-  font: 400 var(--fs-6) / 1.2 var(--poster);
+  font: 400 var(--fs-head) / 1.2 var(--poster);
 }
 .rsdots {
   display: flex;
@@ -6372,10 +6366,10 @@ header.top #backTop {
   border-top: 5px solid var(--peri);
 }
 .rsflash h3 {
-  font-size: var(--fs-6);
+  font-size: var(--fs-head);
 }
 .rsflash p {
-  font-size: var(--fs-5);
+  font-size: var(--fs-head);
   line-height: 1.55;
 }
 .rsflash.rs-found,
@@ -6386,7 +6380,7 @@ header.top #backTop {
   border-top-color: var(--forest);
 }
 .rsk {
-  font-size: var(--fs-8);
+  font-size: var(--fs-title);
 }
 .rsflash figure {
   margin: 0;
@@ -6399,12 +6393,12 @@ header.top #backTop {
   background: var(--sunk);
 }
 .rsflash figcaption {
-  font-size: var(--fs-2);
+  font-size: var(--fs-small);
   color: var(--muted);
 }
 /* a side remark, like a safety tip, kept apart from the main point of the card */
 .rsnote {
-  font-size: var(--fs-4) !important;
+  font-size: var(--fs-body) !important;
   color: var(--muted);
   padding: 8px 12px;
   border-left: 3px solid var(--sun);
@@ -6534,7 +6528,7 @@ header.top #backTop {
 .gfinger {
   position: fixed;
   z-index: 3;
-  font-size: var(--fs-8);
+  font-size: var(--fs-title);
   pointer-events: none;
   filter: drop-shadow(0 3px 4px #0005);
   animation: gdrag 2.4s ease-in-out infinite;
@@ -6584,7 +6578,7 @@ header.top #backTop {
   cursor: pointer;
 }
 .pzcard > span:first-child {
-  font-size: var(--fs-7);
+  font-size: var(--fs-title);
 }
 .slips {
   display: flex;
@@ -6613,16 +6607,16 @@ header.top #backTop {
   border-radius: 14px;
   background: var(--peri);
   color: #fff;
-  font: 400 var(--fs-7) var(--poster);
+  font: 400 var(--fs-title) var(--poster);
   cursor: pointer;
 }
 .memcard.up {
   background: var(--surface);
   color: var(--ink);
-  font: 600 var(--fs-3) / 1.3 var(--body);
+  font: 600 var(--fs-body) / 1.3 var(--body);
 }
 .memcard.up.word {
-  font: 400 var(--fs-6) / 1.1 var(--poster);
+  font: 400 var(--fs-head) / 1.1 var(--poster);
 }
 .memcard.got {
   background: color-mix(in srgb, var(--good) 22%, var(--surface));
@@ -6640,7 +6634,7 @@ header.top #backTop {
   border-radius: 6px;
   background: var(--sunk);
   color: var(--ink);
-  font: 800 var(--fs-4) var(--body);
+  font: 800 var(--fs-body) var(--body);
   cursor: pointer;
 }
 .wsgrid button.hit {
@@ -6661,7 +6655,7 @@ header.top #backTop {
   color: var(--muted);
 }
 .pzwin {
-  font: 400 var(--fs-7) var(--poster);
+  font: 400 var(--fs-title) var(--poster);
   text-align: center;
 }
 
@@ -6671,7 +6665,7 @@ header.top #backTop {
 .ptitle {
   width: 100%;
   min-width: 0;
-  font: 600 var(--fs-4) var(--display);
+  font: 600 var(--fs-body) var(--body);
   color: var(--ink);
   background: transparent;
   border: 0;
@@ -6768,7 +6762,7 @@ header.top #backTop {
   flex-wrap: wrap;
   gap: 6px;
   margin-top: 10px;
-  font: 700 var(--fs-2) / 1.4 var(--body);
+  font: 700 var(--fs-small) / 1.4 var(--body);
   color: var(--ink);
 }
 .thero p > span {
@@ -6799,7 +6793,7 @@ header.top #backTop {
 .calhead {
   grid-template-columns: 58px 1fr 1fr;
   padding-right: 10px;
-  font: 600 var(--fs-3) var(--display);
+  font: 600 var(--fs-body) var(--body);
   text-align: center;
   color: var(--muted);
   display: flex;
@@ -6835,7 +6829,7 @@ header.top #backTop {
 }
 .tt.compact .tr .t {
   color: var(--ink);
-  font: 700 var(--fs-4) var(--body) !important;
+  font: 700 var(--fs-body) var(--body) !important;
 }
 .tt.compact .tr .t small {
   color: var(--muted);
@@ -6884,7 +6878,7 @@ header.top #backTop {
     height: 44px;
   }
   .tt.compact .tcard b {
-    font-size: var(--fs-4) !important;
+    font-size: var(--fs-body) !important;
   }
   .tt.compact .tcard .m b {
     display: -webkit-box;
@@ -6939,7 +6933,7 @@ header.top #backTop {
 }
 
 .fxsum {
-  font: 500 var(--fs-4) / 1.5 var(--body);
+  font: 500 var(--fs-body) / 1.5 var(--body);
   color: color-mix(in srgb, var(--ink) 85%, var(--bg));
   display: -webkit-box;
   -webkit-box-orient: vertical;
@@ -6953,7 +6947,7 @@ header.top #backTop {
 .fxlab {
   display: block;
   margin-top: 10px;
-  font: 600 var(--fs-3) var(--body);
+  font: 600 var(--fs-body) var(--body);
   color: var(--muted);
 }
 .fxlens {
@@ -6973,7 +6967,7 @@ header.top #backTop {
   margin-bottom: 12px;
 }
 .jnyb h3 {
-  font: 400 var(--fs-5) var(--poster);
+  font: 400 var(--fs-head) var(--poster);
 }
 .jnyb p {
   margin: 0;
@@ -6981,7 +6975,7 @@ header.top #backTop {
 .jnysteps {
   display: grid;
   gap: 10px;
-  font: 500 var(--fs-4) / 1.45 var(--body);
+  font: 500 var(--fs-body) / 1.45 var(--body);
   margin: 0;
   padding-left: 22px;
 }
@@ -6996,7 +6990,7 @@ header.top #backTop {
   padding: 8px 10px;
   border: 1px solid var(--line);
   border-radius: var(--r-card);
-  font: 500 var(--fs-4) var(--body);
+  font: 500 var(--fs-body) var(--body);
   color: var(--ink);
   background: var(--surface);
 }
@@ -7069,7 +7063,7 @@ header.top #backTop {
   grid-template-columns: 1fr minmax(0, 1.4fr) auto;
   align-items: center;
   gap: 8px;
-  font: 600 var(--fs-3) var(--body);
+  font: 600 var(--fs-body) var(--body);
 }
 .morow input[type="range"] {
   width: 100%;
@@ -7079,7 +7073,7 @@ header.top #backTop {
   min-width: 3ch;
 }
 .mosay {
-  font: 600 var(--fs-3) / 1.4 var(--body);
+  font: 600 var(--fs-body) / 1.4 var(--body);
   color: var(--muted);
 }
 .mospin,
@@ -7114,7 +7108,7 @@ header.top #backTop {
   padding-left: 22px;
   display: grid;
   gap: 8px;
-  font: 500 var(--fs-4) / 1.4 var(--body);
+  font: 500 var(--fs-body) / 1.4 var(--body);
 }
 .fxlearn li::marker {
   color: var(--margin);
@@ -7124,7 +7118,7 @@ header.top #backTop {
   display: inline-block;
   padding: 1px 8px;
   border-radius: 999px;
-  font: 700 var(--fs-1) / 1.5 var(--body);
+  font: 700 var(--fs-small) / 1.5 var(--body);
   font-style: normal;
   border: 1px solid var(--line);
   color: var(--muted);
@@ -7164,7 +7158,7 @@ header.top #backTop {
   min-height: 32px;
   cursor: pointer;
   list-style: none;
-  font: 400 var(--fs-6) var(--poster);
+  font: 400 var(--fs-head) var(--poster);
 }
 .fxfold summary::-webkit-details-marker {
   display: none;
@@ -7173,7 +7167,7 @@ header.top #backTop {
   content: "+";
   flex: none;
   color: var(--muted);
-  font: 700 var(--fs-6) var(--body);
+  font: 700 var(--fs-head) var(--body);
 }
 .fxfold[open] summary::after {
   content: "\2212";
@@ -7184,7 +7178,7 @@ header.top #backTop {
   list-style: none;
   display: grid;
   gap: 8px;
-  font: 500 var(--fs-3) / 1.4 var(--body);
+  font: 500 var(--fs-body) / 1.4 var(--body);
 }
 /* Library: a big picture on the left, a short title and line, the board chapter as a small tag, and a round + to add */
 .pagetop {
@@ -7194,7 +7188,7 @@ header.top #backTop {
   margin-bottom: 12px;
 }
 .pagetop h1 {
-  font-size: var(--fs-7);
+  font-size: var(--fs-title);
 }
 .libfilt {
   display: flex;
@@ -7290,10 +7284,10 @@ header.top #backTop {
   min-width: 0;
 }
 .fxuc b {
-  font: 700 var(--fs-4) / 1.25 var(--body);
+  font: 700 var(--fs-body) / 1.25 var(--body);
 }
 .fxgist {
-  font: 500 var(--fs-3) / 1.35 var(--body);
+  font: 500 var(--fs-body) / 1.35 var(--body);
   color: var(--muted);
   display: -webkit-box;
   -webkit-box-orient: vertical;
@@ -7308,10 +7302,10 @@ header.top #backTop {
   border-radius: 999px;
   background: var(--aquabg);
   color: var(--aqua);
-  font: 600 var(--fs-2) var(--body);
+  font: 600 var(--fs-small) var(--body);
 }
 .fxfacts {
-  font: 500 var(--fs-2) / 1.4 var(--body);
+  font: 500 var(--fs-small) / 1.4 var(--body);
   color: var(--muted);
 }
 .fxfacts b {
@@ -7337,7 +7331,7 @@ header.top #backTop {
   text-align: left;
 }
 .fxfoot .link {
-  font: 600 var(--fs-3) var(--body);
+  font: 600 var(--fs-body) var(--body);
   color: var(--muted);
 }
 
@@ -7383,7 +7377,7 @@ header.top #backTop {
   min-height: var(--clock);
   padding: 6px 12px;
   text-align: center;
-  font-size: var(--fs-2);
+  font-size: var(--fs-small);
   font-weight: 700;
   color: var(--muted);
   background: var(--surface);
@@ -7437,20 +7431,20 @@ header.top #backTop {
   padding: 18px 16px 0;
 }
 .fxeb2 {
-  font: 600 var(--fs-3) / 1.3 var(--body);
+  font: 600 var(--fs-body) / 1.3 var(--body);
   color: var(--margin);
 }
 .fxeb2::first-letter {
   text-transform: uppercase;
 }
 .fxtitle h1 {
-  font: 400 var(--fs-7) / 1.12 var(--poster);
+  font: 400 var(--fs-title) / 1.12 var(--poster);
 }
 .fxtitle > .link {
   margin-top: -8px;
 }
 .fxmeta {
-  font: 500 var(--fs-3) / 1.4 var(--body);
+  font: 500 var(--fs-body) / 1.4 var(--body);
   color: var(--muted);
 }
 .fxtiles {
@@ -7468,11 +7462,11 @@ header.top #backTop {
   border-radius: 16px;
   background: var(--surface);
   box-shadow: var(--shadow);
-  font: 500 var(--fs-3) / 1.3 var(--body);
+  font: 500 var(--fs-body) / 1.3 var(--body);
   color: var(--muted);
 }
 .fxtiles b {
-  font: 400 var(--fs-7) / 1 var(--poster);
+  font: 400 var(--fs-title) / 1 var(--poster);
   color: var(--ink);
 }
 .fxstar {
@@ -7568,7 +7562,7 @@ header.top #backTop {
   border: 1.5px solid var(--rule);
   border-radius: 999px;
   background: var(--surface);
-  font: 600 var(--fs-3) var(--body);
+  font: 600 var(--fs-body) var(--body);
 }
 .fxjump .ico {
   width: 18px;
@@ -7593,7 +7587,7 @@ header.top #backTop {
   align-items: center;
   gap: 8px;
   margin: 12px 0 10px;
-  font: 700 var(--fs-5) var(--body);
+  font: 700 var(--fs-head) var(--body);
 }
 .fxgroup h2 .ico {
   width: 24px;
@@ -7601,7 +7595,7 @@ header.top #backTop {
 }
 .fxgroup h2 span {
   margin-left: auto;
-  font: 500 var(--fs-3) var(--body);
+  font: 500 var(--fs-body) var(--body);
   color: var(--muted);
 }
 .fxstages {
@@ -7629,7 +7623,7 @@ header.top #backTop {
   border-radius: 999px;
   background: color-mix(in srgb, var(--kc) 18%, var(--surface));
   color: color-mix(in srgb, var(--kc) 75%, #000);
-  font: 700 var(--fs-2) var(--body);
+  font: 700 var(--fs-small) var(--body);
   white-space: nowrap;
 }
 .fxstage {
@@ -7638,7 +7632,7 @@ header.top #backTop {
   gap: 6px;
   margin: 20px 0 8px;
   color: color-mix(in srgb, var(--kc) 75%, #000);
-  font: 700 var(--fs-2) var(--body);
+  font: 700 var(--fs-small) var(--body);
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -7658,17 +7652,17 @@ header.top #backTop {
 }
 .fxlinked > h2 {
   margin: 0 0 2px;
-  font: 700 var(--fs-5) var(--body);
+  font: 700 var(--fs-head) var(--body);
 }
 .fxlinked > p {
   margin: 0 0 12px;
   color: var(--muted);
-  font-size: var(--fs-3);
+  font-size: var(--fs-body);
 }
 .fxlinked h3 {
   margin: 14px 0 6px;
   color: var(--muted);
-  font: 700 var(--fs-2) var(--body);
+  font: 700 var(--fs-small) var(--body);
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -7693,7 +7687,7 @@ header.top #backTop {
   flex: none;
   min-height: var(--tap);
   padding: 4px 10px;
-  font-size: var(--fs-3) !important; /* beats .btn.sm, so the title keeps its room */
+  font-size: var(--fs-body) !important; /* beats .btn.sm, so the title keeps its room */
 }
 .fxph {
   flex: 1;
@@ -7729,7 +7723,7 @@ header.top #backTop {
   gap: 2px;
 }
 .fxpt b {
-  font: 700 var(--fs-4) / 1.25 var(--body);
+  font: 700 var(--fs-body) / 1.25 var(--body);
 }
 .fxph > .ico {
   flex: none;
@@ -7828,7 +7822,7 @@ header.top #backTop {
   border: 0;
   border-radius: 12px;
   background: none;
-  font-size: var(--fs-5);
+  font-size: var(--fs-head);
 }
 .fxc .fxtxt h1,
 .fxc .fxtxt h2 {
@@ -7853,7 +7847,7 @@ header.top #backTop {
   border-radius: 14px;
 }
 .fxwhat b {
-  font: 700 var(--fs-3) var(--body);
+  font: 700 var(--fs-body) var(--body);
   color: var(--sunink);
 }
 .fxwhat p {
@@ -7868,7 +7862,7 @@ header.top #backTop {
   vertical-align: 2px;
   border-radius: 50%;
   background: color-mix(in srgb, var(--kc, var(--sun)) 22%, var(--surface));
-  font: 700 var(--fs-4) / 1 var(--body);
+  font: 700 var(--fs-body) / 1 var(--body);
 }
 .fxscene {
   overflow: hidden;
@@ -7885,7 +7879,7 @@ header.top #backTop {
   display: none;
 }
 .fxplan h2 {
-  font: 400 var(--fs-6) var(--poster);
+  font: 400 var(--fs-head) var(--poster);
 }
 .fxplan ol {
   list-style: none;
@@ -7906,7 +7900,7 @@ header.top #backTop {
   border-radius: 12px;
   background: none;
   text-align: left;
-  font: 500 var(--fs-3) / 1.25 var(--body);
+  font: 500 var(--fs-body) / 1.25 var(--body);
 }
 .fxplan button.now {
   background: var(--sunbg);
@@ -7919,7 +7913,7 @@ header.top #backTop {
   border-radius: 50%;
   background: color-mix(in srgb, var(--kc) 16%, #fff);
   color: var(--kd);
-  font: 700 var(--fs-2) var(--body);
+  font: 700 var(--fs-small) var(--body);
 }
 .fxplan .done i {
   background: var(--good);
@@ -7931,7 +7925,7 @@ header.top #backTop {
   white-space: nowrap;
 }
 .fxplan em {
-  font: 500 var(--fs-2) var(--body);
+  font: 500 var(--fs-small) var(--body);
   color: var(--muted);
 }
 /* a song or a refresher: its name and a close button on a slim bar */
@@ -7947,7 +7941,7 @@ header.top #backTop {
   box-shadow: var(--shadow);
 }
 .fxsolo b {
-  font: 400 var(--fs-6) var(--poster);
+  font: 400 var(--fs-head) var(--poster);
 }
 @media (min-width: 700px) {
   .fxhd {
@@ -8118,7 +8112,7 @@ header.top #backTop {
 }
 @media (max-width: 400px) {
   .segmain.fit button {
-    font-size: var(--fs-3) !important;
+    font-size: var(--fs-body) !important;
   }
 }
 /* the small switch under a page's tabs, between the sections one tab holds */
@@ -8187,7 +8181,7 @@ header.top #backTop {
   .segmain button {
     flex: 1 0 auto;
     padding: 0 12px;
-    font-size: var(--fs-3) !important;
+    font-size: var(--fs-body) !important;
   }
 }
 @media (min-width: 900px) {
@@ -8307,7 +8301,7 @@ header.top #backTop {
 /* History (Progress → History): a day heading, then a soft card per finished part with the lesson's picture */
 .hday {
   margin: 16px 0 6px;
-  font: 700 var(--fs-3) var(--body);
+  font: 700 var(--fs-body) var(--body);
   letter-spacing: 0.04em;
   text-transform: uppercase;
   color: var(--muted);
@@ -8350,7 +8344,7 @@ header.top #backTop {
   min-width: 0;
 }
 .hrow b {
-  font: 600 var(--fs-4) / 1.25 var(--display);
+  font: 600 var(--fs-body) / 1.25 var(--body);
 }
 
 /* the shortcuts at the top of "More for today": a small soft square with an icon */
@@ -8367,16 +8361,16 @@ header.top #backTop {
 
 /* small utility classes, used instead of the same inline style over and over; last in the file so they win ties, as an inline style did */
 .fs5 {
-  font-size: var(--fs-5);
+  font-size: var(--fs-head);
 }
 .fs6 {
-  font-size: var(--fs-6);
+  font-size: var(--fs-head);
 }
 .h4 {
-  font: 600 var(--fs-4) var(--display);
+  font: 600 var(--fs-body) var(--body);
 }
 .h5 {
-  font: 600 var(--fs-5) var(--display);
+  font: 600 var(--fs-head) var(--body);
 }
 .err {
   color: var(--bad);
@@ -8411,7 +8405,7 @@ header.top #backTop {
 /* an input that is there for its picker only: its label is what you see and tap */
 .chip.cc {
   height: 50px;
-  font-size: var(--fs-4) !important;
+  font-size: var(--fs-body) !important;
 }
 .callegend i.dia {
   --c: var(--gum);
@@ -8437,7 +8431,7 @@ header.top #backTop {
 .stag {
   padding: 3px 10px;
   border-radius: 99px;
-  font: 800 var(--fs-1) var(--body);
+  font: 800 var(--fs-small) var(--body);
   text-transform: uppercase;
   letter-spacing: 0.04em;
   background: var(--c, var(--muted));
@@ -8457,11 +8451,11 @@ header.top #backTop {
 }
 .lline {
   margin: 0;
-  font: 500 var(--fs-3) / 1.35 var(--body);
+  font: 500 var(--fs-body) / 1.35 var(--body);
   color: var(--muted);
 }
 .tcard .lline b {
-  font: 800 var(--fs-1) var(--body) !important;
+  font: 800 var(--fs-small) var(--body) !important;
   text-transform: uppercase;
   letter-spacing: 0.04em;
   color: var(--ink);
@@ -8528,7 +8522,7 @@ select.inp {
 }
 .lvlchip small {
   font-weight: 500;
-  font-size: var(--fs-2);
+  font-size: var(--fs-small);
 }
 .lvrow > .xs {
   grid-column: 3;
@@ -8546,7 +8540,7 @@ select.inp {
     var(--shadow);
 }
 .obct {
-  font-size: var(--fs-6);
+  font-size: var(--fs-head);
 }
 .obset {
   display: grid;
@@ -8562,7 +8556,7 @@ select.inp {
   width: 100%;
   padding: 4px 0;
   text-align: left;
-  font: 600 var(--fs-4) var(--body);
+  font: 600 var(--fs-body) var(--body);
   background: none;
   border: 0;
   box-shadow: none;
@@ -8580,7 +8574,7 @@ select.inp {
   border-radius: 8px;
   background: #fff;
   color: #fff;
-  font: 700 var(--fs-3) var(--body);
+  font: 700 var(--fs-body) var(--body);
 }
 .subjtick[aria-pressed="true"] {
   background: var(--forest);
@@ -8603,7 +8597,7 @@ select.inp {
 }
 .substate {
   white-space: nowrap;
-  font-size: var(--fs-1);
+  font-size: var(--fs-small);
   font-weight: 700;
   padding: 1px 8px;
   border-radius: 999px;
@@ -8636,15 +8630,15 @@ select.inp {
   padding-bottom: 24px;
 }
 .cp h1 {
-  font: 400 var(--fs-7) / 1.15 var(--poster);
+  font: 400 var(--fs-title) / 1.15 var(--poster);
   margin: 4px 0 0;
 }
 .cp h2 {
-  font: 700 var(--fs-5) var(--display);
+  font: 700 var(--fs-head) var(--body);
   margin: 0 0 10px;
 }
 .cp h3 {
-  font: 700 var(--fs-5) var(--display);
+  font: 700 var(--fs-head) var(--body);
   margin: 4px 0;
 }
 .cp .fxcover {
@@ -8671,7 +8665,7 @@ select.inp {
 .cpread summary {
   cursor: pointer;
   font-weight: 700;
-  font-size: var(--fs-3);
+  font-size: var(--fs-body);
   color: var(--aqua);
 }
 .cpread[open] summary {
@@ -8682,7 +8676,7 @@ select.inp {
   border: 2px dashed var(--sun);
   border-radius: 14px;
   background: color-mix(in srgb, var(--sun) 12%, var(--surface));
-  font-size: var(--fs-3);
+  font-size: var(--fs-body);
 }
 .cptagkey summary {
   cursor: pointer;
@@ -8709,7 +8703,7 @@ select.inp {
   white-space: nowrap;
   padding: 1px 9px;
   border-radius: 999px;
-  font-size: var(--fs-2);
+  font-size: var(--fs-small);
   font-weight: 700;
   color: var(--aqua);
   background: color-mix(in srgb, var(--aqua) 14%, var(--surface));
@@ -8734,7 +8728,7 @@ select.inp {
   height: 28px;
   flex: none;
   border-radius: 50%;
-  font-size: var(--fs-3);
+  font-size: var(--fs-body);
   color: #fff;
   background: var(--c, var(--sky));
 }
@@ -8743,7 +8737,7 @@ select.inp {
   margin-left: auto;
   padding: 2px 9px;
   border-radius: 6px;
-  font-size: var(--fs-2);
+  font-size: var(--fs-small);
   color: var(--muted);
   background: var(--surface);
   white-space: nowrap;
@@ -8752,7 +8746,7 @@ select.inp {
   margin: 0;
   padding-left: 10px;
   border-left: 3px solid var(--sun);
-  font-size: var(--fs-3);
+  font-size: var(--fs-body);
   color: var(--muted);
 }
 .cpi {
@@ -8788,7 +8782,7 @@ select.inp {
   justify-content: space-between;
 }
 .cpk {
-  font-size: var(--fs-2);
+  font-size: var(--fs-small);
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -8796,12 +8790,12 @@ select.inp {
 }
 .cpq {
   margin: 6px 0;
-  font-size: var(--fs-5);
+  font-size: var(--fs-head);
   font-weight: 700;
 }
 .cprow {
   margin: 3px 0;
-  font-size: var(--fs-3);
+  font-size: var(--fs-body);
 }
 .cprow b {
   color: var(--muted);
@@ -8824,12 +8818,12 @@ select.inp {
 }
 .cpcheckbox p {
   margin: 0 0 8px;
-  font-size: var(--fs-3);
+  font-size: var(--fs-body);
 }
 .cpcheck {
   margin: 0;
   padding-left: 22px;
-  font-size: var(--fs-4);
+  font-size: var(--fs-body);
   font-weight: 600;
 }
 .cpunits {
@@ -8950,7 +8944,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 
 /* Today for Unschooling: a board of widgets in two columns, each a different height */
 .uwhi {
-  font-size: var(--fs-6);
+  font-size: var(--fs-head);
 }
 .uwall {
   display: grid;
@@ -8981,7 +8975,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   background: color-mix(in srgb, var(--c, var(--surface)) 11%, var(--surface));
 }
 .uw b {
-  font: 700 var(--fs-5) / 1.2 var(--body);
+  font: 700 var(--fs-head) / 1.2 var(--body);
 }
 .uw-unit {
   position: relative;
@@ -9009,7 +9003,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 /* a phone's two columns are narrow: smaller titles; a big screen's are wide: the pictures stay a band */
 @media (max-width: 480px) {
   .uw b {
-    font-size: var(--fs-4);
+    font-size: var(--fs-body);
   }
   .uwb {
     padding: 10px 12px 12px;
@@ -9313,7 +9307,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 .buildgfx span {
   position: absolute;
   color: var(--sun);
-  font-size: var(--fs-6);
+  font-size: var(--fs-head);
   animation: twinkle 1.4s ease-in-out infinite;
 }
 .buildgfx span:nth-child(4) {
@@ -9530,12 +9524,12 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   stroke: var(--bad);
 }
 .cdt {
-  font-size: var(--fs-5);
+  font-size: var(--fs-head);
   font-weight: 700;
   fill: var(--ink);
 }
 .cdlab {
-  font-size: var(--fs-1);
+  font-size: var(--fs-small);
   fill: var(--ink);
 }
 .wbopen {
@@ -10276,7 +10270,7 @@ function streak() {
   return n;
 }
 // the type scale for documents that open in their own window (printables), which don't get the app's stylesheet
-const FSVARS = ":root{--fs-1:11px;--fs-2:12px;--fs-3:14px;--fs-4:16px;--fs-5:18px;--fs-6:22px;--fs-7:28px;--fs-8:34px}";
+const FSVARS = ":root{--fs-small:12px;--fs-body:15px;--fs-head:20px;--fs-title:26px}";
 // a tab strip that scrolls sideways keeps its chosen tab fully in view, in the middle when there is room
 // A page's own tabs: the strip, and below desktop width a drop-down that lists every tab with what it holds.
 // `attrs(v)` gives the data-act attributes that open tab v.
@@ -11580,6 +11574,7 @@ const eventsOn = (date) =>
 const ncertWhere = (u, w) =>
   u.board === "ncert" ? w : w.replace(/ or the NCERT PDF \(ncert\.nic\.in\/textbook\.php\)/, "");
 function prepFor(u, n, tot) {
+  if (u.board === "side") return u.prep;
   if (u.board === "unit") return fxPrep(u, n);
   if (u.c?.p) return packPrep(u, n);
   const kinds = new Set(daySteps(u, n, tot).map((s) => s.kind));
@@ -11589,6 +11584,102 @@ function prepFor(u, n, tot) {
     if (n === 1) L = [["guide", 1, "Read this chapter's parent guide (3 min)", "Here, at the top of this list"], ...L];
   } else L = (DATA.prepgen.prep[u.subj] || []).map((p) => [p[0], p[1], p[2], ncertWhere(u, p[3])]);
   return L.map((p, i) => ({ id: `p|${u.k}|${n}|${i}`, kind: p[0], lead: p[1], task: p[2], where: p[3] }));
+}
+/* Things planned apart from lessons, as sessions the prep lists read like a unit's: stream builds that were started (or, for
+   Unschooling, the one on the board), the project coming up, a lens moment's unit or journey session, and the buy-and-collect
+   to-dos. Only today and tomorrow. */
+const sideLead = (L) => L.map((p) => ({ ...p, lead: 1 }));
+const BUYTODO = /^(buy|order|get|pick up|collect)\s+(.+)/i;
+// a to-do like "Buy glue" is a thing to buy; ticking it in any list ticks the to-do too
+const todoPrepId = (t) => `p|todo|${t.id}|0`;
+const buyTodos = (date) => todosOn(date).filter((t) => !t.done && BUYTODO.test(t.title));
+function prepTodoSync(ids) {
+  (S.todos || []).forEach((t) => {
+    if (ids.includes(todoPrepId(t)) && t.done !== !!S.prep[todoPrepId(t)]) {
+      t.done = !!S.prep[todoPrepId(t)];
+      t.doneOn = t.done ? today : null;
+    }
+  });
+}
+// journeys with a session finished in the last three days are going; the next session's "You need" goes on the list
+const jnyGoing = () =>
+  (DATA.journeys || []).filter(
+    (J) =>
+      jnyNext(J) &&
+      Object.values(jnySt(J).done).some((d) => d <= today && Math.round((parse(today) - parse(d)) / 864e5) <= 3),
+  );
+const jnyPrep = (J) =>
+  jnyNext(J).blocks.flatMap((b, i) =>
+    b.need
+      ? [
+          {
+            id: `p|jny:${J.id}:${jnyNext(J).id}|1|${i}`,
+            kind: "act",
+            lead: 1,
+            task: "Gather: " + b.need,
+            where: `For “${jnyNext(J).title}”`,
+          },
+        ]
+      : [],
+  );
+// every project going or queued, or the next one
+const projectsNow = () => {
+  const L = workItems(true).filter((x) => x.ty === "proj"),
+    q = new Set(wqList("proj").map((x) => x.ref)),
+    P = L.filter((x) => x.state === "going" || q.has(x.ref));
+  return P.length ? P : [nextProject()].filter(Boolean);
+};
+function sideSessions(date) {
+  if (date < today || date > addDays(today, 366)) return [];
+  const o = Math.round((parse(date) - parse(today)) / 864e5),
+    out = [],
+    add = (key, title, guide, prep) => {
+      if (prep.length)
+        out.push({
+          date,
+          subj: "sci",
+          n: 1,
+          tot: 1,
+          u: { k: "side|" + key, board: "side", subj: "sci", title, guide, prep },
+        });
+    };
+  // Unschooling plans its board a week ahead: each day's thing to make and lens moment
+  const mk = S.unschool && o < 7 ? uwMakeId(dayNo + o) : null,
+    [L, m] = S.unschool && o < 7 ? uwLensPick(dayNo + o) : [],
+    lu = m && unitBy("unit|" + lensUnit(m)),
+    LJ = L && jnyOf(L.k);
+  // what is already going (started builds, projects, lens journeys) is needed from today and tomorrow on
+  const going = o < 2;
+  strmItems()
+    .filter(
+      (B) =>
+        B.id === mk || (going && !triedOut("make:" + B.id) && (justBegan("make:" + B.id) || trackSt()["make:" + B.id])),
+    )
+    .forEach((B) => add("make:" + B.id, B.name, B.idea || B.about, strmPrep(B)));
+  if (going)
+    projectsNow().forEach((pj) => {
+      if (!pj.ref?.startsWith("fx:")) return;
+      const [id, pid] = pj.ref.slice(3).split("|"),
+        part = (DATA.units[id]?.parts || []).find((p) => p[0] === pid);
+      if (part) add(pj.ref, pj.title, "", sideLead(fxPartPrep(pj.u, part)));
+    });
+  [...new Set([...(LJ && jnyNext(LJ) ? [LJ] : []), ...(going ? jnyGoing() : [])])].forEach((J) =>
+    add("jny:" + J.id, J.name, jnyNext(J).question, jnyPrep(J)),
+  );
+  if (lu && !(LJ && jnyNext(LJ))) add("lens:" + L.k + ":" + m.unit, m.t, m.see, sideLead(fxPrep(lu, 1)));
+  add(
+    "todos",
+    "Your to-dos",
+    "Things you noted down to buy or collect.",
+    buyTodos(date).map((t) => ({
+      id: todoPrepId(t),
+      kind: "buy",
+      lead: 1,
+      task: "Get: " + t.title.match(BUYTODO)[2],
+      where: "From your to-dos",
+    })),
+  );
+  return out;
 }
 let _sess = null;
 function upcoming() {
@@ -11601,8 +11692,9 @@ function upcoming() {
 }
 const LEARNK = new Set(["guide", "read", "learn"]);
 function prepBlock(date, when) {
-  const items = [];
-  upcoming().forEach((x) => {
+  const items = [],
+    seen = new Set();
+  [...upcoming(), ...sideSessions(date), ...sideSessions(addDays(date, 1))].forEach((x) => {
     if (x.date < date) return;
     prepFor(x.u, x.n, x.tot).forEach((p) => {
       const due = addDays(x.date, -p.lead);
@@ -11613,7 +11705,10 @@ function prepBlock(date, when) {
           (p.lead >= 2 && due === date) ||
           (date === today && due < date && (!S.prep[p.id] || S.prep[p.id] === today));
       else ok = p.lead === 1 && due === date;
-      if (ok && !LEARNK.has(p.kind)) items.push({ ...p, x, early: p.lead >= 2 && x.date !== date });
+      if (ok && !LEARNK.has(p.kind) && !seen.has(p.id)) {
+        seen.add(p.id);
+        items.push({ ...p, x, early: p.lead >= 2 && x.date !== date });
+      }
     });
   });
   return items;
@@ -16736,7 +16831,7 @@ function quizzView() {
            .slice(0, 12)
            .map(
              (r) =>
-               `<button class="menurow" data-act="qzpast" data-id="${r.id}"><span style="font-size:var(--fs-7)">🎯</span><span><b>${r.score} of ${r.items.length} right</b><br><span class="xs muted">${esc(fmt(r.date))} · ${esc(r.s === "all" ? "All subjects" : SUBJ[r.s] || "")}</span></span>${icon("next")}</button>`,
+               `<button class="menurow" data-act="qzpast" data-id="${r.id}"><span style="font-size:var(--fs-title)">🎯</span><span><b>${r.score} of ${r.items.length} right</b><br><span class="xs muted">${esc(fmt(r.date))} · ${esc(r.s === "all" ? "All subjects" : SUBJ[r.s] || "")}</span></span>${icon("next")}</button>`,
            )
            .join("")}</section>`
        : ""
@@ -16779,7 +16874,7 @@ function quizRunView() {
       save();
     }
     const wrong = R.res.filter((x) => !x.r);
-    return `<section class="card center"><h2 style="font-size:var(--fs-7)">${R.res.filter((x) => x.r).length} of ${R.res.length} right</h2><p class="sm muted">${left === 0 && R.i < R.qs.length ? "Time's up. " : ""}Saved for the transcript.</p></section>
+    return `<section class="card center"><h2 style="font-size:var(--fs-title)">${R.res.filter((x) => x.r).length} of ${R.res.length} right</h2><p class="sm muted">${left === 0 && R.i < R.qs.length ? "Time's up. " : ""}Saved for the transcript.</p></section>
      ${wrong.length ? `<section class="card"><b>Not yet (${wrong.length})</b><p class="xs muted">These chapters move to “Not grasped yet” and come back in the refresher.</p><ol class="sm">${wrong.map((x) => `<li><b>${esc(x.q.q)}</b><br>${esc(x.q.a)} <span class="xs muted">· ${esc(chT(unitByK(x.q.k)))}</span></li>`).join("")}</ol></section>` : `<p class="note">All right. Lovely work!</p>`}
      <div class="row"><button class="btn accent" data-act="qzagain">Another quiz</button><button class="btn line" data-act="qzend">Close</button></div>`;
   }
@@ -19849,25 +19944,26 @@ function fxRefs() {
     .filter((x) => x.n && DATA.units?.[x.id]);
 }
 const FXGAP = [3, 10, 30, 60];
-function fxPrep(u, n) {
-  const D = fxDayPlan(u),
-    day = D[Math.min(n, D.length) - 1] || [],
-    out = [];
-  day.forEach((p) =>
-    (p[9] || []).forEach(([it, q, url], i) => {
-      if (!it) return;
-      out.push({
-        id: `p|${u.k}|${p[0]}|${i}`,
-        kind: url ? "buy" : "act",
-        lead: url ? 2 : i === 0 && (p[5] || 1) > 1 ? 1 : 0,
-        task: (url ? "Get: " : "Gather: ") + it + (q && !/\(.*\)/.test(it) ? ` (${q})` : ""), // the amount goes in brackets unless the item already says it
-        where: url ? "Shop link in the lesson" : `For “${p[1]}”`,
-        url,
-      });
-    }),
+// what a part needs: things to gather, or to buy where the part gives a shop link
+const fxPartPrep = (u, p) =>
+  (p[9] || []).flatMap(([it, q, url], i) =>
+    it
+      ? [
+          {
+            id: `p|${u.k}|${p[0]}|${i}`,
+            kind: url ? "buy" : "act",
+            lead: url ? 2 : i === 0 && (p[5] || 1) > 1 ? 1 : 0,
+            task: (url ? "Get: " : "Gather: ") + it + (q && !/\(.*\)/.test(it) ? ` (${q})` : ""), // the amount goes in brackets unless the item already says it
+            where: url ? "Shop link in the lesson" : `For “${p[1]}”`,
+            url,
+          },
+        ]
+      : [],
   );
-  return out;
-}
+const fxPrep = (u, n) => {
+  const D = fxDayPlan(u);
+  return (D[Math.min(n, D.length) - 1] || []).flatMap((p) => fxPartPrep(u, p));
+};
 /* Practise again: every finished unit and chapter, plus every question answered wrongly anywhere */
 function fxPractiseAll() {
   const U = fxRefs(),
@@ -20324,7 +20420,7 @@ function lensList(inStreams) {
 // the family's moments that are neither tried nor turned down
 const lensLeft = () => lensMine().flatMap((L) => L.moments.filter((m) => !triedOut(lensKey(L, m))).map((m) => [L, m]));
 // on Today: one moment from the family's lenses, a different one each day; it opens the lens at that moment
-function uwLens(day = dayNo) {
+const uwLensPick = (day = dayNo) => {
   const at = ([L, m]) => lensKey(L, m),
     key = uwStay(
       "lens",
@@ -20338,8 +20434,11 @@ function uwLens(day = dayNo) {
         return one ? at(one) : null;
       },
       (k) => lensLeft().some((x) => at(x) === k),
-    ),
-    [L, m] = lensLeft().find((x) => at(x) === key) || [];
+    );
+  return lensLeft().find((x) => at(x) === key) || [];
+};
+function uwLens(day = dayNo) {
+  const [L, m] = uwLensPick(day);
   const J = L && jnyOf(L.k),
     nx = J && jnyNext(J);
   if (nx)
@@ -21495,7 +21594,7 @@ function topicsTab() {
    ${levels.length > 1 ? pickRow("c", B === "cambridge" ? "Stage" : B === "nios" ? "Level" : "Class", levels.map((l) => `<button class="chip" aria-pressed="${lv === l}" data-act="bl" data-l="${l}">${lvName(l)}</button>`).join("")) : ""}`,
     sum = [BNAME[B], SUBJ[sj], lvName(lv)].filter(Boolean),
     body = `<p class="xs muted">${units.length} ${B === "cambridge" ? "units" : B === "nios" ? "lessons" : B === "waldorf" ? "blocks" : "chapters"}${units.filter((u) => u.c?.p).length ? ` · ${units.filter((u) => u.c?.p).length} with full day plans` : ""}${units[0] ? " · " + esc(units[0].book) : ""}</p>
-<div class="libgrid">${units.map((u) => topicRow(u).replace("</b><br>", `</b>${u.c?.p ? ` <span class="pill completed" style="font-size:var(--fs-1)">${u.c.p.days.length} parts</span>` : ""}<br>`)).join("")}</div>${units.length ? "" : `<p class="note">${(DATA.notes[B] || {})[sj + "|" + lv] || (B === "ncert" ? DATA.notes.ncert[sj + "|" + lv] : "") || "Nothing here yet."}</p>`}`;
+<div class="libgrid">${units.map((u) => topicRow(u).replace("</b><br>", `</b>${u.c?.p ? ` <span class="pill completed" style="font-size:var(--fs-small)">${u.c.p.days.length} parts</span>` : ""}<br>`)).join("")}</div>${units.length ? "" : `<p class="note">${(DATA.notes[B] || {})[sj + "|" + lv] || (B === "ncert" ? DATA.notes.ncert[sj + "|" + lv] : "") || "Nothing here yet."}</p>`}`;
   return h + browse({ ctl, sum, count: "", body }) + `</section>`;
 }
 const slug = (s) =>
@@ -37823,7 +37922,7 @@ function codePage(B) {
 // the sheet to print and cut up: the cards and empty grids of one activity. It opens as its own document, so its
 // few styles travel with it
 function codePrintDoc(B) {
-  return `<!doctype html><meta charset="utf-8"><title>${esc(B.name)} · DeepKids</title><style>${FSVARS}@page{size:A4;margin:12mm}body{font:15px/1.5 system-ui,sans-serif;margin:0}h1{font-size:22px}svg{display:block;width:100%;height:auto;max-height:200mm;margin:6mm 0 12mm}.cdc,.cdcard{fill:#fff;stroke:#222;stroke-width:.6}.cdx{fill:#444}.cdf{fill:#444}.cdstart{fill:#222}.cdoff{fill:#ddd}.cdkolam,.cdthread{fill:none;stroke:#222;stroke-width:1.2}.cdfine{stroke-width:1.4}.orifl,.cdbad{fill:none;stroke:#222;stroke-width:1;stroke-dasharray:4 2.5}.cdbad{stroke-dasharray:none;stroke-width:2.4}.cdarrow{fill:none;stroke:#222;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}.cdt{font:700 var(--fs-5) sans-serif}.cdlab{font:var(--fs-1) sans-serif}</style><h1>${esc(B.name)}</h1>${B.print.map((x) => `<p>${esc(x.t)}</p>${codePic(x.pic, x.t)}`).join("")}`;
+  return `<!doctype html><meta charset="utf-8"><title>${esc(B.name)} · DeepKids</title><style>${FSVARS}@page{size:A4;margin:12mm}body{font:15px/1.5 system-ui,sans-serif;margin:0}h1{font-size:22px}svg{display:block;width:100%;height:auto;max-height:200mm;margin:6mm 0 12mm}.cdc,.cdcard{fill:#fff;stroke:#222;stroke-width:.6}.cdx{fill:#444}.cdf{fill:#444}.cdstart{fill:#222}.cdoff{fill:#ddd}.cdkolam,.cdthread{fill:none;stroke:#222;stroke-width:1.2}.cdfine{stroke-width:1.4}.orifl,.cdbad{fill:none;stroke:#222;stroke-width:1;stroke-dasharray:4 2.5}.cdbad{stroke-dasharray:none;stroke-width:2.4}.cdarrow{fill:none;stroke:#222;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}.cdt{font:700 var(--fs-head) sans-serif}.cdlab{font:var(--fs-small) sans-serif}</style><h1>${esc(B.name)}</h1>${B.print.map((x) => `<p>${esc(x.t)}</p>${codePic(x.pic, x.t)}`).join("")}`;
 }
 
 /* The Stream screen: choose a stream and a level, see the two things to make, open one. A stream's things to make
@@ -38066,11 +38165,19 @@ function strmIdea(B) {
     ? `<div class="card"><span class="eyebrow">The idea behind this</span><div class="col">${U.map((id) => `<button class="menurow" data-act="fxopen" data-u="${esc(id)}"><span><b>${esc(DATA.units[id].title)}</b><br><span class="xs muted">A unit to learn from · Class ${id.split(".L")[1]}</span></span></button>`).join("")}</div></div>`
     : "";
 }
+// what a build needs as a prep item: the same one in the prep lists, the shopping list and on the build's own page
+const strmPrep = (B) =>
+  B.need ? [{ id: `p|make:${B.id}|1|0`, kind: "buy", lead: 1, task: "Get: " + B.need, where: `For “${B.name}”` }] : [];
 // one thing to make, opened: what it is, then every step with its picture, then what to try next
 function strmPage(B, o) {
   const n = B.steps.length;
   return `<section class="sec pagetop"><h1>${esc(B.name)}</h1><p class="strmtag"><b>Activity: you do and make this</b> · ${n} steps · Level ${B.level}</p></section>
-   <section class="sec"><div class="card"><span class="eyebrow">What you need</span><p>${esc(B.need)}</p></div>${strmTrackCard(B)}
+   <section class="sec"><div class="card"><span class="eyebrow">What you need</span>${strmPrep(B)
+     .map(
+       (p) =>
+         `<div class="taskrow ${S.prep[p.id] ? "done" : ""}"><button class="ckb" data-act="prep" data-id="${p.id}" aria-label="Got it: ${esc(B.need)}">${icon("check")}</button><div style="flex:1"><b style="font-weight:800">${esc(B.need)}</b></div><a class="btn soft xs" href="${AZ(B.need)}" target="_blank" rel="noopener">🛒 Shop</a></div>`,
+     )
+     .join("")}</div>${strmTrackCard(B)}
    <div class="card">${o.first}</div>${o.key}
    ${B.steps.map((s, i) => `<div class="card"><span class="eyebrow">Step ${i + 1} of ${n}</span>${o.steps[i]}<p>${esc(s.t)}</p></div>`).join("")}
    ${strmBehind(B)}
@@ -38721,22 +38828,23 @@ function uwMakePool() {
     ].find((T) => T.length) || []
   );
 }
-// one thing to make from Streams, a different one each day; one that was shown and not made can come back
+// the one thing to make from Streams for a day, a different one each day; one that was shown and not made can come back
+const uwMakeId = (day = dayNo) =>
+  uwStay(
+    "make",
+    day,
+    () => {
+      const began = strmItems().find((B) => justBegan("make:" + B.id) && !triedOut("make:" + B.id));
+      if (began) return began.id;
+      const pool = uwMakePool(),
+        liked = pool.filter((x) => likeOn("make:" + x.id)),
+        from = liked.length ? liked : pool;
+      return from[uwSeed(day) % Math.max(1, from.length)]?.id;
+    },
+    (x) => !triedOut("make:" + x) && strmItems().some((B) => B.id === x),
+  );
 function uwMake(day = dayNo) {
-  const id = uwStay(
-      "make",
-      day,
-      () => {
-        const began = strmItems().find((B) => justBegan("make:" + B.id) && !triedOut("make:" + B.id));
-        if (began) return began.id;
-        const pool = uwMakePool(),
-          liked = pool.filter((x) => likeOn("make:" + x.id)),
-          from = liked.length ? liked : pool;
-        return from[uwSeed(day) % Math.max(1, from.length)]?.id;
-      },
-      (x) => !triedOut("make:" + x) && strmItems().some((B) => B.id === x),
-    ),
-    B = strmItems().find((x) => x.id === id);
+  const B = strmItems().find((x) => x.id === uwMakeId(day));
   return B
     ? uwTried(
         "k-project",
@@ -39175,7 +39283,7 @@ function itemDetail(it, date, upNext) {
       });
     const P = it.u.board === "unit" ? fxProgress(it.u.c.unit) : null;
     return `${P ? `<p class="sm muted dhead">${P.started ? `${P.done} of ${P.parts} parts done` : "Not started yet"}</p>` : ""}
-    ${prep.length ? `<div class="sm"><b style="font-family:var(--display)">Have ready</b><ul class="haveready">${prep.map((p) => `<li>${esc(p.task.replace(/^(Gather|Get):? /, "").replace(/ \(\d+\)$/, ""))}</li>`).join("")}</ul></div>` : ""}
+    ${prep.length ? `<div class="sm"><b style="font-family:var(--body)">Have ready</b><ul class="haveready">${prep.map((p) => `<li>${esc(p.task.replace(/^(Gather|Get):? /, "").replace(/ \(\d+\)$/, ""))}</li>`).join("")}</ul></div>` : ""}
     <div class="row">${isT && it.done ? `<button class="btn sm" data-act="play" data-id="${it.id}">Open it</button>` : ""}${!it.done && !it.bonus ? `<button class="btn soft sm" data-act="swap" data-s="${it.s}">Swap topic</button>` : ""}${isT && !it.done ? (it.bonus ? `<button class="btn line sm" data-act="less" data-s="${it.s}">Not now</button>` : `<button class="btn line sm" data-act="skip" data-s="${it.s}">Not today</button>`) : ""}</div>`;
   }
   if (it.kind === "prep") {
@@ -40031,6 +40139,7 @@ Object.assign(ACT, {
       S.prep[id] = today;
       sfx("tick");
     }
+    prepTodoSync([id]);
     commit();
   },
   delev(b, e, a, k) {
@@ -40249,7 +40358,7 @@ const isQ = (u, id) => {
   return !!(w && (w.q || w.st === "planned"));
 };
 const stPills = (x) =>
-  `<span class="pill st-${x.st === "going" ? "going" : x.pend ? "new" : "none"}" style="font-size:var(--fs-1)">${x.st === "going" ? "Started" : x.pend ? "Not tried yet" : "Not started"}</span>${x.q ? ` <span class="pill st-queued" style="font-size:var(--fs-1)">Queued</span>` : ""}`;
+  `<span class="pill st-${x.st === "going" ? "going" : x.pend ? "new" : "none"}" style="font-size:var(--fs-small)">${x.st === "going" ? "Started" : x.pend ? "Not tried yet" : "Not started"}</span>${x.q ? ` <span class="pill st-queued" style="font-size:var(--fs-small)">Queued</span>` : ""}`;
 function unQueue(ty, key) {
   const W = weekSt(),
     w = W[key];
@@ -40271,7 +40380,7 @@ const qTag = (ty, u, id, st) => {
   if (st === "done" || st === "skip" || !isQ(u, id)) return "";
   const r = ty + ":" + u.k + "|" + id,
     n = wqList(ty).findIndex((x) => x.ref === r) + 1;
-  return ` <span class="pill st-queued" style="font-size:var(--fs-1)">Queued${n ? " · no. " + n : ""}</span>`;
+  return ` <span class="pill st-queued" style="font-size:var(--fs-small)">Queued${n ? " · no. " + n : ""}</span>`;
 };
 /* Every worksheet, experiment, activity, project and quiz has its own state, whatever state its lesson is in:
    none (not started) · queued · going (ongoing) · done (completed) · skip (not doing) */
@@ -40849,7 +40958,7 @@ function viewTasks() {
   return h + (k === "going" ? goingView() : k === "new" ? newView() : queuesView());
 }
 const taskRow = (x, extra = "") =>
-  `<div class="trow"><img class="tpic" src="${esc(lessonPic(x.u))}" alt="" loading="lazy"><div style="min-width:0;flex:1"><b>${esc(x.title)}</b> ${x.ty === "les" ? `<span class="pill st-going" style="font-size:var(--fs-1)">Started</span>` : stPills(x)}<br><span class="xs muted">${x.ty === "les" ? "" : esc(chT(x.u)) + " · "}${esc(SUBJ[x.u.subj])} · ${esc(x.sub)}</span>${extra}</div><button class="btn xs ${x.state === "going" ? "accent" : "soft"}" ${x.open}>${x.go}</button></div>`;
+  `<div class="trow"><img class="tpic" src="${esc(lessonPic(x.u))}" alt="" loading="lazy"><div style="min-width:0;flex:1"><b>${esc(x.title)}</b> ${x.ty === "les" ? `<span class="pill st-going" style="font-size:var(--fs-small)">Started</span>` : stPills(x)}<br><span class="xs muted">${x.ty === "les" ? "" : esc(chT(x.u)) + " · "}${esc(SUBJ[x.u.subj])} · ${esc(x.sub)}</span>${extra}</div><button class="btn xs ${x.state === "going" ? "accent" : "soft"}" ${x.open}>${x.go}</button></div>`;
 function grouped(list, empty, rowFn) {
   const by = Object.keys(WORK_TYPES)
     .map((t) => [t, list.filter((x) => x.ty === t)])
@@ -40928,7 +41037,7 @@ function startedItems() {
 }
 const startedRow = (x) =>
   x.stream
-    ? `<div class="trow"><div style="min-width:0;flex:1"><b>${esc(x.title)}</b> <span class="pill st-going" style="font-size:var(--fs-1)">Started</span><br><span class="xs muted">${esc(x.sub)}</span></div><button class="btn sm" ${x.open}>${x.go}</button></div>`
+    ? `<div class="trow"><div style="min-width:0;flex:1"><b>${esc(x.title)}</b> <span class="pill st-going" style="font-size:var(--fs-small)">Started</span><br><span class="xs muted">${esc(x.sub)}</span></div><button class="btn sm" ${x.open}>${x.go}</button></div>`
     : taskRow(x);
 function goingView() {
   // only what was started and left: see startedItems
@@ -41012,7 +41121,7 @@ function finishView() {
   const L = items(t),
     Q = t === "qz" && S.qzopen?.run;
   if (Q)
-    h += `<div class="trow"><span class="tic">🎯</span><div style="min-width:0;flex:1"><b>Quick quiz</b> <span class="pill st-going" style="font-size:var(--fs-1)">Started</span><br><span class="xs muted">${Q.res.length} of ${Q.qs.length} answered · started ${fmt(S.qzopen.date)}</span></div><button class="btn xs accent" data-act="qzresume">Continue</button></div>`;
+    h += `<div class="trow"><span class="tic">🎯</span><div style="min-width:0;flex:1"><b>Quick quiz</b> <span class="pill st-going" style="font-size:var(--fs-small)">Started</span><br><span class="xs muted">${Q.res.length} of ${Q.qs.length} answered · started ${fmt(S.qzopen.date)}</span></div><button class="btn xs accent" data-act="qzresume">Continue</button></div>`;
   h += L.length
     ? `<div class="col" style="gap:8px">${L.map((x) => taskRow(x, x.state === "going" ? "" : queueExtra(x))).join("")}</div>`
     : Q
@@ -41732,7 +41841,10 @@ function shopItems(r) {
     from = r === "tomorrow" ? addDays(today, 1) : r === "next" ? addDays(today, 8) : today,
     to = addDays(today, days),
     G = new Map();
-  (S.unschool ? planSessions() : S.subjects.flatMap((s) => schedule(s, days + 1))).forEach((x) => {
+  [
+    ...(S.unschool ? planSessions() : S.subjects.flatMap((s) => schedule(s, days + 1))),
+    ...Array.from({ length: days + 1 }, (_, i) => sideSessions(addDays(today, i))).flat(),
+  ].forEach((x) => {
     if (x.date < from || x.date > to) return;
     prepFor(x.u, x.n, x.tot).forEach((p) => {
       if (LEARNK.has(p.kind) || p.kind === "print") return;
@@ -42192,6 +42304,7 @@ Object.assign(ACT, {
     const ids = b.dataset.ids.split("~"),
       got = b.getAttribute("aria-pressed") === "true";
     S.prep = { ...S.prep, ...Object.fromEntries(ids.map((id) => [id, got ? 0 : today])) };
+    prepTodoSync(ids);
     sfx(got ? "tap" : "tick");
     commit();
   },
@@ -42302,6 +42415,7 @@ Object.assign(ACT, {
     if (x) {
       x.done = !x.done;
       x.doneOn = x.done ? today : null;
+      S.prep[todoPrepId(x)] = x.done ? today : 0;
       sfx(x.done ? "tick" : "flip");
       commit();
     }
@@ -43989,7 +44103,7 @@ function upCard(w, i) {
     C = upCands(w.date);
   return `<div class="upc">${isImg(w) ? `<img src="/_blob/${esc(w.id)}" alt="${esc(w.title || "Upload")}" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'ph',textContent:'Photo'}))">` : `<a class="ph" href="/_blob/${esc(w.id)}" target="_blank" rel="noopener">${esc((w.name || "file").split(".").pop().toUpperCase())}</a>`}
     <div class="col" style="gap:4px;min-width:0"><b class="sm">${esc(w.title || w.name || "Upload")}</b><span class="xs muted">${esc(fmt(w.date))}${w.kind ? " · " + esc(w.kind) : ""}${(w.tags || []).length ? " · " + w.tags.map(esc).join(", ") : ""}</span>
-    <select class="inp" style="height:36px;font-size:var(--fs-3)" data-upk="${esc(w.id)}" aria-label="Chapter"><option value="">${u ? "" : "Which chapter? "}Not linked to a chapter</option>${[...new Map([...(u ? [[u.k, u]] : []), ...C.map((c) => [c.u.k, c.u])]).values()].map((x) => `<option value="${esc(x.k)}" ${x.k === w.k ? "selected" : ""}>${esc(SUBJ[x.subj])} · ${esc(chT(x))}</option>`).join("")}</select></div></div>`;
+    <select class="inp" style="height:36px;font-size:var(--fs-body)" data-upk="${esc(w.id)}" aria-label="Chapter"><option value="">${u ? "" : "Which chapter? "}Not linked to a chapter</option>${[...new Map([...(u ? [[u.k, u]] : []), ...C.map((c) => [c.u.k, c.u])]).values()].map((x) => `<option value="${esc(x.k)}" ${x.k === w.k ? "selected" : ""}>${esc(SUBJ[x.subj])} · ${esc(chT(x))}</option>`).join("")}</select></div></div>`;
 }
 // one square in the uploads grid: the photo or video itself, or the file's type; tap to open it full size
 function upTile(w) {
@@ -44741,16 +44855,23 @@ function jPart(p) {
 }
 // the units planned for a day, whatever the track: a family's lessons, or for Unschooling the day's picks and what is going
 function prepLessons(d) {
+  const side = sideSessions(d);
   if (!S.unschool)
-    return lessonsOn(d)
-      .filter((l) => !l.done)
-      .map((l) => ({ u: l.u, s: l.s, n: l.n || 1, tot: l.tot }));
+    return [
+      ...lessonsOn(d)
+        .filter((l) => !l.done)
+        .map((l) => ({ u: l.u, s: l.s, n: l.n || 1, tot: l.tot })),
+      ...side.map((x) => ({ u: x.u, s: x.subj, n: 1, tot: 1 })),
+    ];
   const o = Math.round((parse(d) - parse(today)) / 864e5),
     ids = [...new Set([...(o === 0 ? uwGoingIds().slice(0, 2) : []), ...uwDay(dayNo + o).map((p) => p.id)])];
-  return ids.flatMap((id) => {
-    const u = unitBy("unit|" + id);
-    return u ? [{ u, s: id.split(".")[0], n: 1, tot: 1 }] : [];
-  });
+  return [
+    ...ids.flatMap((id) => {
+      const u = unitBy("unit|" + id);
+      return u ? [{ u, s: id.split(".")[0], n: 1, tot: 1 }] : [];
+    }),
+    ...side.map((x) => ({ u: x.u, s: x.subj, n: 1, tot: 1 })),
+  ];
 }
 // what to read, gather and buy for the lessons planned today and tomorrow
 function learnItems() {
@@ -44792,6 +44913,7 @@ function learnView() {
         L.map((l) => {
           const guide =
               l.u.c?.x?.guide ||
+              l.u.guide ||
               (l.u.board === "unit"
                 ? DATA.units?.[l.u.k.slice(5)]?.summary?.text
                 : l.u.board !== "gen"
@@ -44807,7 +44929,7 @@ function learnView() {
           )}${group(
             "To buy",
             mine.filter((p) => p.kind === "buy"),
-          )}<button class="btn soft sm self-start" data-act="chapter" data-k="${l.u.k}">Open the topic</button></section>`;
+          )}${l.u.board === "side" ? "" : `<button class="btn soft sm self-start" data-act="chapter" data-k="${l.u.k}">Open the topic</button>`}</section>`;
         }).join("") || `<p class="note">No lessons planned.</p>`
       }</section>`;
     };

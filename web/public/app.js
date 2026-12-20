@@ -491,7 +491,7 @@ function streak() {
   return n;
 }
 // the type scale for documents that open in their own window (printables), which don't get the app's stylesheet
-const FSVARS = ":root{--fs-1:11px;--fs-2:12px;--fs-3:14px;--fs-4:16px;--fs-5:18px;--fs-6:22px;--fs-7:28px;--fs-8:34px}";
+const FSVARS = ":root{--fs-small:12px;--fs-body:15px;--fs-head:20px;--fs-title:26px}";
 // a tab strip that scrolls sideways keeps its chosen tab fully in view, in the middle when there is room
 // A page's own tabs: the strip, and below desktop width a drop-down that lists every tab with what it holds.
 // `attrs(v)` gives the data-act attributes that open tab v.
@@ -1795,6 +1795,7 @@ const eventsOn = (date) =>
 const ncertWhere = (u, w) =>
   u.board === "ncert" ? w : w.replace(/ or the NCERT PDF \(ncert\.nic\.in\/textbook\.php\)/, "");
 function prepFor(u, n, tot) {
+  if (u.board === "side") return u.prep;
   if (u.board === "unit") return fxPrep(u, n);
   if (u.c?.p) return packPrep(u, n);
   const kinds = new Set(daySteps(u, n, tot).map((s) => s.kind));
@@ -1804,6 +1805,102 @@ function prepFor(u, n, tot) {
     if (n === 1) L = [["guide", 1, "Read this chapter's parent guide (3 min)", "Here, at the top of this list"], ...L];
   } else L = (DATA.prepgen.prep[u.subj] || []).map((p) => [p[0], p[1], p[2], ncertWhere(u, p[3])]);
   return L.map((p, i) => ({ id: `p|${u.k}|${n}|${i}`, kind: p[0], lead: p[1], task: p[2], where: p[3] }));
+}
+/* Things planned apart from lessons, as sessions the prep lists read like a unit's: stream builds that were started (or, for
+   Unschooling, the one on the board), the project coming up, a lens moment's unit or journey session, and the buy-and-collect
+   to-dos. Only today and tomorrow. */
+const sideLead = (L) => L.map((p) => ({ ...p, lead: 1 }));
+const BUYTODO = /^(buy|order|get|pick up|collect)\s+(.+)/i;
+// a to-do like "Buy glue" is a thing to buy; ticking it in any list ticks the to-do too
+const todoPrepId = (t) => `p|todo|${t.id}|0`;
+const buyTodos = (date) => todosOn(date).filter((t) => !t.done && BUYTODO.test(t.title));
+function prepTodoSync(ids) {
+  (S.todos || []).forEach((t) => {
+    if (ids.includes(todoPrepId(t)) && t.done !== !!S.prep[todoPrepId(t)]) {
+      t.done = !!S.prep[todoPrepId(t)];
+      t.doneOn = t.done ? today : null;
+    }
+  });
+}
+// journeys with a session finished in the last three days are going; the next session's "You need" goes on the list
+const jnyGoing = () =>
+  (DATA.journeys || []).filter(
+    (J) =>
+      jnyNext(J) &&
+      Object.values(jnySt(J).done).some((d) => d <= today && Math.round((parse(today) - parse(d)) / 864e5) <= 3),
+  );
+const jnyPrep = (J) =>
+  jnyNext(J).blocks.flatMap((b, i) =>
+    b.need
+      ? [
+          {
+            id: `p|jny:${J.id}:${jnyNext(J).id}|1|${i}`,
+            kind: "act",
+            lead: 1,
+            task: "Gather: " + b.need,
+            where: `For “${jnyNext(J).title}”`,
+          },
+        ]
+      : [],
+  );
+// every project going or queued, or the next one
+const projectsNow = () => {
+  const L = workItems(true).filter((x) => x.ty === "proj"),
+    q = new Set(wqList("proj").map((x) => x.ref)),
+    P = L.filter((x) => x.state === "going" || q.has(x.ref));
+  return P.length ? P : [nextProject()].filter(Boolean);
+};
+function sideSessions(date) {
+  if (date < today || date > addDays(today, 366)) return [];
+  const o = Math.round((parse(date) - parse(today)) / 864e5),
+    out = [],
+    add = (key, title, guide, prep) => {
+      if (prep.length)
+        out.push({
+          date,
+          subj: "sci",
+          n: 1,
+          tot: 1,
+          u: { k: "side|" + key, board: "side", subj: "sci", title, guide, prep },
+        });
+    };
+  // Unschooling plans its board a week ahead: each day's thing to make and lens moment
+  const mk = S.unschool && o < 7 ? uwMakeId(dayNo + o) : null,
+    [L, m] = S.unschool && o < 7 ? uwLensPick(dayNo + o) : [],
+    lu = m && unitBy("unit|" + lensUnit(m)),
+    LJ = L && jnyOf(L.k);
+  // what is already going (started builds, projects, lens journeys) is needed from today and tomorrow on
+  const going = o < 2;
+  strmItems()
+    .filter(
+      (B) =>
+        B.id === mk || (going && !triedOut("make:" + B.id) && (justBegan("make:" + B.id) || trackSt()["make:" + B.id])),
+    )
+    .forEach((B) => add("make:" + B.id, B.name, B.idea || B.about, strmPrep(B)));
+  if (going)
+    projectsNow().forEach((pj) => {
+      if (!pj.ref?.startsWith("fx:")) return;
+      const [id, pid] = pj.ref.slice(3).split("|"),
+        part = (DATA.units[id]?.parts || []).find((p) => p[0] === pid);
+      if (part) add(pj.ref, pj.title, "", sideLead(fxPartPrep(pj.u, part)));
+    });
+  [...new Set([...(LJ && jnyNext(LJ) ? [LJ] : []), ...(going ? jnyGoing() : [])])].forEach((J) =>
+    add("jny:" + J.id, J.name, jnyNext(J).question, jnyPrep(J)),
+  );
+  if (lu && !(LJ && jnyNext(LJ))) add("lens:" + L.k + ":" + m.unit, m.t, m.see, sideLead(fxPrep(lu, 1)));
+  add(
+    "todos",
+    "Your to-dos",
+    "Things you noted down to buy or collect.",
+    buyTodos(date).map((t) => ({
+      id: todoPrepId(t),
+      kind: "buy",
+      lead: 1,
+      task: "Get: " + t.title.match(BUYTODO)[2],
+      where: "From your to-dos",
+    })),
+  );
+  return out;
 }
 let _sess = null;
 function upcoming() {
@@ -1816,8 +1913,9 @@ function upcoming() {
 }
 const LEARNK = new Set(["guide", "read", "learn"]);
 function prepBlock(date, when) {
-  const items = [];
-  upcoming().forEach((x) => {
+  const items = [],
+    seen = new Set();
+  [...upcoming(), ...sideSessions(date), ...sideSessions(addDays(date, 1))].forEach((x) => {
     if (x.date < date) return;
     prepFor(x.u, x.n, x.tot).forEach((p) => {
       const due = addDays(x.date, -p.lead);
@@ -1828,7 +1926,10 @@ function prepBlock(date, when) {
           (p.lead >= 2 && due === date) ||
           (date === today && due < date && (!S.prep[p.id] || S.prep[p.id] === today));
       else ok = p.lead === 1 && due === date;
-      if (ok && !LEARNK.has(p.kind)) items.push({ ...p, x, early: p.lead >= 2 && x.date !== date });
+      if (ok && !LEARNK.has(p.kind) && !seen.has(p.id)) {
+        seen.add(p.id);
+        items.push({ ...p, x, early: p.lead >= 2 && x.date !== date });
+      }
     });
   });
   return items;
@@ -6951,7 +7052,7 @@ function quizzView() {
            .slice(0, 12)
            .map(
              (r) =>
-               `<button class="menurow" data-act="qzpast" data-id="${r.id}"><span style="font-size:var(--fs-7)">🎯</span><span><b>${r.score} of ${r.items.length} right</b><br><span class="xs muted">${esc(fmt(r.date))} · ${esc(r.s === "all" ? "All subjects" : SUBJ[r.s] || "")}</span></span>${icon("next")}</button>`,
+               `<button class="menurow" data-act="qzpast" data-id="${r.id}"><span style="font-size:var(--fs-title)">🎯</span><span><b>${r.score} of ${r.items.length} right</b><br><span class="xs muted">${esc(fmt(r.date))} · ${esc(r.s === "all" ? "All subjects" : SUBJ[r.s] || "")}</span></span>${icon("next")}</button>`,
            )
            .join("")}</section>`
        : ""
@@ -6994,7 +7095,7 @@ function quizRunView() {
       save();
     }
     const wrong = R.res.filter((x) => !x.r);
-    return `<section class="card center"><h2 style="font-size:var(--fs-7)">${R.res.filter((x) => x.r).length} of ${R.res.length} right</h2><p class="sm muted">${left === 0 && R.i < R.qs.length ? "Time's up. " : ""}Saved for the transcript.</p></section>
+    return `<section class="card center"><h2 style="font-size:var(--fs-title)">${R.res.filter((x) => x.r).length} of ${R.res.length} right</h2><p class="sm muted">${left === 0 && R.i < R.qs.length ? "Time's up. " : ""}Saved for the transcript.</p></section>
      ${wrong.length ? `<section class="card"><b>Not yet (${wrong.length})</b><p class="xs muted">These chapters move to “Not grasped yet” and come back in the refresher.</p><ol class="sm">${wrong.map((x) => `<li><b>${esc(x.q.q)}</b><br>${esc(x.q.a)} <span class="xs muted">· ${esc(chT(unitByK(x.q.k)))}</span></li>`).join("")}</ol></section>` : `<p class="note">All right. Lovely work!</p>`}
      <div class="row"><button class="btn accent" data-act="qzagain">Another quiz</button><button class="btn line" data-act="qzend">Close</button></div>`;
   }
@@ -10064,25 +10165,26 @@ function fxRefs() {
     .filter((x) => x.n && DATA.units?.[x.id]);
 }
 const FXGAP = [3, 10, 30, 60];
-function fxPrep(u, n) {
-  const D = fxDayPlan(u),
-    day = D[Math.min(n, D.length) - 1] || [],
-    out = [];
-  day.forEach((p) =>
-    (p[9] || []).forEach(([it, q, url], i) => {
-      if (!it) return;
-      out.push({
-        id: `p|${u.k}|${p[0]}|${i}`,
-        kind: url ? "buy" : "act",
-        lead: url ? 2 : i === 0 && (p[5] || 1) > 1 ? 1 : 0,
-        task: (url ? "Get: " : "Gather: ") + it + (q && !/\(.*\)/.test(it) ? ` (${q})` : ""), // the amount goes in brackets unless the item already says it
-        where: url ? "Shop link in the lesson" : `For “${p[1]}”`,
-        url,
-      });
-    }),
+// what a part needs: things to gather, or to buy where the part gives a shop link
+const fxPartPrep = (u, p) =>
+  (p[9] || []).flatMap(([it, q, url], i) =>
+    it
+      ? [
+          {
+            id: `p|${u.k}|${p[0]}|${i}`,
+            kind: url ? "buy" : "act",
+            lead: url ? 2 : i === 0 && (p[5] || 1) > 1 ? 1 : 0,
+            task: (url ? "Get: " : "Gather: ") + it + (q && !/\(.*\)/.test(it) ? ` (${q})` : ""), // the amount goes in brackets unless the item already says it
+            where: url ? "Shop link in the lesson" : `For “${p[1]}”`,
+            url,
+          },
+        ]
+      : [],
   );
-  return out;
-}
+const fxPrep = (u, n) => {
+  const D = fxDayPlan(u);
+  return (D[Math.min(n, D.length) - 1] || []).flatMap((p) => fxPartPrep(u, p));
+};
 /* Practise again: every finished unit and chapter, plus every question answered wrongly anywhere */
 function fxPractiseAll() {
   const U = fxRefs(),
@@ -10539,7 +10641,7 @@ function lensList(inStreams) {
 // the family's moments that are neither tried nor turned down
 const lensLeft = () => lensMine().flatMap((L) => L.moments.filter((m) => !triedOut(lensKey(L, m))).map((m) => [L, m]));
 // on Today: one moment from the family's lenses, a different one each day; it opens the lens at that moment
-function uwLens(day = dayNo) {
+const uwLensPick = (day = dayNo) => {
   const at = ([L, m]) => lensKey(L, m),
     key = uwStay(
       "lens",
@@ -10553,8 +10655,11 @@ function uwLens(day = dayNo) {
         return one ? at(one) : null;
       },
       (k) => lensLeft().some((x) => at(x) === k),
-    ),
-    [L, m] = lensLeft().find((x) => at(x) === key) || [];
+    );
+  return lensLeft().find((x) => at(x) === key) || [];
+};
+function uwLens(day = dayNo) {
+  const [L, m] = uwLensPick(day);
   const J = L && jnyOf(L.k),
     nx = J && jnyNext(J);
   if (nx)
@@ -11710,7 +11815,7 @@ function topicsTab() {
    ${levels.length > 1 ? pickRow("c", B === "cambridge" ? "Stage" : B === "nios" ? "Level" : "Class", levels.map((l) => `<button class="chip" aria-pressed="${lv === l}" data-act="bl" data-l="${l}">${lvName(l)}</button>`).join("")) : ""}`,
     sum = [BNAME[B], SUBJ[sj], lvName(lv)].filter(Boolean),
     body = `<p class="xs muted">${units.length} ${B === "cambridge" ? "units" : B === "nios" ? "lessons" : B === "waldorf" ? "blocks" : "chapters"}${units.filter((u) => u.c?.p).length ? ` · ${units.filter((u) => u.c?.p).length} with full day plans` : ""}${units[0] ? " · " + esc(units[0].book) : ""}</p>
-<div class="libgrid">${units.map((u) => topicRow(u).replace("</b><br>", `</b>${u.c?.p ? ` <span class="pill completed" style="font-size:var(--fs-1)">${u.c.p.days.length} parts</span>` : ""}<br>`)).join("")}</div>${units.length ? "" : `<p class="note">${(DATA.notes[B] || {})[sj + "|" + lv] || (B === "ncert" ? DATA.notes.ncert[sj + "|" + lv] : "") || "Nothing here yet."}</p>`}`;
+<div class="libgrid">${units.map((u) => topicRow(u).replace("</b><br>", `</b>${u.c?.p ? ` <span class="pill completed" style="font-size:var(--fs-small)">${u.c.p.days.length} parts</span>` : ""}<br>`)).join("")}</div>${units.length ? "" : `<p class="note">${(DATA.notes[B] || {})[sj + "|" + lv] || (B === "ncert" ? DATA.notes.ncert[sj + "|" + lv] : "") || "Nothing here yet."}</p>`}`;
   return h + browse({ ctl, sum, count: "", body }) + `</section>`;
 }
 const slug = (s) =>
@@ -28038,7 +28143,7 @@ function codePage(B) {
 // the sheet to print and cut up: the cards and empty grids of one activity. It opens as its own document, so its
 // few styles travel with it
 function codePrintDoc(B) {
-  return `<!doctype html><meta charset="utf-8"><title>${esc(B.name)} · DeepKids</title><style>${FSVARS}@page{size:A4;margin:12mm}body{font:15px/1.5 system-ui,sans-serif;margin:0}h1{font-size:22px}svg{display:block;width:100%;height:auto;max-height:200mm;margin:6mm 0 12mm}.cdc,.cdcard{fill:#fff;stroke:#222;stroke-width:.6}.cdx{fill:#444}.cdf{fill:#444}.cdstart{fill:#222}.cdoff{fill:#ddd}.cdkolam,.cdthread{fill:none;stroke:#222;stroke-width:1.2}.cdfine{stroke-width:1.4}.orifl,.cdbad{fill:none;stroke:#222;stroke-width:1;stroke-dasharray:4 2.5}.cdbad{stroke-dasharray:none;stroke-width:2.4}.cdarrow{fill:none;stroke:#222;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}.cdt{font:700 var(--fs-5) sans-serif}.cdlab{font:var(--fs-1) sans-serif}</style><h1>${esc(B.name)}</h1>${B.print.map((x) => `<p>${esc(x.t)}</p>${codePic(x.pic, x.t)}`).join("")}`;
+  return `<!doctype html><meta charset="utf-8"><title>${esc(B.name)} · DeepKids</title><style>${FSVARS}@page{size:A4;margin:12mm}body{font:15px/1.5 system-ui,sans-serif;margin:0}h1{font-size:22px}svg{display:block;width:100%;height:auto;max-height:200mm;margin:6mm 0 12mm}.cdc,.cdcard{fill:#fff;stroke:#222;stroke-width:.6}.cdx{fill:#444}.cdf{fill:#444}.cdstart{fill:#222}.cdoff{fill:#ddd}.cdkolam,.cdthread{fill:none;stroke:#222;stroke-width:1.2}.cdfine{stroke-width:1.4}.orifl,.cdbad{fill:none;stroke:#222;stroke-width:1;stroke-dasharray:4 2.5}.cdbad{stroke-dasharray:none;stroke-width:2.4}.cdarrow{fill:none;stroke:#222;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}.cdt{font:700 var(--fs-head) sans-serif}.cdlab{font:var(--fs-small) sans-serif}</style><h1>${esc(B.name)}</h1>${B.print.map((x) => `<p>${esc(x.t)}</p>${codePic(x.pic, x.t)}`).join("")}`;
 }
 
 /* The Stream screen: choose a stream and a level, see the two things to make, open one. A stream's things to make
@@ -28281,11 +28386,19 @@ function strmIdea(B) {
     ? `<div class="card"><span class="eyebrow">The idea behind this</span><div class="col">${U.map((id) => `<button class="menurow" data-act="fxopen" data-u="${esc(id)}"><span><b>${esc(DATA.units[id].title)}</b><br><span class="xs muted">A unit to learn from · Class ${id.split(".L")[1]}</span></span></button>`).join("")}</div></div>`
     : "";
 }
+// what a build needs as a prep item: the same one in the prep lists, the shopping list and on the build's own page
+const strmPrep = (B) =>
+  B.need ? [{ id: `p|make:${B.id}|1|0`, kind: "buy", lead: 1, task: "Get: " + B.need, where: `For “${B.name}”` }] : [];
 // one thing to make, opened: what it is, then every step with its picture, then what to try next
 function strmPage(B, o) {
   const n = B.steps.length;
   return `<section class="sec pagetop"><h1>${esc(B.name)}</h1><p class="strmtag"><b>Activity: you do and make this</b> · ${n} steps · Level ${B.level}</p></section>
-   <section class="sec"><div class="card"><span class="eyebrow">What you need</span><p>${esc(B.need)}</p></div>${strmTrackCard(B)}
+   <section class="sec"><div class="card"><span class="eyebrow">What you need</span>${strmPrep(B)
+     .map(
+       (p) =>
+         `<div class="taskrow ${S.prep[p.id] ? "done" : ""}"><button class="ckb" data-act="prep" data-id="${p.id}" aria-label="Got it: ${esc(B.need)}">${icon("check")}</button><div style="flex:1"><b style="font-weight:800">${esc(B.need)}</b></div><a class="btn soft xs" href="${AZ(B.need)}" target="_blank" rel="noopener">🛒 Shop</a></div>`,
+     )
+     .join("")}</div>${strmTrackCard(B)}
    <div class="card">${o.first}</div>${o.key}
    ${B.steps.map((s, i) => `<div class="card"><span class="eyebrow">Step ${i + 1} of ${n}</span>${o.steps[i]}<p>${esc(s.t)}</p></div>`).join("")}
    ${strmBehind(B)}
@@ -28936,22 +29049,23 @@ function uwMakePool() {
     ].find((T) => T.length) || []
   );
 }
-// one thing to make from Streams, a different one each day; one that was shown and not made can come back
+// the one thing to make from Streams for a day, a different one each day; one that was shown and not made can come back
+const uwMakeId = (day = dayNo) =>
+  uwStay(
+    "make",
+    day,
+    () => {
+      const began = strmItems().find((B) => justBegan("make:" + B.id) && !triedOut("make:" + B.id));
+      if (began) return began.id;
+      const pool = uwMakePool(),
+        liked = pool.filter((x) => likeOn("make:" + x.id)),
+        from = liked.length ? liked : pool;
+      return from[uwSeed(day) % Math.max(1, from.length)]?.id;
+    },
+    (x) => !triedOut("make:" + x) && strmItems().some((B) => B.id === x),
+  );
 function uwMake(day = dayNo) {
-  const id = uwStay(
-      "make",
-      day,
-      () => {
-        const began = strmItems().find((B) => justBegan("make:" + B.id) && !triedOut("make:" + B.id));
-        if (began) return began.id;
-        const pool = uwMakePool(),
-          liked = pool.filter((x) => likeOn("make:" + x.id)),
-          from = liked.length ? liked : pool;
-        return from[uwSeed(day) % Math.max(1, from.length)]?.id;
-      },
-      (x) => !triedOut("make:" + x) && strmItems().some((B) => B.id === x),
-    ),
-    B = strmItems().find((x) => x.id === id);
+  const B = strmItems().find((x) => x.id === uwMakeId(day));
   return B
     ? uwTried(
         "k-project",
@@ -29390,7 +29504,7 @@ function itemDetail(it, date, upNext) {
       });
     const P = it.u.board === "unit" ? fxProgress(it.u.c.unit) : null;
     return `${P ? `<p class="sm muted dhead">${P.started ? `${P.done} of ${P.parts} parts done` : "Not started yet"}</p>` : ""}
-    ${prep.length ? `<div class="sm"><b style="font-family:var(--display)">Have ready</b><ul class="haveready">${prep.map((p) => `<li>${esc(p.task.replace(/^(Gather|Get):? /, "").replace(/ \(\d+\)$/, ""))}</li>`).join("")}</ul></div>` : ""}
+    ${prep.length ? `<div class="sm"><b style="font-family:var(--body)">Have ready</b><ul class="haveready">${prep.map((p) => `<li>${esc(p.task.replace(/^(Gather|Get):? /, "").replace(/ \(\d+\)$/, ""))}</li>`).join("")}</ul></div>` : ""}
     <div class="row">${isT && it.done ? `<button class="btn sm" data-act="play" data-id="${it.id}">Open it</button>` : ""}${!it.done && !it.bonus ? `<button class="btn soft sm" data-act="swap" data-s="${it.s}">Swap topic</button>` : ""}${isT && !it.done ? (it.bonus ? `<button class="btn line sm" data-act="less" data-s="${it.s}">Not now</button>` : `<button class="btn line sm" data-act="skip" data-s="${it.s}">Not today</button>`) : ""}</div>`;
   }
   if (it.kind === "prep") {
@@ -30246,6 +30360,7 @@ Object.assign(ACT, {
       S.prep[id] = today;
       sfx("tick");
     }
+    prepTodoSync([id]);
     commit();
   },
   delev(b, e, a, k) {
@@ -30464,7 +30579,7 @@ const isQ = (u, id) => {
   return !!(w && (w.q || w.st === "planned"));
 };
 const stPills = (x) =>
-  `<span class="pill st-${x.st === "going" ? "going" : x.pend ? "new" : "none"}" style="font-size:var(--fs-1)">${x.st === "going" ? "Started" : x.pend ? "Not tried yet" : "Not started"}</span>${x.q ? ` <span class="pill st-queued" style="font-size:var(--fs-1)">Queued</span>` : ""}`;
+  `<span class="pill st-${x.st === "going" ? "going" : x.pend ? "new" : "none"}" style="font-size:var(--fs-small)">${x.st === "going" ? "Started" : x.pend ? "Not tried yet" : "Not started"}</span>${x.q ? ` <span class="pill st-queued" style="font-size:var(--fs-small)">Queued</span>` : ""}`;
 function unQueue(ty, key) {
   const W = weekSt(),
     w = W[key];
@@ -30486,7 +30601,7 @@ const qTag = (ty, u, id, st) => {
   if (st === "done" || st === "skip" || !isQ(u, id)) return "";
   const r = ty + ":" + u.k + "|" + id,
     n = wqList(ty).findIndex((x) => x.ref === r) + 1;
-  return ` <span class="pill st-queued" style="font-size:var(--fs-1)">Queued${n ? " · no. " + n : ""}</span>`;
+  return ` <span class="pill st-queued" style="font-size:var(--fs-small)">Queued${n ? " · no. " + n : ""}</span>`;
 };
 /* Every worksheet, experiment, activity, project and quiz has its own state, whatever state its lesson is in:
    none (not started) · queued · going (ongoing) · done (completed) · skip (not doing) */
@@ -31064,7 +31179,7 @@ function viewTasks() {
   return h + (k === "going" ? goingView() : k === "new" ? newView() : queuesView());
 }
 const taskRow = (x, extra = "") =>
-  `<div class="trow"><img class="tpic" src="${esc(lessonPic(x.u))}" alt="" loading="lazy"><div style="min-width:0;flex:1"><b>${esc(x.title)}</b> ${x.ty === "les" ? `<span class="pill st-going" style="font-size:var(--fs-1)">Started</span>` : stPills(x)}<br><span class="xs muted">${x.ty === "les" ? "" : esc(chT(x.u)) + " · "}${esc(SUBJ[x.u.subj])} · ${esc(x.sub)}</span>${extra}</div><button class="btn xs ${x.state === "going" ? "accent" : "soft"}" ${x.open}>${x.go}</button></div>`;
+  `<div class="trow"><img class="tpic" src="${esc(lessonPic(x.u))}" alt="" loading="lazy"><div style="min-width:0;flex:1"><b>${esc(x.title)}</b> ${x.ty === "les" ? `<span class="pill st-going" style="font-size:var(--fs-small)">Started</span>` : stPills(x)}<br><span class="xs muted">${x.ty === "les" ? "" : esc(chT(x.u)) + " · "}${esc(SUBJ[x.u.subj])} · ${esc(x.sub)}</span>${extra}</div><button class="btn xs ${x.state === "going" ? "accent" : "soft"}" ${x.open}>${x.go}</button></div>`;
 function grouped(list, empty, rowFn) {
   const by = Object.keys(WORK_TYPES)
     .map((t) => [t, list.filter((x) => x.ty === t)])
@@ -31143,7 +31258,7 @@ function startedItems() {
 }
 const startedRow = (x) =>
   x.stream
-    ? `<div class="trow"><div style="min-width:0;flex:1"><b>${esc(x.title)}</b> <span class="pill st-going" style="font-size:var(--fs-1)">Started</span><br><span class="xs muted">${esc(x.sub)}</span></div><button class="btn sm" ${x.open}>${x.go}</button></div>`
+    ? `<div class="trow"><div style="min-width:0;flex:1"><b>${esc(x.title)}</b> <span class="pill st-going" style="font-size:var(--fs-small)">Started</span><br><span class="xs muted">${esc(x.sub)}</span></div><button class="btn sm" ${x.open}>${x.go}</button></div>`
     : taskRow(x);
 function goingView() {
   // only what was started and left: see startedItems
@@ -31227,7 +31342,7 @@ function finishView() {
   const L = items(t),
     Q = t === "qz" && S.qzopen?.run;
   if (Q)
-    h += `<div class="trow"><span class="tic">🎯</span><div style="min-width:0;flex:1"><b>Quick quiz</b> <span class="pill st-going" style="font-size:var(--fs-1)">Started</span><br><span class="xs muted">${Q.res.length} of ${Q.qs.length} answered · started ${fmt(S.qzopen.date)}</span></div><button class="btn xs accent" data-act="qzresume">Continue</button></div>`;
+    h += `<div class="trow"><span class="tic">🎯</span><div style="min-width:0;flex:1"><b>Quick quiz</b> <span class="pill st-going" style="font-size:var(--fs-small)">Started</span><br><span class="xs muted">${Q.res.length} of ${Q.qs.length} answered · started ${fmt(S.qzopen.date)}</span></div><button class="btn xs accent" data-act="qzresume">Continue</button></div>`;
   h += L.length
     ? `<div class="col" style="gap:8px">${L.map((x) => taskRow(x, x.state === "going" ? "" : queueExtra(x))).join("")}</div>`
     : Q
@@ -31947,7 +32062,10 @@ function shopItems(r) {
     from = r === "tomorrow" ? addDays(today, 1) : r === "next" ? addDays(today, 8) : today,
     to = addDays(today, days),
     G = new Map();
-  (S.unschool ? planSessions() : S.subjects.flatMap((s) => schedule(s, days + 1))).forEach((x) => {
+  [
+    ...(S.unschool ? planSessions() : S.subjects.flatMap((s) => schedule(s, days + 1))),
+    ...Array.from({ length: days + 1 }, (_, i) => sideSessions(addDays(today, i))).flat(),
+  ].forEach((x) => {
     if (x.date < from || x.date > to) return;
     prepFor(x.u, x.n, x.tot).forEach((p) => {
       if (LEARNK.has(p.kind) || p.kind === "print") return;
@@ -32407,6 +32525,7 @@ Object.assign(ACT, {
     const ids = b.dataset.ids.split("~"),
       got = b.getAttribute("aria-pressed") === "true";
     S.prep = { ...S.prep, ...Object.fromEntries(ids.map((id) => [id, got ? 0 : today])) };
+    prepTodoSync(ids);
     sfx(got ? "tap" : "tick");
     commit();
   },
@@ -32517,6 +32636,7 @@ Object.assign(ACT, {
     if (x) {
       x.done = !x.done;
       x.doneOn = x.done ? today : null;
+      S.prep[todoPrepId(x)] = x.done ? today : 0;
       sfx(x.done ? "tick" : "flip");
       commit();
     }
@@ -34204,7 +34324,7 @@ function upCard(w, i) {
     C = upCands(w.date);
   return `<div class="upc">${isImg(w) ? `<img src="/_blob/${esc(w.id)}" alt="${esc(w.title || "Upload")}" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'ph',textContent:'Photo'}))">` : `<a class="ph" href="/_blob/${esc(w.id)}" target="_blank" rel="noopener">${esc((w.name || "file").split(".").pop().toUpperCase())}</a>`}
     <div class="col" style="gap:4px;min-width:0"><b class="sm">${esc(w.title || w.name || "Upload")}</b><span class="xs muted">${esc(fmt(w.date))}${w.kind ? " · " + esc(w.kind) : ""}${(w.tags || []).length ? " · " + w.tags.map(esc).join(", ") : ""}</span>
-    <select class="inp" style="height:36px;font-size:var(--fs-3)" data-upk="${esc(w.id)}" aria-label="Chapter"><option value="">${u ? "" : "Which chapter? "}Not linked to a chapter</option>${[...new Map([...(u ? [[u.k, u]] : []), ...C.map((c) => [c.u.k, c.u])]).values()].map((x) => `<option value="${esc(x.k)}" ${x.k === w.k ? "selected" : ""}>${esc(SUBJ[x.subj])} · ${esc(chT(x))}</option>`).join("")}</select></div></div>`;
+    <select class="inp" style="height:36px;font-size:var(--fs-body)" data-upk="${esc(w.id)}" aria-label="Chapter"><option value="">${u ? "" : "Which chapter? "}Not linked to a chapter</option>${[...new Map([...(u ? [[u.k, u]] : []), ...C.map((c) => [c.u.k, c.u])]).values()].map((x) => `<option value="${esc(x.k)}" ${x.k === w.k ? "selected" : ""}>${esc(SUBJ[x.subj])} · ${esc(chT(x))}</option>`).join("")}</select></div></div>`;
 }
 // one square in the uploads grid: the photo or video itself, or the file's type; tap to open it full size
 function upTile(w) {
@@ -34956,16 +35076,23 @@ function jPart(p) {
 }
 // the units planned for a day, whatever the track: a family's lessons, or for Unschooling the day's picks and what is going
 function prepLessons(d) {
+  const side = sideSessions(d);
   if (!S.unschool)
-    return lessonsOn(d)
-      .filter((l) => !l.done)
-      .map((l) => ({ u: l.u, s: l.s, n: l.n || 1, tot: l.tot }));
+    return [
+      ...lessonsOn(d)
+        .filter((l) => !l.done)
+        .map((l) => ({ u: l.u, s: l.s, n: l.n || 1, tot: l.tot })),
+      ...side.map((x) => ({ u: x.u, s: x.subj, n: 1, tot: 1 })),
+    ];
   const o = Math.round((parse(d) - parse(today)) / 864e5),
     ids = [...new Set([...(o === 0 ? uwGoingIds().slice(0, 2) : []), ...uwDay(dayNo + o).map((p) => p.id)])];
-  return ids.flatMap((id) => {
-    const u = unitBy("unit|" + id);
-    return u ? [{ u, s: id.split(".")[0], n: 1, tot: 1 }] : [];
-  });
+  return [
+    ...ids.flatMap((id) => {
+      const u = unitBy("unit|" + id);
+      return u ? [{ u, s: id.split(".")[0], n: 1, tot: 1 }] : [];
+    }),
+    ...side.map((x) => ({ u: x.u, s: x.subj, n: 1, tot: 1 })),
+  ];
 }
 // what to read, gather and buy for the lessons planned today and tomorrow
 function learnItems() {
@@ -35007,6 +35134,7 @@ function learnView() {
         L.map((l) => {
           const guide =
               l.u.c?.x?.guide ||
+              l.u.guide ||
               (l.u.board === "unit"
                 ? DATA.units?.[l.u.k.slice(5)]?.summary?.text
                 : l.u.board !== "gen"
@@ -35022,7 +35150,7 @@ function learnView() {
           )}${group(
             "To buy",
             mine.filter((p) => p.kind === "buy"),
-          )}<button class="btn soft sm self-start" data-act="chapter" data-k="${l.u.k}">Open the topic</button></section>`;
+          )}${l.u.board === "side" ? "" : `<button class="btn soft sm self-start" data-act="chapter" data-k="${l.u.k}">Open the topic</button>`}</section>`;
         }).join("") || `<p class="note">No lessons planned.</p>`
       }</section>`;
     };
