@@ -131,6 +131,9 @@ function simStart(host, sim) {
         scene.add(sp);
         return sp;
       },
+      // a text sprite of your own that must stay inside the picture: S.keepIn(sprite), with sprite.userData.tw and .th as
+      // the width and height the words fill in the scene (the sprite's own size if they are not set)
+      keepIn: (sp) => (labels.push(sp), sp),
       // a second small view: S.inset(camera, "From Earth", [x, y, size]) with x and y from the bottom left, as fractions
       inset(cam, label, [x, y, size]) {
         const tag = document.createElement("span");
@@ -219,16 +222,23 @@ function simStart(host, sim) {
       v = new T.Vector3();
     return labels.map((sp) => {
       const home = sp.position.clone(),
-        depth = -home.clone().applyMatrix4(camera.matrixWorldInverse).z,
-        hw = sp.userData.tw / 2 / (depth * tan * camera.aspect),
-        hh = (sp.scale.y * 0.4) / (depth * tan);
-      if (depth > 0 && hw < 0.9 && hh < 0.9) {
+        size = sp.scale.clone(),
+        depth = -home.clone().applyMatrix4(camera.matrixWorldInverse).z;
+      if (depth > 0 && sp.visible) {
+        // the box the words fill, in screen units (the screen is 2 wide); one too big for the picture shrinks to fit
+        const W = (sp.userData.tw ?? sp.scale.x) * 1.15, // a little room for the outline round the words
+          H = (sp.userData.th ?? sp.scale.y * 0.8) * 1.15,
+          shrink = Math.min(1, 1.9 / (W / (depth * tan * camera.aspect)), 1.9 / (H / (depth * tan))),
+          w = (W * shrink) / (depth * tan * camera.aspect),
+          h = (H * shrink) / (depth * tan),
+          { x: cx, y: cy } = sp.center;
+        sp.scale.multiplyScalar(shrink);
         v.copy(home).project(camera);
-        v.x = Math.max(-0.97 + hw, Math.min(0.97 - hw, v.x));
-        v.y = Math.max(-0.97 + hh, Math.min(0.97 - hh, v.y));
+        v.x = Math.max(-0.95 + cx * w, Math.min(0.95 - (1 - cx) * w, v.x));
+        v.y = Math.max(-0.95 + cy * h, Math.min(0.95 - (1 - cy) * h, v.y));
         sp.position.copy(v.unproject(camera));
       }
-      return home;
+      return { home, size };
     });
   };
   sim.run(S);
@@ -247,7 +257,7 @@ function simStart(host, sim) {
     gl.setClearColor(0x000000, 0);
     const kept = keepLabelsInView();
     gl.render(scene, camera);
-    labels.forEach((sp, i) => sp.position.copy(kept[i]));
+    labels.forEach((sp, i) => (sp.position.copy(kept[i].home), sp.scale.copy(kept[i].size)));
     gl.setScissorTest(true);
     for (const { cam, x, y, size } of insets) {
       const w = size * cv.clientWidth,

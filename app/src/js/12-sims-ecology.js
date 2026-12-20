@@ -1599,7 +1599,7 @@ SIMS["seed-to-seed"] = {
       bee = new T.Group(),
       soil = new T.Mesh(new T.BoxGeometry(4.4, 2.4, 1.8), lifeMat(T, 0x9a6a3a, 0.5, { depthWrite: false })),
       title = S.label("", [-0.6, 5.2, 0], 0.8),
-      stageNames = ECO_STAGES.map((s, i) => S.label(`${i + 1} ${s.name}`, [-3.6, 3.9 - i * 0.6, 0], 0.6));
+      stageNames = ECO_STAGES.map((s, i) => S.label(`${i + 1} ${s.name}`, [-3, 3.9 - i * 0.62, 0], 0.5));
     let day = 22,
       play = false;
     soil.position.set(0, -1.2, 0);

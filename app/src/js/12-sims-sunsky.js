@@ -1011,12 +1011,13 @@ SIMS["cut-open-sun"] = {
         return f;
       }),
       // where each name sits on the cut face on the right: how far along the face and how high
+      // (each name a little higher than the one inside it, a label's height apart, so no two names touch)
       spots = [
-        [0.06, 0],
-        [0.3, 0.36],
-        [0.55, -0.62],
-        [0.98, 0.18],
-        [1.2, -0.35],
+        [0.06, -0.5],
+        [0.3, -0.15],
+        [0.55, 0.2],
+        [0.98, 0.55],
+        [1.2, 0.9],
       ],
       names = SUN_LAYERS.map((l) => S.label(l.name, [0, 0, 0], 0.32));
     let open = 100,

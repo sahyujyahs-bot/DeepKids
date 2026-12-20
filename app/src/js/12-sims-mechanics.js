@@ -87,6 +87,7 @@ const mechText = (S, [x, y, z], unit, rows, panel) => {
   sp.renderOrder = 10;
   sp.layers.set(1);
   S.scene.add(sp);
+  S.keepIn(sp);
   let shown = null;
   return {
     sp,
@@ -104,6 +105,10 @@ const mechText = (S, [x, y, z], unit, rows, panel) => {
         g.roundRect(2, 2, Math.max(...lines.map((t) => g.measureText(t).width)) + 34, lines.length * 46 + 10, 18);
         g.fill();
       }
+      const across = Math.max(0, ...lines.map((t) => g.measureText(t).width)) + (panel ? 34 : 16),
+        down = lines.length * 46 + (panel ? 10 : 14);
+      sp.userData.tw = (Math.min(across, 512) / 512) * sp.scale.x;
+      sp.userData.th = (down / h) * sp.scale.y;
       lines.forEach((t, i) => {
         g.textAlign = panel ? "left" : "center";
         const tx = panel ? 18 : 256,

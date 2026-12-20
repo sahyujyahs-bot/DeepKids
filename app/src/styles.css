@@ -4651,6 +4651,17 @@ input.fxin {
   overflow: hidden;
   background: radial-gradient(ellipse at 50% 30%, #1d2a4a, #0b1226);
 }
+/* on a phone the picture runs the full width of the screen (past the card and page padding), and IAm steps aside so
+   he never covers it */
+@media (max-width: 480px) {
+  .fxsim .sim3d {
+    margin-inline: -46px;
+    border-radius: 0;
+  }
+  body:has(.fxsim .sim3d) .fxfab {
+    display: none;
+  }
+}
 .simcv {
   display: block;
   width: 100%;
@@ -4659,7 +4670,7 @@ input.fxin {
 }
 .simtag {
   position: absolute;
-  margin: 0 0 4px 4px;
+  margin: 0 4px 4px;
   color: #fff;
   font: 600 var(--fs-small) var(--body);
   pointer-events: none;
