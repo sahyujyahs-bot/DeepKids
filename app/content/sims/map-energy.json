@@ -1,0 +1,93 @@
+{
+  "sci.energy.energy-around-us": [
+    {
+      "id": "atta-crater",
+      "title": "The atta crater",
+      "why": "Drop a marble into atta from different heights and see that a higher drop has more energy and digs a wider crater."
+    }
+  ],
+  "sci.energy.engines-and-fridges": [
+    {
+      "id": "four-stroke-engine",
+      "title": "Inside an engine",
+      "why": "Turn the crank of a cut-open engine and watch the four strokes: take in, squeeze, push, clear out."
+    }
+  ],
+  "sci.energy.heat": [
+    {
+      "id": "ice-stuck-at-zero",
+      "title": "Stuck at zero",
+      "why": "Heat keeps flowing into melting ice, yet the thermometer stays at 0 °C until the last ice has gone."
+    }
+  ],
+  "sci.energy.laws-of-energy": [
+    {
+      "id": "coin-shake",
+      "title": "The coin shake",
+      "why": "Shake 2 to 20 coins and see why a mixed result is far more likely than all heads, with nothing pushing."
+    }
+  ],
+  "sci.energy.sources-and-saving": [
+    {
+      "id": "spin-generator",
+      "title": "Electricity is made by spinning",
+      "why": "Spin a magnet inside coils of wire and see that faster spinning and more coils light the bulb more, whatever pushes the blades."
+    }
+  ],
+  "sci.energy.transfers": [
+    {
+      "id": "energy-sankey",
+      "title": "From coal to light",
+      "why": "Set what each link passes on and watch 100 joules of coal shrink to a few joules of light, with heat peeling away at every step."
+    }
+  ],
+  "sci.energy.using-the-sun": [
+    {
+      "id": "sun-box",
+      "title": "The Sun box",
+      "why": "Take away the black inside, the clear lid or the foil flap and see how hot the box gets when heat out catches up with heat in."
+    }
+  ],
+  "sci.energy.work-and-power": [
+    {
+      "id": "ramp-work",
+      "title": "The ramp: less push, longer way",
+      "why": "Make the plank longer and the push shrinks, but the push times the distance stays the same 500 joules."
+    }
+  ],
+  "sci.forces.balanced-forces": [
+    {
+      "id": "tug-of-war",
+      "title": "Who really wins the tug of war?",
+      "why": "The rope pulls both pullers equally; move the towel and see that the one the ground pushes harder wins."
+    }
+  ],
+  "sci.forces.changing-motion": [
+    {
+      "id": "bend-wall",
+      "title": "The bend wall",
+      "why": "A marble follows a curved wall only while the wall pushes it sideways; where the wall ends, the marble goes straight."
+    }
+  ],
+  "sci.forces.direction-and-size": [
+    {
+      "id": "two-ropes",
+      "title": "Two ropes, one box",
+      "why": "Turn the angle between two pulls and see their total go from the full sum down to nothing."
+    }
+  ],
+  "sci.motion.physics-of-sport": [
+    {
+      "id": "kick-lab",
+      "title": "The best angle for a kick",
+      "why": "Kick a ball at different angles and speeds, with and without air, and find which angle goes furthest."
+    }
+  ],
+  "sci.forces.fields": [
+    {
+      "id": "late-news",
+      "title": "The late news",
+      "why": "Move a charge and watch the far watchers go on feeling the old pull until the ripple of the change reaches them."
+    }
+  ]
+}
