@@ -2525,7 +2525,11 @@
      "items": [
       {
        "f": "Rustling leaves",
-       "b": "Roughly 20 decibels."
+       "b": "Roughly 20 decibels.",
+       "img": {
+        "src": "media/cards/noise-and-ears-L5-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A whisper",
@@ -2533,15 +2537,27 @@
       },
       {
        "f": "A quiet bedroom at night",
-       "b": "Roughly 35 decibels."
+       "b": "Roughly 35 decibels.",
+       "img": {
+        "src": "media/cards/noise-and-ears-L5-g2-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A humming fridge",
-       "b": "Roughly 40 decibels."
+       "b": "Roughly 40 decibels.",
+       "img": {
+        "src": "media/cards/noise-and-ears-L5-g2-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A ceiling fan on medium",
-       "b": "Roughly 50 decibels."
+       "b": "Roughly 50 decibels.",
+       "img": {
+        "src": "media/cards/noise-and-ears-L5-g2-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ordinary talk",
@@ -2549,7 +2565,11 @@
       },
       {
        "f": "A washing machine spinning",
-       "b": "Roughly 75 decibels."
+       "b": "Roughly 75 decibels.",
+       "img": {
+        "src": "media/cards/noise-and-ears-L5-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A classroom of 40 talking children",
@@ -2557,19 +2577,35 @@
       },
       {
        "f": "A busy road, seen from the pavement",
-       "b": "Roughly 80 decibels."
+       "b": "Roughly 80 decibels.",
+       "img": {
+        "src": "media/cards/noise-and-ears-L5-g2-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "An auto horn from 2 metres away",
-       "b": "Roughly 90 decibels."
+       "b": "Roughly 90 decibels.",
+       "img": {
+        "src": "media/cards/noise-and-ears-L5-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A mixer-grinder at arm's length",
-       "b": "Roughly 90 decibels."
+       "b": "Roughly 90 decibels.",
+       "img": {
+        "src": "media/cards/noise-and-ears-L5-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A road drill from 2 metres away",
-       "b": "Roughly 100 decibels."
+       "b": "Roughly 100 decibels.",
+       "img": {
+        "src": "media/cards/noise-and-ears-L5-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A cracker at the legal limit, 4 metres away",
@@ -2577,7 +2613,11 @@
       },
       {
        "f": "A cracker bursting 1 metre away",
-       "b": "Roughly 137 decibels."
+       "b": "Roughly 137 decibels.",
+       "img": {
+        "src": "media/cards/noise-and-ears-L5-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

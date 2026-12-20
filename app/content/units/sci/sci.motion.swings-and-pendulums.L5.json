@@ -1865,51 +1865,99 @@
      "items": [
       {
        "f": "Pendulum length: about 9 centimetres",
-       "b": "Matches the card 'Period: about 0.6 seconds'."
+       "b": "Matches the card 'Period: about 0.6 seconds'.",
+       "img": {
+        "src": "media/cards/swings-and-pendulums-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pendulum length: about 16 centimetres",
-       "b": "Matches the card 'Period: about 0.8 seconds'."
+       "b": "Matches the card 'Period: about 0.8 seconds'.",
+       "img": {
+        "src": "media/cards/swings-and-pendulums-L5-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pendulum length: about 25 centimetres",
-       "b": "Matches the card 'Period: about 1 second'."
+       "b": "Matches the card 'Period: about 1 second'.",
+       "img": {
+        "src": "media/cards/swings-and-pendulums-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pendulum length: about 36 centimetres",
-       "b": "Matches the card 'Period: about 1.2 seconds'."
+       "b": "Matches the card 'Period: about 1.2 seconds'.",
+       "img": {
+        "src": "media/cards/swings-and-pendulums-L5-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pendulum length: about 49 centimetres",
-       "b": "Matches the card 'Period: about 1.4 seconds'."
+       "b": "Matches the card 'Period: about 1.4 seconds'.",
+       "img": {
+        "src": "media/cards/swings-and-pendulums-L5-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pendulum length: about 64 centimetres",
-       "b": "Matches the card 'Period: about 1.6 seconds'."
+       "b": "Matches the card 'Period: about 1.6 seconds'.",
+       "img": {
+        "src": "media/cards/swings-and-pendulums-L5-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pendulum length: about 1 metre",
-       "b": "Matches the card 'Period: about 2 seconds'."
+       "b": "Matches the card 'Period: about 2 seconds'.",
+       "img": {
+        "src": "media/cards/swings-and-pendulums-L5-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pendulum length: about 1.44 metres",
-       "b": "Matches the card 'Period: about 2.4 seconds'."
+       "b": "Matches the card 'Period: about 2.4 seconds'.",
+       "img": {
+        "src": "media/cards/swings-and-pendulums-L5-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pendulum length: about 2.25 metres",
-       "b": "Matches the card 'Period: about 3 seconds'."
+       "b": "Matches the card 'Period: about 3 seconds'.",
+       "img": {
+        "src": "media/cards/swings-and-pendulums-L5-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pendulum length: about 4 metres",
-       "b": "Matches the card 'Period: about 4 seconds'."
+       "b": "Matches the card 'Period: about 4 seconds'.",
+       "img": {
+        "src": "media/cards/swings-and-pendulums-L5-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pendulum length: about 9 metres",
-       "b": "Matches the card 'Period: about 6 seconds'."
+       "b": "Matches the card 'Period: about 6 seconds'.",
+       "img": {
+        "src": "media/cards/swings-and-pendulums-L5-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Pendulum length: about 25 metres",
-       "b": "Matches the card 'Period: about 10 seconds'."
+       "b": "Matches the card 'Period: about 10 seconds'.",
+       "img": {
+        "src": "media/cards/swings-and-pendulums-L5-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Period: about 0.6 seconds",

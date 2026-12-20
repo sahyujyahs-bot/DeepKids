@@ -1316,27 +1316,51 @@
       },
       {
        "f": "A steel spoon.",
-       "b": "B: Many small crystals. Its grains are far too small to see."
+       "b": "B: Many small crystals. Its grains are far too small to see.",
+       "img": {
+        "src": "media/cards/crystals-L5-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A window pane.",
-       "b": "C: No repeating pattern. Glass is a solid with no lattice."
+       "b": "C: No repeating pattern. Glass is a solid with no lattice.",
+       "img": {
+        "src": "media/cards/crystals-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "★ A lump of kalkandu.",
-       "b": "A or B. Either answer counts. Kalkandu is a few big sugar crystals grown together, so some people count one and some count several."
+       "b": "A or B. Either answer counts. Kalkandu is a few big sugar crystals grown together, so some people count one and some count several.",
+       "img": {
+        "src": "media/cards/crystals-L5-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A clear boiled sweet.",
-       "b": "C: No repeating pattern. A boiled sweet is sugar cooled quickly into a glass."
+       "b": "C: No repeating pattern. A boiled sweet is sugar cooled quickly into a glass.",
+       "img": {
+        "src": "media/cards/crystals-L5-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The grey core of a pencil.",
-       "b": "B: Many tiny crystals of graphite, made of flat carbon sheets that slide."
+       "b": "B: Many tiny crystals of graphite, made of flat carbon sheets that slide.",
+       "img": {
+        "src": "media/cards/crystals-L5-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A diamond ring's stone.",
-       "b": "A: One crystal. All its carbon atoms hold four neighbours in one stack."
+       "b": "A: One crystal. All its carbon atoms hold four neighbours in one stack.",
+       "img": {
+        "src": "media/cards/crystals-L5-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A sheet of mica that peels into thin layers.",
@@ -1352,7 +1376,11 @@
       },
       {
        "f": "★ A grain of beach sand.",
-       "b": "A or B. Either answer counts. Many grains are one piece of quartz, and some are several crystals joined."
+       "b": "A or B. Either answer counts. Many grains are one piece of quartz, and some are several crystals joined.",
+       "img": {
+        "src": "media/cards/crystals-L5-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A granite slab in a kitchen or a temple floor.",
@@ -1364,11 +1392,19 @@
       },
       {
        "f": "A stick of white chalk.",
-       "b": "B: Many tiny crystals of calcium carbonate pressed together."
+       "b": "B: Many tiny crystals of calcium carbonate pressed together.",
+       "img": {
+        "src": "media/cards/crystals-L5-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A gold bangle.",
-       "b": "B: Many small crystals of gold, called grains."
+       "b": "B: Many small crystals of gold, called grains.",
+       "img": {
+        "src": "media/cards/crystals-L5-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A crystal of phitkari (alum), the clear lump used in some homes.",
@@ -1380,15 +1416,27 @@
       },
       {
        "f": "A glass bangle.",
-       "b": "C: No repeating pattern. Glass softens over a range of heat instead of melting at one point."
+       "b": "C: No repeating pattern. Glass softens over a range of heat instead of melting at one point.",
+       "img": {
+        "src": "media/cards/crystals-L5-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Dry bone.",
-       "b": "B: Tiny crystals of a calcium mineral, laid along ropes of collagen."
+       "b": "B: Tiny crystals of a calcium mineral, laid along ropes of collagen.",
+       "img": {
+        "src": "media/cards/crystals-L5-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A phone's silicon chip, before it is cut.",
-       "b": "A: One large crystal, grown on purpose from a seed crystal."
+       "b": "A: One large crystal, grown on purpose from a seed crystal.",
+       "img": {
+        "src": "media/cards/crystals-L5-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A shell on the beach, such as a snail's shell.",
@@ -1400,7 +1448,11 @@
       },
       {
        "f": "A steel tumbler.",
-       "b": "B: Many small crystals, called grains, pressed together."
+       "b": "B: Many small crystals, called grains, pressed together.",
+       "img": {
+        "src": "media/cards/crystals-L5-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Quartz sand left behind in a dry riverbed after a flood, glittering in the sun.",

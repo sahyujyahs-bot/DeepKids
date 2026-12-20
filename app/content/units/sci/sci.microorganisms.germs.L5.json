@@ -650,7 +650,11 @@
      "items": [
       {
        "f": "Common cold: runny nose and sneezing",
-       "b": "AIR. Also TOUCH, from hands and tissues. Cover coughs, wash hands, open a window."
+       "b": "AIR. Also TOUCH, from hands and tissues. Cover coughs, wash hands, open a window.",
+       "img": {
+        "src": "media/cards/germs-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Measles: fever, red eyes, then a rash that starts on the face",
@@ -658,7 +662,11 @@
       },
       {
        "f": "Flu: fever, body ache and cough",
-       "b": "AIR. A virus causes flu, so antibiotics do nothing. Rest, drinks and fresh air help."
+       "b": "AIR. A virus causes flu, so antibiotics do nothing. Rest, drinks and fresh air help.",
+       "img": {
+        "src": "media/cards/germs-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Tuberculosis: a cough for more than two weeks, with evening fever",
@@ -690,7 +698,11 @@
       },
       {
        "f": "Chikungunya: fever and very painful joints",
-       "b": "INSECTS AND TICKS. Aedes mosquitoes carry the virus. Empty standing water every week."
+       "b": "INSECTS AND TICKS. Aedes mosquitoes carry the virus. Empty standing water every week.",
+       "img": {
+        "src": "media/cards/germs-L5-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Kyasanur Forest disease: fever after time in a forest",
@@ -730,7 +742,11 @@
       },
       {
        "f": "Asthma: wheezing and tight breathing",
-       "b": "NO GERM. The airways react to smoke, dust or pollen. Clean air and an inhaler help."
+       "b": "NO GERM. The airways react to smoke, dust or pollen. Clean air and an inhaler help.",
+       "img": {
+        "src": "media/cards/germs-L5-g1-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Anaemia: tiredness and pale skin",
@@ -916,15 +932,27 @@
       },
       {
        "f": "A grown-up's blood test shows low iron.",
-       "b": "CHANGE THE CAUSE. Eat iron-rich food, such as greens, dal, jaggery and, for some, meat or eggs."
+       "b": "CHANGE THE CAUSE. Eat iron-rich food, such as greens, dal, jaggery and, for some, meat or eggs.",
+       "img": {
+        "src": "media/cards/germs-L5-g2-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Children walk through a forest where ticks live.",
-       "b": "NET, COVERED SKIN, NO STANDING WATER. Long sleeves, trousers tucked into socks, and a skin check at the end of the day."
+       "b": "NET, COVERED SKIN, NO STANDING WATER. Long sleeves, trousers tucked into socks, and a skin check at the end of the day.",
+       "img": {
+        "src": "media/cards/germs-L5-g2-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "After floods, sewage leaks into a town's well.",
-       "b": "CLEAN WATER AND FOOD. Fix the pipes and clean the water. This is work for a whole town, not one family."
+       "b": "CLEAN WATER AND FOOD. Fix the pipes and clean the water. This is work for a whole town, not one family.",
+       "img": {
+        "src": "media/cards/germs-L5-g2-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sore eyes spread through a whole class, and the children share one towel.",

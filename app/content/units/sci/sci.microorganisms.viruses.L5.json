@@ -622,31 +622,59 @@
      "items": [
       {
        "f": "Step 1: ATTACH",
-       "b": "A spike on the virus's coat fits a receptor on the cell, and the two stick together."
+       "b": "A spike on the virus's coat fits a receptor on the cell, and the two stick together.",
+       "img": {
+        "src": "media/cards/viruses-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Step 2: ENTER",
-       "b": "The cell takes the virus in, or the virus's envelope joins with the cell's membrane."
+       "b": "The cell takes the virus in, or the virus's envelope joins with the cell's membrane.",
+       "img": {
+        "src": "media/cards/viruses-L5-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Step 3: UNCOAT",
-       "b": "The coat comes apart and the genome is free inside the cell. No whole virus exists in the cell now."
+       "b": "The coat comes apart and the genome is free inside the cell. No whole virus exists in the cell now.",
+       "img": {
+        "src": "media/cards/viruses-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Step 4: READ",
-       "b": "The cell's ribosomes build virus proteins from the virus's messages."
+       "b": "The cell's ribosomes build virus proteins from the virus's messages.",
+       "img": {
+        "src": "media/cards/viruses-L5-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Step 5: COPY",
-       "b": "The virus genome is copied many times, using the cell's materials."
+       "b": "The virus genome is copied many times, using the cell's materials.",
+       "img": {
+        "src": "media/cards/viruses-L5-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Step 6: ASSEMBLE",
-       "b": "New coat proteins and new genomes come together as new virus particles."
+       "b": "New coat proteins and new genomes come together as new virus particles.",
+       "img": {
+        "src": "media/cards/viruses-L5-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Step 7: LEAVE",
-       "b": "The new particles burst the cell, or bud out through the cell's membrane."
+       "b": "The new particles burst the cell, or bud out through the cell's membrane.",
+       "img": {
+        "src": "media/cards/viruses-L5-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

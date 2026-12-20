@@ -55,12 +55,32 @@
   "src": "media/img/sci.electricity.switches.L3/expl.9.webp",
   "drawn": true
  },
+ "flow.a1": {
+  "src": "media/img/sci.electricity.switches.L3/flow.a1.webp",
+  "drawn": true
+ },
+ "flow.a2": {
+  "src": "media/img/sci.electricity.switches.L3/flow.a2.webp",
+  "drawn": true
+ },
+ "flow.a3": {
+  "src": "media/img/sci.electricity.switches.L3/flow.a3.webp",
+  "drawn": true
+ },
+ "flow.a4": {
+  "src": "media/img/sci.electricity.switches.L3/flow.a4.webp",
+  "drawn": true
+ },
  "flow.e1": {
   "src": "media/img/sci.electricity.switches.L3/flow.e1.webp",
   "drawn": true
  },
  "flow.e2": {
   "src": "media/img/sci.electricity.switches.L3/flow.e2.webp",
+  "drawn": true
+ },
+ "flow.p1": {
+  "src": "media/img/sci.electricity.switches.L3/flow.p1.webp",
   "drawn": true
  },
  "intro": {
@@ -85,6 +105,10 @@
  },
  "setup.e1.3": {
   "src": "media/img/sci.electricity.switches.L3/setup.e1.3.webp",
+  "drawn": true
+ },
+ "setup.e2.1": {
+  "src": "media/img/sci.electricity.switches.L3/setup.e2.1.webp",
   "drawn": true
  },
  "summary": {

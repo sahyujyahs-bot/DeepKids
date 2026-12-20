@@ -556,11 +556,19 @@
       },
       {
        "f": "You pluck the same string much harder.",
-       "b": "THE SAME. The amplitude is bigger and the sound is louder, but the frequency does not change."
+       "b": "THE SAME. The amplitude is bigger and the sound is louder, but the frequency does not change.",
+       "img": {
+        "src": "media/cards/vibration-L5-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "You strike the same drum more gently.",
-       "b": "THE SAME. The amplitude is smaller and the sound is softer, but the frequency does not change."
+       "b": "THE SAME. The amplitude is smaller and the sound is softer, but the frequency does not change.",
+       "img": {
+        "src": "media/cards/vibration-L5-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A steel tumbler is tapped empty, then filled with water and tapped again.",
@@ -671,11 +679,19 @@
      "items": [
       {
        "f": "A finger plucks the veena string.",
-       "b": "Chain A (Veena), link 1 of 5"
+       "b": "Chain A (Veena), link 1 of 5",
+       "img": {
+        "src": "media/cards/vibration-L5-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The veena string vibrates.",
-       "b": "Chain A (Veena), link 2 of 5"
+       "b": "Chain A (Veena), link 2 of 5",
+       "img": {
+        "src": "media/cards/vibration-L5-g2-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The bridge passes the vibration to the hollow wooden body of the veena.",
@@ -695,7 +711,11 @@
       },
       {
        "f": "The air column inside the bansuri vibrates.",
-       "b": "Chain B (Bansuri), link 2 of 5"
+       "b": "Chain B (Bansuri), link 2 of 5",
+       "img": {
+        "src": "media/cards/vibration-L5-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The vibrating air column pushes the air outside through the open holes.",
@@ -711,11 +731,19 @@
       },
       {
        "f": "A helper taps the hanging spoon.",
-       "b": "Chain C (Spoon on a string), link 1 of 5"
+       "b": "Chain C (Spoon on a string), link 1 of 5",
+       "img": {
+        "src": "media/cards/vibration-L5-g2-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The spoon vibrates.",
-       "b": "Chain C (Spoon on a string), link 2 of 5"
+       "b": "Chain C (Spoon on a string), link 2 of 5",
+       "img": {
+        "src": "media/cards/vibration-L5-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The particles of the string pass the spoon's vibration along.",
@@ -735,7 +763,11 @@
       },
       {
        "f": "The folds in the whale's voice box vibrate.",
-       "b": "Chain D (Whale), link 2 of 5"
+       "b": "Chain D (Whale), link 2 of 5",
+       "img": {
+        "src": "media/cards/vibration-L5-g2-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The vibration passes through the whale's body into the sea.",
@@ -751,11 +783,19 @@
       },
       {
        "f": "A wooden spoon strikes the steel thali.",
-       "b": "Chain E (Thali), link 1 of 5"
+       "b": "Chain E (Thali), link 1 of 5",
+       "img": {
+        "src": "media/cards/vibration-L5-g2-0-20.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The thali vibrates.",
-       "b": "Chain E (Thali), link 2 of 5"
+       "b": "Chain E (Thali), link 2 of 5",
+       "img": {
+        "src": "media/cards/vibration-L5-g2-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Air particles pass the pushes across the gap from the thali to the bowl.",
@@ -763,11 +803,19 @@
       },
       {
        "f": "The cling-film skin on the bowl vibrates.",
-       "b": "Chain E (Thali), link 4 of 5"
+       "b": "Chain E (Thali), link 4 of 5",
+       "img": {
+        "src": "media/cards/vibration-L5-g2-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The grains of rava on the skin jump.",
-       "b": "Chain E (Thali), link 5 of 5"
+       "b": "Chain E (Thali), link 5 of 5",
+       "img": {
+        "src": "media/cards/vibration-L5-g2-0-24.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

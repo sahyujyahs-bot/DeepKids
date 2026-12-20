@@ -99,6 +99,14 @@
   "src": "media/img/sci.forces.flight.L5/setup.e1.0.webp",
   "drawn": true
  },
+ "setup.e1.2": {
+  "src": "media/img/sci.forces.flight.L5/setup.e1.2.webp",
+  "drawn": true
+ },
+ "setup.e2.2": {
+  "src": "media/img/sci.forces.flight.L5/setup.e2.2.webp",
+  "drawn": true
+ },
  "term.0": {
   "src": "media/img/sci.forces.flight.L5/term.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"

@@ -2167,51 +2167,99 @@
      "items": [
       {
        "f": "Star A. 20 times the Sun's mass.",
-       "b": "Shines for about 6 million years."
+       "b": "Shines for about 6 million years.",
+       "img": {
+        "src": "media/cards/stars-and-galaxies-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Star B. 15 times the Sun's mass.",
-       "b": "Shines for about 11 million years."
+       "b": "Shines for about 11 million years.",
+       "img": {
+        "src": "media/cards/stars-and-galaxies-L5-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Star C. 10 times the Sun's mass.",
-       "b": "Shines for about 30 million years."
+       "b": "Shines for about 30 million years.",
+       "img": {
+        "src": "media/cards/stars-and-galaxies-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Star D. 8 times the Sun's mass.",
-       "b": "Shines for about 55 million years."
+       "b": "Shines for about 55 million years.",
+       "img": {
+        "src": "media/cards/stars-and-galaxies-L5-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Star E. 5 times the Sun's mass.",
-       "b": "Shines for about 180 million years."
+       "b": "Shines for about 180 million years.",
+       "img": {
+        "src": "media/cards/stars-and-galaxies-L5-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Star F. 3 times the Sun's mass.",
-       "b": "Shines for about 640 million years."
+       "b": "Shines for about 640 million years.",
+       "img": {
+        "src": "media/cards/stars-and-galaxies-L5-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Star G. 2 times the Sun's mass.",
-       "b": "Shines for about 1.8 billion years."
+       "b": "Shines for about 1.8 billion years.",
+       "img": {
+        "src": "media/cards/stars-and-galaxies-L5-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Star H. 1.5 times the Sun's mass.",
-       "b": "Shines for about 3.6 billion years."
+       "b": "Shines for about 3.6 billion years.",
+       "img": {
+        "src": "media/cards/stars-and-galaxies-L5-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Star I. 1 times the Sun's mass.",
-       "b": "Shines for about 10 billion years."
+       "b": "Shines for about 10 billion years.",
+       "img": {
+        "src": "media/cards/stars-and-galaxies-L5-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Star J. 0.5 times the Sun's mass.",
-       "b": "Shines for more than 50 billion years."
+       "b": "Shines for more than 50 billion years.",
+       "img": {
+        "src": "media/cards/stars-and-galaxies-L5-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Star K. 0.3 times the Sun's mass.",
-       "b": "Shines for more than 100 billion years."
+       "b": "Shines for more than 100 billion years.",
+       "img": {
+        "src": "media/cards/stars-and-galaxies-L5-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Star L. 0.1 times the Sun's mass.",
-       "b": "Shines for trillions of years."
+       "b": "Shines for trillions of years.",
+       "img": {
+        "src": "media/cards/stars-and-galaxies-L5-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

@@ -67,6 +67,10 @@
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/flow.e1.webp",
   "drawn": true
  },
+ "flow.p1": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L5/flow.p1.webp",
+  "drawn": true
+ },
  "intro": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/intro.webp",
   "credit": "NASA/JPL Ocean Surface Topography Team, public domain"
@@ -81,6 +85,10 @@
  },
  "setup.e1.2": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L5/setup.e1.2.webp",
+  "drawn": true
+ },
+ "setup.e1.3": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L5/setup.e1.3.webp",
   "drawn": true
  },
  "term.10": {

@@ -538,7 +538,11 @@
      "items": [
       {
        "f": "A steel tumbler",
-       "b": "Solid. It keeps its own shape and its own volume."
+       "b": "Solid. It keeps its own shape and its own volume.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rice poured from a dabba",
@@ -546,47 +550,91 @@
       },
       {
        "f": "An ice cube just out of the freezer",
-       "b": "Solid. Its water particles are held in place, in neat rows."
+       "b": "Solid. Its water particles are held in place, in neat rows.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A camphor tablet",
-       "b": "Solid. It keeps its shape, though it slowly turns straight into a gas."
+       "b": "Solid. It keeps its shape, though it slowly turns straight into a gas.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L5-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A rubber band",
-       "b": "Solid. It stretches, but it keeps its volume and springs back."
+       "b": "Solid. It stretches, but it keeps its volume and springs back.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L5-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A pane of window glass",
-       "b": "Solid. It keeps its shape, though its particles are jumbled like those of a liquid."
+       "b": "Solid. It keeps its shape, though its particles are jumbled like those of a liquid.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L5-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Coconut oil on a hot afternoon in Chennai",
-       "b": "Liquid. It flows and takes the shape of its bottle. On a cool night it sets into a solid."
+       "b": "Liquid. It flows and takes the shape of its bottle. On a cool night it sets into a solid.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L5-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Honey",
-       "b": "Liquid. It flows slowly, but it still takes the shape of its jar."
+       "b": "Liquid. It flows slowly, but it still takes the shape of its jar.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L5-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The cooking gas inside a full cylinder",
-       "b": "Liquid. The gas has been compressed until its particles touch."
+       "b": "Liquid. The gas has been compressed until its particles touch.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L5-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Petrol in a scooter tank",
-       "b": "Liquid. It keeps its volume and takes the shape of the tank."
+       "b": "Liquid. It keeps its volume and takes the shape of the tank.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L5-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Melted wax round a burning candle wick",
-       "b": "Liquid. Heat has freed the wax particles to slide past each other."
+       "b": "Liquid. Heat has freed the wax particles to slide past each other.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L5-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mercury in an old thermometer",
-       "b": "Liquid. A metal that flows at room temperature."
+       "b": "Liquid. A metal that flows at room temperature.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L5-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The air in a cycle tyre",
-       "b": "Gas. It is compressed, and it fills the whole tyre."
+       "b": "Gas. It is compressed, and it fills the whole tyre.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L5-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Steam just above a kettle spout, where nothing can be seen",
@@ -594,11 +642,19 @@
       },
       {
        "f": "Helium in a floating balloon",
-       "b": "Gas. It fills the balloon, and it is much lighter than air."
+       "b": "Gas. It fills the balloon, and it is much lighter than air.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L5-g1-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The nitrogen in a packet of chips",
-       "b": "Gas. It fills the packet and keeps the chips from being crushed."
+       "b": "Gas. It fills the packet and keeps the chips from being crushed.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L5-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Cooking gas at the burner, just before it burns",
@@ -610,11 +666,19 @@
       },
       {
        "f": "Fog on a winter morning in Delhi",
-       "b": "A mix of states. Tiny drops of liquid water float in a gas, the air."
+       "b": "A mix of states. Tiny drops of liquid water float in a gas, the air.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L5-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Smoke from an agarbatti",
-       "b": "A mix of states. Tiny solid and liquid bits float in a gas, the air."
+       "b": "A mix of states. Tiny solid and liquid bits float in a gas, the air.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L5-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Soda water in a bottle that was just opened",
@@ -622,15 +686,27 @@
       },
       {
        "f": "A bath sponge",
-       "b": "A mix of states. A soft solid full of holes, and the holes hold a gas, the air."
+       "b": "A mix of states. A soft solid full of holes, and the holes hold a gas, the air.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L5-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The foam on a tumbler of filter coffee",
-       "b": "A mix of states. Bubbles of gas, each inside a thin wall of liquid."
+       "b": "A mix of states. Bubbles of gas, each inside a thin wall of liquid.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L5-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The white cloud above a boiling kettle",
-       "b": "A mix of states. Tiny drops of liquid water float in the air. The steam itself is invisible."
+       "b": "A mix of states. Tiny drops of liquid water float in the air. The steam itself is invisible.",
+       "img": {
+        "src": "media/cards/solids-liquids-gases-L5-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },

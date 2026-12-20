@@ -1412,7 +1412,11 @@
       },
       {
        "f": "The Sun swells and swallows Mercury and Venus.",
-       "b": "Tells you nothing about the universe. This is our own star's ending, about 5 thousand million years away."
+       "b": "Tells you nothing about the universe. This is our own star's ending, about 5 thousand million years away.",
+       "img": {
+        "src": "media/cards/fate-of-universe-L5-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Every group of galaxies comes apart a thousand million years before the end.",

@@ -35,6 +35,10 @@
   "src": "media/img/sci.basic-needs.basic-needs.L3/expl.8.webp",
   "credit": "Paulmathi Vinod, CC BY, via iNaturalist"
  },
+ "flow.a1": {
+  "src": "media/img/sci.basic-needs.basic-needs.L3/flow.a1.webp",
+  "drawn": true
+ },
  "flow.a2": {
   "src": "media/img/sci.basic-needs.basic-needs.L3/flow.a2.webp",
   "drawn": true
@@ -43,9 +47,21 @@
   "src": "media/img/sci.basic-needs.basic-needs.L3/flow.a3.webp",
   "credit": "chiragmunje, CC BY, via iNaturalist"
  },
+ "flow.a4": {
+  "src": "media/img/sci.basic-needs.basic-needs.L3/flow.a4.webp",
+  "drawn": true
+ },
  "flow.a6": {
   "src": "media/img/sci.basic-needs.basic-needs.L3/flow.a6.webp",
   "credit": "avocat, CC BY, via iNaturalist"
+ },
+ "flow.c1": {
+  "src": "media/img/sci.basic-needs.basic-needs.L3/flow.c1.webp",
+  "drawn": true
+ },
+ "flow.c2": {
+  "src": "media/img/sci.basic-needs.basic-needs.L3/flow.c2.webp",
+  "drawn": true
  },
  "flow.e1": {
   "src": "media/img/sci.basic-needs.basic-needs.L3/flow.e1.webp",

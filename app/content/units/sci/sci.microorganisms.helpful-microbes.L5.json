@@ -535,59 +535,115 @@
      "items": [
       {
        "f": "Papad (appalam)",
-       "b": "DRY. Also SALT. Keep the tin closed, or the papad takes water from the air."
+       "b": "DRY. Also SALT. Keep the tin closed, or the papad takes water from the air.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Avakaya, the mango pickle of Andhra Pradesh",
-       "b": "SALT. Also SOUR mango and NO AIR under the oil."
+       "b": "SALT. Also SOUR mango and NO AIR under the oil.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mixed fruit jam, unopened",
-       "b": "SUGAR. Also HEAT AND SEAL. Jam is about two-thirds sugar."
+       "b": "SUGAR. Also HEAT AND SEAL. Jam is about two-thirds sugar.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Honey",
-       "b": "SUGAR. Honey is about one-sixth water, and the sugar holds almost all of it."
+       "b": "SUGAR. Honey is about one-sixth water, and the sugar holds almost all of it.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Dried salted fish from the Kerala coast",
-       "b": "DRY. Also SALT."
+       "b": "DRY. Also SALT.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Curd in the fridge",
-       "b": "SOUR. Also COLD. Curd bacteria made the acid."
+       "b": "SOUR. Also COLD. Curd bacteria made the acid.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Long-life milk in an unopened carton",
-       "b": "HEAT AND SEAL. Heated to about 140 degrees and packed with no microbes."
+       "b": "HEAT AND SEAL. Heated to about 140 degrees and packed with no microbes.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A packet of pasteurised milk in the fridge",
-       "b": "COLD. The milk was also heated, but a few microbes are left."
+       "b": "COLD. The milk was also heated, but a few microbes are left.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Ghee",
-       "b": "DRY. The water in the butter was boiled away, so almost none is left."
+       "b": "DRY. The water in the butter was boiled away, so almost none is left.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Raisins",
-       "b": "DRY. Also SUGAR. A raisin is a grape with most of the water gone."
+       "b": "DRY. Also SUGAR. A raisin is a grape with most of the water gone.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Amla murabba from Uttar Pradesh",
-       "b": "SUGAR. The amla sits in thick sugar syrup."
+       "b": "SUGAR. The amla sits in thick sugar syrup.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lemon pickle made with salt only",
-       "b": "SALT. Also SOUR lemon."
+       "b": "SALT. Also SOUR lemon.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Frozen peas",
-       "b": "COLD. In a freezer there is no liquid water, so microbes stop."
+       "b": "COLD. In a freezer there is no liquid water, so microbes stop.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Raw rice in a dabba",
-       "b": "DRY. Cook the rice, which adds water, and it spoils in a day."
+       "b": "DRY. Cook the rice, which adds water, and it spoils in a day.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rasgulla in a sealed tin",
@@ -595,7 +651,11 @@
       },
       {
        "f": "Tomato sauce in a bottle",
-       "b": "SOUR vinegar. Also SUGAR, SALT, and HEAT AND SEAL."
+       "b": "SOUR vinegar. Also SUGAR, SALT, and HEAT AND SEAL.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-15.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Gundruk, the fermented greens of Sikkim",
@@ -607,11 +667,19 @@
       },
       {
        "f": "Milk powder",
-       "b": "DRY. Add water, and it must be used like fresh milk."
+       "b": "DRY. Add water, and it must be used like fresh milk.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Kokum from the Konkan coast",
-       "b": "DRY. Also SALT and SOUR."
+       "b": "DRY. Also SALT and SOUR.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-19.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Chhurpi, the hard cheese of Ladakh and Sikkim",
@@ -619,15 +687,27 @@
       },
       {
        "f": "Idli batter in the fridge",
-       "b": "COLD. Also SOUR, from the bacteria in the batter."
+       "b": "COLD. Also SOUR, from the bacteria in the batter.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-21.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Onions in vinegar",
-       "b": "SOUR. Also SALT."
+       "b": "SOUR. Also SALT.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-22.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Biscuits in an unopened packet",
-       "b": "DRY. The packet is airtight, so no water gets in from the air."
+       "b": "DRY. The packet is airtight, so no water gets in from the air.",
+       "img": {
+        "src": "media/cards/helpful-microbes-L5-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     },
