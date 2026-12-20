@@ -13547,9 +13547,12 @@ function myBooksTab() {
     : `<p class="note">Nothing here yet. Add notes you've written, a study guide or a workbook chapter.</p>`;
   return `<section class="sec">${form}${list}</section>`;
 }
+// a phone's file picker often gives a PDF with no type, so the name counts too
+const isPdf = (f) => f.type === "application/pdf" || /\.pdf$/i.test(f.name);
 function onMyBookFiles(files) {
-  ui.mbFiles = [...files].filter((f) => f.type === "application/pdf" || f.type.startsWith("image/"));
-  const big = ui.mbFiles.find((f) => f.type === "application/pdf" && f.size > MB_MAX_PDF);
+  ui.mbFiles = [...files].filter((f) => isPdf(f) || f.type.startsWith("image/"));
+  if (files.length && !ui.mbFiles.length) toast("DeepKids reads PDFs and photos of pages. Choose one of those.", 6000);
+  const big = ui.mbFiles.find((f) => isPdf(f) && f.size > MB_MAX_PDF);
   if (big) {
     ui.mbFiles = ui.mbFiles.filter((f) => f !== big);
     toast(`${big.name} is over 10 MB. Add one chapter at a time, or compress it first.`, 6000);
@@ -13562,7 +13565,7 @@ async function myBooksMake() {
   const f = ui.mbFiles || [];
   if (!f.length) return;
   if (!SAMPLE) return toast("🔒 Reading books uses AI, which is part of DeepKids Plus.", 6000);
-  const pdfs = f.filter((x) => x.type === "application/pdf"),
+  const pdfs = f.filter(isPdf),
     images = f.filter((x) => x.type.startsWith("image/")).slice(0, 8);
   if (pdfs.length && !(await SAMPLE.limits().catch(() => ({})))?.docs)
     return toast("Reading PDFs works on the DeepKids website. Here, add photos of the pages instead.", 6000);
