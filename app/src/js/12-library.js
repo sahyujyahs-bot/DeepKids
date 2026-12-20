@@ -413,14 +413,27 @@ function thingCover(i) {
     ];
   return `<span class="cover" style="--c:${col}">${i.img ? `<img src="${esc(i.img)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span class="cemo">${SHELFEMOJI[i.cat] || "✨"}</span>`}</span>`;
 }
-function shelfThing(i, use) {
-  // everything DeepKids has on this thing, found with no web search: the lessons that list it and the lessons, streams, lens, games and questions that match its name
+// everything DeepKids has on a name, found with no web search: the lessons that list it (listed) and the lessons, streams,
+// lens, games and questions that match its words. Open each one or add it to the plan.
+function thingMatches(name, listed = []) {
   const seen = new Set(),
-    name = i.name.replace(/([a-z])([A-Z])/g, "$1 $2"),
-    L = [...(use[i.id] || []), ...topicHits(name, 1, 30)]
+    L = [...listed, ...topicHits(name, 1, 30)]
       .filter((u) => !seen.has(u.k) && seen.add(u.k))
       .sort((x, y) => chapterInPlan(y) - chapterInPlan(x)),
-    M = contentMatches(name, 8),
+    M = contentMatches(name, 8);
+  return `<details class="thingl"><summary class="link pointer">What we have on it · ${L.length + M.n}</summary>${
+    L.length
+      ? L.slice(0, 30)
+          .map(
+            (u) =>
+              `<div class="lrow"><button class="plain" data-act="chapter" data-k="${esc(u.k)}"><b>${esc(chT(u))}</b><span class="xs muted">${esc(SUBJ[u.subj])}</span></button>${chapterInPlan(u) ? `<span class="pill completed">✓ In your plan</span>` : qPick("les", u.subj, "les:" + u.k, icon("plus") + "Add to plan", "btn xs soft")}</div>`,
+          )
+          .join("")
+      : ""
+  }${contentRows(M)}${L.length + M.n ? "" : `<p class="xs muted">Nothing yet. When we have something on this, it shows here.</p>`}</details>`;
+}
+function shelfThing(i, use) {
+  const name = i.name.replace(/([a-z])([A-Z])/g, "$1 $2"),
     pic = i.imgs?.length ? "Add more photos" : "Add photos",
     meta = [CATS[i.cat], i.by, i.kind].filter(Boolean).join(" · ");
   return `<div class="thing"><div class="thinghead"><div class="thingpic">${thingCover(i)}<label class="thingbtn pointer" title="${pic}" aria-label="${pic}: ${esc(i.name)}">${icon("plus")}<input type="file" accept="image/*" multiple data-invpic="${esc(i.id)}" hidden></label></div>
@@ -430,16 +443,7 @@ function shelfThing(i, use) {
         : ""
     }</div>
     <button class="iconbtn sm" title="Remove" aria-label="Remove ${esc(i.name)}" data-act="invdel" data-i="${esc(i.id)}">${icon("close")}</button></div>
-    <details class="thingl"><summary class="link pointer">What we have on it · ${L.length + M.n}</summary>${
-      L.length
-        ? L.slice(0, 30)
-            .map(
-              (u) =>
-                `<div class="lrow"><button class="plain" data-act="chapter" data-k="${esc(u.k)}"><b>${esc(chT(u))}</b><span class="xs muted">${esc(SUBJ[u.subj])}</span></button>${chapterInPlan(u) ? `<span class="pill completed">✓ In your plan</span>` : qPick("les", u.subj, "les:" + u.k, icon("plus") + "Add to plan", "btn xs soft")}</div>`,
-            )
-            .join("")
-        : ""
-    }${contentRows(M)}${L.length + M.n ? "" : `<p class="xs muted">Nothing yet. When we have something on this, it shows here.</p>`}</details></div>`;
+    ${thingMatches(name, use[i.id] || [])}</div>`;
 }
 // a picture and a note for something the family added, found without AI: a book's cover from Open Library, the rest from the best web page the server finds
 async function invFindPicture(id) {
