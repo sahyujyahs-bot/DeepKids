@@ -503,6 +503,7 @@ SIMS["collision-lab"] = {
           "Momentum (+ is to the right)",
           `Before: ${motNum(mom(cfg.mA, cfg.vA))} + ${plus(mom(cfg.mB, cfg.vB))} = ${motNum(before())}`,
           `Now: ${motNum(pA)} + ${plus(+pB.toFixed(1))} = ${motNum(pA + pB)}`,
+          `Bounciness: ${cfg.bounce.toFixed(1)}`,
         ];
       if (energy) {
         const was = move(cfg.mA, cfg.vA) + move(cfg.mB, cfg.vB),
