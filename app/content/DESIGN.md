@@ -33,7 +33,7 @@ Every screen is the same family: calm paper, white cards, one red action. The ru
 **Status**: not started = grey pill, in progress = turmeric, done = peacock.
 
 ### Type
-Rozha One (`--poster`) for page and unit titles only; Mukta (`--body`) for everything else. Sizes are the steps `--fs-1` to `--fs-8` only (`check_type_scale.py`).
+Rozha One (`--poster`) for page and unit titles only; Mukta (`--body`) for everything else. Sizes are the four steps `--fs-small` 12, `--fs-body` 15, `--fs-head` 20, `--fs-title` 26 only (`check_type_scale.py`).
 
 | Role | Step | Notes |
 |---|---|---|

@@ -250,7 +250,7 @@ function streak() {
   return n;
 }
 // the type scale for documents that open in their own window (printables), which don't get the app's stylesheet
-const FSVARS = ":root{--fs-1:11px;--fs-2:12px;--fs-3:14px;--fs-4:16px;--fs-5:18px;--fs-6:22px;--fs-7:28px;--fs-8:34px}";
+const FSVARS = ":root{--fs-small:12px;--fs-body:15px;--fs-head:20px;--fs-title:26px}";
 // a tab strip that scrolls sideways keeps its chosen tab fully in view, in the middle when there is room
 // A page's own tabs: the strip, and below desktop width a drop-down that lists every tab with what it holds.
 // `attrs(v)` gives the data-act attributes that open tab v.
