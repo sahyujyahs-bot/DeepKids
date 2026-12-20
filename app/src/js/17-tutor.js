@@ -28,6 +28,29 @@ function mergeTutor(a, b) {
 // each card of a section is one idea; IAm teaches them one at a time
 // a card that shows something (a picture, a drawing, a table, an equation) is marked with its number, so IAm can point at it
 const tutIsPic = (c) => /<(img|svg|table|figure)\b/.test(c.html);
+// the equations written in a card's words ("3 + 4 = 7", "2H₂ + O₂ → 2H₂O"): a run of numbers and symbols that has an = or an arrow in it
+const TUT_OP = /^[+\-−×÷*/^=→⇌]$/,
+  tutOperand = (t) => /[\dA-Za-z]/.test(t) && /^\(?[\d.,]*([A-Za-z][\d₀-₉⁰-⁹¹²³⁺⁻]*){0,10}\)?%?$/.test(t);
+function tutEqs(c) {
+  const toks = c.html
+      .replace(/<[^>]+>/g, " ")
+      .replace(/&nbsp;/g, " ")
+      .replace(/([+×÷=→⇌])/g, " $1 ")
+      .split(/\s+/)
+      .map((t) => t.replace(/[.,;:!?]+$/, ""))
+      .filter(Boolean),
+    out = [];
+  for (let i = 0; i < toks.length; ) {
+    let j = i + 1;
+    if (tutOperand(toks[i])) while (j + 1 < toks.length && TUT_OP.test(toks[j]) && tutOperand(toks[j + 1])) j += 2;
+    const run = toks.slice(i, j).join(" ");
+    if (j - i >= 3 && /[=→⇌]/.test(run) && (/[\d₀-₉⁰-⁹¹²³→⇌]/.test(run) || j - i >= 5) && !out.includes(run))
+      out.push(run);
+    i = j;
+  }
+  return out.slice(0, 4);
+}
+const tutShowable = (c) => tutIsPic(c) || tutEqs(c).length > 0;
 const tutCards = (id) =>
   FXALL.map((c, i) => [c, i])
     .filter(([c]) => c.sec === id)
@@ -42,16 +65,23 @@ const tutCards = (id) =>
         .trim();
       return tutIsPic(c)
         ? `${words} [picture ${i}: ${c.html.match(/(?:alt|aria-label)="([^"]{3,120})"/)?.[1] || "a picture"}]`.trim()
-        : words;
+        : tutEqs(c).length
+          ? `${words} [equation ${i}: ${tutEqs(c).join("; ")}]`
+          : words;
     })
     .filter(Boolean);
 // the numbers after SHOW: that name real picture cards not shown yet in this lesson, at most two; and the card as it is drawn in the chat
 const tutShowIds = (str, now) =>
   [...new Set(String(str || "").match(/\d+/g) || [])]
     .map(Number)
-    .filter((n) => FXALL[n] && tutIsPic(FXALL[n]) && !TUT.chat.some((m, k) => k !== now && m.show?.includes(n)))
+    .filter((n) => FXALL[n] && tutShowable(FXALL[n]) && !TUT.chat.some((m, k) => k !== now && m.show?.includes(n)))
     .slice(0, 2);
-const tutPicHtml = (n) => FXALL[n].html.replace(/<button[\s\S]*?<\/button>/g, "");
+const tutPicHtml = (n) =>
+  tutIsPic(FXALL[n])
+    ? FXALL[n].html.replace(/<button[\s\S]*?<\/button>/g, "")
+    : `<div class="tuteq">${tutEqs(FXALL[n])
+        .map((q) => `<b>${esc(q)}</b>`)
+        .join("")}</div>`;
 const tutShowing = (text) => String(text).match(/^\s*\W{0,3}SHOW\W{0,3}\s*:\s*(.*)$/im)?.[1];
 const tutText = (id, max = 3000) => tutCards(id).join(" ").slice(0, max);
 // what a part is, in a sentence: its own "what we are doing, and why" line, else its opening words
@@ -129,10 +159,10 @@ const TUT_METHOD = `You are teaching this child one DeepKids unit by talking, li
 - Optional parts: you know them all. Offer one when it fits, in a sentence or two (what it is and why it might be fun), and ask first; if they say no, accept cheerfully. Use one when a question or confusion fits it, or swap one in if they dislike the activity you're on.
 - Understanding is the aim, not getting through. If they don't understand, try another way. Use the unit's facts; say when something isn't known; never say something false to keep it simple.
 - If they tell you they are tired, bored or want to stop, say it's fine and that you'll remember where you got to.
-- Some cards are marked [picture N: what it shows]: a picture, drawing, table or equation. When one would help the child right now, put the line SHOW: N before your SAY line and it appears on their screen as you talk. Refer to it in your words ("look at the picture"). At most two at a time, never one twice, and never read out the marker or its number.
+- Some cards are marked [picture N: what it shows] (a picture, drawing, table or chart) or [equation N: the equations]. When one would help the child right now, put the line SHOW: N before your SAY line and it appears on their screen as you talk. Refer to it in your words ("look at the picture"). At most two at a time, never one twice, and never read out the marker or its number.
 - Write {name} where you'd say the child's first name; it will be filled in for you.`;
 const TUT_FORMAT = `Reply in plain text with these labels, each at the start of a new line. Only SAY is needed every time.
-SHOW: the number of a [picture N] card to put on the child's screen. Put it first, before SAY. Leave this line out when nothing needs showing.
+SHOW: the number of a [picture N] or [equation N] card to put on the child's screen. Put it first, before SAY. Leave this line out when nothing needs showing.
 SAY: what you say aloud. It can run over several sentences and can include quotation marks.
 DONE: the ids of any parts (Main flow or Optional) you have now taught completely and the child has understood, separated by spaces. Leave this line out otherwise.
 WAIT: yes - only when you have asked them something or want them to do something and must hear back before going on. Leave this line out when you are simply carrying on talking: you will be asked for the next piece straight away.

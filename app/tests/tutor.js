@@ -347,6 +347,23 @@ const ID = "sci.food.healthy-food.L1";
     "the same picture is not shown twice, and a picture card keeps no buttons",
     await p.evaluate((n) => TUT.chat.at(-1).show.length === 0 && !/<button/.test(tutPicHtml(n)), pic[0]),
   );
+  // equations written in a card's words are found, marked for IAm, and shown large
+  const eq = await p.evaluate(() => {
+    const t = (h) => tutEqs({ html: h });
+    return [
+      t("<p>So 3 + 4 = 7 and 12 ÷ 4 = 3.</p>"),
+      t("<p>Burn it: 2H₂ + O₂ → 2H₂O</p>"),
+      t("<p>We are well - known and it is 5 good.</p>"),
+      t("<p>and = say, force E=mc² and speed = distance / time</p>"),
+    ];
+  });
+  ok(
+    "equations in words are found, and ordinary words are not",
+    eq[0].join("|") === "3 + 4 = 7|12 ÷ 4 = 3" &&
+      eq[1][0] === "2H₂ + O₂ → 2H₂O" &&
+      eq[2].length === 0 &&
+      eq[3].join("|") === "E = mc²|speed = distance / time",
+  );
   // the running count of credits in the lesson
   await p.evaluate(() => {
     window.DK_PLATFORM = { plus: () => ({ tutorCredits: window.CR }) };
