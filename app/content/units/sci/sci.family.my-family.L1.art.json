@@ -51,6 +51,34 @@
   "src": "media/img/sci.family.my-family.L1/expl.9.webp",
   "drawn": true
  },
+ "flow.a1": {
+  "src": "media/img/sci.family.my-family.L1/flow.a1.webp",
+  "drawn": true
+ },
+ "flow.a2": {
+  "src": "media/img/sci.family.my-family.L1/flow.a2.webp",
+  "drawn": true
+ },
+ "flow.a4": {
+  "src": "media/img/sci.family.my-family.L1/flow.a4.webp",
+  "drawn": true
+ },
+ "flow.ch1": {
+  "src": "media/img/sci.family.my-family.L1/flow.ch1.webp",
+  "drawn": true
+ },
+ "flow.ch2": {
+  "src": "media/img/sci.family.my-family.L1/flow.ch2.webp",
+  "drawn": true
+ },
+ "flow.e1": {
+  "src": "media/img/sci.family.my-family.L1/flow.e1.webp",
+  "drawn": true
+ },
+ "flow.p1": {
+  "src": "media/img/sci.family.my-family.L1/flow.p1.webp",
+  "drawn": true
+ },
  "intro": {
   "src": "media/img/sci.family.my-family.L1/intro.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"

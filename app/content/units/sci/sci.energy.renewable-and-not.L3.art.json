@@ -11,8 +11,16 @@
   "src": "media/img/sci.energy.renewable-and-not.L3/expl.10.webp",
   "drawn": true
  },
+ "expl.11": {
+  "src": "media/img/sci.energy.renewable-and-not.L3/expl.11.webp",
+  "drawn": true
+ },
  "expl.12": {
   "src": "media/img/sci.energy.renewable-and-not.L3/expl.12.webp",
+  "drawn": true
+ },
+ "expl.13": {
+  "src": "media/img/sci.energy.renewable-and-not.L3/expl.13.webp",
   "drawn": true
  },
  "expl.14": {
@@ -47,8 +55,16 @@
   "src": "media/img/sci.energy.renewable-and-not.L3/expl.21.webp",
   "drawn": true
  },
+ "expl.3": {
+  "src": "media/img/sci.energy.renewable-and-not.L3/expl.3.webp",
+  "drawn": true
+ },
  "expl.4": {
   "src": "media/img/sci.energy.renewable-and-not.L3/expl.4.webp",
+  "drawn": true
+ },
+ "expl.5": {
+  "src": "media/img/sci.energy.renewable-and-not.L3/expl.5.webp",
   "drawn": true
  },
  "expl.6": {
@@ -135,6 +151,10 @@
   "src": "media/img/sci.energy.renewable-and-not.L3/setup.e2.2.webp",
   "drawn": true
  },
+ "story.2": {
+  "src": "media/img/sci.energy.renewable-and-not.L3/story.2.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.energy.renewable-and-not.L3/summary.webp",
   "credit": "Amcyrus2012 · CC BY 4.0 · Wikimedia Commons"
@@ -155,8 +175,16 @@
   "src": "media/img/sci.energy.renewable-and-not.L3/term.11.webp",
   "drawn": true
  },
+ "term.12": {
+  "src": "media/img/sci.energy.renewable-and-not.L3/term.12.webp",
+  "drawn": true
+ },
  "term.13": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.13.webp",
+  "drawn": true
+ },
+ "term.14": {
+  "src": "media/img/sci.energy.renewable-and-not.L3/term.14.webp",
   "drawn": true
  },
  "term.15": {
@@ -173,6 +201,10 @@
  },
  "term.18": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.18.webp",
+  "drawn": true
+ },
+ "term.19": {
+  "src": "media/img/sci.energy.renewable-and-not.L3/term.19.webp",
   "drawn": true
  },
  "term.2": {
@@ -219,6 +251,10 @@
   "src": "media/img/sci.energy.renewable-and-not.L3/term.29.webp",
   "drawn": true
  },
+ "term.3": {
+  "src": "media/img/sci.energy.renewable-and-not.L3/term.3.webp",
+  "drawn": true
+ },
  "term.30": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.30.webp",
   "drawn": true
@@ -230,6 +266,10 @@
  "term.32": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.32.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.33": {
+  "src": "media/img/sci.energy.renewable-and-not.L3/term.33.webp",
+  "drawn": true
  },
  "term.34": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.34.webp",
@@ -251,12 +291,28 @@
   "src": "media/img/sci.energy.renewable-and-not.L3/term.38.webp",
   "drawn": true
  },
+ "term.39": {
+  "src": "media/img/sci.energy.renewable-and-not.L3/term.39.webp",
+  "drawn": true
+ },
  "term.4": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.4.webp",
   "drawn": true
  },
+ "term.40": {
+  "src": "media/img/sci.energy.renewable-and-not.L3/term.40.webp",
+  "drawn": true
+ },
  "term.41": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.41.webp",
+  "drawn": true
+ },
+ "term.42": {
+  "src": "media/img/sci.energy.renewable-and-not.L3/term.42.webp",
+  "drawn": true
+ },
+ "term.43": {
+  "src": "media/img/sci.energy.renewable-and-not.L3/term.43.webp",
   "drawn": true
  },
  "term.44": {
@@ -269,6 +325,10 @@
  },
  "term.46": {
   "src": "media/img/sci.energy.renewable-and-not.L3/term.46.webp",
+  "drawn": true
+ },
+ "term.47": {
+  "src": "media/img/sci.energy.renewable-and-not.L3/term.47.webp",
   "drawn": true
  },
  "term.48": {

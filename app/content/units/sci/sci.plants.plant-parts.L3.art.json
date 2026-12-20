@@ -31,6 +31,10 @@
   "src": "media/img/sci.plants.plant-parts.L3/expl.15.webp",
   "drawn": true
  },
+ "expl.16": {
+  "src": "media/img/sci.plants.plant-parts.L3/expl.16.webp",
+  "drawn": true
+ },
  "expl.2": {
   "src": "media/img/sci.plants.plant-parts.L3/expl.2.webp",
   "drawn": true
@@ -265,6 +269,10 @@
  },
  "setup.p1.2": {
   "src": "media/img/sci.plants.plant-parts.L3/setup.p1.2.webp",
+  "drawn": true
+ },
+ "story.3": {
+  "src": "media/img/sci.plants.plant-parts.L3/story.3.webp",
   "drawn": true
  },
  "summary": {

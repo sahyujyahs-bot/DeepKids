@@ -71,6 +71,14 @@
   "src": "media/img/sci.animals.insects.L3/flow.a1.webp",
   "drawn": true
  },
+ "flow.a2": {
+  "src": "media/img/sci.animals.insects.L3/flow.a2.webp",
+  "drawn": true
+ },
+ "flow.a3": {
+  "src": "media/img/sci.animals.insects.L3/flow.a3.webp",
+  "drawn": true
+ },
  "flow.a4": {
   "src": "media/img/sci.animals.insects.L3/flow.a4.webp",
   "drawn": true
@@ -85,6 +93,14 @@
  },
  "flow.e1": {
   "src": "media/img/sci.animals.insects.L3/flow.e1.webp",
+  "drawn": true
+ },
+ "flow.e2": {
+  "src": "media/img/sci.animals.insects.L3/flow.e2.webp",
+  "drawn": true
+ },
+ "flow.p1": {
+  "src": "media/img/sci.animals.insects.L3/flow.p1.webp",
   "drawn": true
  },
  "intro": {
@@ -138,6 +154,10 @@
  "term.14": {
   "src": "media/img/sci.animals.insects.L3/term.14.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.15": {
+  "src": "media/img/sci.animals.insects.L3/term.15.webp",
+  "drawn": true
  },
  "term.16": {
   "src": "media/img/sci.animals.insects.L3/term.16.webp",
@@ -202,6 +222,10 @@
  "term.30": {
   "src": "media/img/sci.animals.insects.L3/term.30.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.31": {
+  "src": "media/img/sci.animals.insects.L3/term.31.webp",
+  "drawn": true
  },
  "term.33": {
   "src": "media/img/sci.animals.insects.L3/term.33.webp",

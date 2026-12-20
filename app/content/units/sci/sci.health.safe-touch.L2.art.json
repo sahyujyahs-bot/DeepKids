@@ -1,4 +1,8 @@
 {
+ "expl.0": {
+  "src": "media/img/sci.health.safe-touch.L2/expl.0.webp",
+  "drawn": true
+ },
  "expl.1": {
   "src": "media/img/sci.health.safe-touch.L2/expl.1.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -51,6 +55,34 @@
   "src": "media/img/sci.health.safe-touch.L2/expl.9.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "flow.a2": {
+  "src": "media/img/sci.health.safe-touch.L2/flow.a2.webp",
+  "drawn": true
+ },
+ "flow.a4": {
+  "src": "media/img/sci.health.safe-touch.L2/flow.a4.webp",
+  "drawn": true
+ },
+ "flow.a5": {
+  "src": "media/img/sci.health.safe-touch.L2/flow.a5.webp",
+  "drawn": true
+ },
+ "flow.c1": {
+  "src": "media/img/sci.health.safe-touch.L2/flow.c1.webp",
+  "drawn": true
+ },
+ "flow.e1": {
+  "src": "media/img/sci.health.safe-touch.L2/flow.e1.webp",
+  "drawn": true
+ },
+ "flow.e2": {
+  "src": "media/img/sci.health.safe-touch.L2/flow.e2.webp",
+  "drawn": true
+ },
+ "flow.p1": {
+  "src": "media/img/sci.health.safe-touch.L2/flow.p1.webp",
+  "drawn": true
+ },
  "intro": {
   "src": "media/img/sci.health.safe-touch.L2/intro.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -70,6 +102,10 @@
  "term.0": {
   "src": "media/img/sci.health.safe-touch.L2/term.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.1": {
+  "src": "media/img/sci.health.safe-touch.L2/term.1.webp",
+  "drawn": true
  },
  "term.10": {
   "src": "media/img/sci.health.safe-touch.L2/term.10.webp",
@@ -107,9 +143,17 @@
   "src": "media/img/sci.health.safe-touch.L2/term.19.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "term.2": {
+  "src": "media/img/sci.health.safe-touch.L2/term.2.webp",
+  "drawn": true
+ },
  "term.21": {
   "src": "media/img/sci.health.safe-touch.L2/term.21.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.22": {
+  "src": "media/img/sci.health.safe-touch.L2/term.22.webp",
+  "drawn": true
  },
  "term.23": {
   "src": "media/img/sci.health.safe-touch.L2/term.23.webp",

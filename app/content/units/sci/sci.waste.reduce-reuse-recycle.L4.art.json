@@ -87,6 +87,10 @@
   "src": "media/img/sci.waste.reduce-reuse-recycle.L4/flow.a1.webp",
   "drawn": true
  },
+ "flow.a2": {
+  "src": "media/img/sci.waste.reduce-reuse-recycle.L4/flow.a2.webp",
+  "drawn": true
+ },
  "flow.a3": {
   "src": "media/img/sci.waste.reduce-reuse-recycle.L4/flow.a3.webp",
   "drawn": true
@@ -135,6 +139,26 @@
   "src": "media/img/sci.waste.reduce-reuse-recycle.L4/term.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "term.1": {
+  "src": "media/img/sci.waste.reduce-reuse-recycle.L4/term.1.webp",
+  "drawn": true
+ },
+ "term.10": {
+  "src": "media/img/sci.waste.reduce-reuse-recycle.L4/term.10.webp",
+  "drawn": true
+ },
+ "term.11": {
+  "src": "media/img/sci.waste.reduce-reuse-recycle.L4/term.11.webp",
+  "drawn": true
+ },
+ "term.12": {
+  "src": "media/img/sci.waste.reduce-reuse-recycle.L4/term.12.webp",
+  "drawn": true
+ },
+ "term.13": {
+  "src": "media/img/sci.waste.reduce-reuse-recycle.L4/term.13.webp",
+  "drawn": true
+ },
  "term.14": {
   "src": "media/img/sci.waste.reduce-reuse-recycle.L4/term.14.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
@@ -147,21 +171,81 @@
   "src": "media/img/sci.waste.reduce-reuse-recycle.L4/term.17.webp",
   "credit": "Horia Varlan, CC BY, via Openverse (flickr)"
  },
+ "term.18": {
+  "src": "media/img/sci.waste.reduce-reuse-recycle.L4/term.18.webp",
+  "drawn": true
+ },
  "term.2": {
   "src": "media/img/sci.waste.reduce-reuse-recycle.L4/term.2.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.20": {
+  "src": "media/img/sci.waste.reduce-reuse-recycle.L4/term.20.webp",
+  "drawn": true
  },
  "term.21": {
   "src": "media/img/sci.waste.reduce-reuse-recycle.L4/term.21.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "term.22": {
+  "src": "media/img/sci.waste.reduce-reuse-recycle.L4/term.22.webp",
+  "drawn": true
+ },
+ "term.23": {
+  "src": "media/img/sci.waste.reduce-reuse-recycle.L4/term.23.webp",
+  "drawn": true
+ },
+ "term.24": {
+  "src": "media/img/sci.waste.reduce-reuse-recycle.L4/term.24.webp",
+  "drawn": true
+ },
+ "term.25": {
+  "src": "media/img/sci.waste.reduce-reuse-recycle.L4/term.25.webp",
+  "drawn": true
+ },
  "term.26": {
   "src": "media/img/sci.waste.reduce-reuse-recycle.L4/term.26.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "term.28": {
+  "src": "media/img/sci.waste.reduce-reuse-recycle.L4/term.28.webp",
+  "drawn": true
+ },
+ "term.29": {
+  "src": "media/img/sci.waste.reduce-reuse-recycle.L4/term.29.webp",
+  "drawn": true
+ },
+ "term.3": {
+  "src": "media/img/sci.waste.reduce-reuse-recycle.L4/term.3.webp",
+  "drawn": true
+ },
+ "term.30": {
+  "src": "media/img/sci.waste.reduce-reuse-recycle.L4/term.30.webp",
+  "drawn": true
+ },
  "term.31": {
   "src": "media/img/sci.waste.reduce-reuse-recycle.L4/term.31.webp",
   "credit": "cogdogblog, CC0, via Openverse (flickr)"
+ },
+ "term.33": {
+  "src": "media/img/sci.waste.reduce-reuse-recycle.L4/term.33.webp",
+  "drawn": true
+ },
+ "term.34": {
+  "src": "media/img/sci.waste.reduce-reuse-recycle.L4/term.34.webp",
+  "drawn": true
+ },
+ "term.35": {
+  "src": "media/img/sci.waste.reduce-reuse-recycle.L4/term.35.webp",
+  "drawn": true
+ },
+ "term.36": {
+  "src": "media/img/sci.waste.reduce-reuse-recycle.L4/term.36.webp",
+  "drawn": true
+ },
+ "term.38": {
+  "src": "media/img/sci.waste.reduce-reuse-recycle.L4/term.38.webp",
+  "drawn": true
  },
  "term.39": {
   "src": "media/img/sci.waste.reduce-reuse-recycle.L4/term.39.webp",
@@ -174,6 +258,26 @@
  "term.40": {
   "src": "media/img/sci.waste.reduce-reuse-recycle.L4/term.40.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+ },
+ "term.41": {
+  "src": "media/img/sci.waste.reduce-reuse-recycle.L4/term.41.webp",
+  "drawn": true
+ },
+ "term.5": {
+  "src": "media/img/sci.waste.reduce-reuse-recycle.L4/term.5.webp",
+  "drawn": true
+ },
+ "term.6": {
+  "src": "media/img/sci.waste.reduce-reuse-recycle.L4/term.6.webp",
+  "drawn": true
+ },
+ "term.7": {
+  "src": "media/img/sci.waste.reduce-reuse-recycle.L4/term.7.webp",
+  "drawn": true
+ },
+ "term.8": {
+  "src": "media/img/sci.waste.reduce-reuse-recycle.L4/term.8.webp",
+  "drawn": true
  },
  "term.9": {
   "src": "media/img/sci.waste.reduce-reuse-recycle.L4/term.9.webp",

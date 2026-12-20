@@ -39,6 +39,10 @@
   "src": "media/img/sci.materials.natural-and-made.L2/flow.a4.webp",
   "drawn": true
  },
+ "flow.c1": {
+  "src": "media/img/sci.materials.natural-and-made.L2/flow.c1.webp",
+  "drawn": true
+ },
  "flow.e1": {
   "src": "media/img/sci.materials.natural-and-made.L2/flow.e1.webp",
   "drawn": true
@@ -171,6 +175,10 @@
   "src": "media/img/sci.materials.natural-and-made.L2/term.1.webp",
   "drawn": true
  },
+ "term.10": {
+  "src": "media/img/sci.materials.natural-and-made.L2/term.10.webp",
+  "drawn": true
+ },
  "term.2": {
   "src": "media/img/sci.materials.natural-and-made.L2/term.2.webp",
   "drawn": true
@@ -193,6 +201,10 @@
  },
  "term.7": {
   "src": "media/img/sci.materials.natural-and-made.L2/term.7.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.materials.natural-and-made.L2/term.9.webp",
   "drawn": true
  }
 }

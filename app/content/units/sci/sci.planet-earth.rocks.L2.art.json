@@ -19,8 +19,16 @@
   "src": "media/img/sci.planet-earth.rocks.L2/expl.4.webp",
   "drawn": true
  },
+ "flow.a1": {
+  "src": "media/img/sci.planet-earth.rocks.L2/flow.a1.webp",
+  "drawn": true
+ },
  "flow.a2": {
   "src": "media/img/sci.planet-earth.rocks.L2/flow.a2.webp",
+  "drawn": true
+ },
+ "flow.c1": {
+  "src": "media/img/sci.planet-earth.rocks.L2/flow.c1.webp",
   "drawn": true
  },
  "flow.e1": {
@@ -198,5 +206,13 @@
  "term.7": {
   "src": "media/img/sci.planet-earth.rocks.L2/term.7.webp",
   "credit": "James St. John, CC BY 2.0, via Flickr"
+ },
+ "term.8": {
+  "src": "media/img/sci.planet-earth.rocks.L2/term.8.webp",
+  "drawn": true
+ },
+ "term.9": {
+  "src": "media/img/sci.planet-earth.rocks.L2/term.9.webp",
+  "drawn": true
  }
 }

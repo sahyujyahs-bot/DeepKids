@@ -131,6 +131,10 @@
   "src": "media/img/sci.classification.sorting-living-things.L1/story.3.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "story.4": {
+  "src": "media/img/sci.classification.sorting-living-things.L1/story.4.webp",
+  "drawn": true
+ },
  "summary": {
   "src": "media/img/sci.classification.sorting-living-things.L1/summary.webp",
   "credit": "sunnyjosef, CC BY, via iNaturalist"

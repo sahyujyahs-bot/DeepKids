@@ -39,9 +39,25 @@
   "src": "media/img/sci.what-is-life.signs-of-life.L3/expl.9.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
  },
+ "flow.a1": {
+  "src": "media/img/sci.what-is-life.signs-of-life.L3/flow.a1.webp",
+  "drawn": true
+ },
+ "flow.a2": {
+  "src": "media/img/sci.what-is-life.signs-of-life.L3/flow.a2.webp",
+  "drawn": true
+ },
  "flow.a3": {
   "src": "media/img/sci.what-is-life.signs-of-life.L3/flow.a3.webp",
   "credit": "renjus box, CC BY, via iNaturalist"
+ },
+ "flow.a4": {
+  "src": "media/img/sci.what-is-life.signs-of-life.L3/flow.a4.webp",
+  "drawn": true
+ },
+ "flow.a5": {
+  "src": "media/img/sci.what-is-life.signs-of-life.L3/flow.a5.webp",
+  "drawn": true
  },
  "flow.a6": {
   "src": "media/img/sci.what-is-life.signs-of-life.L3/flow.a6.webp",
@@ -50,6 +66,10 @@
  "flow.c1": {
   "src": "media/img/sci.what-is-life.signs-of-life.L3/flow.c1.webp",
   "credit": "NASA/JPL/Cornell University, public domain"
+ },
+ "flow.c2": {
+  "src": "media/img/sci.what-is-life.signs-of-life.L3/flow.c2.webp",
+  "drawn": true
  },
  "flow.e1": {
   "src": "media/img/sci.what-is-life.signs-of-life.L3/flow.e1.webp",
