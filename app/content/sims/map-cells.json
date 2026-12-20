@@ -1,0 +1,45 @@
+{
+  "sci.what-is-life.inside-a-cell": [
+    {
+      "id": "cell-rooms",
+      "title": "Inside a cell: the rooms",
+      "why": "Turn a cell cut in half, tap each room to see its name and job, and slide the crowding up to see how packed a real cell is."
+    },
+    {
+      "id": "protein-route",
+      "title": "A protein's journey through the cell",
+      "why": "Step through how a cell copies a gene, builds a protein, labels it and sends it out of the cell or to a lysosome."
+    }
+  ],
+  "sci.what-is-life.cells-divide": [
+    {
+      "id": "mitosis-walk",
+      "title": "One cell becomes two",
+      "why": "Slide through time to watch a cell copy her chromosomes, line them up, pull them apart and split, as an animal cell or a plant cell."
+    }
+  ],
+  "sci.genetics.dna-and-rna": [
+    {
+      "id": "dna-ladder",
+      "title": "Build the DNA ladder and twist it",
+      "why": "Pick the base that pairs with each letter to finish the ladder, then twist it into a double helix."
+    },
+    {
+      "id": "dna-copy",
+      "title": "Unzip and copy: how DNA is copied",
+      "why": "Slide through time to watch the ladder unzip and each half rebuild the other, giving two ladders with one old and one new strand each."
+    }
+  ],
+  "sci.life-chemistry.enzymes": [
+    {
+      "id": "enzyme-fit",
+      "title": "The enzyme and the molecule that fits",
+      "why": "Send starch, protein or fat to amylase and see that only starch fits the pocket, which closes round the chain and cuts it."
+    },
+    {
+      "id": "enzyme-heat",
+      "title": "Resting or ruined: an enzyme in cold, heat and acid",
+      "why": "Change the temperature and the acid to see an enzyme slow down in the cold, speed up when warm, and lose the folded shape for good when too hot."
+    }
+  ]
+}
