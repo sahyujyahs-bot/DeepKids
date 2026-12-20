@@ -1,0 +1,68 @@
+{
+  "sci.chemistry.acids-and-bases": [
+    {
+      "id": "cabbage-colour-line",
+      "title": "Colours of acids and bases",
+      "why": "Add red cabbage water to six kitchen liquids and see which are acids and which are bases."
+    },
+    {
+      "id": "ph-ladder",
+      "title": "The ten-times ladder",
+      "why": "Slide the pH and see how every step is ten times more or fewer of the ions that make acid or base."
+    }
+  ],
+  "sci.chemistry.carbon-chemistry": [
+    {
+      "id": "chain-length-ladder",
+      "title": "Longer chains, different fuels",
+      "why": "Make a chain of carbons longer and see a gas turn into petrol, oil and wax."
+    }
+  ],
+  "sci.chemistry.chemistry-of-earth-and-space": [
+    {
+      "id": "hundred-grains-of-air",
+      "title": "A box of air, grain by grain",
+      "why": "Count the grains of nitrogen, oxygen, argon and carbon dioxide in air, and take the oxygen out."
+    }
+  ],
+  "sci.chemistry.electrochemistry": [
+    {
+      "id": "lemon-cell",
+      "title": "A cell made from a lemon",
+      "why": "Put two metals in a lemon: electrons run in the wire, ions run in the lemon, and the metal is used up."
+    }
+  ],
+  "sci.chemistry.reaction-speed": [
+    {
+      "id": "meeting-party",
+      "title": "Particles meeting",
+      "why": "Warm them up or crowd them in and see more meetings and more reactions."
+    },
+    {
+      "id": "powder-or-lump",
+      "title": "A lump or a powder",
+      "why": "Cut a lump into small pieces and see how much more of it the liquid can touch."
+    }
+  ],
+  "sci.chemistry.reaction-energy": [
+    {
+      "id": "energy-hill",
+      "title": "The energy hill",
+      "why": "Push a marble over a hill of energy and see why reactions need a start and when they give out or take in heat."
+    }
+  ],
+  "sci.changes.fire": [
+    {
+      "id": "fire-triangle",
+      "title": "The fire triangle",
+      "why": "Take away fuel, air or heat and watch a fire go out."
+    }
+  ],
+  "sci.life-chemistry.molecules-of-life": [
+    {
+      "id": "starch-or-cellulose",
+      "title": "Same sugar, two chains",
+      "why": "Join glucose one way for a coil of starch, the other way for the straight chains of cellulose."
+    }
+  ]
+}
