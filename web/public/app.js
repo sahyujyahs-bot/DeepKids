@@ -527,13 +527,16 @@ function tabMenuClose(e) {
   });
 }
 function segIntoView() {
+  // measure every strip first, then move them: moving one before measuring the next would redo the page layout each time
+  const moves = [];
   document.querySelectorAll(".seg").forEach((s) => {
     const on = s.querySelector('[aria-pressed="true"]');
     if (!on || s.scrollWidth <= s.clientWidth) return;
     const a = s.getBoundingClientRect(),
       b = on.getBoundingClientRect();
-    s.scrollLeft += b.left - a.left - (a.width - b.width) / 2;
+    moves.push([s, b.left - a.left - (a.width - b.width) / 2]);
   });
+  moves.forEach(([s, dx]) => (s.scrollLeft += dx));
 }
 // when the last of the day's DeepKids items is ticked, cheer once for the day
 function dayCheer() {
@@ -10492,7 +10495,7 @@ function lensCard(u) {
   for (const L of lensMine()) {
     const m = L.moments.find((x) => u.id.startsWith(x.unit + ".L"));
     if (m)
-      return `<div class="fxlens"><span class="eyebrow">You know this from ${esc(L.name.toLowerCase())}</span><b>${esc(m.see)}</b><p class="sm"><b>Try first:</b> ${esc(m.try)}</p></div>`;
+      return `<div class="fxlens"><span class="eyebrow">You know this from ${esc(L.name.toLowerCase())}</span><b>${esc(m.see)}</b>${m.try ? `<p class="sm"><b>Try first:</b> ${esc(m.try)}</p>` : ""}</div>`;
   }
   return "";
 }
@@ -10563,7 +10566,7 @@ function lensView() {
       const id = lensUnit(m),
         k = lensKey(L, m);
       return `<details class="card lensmo" ${L.moments.indexOf(m) === +ui.sheet.m ? "open" : ""}><summary><b>${triedDone(k) ? "✓ " : ""}${esc(m.t)}</b><span class="sm">${esc(m.see)}</span></summary>
-       <p class="sm"><span class="eyebrow">Why</span>${esc(m.why)}</p><p class="sm"><span class="eyebrow">Try</span>${esc(m.try)}</p>${triedRow(k, m.t)}
+       ${m.why ? `<p class="sm"><span class="eyebrow">Why</span>${esc(m.why)}</p>` : ""}${m.try ? `<p class="sm"><span class="eyebrow">Try</span>${esc(m.try)}</p>` : ""}${triedRow(k, m.t)}
        ${id ? `<button class="menurow" data-act="fxopen" data-u="${esc(id)}"><span><b>${esc(DATA.units[id].title)}</b><br><span class="xs muted">The unit that explains it · ${esc(SUBJ[id.split(".")[0]] || "")} · Class ${id.slice(-1)}</span></span></button>` : ""}</details>`;
     },
   ).join("")}`;
@@ -13559,6 +13562,8 @@ function onMyBookFiles(files) {
   }
   ui.mbTitle = "";
   render();
+  // the form is below the button that was tapped: bring it, and the button that starts the reading, into view
+  document.querySelector('[data-act="mbmake"]')?.scrollIntoView({ block: "center" });
 }
 // the AI writes the lesson list first, then each lesson in the lesson-pack format
 async function myBooksMake() {
@@ -37594,7 +37599,7 @@ function tutCredits() {
     el = document.querySelector("#fxTutor .tutcr");
   if (typeof left !== "number" || !el) return;
   TUT.from ??= left;
-  el.textContent = `${left} credits left · ${Math.max(0, TUT.from - left)} used now`;
+  el.innerHTML = `<b>${left} credits left</b><span>${Math.max(0, TUT.from - left)} used now</span>`;
 }
 function tutSend() {
   const d = document.getElementById("fxTutor"),
@@ -37811,7 +37816,7 @@ function tutUnlock() {
 const tutNameless = (t) =>
   S.child ? t.replace(new RegExp(`\\b${S.child.replace(/\W/g, "\\$&")}\\b`, "gi"), "my friend") : t;
 function tutClip(sy, i) {
-  return (sy.clips[i] ||= window.DK_PLATFORM.speak(tutNameless(sy.parts[i]), S.tutorVoice));
+  return (sy.clips[i] ||= window.DK_PLATFORM.speak(voxSay(tutNameless(sy.parts[i])), S.tutorVoice));
 }
 // ask for this sentence's sound and the next one's
 function tutPrefetch(sy) {
@@ -37837,7 +37842,7 @@ function tutSample(which) {
   }
   if (!("speechSynthesis" in window))
     return toast("This phone's browser can't speak. IAm's words will show to read.", 5000);
-  const u = voxUtter("Hello, I'm IAm. Can you hear me? Today we will learn something wonderful together."),
+  const u = voxUtter("Hello, my name is IAm. Can you hear me? Today we will learn something wonderful together."),
     quiet = setTimeout(
       () => toast("Nothing yet. Check the media volume, and that this phone has a text-to-speech voice.", 7000),
       4000,
@@ -37999,15 +38004,20 @@ function tutOfferAnswer(u, yes) {
 }
 // the parent chooses IAm's deep voice (paid in credits) or the phone's own (free)
 const tutVoiceSay = () =>
+  S.tutorPhone
+    ? `Voice: the phone's own, about ${TUT_UNIT_CREDITS.phone} credits for a whole lesson.`
+    : `Voice: IAm's deep voice, about ${TUT_UNIT_CREDITS.iam} credits for a whole lesson.`;
+const tutVoiceSwap = () => (S.tutorPhone ? "Use IAm's deep voice" : "Use the phone's voice");
+// the voice line and its short switch button, when IAm's deep voice is on offer
+const tutVoiceHtml = () =>
   window.DK_PLATFORM?.speak
-    ? S.tutorPhone
-      ? `Voice: the phone's own, about ${TUT_UNIT_CREDITS.phone} credits for a whole lesson. Tap for IAm's deep voice.`
-      : `Voice: IAm's deep voice, about ${TUT_UNIT_CREDITS.iam} credits for a whole lesson. Tap to use the phone's cheaper voice.`
+    ? `<br><span class="xs muted">${tutVoiceSay()}</span><br><button class="link sm" data-tut="phone">${tutVoiceSwap()}</button>`
     : "";
 function tutVoiceTap(b) {
   S.tutorPhone = !S.tutorPhone;
   save();
-  b.textContent = tutVoiceSay();
+  b.textContent = tutVoiceSwap();
+  b.previousElementSibling.previousElementSibling.textContent = tutVoiceSay();
 }
 // the button on a unit's page
 function fxTutor(u) {
@@ -38026,7 +38036,7 @@ function fxTutor(u) {
     <br>A reply takes a credit or so; the count at the top shows what is left. What your child says and types is sent to Claude, an AI model made by Anthropic, through DeepKids, and is saved so you can read it. IAm speaks aloud in a voice made by Google: the words he says (never your child's name) are sent to Google to be spoken. If you use the microphone, your phone's browser turns the voice into words (Chrome sends the sound to Google to do this). We never send your child's name to IAm, and nothing is kept by Claude for training.
     <br><button class="btn big" data-tut="go">${M?.ts ? "Carry on" : "Start"}</button>
     <br><button class="link sm" data-tut="hear">🔊 Test IAm's voice</button>
-    <br><button class="link sm" data-tut="phone">${tutVoiceSay()}</button></div>`;
+    ${tutVoiceHtml()}</div>`;
   tutMuteDraw();
   tutMic();
   tutCredits();
@@ -38128,9 +38138,11 @@ const voxSentences = (text) =>
   )
     .map((x) => x.trim())
     .filter((x) => x.length > 1);
+// the name IAm is said as the two words it is: "I am", not "yam"
+const voxSay = (t) => String(t).replace(/\bIAm\b/g, "I am");
 // one piece to say: the voice is the one chosen in the phone's own settings; the speed and pitch are the family's
 function voxUtter(t) {
-  const u = new SpeechSynthesisUtterance(t);
+  const u = new SpeechSynthesisUtterance(voxSay(t));
   u.lang = "en-IN";
   u.rate = voxRate();
   u.pitch = voxPitch();

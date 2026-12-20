@@ -1892,6 +1892,7 @@ dialog.mini::backdrop {
   position: absolute;
   inset: 0;
   border-radius: inherit;
+  border: 3px solid color-mix(in srgb, var(--c, var(--sun)) 60%, transparent);
   pointer-events: none;
   animation: ripple 1.6s ease-out infinite;
 }
@@ -1915,14 +1916,17 @@ dialog.mini::backdrop {
     transform: none;
   }
 }
+/* only transform and opacity move, so the browser's graphics chip does it and the page is not repainted each frame */
 @keyframes ripple {
   0%,
   8% {
-    box-shadow: 0 0 0 0 color-mix(in srgb, var(--c, var(--sun)) 60%, transparent);
+    transform: scale(1);
+    opacity: 1;
   }
   70%,
   100% {
-    box-shadow: 0 0 0 18px transparent;
+    transform: scale(1.06, 1.3);
+    opacity: 0;
   }
 }
 @keyframes breathe {
@@ -4968,7 +4972,14 @@ dialog .fxfab {
 }
 .fxchead .tutcr {
   flex: 1;
-  text-align: right;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  line-height: 1.35;
+  white-space: nowrap;
+}
+.fxchead .tutcr b {
+  color: var(--ink);
 }
 .fxchead .fxx {
   background: var(--sunk);
@@ -9818,9 +9829,9 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   </div>
 </dialog>
 
-<script>window.DK_BUILD="2fb7ff161a37f54b50";window.DK_APPV="2fb7ff161a";window.DK_DATAV="37f56623f7";window.DK_ITEMPARTS=4</script>
-<script src="/config.js?v=2fb7ff161a37f54b50"></script>
+<script>window.DK_BUILD="0fbbac85d537f54b50";window.DK_APPV="0fbbac85d5";window.DK_DATAV="37f56623f7";window.DK_ITEMPARTS=4</script>
+<script src="/config.js?v=0fbbac85d537f54b50"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
-<script src="/platform.js?v=2fb7ff161a37f54b50"></script>
+<script src="/platform.js?v=0fbbac85d537f54b50"></script>
 </body>
 </html>
