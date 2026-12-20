@@ -73,35 +73,101 @@ let voxQ = [],
   voxPaused = false,
   voxCur = "",
   _vv = null;
-function pickVoice() {
-  if (!("speechSynthesis" in window)) return null;
-  const V = speechSynthesis.getVoices();
-  if (!V.length) return null;
-  const fem = /female|woman|veena|heera|neerja|kajal|aditi|swara|lekha|priya|isha|google/i,
-    male = /\bmale\b|rishi|ravi|prabhat|hemant|madhur|kumar/i,
-    en = V.filter((v) => /en[-_]IN/i.test(v.lang));
-  return (
-    en.find((v) => fem.test(v.name) && !male.test(v.name)) ||
-    en.find((v) => !male.test(v.name)) ||
-    en[0] ||
-    V.find((v) => /^en/i.test(v.lang) && /female|samantha|zira|susan|karen|moira|tessa/i.test(v.name)) ||
-    V.find((v) => /^en/i.test(v.lang)) ||
-    null
+// the phone's voices do not say if they are a woman or a man, so it is read from the name (Rishi, Veena, "Male"…); "" = unknown
+const VOX_MALE =
+    /\bmale\b|rishi|ravi|prabhat|hemant|madhur|kumar|daniel|alex|fred|oliver|aaron|arthur|david|george|james|mark|ryan|thomas|gordon|guy/i,
+  VOX_FEMALE =
+    /female|woman|veena|heera|neerja|kajal|aditi|swara|lekha|priya|isha|samantha|zira|susan|karen|moira|tessa|fiona|kate|serena|hazel|sonia|libby|natasha|victoria/i;
+const voxGender = (v) => (VOX_MALE.test(v.name) ? "m" : VOX_FEMALE.test(v.name) ? "f" : "");
+// a phone can have several voices with one name, so a voice is known by its address
+const voxKey = (v) => v.voiceURI || v.name;
+// every voice on this phone: Indian English first, other English next, then the rest
+const voxRank = (v) => (/en[-_]IN/i.test(v.lang) ? 0 : /^en/i.test(v.lang) ? 1 : 2);
+const voxAllVoices = () =>
+  [...("speechSynthesis" in window ? speechSynthesis.getVoices() : [])].sort(
+    (a, b) => voxRank(a) - voxRank(b) || a.name.localeCompare(b.name),
   );
+const voxVoices = () => voxAllVoices().filter((v) => /^en/i.test(v.lang));
+// the voice the family chose by name, else the first one that is a woman (or a man) as they asked; a voice of unknown sex counts as a woman's
+function pickVoice() {
+  const V = voxVoices();
+  const chosen = ("speechSynthesis" in window ? speechSynthesis.getVoices() : []).find(
+    (v) => voxKey(v) === S.phoneVoice || v.name === S.phoneVoice,
+  );
+  if (chosen) return chosen;
+  const g = S.phoneGender || "f",
+    pick = (L) => L.find((v) => voxGender(v) === g) || (g === "f" ? L.find((v) => !voxGender(v)) : null);
+  return pick(V.filter((v) => /en[-_]IN/i.test(v.lang))) || pick(V) || V[0] || null;
 }
-const voxRate = () => S.voiceRate || 0.8;
+// "Try another voice": the next one of the same sex, with a sample
+function voxNextVoice() {
+  const g = S.phoneGender || "f",
+    V = voxVoices().filter((v) => !voxGender(v) || voxGender(v) === g);
+  if (!V.length)
+    return toast("This phone has no other English voice. Its settings (Text-to-speech) can add one.", 6000);
+  const at = V.findIndex((v) => voxKey(v) === voxKey(_vv || (_vv = pickVoice()) || {}));
+  S.phoneVoice = voxKey(V[(at + 1) % V.length]);
+  _vv = null;
+  save();
+}
+// Woman or Man: the phone's voice is picked again by that; with no voice named as a man, Man deepens the pitch
+function voxSetGender(g) {
+  const deepen = g === "m" && !voxVoices().some((v) => voxGender(v) === "m");
+  S.phoneGender = g;
+  S.voicePitch = deepen ? 0.6 : 1.05;
+  delete S.phoneVoice;
+  _vv = null;
+  if (deepen)
+    toast(
+      "This phone's voices don't say man or woman, so Man makes the voice deeper. Pitch and the list can change it.",
+      7000,
+    );
+  commit();
+}
+// the pitch or speed the family set with a slider
+function voxTune(what, value) {
+  S[what === "pitch" ? "voicePitch" : "voiceRate"] = value;
+  save();
+}
+// one voice picked by name from the phone's list ("" = let DeepKids choose)
+function voxChoose(name) {
+  if (name) S.phoneVoice = name;
+  else delete S.phoneVoice;
+  _vv = null;
+  commit();
+}
+const voxRate = () => S.voiceRate || 0.8,
+  voxPitch = () => S.voicePitch || 1.05;
+// the sentences of a text, one by one: the phone's voice does better with short pieces
+const voxSentences = (text) =>
+  (
+    String(text)
+      .replace(/\s+/g, " ")
+      .replace(/ ?([·•]) ?/g, ". ")
+      .match(/[^.!?।:;]+[.!?।:;]*/g) || []
+  )
+    .map((x) => x.trim())
+    .filter((x) => x.length > 1);
+// one piece to say, in the voice and speed the family has chosen
+function voxUtter(t) {
+  const u = new SpeechSynthesisUtterance(t),
+    v = _vv || (_vv = pickVoice());
+  u.lang = v?.lang || "en-IN";
+  if (v)
+    try {
+      u.voice = v;
+    } catch (e) {}
+  u.rate = voxRate();
+  u.pitch = voxPitch();
+  return u;
+}
 function speak(text) {
   if (!("speechSynthesis" in window)) {
     toast("Read-aloud isn't available on this phone's browser.");
     return;
   }
   speechSynthesis.cancel();
-  const parts =
-    String(text)
-      .replace(/\s+/g, " ")
-      .replace(/ ?([·•]) ?/g, ". ")
-      .match(/[^.!?।:;]+[.!?।:;]*/g) || [];
-  voxQ = parts.map((x) => x.trim()).filter((x) => x.length > 1);
+  voxQ = voxSentences(text);
   voxDone = [];
   voxOn = !!voxQ.length;
   voxPaused = false;
@@ -118,15 +184,7 @@ function voxNext() {
   }
   voxCur = t;
   voxDone.push(t);
-  const u = new SpeechSynthesisUtterance(t),
-    v = _vv || (_vv = pickVoice());
-  u.lang = v?.lang || "en-IN";
-  if (v)
-    try {
-      u.voice = v;
-    } catch (e) {}
-  u.rate = voxRate();
-  u.pitch = 1.05;
+  const u = voxUtter(t);
   u.onend = () => {
     if (voxCur === t) setTimeout(voxNext, S.voiceGap ?? 450);
   };

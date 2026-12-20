@@ -121,7 +121,8 @@
       "n": 0
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "One fewer than 1 is zero",
@@ -143,7 +144,8 @@
      "− 1"
     ],
     "answer": "0"
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Zero on the number line",
@@ -164,7 +166,8 @@
     "max": 10,
     "step": 1,
     "title": "Zero is one step before 1"
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Zero is fewer than one",
@@ -195,7 +198,8 @@
       "n": 2
      }
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Zero is always zero of something",
@@ -222,7 +226,8 @@
       "n": 0
      }
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Where zero goes is sometimes a choice",
@@ -243,7 +248,8 @@
     "max": 3,
     "step": 1,
     "title": "A lift in India: the ground floor is 0"
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Is none a number?",
@@ -265,7 +271,8 @@
      "explanation": "Zero is a number like 1, 2 and 3. You can add it and take it away. Brahmagupta wrote down rules for doing sums with zero."
     }
    ],
-   "art": "On the left, a stone tablet with the Roman numerals I, V and X and an empty space. On the right, a palm leaf with a dot and a small circle."
+   "art": "On the left, a stone tablet with the Roman numerals I, V and X and an empty space. On the right, a palm leaf with a dot and a small circle.",
+   "tier": "opt"
   },
   {
    "concept": "Stretch: adding zero, and taking away zero",
@@ -287,7 +294,8 @@
      "+ 0"
     ],
     "answer": "5"
-   }
+   },
+   "tier": "opt"
   }
  ],
  "agreed": [

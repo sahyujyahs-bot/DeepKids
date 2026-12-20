@@ -164,7 +164,8 @@
    ],
    "perspectives": [],
    "art": "Five cards in a row, each with one animal and a close-up of their skin: scales, damp skin, dry scales, feathers and fur.",
-   "context": "This card names the five groups of animals with a backbone. The rest of the unit compares them."
+   "context": "This card names the five groups of animals with a backbone. The rest of the unit compares them.",
+   "tier": "req"
   },
   {
    "concept": "How fish breathe",
@@ -178,7 +179,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away fish with arrows of water going in at the mouth, over red feathery gills and out at the side, tiny oxygen dots moving into the blood.",
-   "context": "This card explains how fish breathe under water. The next card compares the other four groups."
+   "context": "This card explains how fish breathe under water. The next card compares the other four groups.",
+   "tier": "req"
   },
   {
    "concept": "How amphibians, reptiles, birds and mammals breathe",
@@ -192,7 +194,8 @@
    ],
    "perspectives": [],
    "art": "Four small pictures: a tadpole with gills, a frog with lungs and shiny skin, a lizard with lungs, and a bird with lungs and balloon-like air sacs.",
-   "context": "This card explains how the four groups that are not fish breathe."
+   "context": "This card explains how the four groups that are not fish breathe.",
+   "tier": "rec"
   },
   {
    "concept": "Two ways to keep warm",
@@ -207,7 +210,8 @@
    ],
    "perspectives": [],
    "art": "Two thermometers through the day: one beside a dog that stays level, one beside a lizard that goes up and down with the sun.",
-   "context": "This card is about the two ways animals keep warm. It is the main idea of the unit."
+   "context": "This card is about the two ways animals keep warm. It is the main idea of the unit.",
+   "tier": "req"
   },
   {
    "concept": "Why 'cold-blooded' is a misleading word",
@@ -221,7 +225,8 @@
    ],
    "perspectives": [],
    "art": "A smiling lizard on a hot rock holding a thermometer showing 40, beside a puzzled child in the shade whose thermometer shows 37.",
-   "context": "This card explains why the old word 'cold-blooded' does not really fit."
+   "context": "This card explains why the old word 'cold-blooded' does not really fit.",
+   "tier": "req"
   },
   {
    "concept": "Keeping warm: fur, feathers, fat and huddling",
@@ -236,7 +241,8 @@
    ],
    "perspectives": [],
    "art": "A puffed-up pigeon with a magnified circle showing tiny pockets of air trapped between their feathers.",
-   "context": "This card explains how animals that make their own heat stop it from leaking away."
+   "context": "This card explains how animals that make their own heat stop it from leaking away.",
+   "tier": "rec"
   },
   {
    "concept": "Keeping cool: shade, mud, panting and sweat",
@@ -251,7 +257,8 @@
    ],
    "perspectives": [],
    "art": "Four pictures: a buffalo wallowing, an elephant flapping their ears, a dog panting, a lizard slipping into a wall crack.",
-   "context": "This card explains how animals stay cool when it is hot."
+   "context": "This card explains how animals stay cool when it is hot.",
+   "tier": "rec"
   },
   {
    "concept": "Why making your own heat costs lots of food",
@@ -265,7 +272,8 @@
    ],
    "perspectives": [],
    "art": "A see-saw with a pile of food on one side and a small mouse, and a single small meal on the other side with a big, sleeping python.",
-   "context": "This card explains the cost of making your own body heat."
+   "context": "This card explains the cost of making your own body heat.",
+   "tier": "opt"
   },
   {
    "concept": "How each group has young",
@@ -280,7 +288,8 @@
    ],
    "perspectives": [],
    "art": "Three panels: frogspawn in a puddle, a turtle laying eggs in sand at night, a calf drinking from their mother.",
-   "context": "This card compares how the five groups have babies."
+   "context": "This card compares how the five groups have babies.",
+   "tier": "rec"
   },
   {
    "concept": "Looking after the babies",
@@ -295,7 +304,8 @@
    ],
    "perspectives": [],
    "art": "A mugger crocodile gently carrying tiny hatchlings in her open mouth towards a river.",
-   "context": "This card is about how much each kind of animal looks after their babies."
+   "context": "This card is about how much each kind of animal looks after their babies.",
+   "tier": "opt"
   },
   {
    "concept": "Temperature can decide boy or girl",
@@ -308,7 +318,8 @@
    ],
    "perspectives": [],
    "art": "A turtle nest cut in half, the warm sun-side eggs coloured one shade and the cool deep eggs another.",
-   "context": "This card is about a surprising way warmth shapes reptile babies."
+   "context": "This card is about a surprising way warmth shapes reptile babies.",
+   "tier": "rec"
   },
   {
    "concept": "Where body heat really comes from: atoms and the sun",
@@ -322,7 +333,11 @@
    ],
    "perspectives": [],
    "art": "A long path of light from the sun splitting in two: one ray straight onto a basking lizard, the other into a rice field, an idli and then a warm child.",
-   "context": "This card follows body heat all the way back to atoms and the sun."
+   "context": "This card follows body heat all the way back to atoms and the sun.",
+   "tier": "opt",
+   "quiz": [
+    5
+   ]
   },
   {
    "concept": "When did animals first make their own heat?",
@@ -348,7 +363,11 @@
     }
    ],
    "art": "Three dinosaurs in a row: one cold and sluggish, one middle-warm, one fluffy and warm like a bird, each with a question mark.",
-   "context": "This card is about a question scientists still argue about: when did warm bodies begin, and were dinosaurs warm?"
+   "context": "This card is about a question scientists still argue about: when did warm bodies begin, and were dinosaurs warm?",
+   "tier": "opt",
+   "quiz": [
+    11
+   ]
   }
  ],
  "agreed": [
@@ -2863,7 +2882,8 @@
    ],
    "a": 0,
    "why": "A lizard's body cannot make much heat or cool itself the way a sparrow's can. So the lizard moves: into the sun to warm up, and into the shade before they get too hot. Moving about does the job that a bird's or a mammal's body does from inside.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 12
   },
   {
    "t": "mcq",
@@ -2936,7 +2956,8 @@
    ],
    "a": 0,
    "why": "We know fish have gills and that all birds lay eggs. But nobody is sure when, or why, warm bodies began, or how warm the dinosaurs were.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 13
   }
  ],
  "videos": [

@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "This is how the word is used by scientists. Later cards show where the word fits badly.",
    "art": "A ruler marked in millimetres with a hair, a salt grain and a tiny dot labelled 'limit of the eye', and below the dot a faint cloud of much smaller shapes.",
-   "context": "This card says what the word microbe means. The word names a size and not a family."
+   "context": "This card says what the word microbe means. The word names a size and not a family.",
+   "tier": "req"
   },
   {
    "concept": "How small is small? A ladder from a hair down to a virus",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "These sizes are measured directly with microscopes and are not in dispute.",
    "art": "A staircase going down: a hair at the top step, then a red blood cell, a yeast cell, a bacterium and a virus, each step labelled with a size.",
-   "context": "This card gives real sizes for microbes, so that 'tiny' becomes a number."
+   "context": "This card gives real sizes for microbes, so that 'tiny' becomes a number.",
+   "tier": "req"
   },
   {
    "concept": "A lens makes small things look larger, and every kind of microscope has a limit",
@@ -66,7 +68,8 @@
    "perspectives": [],
    "one_view": "How lenses magnify, and why light cannot show the very smallest things, was worked out in the 1800s and is settled physics.",
    "art": "A drop of water on clear plastic magnifying one letter of a newspaper, beside a folded paper microscope and a tall electron microscope, each labelled with what it can show.",
-   "context": "This card explains how microscopes work and why bacteria can be seen with light while viruses cannot."
+   "context": "This card explains how microscopes work and why bacteria can be seen with light while viruses cannot.",
+   "tier": "req"
   },
   {
    "concept": "Antonie van Leeuwenhoek, a cloth seller, was the first person known to see bacteria",
@@ -95,7 +98,8 @@
     }
    ],
    "art": "A small brass plate with a pinhead-sized glass bead and a pointed screw holding a drop, held close to an eye against a bright window, with a letter and quill on the table.",
-   "context": "This card tells how microbes were first seen, by whom, and how the claim was tested."
+   "context": "This card tells how microbes were first seen, by whom, and how the claim was tested.",
+   "tier": "rec"
   },
   {
    "concept": "'Microbe' covers several very different groups of beings",
@@ -112,7 +116,8 @@
    "perspectives": [],
    "one_view": "These groups are agreed. How they are related to each other is argued about, and that argument is in the card on archaea.",
    "art": "Five circles in a row, each with one drawing: a rod-shaped bacterium, a round archaeon in a hot spring, a branching mould, an amoeba and a small geometric virus.",
-   "context": "This card lays out the main groups of microbes before the following cards explain each one."
+   "context": "This card lays out the main groups of microbes before the following cards explain each one.",
+   "tier": "req"
   },
   {
    "concept": "Bacteria are single cells who can double their numbers in twenty minutes",
@@ -128,7 +133,8 @@
    "perspectives": [],
    "one_view": "How bacteria divide and how fast they can grow has been measured countless times.",
    "art": "One rod-shaped cell at the top dividing into two, four, eight and sixteen in a widening triangle, with a clock showing 20 minutes between rows.",
-   "context": "This card explains what a bacterium is and why their numbers can rise so fast."
+   "context": "This card explains what a bacterium is and why their numbers can rise so fast.",
+   "tier": "req"
   },
   {
    "concept": "Bacteria sense their surroundings, remember for a few seconds and signal to one another",
@@ -156,7 +162,8 @@
     }
    ],
    "art": "A bacterium with spinning threads swimming up a trail of sugar dots, with a small thought-bubble showing 'more than before?', and a crowd of glowing bacteria inside a squid.",
-   "context": "This card describes what bacteria can sense and do, and the open argument about what to call it."
+   "context": "This card describes what bacteria can sense and do, and the open argument about what to call it.",
+   "tier": "opt"
   },
   {
    "concept": "Archaea look like bacteria and are a separate group, found only in 1977 by reading their molecules",
@@ -184,7 +191,8 @@
     }
    ],
    "art": "Two cells that look almost the same under a microscope, with a second panel showing their inner molecules as two clearly different patterns of coloured beads.",
-   "context": "This card introduces archaea, a whole group of life that looks cannot reveal, and the argument about where they sit on the tree of life."
+   "context": "This card introduces archaea, a whole group of life that looks cannot reveal, and the argument about where they sit on the tree of life.",
+   "tier": "opt"
   },
   {
    "concept": "Fungi: yeasts, moulds and mushrooms digest their food outside the body, and are closer kin to animals than to plants",
@@ -200,7 +208,8 @@
    "perspectives": [],
    "one_view": "How fungi feed and where they sit among living beings is shown by their cells and their DNA, and is agreed.",
    "art": "A cut-away of a slice of bread showing fine branching threads spreading through it from a fuzzy patch on top, with arrows for juices going out and food coming in.",
-   "context": "This card explains what a fungus is and how a fungus feeds, before you grow one."
+   "context": "This card explains what a fungus is and how a fungus feeds, before you grow one.",
+   "tier": "req"
   },
   {
    "concept": "How bread mould grows: from a spore in the air to a fuzzy patch, and how to grow one safely",
@@ -217,7 +226,8 @@
    "perspectives": [],
    "one_view": "The life of a bread mould can be watched from start to finish and is not disputed.",
    "art": "Four stages in a row: a spore landing on bread, a thread branching, a white fuzz of threads, and upright stalks topped with dark spore balls releasing dots into the air.",
-   "context": "This card explains how mould gets onto bread and grows, and gives the safety rules for growing mould at home."
+   "context": "This card explains how mould gets onto bread and grows, and gives the safety rules for growing mould at home.",
+   "tier": "rec"
   },
   {
    "concept": "Protists and tiny algae: single cells with a nucleus who swim, hunt or make food from sunlight",
@@ -241,7 +251,8 @@
     }
    ],
    "art": "A drop of pond water enlarged: an amoeba wrapping around a bacterium, a slipper-shaped paramecium with tiny hairs, a green alga, and a glass-boxed diatom.",
-   "context": "This card introduces the single-celled beings with a nucleus, and shows that half the world's oxygen comes from microbes in water."
+   "context": "This card introduces the single-celled beings with a nucleus, and shows that half the world's oxygen comes from microbes in water.",
+   "tier": "opt"
   },
   {
    "concept": "Viruses are not cells, and whether a virus is alive depends on a definition science does not have",
@@ -269,7 +280,8 @@
     }
    ],
    "art": "A virus shown twice: as a still, crystal-like packet floating outside a cell, and as a busy factory of new packets inside a cell, with a question mark between the two.",
-   "context": "This card says what a virus is and uses viruses to show that 'life' has no final definition in science."
+   "context": "This card says what a virus is and uses viruses to show that 'life' has no final definition in science.",
+   "tier": "req"
   },
   {
    "concept": "Microbes live almost everywhere on Earth: in rock, ice, boiling springs, clouds and salt",
@@ -285,7 +297,8 @@
    "perspectives": [],
    "one_view": "Microbes have been collected and grown, or their DNA read, from all of these places. Where the outer limits of life lie is an open question, listed below.",
    "art": "A cut-away of the Earth's surface with small magnified circles showing microbes in a cloud, a hot spring, a pink salt pan, a block of ice, the deep sea floor and deep rock.",
-   "context": "This card shows how far microbes reach, into places once thought to hold no life."
+   "context": "This card shows how far microbes reach, into places once thought to hold no life.",
+   "tier": "opt"
   },
   {
    "concept": "How many microbes are there? More than the mind can picture, and together they outweigh all animals",
@@ -300,7 +313,8 @@
    "perspectives": [],
    "one_view": "The numbers are estimates with wide error bars, and scientists agree on their rough size.",
    "art": "A balance scale with a small heap of animals including a person on one pan, a much larger heap of rod-shaped bacteria on the other, and a huge tree standing behind both.",
-   "context": "This card gives the count and weight of microbes, to show that they are most of the animal-sized world's neighbours."
+   "context": "This card gives the count and weight of microbes, to show that they are most of the animal-sized world's neighbours.",
+   "tier": "opt"
   },
   {
    "concept": "Most microbes help the living world or leave us alone, and very few cause illness",
@@ -324,7 +338,8 @@
     }
    ],
    "art": "A large crowd of small friendly microbe shapes doing jobs: rotting a leaf, sitting in root bumps of a dal plant, working in a curd pot, with only a few figures in one corner marked as causing illness.",
-   "context": "This card puts disease-causing microbes in proportion, and lists what the great majority of microbes do."
+   "context": "This card puts disease-causing microbes in proportion, and lists what the great majority of microbes do.",
+   "tier": "req"
   },
   {
    "concept": "Microbes made the air we breathe, and the first oxygen was a poison to most life then",
@@ -340,7 +355,8 @@
    "perspectives": [],
    "one_view": "That blue-green bacteria first filled the air with oxygen is supported by rocks and by living bacteria. The exact dates and the reasons for the long delay are still studied.",
    "art": "A split picture of the early sea: on the left an orange hazy sky and brown water with mats of blue-green bacteria bubbling, on the right a blue sky, with rusty red stripes settling on the sea floor between.",
-   "context": "This card shows that microbes changed the whole planet's air, and that 'helpful' and 'harmful' depend on who is asked."
+   "context": "This card shows that microbes changed the whole planet's air, and that 'helpful' and 'harmful' depend on who is asked.",
+   "tier": "rec"
   },
   {
    "concept": "Your own cells carry the descendants of bacteria that moved in long ago",
@@ -364,7 +380,8 @@
     }
    ],
    "art": "A large cell opening to take in a small rod-shaped bacterium, then the same cell later with many bean-shaped mitochondria inside, each holding a tiny ring of DNA.",
-   "context": "This card shows that the line between 'us' and 'microbes' runs through the inside of our own cells."
+   "context": "This card shows that the line between 'us' and 'microbes' runs through the inside of our own cells.",
+   "tier": "opt"
   },
   {
    "concept": "Every microbe comes from a parent microbe, and only the very first cells are unexplained",
@@ -380,7 +397,8 @@
    "perspectives": [],
    "one_view": "That cells come only from cells has held in every test since the 1860s. The story of how people argued their way to it is told in 'How we found out'.",
    "art": "A bowl of clear soup with dots falling into it from the air, and behind it a long chain of dividing cells stretching back to a question mark.",
-   "context": "This card answers where the microbes in spoiled food come from, and marks the one place where the rule has no answer."
+   "context": "This card answers where the microbes in spoiled food come from, and marks the one place where the rule has no answer.",
+   "tier": "opt"
   },
   {
    "concept": "Most kinds of microbes have never been grown or named, and nobody knows how many kinds there are",
@@ -407,7 +425,8 @@
     }
    ],
    "art": "A microscope view crowded with many different cells, beside a jelly plate where only three small dots have grown, joined by an arrow labelled 'where are the rest?'",
-   "context": "This card shows how little of the microbial world has been studied, and why the number of kinds is still argued about."
+   "context": "This card shows how little of the microbial world has been studied, and why the number of kinds is still argued about.",
+   "tier": "rec"
   },
   {
    "concept": "Bacteria pass genes sideways to each other, so their family tree is partly a web",
@@ -430,7 +449,8 @@
     }
    ],
    "art": "A tree whose lower branches are joined by many thin sideways threads like a web, while the upper branches for animals and plants stay clearly separate.",
-   "context": "This card explains how bacteria share genes across kinds, and why that blurs both the idea of a species and the tree of life."
+   "context": "This card explains how bacteria share genes across kinds, and why that blurs both the idea of a species and the tree of life.",
+   "tier": "opt"
   },
   {
    "concept": "Before the microscope, several traditions reasoned that unseen life must exist",
@@ -453,7 +473,8 @@
     }
    ],
    "art": "A Jain nun gently sweeping a path with a soft broom, and a small cloth strainer over a water pot, with faint dots in the air and water around her.",
-   "context": "This card gives old ideas about unseen life from India and Rome, and says honestly how they differ from what the microscope showed."
+   "context": "This card gives old ideas about unseen life from India and Rome, and says honestly how they differ from what the microscope showed.",
+   "tier": "opt"
   },
   {
    "concept": "People put microbes to work: clean water, cooking gas, medicines and tests",
@@ -477,7 +498,8 @@
     }
    ],
    "art": "Four small scenes: a sewage tank with bubbles, a domed gobar gas plant with a pipe to a blue stove flame, a flask of bacteria beside a medicine vial, and an oil slick being eaten by bacteria.",
-   "context": "This card shows how people use microbes, and raises the argument about whether a living being can be owned."
+   "context": "This card shows how people use microbes, and raises the argument about whether a living being can be owned.",
+   "tier": "opt"
   }
  ],
  "agreed": [

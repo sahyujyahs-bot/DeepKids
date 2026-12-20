@@ -169,7 +169,8 @@
    ],
    "perspectives": [],
    "art": "Three panels: a burr becoming Velcro, a kingfisher becoming a train, a lotus leaf becoming a clean painted wall.",
-   "context": "This card explains the main idea of the whole unit: what biomimicry means."
+   "context": "This card explains the main idea of the whole unit: what biomimicry means.",
+   "tier": "req"
   },
   {
    "concept": "Why a burdock burr has hooks, and how Velcro copied them",
@@ -183,7 +184,8 @@
    ],
    "perspectives": [],
    "art": "A burr under a microscope showing curled hooks, next to Velcro under a microscope showing hooks and loops.",
-   "context": "Have you ever come home with prickly seeds stuck to your socks? This card explains why plants make them, and how they gave us Velcro."
+   "context": "Have you ever come home with prickly seeds stuck to your socks? This card explains why plants make them, and how they gave us Velcro.",
+   "tier": "req"
   },
   {
    "concept": "Why a lotus leaf stays clean",
@@ -197,7 +199,8 @@
    ],
    "perspectives": [],
    "art": "A zoom: a lotus leaf, then a close-up of bumps like tiny hills with frosty wax, then a round water drop sitting on the tips with air below.",
-   "context": "Lotus leaves grow in muddy ponds, yet they always look clean. This card explains why the plant needs clean leaves, and the surprising way the plant keeps them clean."
+   "context": "Lotus leaves grow in muddy ponds, yet they always look clean. This card explains why the plant needs clean leaves, and the surprising way the plant keeps them clean.",
+   "tier": "req"
   },
   {
    "concept": "Deep down: why water makes balls",
@@ -210,7 +213,8 @@
    ],
    "perspectives": [],
    "art": "A water drop cut open to show tiny balls (molecules) holding hands, sitting on wax bumps with air pockets underneath.",
-   "context": "Why does water make a ball on a lotus leaf but soak into paper? This card zooms in to the tiny molecules of water to find out."
+   "context": "Why does water make a ball on a lotus leaf but soak into paper? This card zooms in to the tiny molecules of water to find out.",
+   "tier": "rec"
   },
   {
    "concept": "The kingfisher and the bullet train",
@@ -224,7 +228,8 @@
    ],
    "perspectives": [],
    "art": "A kingfisher diving into water with a tiny splash, above a white bullet train with a long beak-shaped nose coming out of a tunnel quietly.",
-   "context": "The common kingfisher lives by ponds and canals across India and Japan. This card shows how their beak solves their own problem, and how it helped make a bullet train quieter."
+   "context": "The common kingfisher lives by ponds and canals across India and Japan. This card shows how their beak solves their own problem, and how it helped make a bullet train quieter.",
+   "tier": "rec"
   },
   {
    "concept": "The same shape, again and again",
@@ -238,7 +243,8 @@
    ],
    "perspectives": [],
    "art": "A shark, a dolphin and an ichthyosaur swimming in a row, all the same shape, with a bullet train nose beside them.",
-   "context": "A shark, a dolphin and a train nose look alike. This card explains why very different things end up with the same shape."
+   "context": "A shark, a dolphin and a train nose look alike. This card explains why very different things end up with the same shape.",
+   "tier": "opt"
   },
   {
    "concept": "How a gecko sticks to a wall",
@@ -263,7 +269,8 @@
     }
    ],
    "art": "A zoom in four steps: a gecko on a window, a toe with lines of ridges, rows of tiny hairs, and one hair splitting into a brush of tips touching the glass.",
-   "context": "A gecko can hang from a ceiling by one toe, with no glue. This card explains how their tiny hairs grip, and what scientists still argue about."
+   "context": "A gecko can hang from a ceiling by one toe, with no glue. This card explains how their tiny hairs grip, and what scientists still argue about.",
+   "tier": "req"
   },
   {
    "concept": "How a gecko lets go, and the inventions their feet inspired",
@@ -276,7 +283,8 @@
    ],
    "perspectives": [],
    "art": "A gecko toe curling up from the tip like peeling tape, next to a small robot with gecko-like pads climbing a glass wall.",
-   "context": "Sticking is easy. Unsticking quickly is the hard part. This card shows how geckos let go, and what engineers have made from their feet."
+   "context": "Sticking is easy. Unsticking quickly is the hard part. This card shows how geckos let go, and what engineers have made from their feet.",
+   "tier": "opt"
   },
   {
    "concept": "How termite mounds stay cool",
@@ -301,7 +309,8 @@
     }
    ],
    "art": "A cut-away termite mound with red arrows of air moving one way in the daytime sun, and blue arrows moving the other way under a night sky.",
-   "context": "A termite mound stays cool inside on a burning hot day, with no fans. This card shows how, and how scientists changed their minds about it."
+   "context": "A termite mound stays cool inside on a burning hot day, with no fans. This card shows how, and how scientists changed their minds about it.",
+   "tier": "rec"
   },
   {
    "concept": "Buildings that copy termites",
@@ -314,7 +323,8 @@
    ],
    "perspectives": [],
    "art": "A tall building with chimneys on its roof next to a termite mound with the same shape, cool blue arrows flowing through both at night.",
-   "context": "Termites keep their homes cool without electricity. This card is about a building in Africa that copied them."
+   "context": "Termites keep their homes cool without electricity. This card is about a building in Africa that copied them.",
+   "tier": "opt"
   },
   {
    "concept": "Copy how it works, not how it looks",
@@ -327,7 +337,8 @@
    ],
    "perspectives": [],
    "art": "Two panels: Leonardo's flapping machine with a red cross, and the Wright brothers' plane with twisted wingtips and a tick.",
-   "context": "This card is about the biggest lesson for inventors who copy nature: copy how it works, not how it looks."
+   "context": "This card is about the biggest lesson for inventors who copy nature: copy how it works, not how it looks.",
+   "tier": "req"
   },
   {
    "concept": "Where nature's designs come from",
@@ -340,7 +351,8 @@
    ],
    "perspectives": [],
    "art": "A long timeline from tiny cells 3.8 billion years ago to a burr, a kingfisher and a gecko today, with a child at the end holding a notebook.",
-   "context": "Who designed the burr's hooks and the gecko's toes? This card explains where nature's designs come from."
+   "context": "Who designed the burr's hooks and the gecko's toes? This card explains where nature's designs come from.",
+   "tier": "rec"
   },
   {
    "concept": "Is nature the best engineer?",
@@ -365,7 +377,8 @@
     }
    ],
    "art": "A balance scale with a kingfisher and a gecko on one side, and a wheel, a rocket and a flame on the other.",
-   "context": "Many people say nature is the greatest designer. This card asks whether that is true, and gives three different views."
+   "context": "Many people say nature is the greatest designer. This card asks whether that is true, and gives three different views.",
+   "tier": "opt"
   },
   {
    "concept": "Who owns nature's ideas?",
@@ -390,7 +403,8 @@
     }
    ],
    "art": "A burr, a lotus and a turmeric root sitting in a courtroom's witness box, while people argue over a paper with a big stamp.",
-   "context": "When someone copies a plant's idea, who should own the idea? This card is about patents, turmeric and fairness."
+   "context": "When someone copies a plant's idea, who should own the idea? This card is about patents, turmeric and fairness.",
+   "tier": "opt"
   },
   {
    "concept": "What engineers are copying now",
@@ -402,7 +416,8 @@
    ],
    "perspectives": [],
    "art": "A pitcher plant with an ant sliding into their pitcher, a desert beetle with a fog drop on their back, and a green artificial leaf making bubbles in sunlight.",
-   "context": "Velcro and lotus paint are old now. This card is about new copies of nature that scientists are still testing."
+   "context": "Velcro and lotus paint are old now. This card is about new copies of nature that scientists are still testing.",
+   "tier": "opt"
   }
  ],
  "agreed": [

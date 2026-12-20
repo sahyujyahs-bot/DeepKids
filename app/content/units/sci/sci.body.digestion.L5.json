@@ -181,7 +181,8 @@
     "Water, salt and vitamins are already small. They need no digesting."
    ],
    "perspectives": [],
-   "art": "A body outline with the food tube drawn as a line of seven labelled stations, like stops on a railway map."
+   "art": "A body outline with the food tube drawn as a line of seven labelled stations, like stops on a railway map.",
+   "tier": "req"
   },
   {
    "concept": "Teeth: four kinds, two sets and three layers",
@@ -195,7 +196,8 @@
     "Sticky sweets that stay on the teeth are worse than a sweet that is gone quickly. Rinsing with water after a sweet helps to wash the sugar away."
    ],
    "perspectives": [],
-   "art": "A top view of a lower jaw with the teeth coloured by kind, beside a tooth cut in half to show enamel, dentine, pulp and root."
+   "art": "A top view of a lower jaw with the teeth coloured by kind, beside a tooth cut in half to show enamel, dentine, pulp and root.",
+   "tier": "req"
   },
   {
    "concept": "Saliva: much more than water",
@@ -208,7 +210,8 @@
     "A dry mouth makes dry food very hard to swallow."
    ],
    "perspectives": [],
-   "art": "A side view of a head with the three pairs of saliva glands coloured, and small arrows showing saliva entering the mouth."
+   "art": "A side view of a head with the three pairs of saliva glands coloured, and small arrows showing saliva entering the mouth.",
+   "tier": "rec"
   },
   {
    "concept": "Enzymes: one enzyme, one job",
@@ -222,7 +225,8 @@
     "Washing powders with enzymes use the same idea to cut food stains out of clothes."
    ],
    "perspectives": [],
-   "art": "Three differently shaped clamps, each fitted to its own kind of bead chain, with one clamp that does not fit a fourth chain."
+   "art": "Three differently shaped clamps, each fitted to its own kind of bead chain, with one clamp that does not fit a fourth chain.",
+   "tier": "req"
   },
   {
    "concept": "Every station keeps the conditions its enzymes need",
@@ -236,7 +240,8 @@
     "Lemon juice has a pH of about 2, which is why it can stand in for stomach acid in the Run Test."
    ],
    "perspectives": [],
-   "art": "A food tube drawn as a strip with three coloured zones, labelled mouth pH 7, stomach pH 2 and small intestine pH 7, with a different enzyme shape in each zone."
+   "art": "A food tube drawn as a strip with three coloured zones, labelled mouth pH 7, stomach pH 2 and small intestine pH 7, with a different enzyme shape in each zone.",
+   "tier": "rec"
   },
   {
    "concept": "The stomach: acid, pepsin and a wall that protects itself",
@@ -249,7 +254,8 @@
     "A few kinds of bacteria can live in the stomach. One kind makes a base around themselves to cancel the acid."
    ],
    "perspectives": [],
-   "art": "A zoom-in on the stomach wall showing a pit, a thick layer of mucus over the cells, and drops of acid and enzyme rising into the hollow of the stomach."
+   "art": "A zoom-in on the stomach wall showing a pit, a thick layer of mucus over the cells, and drops of acid and enzyme rising into the hollow of the stomach.",
+   "tier": "req"
   },
   {
    "concept": "The small intestine: three juices finish the cutting",
@@ -263,7 +269,8 @@
     "A person whose gall bladder has been removed still makes bile. The bile drips in slowly, so very fatty meals are harder to digest."
    ],
    "perspectives": [],
-   "art": "The first part of a small intestine with two thin tubes entering it, one from the liver and gall bladder and one from the pancreas, and three kinds of chain being cut inside."
+   "art": "The first part of a small intestine with two thin tubes entering it, one from the liver and gall bladder and one from the pancreas, and three kinds of chain being cut inside.",
+   "tier": "req"
   },
   {
    "concept": "Absorption: from the tube to every cell",
@@ -276,7 +283,8 @@
     "Of 9 litres of water that enter the tube, the body takes back about 8.9 litres."
    ],
    "perspectives": [],
-   "art": "One villus drawn large, with dots passing into its blood vessel, and a long arrow leading to a liver, a heart and a leg muscle."
+   "art": "One villus drawn large, with dots passing into its blood vessel, and a long arrow leading to a liver, a heart and a leg muscle.",
+   "tier": "req"
   },
   {
    "concept": "Milk sugar: why many grown-ups cannot digest milk",
@@ -289,7 +297,8 @@
     "Lactose-free milk has had lactase added at the dairy, so the cutting is already done."
    ],
    "perspectives": [],
-   "art": "A grandmother holding a small steel tumbler of milk in one hand and a bowl of curd rice in the other, with a small drawing of joined and cut sugar pairs above each."
+   "art": "A grandmother holding a small steel tumbler of milk in one hand and a bowl of curd rice in the other, with a small drawing of joined and cut sugar pairs above each.",
+   "tier": "rec"
   },
   {
    "concept": "Fibre and gut microbes: the digesting you cannot do yourself",
@@ -303,7 +312,8 @@
     "A course of antibiotics kills many gut bacteria as well as harmful ones. The numbers usually recover over some weeks."
    ],
    "perspectives": [],
-   "art": "A large intestine with a zoom-in circle showing many kinds of bacteria around a strand of plant fibre, and small dots passing from them into the wall."
+   "art": "A large intestine with a zoom-in circle showing many kinds of bacteria around a strand of plant fibre, and small dots passing from them into the wall.",
+   "tier": "rec"
   },
   {
    "concept": "When digestion goes wrong: indigestion",
@@ -317,7 +327,8 @@
    ],
    "perspectives": [],
    "art": "A kitchen with a covered pot of fresh dal on the stove and a steel glass of chaas, beside a child holding a sore belly and a grown-up with a packet of ORS.",
-   "context": "After the food tube and its microbes, this card shows what happens when digestion is upset. It tells what usually causes it, what helps at home and when a doctor is needed."
+   "context": "After the food tube and its microbes, this card shows what happens when digestion is upset. It tells what usually causes it, what helps at home and when a doctor is needed.",
+   "tier": "rec"
   },
   {
    "concept": "Other animals: the same tube, with different lengths and chambers",
@@ -331,7 +342,8 @@
     "Cow, a plant-eater: about 51 metres of intestine, about 10 metres of it large intestine, with a four-chambered stomach."
    ],
    "perspectives": [],
-   "art": "Four animals in a row, a cat, a child, a rabbit and a cow, each with a coiled line beneath showing how long the intestines are, with the large intestine part drawn in a different colour."
+   "art": "Four animals in a row, a cat, a child, a rabbit and a cow, each with a coiled line beneath showing how long the intestines are, with the large intestine part drawn in a different colour.",
+   "tier": "rec"
   },
   {
    "concept": "Did cooking shrink the human gut?",
@@ -353,7 +365,8 @@
      "explanation": "There is no firm sign of fire as old as the changes in teeth and gut. Cutting and pounding raw food, or eating more meat, could explain them."
     }
    ],
-   "art": "An early human woman pounding roots with a stone beside a small fire, with a faint outline of a short food tube inside her body."
+   "art": "An early human woman pounding roots with a stone beside a small fire, with a faint outline of a short food tube inside her body.",
+   "tier": "opt"
   },
   {
    "concept": "Is the appendix a useless leftover?",
@@ -374,7 +387,8 @@
      "explanation": "People without an appendix stay healthy. Until a clear job is shown in people, the safe store is only an idea."
     }
    ],
-   "art": "The meeting point of the small and large intestine, with a thin finger-like tube hanging below it and a question mark beside it."
+   "art": "The meeting point of the small and large intestine, with a thin finger-like tube hanging below it and a question mark beside it.",
+   "tier": "opt"
   }
  ],
  "agreed": [

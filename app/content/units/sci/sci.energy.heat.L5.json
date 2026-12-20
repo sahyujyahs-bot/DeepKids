@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "Which materials conduct heat quickly is measured and agreed. The puzzles begin in the next cards.",
    "art": "A steel spoon standing in a tumbler of hot tea with small arrows of heat running up the handle to a child's fingers.",
-   "context": "This card names conduction and conductors, the starting point for the whole lesson."
+   "context": "This card names conduction and conductors, the starting point for the whole lesson.",
+   "tier": "req"
   },
   {
    "concept": "An insulator of heat is a material that heat passes through slowly",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "Which materials conduct heat slowly is measured and agreed.",
    "art": "A pressure cooker with its metal body coloured red-hot and its black handle coloured cool blue, with a hand holding the handle.",
-   "context": "This card names insulators and warns that they slow heat and never stop it."
+   "context": "This card names insulators and warns that they slow heat and never stop it.",
+   "tier": "req"
   },
   {
    "concept": "Steel and wood at the same temperature feel different, because your skin senses its own temperature",
@@ -77,7 +79,8 @@
     }
    ],
    "art": "Two palms, one on steel with many thick arrows of heat leaving it and one on wood with a few thin arrows, and a thermometer showing 28 on both materials.",
-   "context": "This card solves the opening puzzle: touch reports the skin's own temperature, not the object's."
+   "context": "This card solves the opening puzzle: touch reports the skin's own temperature, not the object's.",
+   "tier": "req"
   },
   {
    "concept": "Chilli is not hot and mint is not cold: the skin's sensors can be set off without any heat",
@@ -100,7 +103,8 @@
     }
    ],
    "art": "A tongue with two kinds of small sensors drawn on it, a chilli touching one marked 'heat sensor' and a mint leaf touching one marked 'cold sensor', and a thermometer showing no change.",
-   "context": "This card shows that feeling hot or cold is a signal from sensors, which can be switched on without any heat moving."
+   "context": "This card shows that feeling hot or cold is a signal from sensors, which can be switched on without any heat moving.",
+   "tier": "rec"
   },
   {
    "concept": "Metals conduct heat well because they have electrons that are free to move",
@@ -122,7 +126,8 @@
     }
    ],
    "art": "A zoomed-in metal rod: rows of atoms drawn as jiggling circles, with small dots for loose electrons streaming from a red hot end to a blue cold end.",
-   "context": "This card explains, with particles and electrons, why metals are good conductors of heat."
+   "context": "This card explains, with particles and electrons, why metals are good conductors of heat.",
+   "tier": "req"
   },
   {
    "concept": "How much better is a conductor? Copper carries heat about 16,000 times faster than still air",
@@ -137,7 +142,8 @@
    "perspectives": [],
    "one_view": "These are measured values. They vary a little with the exact kind of wood, glass or steel, which is why each score is given as 'about'.",
    "art": "A long horizontal scale from 1 to 16,000 with pictures placed along it: air, wood, water, glass, a steel tumbler, an aluminium pot and a copper pot.",
-   "context": "This card puts numbers on conductors and insulators and shows they lie on one scale."
+   "context": "This card puts numbers on conductors and insulators and shows they lie on one scale.",
+   "tier": "opt"
   },
   {
    "concept": "Diamond conducts heat better than any metal, with no loose electrons at all",
@@ -152,7 +158,8 @@
    "perspectives": [],
    "one_view": "Diamond's conductivity is measured and agreed. It is here because it overturns the easy rule that metals conduct and non-metals do not.",
    "art": "A diamond lattice drawn as balls joined by straight rods in a regular pattern, with a wave of jiggling passing through it, beside a jumbled tangle labelled wood.",
-   "context": "This card shows a second way to conduct heat well, and warns against a rule that is too neat."
+   "context": "This card shows a second way to conduct heat well, and warns against a rule that is too neat.",
+   "tier": "opt"
   },
   {
    "concept": "Still air is one of the best insulators in the house, and most insulators are trapped air",
@@ -167,7 +174,8 @@
    "perspectives": [],
    "one_view": "The poor conduction of still air and its use in insulators are measured and agreed.",
    "art": "A magnified view of wool fibres with small pockets of still air between them, beside the same view of thermocol beads full of air bubbles.",
-   "context": "This card finds the hidden insulator inside clothes, quilts, feathers and thermocol: air that cannot move."
+   "context": "This card finds the hidden insulator inside clothes, quilts, feathers and thermocol: air that cannot move.",
+   "tier": "req"
   },
   {
    "concept": "An insulator has no hot side or cold side: it slows heat in whichever direction heat is going",
@@ -182,7 +190,8 @@
    "perspectives": [],
    "one_view": "This follows directly from what an insulator is. It is stated because the everyday idea of a 'hot blanket' misleads many people.",
    "art": "The same folded blanket shown twice: wrapped round a sleeping child with heat arrows turned back inward, and wrapped round an ice block with heat arrows from the room turned back outward.",
-   "context": "This card removes the idea that some insulators are for heat and others for cold."
+   "context": "This card removes the idea that some insulators are for heat and others for cold.",
+   "tier": "opt"
   },
   {
    "concept": "Four things decide how fast heat gets through a wall",
@@ -205,7 +214,8 @@
     }
    ],
    "art": "Four small pictures of a pot: wrapped in cloth versus foil, wrapped thin versus thick, a wide dish versus a deep pot, and a pot in a hot room versus a cold room.",
-   "context": "This card gives the four things a designer can change to slow heat down or speed it up."
+   "context": "This card gives the four things a designer can change to slow heat down or speed it up.",
+   "tier": "req"
   },
   {
    "concept": "Heat has three ways to travel, and a vacuum flask blocks all three",
@@ -220,7 +230,8 @@
    "perspectives": [],
    "one_view": "The three ways heat travels and the working of the vacuum flask are agreed. James Dewar did not patent his flask, and a German company began selling it under the name Thermos in 1904.",
    "art": "A cut-away flask showing an inner and outer wall, an empty gap labelled vacuum, shiny surfaces with rays bouncing back, and a stopper, with three crossed-out arrows labelled conduction, convection and radiation.",
-   "context": "This card puts the lesson's ideas together in one invention that slows every route heat can take."
+   "context": "This card puts the lesson's ideas together in one invention that slows every route heat can take.",
+   "tier": "req"
   },
   {
    "concept": "A shiny or white surface is an insulator against heat rays",
@@ -235,7 +246,8 @@
    "perspectives": [],
    "one_view": "How surfaces reflect and give off heat radiation is measured and agreed.",
    "art": "A house with a white roof and a house with a dark roof under the same Sun, heat rays bouncing off the white roof and soaking into the dark one, with a small thermometer inside each.",
-   "context": "This card shows how colour and shine slow the one kind of heat travel that trapped air cannot stop."
+   "context": "This card shows how colour and shine slow the one kind of heat travel that trapped air cannot stop.",
+   "tier": "opt"
   },
   {
    "concept": "Fur, feathers, fat and huddling: how other animals keep heat in",
@@ -258,7 +270,8 @@
     }
    ],
    "art": "Three panels: a fluffed-up bird with an air layer drawn under the feathers, a whale with a thick band of blubber under the skin, and a tight crowd of emperor penguins seen from above.",
-   "context": "This card shows insulation and surface, from the earlier cards, at work in living bodies."
+   "context": "This card shows insulation and surface, from the earlier cards, at work in living bodies.",
+   "tier": "rec"
   },
   {
    "concept": "Your own body is a heater that can change its own insulation",
@@ -273,7 +286,8 @@
    "perspectives": [],
    "one_view": "How the human body controls its temperature is well measured. Other animals do it in other ways. A lizard, for example, moves between sun and shade to change their temperature.",
    "art": "Two cut-away views of skin: in the cold, narrow blood vessels deep under the surface and raised hairs, and in the heat, wide vessels near the surface and drops of sweat.",
-   "context": "This card turns the lesson on the child's own body, which makes heat and adjusts its own insulation."
+   "context": "This card turns the lesson on the child's own body, which makes heat and adjusts its own insulation.",
+   "tier": "rec"
   },
   {
    "concept": "Houses that stay cool without electricity, and a disagreement about how to build today",
@@ -300,7 +314,8 @@
     }
    ],
    "art": "A cut-away brick wall in the rat-trap bond showing hollow spaces inside, beside a thick mud wall with a clock showing heat arriving indoors at night, and a glass tower with air conditioners on its side.",
-   "context": "This card applies conductors, insulators and air gaps to houses, and gives a real disagreement among builders."
+   "context": "This card applies conductors, insulators and air gaps to houses, and gives a real disagreement among builders.",
+   "tier": "opt"
   },
   {
    "concept": "Keeping food and medicine cold on a long journey: the cold chain",
@@ -315,7 +330,8 @@
    "perspectives": [],
    "one_view": "The working of the cold chain is engineering practice and is not disputed.",
    "art": "A line of pictures joined by arrows: a factory cold room, a refrigerated truck, an ice-lined fridge in a health centre, and a health worker carrying a small insulated box along a village path.",
-   "context": "This card shows insulation used to protect vaccines and food over long distances."
+   "context": "This card shows insulation used to protect vaccines and food over long distances.",
+   "tier": "opt"
   },
   {
    "concept": "The best insulators people have made, and why none is perfect",
@@ -329,7 +345,8 @@
    "perspectives": [],
    "one_view": "That no perfect insulator exists follows from how heat travels and is agreed by physicists.",
    "art": "A pale blue, almost see-through block of aerogel with a flower resting on top and a flame drawn below, beside a five-layer sunshield with a hot side and a cold side marked.",
-   "context": "This card gives the limits of insulation: the best materials known, and why heat always gets through in the end."
+   "context": "This card gives the limits of insulation: the best materials known, and why heat always gets through in the end.",
+   "tier": "opt"
   },
   {
    "concept": "What is heat? People once thought it was a fluid, and under the modern answer lies a word nobody can define",
@@ -355,7 +372,8 @@
     }
    ],
    "art": "A horse turning a drill inside a cannon barrel standing in a trough of boiling water, with a thought bubble showing a jar labelled 'caloric?' crossed out and a large question mark over the word energy.",
-   "context": "This card asks what heat is, tells how the fluid idea was overturned, and marks where science has a working word and no final answer."
+   "context": "This card asks what heat is, tells how the fluid idea was overturned, and marks where science has a working word and no final answer.",
+   "tier": "rec"
   },
   {
    "concept": "A metal that carries electricity well and heat poorly: the rule about electrons has exceptions nobody fully understands",
@@ -377,7 +395,8 @@
     }
    ],
    "art": "A small crystal with a wire and a bulb showing electricity passing easily, and a thermometer at the far end showing little heat arriving, with a question mark between them.",
-   "context": "This card ends the ladder at the edge of what is known about how solids carry heat."
+   "context": "This card ends the ladder at the edge of what is known about how solids carry heat.",
+   "tier": "opt"
   }
  ],
  "agreed": [

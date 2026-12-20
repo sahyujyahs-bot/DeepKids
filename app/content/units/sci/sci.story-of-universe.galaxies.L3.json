@@ -82,7 +82,8 @@
     "Some tiny galaxies near ours have only a few thousand stars."
    ],
    "perspectives": [],
-   "art": "A dark sky full of small glowing galaxies of different shapes, like lit cities seen from a plane at night."
+   "art": "A dark sky full of small glowing galaxies of different shapes, like lit cities seen from a plane at night.",
+   "tier": "req"
   },
   {
    "concept": "Why the Milky Way looks like a band",
@@ -95,7 +96,8 @@
     "From a dark place, dark lanes of dust can be seen splitting the band in two."
    ],
    "perspectives": [],
-   "art": "A side view of a flat disc of stars with a bulge in the middle, a small yellow dot marked 'Sun' inside it, and arrows: along the disc 'many stars', out of it 'few stars'."
+   "art": "A side view of a flat disc of stars with a bulge in the middle, a small yellow dot marked 'Sun' inside it, and arrows: along the disc 'many stars', out of it 'few stars'.",
+   "tier": "req"
   },
   {
    "concept": "Why the band looks milky, not starry",
@@ -108,7 +110,8 @@
     "The Andromeda galaxy looks like one faint smudge to the eye, though it has hundreds of billions of stars."
    ],
    "perspectives": [],
-   "art": "Three views of the same patch of sky: a soft milky glow to the eye, many stars through binoculars, and even more stars through a big telescope."
+   "art": "Three views of the same patch of sky: a soft milky glow to the eye, many stars through binoculars, and even more stars through a big telescope.",
+   "tier": "rec"
   },
   {
    "concept": "The shapes of galaxies",
@@ -121,7 +124,8 @@
     "The Large Magellanic Cloud, a small galaxy close to ours, is irregular."
    ],
    "perspectives": [],
-   "art": "Three galaxy pictures side by side: a pinwheel spiral, a smooth glowing egg, and a patchy shapeless cloud."
+   "art": "Three galaxy pictures side by side: a pinwheel spiral, a smooth glowing egg, and a patchy shapeless cloud.",
+   "tier": "rec"
   },
   {
    "concept": "What holds a galaxy together",
@@ -142,7 +146,8 @@
      "explanation": "There is no dark matter. Gravity works a little differently when it is very weak, far out in a galaxy, and that explains the fast outer stars."
     }
    ],
-   "art": "A spiral galaxy inside a faint, dotted, invisible-looking cloud labelled 'dark matter?'."
+   "art": "A spiral galaxy inside a faint, dotted, invisible-looking cloud labelled 'dark matter?'.",
+   "tier": "rec"
   },
   {
    "concept": "Where we are, and what is at the centre",
@@ -154,7 +159,8 @@
     "Astronomers found the black hole by watching stars race round an unseen object. Andrea Ghez and Reinhard Genzel shared the 2020 Nobel Prize in Physics for this."
    ],
    "perspectives": [],
-   "art": "A view from above of a barred spiral galaxy with a small arrow pointing to 'You are here', about halfway out, and a dark dot at the centre."
+   "art": "A view from above of a barred spiral galaxy with a small arrow pointing to 'You are here', about halfway out, and a dark dot at the centre.",
+   "tier": "rec"
   }
  ],
  "agreed": [

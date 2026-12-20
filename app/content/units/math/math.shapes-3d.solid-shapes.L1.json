@@ -161,7 +161,8 @@
      ]
     ],
     "title": "Flat and solid"
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Flat faces and curved surfaces",
@@ -207,7 +208,8 @@
      }
     ],
     "title": "Count the flat faces"
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "A curved surface rolls. A flat face slides.",
@@ -251,7 +253,8 @@
      ]
     ],
     "title": "What happened on the slope"
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "One tin, two ways",
@@ -287,7 +290,8 @@
     ],
     "title": "One tin, two ways"
    },
-   "one_view": "I asked about scale, scientists, traditions, other beings and history and found no second view. The idea that a tin can roll on its curved side or slide on its flat end is a plain test anyone can repeat with the same result."
+   "one_view": "I asked about scale, scientists, traditions, other beings and history and found no second view. The idea that a tin can roll on its curved side or slide on its flat end is a plain test anyone can repeat with the same result.",
+   "tier": "rec"
   },
   {
    "concept": "Four families: balls, boxes, tins and cones",
@@ -344,7 +348,8 @@
      }
     ],
     "title": "Four families"
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Flat faces stack",
@@ -393,7 +398,8 @@
      ]
     ],
     "title": "Can it stack?"
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Why a cone rolls in a curve",
@@ -426,7 +432,8 @@
      }
     ]
    },
-   "one_view": "I asked about scale, scientists, traditions, other beings and history and found no second view. A cone is wider at one end, so one side travels further than the other and it turns in a circle. This is a geometry fact that anyone can test."
+   "one_view": "I asked about scale, scientists, traditions, other beings and history and found no second view. A cone is wider at one end, so one side travels further than the other and it turns in a circle. This is a geometry fact that anyone can test.",
+   "tier": "opt"
   },
   {
    "concept": "Who chose the names?",
@@ -475,7 +482,8 @@
      ]
     ],
     "title": "One shape, three words"
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Is a coin flat or solid?",
@@ -520,7 +528,8 @@
      }
     ],
     "title": "A coin and a tin match"
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Other living beings use solid shapes too",
@@ -564,7 +573,8 @@
      ]
     ],
     "title": "Shapes made by other beings"
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Balls in the sky, boxes in the wall, tins under the bus",
@@ -612,7 +622,8 @@
       "curved surface rolls"
      ]
     ]
-   }
+   },
+   "tier": "opt"
   }
  ],
  "agreed": [

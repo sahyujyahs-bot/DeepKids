@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "That the Earth cannot be copied is a plain fact, and scientists agree on the three methods used in its place.",
    "art": "Two potted plants labelled 'test' and 'copy' beside a single Earth with an empty dotted circle next to it labelled 'no copy'.",
-   "context": "This card explains why climate has to be studied differently from most things in a school laboratory."
+   "context": "This card explains why climate has to be studied differently from most things in a school laboratory.",
+   "tier": "req"
   },
   {
    "concept": "Scientists measure the air, the sea and the ice of today from the ground, the ocean and space",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "These are direct measurements made by many countries, and they agree with one another.",
    "art": "A mountain observatory, a robot float sinking in the sea and a satellite above, each sending a line of numbers to one notebook.",
-   "context": "This card shows the first way of studying climate: measuring today's Earth for a long time."
+   "context": "This card shows the first way of studying climate: measuring today's Earth for a long time.",
+   "tier": "opt"
   },
   {
    "concept": "Old ice holds bubbles of old air, so ice is a record of past climates",
@@ -65,7 +67,8 @@
    "perspectives": [],
    "one_view": "The old air in the bubbles is measured directly, and cores drilled at different places by different countries give matching records.",
    "art": "A long rod of ice held in gloved hands, with a magnified circle showing tiny trapped air bubbles and faint yearly layers.",
-   "context": "This card shows the second way of studying climate: reading records that nature kept."
+   "context": "This card shows the second way of studying climate: reading records that nature kept.",
+   "tier": "req"
   },
   {
    "concept": "Trees, corals, cave stones and old diaries are records of climate too, and each keeps only part of the story",
@@ -92,7 +95,8 @@
     }
    ],
    "art": "A cut tree trunk showing rings, a stalagmite cut lengthways showing fine bands, and an old page of handwritten dates, placed side by side.",
-   "context": "This card adds more records of past climate and shows why no single record is trusted alone."
+   "context": "This card adds more records of past climate and shows why no single record is trusted alone.",
+   "tier": "rec"
   },
   {
    "concept": "The past records show that the Earth's climate has swung between ice ages and warm times",
@@ -119,7 +123,8 @@
     }
    ],
    "art": "A zigzag graph of temperature over 800,000 years with cold dips and warm peaks, and a small drawing of the Earth's slightly changing path round the Sun.",
-   "context": "This card shows what the past records reveal, and raises the puzzle that feedback loops answer."
+   "context": "This card shows what the past records reveal, and raises the puzzle that feedback loops answer.",
+   "tier": "opt"
   },
   {
    "concept": "A feedback loop is a change that comes back round and acts on its own cause",
@@ -134,7 +139,8 @@
    "perspectives": [],
    "one_view": "Feedback is a defined idea used in the same way in engineering, biology and climate science.",
    "art": "Two loop diagrams: a microphone and loudspeaker with arrows growing each time round, and a child drinking water with arrows shrinking each time round.",
-   "context": "This card gives the main idea of the lesson, the feedback loop, before the climate examples."
+   "context": "This card gives the main idea of the lesson, the feedback loop, before the climate examples.",
+   "tier": "req"
   },
   {
    "concept": "Melting ice makes the Earth take in more sunlight, which melts more ice",
@@ -157,7 +163,8 @@
     }
    ],
    "art": "Two panels of the Arctic Ocean: one mostly white ice with sunlight arrows bouncing off, one mostly dark sea with sunlight arrows going in, and a loop arrow joining them.",
-   "context": "This card explains the best-known climate feedback, in which ice and sunlight act on each other."
+   "context": "This card explains the best-known climate feedback, in which ice and sunlight act on each other.",
+   "tier": "req"
   },
   {
    "concept": "Hotter air holds more water vapour, and water vapour traps heat",
@@ -171,7 +178,8 @@
    "perspectives": [],
    "one_view": "The rise of water vapour with temperature has been measured by satellites and weather balloons, and scientists agree on this loop.",
    "art": "A loop of four pictures: a little extra heat, more vapour rising from the sea, heat arrows held back by the vapour, and a thermometer a little higher.",
-   "context": "This card explains a second amplifying loop, the strongest one in today's climate."
+   "context": "This card explains a second amplifying loop, the strongest one in today's climate.",
+   "tier": "req"
   },
   {
    "concept": "A hotter Earth loses heat to space faster, and this loop stops the others from running away",
@@ -186,7 +194,8 @@
    "perspectives": [],
    "one_view": "The way hot objects give off heat is tested physics, and satellites measure the heat leaving the Earth.",
    "art": "A globe with a few wavy heat arrows leaving it, and a hotter globe beside it with many more arrows leaving, joined by an arrow labelled 'until in and out match again'.",
-   "context": "This card explains why amplifying loops make the climate change more but do not make it run away."
+   "context": "This card explains why amplifying loops make the climate change more but do not make it run away.",
+   "tier": "req"
   },
   {
    "concept": "Clouds can cool the Earth or heat it, and how they will change is the biggest unknown",
@@ -212,7 +221,8 @@
     }
    ],
    "art": "A low thick cloud with sunlight bouncing off its top and a high thin cloud with heat arrows from the ground being held back below it.",
-   "context": "This card explains the feedback that scientists are least sure about, and gives the main views."
+   "context": "This card explains the feedback that scientists are least sure about, and gives the main views.",
+   "tier": "opt"
   },
   {
    "concept": "Living beings are part of the climate's loops",
@@ -239,7 +249,8 @@
     }
    ],
    "art": "A forest and a sea full of green specks drawing gas down from the air, and a patch of thawing frozen ground with bubbles of gas rising from it.",
-   "context": "This card shows that the climate's loops run through living beings as well as through ice and air."
+   "context": "This card shows that the climate's loops run through living beings as well as through ice and air.",
+   "tier": "opt"
   },
   {
    "concept": "Climate sensitivity sums up all the loops in one number, and experts still give a range",
@@ -266,7 +277,8 @@
     }
    ],
    "art": "A number line from 1 to 6 degrees with a thick bar from 2.5 to 4 marked 'likely', a dot at 3, and two small flags below 2 and near 5 for the other estimates.",
-   "context": "This card gives the number scientists use to sum up the loops, and shows honestly how far experts differ."
+   "context": "This card gives the number scientists use to sum up the loops, and shows honestly how far experts differ.",
+   "tier": "opt"
   },
   {
    "concept": "A climate model is the Earth rebuilt in maths and divided into boxes",
@@ -281,7 +293,8 @@
    "perspectives": [],
    "one_view": "What a climate model is and how it works is a matter of description, and scientists agree on it. What models can be trusted for is argued about, and comes in the next cards.",
    "art": "A globe covered in a grid of boxes, with one box lifted out and enlarged to show layers of air above layers of sea, and arrows of heat and wind between neighbouring boxes.",
-   "context": "This card shows the third way of studying climate: experiments on a copy of the Earth made of maths."
+   "context": "This card shows the third way of studying climate: experiments on a copy of the Earth made of maths.",
+   "tier": "req"
   },
   {
    "concept": "Models are tested against the past and against events they did not know were coming",
@@ -296,7 +309,8 @@
    "perspectives": [],
    "one_view": "The tests and their results are published and can be checked. How much the tests prove is discussed in the next card.",
    "art": "A graph with a black line of measured temperature and a coloured line from a model running close beside it, with a small dip marked 'Pinatubo, 1991' on both.",
-   "context": "This card explains why scientists trust models for some things: they have been tested."
+   "context": "This card explains why scientists trust models for some things: they have been tested.",
+   "tier": "rec"
   },
   {
    "concept": "Models cannot see anything smaller than their boxes, and they do worst on local rain",
@@ -323,7 +337,8 @@
     }
    ],
    "art": "A map of south India under a grid of large boxes, with the Western Ghats, a thunderstorm and a city all sitting inside a single box.",
-   "context": "This card says plainly what climate models cannot do, and gives the argument about how much that matters."
+   "context": "This card says plainly what climate models cannot do, and gives the argument about how much that matters.",
+   "tier": "rec"
   },
   {
    "concept": "Nobody can forecast the weather of one day far ahead, but the average can still be worked out",
@@ -337,7 +352,8 @@
    "perspectives": [],
    "one_view": "Chaos in weather and the steadiness of long averages are both shown by maths and by experiments with models.",
    "art": "Two wiggly lines that start at the same point and soon go completely different ways, with a straight dotted line through the middle of both marked 'average'.",
-   "context": "This card answers a fair objection: if next month's weather is unknown, how can the climate of 2050 be studied?"
+   "context": "This card answers a fair objection: if next month's weather is unknown, how can the climate of 2050 be studied?",
+   "tier": "rec"
   },
   {
    "concept": "A climate projection is an answer to 'what if', because part of the future is people's choices",
@@ -352,7 +368,8 @@
    "perspectives": [],
    "one_view": "That projections depend on the scenario is how the method is defined. Which scenario is most likely is a matter of opinion and of choices not yet made.",
    "art": "A graph with one line from 1900 to today that then fans out into four coloured lines to 2100, each ending at a different height and labelled with an 'if'.",
-   "context": "This card explains why climate models give several futures and not one."
+   "context": "This card explains why climate models give several futures and not one.",
+   "tier": "opt"
   },
   {
    "concept": "Each possible cause of heating leaves its own pattern, and the pattern found matches greenhouse gases",
@@ -375,7 +392,8 @@
     }
    ],
    "art": "A tall column of air drawn twice: one red at every height labelled 'brighter Sun', one red below and blue above labelled 'greenhouse gas', with a tick beside the second.",
-   "context": "This card shows how scientists work out the cause of a change they cannot test in a laboratory."
+   "context": "This card shows how scientists work out the cause of a change they cannot test in a laboratory.",
+   "tier": "opt"
   },
   {
    "concept": "Some changes may pass a point where they keep going by themselves, and scientists argue about where those points are",
@@ -397,7 +415,8 @@
     }
    ],
    "art": "A steel tumbler in three positions on a table: sliding, balanced half over the edge, and falling, beside a cut-away of an ice sheet whose top is sinking into warmer air.",
-   "context": "This card explains the idea of a tipping point and the disagreement about how much weight to put on it."
+   "context": "This card explains the idea of a tipping point and the disagreement about how much weight to put on it.",
+   "tier": "opt"
   },
   {
    "concept": "What should be done is a question about fairness and values as well as science",
@@ -428,7 +447,8 @@
     }
    ],
    "art": "A balance scale with bars of different heights for carbon dioxide per person in India, the world and the United States on one side, and people of several countries talking round a table on the other.",
-   "context": "This card separates what science can answer from what people must decide, and gives several fair views."
+   "context": "This card separates what science can answer from what people must decide, and gives several fair views.",
+   "tier": "rec"
   },
   {
    "concept": "One kind of geoengineering takes carbon dioxide back out of the air",
@@ -455,7 +475,8 @@
     }
    ],
    "art": "Four small pictures of carbon dioxide being taken from the air: a mangrove forest, crushed rock on a field, a machine with large fans, and green plankton in the sea.",
-   "context": "This card explains the first kind of geoengineering and the argument about depending on it."
+   "context": "This card explains the first kind of geoengineering and the argument about depending on it.",
+   "tier": "opt"
   },
   {
    "concept": "The other kind of geoengineering dims the sunlight, and it carries serious risks",
@@ -486,7 +507,8 @@
     }
    ],
    "art": "A globe with a thin pale haze high above it bouncing a few sunlight arrows away, and three warning signs beside it showing a rain cloud with fewer drops, a sea shell dissolving, and a switch marked 'cannot stop suddenly'.",
-   "context": "This card explains the second kind of geoengineering and lays out its risks and the argument about researching it."
+   "context": "This card explains the second kind of geoengineering and lays out its risks and the argument about researching it.",
+   "tier": "rec"
   }
  ],
  "agreed": [

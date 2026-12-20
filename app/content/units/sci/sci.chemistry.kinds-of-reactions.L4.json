@@ -118,6 +118,42 @@
    "meaning": "A short way to write a reaction in words. The reactants go before the arrow and the products go after it. Chemists also write it with symbols, such as 2 H2 + O2 → 2 H2O.",
    "example": "Plaster of Paris + water → gypsum.",
    "art": "A notebook line reading 'plaster of Paris + water → gypsum' in a child's handwriting."
+  },
+  {
+   "term": "Atom",
+   "meaning": "The tiny piece that every substance is made of. It has a nucleus with protons, and electrons in shells around it.",
+   "example": "A water molecule is made of one oxygen atom and two hydrogen atoms.",
+   "art": "A ball in the middle with small dots circling it in rings."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A tiny piece of an atom with a minus charge. It moves around the nucleus, and the outer ones make the bonds.",
+   "example": "In water, the oxygen shares two of its electrons, one with each hydrogen.",
+   "art": "One small dot on the outer ring of a drawn atom."
+  },
+  {
+   "term": "Shell",
+   "meaning": "A ring of places around the nucleus where electrons sit. The first holds 2, the second 8 and the third 8 for the first twenty elements.",
+   "example": "Oxygen has 8 electrons: 2 in the first shell and 6 in the second.",
+   "art": "Rings around a nucleus, with 2 dots in the first ring and 6 in the second."
+  },
+  {
+   "term": "Outer electron",
+   "meaning": "An electron in the outermost shell of an atom. Chemists also call it a valence electron. It decides how the atom bonds.",
+   "example": "Sodium has 1 outer electron, so it gives it away easily. Chlorine has 7, so it takes 1.",
+   "art": "A drawn atom with its outer ring of dots coloured red."
+  },
+  {
+   "term": "Ion",
+   "meaning": "An atom with a charge, because it has lost or gained electrons. It has plus charge if it lost electrons, and minus charge if it gained them.",
+   "example": "Calcium loses 2 electrons and becomes the ion Ca2+, which makes hard water.",
+   "art": "A calcium atom with two outer dots flying away, then the same atom marked 2 plus."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A group of atoms joined by shared pairs of electrons, which acts as one piece.",
+   "example": "A water molecule is one oxygen and two hydrogens. A carbon dioxide molecule is one carbon and two oxygens.",
+   "art": "Three balls joined by short sticks, as a model of water."
   }
  ],
  "explanations": [
@@ -133,7 +169,182 @@
     "Baking soda splits only when heat is put in."
    ],
    "perspectives": [],
-   "art": "A row of balls joined in pairs on the left, loose balls in the middle, and the same balls joined in new pairs on the right."
+   "art": "A row of balls joined in pairs on the left, loose balls in the middle, and the same balls joined in new pairs on the right.",
+   "tier": "req",
+   "more": [
+    "To see what a reaction does, look inside the atoms. Each atom has a middle called the nucleus, with protons in it. Electrons move around it in shells.",
+    "An atom has as many electrons as protons. Hydrogen has 1 proton, so it has 1 electron. Oxygen has 8 protons, so it has 8 electrons.",
+    "The electrons fill the shells from the inside. The first shell holds 2. The second holds 8. The third holds 8 for the first twenty elements. Oxygen puts 2 in the first shell and 6 in the second.",
+    {
+     "type": "atom",
+     "title": "Hydrogen and oxygen, with every electron counted",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 electron, in the first shell. There is room for 1 more."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 electrons: 2 in the first shell and 6 in the second. There is room for 2 more."
+      }
+     ]
+    },
+    "A bond is made by the outer electrons. In water, each hydrogen shares one pair of electrons with the oxygen. Here is the water reaction with every atom drawn. Count on each side: 4 hydrogen atoms and 2 oxygen atoms.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 H2 + O2 → 2 H2O",
+       "say": "Two hydrogen molecules and one oxygen molecule make two water molecules. The bonds in H2 and O2 break, and the bonds in water form.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Joining reactions",
@@ -146,7 +357,86 @@
     "Quicklime + water → slaked lime, which is the chuna used in whitewash, written CaO + H2O → Ca(OH)2."
    ],
    "perspectives": [],
-   "art": "A paper cup of white paste with wavy lines of warmth rising from it, and a child's hand touching the outside of the cup."
+   "art": "A paper cup of white paste with wavy lines of warmth rising from it, and a child's hand touching the outside of the cup.",
+   "tier": "req",
+   "more": [
+    "Quicklime, CaO, is a joining that shows the electrons. A calcium atom has 20 electrons: 2, 8, 8 and 2. Its 2 outer electrons are easy to lose. An oxygen atom has 6 outer electrons and room for 2 more.",
+    {
+     "type": "transfer",
+     "title": "Calcium gives two electrons to oxygen",
+     "from": {
+      "el": "Ca",
+      "z": 20
+     },
+     "to": {
+      "el": "O",
+      "z": 8
+     },
+     "n": 2
+    },
+    "Calcium now has a full outer shell and a charge of 2 plus. Oxygen has a full outer shell and a charge of 2 minus. An atom with a charge is called an ion. The two ions hold together because plus and minus attract.",
+    "Now the joining reactions of this card. The plus and minus charges and the atoms are the same on both sides of each equation.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CaO + H2O → Ca(OH)2",
+       "say": "Quicklime and water make slaked lime. One calcium, two oxygens and two hydrogens are on each side."
+      },
+      {
+       "eq": "Ca(OH)2 + CO2 → CaCO3 + H2O",
+       "say": "Slaked lime takes carbon dioxide from the air and makes limestone and water. One calcium, one carbon, four oxygens and two hydrogens are on each side."
+      },
+      {
+       "eq": "2 CaSO4·½H2O + 3 H2O → 2 CaSO4·2H2O",
+       "say": "Plaster powder takes in water and becomes gypsum. Each calcium sulphate holds the water inside it."
+      },
+      {
+       "eq": "4 Fe + 3 O2 + 6 H2O → 4 Fe(OH)3",
+       "say": "Iron, oxygen and water make rust. There are 4 iron, 12 oxygen and 12 hydrogen atoms on each side. Iron is beyond the twenty atoms we draw."
+      }
+     ]
+    },
+    "Carbon dioxide appears in the lime plaster reaction. Its carbon shares two pairs with each oxygen.",
+    {
+     "type": "molecule",
+     "title": "A carbon dioxide molecule",
+     "formula": "CO2",
+     "say": "Carbon shares two pairs of electrons with each oxygen. That is a double bond on each side, so carbon has 8 around it and each oxygen has 8.",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.2,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       2
+      ]
+     ]
+    }
+   ]
   },
   {
    "concept": "Splitting reactions",
@@ -159,7 +449,215 @@
     "Limestone, heated strongly → quicklime + carbon dioxide: CaCO3 → CaO + CO2."
    ],
    "perspectives": [],
-   "art": "A small steel pan of white powder on a low flame, with a steel lid held above it and drops of water on the underside of the lid."
+   "art": "A small steel pan of white powder on a low flame, with a steel lid held above it and drops of water on the underside of the lid.",
+   "tier": "req",
+   "more": [
+    "A splitting reaction breaks bonds, so energy goes in. Electricity splits water. Every water molecule breaks into two hydrogen atoms and one oxygen atom, and the atoms join in new pairs.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 H2O → 2 H2 + O2",
+       "say": "Two water molecules make two hydrogen molecules and one oxygen molecule. Four hydrogen atoms and two oxygen atoms are on each side.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "Heat splits baking soda and limestone. In both, one of the products is carbon dioxide, a gas.",
+    {
+     "type": "molecule",
+     "title": "A carbon dioxide molecule",
+     "formula": "CO2",
+     "say": "Carbon shares two pairs with each oxygen. The gas leaves, and in a cake it makes bubbles.",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.2,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       2
+      ]
+     ]
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 NaHCO3 → Na2CO3 + H2O + CO2",
+       "say": "Baking soda splits into washing soda, water and carbon dioxide. Count: 2 sodium, 2 hydrogen, 2 carbon and 6 oxygen on each side."
+      },
+      {
+       "eq": "CaCO3 → CaO + CO2",
+       "say": "Limestone splits into quicklime and carbon dioxide. One calcium, one carbon and three oxygens are on each side."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Swapping reactions",
@@ -172,7 +670,87 @@
     "Iron + copper sulphate → copper + iron sulphate: Fe + CuSO4 → Cu + FeSO4."
    ],
    "perspectives": [],
-   "art": "Two pairs of joined shapes, a circle with a square and a triangle with a star, and after an arrow the circle with the star and the triangle with the square."
+   "art": "Two pairs of joined shapes, a circle with a square and a triangle with a star, and after an arrow the circle with the star and the triangle with the square.",
+   "tier": "req",
+   "more": [
+    "Swapping uses ions. Sodium in soap is really a sodium ion. A sodium atom has 11 electrons: 2, 8 and 1. It gives its lone outer electron away and keeps a full shell of 8.",
+    {
+     "type": "atom",
+     "title": "A sodium atom and a sodium ion",
+     "atoms": [
+      {
+       "el": "Na",
+       "z": 11,
+       "note": "11 electrons: 2, 8 and 1. The outer one is easy to lose."
+      },
+      {
+       "el": "Na",
+       "z": 11,
+       "charge": 1,
+       "note": "10 electrons: 2 and 8. It still has 11 protons, so it has a charge of 1 plus."
+      }
+     ]
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "C17H35COONa + CH3COOH → C17H35COOH + CH3COONa",
+       "say": "Soap and vinegar swap sodium and hydrogen. The carbon, hydrogen, oxygen and sodium counts match on both sides."
+      },
+      {
+       "eq": "Mg(OH)2 + 2 HCl → MgCl2 + 2 H2O",
+       "say": "The antacid and stomach acid make a salt and water. One magnesium, 2 oxygens, 4 hydrogens and 2 chlorines are on each side."
+      }
+     ]
+    },
+    "Stomach acid is hydrogen chloride in water. In the molecule, hydrogen shares one pair with chlorine. Chlorine has 7 outer electrons and needs 1 more.",
+    {
+     "type": "molecule",
+     "title": "A hydrogen chloride molecule",
+     "formula": "HCl",
+     "say": "Hydrogen and chlorine share one pair. Each now has a full outer shell, 2 for hydrogen and 8 for chlorine.",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "Cl",
+       "z": 17,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ]
+     ]
+    },
+    "In the nail reaction, iron gives away electrons and copper takes them. Both metals are beyond the twenty atoms we draw, so here it is in words and symbols.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "Fe + CuSO4 → Cu + FeSO4",
+       "say": "The iron takes the place of the copper. One iron, one copper, one sulphur and four oxygens are on each side."
+      },
+      {
+       "eq": "Fe → Fe^2+ + 2 e^−",
+       "say": "Each iron atom loses 2 electrons and goes into the water as an ion."
+      },
+      {
+       "eq": "Cu^2+ + 2 e^− → Cu",
+       "say": "Each copper ion takes 2 electrons and becomes a copper atom, the brown coat on the nail."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Precipitation and curds",
@@ -185,7 +763,41 @@
     "Dripping water in a cave leaves solid limestone behind, which grows into a stalactite: Ca2+ + 2 HCO3− → CaCO3 + CO2 + H2O."
    ],
    "perspectives": [],
-   "art": "Two zoomed-in circles: in the first, tiny round clusters float apart in milk, and in the second, the clusters have clumped into one large lump with clear liquid around it."
+   "art": "Two zoomed-in circles: in the first, tiny round clusters float apart in milk, and in the second, the clusters have clumped into one large lump with clear liquid around it.",
+   "tier": "rec",
+   "more": [
+    "Hard water holds calcium ions. A calcium atom gives away its 2 outer electrons, and the ion that is left has 18 electrons: 2, 8 and 8.",
+    {
+     "type": "atom",
+     "title": "A calcium atom and a calcium ion",
+     "atoms": [
+      {
+       "el": "Ca",
+       "z": 20,
+       "note": "20 electrons: 2, 8, 8 and 2. The 2 outer ones are easy to lose."
+      },
+      {
+       "el": "Ca",
+       "z": 20,
+       "charge": 2,
+       "note": "18 electrons: 2, 8 and 8. It still has 20 protons, so it has a charge of 2 plus."
+      }
+     ]
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 C17H35COONa + Ca^2+ → (C17H35COO)2Ca + 2 Na^+",
+       "say": "Two soap parts and one calcium ion make the grey scum and two sodium ions. The charge is 2 plus on each side."
+      },
+      {
+       "eq": "Ca^2+ + 2 HCO3^− → CaCO3 + CO2 + H2O",
+       "say": "In the cave, a calcium ion and two bicarbonate ions make limestone, carbon dioxide and water. One calcium, 2 carbons, 6 oxygens and 2 hydrogens are on each side."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Burning",
@@ -198,7 +810,448 @@
     "Hydrogen + oxygen → water: 2 H2 + O2 → 2 H2O. Some rocket engines burn hydrogen."
    ],
    "perspectives": [],
-   "art": "A candle flame with a label 'fuel' at the wax, 'oxygen' at arrows of air, and 'carbon dioxide and water' at arrows rising above the flame."
+   "art": "A candle flame with a label 'fuel' at the wax, 'oxygen' at arrows of air, and 'carbon dioxide and water' at arrows rising above the flame.",
+   "tier": "rec",
+   "more": [
+    "Burning breaks the bonds of the fuel and of oxygen, and makes new ones. Start with hydrogen, the simplest fuel. Each water molecule has two new bonds.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 H2 + O2 → 2 H2O",
+       "say": "Hydrogen burns in oxygen. Four hydrogen atoms and two oxygen atoms are on each side.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "Methane is a small cousin of cooking gas. Carbon has 4 outer electrons and shares one pair with each of four hydrogens.",
+    {
+     "type": "molecule",
+     "title": "A methane molecule",
+     "formula": "CH4",
+     "say": "Carbon shares one pair with each hydrogen. Carbon has 8 around it and each hydrogen has 2.",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.85,
+       "y": -0.85
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.85,
+       "y": -0.85
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.85,
+       "y": 0.85
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.85,
+       "y": 0.85
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       4,
+       1
+      ]
+     ]
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CH4 + 2 O2 → CO2 + 2 H2O",
+       "say": "Methane burns and makes carbon dioxide and water. One carbon, four hydrogens and four oxygens are on each side.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.85,
+           "y": -0.85
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.85,
+           "y": -0.85
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.85,
+           "y": 0.85
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.85,
+           "y": 0.85
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "C3H8 + 5 O2 → 3 CO2 + 4 H2O",
+       "say": "Propane burns the same way. There are 3 carbons, 8 hydrogens and 10 oxygens on each side."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "A reaction stops when one reactant is used up",
@@ -211,7 +1264,8 @@
     "Baking soda that has been fully heated gives no more water when it is heated again."
    ],
    "perspectives": [],
-   "art": "Two tumblers of pale whey side by side, one with lemon juice being added and staying clear, the other with milk being added and forming white flecks."
+   "art": "Two tumblers of pale whey side by side, one with lemon juice being added and staying clear, the other with milk being added and forming white flecks.",
+   "tier": "rec"
   },
   {
    "concept": "One reaction can fit two kinds",
@@ -237,7 +1291,163 @@
      "explanation": "They say every reaction is a chain of small steps. In each step a bond breaks or a bond forms. For them, the kinds are names for common chains of steps."
     }
    ],
-   "art": "A sorting tray with four sections labelled joining, splitting, swapping and burning, and one card lying across the line between two sections."
+   "art": "A sorting tray with four sections labelled joining, splitting, swapping and burning, and one card lying across the line between two sections.",
+   "tier": "rec",
+   "more": [
+    "A reaction can be two kinds, one after the other. Vinegar and baking soda swap parts, and the carbonic acid made then splits.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "NaHCO3 + CH3COOH → CH3COONa + H2CO3",
+       "say": "The swap. Sodium and hydrogen change places. Each side has 1 sodium, 3 carbons, 5 hydrogens and 5 oxygens."
+      },
+      {
+       "eq": "H2CO3 → H2O + CO2",
+       "say": "The split. One carbonic acid breaks into water and carbon dioxide gas, which makes the fizz. Two hydrogens, one carbon and three oxygens are on each side.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.05,
+           "y": 0.6
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.05,
+           "y": 0.6
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -2.0,
+           "y": 1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.0,
+           "y": 1.2
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           2,
+           4,
+           1
+          ],
+          [
+           3,
+           5,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Reactions inside living bodies",
@@ -250,7 +1460,20 @@
     "A hen builds the shell of each egg from calcium dissolved in her blood."
    ],
    "perspectives": [],
-   "art": "A child eating a banana beside a potted plant in sunlight, with arrows showing oxygen going from the plant to the child and carbon dioxide going back."
+   "art": "A child eating a banana beside a potted plant in sunlight, with arrows showing oxygen going from the plant to the child and carbon dioxide going back.",
+   "tier": "opt",
+   "more": [
+    "A leaf builds sugar from carbon dioxide and water, using light. The equation is balanced, even though the sugar molecule is too large to draw here.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "6 CO2 + 6 H2O → C6H12O6 + 6 O2",
+       "say": "Six carbon dioxide and six water make one sugar and six oxygen. Each side has 6 carbons, 12 hydrogens and 18 oxygens."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Reactions on Earth and in space",
@@ -263,7 +1486,208 @@
     "Water and other molecules form on dust grains in clouds between the stars."
    ],
    "perspectives": [],
-   "art": "A cave with pointed stalactites hanging from the roof and a drop of water falling from the tip of one."
+   "art": "A cave with pointed stalactites hanging from the roof and a drop of water falling from the tip of one.",
+   "tier": "opt",
+   "more": [
+    "Rain takes in carbon dioxide and becomes a weak acid. Each molecule keeps its atoms and shares the same pairs.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CO2 + H2O → H2CO3",
+       "say": "Carbon dioxide and water make carbonic acid. One carbon, two hydrogens and three oxygens are on each side.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.05,
+           "y": 0.6
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.05,
+           "y": 0.6
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -2.0,
+           "y": 1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.0,
+           "y": 1.2
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           2,
+           4,
+           1
+          ],
+          [
+           3,
+           5,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "High in the air, light splits an oxygen molecule into two single atoms. A single oxygen atom has 6 outer electrons and is very eager to join something.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "O2 → 2 O",
+       "say": "Light breaks the double bond. Two oxygen atoms are on each side.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "O",
+         "z": 8
+        },
+        "+",
+        {
+         "el": "O",
+         "z": 8
+        }
+       ]
+      },
+      {
+       "eq": "O + O2 → O3",
+       "say": "A free oxygen atom joins an oxygen molecule and makes ozone. Three oxygen atoms are on each side. The bonds in ozone are shared between the three atoms, so it is not drawn here."
+      }
+     ]
+    }
+   ]
   }
  ],
  "agreed": [

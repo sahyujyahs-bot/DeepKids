@@ -147,7 +147,8 @@
      "explanation": "In 1845 he showed that all materials react to a strong magnet, though most do so very weakly. Some are pushed away a little, which is called diamagnetism."
     }
    ],
-   "art": "Three small drawings: two nails doing nothing, a magnet holding a nail, and one bar touching the middle of another bar in a T shape."
+   "art": "Three small drawings: two nails doing nothing, a magnet holding a nail, and one bar touching the middle of another bar in a T shape.",
+   "tier": "req"
   },
   {
    "concept": "Only a few metals are magnetic",
@@ -169,7 +170,8 @@
      "explanation": "Gadolinium is magnetic when cold. Every material reacts a little to a strong magnet: most are pushed away very weakly, and some are pulled very weakly. Strong magnetism is only the loudest kind."
     }
    ],
-   "art": "A long row of ninety small metal squares, with only three of them, labelled iron, nickel and cobalt, drawn clinging to a magnet."
+   "art": "A long row of ninety small metal squares, with only three of them, labelled iron, nickel and cobalt, drawn clinging to a magnet.",
+   "tier": "req"
   },
   {
    "concept": "An alloy is a mixture of metals",
@@ -191,7 +193,8 @@
      "explanation": "Find that some alloys are not a loose mixture but have a fixed pattern of atoms, like a compound. Both mixing and compounds are found in alloys."
     }
    ],
-   "art": "A zoom circle into a piece of brass showing two kinds of tiny balls, orange and grey, mixed together in neat rows."
+   "art": "A zoom circle into a piece of brass showing two kinds of tiny balls, orange and grey, mixed together in neat rows.",
+   "tier": "req"
   },
   {
    "concept": "Indian coins are made of four different alloys",
@@ -213,7 +216,8 @@
      "explanation": "Make coins from cheap alloys because the value is set by law, not by the metal. They choose alloys that wear slowly and are hard to copy."
     }
    ],
-   "art": "Four Indian coins in a row, each with a label under it naming its alloy, and a magnet above the first two."
+   "art": "Four Indian coins in a row, each with a label under it naming its alloy, and a magnet above the first two.",
+   "tier": "rec"
   },
   {
    "concept": "The list of metals in an alloy does not tell you whether it is magnetic",
@@ -235,7 +239,8 @@
      "explanation": "Know that stainless steels with nickel and chromium may be non-magnetic even though iron is the main metal, because nickel changes the pattern of the atoms."
     }
    ],
-   "art": "Two recipe cards side by side: one says copper plus nickel with a crossed-out magnet, the other says copper plus manganese plus aluminium with a magnet holding the metal."
+   "art": "Two recipe cards side by side: one says copper plus nickel with a crossed-out magnet, the other says copper plus manganese plus aluminium with a magnet holding the metal.",
+   "tier": "rec"
   },
   {
    "concept": "Every iron atom is a tiny magnet",
@@ -257,7 +262,8 @@
      "explanation": "The magnetism of an atom comes from its electrons, which behave like tiny magnets through a property called spin, and not from any little loops of current."
     }
    ],
-   "art": "A zoom circle into a nail showing rows of tiny balls, each with a small arrow, all pointing the same way."
+   "art": "A zoom circle into a nail showing rows of tiny balls, each with a small arrow, all pointing the same way.",
+   "tier": "req"
   },
   {
    "concept": "Why a magnet attracts coin steel and not kitchen steel",
@@ -271,7 +277,8 @@
    ],
    "perspectives": [],
    "art": "Two zoom circles: on the left a cube of balls with one ball in the middle and arrows all pointing the same way, on the right a tighter stack of balls with arrows pointing different ways.",
-   "one_view": "Only one explanation is known: the arrangement of atoms in the steel decides whether the iron in it acts as a magnet, and different steels arrange them differently."
+   "one_view": "Only one explanation is known: the arrangement of atoms in the steel decides whether the iron in it acts as a magnet, and different steels arrange them differently.",
+   "tier": "req"
   },
   {
    "concept": "Being magnetic is something many atoms do together",
@@ -293,7 +300,8 @@
      "explanation": "Explained why neighbouring atoms line up: a rule about electrons makes it cost less energy to point the same way. Both views are used today."
     }
    ],
-   "art": "Three zoom circles of the same balls with arrows: lined up in a nail, pointing different ways in a steel plate, and shaking in all directions in red-hot iron."
+   "art": "Three zoom circles of the same balls with arrows: lined up in a nail, pointing different ways in a steel plate, and shaking in all directions in red-hot iron.",
+   "tier": "rec"
   },
   {
    "concept": "No clue you can see tells you whether a metal is magnetic",
@@ -315,7 +323,8 @@
      "explanation": "In 1600 he tested many materials with lodestones, wrote down the results and argued that you must test to find out. His book De Magnete began the study of magnetism."
     }
    ],
-   "art": "A magnet between two look-alike silver things, a coin clinging to it and a steel plate not, with a brass lamp and a black tawa in the background."
+   "art": "A magnet between two look-alike silver things, a coin clinging to it and a steel plate not, with a brass lamp and a black tawa in the background.",
+   "tier": "rec"
   },
   {
    "concept": "A fair test of metals",
@@ -337,7 +346,8 @@
      "explanation": "In the early 1600s he argued for experiments that change one thing at a time, written down and shared. Both ideas shaped how scientists work now."
     }
    ],
-   "art": "A notebook table with columns for the thing, the prediction and the result, beside a magnet and a row of small metal things."
+   "art": "A notebook table with columns for the thing, the prediction and the result, beside a magnet and a row of small metal things.",
+   "tier": "rec"
   },
   {
    "concept": "What a magnet test can and cannot tell you",
@@ -359,7 +369,8 @@
      "explanation": "Use devices called SQUID magnetometers, which sense magnetism millions of times weaker than a hand magnet can. Many things that a magnet ignores still have a faint magnetism."
     }
    ],
-   "art": "A magnet lifting a ball of foil, with a cut-away view showing a coin hidden inside the ball."
+   "art": "A magnet lifting a ball of foil, with a cut-away view showing a coin hidden inside the ball.",
+   "tier": "rec"
   },
   {
    "concept": "Choosing an alloy for the job: bone pins and scanners",
@@ -382,7 +393,8 @@
      "explanation": "Some bacteria, bees and birds have tiny crystals of magnetite in their bodies, an iron mineral, and use them to sense the Earth's magnetism. Living things choose magnetic materials too."
     }
    ],
-   "art": "A hospital scanner shaped like a large ring, with a small drawing beside it of a mended arm bone held by a metal plate."
+   "art": "A hospital scanner shaped like a large ring, with a small drawing beside it of a mended arm bone held by a metal plate.",
+   "tier": "opt"
   },
   {
    "concept": "The same carbon atoms give two answers to a magnet",
@@ -404,7 +416,8 @@
      "explanation": "In 1997 they made a living frog float in the air with a very strong magnet. Water in the frog is slightly pushed away by magnets, so a strong enough field can balance its weight."
     }
    ],
-   "art": "Two zoom circles, one showing carbon atoms in flat honeycomb sheets labelled graphite and one showing a tight three-dimensional net labelled diamond."
+   "art": "Two zoom circles, one showing carbon atoms in flat honeycomb sheets labelled graphite and one showing a tight three-dimensional net labelled diamond.",
+   "tier": "opt"
   },
   {
    "concept": "Iron and nickel from space, and a magnet nobody could make",
@@ -418,7 +431,8 @@
    ],
    "perspectives": [],
    "art": "A dark iron meteorite cut open to show a criss-cross metal pattern, with a zoom circle of two kinds of balls stacked in alternate layers.",
-   "one_view": "This is a report of what scientists have found in meteorites so far, and nobody offers a rival account of it."
+   "one_view": "This is a report of what scientists have found in meteorites so far, and nobody offers a rival account of it.",
+   "tier": "opt"
   }
  ],
  "agreed": [

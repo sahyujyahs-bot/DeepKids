@@ -133,7 +133,8 @@
    ],
    "perspectives": [],
    "art": "Four panels: a string being plucked, a bottle being blown across, a balloon bursting, and a damp finger squeaking on glass, each with small arrows showing the push on the air.",
-   "context": "This card gives the big picture of the unit: four different ways a sound can start. Each of the next cards takes one way and looks closely at it."
+   "context": "This card gives the big picture of the unit: four different ways a sound can start. Each of the next cards takes one way and looks closely at it.",
+   "tier": "req"
   },
   {
    "concept": "Pitch has a number: hertz",
@@ -147,7 +148,8 @@
    ],
    "perspectives": [],
    "art": "A number line from 20 hertz to 20,000 hertz with small pictures at the right places: an elephant rumble, a man's voice, a child's voice, a mosquito, and a high squeak.",
-   "context": "A faster vibration gives a higher note. This card shows how scientists count that speed, and gives the numbers for things you know."
+   "context": "A faster vibration gives a higher note. This card shows how scientists count that speed, and gives the numbers for things you know.",
+   "tier": "req"
   },
   {
    "concept": "Shorter means higher, in exact ratios",
@@ -161,7 +163,8 @@
    ],
    "perspectives": [],
    "art": "Three strings of the same material, one full length, one half length and one two thirds length, with note names Sa, upper Sa and Pa beside them.",
-   "context": "Why does a shorter string sound higher, and by how much? This card gives the exact rule, and shows how it works for strings and for air columns."
+   "context": "Why does a shorter string sound higher, and by how much? This card gives the exact rule, and shows how it works for strings and for air columns.",
+   "tier": "req"
   },
   {
    "concept": "A note is many notes: overtones and timbre",
@@ -175,7 +178,8 @@
    ],
    "perspectives": [],
    "art": "A plucked string drawn in four rows showing one, two, three and four loops, and a bar chart on the right showing how strong each is for two instruments.",
-   "context": "Two instruments can play the same note and still sound different. This card explains why, with overtones and timbre."
+   "context": "Two instruments can play the same note and still sound different. This card explains why, with overtones and timbre.",
+   "tier": "rec"
   },
   {
    "concept": "Air in a bottle: why tapping and blowing give opposite orders",
@@ -189,7 +193,8 @@
    ],
    "perspectives": [],
    "art": "A glass bottle drawn twice: on the left being tapped with a spoon, with the glass wall and water shaking, and on the right being blown across, with the air column shaking.",
-   "context": "When you tap bottles with different amounts of water, the notes come in one order. This card explains why blowing across the same bottles reverses the order."
+   "context": "When you tap bottles with different amounts of water, the notes come in one order. This card explains why blowing across the same bottles reverses the order.",
+   "tier": "rec"
   },
   {
    "concept": "Sound from moving air: whistles, flutes and singing wires",
@@ -203,7 +208,8 @@
    ],
    "perspectives": [],
    "art": "A stream of air from a person's lips striking the sharp edge of a bansuri blowing hole, with small swirls on both sides, and a wire in the wind with a line of swirls trailing behind.",
-   "context": "A flute has no string and no skin, so what shakes? This card explains how a stream of air hitting an edge makes a note."
+   "context": "A flute has no string and no skin, so what shakes? This card explains how a stream of air hitting an edge makes a note.",
+   "tier": "rec"
   },
   {
    "concept": "Pops, cracks and booms: a sound without a steady vibration",
@@ -217,7 +223,8 @@
    ],
    "perspectives": [],
    "art": "A pair of hands clapping with a ring of squeezed air spreading out, beside a lightning bolt with a larger ring, and a tiny shrimp in a rock pool with a bubble and a flash.",
-   "context": "Not every sound is a steady note. This card looks at pops, cracks and booms, which are made by one sudden push on the air."
+   "context": "Not every sound is a steady note. This card looks at pops, cracks and booms, which are made by one sudden push on the air.",
+   "tier": "rec"
   },
   {
    "concept": "Squeaks and screeches: sticking and slipping",
@@ -231,7 +238,8 @@
    ],
    "perspectives": [],
    "art": "A finger on a window with a magnified view of the skin gripping and slipping in tiny jumps, and a violin bow on a string with the same sticking and slipping drawn beside it.",
-   "context": "A squeak seems to come from nowhere. This card explains how rubbing makes a sound, and why it only happens when the grip is just right."
+   "context": "A squeak seems to come from nowhere. This card explains how rubbing makes a sound, and why it only happens when the grip is just right.",
+   "tier": "rec"
   },
   {
    "concept": "A voice is a buzz shaped by a space",
@@ -245,7 +253,8 @@
    ],
    "perspectives": [],
    "art": "A side view of a head with vocal folds buzzing at the throat, and the throat and mouth space shown as a bottle shape, with three different mouth shapes giving three vowels.",
-   "context": "Your vocal folds vibrate and make a buzz. This card shows how your throat, mouth and nose shape that buzz into words."
+   "context": "Your vocal folds vibrate and make a buzz. This card shows how your throat, mouth and nose shape that buzz into words.",
+   "tier": "rec"
   },
   {
    "concept": "Why do some pairs of notes sound sweet?",
@@ -274,7 +283,8 @@
     }
    ],
    "art": "Two tanpura strings played together with a smooth line between them, and two slightly mistuned strings with a wobbly line between them.",
-   "context": "Notes that blend well have simple ratios, like 2 to 1 and 3 to 2. This card asks the question that science has not settled: why do those notes feel sweet?"
+   "context": "Notes that blend well have simple ratios, like 2 to 1 and 3 to 2. This card asks the question that science has not settled: why do those notes feel sweet?",
+   "tier": "rec"
   }
  ],
  "agreed": [

@@ -148,7 +148,8 @@
     }
    ],
    "art": "A table with three groups: steel spoon labelled material, salt labelled substance, and sambar labelled mixture.",
-   "context": "This card says what material, substance and mixture mean, because the rest of the unit uses these words."
+   "context": "This card says what material, substance and mixture mean, because the rest of the unit uses these words.",
+   "tier": "req"
   },
   {
    "concept": "Solids: particles packed close and held in place",
@@ -171,7 +172,8 @@
     }
    ],
    "art": "A zoomed-in circle with particles in neat rows, each with small curved marks to show it jiggling on the spot.",
-   "context": "This card describes the particles in a solid."
+   "context": "This card describes the particles in a solid.",
+   "tier": "req"
   },
   {
    "concept": "Liquids: particles close together but sliding",
@@ -194,7 +196,8 @@
     }
    ],
    "art": "A zoomed-in circle with particles close together in a jumbled pile, with arrows showing them sliding.",
-   "context": "This card describes the particles in a liquid."
+   "context": "This card describes the particles in a liquid.",
+   "tier": "req"
   },
   {
    "concept": "Gases: particles far apart and flying",
@@ -217,7 +220,8 @@
     }
    ],
    "art": "A zoomed-in circle with a few particles far apart, each with a long arrow showing how fast it flies.",
-   "context": "This card describes the particles in a gas."
+   "context": "This card describes the particles in a gas.",
+   "tier": "req"
   },
   {
    "concept": "Empty space between particles",
@@ -244,7 +248,8 @@
     }
    ],
    "art": "Two syringes side by side: one with air showing the plunger pushed in halfway, one with water showing the plunger stuck.",
-   "context": "This card explains why gases can be squashed and liquids cannot, using empty space."
+   "context": "This card explains why gases can be squashed and liquids cannot, using empty space.",
+   "tier": "rec"
   },
   {
    "concept": "One substance, three states",
@@ -267,7 +272,8 @@
     }
    ],
    "art": "Three pictures of the same water: ice with particles in rows, water with particles jumbled and close, and steam with particles far apart.",
-   "context": "This card explains that the three states are not three different stuffs."
+   "context": "This card explains that the three states are not three different stuffs.",
+   "tier": "rec"
   },
   {
    "concept": "Gas pressure: the push of particles on walls",
@@ -290,7 +296,8 @@
     }
    ],
    "art": "A pressure cooker cut in half, with steam particles shown hitting the lid and walls with arrows.",
-   "context": "This card explains why a gas pushes on its container."
+   "context": "This card explains why a gas pushes on its container.",
+   "tier": "rec"
   },
   {
    "concept": "Why smells take minutes, not seconds",
@@ -313,7 +320,8 @@
     }
    ],
    "art": "A zigzag line showing one smell particle bouncing between many air particles on its way across a room.",
-   "context": "This card explains why a smell takes minutes to cross a room, though gas particles are very fast."
+   "context": "This card explains why a smell takes minutes to cross a room, though gas particles are very fast.",
+   "tier": "rec"
   },
   {
    "concept": "How many particles are in a drop?",
@@ -336,7 +344,8 @@
     }
    ],
    "art": "A drop of water on a fingertip, with arrows pointing to a long number of zeros.",
-   "context": "This card explains how many particles one drop holds."
+   "context": "This card explains how many particles one drop holds.",
+   "tier": "rec"
   },
   {
    "concept": "Inside a particle: atoms are mostly empty space",
@@ -359,7 +368,8 @@
     }
    ],
    "art": "An atom drawn as a big cricket ground with a mustard seed in the middle and tiny dots far away at the edge.",
-   "context": "This card goes deeper and looks inside the particles."
+   "context": "This card goes deeper and looks inside the particles.",
+   "tier": "opt"
   },
   {
    "concept": "Grains and powders: a solid that flows",
@@ -382,7 +392,8 @@
     }
    ],
    "art": "A heap of rice on a plate, with a zoomed-in circle on one grain showing neat rows of particles.",
-   "context": "This card warns that a heap of solid grains is not the same as a liquid."
+   "context": "This card warns that a heap of solid grains is not the same as a liquid.",
+   "tier": "opt"
   },
   {
    "concept": "A model: useful, and always a little wrong",
@@ -405,7 +416,8 @@
     }
    ],
    "art": "A ball-and-stick drawing of a molecule next to a fuzzy cloud drawing of the same molecule.",
-   "context": "This card is about what a model is, and why we should check where it stops working."
+   "context": "This card is about what a model is, and why we should check where it stops working.",
+   "tier": "rec"
   }
  ],
  "agreed": [

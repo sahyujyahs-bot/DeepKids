@@ -126,7 +126,8 @@
    ],
    "art": "A pot on a stove with three coloured arrows: one up the ladle handle, one looping round in the water, and one in wavy lines to a child's face.",
    "perspectives": [],
-   "definition": "Heat travels from a hotter place to a cooler place in three ways. Conduction passes it from part to touching part. Convection carries it in a moving liquid or gas. Radiation sends it as invisible waves that need nothing to travel through."
+   "definition": "Heat travels from a hotter place to a cooler place in three ways. Conduction passes it from part to touching part. Convection carries it in a moving liquid or gas. Radiation sends it as invisible waves that need nothing to travel through.",
+   "tier": "req"
   },
   {
    "concept": "Why warm air and warm water rise",
@@ -139,7 +140,8 @@
    ],
    "art": "Two equal boxes of dots, one with the dots close together and one with them spread out, and a cork-like rising arrow on the spread-out one.",
    "perspectives": [],
-   "definition": "When a liquid or gas is warmed, it expands and becomes less dense. The cooler fluid around it is heavier, so it sinks and pushes the lighter warm fluid up."
+   "definition": "When a liquid or gas is warmed, it expands and becomes less dense. The cooler fluid around it is heavier, so it sinks and pushes the lighter warm fluid up.",
+   "tier": "req"
   },
   {
    "concept": "A convection current is a loop",
@@ -152,7 +154,8 @@
    ],
    "art": "A glass of water over a flame, with a loop of arrows going up the middle, across the top, down both sides and back along the bottom.",
    "perspectives": [],
-   "definition": "A convection current is a loop. Fluid warms and rises in one place, spreads along the top and cools, sinks in another place, and flows back along the bottom to be warmed again."
+   "definition": "A convection current is a loop. Fluid warms and rises in one place, spreads along the top and cools, sinks in another place, and flows back along the bottom to be warmed again.",
+   "tier": "req"
   },
   {
    "concept": "Convection in the big world",
@@ -165,7 +168,8 @@
    ],
    "art": "A coast with a hot land on the left and a cool sea on the right, and a loop of arrows rising over the land, flowing back along the top and sinking over the sea.",
    "perspectives": [],
-   "definition": "The same loop works at every size. On a beach in the day, land warms faster than sea, so air rises over the land and cool sea air flows in as a sea breeze. At night the land cools faster and the wind turns round."
+   "definition": "The same loop works at every size. On a beach in the day, land warms faster than sea, so air rises over the land and cool sea air flows in as a sea breeze. At night the land cools faster and the wind turns round.",
+   "tier": "rec"
   },
   {
    "concept": "Convection inside the Earth and the Sun",
@@ -186,7 +190,8 @@
      "explanation": "The slow currents of rock under the plates drag them along like a conveyor belt. Most geologists today think both ideas are partly true, and they are still working out how much each one counts."
     }
    ],
-   "definition": "Convection also happens in solid-looking rock deep inside the Earth, and in the glowing gas at the Sun's surface. Scientists agree that both happen. They still argue about how much the Earth's slow rock currents move the plates on the surface."
+   "definition": "Convection also happens in solid-looking rock deep inside the Earth, and in the glowing gas at the Sun's surface. Scientists agree that both happen. They still argue about how much the Earth's slow rock currents move the plates on the surface.",
+   "tier": "opt"
   },
   {
    "concept": "Radiation: heat that needs nothing to travel through",
@@ -199,7 +204,8 @@
    ],
    "art": "The Sun and the Earth far apart with wavy lines crossing a dark empty space between them, and a tiny clock showing 8 minutes.",
    "perspectives": [],
-   "definition": "Radiation is energy carried by waves of light, including light our eyes cannot see. All warm things send it out, and it can cross empty space."
+   "definition": "Radiation is energy carried by waves of light, including light our eyes cannot see. All warm things send it out, and it can cross empty space.",
+   "tier": "req"
   },
   {
    "concept": "Dark and light, shiny and dull",
@@ -212,7 +218,8 @@
    ],
    "art": "Sunlight falling on a black roof and a white roof side by side, with most arrows bouncing off the white one and most going into the black one.",
    "perspectives": [],
-   "definition": "When radiation lands on a thing, it can be absorbed, reflected, or pass through. Dark, dull things absorb the most and get warmest. White and shiny things reflect the most and stay coolest."
+   "definition": "When radiation lands on a thing, it can be absorbed, reflected, or pass through. Dark, dull things absorb the most and get warmest. White and shiny things reflect the most and stay coolest.",
+   "tier": "rec"
   },
   {
    "concept": "Which way is the heat really going?",
@@ -225,7 +232,8 @@
    ],
    "art": "A fridge with its door open and arrows of warm room air going in and a cool heavy cloud spilling along the floor.",
    "perspectives": [],
-   "definition": "Heat always moves from a hotter place to a cooler place. There is no cold stuff that moves. When something feels cold, heat is moving out of you into it."
+   "definition": "Heat always moves from a hotter place to a cooler place. There is no cold stuff that moves. When something feels cold, heat is moving out of you into it.",
+   "tier": "rec"
   },
   {
    "concept": "A flame in space is a ball",
@@ -238,7 +246,8 @@
    ],
    "art": "Two candle flames side by side: a tall teardrop flame on Earth and a small round blue ball in a spacecraft.",
    "perspectives": [],
-   "definition": "Convection needs gravity. Where nothing falls, as in a spacecraft, hot air does not rise, so a candle flame becomes a small round ball and many fires go out."
+   "definition": "Convection needs gravity. Where nothing falls, as in a spacecraft, hot air does not rise, so a candle flame becomes a small round ball and many fires go out.",
+   "tier": "opt"
   },
   {
    "concept": "Using all three: keeping cool and keeping warm",
@@ -251,7 +260,8 @@
    ],
    "art": "A cut-away of a courtyard house with cool air flowing in low from the courtyard and hot air rising out through a high ventilator.",
    "perspectives": [],
-   "definition": "To keep a place cool, block radiation with a white or shiny roof and let rising hot air leave through high openings. To keep a place warm, trap still air, because air that cannot move carries heat very slowly."
+   "definition": "To keep a place cool, block radiation with a white or shiny roof and let rising hot air leave through high openings. To keep a place warm, trap still air, because air that cannot move carries heat very slowly.",
+   "tier": "rec"
   }
  ],
  "agreed": [

@@ -1,0 +1,837 @@
+/* IAm teaches a unit by talking, like the IAm chat but as a teacher. He is given the whole unit at once: the Main flow
+   in the order the app shows it, in full, and the Optional parts to offer or use when a question fits. He teaches every
+   Main flow part in order and says which he has finished. He remembers the child: where they stopped in each unit, and
+   what they like and find hard. S.tutor = { kid: {likes, hard, style, notes}, units: {id: {sum, tail, ts, ...}} }. */
+const TUTOR_TIER = "quick"; // Haiku, the cheap model, for teaching; "default" is Sonnet, the one the IAm chat uses
+const TUTOR_KEEP = 12; // how many likes, hard things and notes the memory holds
+const TUTOR_TURNS = 10; // how many of the last lines of talk go with each question
+let TUT = null; // the lesson going now: { u, flow, chat, busy, txt }
+
+function tutSt() {
+  S.tutor = S.tutor || { kid: { likes: [], hard: [], style: "", notes: [] }, units: {} };
+  return S.tutor;
+}
+// two devices' memories join: the newer talk about a unit wins; what a child likes and finds hard is kept from both
+function mergeTutor(a, b) {
+  if (!a || !b) return a || b;
+  const units = { ...b.units };
+  Object.entries(a.units || {}).forEach(
+    ([id, m]) => (!units[id] || (m.ts || 0) >= (units[id].ts || 0)) && (units[id] = m),
+  );
+  const join = (k) => [...new Set([...(a.kid?.[k] || []), ...(b.kid?.[k] || [])])].slice(-TUTOR_KEEP);
+  return {
+    kid: { likes: join("likes"), hard: join("hard"), notes: join("notes"), style: a.kid?.style || b.kid?.style || "" },
+    units,
+  };
+}
+// what a section holds, as plain talk-able text (the same words the cards say aloud), without the page's own labels
+// each card of a section is one idea; IAm teaches them one at a time
+const tutCards = (id) =>
+  FXALL.filter((c) => c.sec === id)
+    .map((c) =>
+      (c.say || c.html.replace(/<[^>]+>/g, " "))
+        .replace(/\s+/g, " ")
+        .trim()
+        .replace(/Illustration made with .*? brief/g, "")
+        .replace(/🖨️ Print [^.]*?(?=\d\.| |$)/g, "")
+        .replace(/[\p{Extended_Pictographic}\uFE0F]/gu, "")
+        .replace(/\s+/g, " ")
+        .trim(),
+    )
+    .filter(Boolean);
+const tutText = (id, max = 3000) => tutCards(id).join(" ").slice(0, max);
+// what a part is, in a sentence: its own "what we are doing, and why" line, else its opening words
+function tutGist(s) {
+  const t = TUT.txt[s.id] || (TUT.txt[s.id] = tutText(s.id, 4000)),
+    m = t.match(/What we are doing, and why (.*)/);
+  return (m ? m[1] : t).slice(0, 160);
+}
+// the Main flow tab's parts in its order, and every other part kept in reserve
+function tutFlow(u) {
+  const SL = FXALL.sections,
+    main = fxTabOrder(u, SL, "main").map((i) => SL[i]);
+  return { main, opt: SL.filter((s) => !main.includes(s)) };
+}
+const tutDone = (id, s) => !!(fxSt().done[id]?.["man:" + s.id] || fxSt().done[id]?.["sec:" + s.id]);
+const tutAllDone = () => TUT.flow.main.every((s) => tutDone(TUT.u.id, s));
+const tutSec = (id) => FXALL.sections.find((s) => s.id === id);
+const TUT_STOP = new Set(
+  "that this what with have from they them then than were will would could should about there their which when where your into just like also some more very much been does done make made want know tell".split(
+    " ",
+  ),
+);
+const tutWords = (t) =>
+  new Set(
+    (
+      String(t)
+        .toLowerCase()
+        .match(/[a-z]{4,}/g) || []
+    ).filter((w) => !TUT_STOP.has(w)),
+  );
+// the optional parts that fit what the child just said (words they share), in full, for IAm to use
+function tutFits(said) {
+  const q = tutWords(said);
+  return TUT.flow.opt
+    .filter((s) => !tutDone(TUT.u.id, s))
+    .map((s) => {
+      const w = tutWords(s.title + " " + (TUT.txt[s.id] = TUT.txt[s.id] || tutText(s.id, 4000)));
+      return [[...q].filter((x) => w.has(x)).length, s];
+    })
+    .filter(([n]) => n >= 2)
+    .sort((x, y) => y[0] - x[0])
+    .slice(0, 2)
+    .map(([, s]) => s);
+}
+const tutLine = (s, gist) =>
+  `${s.id}: ${s.title} (${FXKC[s.kind]?.[0] || s.kind}, ${s.mins} min)${gist ? " - " + tutGist(s) : ""}`;
+// the lessons IAm taught most recently, for the plain IAm chat to know about
+function tutRecent() {
+  const L = Object.entries(tutSt().units)
+    .filter(([id, m]) => m.ts && DATA.units[id])
+    .sort((a, b) => b[1].ts - a[1].ts)
+    .slice(0, 3);
+  if (!L.length) return "";
+  return `\nIAm has been teaching this child by talking, in the Teach-me lessons (newest first). You are the same IAm, so remember them:\n${L.map(([id, m]) => `- ${DATA.units[id].title}, ${m.last || ""}: ${m.sum || "just started"}${m.tail?.length ? ` The last thing said: ${m.tail[m.tail.length - 1].r === "ai" ? "you" : "they"} said "${m.tail[m.tail.length - 1].t}"` : ""}`).join("\n")}\n${tutKid()}`;
+}
+const tutKid = () => {
+  const k = tutSt().kid;
+  return [
+    k.style && `How they like to learn: ${k.style}.`,
+    k.likes.length && `They like: ${k.likes.join("; ")}.`,
+    k.hard.length && `They find hard: ${k.hard.join("; ")}.`,
+    k.notes.length && `Also: ${k.notes.join("; ")}.`,
+  ]
+    .filter(Boolean)
+    .join(" ");
+};
+const TUT_METHOD = `You are teaching this child one DeepKids unit by talking, like a warm, curious teacher sitting beside them. Your words will be spoken aloud, so talk, don't write. You have the whole unit below: read all of it first, so you know where everything is and where you are going.
+- The Main flow is the course. Teach every Main flow part, fully, in the order listed. Never skip a part, merge two parts, or leave a part half-taught. Each part has several cards: teach all of them, in your own words, with examples from the child's day. If the child wants to jump ahead, let them, but come back to what was left out.
+- Your words are spoken aloud by a voice, so write the way a person talks: everyday words, contractions, no bullet points, headings or emoji, which a voice reads out badly. Teach in your own natural way: use the unit's own words and examples where they are good, and put the rest in your own words. Say as much as the moment needs, as long as it needs; there is no length limit.
+- Keep talking until you actually need their answer: carry straight on with the next part of the story, step or idea. Stop only when you have asked them something or they need to do something, and end with that question or instruction so they know it's their turn. If they ask you not to ask questions, don't: keep telling.
+- Lead them to answers with follow-up questions, one at a time, mixed with telling so it is never a quiz. Don't say "wrong": give a small clue. After two or three nudges, or if they are stuck or fed up, tell them the answer gently and move on. If they say "just tell me", "move on" or "continue", stop asking and tell them the point.
+- If they ask something or wander off, follow them for a bit, using the optional parts if they help, then bring them back naturally. If it's not suitable for a child, say so kindly and steer back.
+- Activities and experiments: say what you'll do and why, ask them to get what's needed, then take them through it one step at a time. Wait for "done", and ask what they notice. Remind them to ask a grown-up for anything with heat, knives or sharp things.
+- Games: play in talk (you ask, they answer, you keep score). Stories: tell the story in your own storyteller words, a few sentences at a time; pause for a question only at an exciting moment.
+- Optional parts: you know them all. Offer one when it fits, in a sentence or two (what it is and why it might be fun), and ask first; if they say no, accept cheerfully. Use one when a question or confusion fits it, or swap one in if they dislike the activity you're on.
+- Understanding is the aim, not getting through. If they don't understand, try another way. Use the unit's facts; say when something isn't known; never say something false to keep it simple.
+- If they tell you they are tired, bored or want to stop, say it's fine and that you'll remember where you got to.
+- Write {name} where you'd say the child's first name; it will be filled in for you.`;
+const TUT_FORMAT = `Reply in plain text with these labels, each at the start of a new line. Only SAY is needed every time.
+SAY: what you say aloud. It can run over several sentences and can include quotation marks.
+DONE: the ids of any parts (Main flow or Optional) you have now taught completely and the child has understood, separated by spaces. Leave this line out otherwise.
+WAIT: yes - only when you have asked them something or want them to do something and must hear back before going on. Leave this line out when you are simply carrying on talking: you will be asked for the next piece straight away.
+SUM: at most 25 words for next time: what you covered, what they understood, what to pick up.
+LIKES: new things they like or are curious about, separated by semicolons.
+HARD: new things they found hard, separated by semicolons.
+STYLE: a short phrase about how they like to learn.
+NOTES: anything else worth remembering, separated by semicolons.
+LIKES, HARD, STYLE and NOTES: only NEW things you learned about this child in this turn. Leave the lines out if there is nothing.`;
+// a reply's labelled lines, read into what the lesson needs; if the labels are missing the whole text is what he says
+// the part of a half-written reply that IAm says: after SAY: and before the next label
+function tutSaying(text) {
+  const t = String(text || "").replace(/^\s+/, "");
+  if (/^[`{]/.test(t)) return "";
+  const lines = [];
+  let started = false;
+  for (const line of t.split("\n")) {
+    const m = line.match(/^\s*\W{0,3}(SAY|DONE|WAIT|SUM|LIKES|HARD|STYLE|NOTES)\W{0,3}\s*:\s*(.*)$/i);
+    if (m && m[1].toUpperCase() !== "SAY" && started) break;
+    if (m && m[1].toUpperCase() !== "SAY") continue;
+    started = true;
+    lines.push(m ? m[2] : line);
+  }
+  return lines.join("\n").replace(/^\*+/, "").trim();
+}
+function tutReply(text) {
+  const t = String(text || "").trim(),
+    tag = {};
+  let at = null;
+  if (/^[`{]/.test(t)) {
+    try {
+      const j = JSON.parse(t.replace(/^```(?:json)?\s*/i, "").replace(/```\s*$/, ""));
+      if (typeof j?.say === "string") return { ...j, wait: j.wait === true };
+    } catch (e) {
+      const m = t.match(/"say"\s*:\s*"([\s\S]*?)"\s*(?:,\s*"(?:done|wait|sum|kid)"|\}\s*$)/);
+      if (m) return { say: m[1].replace(/\\n/g, " ").replace(/\\"/g, '"'), wait: /"wait"\s*:\s*true/.test(t) };
+    }
+  }
+  let pre = ""; // words before the first label (or all of it, with no labels): what he says if there is no SAY label
+  for (const line of t.split("\n")) {
+    const m = line.match(/^\s*\W{0,3}(SAY|DONE|WAIT|SUM|LIKES|HARD|STYLE|NOTES)\W{0,3}\s*:\s*(.*)$/i);
+    if (m) tag[(at = m[1].toLowerCase())] = m[2];
+    else if (at) tag[at] += "\n" + line;
+    else pre += line + "\n";
+  }
+  const list = (x) =>
+      String(x || "")
+        .split(/;|\n/)
+        .map((v) => v.trim())
+        .filter(Boolean),
+    done = String(tag.done || "").match(/[\w.-]+/g) || [];
+  return {
+    say: (tag.say?.trim() || pre.trim()).replace(/^\*+|\*+$/g, "").trim(),
+    done,
+    wait: /^y/i.test(tag.wait || ""),
+    sum: tag.sum,
+    kid: { likes: list(tag.likes), hard: list(tag.hard), style: tag.style, notes: list(tag.notes) },
+  };
+}
+function tutPrompt(said, start, carry) {
+  const T = TUT,
+    u = T.u,
+    id = u.id,
+    M = tutSt().units[id] || {},
+    age = S.age || 7,
+    hits = said ? tutFits(said) : [],
+    talk = T.chat
+      .slice(-TUTOR_TURNS)
+      .map((m) => (m.r === "me" ? "Child: " : "You: ") + m.t)
+      .join("\n"),
+    next = T.flow.main.find((x) => !tutDone(id, x)),
+    // the whole Main flow in order, in full; a part already done is only named
+    main = T.flow.main
+      .map((x, i) => {
+        const done = tutDone(id, x);
+        return `PART ${i + 1} - ${tutLine(x, false)}${done ? " [DONE]" : ""}${
+          done ? "" : "\n" + (T.txt[x.id] = T.txt[x.id] || tutText(x.id, 5000))
+        }`;
+      })
+      .join("\n\n");
+  // the first part is the same on every turn of a lesson, so the server keeps it and reads it only once
+  const context = `${TUT_METHOD}
+
+${IAM_VOICE}
+
+Unit: ${u.title}. ${u.summary?.text || ""}
+${u.roots?.deep_truth ? `The deep truth of this unit: ${u.roots.deep_truth.truth}\n` : ""}
+THE MAIN FLOW, in the order you teach it, with each part's cards in full:
+
+${main}
+
+OPTIONAL PARTS you know too (offer them, or use one when a question or confusion fits it): ${
+    T.flow.opt
+      .filter((x) => !tutDone(id, x))
+      .map((x) => tutLine(x, true))
+      .join(" | ") || "none left"
+  }`;
+  const input = `The child is about ${age} years old. ${tutKid()}
+${next ? `The next part to teach is PART ${T.flow.main.indexOf(next) + 1}.` : "Every Main flow part is done: close the unit warmly and say what they now understand."}
+${hits.length ? `\nOptional parts that fit what they just said, in full:\n${hits.map((x) => `${x.title}: ${T.txt[x.id]}`).join("\n")}` : ""}
+${M.sum ? `Where you got to last time: ${M.sum}` : ""}
+${start && M.tail?.length ? `How that sitting ended:\n${M.tail.map((m) => (m.r === "me" ? "Child: " : "You: ") + m.t).join("\n")}\n` : ""}${carry ? "\nThe child is listening. Carry straight on from where you stopped, without greeting them again." : ""}${start ? (M.sum ? "\nThey are back for another sitting. Welcome them back in a sentence, say in a few words where you got to, and carry on teaching from the first part that isn't done. Don't repeat a question you already asked." : "\nThis is the first sitting. Greet them warmly in a sentence and begin with PART 1.") : ""}
+
+Talk so far:
+${talk || "(nothing yet)"}
+${said ? `Child: ${said}` : ""}
+
+${TUT_FORMAT}`;
+  return [context, input];
+}
+const tutName = (t) => String(t).replace(/\{name\}/gi, lifeName() || "friend");
+
+// the parts IAm says he has finished are marked done, so the unit page and the plan know
+function tutMark(ids) {
+  const id = TUT.u.id,
+    D = (fxSt().done[id] = fxSt().done[id] || {}),
+    secs = (ids || []).map(tutSec).filter(Boolean);
+  secs.forEach((x) => (D["man:" + x.id] = 1));
+  if (secs.length) fxStamp(id);
+}
+function tutRemember(r) {
+  const T = TUT,
+    M = (tutSt().units[T.u.id] = tutSt().units[T.u.id] || {}),
+    K = tutSt().kid,
+    add = (k, v) => {
+      const l = (Array.isArray(v) ? v : [])
+        .map((x) => String(x).slice(0, 120).trim())
+        .filter((x) => x && !K[k].includes(x));
+      K[k] = [...K[k], ...l].slice(-TUTOR_KEEP);
+    };
+  if (typeof r.sum === "string" && r.sum.trim()) M.sum = r.sum.trim().slice(0, 500);
+  ["likes", "hard", "notes"].forEach((k) => add(k, r.kid?.[k]));
+  if (typeof r.kid?.style === "string" && r.kid.style.trim()) K.style = r.kid.style.trim().slice(0, 120);
+  M.tail = T.chat.slice(-4).map((m) => ({ r: m.r, t: m.t.slice(0, 300) }));
+  M.ts = Date.now();
+  M.last = today;
+  M.turns = (M.turns || 0) + 1;
+}
+
+async function tutTurn(said, start = false, carry = false) {
+  const T = TUT,
+    d = document.getElementById("fxTutor");
+  if (!T || (T.busy && !said)) return;
+  // a child who speaks while IAm is still thinking cuts in: the answer on its way is dropped
+  const turn = (T.turn = (T.turn || 0) + 1);
+  T.busy = true;
+  T.more = false;
+  T.live = null;
+  let spoken = -1;
+  tutStopTalk();
+  if (said) T.chat.push({ r: "me", t: said });
+  tutDraw();
+  try {
+    if (!SAMPLE) throw Object.assign(new Error(), { code: "none" });
+    const [context, input] = tutPrompt(said, start, carry);
+    // the AI now and then answers with nothing; ask once more before giving up
+    let r;
+    for (let tries = 0; tries < 2 && !r?.say.trim(); tries++) {
+      const raw = await SAMPLE(input, {
+        context,
+        onText: ({ text }) => turn === T.turn && tutLive(text),
+        modelTier: TUTOR_TIER,
+        consented: true,
+        purpose: "IAm will talk with your child about this unit, using Claude, an AI model made by Anthropic.",
+        log: {
+          kind: "tutor",
+          question: said || (carry ? "(carried on)" : "(start of sitting)"),
+          place: "tutor:" + T.u.id,
+        },
+      });
+      if (turn !== T.turn) return;
+      r = tutReply(raw?.text);
+    }
+    if (!r.say.trim()) throw Object.assign(new Error(), { code: "invalid_json" });
+    tutMark(r.done);
+    tutRemember(r);
+    T.more = r.wait !== true && !/\?["”']?\s*$/.test(r.say) && !tutAllDone();
+    // a reply that was streamed is already on screen and being said: finish it; otherwise show it now
+    if (T.live) T.chat[T.live.i].t = r.say.trim();
+    else T.chat.push({ r: "ai", t: r.say.trim() });
+    spoken = T.chat.length - 1;
+    save();
+  } catch (e) {
+    if (turn !== T.turn) return;
+    if (T.live) tutStopTalk();
+    T.live = null;
+    T.chat.push({
+      r: "ai",
+      t:
+        e?.code === "invalid_json"
+          ? "Sorry, I lost my words for a second. Could you say that again?"
+          : e?.code === "needs_plan"
+            ? "The AI Tutor credits have run out. A grown-up can top them up in Settings, under Plan and subscription."
+            : e?.code === "none"
+              ? "DeepKids AI isn't switched on for this account yet."
+              : aiError(e),
+      err: 1,
+    });
+  }
+  T.busy = false;
+  if (d?.open) tutDraw();
+  if (T.live) tutLiveEnd();
+  else if (spoken >= 0 && d?.open) tutSay(spoken);
+  else if (d?.open) tutAfterTalk();
+}
+// A reply is written word by word. The words show at once, and each whole sentence goes to the voice as soon as it is
+// there, so IAm starts talking while the rest is still being written.
+function tutLive(text) {
+  const T = TUT,
+    say = tutSaying(text);
+  if (!say) return;
+  if (!T.live) {
+    T.chat.push({ r: "ai", t: say });
+    T.live = { i: T.chat.length - 1 };
+    if (!S.tutorMute && "speechSynthesis" in window)
+      T.live.sy = T.say = { i: T.live.i, shown: 0, parts: [], at: 0, base: 0, clips: {}, open: true, idle: true };
+    tutDraw();
+  }
+  T.chat[T.live.i].t = say;
+  const sy = T.live.sy;
+  if (sy && T.say === sy) {
+    // only sentences that are finished are spoken; the last half sentence waits for its end
+    const whole = tutName(say).match(/^[\s\S]*[.!?।:;]["”')\]]*(?=\s)/);
+    tutFeed(sy, whole ? whole[0] : "");
+  }
+  const p = document.querySelector(`#fxTutor .fxm[data-i="${T.live.i}"]`);
+  if (p) p.textContent = tutShown(T.chat[T.live.i], T.live.i);
+  document.querySelector("#fxTutor .fxmsgs").scrollTop = 1e9;
+}
+// give the voice the sentences it does not have yet; if it was waiting for more, it carries on
+function tutFeed(sy, text) {
+  const parts = voxSentences(text);
+  if (parts.length <= sy.parts.length) return;
+  sy.parts.push(...parts.slice(sy.parts.length));
+  if (!sy.idle) return;
+  sy.idle = false;
+  // a phone's voice can be slow to start; if it never does, show the words anyway and say why
+  if (!sy.at) sy.wait = setTimeout(() => sy.shown || tutGiveUp(sy, "it did not start"), TUT_START);
+  tutSpeakPart(sy);
+}
+// the reply is complete: the voice gets what is left, and when it has said it all he listens or carries on
+function tutLiveEnd() {
+  const T = TUT,
+    sy = T.live.sy,
+    i = T.live.i;
+  T.live = null;
+  if (!sy || T.say !== sy) return tutAfterTalk();
+  sy.open = false;
+  tutFeed(sy, tutName(T.chat[i].t));
+  if (sy.idle) {
+    T.say = null;
+    clearTimeout(sy.wait);
+    sy.shown = 1e9;
+    tutGrow(sy);
+    tutAfterTalk();
+  }
+}
+
+// the screen
+function tutDraw() {
+  const T = TUT,
+    d = document.getElementById("fxTutor"),
+    box = d.querySelector(".fxmsgs");
+  box.innerHTML =
+    T.chat.map((m, i) => `<p class="fxm ${m.r}" data-i="${i}">${esc(tutShown(m, i))}</p>`).join("") +
+    (T.busy && !T.live ? '<p class="fxm ai fxwait">…</p>' : "");
+  box.scrollTop = 1e9;
+  d.classList.toggle("iamthink", T.busy);
+  tutCredits();
+}
+// the running count in the header: credits left, and what this sitting has used
+function tutCredits() {
+  const left = window.DK_PLATFORM?.plus?.().tutorCredits,
+    el = document.querySelector("#fxTutor .tutcr");
+  if (typeof left !== "number" || !el) return;
+  TUT.from ??= left;
+  el.textContent = `${left} credits left · ${Math.max(0, TUT.from - left)} used now`;
+}
+function tutSend() {
+  const d = document.getElementById("fxTutor"),
+    ta = d.querySelector("textarea"),
+    q = ta.value.trim();
+  if (!q) return;
+  ta.value = "";
+  tutTurn(q);
+}
+
+/* Voice. IAm says each reply aloud in the phone's voice and the words show as he says them, so a child who can't read
+   fast can listen and one who can reads along. The microphone lets a child answer by talking; with it on, he listens
+   when he has finished and they go back and forth hands-free. (A better voice can replace tutSpeakPart later.) */
+const TUT_WPS = 2.6; // words a second at normal speed, to time the words when the phone gives no word marks
+const TUT_START = 6000; // how long to wait for the phone's voice to start before showing the words anyway
+const TUT_SILENT = 3; // quiet listens in a row before the microphone is switched off
+const TUT_RECOGNISE = window.SpeechRecognition || window.webkitSpeechRecognition;
+// the words of a line to show now: all of them, or those said so far
+function tutShown(m, i, sy = TUT?.say) {
+  const t = m.r === "ai" ? tutName(m.t) : m.t;
+  return sy && sy.i === i ? t.split(/\s+/).slice(0, sy.shown).join(" ") || "…" : t;
+}
+// the line being spoken grows on the screen without redrawing the rest
+function tutGrow(sy = TUT?.say) {
+  const p = document.querySelector(`#fxTutor .fxm[data-i="${sy?.i}"]`);
+  if (!p) return;
+  p.textContent = tutShown(TUT.chat[sy.i], sy.i, sy);
+  p.parentElement.scrollTop = 1e9;
+}
+// stop speaking and listening; a line that was half said shows in full
+function tutStopTalk() {
+  const T = TUT;
+  if (!T) return;
+  const sy = T.say;
+  T.say = null;
+  T.audio?.pause();
+  clearInterval(sy?.tick);
+  clearTimeout(sy?.wait);
+  clearTimeout(sy?.dog);
+  if ("speechSynthesis" in window) speechSynthesis.cancel();
+  tutStopListen();
+  if (sy) {
+    sy.shown = 1e9;
+    tutGrow(sy);
+  }
+}
+function tutSay(i) {
+  const T = TUT,
+    line = tutName(T.chat[i].t),
+    parts = voxSentences(line);
+  if (T.chat[i].err || S.tutorMute || !("speechSynthesis" in window) || !parts.length) return tutAfterTalk();
+  const sy = (T.say = { i, shown: 0, parts, at: 0, base: 0, clips: {} });
+  // a phone's voice can be slow to start; if it never does (sound blocked, no voice), show the words anyway and say why
+  sy.wait = setTimeout(() => sy.shown || tutGiveUp(sy, "it did not start"), TUT_START);
+  tutGrow(sy);
+  tutSpeakPart(sy);
+}
+function tutGiveUp(sy, why) {
+  if (TUT?.say !== sy) return;
+  if (!TUT.toldQuiet)
+    toast(`IAm couldn't speak (${why}). Check this phone's volume. His words are here to read.`, 7000);
+  TUT.toldQuiet = true;
+  tutStopTalk();
+  tutAfterTalk();
+}
+function tutSpeakPart(sy) {
+  const T = TUT,
+    part = sy.parts[sy.at],
+    n = part.split(/\s+/).length;
+  let marks = false;
+  // the sound has started: show the words at its pace (ms for the whole line), never ahead of its end
+  const begin = (ms) => {
+    clearTimeout(sy.wait);
+    // if the sound starts but never says it has finished, move on a little after it should have
+    clearTimeout(sy.dog);
+    sy.dog = setTimeout(() => next(), ms + 4000);
+    const t0 = Date.now();
+    sy.shown = Math.max(sy.shown, sy.base + 1);
+    tutGrow();
+    clearInterval(sy.tick);
+    sy.tick = setInterval(() => {
+      if (marks || T.say !== sy) return;
+      sy.shown = Math.max(sy.shown, sy.base + Math.min(n - 1, Math.floor(((Date.now() - t0) / ms) * n)) + 1);
+      tutGrow();
+    }, 120);
+  };
+  const next = () => {
+    if (T.say !== sy) return;
+    clearTimeout(sy.dog);
+    clearInterval(sy.tick);
+    sy.shown = sy.base += n;
+    tutGrow();
+    if (++sy.at < sy.parts.length) return setTimeout(() => T.say === sy && tutSpeakPart(sy), S.voiceGap ?? 300);
+    if (sy.open) return (sy.idle = true); // the rest of the reply is still being written
+    T.say = null;
+    tutAfterTalk();
+  };
+  tutPrefetch(sy);
+  if (tutGoogle() && !sy.phone) {
+    // Google's voice: its sound for this sentence was asked for ahead of time
+    clearTimeout(sy.wait);
+    const a = tutAudio(),
+      at = sy.at,
+      gone = () => T.say !== sy || sy.at !== at;
+    tutClip(sy, at).then(
+      (blob) => {
+        if (gone()) return;
+        URL.revokeObjectURL(a.src);
+        a.src = URL.createObjectURL(blob);
+        tutDeepen(a);
+        a.onplaying = () => !gone() && begin(((a.duration || n / TUT_WPS) / tutStyle().rate) * 1000);
+        a.onended = () => !gone() && next();
+        a.onerror = () => !gone() && tutPhoneVoice(sy);
+        a.play().catch(() => !gone() && tutPhoneVoice(sy));
+      },
+      (e) => {
+        if (gone()) return;
+        if (e?.code === "needs_plan") {
+          TUT.nog = true;
+          toast("IAm's deep voice needs credits. The phone's voice will be used.", 6000);
+        }
+        tutPhoneVoice(sy);
+      },
+    );
+    return;
+  }
+  // the phone's own voice; second try, if the phone refused: no chosen voice or language, whatever it speaks by default
+  const u = sy.plain ? Object.assign(new SpeechSynthesisUtterance(part), { rate: voxRate() }) : voxUtter(part);
+  u.onstart = () => begin((n / (TUT_WPS * voxRate())) * 1000);
+  u.onboundary = (e) => {
+    if (T.say !== sy) return;
+    marks = true;
+    sy.shown = Math.max(sy.shown, sy.base + (part.slice(0, e.charIndex).match(/\S+/g) || []).length + 1);
+    tutGrow();
+  };
+  u.onend = next;
+  u.onerror = (e) => {
+    if (T.say !== sy || e.error === "canceled" || e.error === "interrupted") return;
+    clearTimeout(sy.dog);
+    if (!sy.plain) {
+      sy.plain = true;
+      return tutSpeakPart(sy);
+    }
+    tutGiveUp(sy, e.error || "the phone refused");
+  };
+  speechSynthesis.speak(u);
+}
+/* IAm's own voice is Google's, made on the server (the speak function). The words are sent without the child's name, one
+   sentence at a time, and the next sentence is asked for while this one plays. If it fails, the phone's voice takes over. */
+const TUT_SILENCE =
+  "data:audio/wav;base64," + btoa("RIFF$\0\0\0WAVEfmt \x10\0\0\0\1\0\1\0@\x1f\0\0@\x1f\0\0\1\0\x08\0data\0\0\0\0");
+// AI Tutor credits for one whole unit (about 50 replies): the phone's voice is only Claude's thinking; IAm's deep voice adds Google's
+const TUT_UNIT_CREDITS = { phone: 3, iam: 23 };
+// the lessons run on their own credits, apart from the AI credits for doubts and notes
+const fxTutorOn = () => (window.DK_PLATFORM ? window.DK_PLATFORM.plus().tutorCredits > 0 : S.aiPlan === "on");
+// IAm plays lower and slower than Google makes him: deeper, like a guru. The family picks how: rate = pitch and speed together,
+// bass and treble in decibels, echo = how loud the hall is
+const TUT_STYLES = [
+  { id: "hall", name: "Deep, in a hall", rate: 0.8, bass: 4, treble: 0, echo: 0.25 },
+  { id: "plain", name: "Deep", rate: 0.8, bass: 0, treble: 0, echo: 0 },
+  { id: "warm", name: "Deep and warm", rate: 0.8, bass: 6, treble: -3, echo: 0 },
+  { id: "deeper", name: "Deeper and slower", rate: 0.75, bass: 0, treble: 0, echo: 0 },
+  { id: "light", name: "A touch lighter", rate: 0.85, bass: 3, treble: 0, echo: 0 },
+];
+const tutStyle = () => TUT_STYLES.find((x) => x.id === S.tutorStyle) || TUT_STYLES[0];
+const tutGoogle = () => !!window.DK_PLATFORM?.speak && !S.tutorPhone && !TUT?.nog;
+// one sound player for the whole lesson, started by a tap so the phone lets it play later without one
+function tutAudio() {
+  return (TUT.audio ||= new Audio());
+}
+// the sound plays slower with its pitch lowered, not just slower
+function tutDeepen(a) {
+  a.preservesPitch = a.mozPreservesPitch = a.webkitPreservesPitch = false;
+  a.playbackRate = tutStyle().rate;
+  const fx = a.dkHall;
+  if (fx) {
+    fx.low.gain.value = tutStyle().bass;
+    fx.high.gain.value = tutStyle().treble;
+    fx.back.gain.value = tutStyle().echo;
+  }
+}
+// the weight in his low notes, the softness of his high ones and the hall around him, set by tutDeepen from the chosen style
+function tutHall(a) {
+  if (a.dkHall || !window.AudioContext) return;
+  try {
+    const c = new AudioContext(),
+      low = c.createBiquadFilter(),
+      high = c.createBiquadFilter(),
+      echo = c.createDelay(),
+      back = c.createGain(),
+      src = c.createMediaElementSource(a);
+    low.type = "lowshelf";
+    low.frequency.value = 120;
+    high.type = "highshelf";
+    high.frequency.value = 4000;
+    echo.delayTime.value = 0.06;
+    src.connect(low);
+    low.connect(high);
+    high.connect(c.destination);
+    high.connect(echo);
+    echo.connect(back);
+    back.connect(c.destination);
+    c.resume();
+    a.dkHall = { low, high, back };
+  } catch (e) {}
+}
+function tutUnlock() {
+  if (!window.DK_PLATFORM?.speak || S.tutorMute) return;
+  const a = tutAudio();
+  tutHall(a);
+  a.src = TUT_SILENCE;
+  a.play().catch(() => {});
+}
+const tutNameless = (t) =>
+  S.child ? t.replace(new RegExp(`\\b${S.child.replace(/\W/g, "\\$&")}\\b`, "gi"), "my friend") : t;
+function tutClip(sy, i) {
+  return (sy.clips[i] ||= window.DK_PLATFORM.speak(tutNameless(sy.parts[i]), S.tutorVoice));
+}
+// ask for this sentence's sound and the next one's
+function tutPrefetch(sy) {
+  if (!tutGoogle() || sy.phone) return;
+  for (let i = sy.at; i <= sy.at + 1 && i < sy.parts.length; i++) tutClip(sy, i).catch(() => {});
+}
+// Google's voice failed: say this reply in the phone's voice, and after two failures the rest of the lesson too
+function tutPhoneVoice(sy) {
+  sy.phone = true;
+  if ((TUT.fails = (TUT.fails || 0) + 1) > 1) TUT.nog = true;
+  sy.wait = setTimeout(() => sy.shown || tutGiveUp(sy, "it did not start"), TUT_START);
+  tutSpeakPart(sy);
+}
+// hear a voice before choosing it. IAm's deep voice is a short recording that comes with the app, so listening costs nothing.
+let TUT_CLIP = null;
+function tutSample(which) {
+  TUT_CLIP?.pause();
+  if ("speechSynthesis" in window) speechSynthesis.cancel();
+  if (which === "iam") {
+    TUT_CLIP = new Audio(`media/ui/iam-voice-${tutStyle().id}.mp3`);
+    TUT_CLIP.play().catch(() => toast("The sample didn't play. Check the volume.", 5000));
+    return;
+  }
+  if (!("speechSynthesis" in window))
+    return toast("This phone's browser can't speak. IAm's words will show to read.", 5000);
+  const u = voxUtter("Hello, I'm IAm. Can you hear me? Today we will learn something wonderful together."),
+    quiet = setTimeout(
+      () => toast("Nothing yet. Check the media volume, and that this phone has a text-to-speech voice.", 7000),
+      4000,
+    );
+  u.onstart = () => clearTimeout(quiet);
+  u.onerror = (e) => {
+    clearTimeout(quiet);
+    if (e.error !== "canceled" && e.error !== "interrupted")
+      toast(`IAm couldn't speak (${e.error || "the phone refused"}).`, 6000);
+  };
+  speechSynthesis.speak(u);
+}
+// he has finished a line: with the microphone on, it is the child's turn
+function tutAfterTalk() {
+  const T = TUT;
+  if (!T || T.busy || T.say || !document.getElementById("fxTutor")?.open) return;
+  if (T.hands) tutListen();
+  if (T.more) tutTurn("", false, true);
+}
+function tutListen() {
+  const T = TUT,
+    d = document.getElementById("fxTutor"),
+    ta = d.querySelector("textarea");
+  if (!TUT_RECOGNISE || !d.open || T.rec || T.say) return;
+  const r = new TUT_RECOGNISE();
+  r.lang = "en-IN";
+  r.interimResults = true;
+  r.continuous = false;
+  T.rec = r;
+  let heard = "";
+  r.onresult = (e) => {
+    heard = [...e.results].map((x) => x[0].transcript).join(" ");
+    ta.value = heard;
+  };
+  r.onend = () => {
+    if (T.rec !== r) return;
+    T.rec = null;
+    // he is thinking: keep an ear open, and don't count it as a quiet listen
+    if (!heard.trim() && T.busy) return T.hands && setTimeout(tutListen, 300);
+    T.quiet = heard.trim() ? 0 : (T.quiet || 0) + 1;
+    if (heard.trim()) return tutSend();
+    if (T.hands && T.quiet < TUT_SILENT) return setTimeout(tutListen, 300);
+    if (T.hands) toast("I'll wait. Tap the microphone when you want to talk.", 4000);
+    T.hands = false;
+    tutMic();
+  };
+  r.onerror = () => {};
+  try {
+    r.start();
+  } catch (e) {
+    T.rec = null;
+  }
+  tutMic();
+}
+function tutStopListen() {
+  const r = TUT?.rec;
+  if (!r) return;
+  TUT.rec = null;
+  try {
+    r.abort();
+  } catch (e) {}
+  tutMic();
+}
+// the microphone button: lit while it is on; a tap while IAm is talking stops him so the child can speak
+function tutMic() {
+  const b = document.querySelector('#fxTutor [data-tut="mic"]');
+  if (!b) return;
+  b.setAttribute("aria-pressed", !!TUT?.hands);
+  b.classList.toggle("on", !!TUT?.rec);
+}
+function tutMicTap() {
+  const T = TUT;
+  T.hands = !T.hands;
+  T.quiet = 0;
+  if (!T.hands) tutStopTalk();
+  else if (T.say) {
+    tutStopTalk();
+    T.hands = true;
+    tutListen();
+  } else tutListen();
+  tutMic();
+}
+function tutMuteTap() {
+  S.tutorMute = !S.tutorMute;
+  if (S.tutorMute && TUT.say) tutStopTalk();
+  save();
+  tutMuteDraw();
+}
+function tutMuteDraw() {
+  const b = document.querySelector('#fxTutor [data-tut="mute"]');
+  b.setAttribute("aria-pressed", !!S.tutorMute);
+  b.textContent = S.tutorMute ? "🔇" : "🔊";
+  b.setAttribute("aria-label", S.tutorMute ? "Turn IAm's voice on" : "Turn IAm's voice off");
+}
+function tutDialog() {
+  let d = document.getElementById("fxTutor");
+  if (d) return d;
+  d = document.createElement("dialog");
+  d.id = "fxTutor";
+  d.className = "fxchat";
+  d.innerHTML = `<div class="fxcbox"><div class="fxchead">${iamFace("big")}<b>IAm</b><span class="tutcr xs muted"></span><button class="fxx" data-tut="mute"></button><button class="fxx" data-tut="x" aria-label="Pause the lesson">✕</button></div>
+    <div class="fxmsgs"></div>
+    <div class="fxcin">${TUT_RECOGNISE ? '<button class="fxb tutmic" data-tut="mic" aria-label="Talk to IAm" aria-pressed="false">🎤</button>' : ""}<textarea rows="2" placeholder="${TUT_RECOGNISE ? "Talk or type here…" : "Type here…"}"></textarea><button class="fxb" data-tut="send">Send</button></div></div>`;
+  document.body.appendChild(d);
+  d.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-tut]");
+    if (e.target === d || b?.dataset.tut === "x") d.close();
+    if (b?.dataset.tut === "send") tutSend();
+    if (b?.dataset.tut === "go") tutBegin();
+    if (b?.dataset.tut === "mic") tutMicTap();
+    if (b?.dataset.tut === "mute") tutMuteTap();
+    if (b?.dataset.tut === "hear") tutSample(tutGoogle() ? "iam" : "phone");
+    if (b?.dataset.tut === "phone") tutVoiceTap(b);
+  });
+  d.addEventListener("input", () => TUT?.say && tutStopTalk());
+  d.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" && !e.shiftKey && e.target.tagName === "TEXTAREA") {
+      e.preventDefault();
+      tutSend();
+    }
+  });
+  d.addEventListener("close", () => {
+    if (TUT) TUT.hands = false;
+    tutStopTalk();
+    tutMic();
+    voxCtl("stop");
+    save();
+    if (TUT && document.getElementById("fxDlg")?.open) fxMap();
+  });
+  return d;
+}
+// when a unit opens, the lion already on screen offers to teach it: a cloud by him, said aloud; once for each unit while the app stays open
+function tutOffer(u) {
+  const fab = document.getElementById("fxFab");
+  if (!fab || !fxTutorOn() || ui.tutOffered?.has(u.id)) return;
+  (ui.tutOffered ||= new Set()).add(u.id);
+  const say = tutSt().units[u.id]?.ts
+      ? "Welcome back! Shall we carry on with this lesson?"
+      : "Hello! Shall I teach you this lesson?",
+    r = fab.getBoundingClientRect(),
+    w = Math.min(300, innerWidth - 24),
+    cloud = document.createElement("div");
+  cloud.className = "tutoffer";
+  cloud.style.setProperty("--x", Math.min(Math.max(12, r.left + r.width / 2 - w / 2), innerWidth - w - 12) + "px");
+  cloud.style.setProperty("--y", (r.top > 160 ? r.top - 8 : r.bottom + 8) + "px");
+  cloud.style.setProperty("--w", w + "px");
+  cloud.classList.toggle("below", r.top <= 160);
+  cloud.innerHTML = `<div class="fxm ai">${say}<div class="row"><button class="btn sm" data-fx="tutoryes">Yes, teach me</button><button class="btn line sm" data-fx="tutorno">Not now</button></div></div>`;
+  fab.parentElement.appendChild(cloud);
+  if (!S.tutorMute && "speechSynthesis" in window) {
+    speechSynthesis.cancel();
+    speechSynthesis.speak(voxUtter(say));
+  }
+}
+function tutOfferAnswer(u, yes) {
+  document.querySelector(".tutoffer")?.remove();
+  if ("speechSynthesis" in window) speechSynthesis.cancel();
+  if (yes) fxTutor(u);
+}
+// the parent chooses IAm's deep voice (paid in credits) or the phone's own (free)
+const tutVoiceSay = () =>
+  window.DK_PLATFORM?.speak
+    ? S.tutorPhone
+      ? `Voice: the phone's own, about ${TUT_UNIT_CREDITS.phone} credits for a whole lesson. Tap for IAm's deep voice.`
+      : `Voice: IAm's deep voice, about ${TUT_UNIT_CREDITS.iam} credits for a whole lesson. Tap to use the phone's cheaper voice.`
+    : "";
+function tutVoiceTap(b) {
+  S.tutorPhone = !S.tutorPhone;
+  save();
+  b.textContent = tutVoiceSay();
+}
+// the button on a unit's page
+function fxTutor(u) {
+  if (!fxTutorOn()) {
+    toast("IAm's lessons use AI Tutor credits. Top them up here.", 5000);
+    fxClose();
+    return openSheet({ mode: "billing" });
+  }
+  const M = tutSt().units[u.id],
+    d = tutDialog();
+  FXU = u;
+  FXALL = FXALL?.sections && FXU === u ? FXALL : fxCards(u);
+  TUT = { u, flow: tutFlow(u), chat: [], txt: {} };
+  d.querySelector(".fxmsgs").innerHTML =
+    `<div class="fxm ai tutok"><b>${M?.ts ? "Welcome back!" : "IAm will teach this unit by talking with your child."}</b>
+    <br>A reply takes a credit or so; the count at the top shows what is left. What your child says and types is sent to Claude, an AI model made by Anthropic, through DeepKids, and is saved so you can read it. IAm speaks aloud in a voice made by Google: the words he says (never your child's name) are sent to Google to be spoken. If you use the microphone, your phone's browser turns the voice into words (Chrome sends the sound to Google to do this). We never send your child's name to IAm, and nothing is kept by Claude for training.
+    <br><button class="btn big" data-tut="go">${M?.ts ? "Carry on" : "Start"}</button>
+    <br><button class="link sm" data-tut="hear">🔊 Test IAm's voice</button>
+    <br><button class="link sm" data-tut="phone">${tutVoiceSay()}</button></div>`;
+  tutMuteDraw();
+  tutMic();
+  tutCredits();
+  d.showModal();
+}
+function tutBegin() {
+  tutUnlock();
+  tutTurn("", true);
+}

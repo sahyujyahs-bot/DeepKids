@@ -132,7 +132,8 @@
    ],
    "perspectives": [],
    "art": "A drop of dal under a zoom circle, with bacteria feeding and splitting, and tiny gas bubbles rising.",
-   "context": "This card explains what is really happening when food goes bad."
+   "context": "This card explains what is really happening when food goes bad.",
+   "tier": "req"
   },
   {
    "concept": "What microbes need to grow: food, water and warmth",
@@ -146,7 +147,8 @@
    ],
    "perspectives": [],
    "art": "A tiny bacterium drifting on a speck of dust towards a warm bowl of rice, with drops of water and wavy warm lines.",
-   "context": "This card looks at food from the microbes' side: what they need, and how spores help them wait."
+   "context": "This card looks at food from the microbes' side: what they need, and how spores help them wait.",
+   "tier": "req"
   },
   {
    "concept": "From a few to millions: why time matters",
@@ -160,7 +162,8 @@
    ],
    "perspectives": [],
    "art": "A clock face with a few dots at 1 o'clock, more at 3, and a crowd of dots at 7.",
-   "context": "This card explains why a few microbes in food become a problem only after time."
+   "context": "This card explains why a few microbes in food become a problem only after time.",
+   "tier": "req"
   },
   {
    "concept": "Washing and covering: keeping microbes out",
@@ -174,7 +177,8 @@
    ],
    "perspectives": [],
    "art": "A girl rinsing coriander under a tap into a steel bowl, and a steel plate covering a vessel of rice beside her.",
-   "context": "This card explains two of the food-safety habits: washing and covering."
+   "context": "This card explains two of the food-safety habits: washing and covering.",
+   "tier": "rec"
   },
   {
    "concept": "Cooking and cooling: killing microbes or slowing them",
@@ -188,7 +192,8 @@
    ],
    "perspectives": [],
    "art": "A thermometer drawn as a tall column: hot zone at the top with a boiling pot, a red danger band in the middle, and a fridge at the bottom.",
-   "context": "This card explains the other two habits: cooking and keeping food cold."
+   "context": "This card explains the other two habits: cooking and keeping food cold.",
+   "tier": "req"
   },
   {
    "concept": "Keep raw and cooked food apart",
@@ -202,7 +207,8 @@
    ],
    "perspectives": [],
    "art": "Two chopping boards side by side: one with raw fish, one with cucumber slices, with a cross on an arrow between them.",
-   "context": "This card is about a fifth habit: keeping raw and cooked food apart."
+   "context": "This card is about a fifth habit: keeping raw and cooked food apart.",
+   "tier": "rec"
   },
   {
    "concept": "Old ways of keeping food: drying, salt, sugar, oil and sourness",
@@ -217,7 +223,8 @@
    ],
    "perspectives": [],
    "art": "A sunny balcony with vadams drying on a cloth, a jar of lemon pickle, and a string of dried red chillies.",
-   "context": "This card explains how families kept food for months, long before fridges."
+   "context": "This card explains how families kept food for months, long before fridges.",
+   "tier": "rec"
   },
   {
    "concept": "Spoiling and fermenting: microbes we do not want, and microbes we do",
@@ -231,7 +238,8 @@
    ],
    "perspectives": [],
    "art": "Two vessels of batter side by side: one risen and bubbly labelled 'next morning', one with a grey film labelled 'three days later'.",
-   "context": "This card explains how fermenting and spoiling are both the work of microbes."
+   "context": "This card explains how fermenting and spoiling are both the work of microbes.",
+   "tier": "opt"
   },
   {
    "concept": "Parts of food and their jobs",
@@ -245,7 +253,8 @@
    ],
    "perspectives": [],
    "art": "A banana-leaf meal with each food labelled by its job: energy, building, protecting.",
-   "context": "This card is about what food is made of, and why microbes like the same food we do."
+   "context": "This card is about what food is made of, and why microbes like the same food we do.",
+   "tier": "rec"
   },
   {
    "concept": "Food poisoning: what happens, and what to do",
@@ -259,7 +268,8 @@
    ],
    "perspectives": [],
    "art": "A glass of ORS on a table beside a sick child resting under a sheet, and a parent stirring a spoon.",
-   "context": "This card explains what food poisoning is and what helps."
+   "context": "This card explains what food poisoning is and what helps.",
+   "tier": "opt"
   },
   {
    "concept": "Is the five-second rule true?",
@@ -273,7 +283,8 @@
    ],
    "perspectives": [],
    "art": "A watermelon cube and a dry biscuit on a tiled floor with a stopwatch beside them.",
-   "context": "This card checks a popular idea about food dropped on the floor."
+   "context": "This card checks a popular idea about food dropped on the floor.",
+   "tier": "rec"
   },
   {
    "concept": "How should we wash fruit and vegetables?",
@@ -295,7 +306,8 @@
     }
    ],
    "art": "A bowl of greens soaking in water with a spoon of salt beside it, next to a tap with running water over tomatoes.",
-   "context": "This card is about a question where people disagree: is plain water enough to wash vegetables?"
+   "context": "This card is about a question where people disagree: is plain water enough to wash vegetables?",
+   "tier": "opt"
   }
  ],
  "agreed": [

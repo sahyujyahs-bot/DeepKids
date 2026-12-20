@@ -92,7 +92,8 @@
      "explanation": "Found a metal with a pattern that never exactly repeats, called a quasicrystal. Many scientists doubted him, but he was proved right and won the Nobel Prize in 2011."
     }
    ],
-   "art": "A salt cube with a zoomed-in window showing particles in rows and columns, and one new particle arriving at a corner."
+   "art": "A salt cube with a zoomed-in window showing particles in rows and columns, and one new particle arriving at a corner.",
+   "tier": "req"
   },
   {
    "context": "This card explains why crystals have flat faces.",
@@ -114,7 +115,8 @@
      "explanation": "In 1912 he sent X-rays through a crystal and saw a pattern of spots. It proved that the atoms sit in regular rows. Hauy's blocks were a good guess."
     }
    ],
-   "art": "A brick wall being built, with a finished flat side, beside a salt cube with its rows of particles drawn on one face."
+   "art": "A brick wall being built, with a finished flat side, beside a salt cube with its rows of particles drawn on one face.",
+   "tier": "req"
   },
   {
    "context": "This card explains why salt, sugar and phitkari look different.",
@@ -137,7 +139,8 @@
      "explanation": "Find that one substance can have more than one shape. Carbon makes soft graphite and hard diamond, and the same chemical can form different crystals in different conditions."
     }
    ],
-   "art": "Three crystals side by side, labelled: a salt cube, a phitkari double pyramid, and a slanted sugar block."
+   "art": "Three crystals side by side, labelled: a salt cube, a phitkari double pyramid, and a slanted sugar block.",
+   "tier": "rec"
   },
   {
    "context": "This card explains why some crystals grow big and others tiny.",
@@ -160,7 +163,8 @@
      "explanation": "Make mishri, rock sugar, by letting sugar syrup cool slowly on strings so that big crystals form. Faster cooling gives fine powder."
     }
    ],
-   "art": "Two panels: a plate with hundreds of tiny white specks, labelled 'fast', and a glass with three big cubes, labelled 'slow'."
+   "art": "Two panels: a plate with hundreds of tiny white specks, labelled 'fast', and a glass with three big cubes, labelled 'slow'.",
+   "tier": "rec"
   },
   {
    "context": "This card says which solids are not crystals.",
@@ -182,7 +186,8 @@
      "explanation": "In 1982 he found a metal with a pattern that is ordered but never repeats. Many experts, including Linus Pauling, doubted it. He won the Nobel Prize in 2011."
     }
    ],
-   "art": "Two zoomed-in circles: neat rows of particles labelled 'kalkandu, a crystal', and a jumble of particles labelled 'boiled sweet, not a crystal'."
+   "art": "Two zoomed-in circles: neat rows of particles labelled 'kalkandu, a crystal', and a jumble of particles labelled 'boiled sweet, not a crystal'.",
+   "tier": "rec"
   },
   {
    "context": "This card is about how a crystal first begins.",
@@ -204,7 +209,8 @@
      "explanation": "Finds that particles often first make a dense, jumbled blob, and then arrange into a crystal. Scientists are still working out which happens when."
     }
    ],
-   "art": "A zoomed-in view of a thread fibre with a few particles gathering on it in a loose cluster, and a neat tiny cube forming beside it."
+   "art": "A zoomed-in view of a thread fibre with a few particles gathering on it in a loose cluster, and a neat tiny cube forming beside it.",
+   "tier": "opt"
   }
  ],
  "agreed": [

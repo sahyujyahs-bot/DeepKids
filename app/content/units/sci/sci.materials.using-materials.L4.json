@@ -187,7 +187,8 @@
    ],
    "perspectives": [],
    "art": "Five cups in a row, steel, glass, paper, clay and plastic, each with two small icons showing one thing it is good at and one thing it is bad at.",
-   "context": "A steel cup, a paper cup, a clay cup and a plastic cup each have a weak side. This card explains why no material is best at everything, and what that means for choosing."
+   "context": "A steel cup, a paper cup, a clay cup and a plastic cup each have a weak side. This card explains why no material is best at everything, and what that means for choosing.",
+   "tier": "req"
   },
   {
    "concept": "A decision matrix: scoring materials for a job",
@@ -201,7 +202,8 @@
    ],
    "perspectives": [],
    "art": "A table on paper with four rows for materials and four columns for needs, numbers in each box and a total on the right, with one total circled.",
-   "context": "Choosing by feeling can be unfair. This card shows how a table of scores helps you compare materials on many needs at once."
+   "context": "Choosing by feeling can be unfair. This card shows how a table of scores helps you compare materials on many needs at once.",
+   "tier": "req"
   },
   {
    "concept": "The same job in a different place needs a different material",
@@ -215,7 +217,8 @@
    ],
    "perspectives": [],
    "art": "Three houses side by side: a mud house with thick walls in a desert, a sloping tiled roof house in a rainy hill village and a stone house with small windows in a cold mountain town.",
-   "context": "The same job can ask for a different material in a different place. This card explains how place, people and price change the choice."
+   "context": "The same job can ask for a different material in a different place. This card explains how place, people and price change the choice.",
+   "tier": "req"
   },
   {
    "concept": "Composites: two weak things that make a strong one",
@@ -230,7 +233,8 @@
    "perspectives": [],
    "art": "A mud brick cut open to show straw fibres inside it, with a crack starting from one side and stopping when it meets a straw fibre.",
    "context": "Mixing two weak materials can give one strong one. This card explains how a composite works, with the fibre and the matrix.",
-   "how": "e1"
+   "how": "e1",
+   "tier": "rec"
   },
   {
    "concept": "Alloys: why mixing metals makes them harder",
@@ -244,7 +248,8 @@
    ],
    "perspectives": [],
    "art": "A stack of oranges sliding easily, and the same stack with a few marbles jammed between the layers so it will not slide, beside a bar of bronze.",
-   "context": "Metals are often mixed on purpose. This card explains what an alloy is, and why the mix is harder than the metals alone."
+   "context": "Metals are often mixed on purpose. This card explains what an alloy is, and why the mix is harder than the metals alone.",
+   "tier": "req"
   },
   {
    "concept": "The whole life of a thing: source, making, use and after",
@@ -258,7 +263,8 @@
    ],
    "perspectives": [],
    "art": "A circle of four pictures joined by arrows: a cotton field, a factory loom, a child carrying a bag, and a heap of old cloth being shredded for compost.",
-   "context": "A bag costs a few rupees at the shop, but that is only part of its story. This card explains how to look at the whole life of an object."
+   "context": "A bag costs a few rupees at the shop, but that is only part of its story. This card explains how to look at the whole life of an object.",
+   "tier": "req"
   },
   {
    "concept": "What happens after: rot, rust, remake or stay",
@@ -272,7 +278,8 @@
    ],
    "perspectives": [],
    "art": "Four paths leaving a pile of used things: one to soil with a seedling, one to a rusty heap, one to a furnace and back to a new can, and one to a long dusty road with tiny specks along it.",
-   "context": "Throwing a thing away does not make it vanish. This card explains the four things that can happen to a material after we finish with it."
+   "context": "Throwing a thing away does not make it vanish. This card explains the four things that can happen to a material after we finish with it.",
+   "tier": "rec"
   },
   {
    "concept": "Can plastic be eaten? The race against plastic waste",
@@ -298,7 +305,8 @@
     }
    ],
    "art": "A magnified view of a bacterium cutting a long chain of plastic into small pieces, beside a plastic bottle.",
-   "context": "Plastic lasts a very long time. This card is about the discovery of a bacterium that can eat one kind of plastic, and what scientists still argue about."
+   "context": "Plastic lasts a very long time. This card is about the discovery of a bacterium that can eat one kind of plastic, and what scientists still argue about.",
+   "tier": "opt"
   },
   {
    "concept": "Old choices, tested by long use",
@@ -312,7 +320,8 @@
    ],
    "perspectives": [],
    "art": "A grandmother in a kitchen serving rice on a banana leaf, with a clay pot of water and a coir mat on the floor beside her.",
-   "context": "Long before plastic and factories, people chose materials by trying them for generations. This card explains why many old choices were wise, and why they still need testing."
+   "context": "Long before plastic and factories, people chose materials by trying them for generations. This card explains why many old choices were wise, and why they still need testing.",
+   "tier": "rec"
   },
   {
    "concept": "The Iron Pillar of Delhi: why has it hardly rusted?",
@@ -338,7 +347,8 @@
     }
    ],
    "art": "A tall iron pillar in a courtyard in front of an old stone gateway, with a visitor looking up at it, and a magnified circle showing a thin skin on the surface.",
-   "context": "A pillar made of iron has stood in Delhi for about 1,500 years without rusting through. This card explains the ideas about why, and why the question is still open."
+   "context": "A pillar made of iron has stood in Delhi for about 1,500 years without rusting through. This card explains the ideas about why, and why the question is still open.",
+   "tier": "opt"
   },
   {
    "concept": "A material's real cost can show up later",
@@ -352,7 +362,8 @@
    ],
    "perspectives": [],
    "art": "A row of roofs of houses with a magnified view of tiny fibres, and a doctor's notebook showing a long-term study.",
-   "context": "A material that does a job well today may cause trouble many years later. This card explains why engineers now look at the long term."
+   "context": "A material that does a job well today may cause trouble many years later. This card explains why engineers now look at the long term.",
+   "tier": "rec"
   },
   {
    "concept": "Cost per use: why the cheapest is not always cheapest",
@@ -367,7 +378,8 @@
    "perspectives": [],
    "art": "Two price tags, one with a big number beside a short row of tick marks and one with a small number beside a long row of tick marks.",
    "context": "A cheap thing that breaks can cost more in the end. This card explains cost per use, a fair way to compare what we buy.",
-   "how": "a1"
+   "how": "a1",
+   "tier": "rec"
   },
   {
    "concept": "Reduce, reuse, repair, recycle: which comes first?",
@@ -381,7 +393,8 @@
    ],
    "perspectives": [],
    "art": "A ladder of four steps with a child climbing: reduce at the bottom, then reuse, repair and recycle at the top, each step with a small picture.",
-   "context": "People often say 'recycle', but it is the last choice, not the first. This card explains the order of four steps and why."
+   "context": "People often say 'recycle', but it is the last choice, not the first. This card explains the order of four steps and why.",
+   "tier": "rec"
   }
  ],
  "agreed": [

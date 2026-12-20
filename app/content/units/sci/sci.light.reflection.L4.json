@@ -156,7 +156,8 @@
     "You see a friend across the room because light reflected off your friend reaches your eyes."
    ],
    "art": "A room with a lamp and rays going to a wall, a book and a banana, and from each of them to a child's eyes.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Smooth surfaces and rough surfaces",
@@ -169,7 +170,8 @@
     "A glossy magazine page does a bit of both: you can see a bright patch of lamp in it, and you can also read the page from any angle."
    ],
    "art": "Two side-by-side drawings: parallel rays leaving a smooth mirror together, and the same rays leaving a bumpy surface in many different directions.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The same rule works on every tiny bump",
@@ -182,7 +184,8 @@
     "A smooth steel tumbler shows a clear face, because its surface is a long, even curve."
    ],
    "art": "A zoomed-in drawing of a bumpy wall surface with each tiny patch shown as a short flat line and a ray bouncing off it at the same angle.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "How big a bump can be before it spoils the mirror",
@@ -195,7 +198,8 @@
     "A very fine mirror for a telescope is polished so smooth that its bumps are tiny compared with a wavelength of light."
    ],
    "art": "A magnified drawing of a bumpy surface next to a smooth one, with a wavy line of light about the size of the bumps on the left and much bigger than the bumps on the right.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "How polish, wax, water and tape make a surface shine",
@@ -208,7 +212,8 @@
     "Fog on a bathroom mirror hides your face, because the droplets scatter the light."
    ],
    "art": "A dull shoe on one side and a polished shoe on the other, with a zoomed-in circle on each showing bumps and a smooth layer.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Every surface turns into a mirror at a low enough angle",
@@ -221,7 +226,8 @@
     "A tiled floor shows the ceiling light when you look across it from low down."
    ],
    "art": "An eye near the table surface looking across a plain white page, with a lamp's bright reflection on the far part of the page.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "How much light a surface sends back",
@@ -234,7 +240,8 @@
     "The Moon sends back only about one eighth of the sunlight that lands on it."
    ],
    "art": "A row of four squares, a mirror, white paper, black cloth and the Moon, each with a number of arrows leaving to show how much light is sent back.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Two bounces: the periscope",
@@ -247,7 +254,8 @@
     "A periscope in a long hall lets a person see round a pillar."
    ],
    "art": "A tall periscope beside a wall, with a ray from a boat on the far side going into the top window, bouncing twice and reaching an eye at the bottom.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Corner mirrors that send light straight back",
@@ -260,7 +268,8 @@
     "Astronauts left corner reflectors on the Moon, and scientists still bounce lasers off them to measure the distance to the Moon."
    ],
    "art": "Three mirrors forming the corner of a box with a beam of light going in and coming straight back along the same direction.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Curved mirrors gather or spread light",
@@ -273,7 +282,8 @@
     "A convex shop mirror shows the whole aisle at once."
    ],
    "art": "A concave mirror with rays meeting at one point and a convex mirror with the same rays spreading out.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Light trapped inside glass: optical fibres",
@@ -286,7 +296,8 @@
     "A light-up toy with glowing threads at the ends is made of optical fibres."
    ],
    "art": "A thin glass strand bent into a curve, with a ray of light bouncing along the inside walls from one end to the other.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Mirrors in living bodies",
@@ -299,7 +310,8 @@
     "A cat's eyes glow green or yellow in a torch beam at night."
    ],
    "art": "A scallop with a row of small blue eyes along the edge of the shell, and a cutaway of one eye showing a curved mirror at the back.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Should we reflect sunlight away to cool the Earth?",
@@ -325,7 +337,8 @@
      "who": "Many climate scientists",
      "explanation": "The first job is to cut the gases that cause the warming. Reflecting sunlight, at the most, should come after that and be done only with every country having a say."
     }
-   ]
+   ],
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -130,7 +130,8 @@
    ],
    "perspectives": [],
    "art": "A split picture: on one side a girl finding a shell on a beach, on the other a girl building a toy boat from paper.",
-   "context": "This card says what a discovery is, and how it is different from an invention."
+   "context": "This card says what a discovery is, and how it is different from an invention.",
+   "tier": "req"
   },
   {
    "concept": "Accidents and mistakes that became discoveries",
@@ -144,7 +145,8 @@
    ],
    "perspectives": [],
    "art": "Three small scenes in a row: a glass dish with mould and a clear ring, a flask of purple liquid, and a photographic plate with a dark blurry shape on it.",
-   "context": "This card tells three true stories in which an accident or a mistake led to a discovery."
+   "context": "This card tells three true stories in which an accident or a mistake led to a discovery.",
+   "tier": "req"
   },
   {
    "concept": "Why only some people notice: the prepared mind",
@@ -156,7 +158,8 @@
    ],
    "perspectives": [],
    "art": "A girl looking closely at a row of identical idlis and pointing at the one with a different shape.",
-   "context": "Accidents happen to everyone. This card is about why some people notice an accident and make it a discovery, and others do not."
+   "context": "Accidents happen to everyone. This card is about why some people notice an accident and make it a discovery, and others do not.",
+   "tier": "req"
   },
   {
    "concept": "A surprise is only the start",
@@ -169,7 +172,8 @@
    ],
    "perspectives": [],
    "art": "A notebook page with a table: 'Day, time the mark appeared', the times getting four minutes earlier each day, and a small sketch of stars.",
-   "context": "This card says what scientists do after a surprising result, before they call it a discovery."
+   "context": "This card says what scientists do after a surprising result, before they call it a discovery.",
+   "tier": "rec"
   },
   {
    "concept": "Why strong tape tears paper and weak tape does not",
@@ -183,7 +187,8 @@
    ],
    "perspectives": [],
    "art": "A zoomed-in drawing: above, smooth glue pressing on every paper fibre; below, small glue balls touching the fibres only at a few points.",
-   "context": "Remember the Too-Weak Tape Test, where some tape tore the newspaper and some came off clean? This card explains why."
+   "context": "Remember the Too-Weak Tape Test, where some tape tore the newspaper and some came off clean? This card explains why.",
+   "tier": "rec"
   },
   {
    "concept": "How credit is given in science",
@@ -196,7 +201,8 @@
    ],
    "perspectives": [],
    "art": "A printed science paper with a title and five names at the top, and a magnifying glass over the second name.",
-   "context": "This card explains how scientists get credit for a discovery: names on papers, names on discoveries, and prizes."
+   "context": "This card explains how scientists get credit for a discovery: names on papers, names on discoveries, and prizes.",
+   "tier": "rec"
   },
   {
    "concept": "Who gets left out, and why",
@@ -221,7 +227,8 @@
     }
    ],
    "art": "A long table of scientists in white coats, with three of them lit up by a spotlight and the rest in shadow.",
-   "context": "This card is about people who did important work on a discovery but were left out of the credit, and why people still argue about it."
+   "context": "This card is about people who did important work on a discovery but were left out of the credit, and why people still argue about it.",
+   "tier": "rec"
   },
   {
    "concept": "Credit stories from South India",
@@ -234,7 +241,8 @@
    ],
    "perspectives": [],
    "art": "Two portraits side by side in pencil: a young Indian man with round glasses beside a light beam through a flask, and a man in a 1940s laboratory with test tubes.",
-   "context": "This card tells two true stories of scientists from South India who got less credit than their partners."
+   "context": "This card tells two true stories of scientists from South India who got less credit than their partners.",
+   "tier": "opt"
   },
   {
    "concept": "Famous stories often get simplified",
@@ -246,7 +254,8 @@
    ],
    "perspectives": [],
    "art": "A storybook open on a lap, showing one man and a light bulb, with a crowd of faint people standing behind him on the page.",
-   "context": "This card is about how true discovery stories get shortened over time, until only one name is left."
+   "context": "This card is about how true discovery stories get shortened over time, until only one name is left.",
+   "tier": "opt"
   },
   {
    "concept": "Does hot water freeze faster than cold water?",
@@ -267,7 +276,8 @@
     }
    ],
    "art": "A boy in a school uniform in the 1960s opening a small freezer, holding a cup of ice cream mixture, with a teacher frowning behind him.",
-   "context": "This card tells the true story of Erasto Mpemba, a schoolboy whose surprising result was laughed at, and is still argued about today."
+   "context": "This card tells the true story of Erasto Mpemba, a schoolboy whose surprising result was laughed at, and is still argued about today.",
+   "tier": "opt"
   }
  ],
  "agreed": [

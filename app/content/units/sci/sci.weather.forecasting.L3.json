@@ -124,7 +124,8 @@
    ],
    "perspectives": [],
    "art": "A girl writing two columns in a notebook, 'today' and 'tomorrow', with an arrow from a cloud in the first column to a cloud in the second.",
-   "context": "This card says what a weather forecast really is: a careful guess that starts from today's weather."
+   "context": "This card says what a weather forecast really is: a careful guess that starts from today's weather.",
+   "tier": "req"
   },
   {
    "concept": "Clouds as weather signs",
@@ -138,7 +139,8 @@
    ],
    "perspectives": [],
    "art": "Four clouds in a row, each with a small label: small puffy cumulus, a tall cumulonimbus tower, a flat grey rain sheet, and high wispy cirrus.",
-   "context": "This card shows how the kind of cloud in the sky helps you forecast the weather."
+   "context": "This card shows how the kind of cloud in the sky helps you forecast the weather.",
+   "tier": "req"
   },
   {
    "concept": "Damp air as a weather sign",
@@ -151,7 +153,8 @@
    ],
    "perspectives": [],
    "art": "A steel dabba of salt with lumps in it, beside a balcony where clothes hang limp under grey clouds.",
-   "context": "This card explains humidity, the water vapour in the air, and why damp air is a sign that rain is possible."
+   "context": "This card explains humidity, the water vapour in the air, and why damp air is a sign that rain is possible.",
+   "tier": "req"
   },
   {
    "concept": "Weather moves",
@@ -164,7 +167,8 @@
    ],
    "perspectives": [],
    "art": "A map of South India with a cloud over the Bay of Bengal on 'Day 1', and the same cloud over the coast of Tamil Nadu on 'Day 2', joined by an arrow.",
-   "context": "This card explains that weather travels, so what is coming to you is often already somewhere else."
+   "context": "This card explains that weather travels, so what is coming to you is often already somewhere else.",
+   "tier": "req"
   },
   {
    "concept": "Do weather sayings work?",
@@ -187,7 +191,11 @@
     }
    ],
    "art": "A grandmother and a child on a balcony, with speech bubbles showing a red sunset, a peacock and a line of ants carrying white eggs.",
-   "context": "This card is about old weather sayings, and how to tell which ones work."
+   "context": "This card is about old weather sayings, and how to tell which ones work.",
+   "tier": "opt",
+   "quiz": [
+    2
+   ]
   },
   {
    "concept": "How weather offices forecast",
@@ -200,7 +208,8 @@
    ],
    "perspectives": [],
    "art": "A loop of pictures: a weather balloon rising, a satellite in space, a big computer, and a woman meteorologist at a screen writing a forecast.",
-   "context": "This card explains how weather offices make their forecasts, from measuring to computing to writing."
+   "context": "This card explains how weather offices make their forecasts, from measuring to computing to writing.",
+   "tier": "rec"
   },
   {
    "concept": "What 'chance of rain' means",
@@ -213,7 +222,8 @@
    ],
    "perspectives": [],
    "art": "A row of 10 small calendar days, 6 with rain clouds and 4 with sun, with '60%' written above them.",
-   "context": "This card explains what the percentage in 'chance of rain' means."
+   "context": "This card explains what the percentage in 'chance of rain' means.",
+   "tier": "rec"
   },
   {
    "concept": "Why forecasts get less sure further ahead",
@@ -226,7 +236,8 @@
    ],
    "perspectives": [],
    "art": "Two lines starting at the same point on a graph and slowly moving apart, ending at a sun on one side and a rain cloud on the other.",
-   "context": "This card explains why a forecast for next week is less sure than a forecast for tomorrow."
+   "context": "This card explains why a forecast for next week is less sure than a forecast for tomorrow.",
+   "tier": "rec"
   },
   {
    "concept": "Warnings that save lives",
@@ -239,7 +250,8 @@
    ],
    "perspectives": [],
    "art": "A row of people with bags walking into a cyclone shelter on a coast, under a dark swirling sky, with boats pulled up high on the beach.",
-   "context": "This card explains how forecasts of dangerous weather save lives."
+   "context": "This card explains how forecasts of dangerous weather save lives.",
+   "tier": "rec"
   },
   {
    "concept": "Can animals forecast the weather?",
@@ -261,7 +273,8 @@
     }
    ],
    "art": "A line of ants carrying white eggs up a wall, a crow sheltering under a ledge, and a dark cloud coming.",
-   "context": "This card asks whether animals can sense the weather before it comes."
+   "context": "This card asks whether animals can sense the weather before it comes.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -1994,7 +2007,8 @@
    ],
    "a": 0,
    "why": "One time can be luck. Counting the times a saying comes true and the times it fails, over many tries, shows how good it is.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 5
   },
   {
    "t": "mcq",

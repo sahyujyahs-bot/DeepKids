@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "This is a measured fact about straight, nearly parallel rays, and every careful measurement agrees with it.",
    "art": "Three upright things of different heights in a row with slanting parallel rays, and the label 'shadow = 1.5 x height' under each.",
-   "context": "This card gives the rule that the rest of the lesson uses: one number for every shadow in the same sunlight."
+   "context": "This card gives the rule that the rest of the lesson uses: one number for every shadow in the same sunlight.",
+   "tier": "req"
   },
   {
    "concept": "That one number tells you the Sun's height, which is measured as an angle",
@@ -51,7 +52,8 @@
    "perspectives": [],
    "one_view": "The link between a shadow's length and the angle of the light is geometry, and it gives the same answer to everyone who measures.",
    "art": "A stick and its shadow forming a triangle with the slanting ray, the angle at the shadow's tip marked, and a small table of five angles and shadow lengths.",
-   "context": "This card turns the shadow number into an angle, so that a shadow can report how high the Sun is."
+   "context": "This card turns the shadow number into an angle, so that a shadow can report how high the Sun is.",
+   "tier": "req"
   },
   {
    "concept": "A small scale drawing predicts a real shadow before the light is switched on",
@@ -74,7 +76,8 @@
     }
    ],
    "art": "A sheet of squared paper with a small drawing of a lamp, a stick and a ruled line to the floor, beside the real set-up ten times larger.",
-   "context": "This card shows how to work out a shadow on paper first, which is the main test of this lesson."
+   "context": "This card shows how to work out a shadow on paper first, which is the main test of this lesson.",
+   "tier": "req"
   },
   {
    "concept": "You can work out how high the noon Sun climbs in your town from the town's latitude",
@@ -90,7 +93,8 @@
    "perspectives": [],
    "one_view": "The lean of the Earth's axis and the latitudes of towns are measured, and the sum is geometry.",
    "art": "A globe with a tilted axis, three dots for Thiruvananthapuram, Chennai and Delhi, and beside each a small stick with its December and June noon shadows.",
-   "context": "This card gives the sum that links a town's place on the Earth to the height of its noon Sun."
+   "context": "This card gives the sum that links a town's place on the Earth to the height of its noon Sun.",
+   "tier": "req"
   },
   {
    "concept": "On a day of equal day and night, the noon shadow tells you your latitude",
@@ -113,7 +117,8 @@
     }
    ],
    "art": "A short upright stick marked in 12 finger-widths with a shadow measured in the same marks, and a map of India showing three towns with their shadow lengths.",
-   "context": "This card shows how one shadow, measured on the right day, tells a person how far north they are."
+   "context": "This card shows how one shadow, measured on the right day, tells a person how far north they are.",
+   "tier": "rec"
   },
   {
    "concept": "A long line of shadow measurements showed that an old rule about the Earth was wrong",
@@ -135,7 +140,8 @@
     }
    ],
    "art": "A line of four shadow sticks on a curved ground, each with a different shadow, and a surveyor with a measuring rope between two of them.",
-   "context": "This card shows how careful shadow measuring overturned a trusted rule and pointed to a curved Earth."
+   "context": "This card shows how careful shadow measuring overturned a trusted rule and pointed to a curved Earth.",
+   "tier": "opt"
   },
   {
    "concept": "An upright stick makes an uneven clock",
@@ -149,7 +155,8 @@
    "perspectives": [],
    "one_view": "The uneven turning of an upright stick's shadow can be measured by anyone on a sunny day, and it follows from the tilt of the Sun's path across the sky.",
    "art": "A top view of an upright stick with hour shadows drawn as lines, bunched together in the morning and spread wide near noon.",
-   "context": "This card shows the problem that sundial makers had to solve: an upright stick does not keep even hours."
+   "context": "This card shows the problem that sundial makers had to solve: an upright stick does not keep even hours.",
+   "tier": "req"
   },
   {
    "concept": "A stick tilted to point along the Earth's axis keeps even hours, and the tilt equals your latitude",
@@ -172,7 +179,8 @@
     }
    ],
    "art": "A globe with its axis drawn through it and a small sundial at Chennai and another at Jaipur, each gnomon parallel to the axis.",
-   "context": "This card explains the tilted stick of a sundial, and why the tilt is different in each town."
+   "context": "This card explains the tilted stick of a sundial, and why the tilt is different in each town.",
+   "tier": "rec"
   },
   {
    "concept": "A bigger sundial reads smaller pieces of time: the Samrat Yantra of Jaipur",
@@ -187,7 +195,8 @@
    "perspectives": [],
    "one_view": "The size and markings of the instrument can be measured today, and the reason bigger dials read finer is plain geometry.",
    "art": "The great triangular wall of the Samrat Yantra with its curved scales on both sides and a small figure reading the edge of the shadow.",
-   "context": "This card shows how engineers in India made a shadow clock exact, and what stops it from being more exact."
+   "context": "This card shows how engineers in India made a shadow clock exact, and what stops it from being more exact.",
+   "tier": "opt"
   },
   {
    "concept": "A sundial runs up to about 16 minutes ahead of or behind a steady clock",
@@ -201,7 +210,8 @@
    "perspectives": [],
    "one_view": "The difference is measured every day by observatories and matches the Earth's known path and lean.",
    "art": "A figure-of-eight of dots on a floor beside a stick, with months written beside the dots, and a small graph that wiggles above and below a middle line.",
-   "context": "This card gives the first reason a sundial and a clock disagree: the Sun's days are not all the same length."
+   "context": "This card gives the first reason a sundial and a clock disagree: the Sun's days are not all the same length.",
+   "tier": "rec"
   },
   {
    "concept": "Clock time is an agreement: all of India uses the Sun's time of one line on the map",
@@ -224,7 +234,8 @@
     }
    ],
    "art": "A map of India with the line at 82.5 degrees east drawn through it, and small sundials at Dibrugarh, Mirzapur, Kochi and Dwarka each showing a different shadow at the same clock time.",
-   "context": "This card gives the second reason a sundial and a clock disagree: the clock follows one line on the map, and the shadow follows the place."
+   "context": "This card gives the second reason a sundial and a clock disagree: the clock follows one line on the map, and the shadow follows the place.",
+   "tier": "rec"
   },
   {
    "concept": "Should India have two clock times? Scientists and governments disagree",
@@ -250,7 +261,8 @@
     }
    ],
    "art": "A map of India split by a dotted line in the east, with an early sunrise over tea bushes on one side and a later sunrise over a western shore on the other.",
-   "context": "This card shows that clock time is a choice people argue about, with evidence on each side."
+   "context": "This card shows that clock time is a choice people argue about, with evidence on each side.",
+   "tier": "rec"
   },
   {
    "concept": "The shadow rule works on the Moon and on Mars",
@@ -264,7 +276,8 @@
    "perspectives": [],
    "one_view": "These heights have since been checked by spacecraft that measure distance with radar and laser, and the shadow method agrees with them.",
    "art": "A crater on the Moon with a long shadow from its rim and a low Sun's rays drawn as slanting lines, and a small rover with a sundial on its deck.",
-   "context": "This card takes the shadow sums off the Earth, to show the rule holds wherever sunlight falls."
+   "context": "This card takes the shadow sums off the Earth, to show the rule holds wherever sunlight falls.",
+   "tier": "opt"
   },
   {
    "concept": "Honeybees and young sunflowers keep track of where the Sun is",
@@ -286,7 +299,8 @@
     }
    ],
    "art": "A honeybee dancing on a comb with a small arrow showing the dance angle, and outside the hive the same angle between a drawn Sun direction and a patch of flowers.",
-   "context": "This card shows that people are not the only animals who read the Sun's place in the sky."
+   "context": "This card shows that people are not the only animals who read the Sun's place in the sky.",
+   "tier": "opt"
   },
   {
    "concept": "Solar panels are tilted and spaced by shadow sums",
@@ -301,7 +315,8 @@
    "perspectives": [],
    "one_view": "These are engineering sums that are checked every day by how much electricity the panels produce.",
    "art": "Two rows of tilted solar panels with the December noon shadow of the front row ending just before the back row, and the tilt angle marked.",
-   "context": "This card shows the shadow sums at work in the solar panels on roofs and fields."
+   "context": "This card shows the shadow sums at work in the solar panels on roofs and fields.",
+   "tier": "opt"
   },
   {
    "concept": "What a 'day' is has changed three times, and what time is has no final definition",
@@ -323,7 +338,8 @@
     }
    ],
    "art": "Three clocks in a row: a sundial, a pendulum clock and a box labelled 'caesium atoms', with a question mark above all three.",
-   "context": "This card says plainly where the science of clocks ends: we can count time, and nobody has finally said what time is."
+   "context": "This card says plainly where the science of clocks ends: we can count time, and nobody has finally said what time is.",
+   "tier": "opt"
   }
  ],
  "agreed": [

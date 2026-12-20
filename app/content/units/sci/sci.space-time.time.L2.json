@@ -118,7 +118,8 @@
      "explanation": "Time flows evenly by itself, whether anything changes or not. Clocks only try to keep up with it."
     }
    ],
-   "art": "Three thinkers sitting round a big sand timer: a Greek man in a robe, a Buddhist teacher in South Indian robes, and an English man in a wig."
+   "art": "Three thinkers sitting round a big sand timer: a Greek man in a robe, a Buddhist teacher in South Indian robes, and an English man in a wig.",
+   "tier": "req"
   },
   {
    "concept": "Before and after",
@@ -132,7 +133,8 @@
     "A caterpillar becomes a butterfly, never the other way round."
    ],
    "perspectives": [],
-   "art": "Four pictures in a row with arrows: soaking rice, a grinder, a bowl of risen batter, and a plate of idlis."
+   "art": "Four pictures in a row with arrows: soaking rice, a grinder, a bowl of risen batter, and a plate of idlis.",
+   "tier": "req"
   },
   {
    "concept": "What makes a clock",
@@ -147,7 +149,8 @@
     "The Earth spinning once gives us one day."
    ],
    "perspectives": [],
-   "art": "A row of clocks: a salt timer, a floating bowl, a pendulum clock, a wristwatch and the spinning Earth, each with a small arrow showing what moves."
+   "art": "A row of clocks: a salt timer, a floating bowl, a pendulum clock, a wristwatch and the spinning Earth, each with a small arrow showing what moves.",
+   "tier": "req"
   },
   {
    "concept": "Seconds, minutes, hours, days, months and years",
@@ -161,7 +164,8 @@
     "Every fourth year has one extra day, 29 February, to use up the extra quarter days."
    ],
    "perspectives": [],
-   "art": "The Earth spinning beside the Sun, the Moon going round it, and a clock face and a calendar page below."
+   "art": "The Earth spinning beside the Sun, the Moon going round it, and a clock face and a calendar page below.",
+   "tier": "rec"
   },
   {
    "concept": "Many calendars, one day",
@@ -175,7 +179,8 @@
     "The names of the weekdays come from the Sun, the Moon and five planets: Ravivar or Nyayiru is the Sun's day, Somavar or Thingal is the Moon's day."
    ],
    "perspectives": [],
-   "art": "A colourful Indian wall calendar page with big numbers, small Tamil numbers, Moon shapes and festival names."
+   "art": "A colourful Indian wall calendar page with big numbers, small Tamil numbers, Moon shapes and festival names.",
+   "tier": "rec"
   },
   {
    "concept": "A line or a wheel?",
@@ -201,7 +206,8 @@
      "explanation": "Small things repeat, like days and years. But the whole universe has a history that goes one way. It began about 13.8 billion years ago and has been changing ever since."
     }
    ],
-   "art": "On one side a long road with milestones going into the distance, and on the other a big turning wheel with seasons painted on its spokes."
+   "art": "On one side a long road with milestones going into the distance, and on the other a big turning wheel with seasons painted on its spokes.",
+   "tier": "rec"
   },
   {
    "concept": "Who else keeps time?",
@@ -214,7 +220,8 @@
     "Jasmine buds open in the evening."
    ],
    "perspectives": [],
-   "art": "Bean plants lifting their leaves at dawn beside a window, with a crow on the ledge and a sleeping child inside."
+   "art": "Bean plants lifting their leaves at dawn beside a window, with a crow on the ledge and a sleeping child inside.",
+   "tier": "opt"
   }
  ],
  "agreed": [

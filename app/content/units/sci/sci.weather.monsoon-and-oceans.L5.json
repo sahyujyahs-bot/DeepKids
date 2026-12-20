@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "The two monsoons and their dates are measured every year. How the monsoon wind begins is explained more fully in the Class 4 lesson on the monsoon.",
    "art": "A map of India with broad arrows from the south-west in June and thinner arrows from the north-east in October, and rain clouds where each meets land.",
-   "context": "This card says what the monsoon is and names India's two monsoons."
+   "context": "This card says what the monsoon is and names India's two monsoons.",
+   "tier": "req"
   },
   {
    "concept": "A monsoon 'fails' when the season's rain falls well short of the usual amount",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "The size of each shortfall is measured and agreed. How much blame for past famines lies with the weather and how much with rulers is argued by historians.",
    "art": "A bar chart of India's monsoon rain over many years with a dotted line at 90 per cent and five bars well below the line.",
-   "context": "This card says what a failed monsoon is and why people want to know its cause."
+   "context": "This card says what a failed monsoon is and why people want to know its cause.",
+   "tier": "rec"
   },
   {
    "concept": "In a usual year, steady winds heap warm water up in the western Pacific",
@@ -65,7 +67,8 @@
    "perspectives": [],
    "one_view": "The usual pattern of winds and water in the Pacific is measured by ships, buoys and satellites, and is agreed.",
    "art": "A cross-section of the Pacific with arrows of wind pointing west, warm red water heaped on the left near Indonesia and cooler blue water on the right near Peru.",
-   "context": "This card shows the usual state of the Pacific, which must be clear before El Niño can be."
+   "context": "This card shows the usual state of the Pacific, which must be clear before El Niño can be.",
+   "tier": "req"
   },
   {
    "concept": "Cold water rises along the coast of Peru, and the warm layer is thin there",
@@ -80,7 +83,8 @@
    "perspectives": [],
    "one_view": "Upwelling and the thermocline are measured by instruments lowered into the sea and are agreed.",
    "art": "A side view of the sea near Peru with arrows of cold water rising, small fish, and a sloping line labelled thermocline that dips deep in the west.",
-   "context": "This card shows what lies under the surface of the usual Pacific."
+   "context": "This card shows what lies under the surface of the usual Pacific.",
+   "tier": "req"
   },
   {
    "concept": "Air rises over the warm west and sinks over the cool east, making one great loop",
@@ -95,7 +99,8 @@
    "perspectives": [],
    "one_view": "The Walker circulation is seen in measurements of winds and rain, and is agreed.",
    "art": "A loop of arrows over the Pacific: up over a red warm pool with rain clouds, east along the top, down over cool blue water with sun, and back west along the sea.",
-   "context": "This card joins the wind, the sea and the rain of the Pacific into one loop."
+   "context": "This card joins the wind, the sea and the rain of the Pacific into one loop.",
+   "tier": "req"
   },
   {
    "concept": "Air pressure at the two ends of the Pacific goes up and down like a see-saw",
@@ -110,7 +115,8 @@
    "perspectives": [],
    "one_view": "The see-saw of pressure is measured and agreed. Walker could not explain it, and some scientists of his time doubted that it meant anything.",
    "art": "A see-saw between Tahiti and Darwin, with one end up and one end down, and a note of pressure at each.",
-   "context": "This card tells how a clue to the monsoon was found in India's own weather office."
+   "context": "This card tells how a clue to the monsoon was found in India's own weather office.",
+   "tier": "opt"
   },
   {
    "concept": "In an El Niño year the trade winds weaken and the warm water spreads back east",
@@ -133,7 +139,8 @@
     }
    ],
    "art": "The Pacific cross-section again, with the warm red pool now spread east, a short wind arrow and rain clouds over the middle.",
-   "context": "This card says what changes in the Pacific during an El Niño."
+   "context": "This card says what changes in the Pacific during an El Niño.",
+   "tier": "req"
   },
   {
    "concept": "A small change grows because the wind and the sea push each other",
@@ -148,7 +155,8 @@
    "perspectives": [],
    "one_view": "The feedback between the winds and the sea is shown by models and by measurement, and is agreed.",
    "art": "A circle of four arrows: weaker wind, warmer east, weaker loop of air, weaker wind.",
-   "context": "This card explains why a small change in the Pacific becomes a big one."
+   "context": "This card explains why a small change in the Pacific becomes a big one.",
+   "tier": "rec"
   },
   {
    "concept": "An El Niño often starts with a burst of wind and a slow wave under the sea",
@@ -163,7 +171,8 @@
    "perspectives": [],
    "one_view": "Kelvin waves are measured by buoys and satellites. Whether the bursts of wind that start them can be forecast is still argued.",
    "art": "A long side view of the Pacific with a slow bulge of warm water under the surface moving from west to east, with a clock showing about two months.",
-   "context": "This card shows how an El Niño begins below the surface, weeks before anyone at sea could notice."
+   "context": "This card shows how an El Niño begins below the surface, weeks before anyone at sea could notice.",
+   "tier": "opt"
   },
   {
    "concept": "La Niña is the opposite swing: stronger winds, a cooler east and a warmer west",
@@ -178,7 +187,8 @@
    "perspectives": [],
    "one_view": "The three states and their typical lengths are recorded from measurements and are agreed.",
    "art": "Three small pictures of the Pacific labelled El Niño, neutral and La Niña, each with the warm pool in a different place.",
-   "context": "This card gives the other side of the swing and sets the three states side by side."
+   "context": "This card gives the other side of the swing and sets the three states side by side.",
+   "tier": "opt"
   },
   {
    "concept": "Why does the Pacific swing back? Scientists give two answers",
@@ -205,7 +215,8 @@
     }
    ],
    "art": "Two pictures side by side: a pendulum that swings by itself, and a swing being pushed by random hands.",
-   "context": "This card shows that the basic rhythm of El Niño is still argued over by scientists."
+   "context": "This card shows that the basic rhythm of El Niño is still argued over by scientists.",
+   "tier": "opt"
   },
   {
    "concept": "A warm Pacific reaches India through the air, by moving the places where air rises and sinks",
@@ -220,7 +231,8 @@
    "perspectives": [],
    "one_view": "Records since Walker's time show that El Niño often weakens the monsoon. The exact path through the air differs from one event to the next.",
    "art": "A map of the world with an arrow from the central Pacific warm patch curving across to a sinking-air symbol over India.",
-   "context": "This card joins the loop over the Pacific to the monsoon over India."
+   "context": "This card joins the loop over the Pacific to the monsoon over India.",
+   "tier": "req"
   },
   {
    "concept": "The Indian Ocean has a see-saw of its own, which can cancel an El Niño or add to it",
@@ -247,7 +259,8 @@
     }
    ],
    "art": "A map of the Indian Ocean with a warm red patch near Africa and a cool blue patch near Sumatra, a see-saw drawn across them, and rain clouds near India.",
-   "context": "This card explains why some El Niño years bring India a normal monsoon."
+   "context": "This card explains why some El Niño years bring India a normal monsoon.",
+   "tier": "rec"
   },
   {
    "concept": "There is more than one kind of El Niño, and its link with India has been changing",
@@ -274,7 +287,8 @@
     }
    ],
    "art": "Two Pacific maps, one with a warm patch near Peru and one with a warm patch in the middle, each with an arrow to India marked by a different thickness.",
-   "context": "This card shows that El Niños differ, and that even a famous link can change."
+   "context": "This card shows that El Niños differ, and that even a famous link can change.",
+   "tier": "opt"
   },
   {
    "concept": "Inside one season the rain comes in spells, and a long dry spell can spoil a good year",
@@ -297,7 +311,8 @@
     }
    ],
    "art": "A calendar of the monsoon season with a late start marked, a wet spell, a dry break, and another wet spell, and small arrows for snow, dust and pulses.",
-   "context": "This card looks inside a single season, where the timing of rain matters as much as the total."
+   "context": "This card looks inside a single season, where the timing of rain matters as much as the total.",
+   "tier": "opt"
   },
   {
    "concept": "One El Niño can dry the summer monsoon and add rain to the north-east monsoon",
@@ -312,7 +327,8 @@
    "perspectives": [],
    "one_view": "Rain records for Tamil Nadu show extra north-east monsoon rain in most El Niño years, such as 1997 and 2015. The size of the effect differs from year to year.",
    "art": "A map of India split in two shades: the west and centre dry in summer, the south-east wet in winter, with a thin arrow to the Pacific.",
-   "context": "This card shows that one cause in the Pacific gives opposite results in places not far apart."
+   "context": "This card shows that one cause in the Pacific gives opposite results in places not far apart.",
+   "tier": "rec"
   },
   {
    "concept": "A season's total can hide a flood: Kerala in 2018",
@@ -327,7 +343,8 @@
    "perspectives": [],
    "one_view": "The rain of August 2018 was measured by Kerala's rain gauges. How much of it was due to the warming of the world is still being studied.",
    "art": "A map of India shaded pale for a slightly dry season, with Kerala alone marked dark blue and a small calendar showing one week in August.",
-   "context": "This card warns against reading a whole season's number as the story of every place."
+   "context": "This card warns against reading a whole season's number as the story of every place.",
+   "tier": "rec"
   },
   {
    "concept": "Farmers in the Andes forecast an El Niño year by looking at the stars",
@@ -350,7 +367,8 @@
     }
    ],
    "art": "Farmers in a high Andean field at dawn looking at a hazy sky with the Pleiades faint above, and a potato plant in the foreground.",
-   "context": "This card shows old knowledge and new measurement agreeing about El Niño."
+   "context": "This card shows old knowledge and new measurement agreeing about El Niño.",
+   "tier": "opt"
   },
   {
    "concept": "El Niño can now be forecast months ahead, after one great surprise",
@@ -365,7 +383,8 @@
    "perspectives": [],
    "one_view": "That El Niño can be forecast months ahead is shown by decades of forecasts. How well depends on the season and the event.",
    "art": "A line of buoys in a row along the Equator in the Pacific, each sending a thin signal up to a satellite, with a computer screen showing a rising warm patch.",
-   "context": "This card shows how El Niño went from a surprise to something forecast months ahead."
+   "context": "This card shows how El Niño went from a surprise to something forecast months ahead.",
+   "tier": "rec"
   },
   {
    "concept": "Nobody yet knows how a warmer world will change El Niño",
@@ -388,7 +407,8 @@
     }
    ],
    "art": "A long timeline of El Niño events with the next stretch shown as a grey fan of possible lines.",
-   "context": "This card ends the ladder with a question that nobody can yet answer."
+   "context": "This card ends the ladder with a question that nobody can yet answer.",
+   "tier": "rec"
   }
  ],
  "agreed": [

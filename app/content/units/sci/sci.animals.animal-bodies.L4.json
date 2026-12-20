@@ -151,7 +151,8 @@
    ],
    "perspectives": [],
    "art": "Three cards in a row: problem, part and price, with a camel's hump drawn on them.",
-   "context": "This is the big idea of the unit. We will use it for each animal in turn."
+   "context": "This is the big idea of the unit. We will use it for each animal in turn.",
+   "tier": "req"
   },
   {
    "concept": "Teeth and stomachs fit what an animal eats",
@@ -164,7 +165,8 @@
     "A crow eats grain, insects and scraps, so she is an omnivore."
    ],
    "perspectives": [],
-   "art": "Three animals side by side, a cow, a tiger and a human, each with a close-up of its teeth and a food bowl below."
+   "art": "Three animals side by side, a cow, a tiger and a human, each with a close-up of its teeth and a food bowl below.",
+   "tier": "req"
   },
   {
    "concept": "The camel's hump holds fat, not water",
@@ -178,7 +180,8 @@
    ],
    "perspectives": [],
    "art": "A camel cut through the middle to show fat in the hump and thin skin along the sides, with arrows of heat leaving the sides.",
-   "context": "This explains the Ice Test. It says what the hump holds and why the fat is in one lump."
+   "context": "This explains the Ice Test. It says what the hump holds and why the fat is in one lump.",
+   "tier": "rec"
   },
   {
    "concept": "How a camel saves water",
@@ -192,7 +195,8 @@
    ],
    "perspectives": [],
    "art": "A camel with labels: damp nose catches water from breath, temperature goes up by day, oval blood cells.",
-   "context": "This is the second part of the camel story. It shows the camel's other ways of keeping water."
+   "context": "This is the second part of the camel story. It shows the camel's other ways of keeping water.",
+   "tier": "req"
   },
   {
    "concept": "A wide foot floats on soft ground",
@@ -206,7 +210,8 @@
    ],
    "perspectives": [],
    "art": "Two feet on sand: a narrow hoof sunk deep and a wide camel pad on the surface, with small arrows for pressure.",
-   "context": "This explains the Foot Test. It says why a wide foot does not sink."
+   "context": "This explains the Foot Test. It says why a wide foot does not sink.",
+   "tier": "rec"
   },
   {
    "concept": "How a woodpecker climbs, eats and hits wood",
@@ -220,7 +225,8 @@
    ],
    "perspectives": [],
    "art": "A woodpecker on a trunk showing the toes, the stiff tail used as a prop, the chisel beak, and the tongue curled around the skull.",
-   "context": "This shows how a woodpecker climbs, eats and hits wood. The next card asks how her head survives."
+   "context": "This shows how a woodpecker climbs, eats and hits wood. The next card asks how her head survives.",
+   "tier": "req"
   },
   {
    "concept": "How does a woodpecker's head survive the hits?",
@@ -247,7 +253,8 @@
     }
    ],
    "art": "Three small drawings of a woodpecker's head: a spongy cushion, a stiff hammer, and a tiny brain in a snug skull.",
-   "context": "This is a question that scientists have not settled. Here are the main ideas."
+   "context": "This is a question that scientists have not settled. Here are the main ideas.",
+   "tier": "rec"
   },
   {
    "concept": "How an octopus moves, breathes and squeezes",
@@ -261,7 +268,8 @@
    ],
    "perspectives": [],
    "art": "An octopus cutaway showing the mantle, funnel, gills, three hearts and the beak between the arms.",
-   "context": "This shows how an octopus moves, breathes and squeezes. The next card asks what it costs her."
+   "context": "This shows how an octopus moves, breathes and squeezes. The next card asks what it costs her.",
+   "tier": "rec"
   },
   {
    "concept": "Every part has a price",
@@ -275,7 +283,8 @@
    ],
    "perspectives": [],
    "art": "Three animals on a balance: a camel, a woodpecker and an octopus, each with a gain on one side and a cost on the other.",
-   "context": "This is the idea that ties the three animals together. Each gain has a cost."
+   "context": "This is the idea that ties the three animals together. Each gain has a cost.",
+   "tier": "rec"
   },
   {
    "concept": "Different bodies, same problem",
@@ -289,7 +298,8 @@
    ],
    "perspectives": [],
    "art": "An octopus eye and a human eye drawn side by side, with the nerve fibres in front for ours and behind for the octopus.",
-   "context": "This shows that two animals can meet the same problem and find different answers."
+   "context": "This shows that two animals can meet the same problem and find different answers.",
+   "tier": "rec"
   },
   {
    "concept": "How a body part comes to exist",
@@ -303,7 +313,8 @@
    ],
    "perspectives": [],
    "art": "Four generations of camels with feet getting slightly wider, with the one with the narrowest feet sinking in sand.",
-   "context": "This says how a body part comes to exist. It also says what 'adapted' means."
+   "context": "This says how a body part comes to exist. It also says what 'adapted' means.",
+   "tier": "rec"
   }
  ],
  "agreed": [

@@ -132,7 +132,8 @@
     "An Apollo astronaut with suit and backpack had a mass of more than 150 kilograms. On the Moon he felt light, but he was still slow to start, stop and turn."
    ],
    "perspectives": [],
-   "art": "A school bag on a two-pan balance reading 3 kilograms on Earth and on the Moon, and the same bag on a spring scale showing a long stretch on Earth and a short stretch on the Moon."
+   "art": "A school bag on a two-pan balance reading 3 kilograms on Earth and on the Moon, and the same bag on a spring scale showing a long stretch on Earth and a short stretch on the Moon.",
+   "tier": "req"
   },
   {
    "concept": "Gravity pulls towards the centre of the Earth",
@@ -145,7 +146,8 @@
     "The Moon is 384,000 kilometres away, and the Earth's gravity still pulls it. That pull keeps the Moon in its orbit."
    ],
    "perspectives": [],
-   "art": "The Earth cut away to show its centre, with people standing in India and in Peru and an arrow from each pointing to the centre."
+   "art": "The Earth cut away to show its centre, with people standing in India and in Peru and an arrow from each pointing to the centre.",
+   "tier": "req"
   },
   {
    "concept": "Weight on the Moon and the planets",
@@ -158,7 +160,8 @@
     "A two-pan balance gives the same answer on every world, because it compares two masses. A spring scale does not, because it measures a pull."
    ],
    "perspectives": [],
-   "art": "A row of worlds from the Moon to Jupiter, each with the same child and a down arrow whose length matches the child's weight there."
+   "art": "A row of worlds from the Moon to Jupiter, each with the same child and a down arrow whose length matches the child's weight there.",
+   "tier": "req"
   },
   {
    "concept": "A bigger world does not always pull harder",
@@ -172,7 +175,8 @@
     "On a high mountain you are a little further from the Earth's centre. So you weigh very slightly less than at the seashore."
    ],
    "perspectives": [],
-   "art": "Saturn and the Earth drawn side by side to scale, with a long line from Saturn's centre to its cloud tops and a short line from the Earth's centre to its surface."
+   "art": "Saturn and the Earth drawn side by side to scale, with a long line from Saturn's centre to its cloud tops and a short line from the Earth's centre to its surface.",
+   "tier": "rec"
   },
   {
    "concept": "The normal force: the push of a surface",
@@ -185,7 +189,8 @@
     "A ball in mid-air touches no surface, so no normal force acts on it. Only gravity and the air act on the ball."
    ],
    "perspectives": [],
-   "art": "Three small drawings with a normal force arrow in each: a book on a level table, a book on a sloping board and a hand leaning on a wall."
+   "art": "Three small drawings with a normal force arrow in each: a book on a level table, a book on a sloping board and a hand leaning on a wall.",
+   "tier": "req"
   },
   {
    "concept": "How a surface pushes back by the right amount",
@@ -198,7 +203,8 @@
     "A thin shelf sags under a row of heavy books. A thick shelf sags too, by an amount too small to see."
    ],
    "perspectives": [],
-   "art": "A zoomed-in view of a table top under a tumbler, with rows of atoms drawn as balls joined by small springs, pressed slightly closer together under the tumbler."
+   "art": "A zoomed-in view of a table top under a tumbler, with rows of atoms drawn as balls joined by small springs, pressed slightly closer together under the tumbler.",
+   "tier": "opt"
   },
   {
    "concept": "The normal force is not always as big as the weight",
@@ -212,7 +218,8 @@
     "You hang from a bar with your feet off the floor. The floor's normal force on you is zero."
    ],
    "perspectives": [],
-   "art": "Four drawings of the same book: alone on a table, pressed by a hand, at the bottom of a pile and on a slope, each with a normal force arrow of a different length."
+   "art": "Four drawings of the same book: alone on a table, pressed by a hand, at the bottom of a pile and on a slope, each with a normal force arrow of a different length.",
+   "tier": "rec"
   },
   {
    "concept": "Applied forces",
@@ -225,7 +232,8 @@
     "A cricket ball flying to the boundary has two forces on it: gravity and air resistance. The bat's push ended when the ball left the bat."
    ],
    "perspectives": [],
-   "art": "A child pushing a younger child on a swing, with an arrow from the pushing hands, and the same swing a moment later with no hand and no arrow."
+   "art": "A child pushing a younger child on a swing, with an arrow from the pushing hands, and the same swing a moment later with no hand and no arrow.",
+   "tier": "rec"
   },
   {
    "concept": "Force diagrams and balanced forces",
@@ -238,7 +246,8 @@
     "A ball at the top of a throw has only one arrow, which is gravity pointing down. So the ball cannot stay there, and it starts to fall."
    ],
    "perspectives": [],
-   "art": "A notebook page with three neat force diagrams: a packet on a table, a packet lifted partly by a string and a bag held in a hand."
+   "art": "A notebook page with three neat force diagrams: a packet on a table, a packet lifted partly by a string and a bag held in a hand.",
+   "tier": "rec"
   },
   {
    "concept": "Loads are passed down, all the way into the Earth",
@@ -251,7 +260,8 @@
     "Small asteroids are lumpy, like potatoes. Their weight is too small to crush rock into a ball."
    ],
    "perspectives": [],
-   "art": "A cutaway drawing of a pile of books on a table in a flat, with arrows that grow longer level by level, down through the table legs, the floor, the pillars and into the ground."
+   "art": "A cutaway drawing of a pile of books on a table in a flat, with arrows that grow longer level by level, down through the table legs, the floor, the pillars and into the ground.",
+   "tier": "rec"
   },
   {
    "concept": "Worlds with nothing to stand on",
@@ -264,7 +274,8 @@
     "A person floating in a pool has weight, but the pool floor gives no normal force. The water holds the person up with upthrust."
    ],
    "perspectives": [],
-   "art": "A person-sized figure with a long down arrow and no up arrow, sinking through layers of Jupiter's clouds."
+   "art": "A person-sized figure with a long down arrow and no up arrow, sinking through layers of Jupiter's clouds.",
+   "tier": "opt"
   },
   {
    "concept": "Why does mass do two jobs?",
@@ -289,7 +300,8 @@
      "explanation": "Einstein's idea fits every test so far. But it has not been joined with the physics of the very small. So the match may yet fail at some very fine level."
     }
    ],
-   "art": "Two pendulums of the same length swinging side by side, one with a box of gold and one with a box of wheat."
+   "art": "Two pendulums of the same length swinging side by side, one with a box of gold and one with a box of wheat.",
+   "tier": "rec"
   }
  ],
  "agreed": [

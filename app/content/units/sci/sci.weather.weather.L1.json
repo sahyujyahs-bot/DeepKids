@@ -60,7 +60,8 @@
     "On a cloudy day, the sky is grey and shadows are soft or missing."
    ],
    "perspectives": [],
-   "art": "One street drawn four times: in sunshine, in rain, in wind and under clouds."
+   "art": "One street drawn four times: in sunshine, in rain, in wind and under clouds.",
+   "tier": "req"
   },
   {
    "concept": "Wind is moving air, and it carries warmth away",
@@ -74,7 +75,8 @@
     "Wet clothes feel colder in the wind than dry clothes, because the wind dries them and takes warmth from your skin."
    ],
    "perspectives": [],
-   "art": "A warm arm with a thin glowing layer of air around it, and arrows of wind blowing the warm air away."
+   "art": "A warm arm with a thin glowing layer of air around it, and arrows of wind blowing the warm air away.",
+   "tier": "req"
   },
   {
    "concept": "Clouds are made of tiny drops of water",
@@ -88,7 +90,8 @@
     "A thin white cloth held in front of a torch makes the shadow of a toy go soft, like a cloud does."
    ],
    "perspectives": [],
-   "art": "A white cloud in the sky with a zoom-in circle of tiny water drops, and a raindrop falling from the bottom."
+   "art": "A white cloud in the sky with a zoom-in circle of tiny water drops, and a raindrop falling from the bottom.",
+   "tier": "rec"
   },
   {
    "concept": "Clothes do a job for each kind of weather",
@@ -104,7 +107,8 @@
     "At home you may wear a cotton frock or shorts. At school, many children wear a uniform of a shirt and shorts, or a skirt."
    ],
    "perspectives": [],
-   "art": "Four children, each dressed for one weather: a cap and cotton for sun, a raincoat for rain, a sweater with a jacket on top for wind, and a sweater for cold."
+   "art": "Four children, each dressed for one weather: a cap and cotton for sun, a raincoat for rain, a sweater with a jacket on top for wind, and a sweater for cold.",
+   "tier": "rec"
   },
   {
    "concept": "Does getting cold give you a cold?",
@@ -125,7 +129,8 @@
      "explanation": "Chilling the body may make the inside of the nose colder, so it fights viruses less well. So a person who already has a virus may get ill more easily after a chill."
     }
    ],
-   "art": "A child sneezing into their elbow on a rainy day, with tiny round viruses drawn in a zoom-in circle, and a question mark."
+   "art": "A child sneezing into their elbow on a rainy day, with tiny round viruses drawn in a zoom-in circle, and a question mark.",
+   "tier": "opt"
   }
  ],
  "agreed": [

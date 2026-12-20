@@ -162,7 +162,8 @@
    ],
    "perspectives": [],
    "art": "A labelled path drawn on a plant: 1 root hairs in soil, 2 tubes in the stem, 3 veins in the leaf, 4 mist leaving the leaf into the air.",
-   "context": "This card gives the big picture of the whole unit: the path one drop of water takes through a plant."
+   "context": "This card gives the big picture of the whole unit: the path one drop of water takes through a plant.",
+   "tier": "req"
   },
   {
    "concept": "The tubes inside a stem: xylem",
@@ -176,7 +177,8 @@
    ],
    "perspectives": [],
    "art": "A zoom in three steps: a white flower stem, its cut end with a ring of blue dots, then one dot opened up into a bundle of hollow tubes like stacked bottomless cups.",
-   "context": "You cannot see water climbing inside a plant. This card explains the hidden tubes it climbs through."
+   "context": "You cannot see water climbing inside a plant. This card explains the hidden tubes it climbs through.",
+   "tier": "req"
   },
   {
    "concept": "Leaves let water out: transpiration",
@@ -190,7 +192,8 @@
    ],
    "perspectives": [],
    "art": "A leaf seen up close with tiny mouth-shaped holes on its underside, faint wisps of vapour leaving some of them.",
-   "context": "Where does the water go when it reaches the leaves? This card explains that most of it leaves through tiny holes, into the air."
+   "context": "Where does the water go when it reaches the leaves? This card explains that most of it leaves through tiny holes, into the air.",
+   "tier": "req"
   },
   {
    "concept": "Pulled up from the top",
@@ -204,7 +207,8 @@
    ],
    "perspectives": [],
    "art": "A line of children holding hands up a staircase inside a tree trunk. At the top, one child skips off into the air as a little cloud, and the rest step up.",
-   "context": "This card explains how water climbs up a plant, all the way to the top leaf, with no pump."
+   "context": "This card explains how water climbs up a plant, all the way to the top leaf, with no pump.",
+   "tier": "req"
   },
   {
    "concept": "An old argument: push, pump or pull?",
@@ -233,7 +237,8 @@
     }
    ],
    "art": "Four small portraits in a row: Hales with a potted plant on a scale, Strasburger with a glass tube, Dixon and Joly with a tall tree diagram, Bose with his recording instrument.",
-   "context": "Scientists argued for a long time about what lifts water up a tree. This card tells the story of that argument and who said what."
+   "context": "Scientists argued for a long time about what lifts water up a tree. This card tells the story of that argument and who said what.",
+   "tier": "rec"
   },
   {
    "concept": "Why plants wilt, and spring back",
@@ -247,7 +252,8 @@
    ],
    "perspectives": [],
    "art": "Two pictures side by side: a drooping balsam plant with cells drawn as soft half-empty balloons, and the same plant upright with plump full balloons.",
-   "context": "Have you seen a plant droop on a hot day? This card explains what wilting is, and why water brings a plant back."
+   "context": "Have you seen a plant droop on a hot day? This card explains what wilting is, and why water brings a plant back.",
+   "tier": "rec"
   },
   {
    "concept": "What makes a plant drink faster",
@@ -281,7 +287,8 @@
       "emoji": "🥢"
      }
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Why water holds together: cohesion",
@@ -295,7 +302,8 @@
    ],
    "perspectives": [],
    "art": "A zoom into a water drop: many small molecules, each a big ball with two small balls, the small ball of one tugging the big ball of the next with little dotted lines.",
-   "context": "Why does a thread of water not snap as it is pulled up a tree? This card zooms in to the tiny bits that water is made of."
+   "context": "Why does a thread of water not snap as it is pulled up a tree? This card zooms in to the tiny bits that water is made of.",
+   "tier": "req"
   },
   {
    "concept": "The Sun does the lifting",
@@ -308,7 +316,8 @@
    ],
    "perspectives": [],
    "art": "A big Sun sending golden rays into a leaf. Inside the leaf, water drops turning into vapour and flying out, and a thread of water rising up the stem below.",
-   "context": "Something must do the hard work of lifting water up a tree. This card explains that the power comes from the Sun."
+   "context": "Something must do the hard work of lifting water up a tree. This card explains that the power comes from the Sun.",
+   "tier": "rec"
   },
   {
    "concept": "Why a straw cannot do what a tree does",
@@ -321,7 +330,8 @@
    ],
    "perspectives": [],
    "art": "A side-by-side picture: a giant straw reaching 10 metres up a building, with water stopping at the 10 metre mark, next to a towering redwood with water reaching the top.",
-   "context": "Is a tree like a giant drinking straw? This card shows why it cannot be, using the height limit for sucking."
+   "context": "Is a tree like a giant drinking straw? This card shows why it cannot be, using the height limit for sucking.",
+   "tier": "opt"
   },
   {
    "concept": "Bubbles in the tubes, and plants that click",
@@ -346,7 +356,8 @@
     }
    ],
    "art": "A thirsty tomato plant in a pot with a tiny microphone near their stem, little sound waves coming out, and a magnified tube inside with an air bubble.",
-   "context": "What happens when a thirsty plant's water threads snap? This card is about air bubbles in the tubes, and a recent surprise: plants that click."
+   "context": "What happens when a thirsty plant's water threads snap? This card is about air bubbles in the tubes, and a recent surprise: plants that click.",
+   "tier": "rec"
   },
   {
    "concept": "Pipes let plants grow tall",
@@ -359,7 +370,8 @@
    ],
    "perspectives": [],
    "art": "A timeline strip: flat moss on wet rock, a small stick-like early plant with a tube drawn inside, a fern, and then a tall ancient forest.",
-   "context": "Why are mosses tiny and trees huge? This card is about how water tubes let plants grow tall, hundreds of millions of years ago."
+   "context": "Why are mosses tiny and trees huge? This card is about how water tubes let plants grow tall, hundreds of millions of years ago.",
+   "tier": "opt"
   },
   {
    "concept": "Forests make rain",
@@ -399,7 +411,8 @@
       "value": 40
      }
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "How tall can a tree grow?",
@@ -411,7 +424,8 @@
    ],
    "perspectives": [],
    "art": "A giant redwood next to a tall building for scale, with a dotted line above the treetop labelled 'the limit?' and a scientist on a rope near the top.",
-   "context": "Could a tree grow as tall as a mountain? This card is about the limit that water sets on how tall trees can grow."
+   "context": "Could a tree grow as tall as a mountain? This card is about the limit that water sets on how tall trees can grow.",
+   "tier": "rec"
   },
   {
    "concept": "Plants and bodies: a pull, not a pump",
@@ -424,7 +438,8 @@
    ],
    "perspectives": [],
    "art": "Two outlines side by side: a child with a red heart and a loop of blood vessels, and a tree with blue upward arrows and mist leaving the leaves.",
-   "context": "A plant moves water and your body moves blood. This card compares the two, and finds one big difference."
+   "context": "A plant moves water and your body moves blood. This card compares the two, and finds one big difference.",
+   "tier": "opt"
   },
   {
    "concept": "Plants in space, and the water's long journey",
@@ -437,7 +452,8 @@
    ],
    "perspectives": [],
    "art": "An astronaut floating beside small pillows with lettuce growing from them, wicks drawing water in. In the corner, a star exploding and a drop of water.",
-   "context": "This card goes far out: how plants drink in space, and where the water in a plant first came from."
+   "context": "This card goes far out: how plants drink in space, and where the water in a plant first came from.",
+   "tier": "opt"
   }
  ],
  "agreed": [

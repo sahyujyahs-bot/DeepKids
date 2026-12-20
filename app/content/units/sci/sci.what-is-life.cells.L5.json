@@ -144,7 +144,8 @@
     "17 trillion is 17,000,000,000,000. In the Indian system that is 17 lakh crore."
    ],
    "perspectives": [],
-   "art": "A child's outline filled with tiny dots, with a magnifying circle on one fingertip showing a small square of counted cells and a multiplication sign."
+   "art": "A child's outline filled with tiny dots, with a magnifying circle on one fingertip showing a small square of counted cells and a multiplication sign.",
+   "tier": "req"
   },
   {
    "concept": "Each of your cells is alive",
@@ -166,7 +167,8 @@
      "explanation": "A cell takes in many signals at once, weighs them and acts. That is what deciding means, even when it is done with chemicals and not with a brain."
     }
    ],
-   "art": "A white blood cell with a wavy edge crawling between round red blood cells towards a small dark bacterium."
+   "art": "A white blood cell with a wavy edge crawling between round red blood cells towards a small dark bacterium.",
+   "tier": "req"
   },
   {
    "concept": "The kinds of cells in you, by number",
@@ -179,7 +181,8 @@
     "A human egg cell is about a tenth of a millimetre across. It is one of the few human cells that sharp eyes can just see."
    ],
    "perspectives": [],
-   "art": "A pie chart drawn as a round plate, with a very large red slice labelled 'red blood cells' and a few thin slices labelled 'platelets' and 'all the rest'."
+   "art": "A pie chart drawn as a round plate, with a very large red slice labelled 'red blood cells' and a few thin slices labelled 'platelets' and 'all the rest'.",
+   "tier": "opt"
   },
   {
    "concept": "A body grows by making more cells",
@@ -192,7 +195,8 @@
     "A banyan grows from a seed smaller than a mustard seed to a tree that covers a field, by adding cells."
    ],
    "perspectives": [],
-   "art": "A branching drawing in which one cell becomes two, then four, then eight, with the bottom row fading into a crowd too large to draw."
+   "art": "A branching drawing in which one cell becomes two, then four, then eight, with the bottom row fading into a crowd too large to draw.",
+   "tier": "req"
   },
   {
    "concept": "Staying the same size: new cells in, old cells out",
@@ -205,7 +209,8 @@
     "Your fingernail grows about 3 millimetres a month, because cells at its root keep dividing."
    ],
    "perspectives": [],
-   "art": "A bucket with a tap running in at the top and a hole at the bottom, the water level steady, labelled 'new cells in' and 'old cells out'."
+   "art": "A bucket with a tap running in at the top and a hole at the bottom, the water level steady, labelled 'new cells in' and 'old cells out'.",
+   "tier": "req"
   },
   {
    "concept": "The cells in you that are not yours",
@@ -218,7 +223,8 @@
     "The smell of a sweaty shirt is made by skin bacteria feeding on sweat. Fresh sweat has almost no smell."
    ],
    "perspectives": [],
-   "art": "An outline of a body with a thick band of coloured dots in the large intestine, some in the mouth and on the skin, and none in the heart, muscles and brain."
+   "art": "An outline of a body with a thick band of coloured dots in the large intestine, some in the mouth and on the skin, and none in the heart, muscles and brain.",
+   "tier": "rec"
   },
   {
    "concept": "What your microbes do for you, and what you do for them",
@@ -231,7 +237,8 @@
     "Idli, dosa, curd, kanji and dhokla are made by microbes, and each brings living microbes or the things they made into your gut."
    ],
    "perspectives": [],
-   "art": "A cut-away view of the gut wall, with bacteria on the inside breaking long plant threads into small pieces that pass into the wall's cells."
+   "art": "A cut-away view of the gut wall, with bacteria on the inside breaking long plant threads into small pieces that pass into the wall's cells.",
+   "tier": "rec"
   },
   {
    "concept": "Where your microbes came from",
@@ -244,7 +251,8 @@
     "A child who moves from Chennai to Shillong and eats different food will slowly carry a somewhat different gut community."
    ],
    "perspectives": [],
-   "art": "A newborn baby held by her mother, with small coloured dots passing from the mother's skin, from milk, from a grandmother's hands and from a family dog."
+   "art": "A newborn baby held by her mother, with small coloured dots passing from the mother's skin, from milk, from a grandmother's hands and from a family dog.",
+   "tier": "opt"
   },
   {
    "concept": "The coat on your teeth is a city of bacteria",
@@ -257,7 +265,8 @@
     "A neem or babool twig, a brush and a finger with tooth powder all work in the same way, by wiping the coat off."
    ],
    "perspectives": [],
-   "art": "A greatly enlarged side view of a tooth surface near the gum, with rod-shaped and ball-shaped bacteria stacked in a soft layer."
+   "art": "A greatly enlarged side view of a tooth surface near the gum, with rod-shaped and ball-shaped bacteria stacked in a soft layer.",
+   "tier": "rec"
   },
   {
    "concept": "Are you one living being or many?",
@@ -283,7 +292,8 @@
      "explanation": "The body treats its microbes as neighbours to be managed. It feeds them, keeps them on the surfaces, and attacks any that cross into the blood. That looks like a border between two sides who mostly get on."
     }
    ],
-   "art": "A child's outline made of many small different figures: round cells, rod-shaped bacteria and a few yeasts, all inside one outline."
+   "art": "A child's outline made of many small different figures: round cells, rod-shaped bacteria and a few yeasts, all inside one outline.",
+   "tier": "rec"
   },
   {
    "concept": "Down to atoms, and out to the whole Earth",
@@ -296,7 +306,8 @@
     "Bacteria live in hot springs, in Antarctic ice, in clouds and in rock deep under the sea floor."
    ],
    "perspectives": [],
-   "art": "A zoom drawing in three steps: the Earth, then a child standing on it, then one cell of her hand filled with tiny dots for atoms."
+   "art": "A zoom drawing in three steps: the Earth, then a child standing on it, then one cell of her hand filled with tiny dots for atoms.",
+   "tier": "opt"
   },
   {
    "concept": "Do your gut microbes change how you feel?",
@@ -308,7 +319,8 @@
     "Shops sell 'probiotic' drinks that promise a better mood. The evidence for such promises is weak so far."
    ],
    "perspectives": [],
-   "art": "A simple body outline with a dotted line running both ways between the brain and the gut, and a question mark beside it."
+   "art": "A simple body outline with a dotted line running both ways between the brain and the gut, and a question mark beside it.",
+   "tier": "opt"
   }
  ],
  "agreed": [

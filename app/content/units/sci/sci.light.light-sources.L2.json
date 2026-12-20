@@ -77,7 +77,8 @@
    ],
    "perspectives": [],
    "context": "This card says where the Moon's light comes from.",
-   "art": "The Sun on the left, the Moon in the middle with only its left half lit, and the Earth on the right, with arrows of light from the Sun to the Moon and on to the Earth."
+   "art": "The Sun on the left, the Moon in the middle with only its left half lit, and the Earth on the right, with arrows of light from the Sun to the Moon and on to the Earth.",
+   "tier": "req"
   },
   {
    "concept": "White things reflect more light than black things",
@@ -91,7 +92,8 @@
    ],
    "perspectives": [],
    "context": "This card says why white paper made the best paper Moon.",
-   "art": "A torch shining on a white sheet with many arrows bouncing off, and the same torch shining on a black cloth with only one small arrow bouncing off."
+   "art": "A torch shining on a white sheet with many arrows bouncing off, and the same torch shining on a black cloth with only one small arrow bouncing off.",
+   "tier": "req"
   },
   {
    "concept": "Darkness is the absence of light",
@@ -114,7 +116,8 @@
     }
    ],
    "context": "This card says what darkness is.",
-   "art": "A bathroom door half open, a wide band of yellow light coming in from a bright hall and lying across the dark floor."
+   "art": "A bathroom door half open, a wide band of yellow light coming in from a bright hall and lying across the dark floor.",
+   "tier": "rec"
   },
   {
    "concept": "Grey rock that looks bright",
@@ -128,7 +131,8 @@
    ],
    "perspectives": [],
    "context": "This card says how a grey Moon can light up the night.",
-   "art": "A lump of dark grey rock in an astronaut's gloved hand, and behind it the bright full Moon in a black sky."
+   "art": "A lump of dark grey rock in an astronaut's gloved hand, and behind it the bright full Moon in a black sky.",
+   "tier": "rec"
   }
  ],
  "agreed": [

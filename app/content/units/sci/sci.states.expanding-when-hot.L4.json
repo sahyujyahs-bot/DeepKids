@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "That heated things grow, and that the amount of matter stays the same, has been measured for hundreds of years and is not in dispute. The few exceptions come in later cards.",
    "art": "Three small panels: a long rail with a gap, a bottle with a thin straw and a rising level, and a pointer on a lever pushed by a short rod.",
-   "context": "This card says what thermal expansion is and names the three tricks that make a very small growth visible."
+   "context": "This card says what thermal expansion is and names the three tricks that make a very small growth visible.",
+   "tier": "req"
   },
   {
    "concept": "The number for steel: 12 millionths of its length for each degree",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "This is a measured number. Different kinds of steel give slightly different values, between about 11 and 13 millionths, so engineers write 'about 12'.",
    "art": "A one-metre steel rod with a tiny extra slice marked 0.012 mm, and below it a one-kilometre track with an extra slice marked 48 cm.",
-   "context": "This card gives the measured number for steel and uses it to work out how much a kilometre of track grows."
+   "context": "This card gives the measured number for steel and uses it to work out how much a kilometre of track grows.",
+   "tier": "req"
   },
   {
    "concept": "Three things decide the growth: the starting length, the change in temperature and the material",
@@ -64,7 +66,8 @@
    "perspectives": [],
    "one_view": "The rule and the numbers are measured. The rule is very close but not perfect, because each material's number itself changes slightly as it gets hotter.",
    "art": "A bar chart with six bars for aluminium, brass, steel, concrete, window glass and borosilicate glass, heights 23, 19, 12, 11, 9 and 3.",
-   "context": "This card shows that each material has its own number, and that length and temperature change both scale the growth."
+   "context": "This card shows that each material has its own number, and that length and temperature change both scale the growth.",
+   "tier": "req"
   },
   {
    "concept": "A solid grows in every direction, so a hole in it grows too",
@@ -87,7 +90,8 @@
     }
    ],
    "art": "A steel ring drawn cold and then hot, with arrows pointing outward from every part and the hole clearly wider, beside a cart wheel with an iron tyre.",
-   "context": "This card moves from length to all directions and corrects the common guess that a hole shrinks when its ring is heated."
+   "context": "This card moves from length to all directions and corrects the common guess that a hole shrinks when its ring is heated.",
+   "tier": "opt"
   },
   {
    "concept": "Why things grow, part one: the particles do not get bigger, they jiggle harder",
@@ -117,7 +121,8 @@
     }
    ],
    "art": "A zoom-in circle on a steel rod showing rows of dots with small motion marks when cold, and the same number of dots with bigger motion marks and slightly wider spacing when hot.",
-   "context": "This card gives the particle reason for expansion and the older idea, caloric, that it replaced."
+   "context": "This card gives the particle reason for expansion and the older idea, caloric, that it replaced.",
+   "tier": "req"
   },
   {
    "concept": "Why things grow, part two: particles are easier to pull apart than to push together",
@@ -131,7 +136,8 @@
    "perspectives": [],
    "one_view": "This lopsided push and pull between particles has been measured and is the accepted reason for expansion in solids. It also explains the exceptions, which come later.",
    "art": "Two particles joined by a link that is drawn as a hard wall on the inner side and a soft spring on the outer side, with a small jiggle and a large jiggle shown above it.",
-   "context": "This card answers why harder jiggling pushes particles apart instead of leaving their average place unchanged."
+   "context": "This card answers why harder jiggling pushes particles apart instead of leaving their average place unchanged.",
+   "tier": "rec"
   },
   {
    "concept": "A growing thing that is blocked pushes with enormous force",
@@ -146,7 +152,8 @@
    "perspectives": [],
    "one_view": "The size of the push can be worked out from how stiff the material is and how much it would have grown. Engineers measure it with gauges on real tracks and bridges.",
    "art": "A railway track bent sideways into a gentle S between two fixed points under a hot Sun, and beside it a thick tumbler with a crack and arrows showing the hot inside pushing out.",
-   "context": "This card shows what happens when expansion is blocked: the thing pushes hard enough to bend rails and crack glass."
+   "context": "This card shows what happens when expansion is blocked: the thing pushes hard enough to bend rails and crack glass.",
+   "tier": "req"
   },
   {
    "concept": "Engineers leave room, or hold the push on purpose",
@@ -169,7 +176,8 @@
     }
    ],
    "art": "A side view of a bridge with one fixed end and one end on rollers, a toothed joint in the road above, and a pipeline with a U-shaped loop.",
-   "context": "This card shows the two ways engineers deal with expansion: leaving room for it, or holding it firmly."
+   "context": "This card shows the two ways engineers deal with expansion: leaving room for it, or holding it firmly.",
+   "tier": "rec"
   },
   {
    "concept": "Two metals joined together bend when heated, and that bend can work a switch",
@@ -184,7 +192,8 @@
    "perspectives": [],
    "one_view": "How a bimetallic strip bends follows directly from the two metals' measured numbers. There is no second view of it.",
    "art": "A straight two-colour strip labelled brass and steel, and the same strip curved when hot with brass on the outside, lifting away from a contact.",
-   "context": "This card shows how the different numbers of two metals are used to switch things on and off by temperature."
+   "context": "This card shows how the different numbers of two metals are used to switch things on and off by temperature.",
+   "tier": "opt"
   },
   {
    "concept": "Materials chosen because they hardly grow, or because they grow together",
@@ -199,7 +208,8 @@
    "perspectives": [],
    "one_view": "These are measured properties of the materials. Why invar grows so little took decades to explain and has to do with the magnetism of its atoms.",
    "art": "A cut-away concrete pillar showing steel rods inside, a glass laboratory beaker, and a small coil of surveying tape labelled invar.",
-   "context": "This card shows materials picked for a small number or for matching numbers, including the steel and concrete in a building."
+   "context": "This card shows materials picked for a small number or for matching numbers, including the steel and concrete in a building.",
+   "tier": "opt"
   },
   {
    "concept": "Liquids grow more than solids for the same heating",
@@ -214,7 +224,8 @@
    "perspectives": [],
    "one_view": "These are measured values. Each liquid has its own number, and water has an odd stretch near freezing that comes in a later card.",
    "art": "A thermometer with a zoom on the bulb: a thin arrow shows the glass growing slightly and a thick arrow shows the liquid growing more, pushing up the tube.",
-   "context": "This card moves from solids to liquids and explains what a liquid thermometer really shows."
+   "context": "This card moves from solids to liquids and explains what a liquid thermometer really shows.",
+   "tier": "req"
   },
   {
    "concept": "Gases grow most of all, and every gas grows by the same share",
@@ -237,7 +248,8 @@
     }
    ],
    "art": "Three identical syringes or balloons labelled air, hydrogen and carbon dioxide, each shown at 20 degrees and at 40 degrees with the same growth.",
-   "context": "This card shows that gases grow far more than liquids, and that all gases grow by nearly the same share."
+   "context": "This card shows that gases grow far more than liquids, and that all gases grow by nearly the same share.",
+   "tier": "rec"
   },
   {
    "concept": "Run the gas rule backwards and you reach the coldest possible temperature",
@@ -251,7 +263,8 @@
    "perspectives": [],
    "one_view": "Absolute zero has been approached very closely and never reached, and the laws of heat say it cannot be reached exactly. Physicists agree on its value.",
    "art": "A sloping line graph of gas volume against temperature, drawn solid from 100 degrees down to about minus 100 and dotted onward to touch zero volume at minus 273.",
-   "context": "This card follows the gas rule down to its limit and finds that cold has a floor, though heat has no known ceiling."
+   "context": "This card follows the gas rule down to its limit and finds that cold has a floor, though heat has no known ceiling.",
+   "tier": "opt"
   },
   {
    "concept": "Water between 0 and 4 degrees shrinks when heated",
@@ -265,7 +278,8 @@
    "perspectives": [],
    "one_view": "The measurement is settled. Exactly how the particles of cold water are arranged is still studied, and it is listed in the open questions.",
    "art": "A cross-section of a frozen lake with ice on top, 0 degrees just below it and 4 degrees at the bottom, with a fish in the lowest layer.",
-   "context": "This card gives the first exception to the rule: very cold water shrinks when heated."
+   "context": "This card gives the first exception to the rule: very cold water shrinks when heated.",
+   "tier": "rec"
   },
   {
    "concept": "Some solids shrink when heated, and a stretched rubber band is one of them",
@@ -287,7 +301,8 @@
     }
    ],
    "art": "A weight hanging from a stretched rubber band, shown lower when cool and higher when heated, with a zoom on long chain molecules straight and then curled.",
-   "context": "This card shows that harder jiggling does not always mean more room: in some structures it pulls the material in."
+   "context": "This card shows that harder jiggling does not always mean more room: in some structures it pulls the material in.",
+   "tier": "opt"
   },
   {
    "concept": "Not every swelling is caused by heat: a wooden door that sticks in the monsoon has taken in water",
@@ -302,7 +317,8 @@
    "perspectives": [],
    "one_view": "Both causes are well measured. For wood, the swelling from damp air is many times larger than its growth from heat.",
    "art": "The same wooden door in two panels: under a hot dry Sun with a clear gap at the frame, and in monsoon rain pressed tight against the frame, with water drops entering the wood grain.",
-   "context": "This card warns that swelling has more than one cause and shows how a test can tell heat from water."
+   "context": "This card warns that swelling has more than one cause and shows how a test can tell heat from water.",
+   "tier": "rec"
   },
   {
    "concept": "The sea rises as it warms, because ocean water expands",
@@ -316,7 +332,8 @@
    "perspectives": [],
    "one_view": "That the oceans are heating and expanding is measured by thousands of floating instruments and by satellites. How fast the sea will rise in future is debated, and that debate is given under the challenging views.",
    "art": "A cut-away of a deep ocean with a thermometer in it, a dotted line for the old sea level and a solid line slightly higher, and a low island with coconut palms at the edge.",
-   "context": "This card applies liquid expansion to the whole ocean and gives the measured rise of the sea."
+   "context": "This card applies liquid expansion to the whole ocean and gives the measured rise of the sea.",
+   "tier": "opt"
   },
   {
    "concept": "The ruler grows too, so every length needs a temperature beside it",
@@ -339,7 +356,8 @@
     }
    ],
    "art": "A steel tape lying on a steel rail under the Sun, both drawn with faint longer outlines, and a small inset of surveyors in 1802 with a chain resting in shaded wooden troughs.",
-   "context": "This card turns the idea back on the measuring tool and shows why an exact length is stated at a temperature."
+   "context": "This card turns the idea back on the measuring tool and shows why an exact length is stated at a temperature.",
+   "tier": "rec"
   },
   {
    "concept": "Thunder is the sound of air expanding very fast",
@@ -353,7 +371,8 @@
    "perspectives": [],
    "one_view": "The cause of thunder has been measured with microphones and fast cameras and is agreed. What starts a lightning flash inside a cloud is still an open question.",
    "art": "A lightning channel with rings of air spreading outward from it like ripples, reaching a house where a child counts on her fingers.",
-   "context": "This card shows the gas rule at its most sudden: thunder is air expanding faster than sound."
+   "context": "This card shows the gas rule at its most sudden: thunder is air expanding faster than sound.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -36,7 +36,8 @@
    "perspectives": [],
    "one_view": "How white light and scattering work is measured and agreed. The different ways living beings come to be white fill the rest of the cards.",
    "art": "One clear salt grain beside a white heap of salt, with thin arrows of light bouncing off the heap in all directions.",
-   "context": "This card says what white is, so that the rest of the lesson can ask why a living being is white."
+   "context": "This card says what white is, so that the rest of the lesson can ask why a living being is white.",
+   "tier": "req"
   },
   {
    "concept": "Living beings get most of their colours from pigments, so white often means a pigment is absent",
@@ -52,7 +53,8 @@
    "perspectives": [],
    "one_view": "That pigments give most colours in living beings is agreed. Later cards give the cases where scientists disagree.",
    "art": "Three small jars labelled chlorophyll (green), melanin (dark brown) and anthocyanin (red-purple), each beside the leaf, feather and fruit they colour, and the same three shown white with the jar empty.",
-   "context": "This card introduces pigments, the substances whose absence causes most of the whiteness in this lesson."
+   "context": "This card introduces pigments, the substances whose absence causes most of the whiteness in this lesson.",
+   "tier": "req"
   },
   {
    "concept": "Melanin is the brown and black pigment of animals, made inside cells called melanocytes",
@@ -68,7 +70,8 @@
    "perspectives": [],
    "one_view": "What melanin is and which cells make it has been seen under microscopes and is agreed.",
    "art": "A zoom-in of the bottom layer of skin: one star-shaped melanocyte with long arms passing dark parcels to the ordinary skin cells around them.",
-   "context": "This card introduces melanin and the cells who make it, because albinism is about this one pigment."
+   "context": "This card introduces melanin and the cells who make it, because albinism is about this one pigment.",
+   "tier": "req"
   },
   {
    "concept": "People of every skin shade have about the same number of melanocytes, and melanin is the body's own sunshade",
@@ -95,7 +98,8 @@
     }
    ],
    "art": "Two patches of skin in cross-section, one light and one dark, each with the same number of star-shaped melanocytes, but with many more dark parcels in the second.",
-   "context": "This card explains what melanin does for the body and why skin shade says nothing about a person's worth."
+   "context": "This card explains what melanin does for the body and why skin shade says nothing about a person's worth.",
+   "tier": "opt"
   },
   {
    "concept": "A gene is an instruction for building a protein, and melanin is made in steps by proteins called enzymes",
@@ -110,7 +114,8 @@
    "perspectives": [],
    "one_view": "The steps from tyrosine to melanin have been worked out in laboratories since the 1890s and are agreed.",
    "art": "A kitchen-style assembly line: a pile labelled tyrosine, three workers in a row each labelled as an enzyme, and dark melanin coming off the end. Above each worker floats a small card labelled 'gene'.",
-   "context": "This card shows how melanin is made step by step, so that the next card can show what happens when one step is missing."
+   "context": "This card shows how melanin is made step by step, so that the next card can show what happens when one step is missing.",
+   "tier": "req"
   },
   {
    "concept": "Albinism: a changed gene means the body makes little or no melanin",
@@ -137,7 +142,8 @@
     }
    ],
    "art": "A melanocyte drawn twice: on the left passing dark parcels to neighbours, on the right the same cell with the same arms passing empty, pale parcels.",
-   "context": "This card says exactly what albinism is: melanocytes who are present but cannot make melanin."
+   "context": "This card says exactly what albinism is: melanocytes who are present but cannot make melanin.",
+   "tier": "req"
   },
   {
    "concept": "How two parents with typical colouring can have a child with albinism",
@@ -152,7 +158,8 @@
    "perspectives": [],
    "one_view": "This pattern of inheritance has been checked in thousands of family trees since the early 1900s and is agreed.",
    "art": "Two parents each holding two cards, one dark and one pale. Four children below show the four possible pairs: dark-dark, dark-pale, pale-dark and pale-pale, with only the last child drawn with white hair.",
-   "context": "This card explains why albinism can appear in a family with no earlier sign, which is the fact that answers most false beliefs."
+   "context": "This card explains why albinism can appear in a family with no earlier sign, which is the fact that answers most false beliefs.",
+   "tier": "req"
   },
   {
    "concept": "Melanin also helps to build the eye, so albinism always affects eyesight",
@@ -168,7 +175,8 @@
    "perspectives": [],
    "one_view": "Eye doctors agree on these effects. How exactly melanin guides the growing nerves is still being worked out, and that part is in the open questions.",
    "art": "Two eyes in cross-section: one with a dark lining and a clear central pit in the retina, one with a pale lining, a shallow pit and light scattering inside.",
-   "context": "This card explains the effect of albinism that matters most in daily life, which is eyesight and not skin."
+   "context": "This card explains the effect of albinism that matters most in daily life, which is eyesight and not skin.",
+   "tier": "req"
   },
   {
    "concept": "People with albinism are people: the real difficulties are sun, eyesight and other people's beliefs",
@@ -195,7 +203,8 @@
     }
    ],
    "art": "A girl with albinism in a school uniform, wearing a brimmed cap and spectacles, sitting in the front row and explaining something on the board to a classmate.",
-   "context": "This card gives the honest facts about living with albinism and names people with albinism who lead."
+   "context": "This card gives the honest facts about living with albinism and names people with albinism who lead.",
+   "tier": "rec"
   },
   {
    "concept": "People in many times and places explained a pale-born child in their own ways",
@@ -225,7 +234,8 @@
     }
    ],
    "art": "A night scene with four small panels around a pale-haired baby: a palace from the Mahabharata, a palm-leaf manuscript, an old scroll, and a Guna village under a full Moon.",
-   "context": "This card shows how different cultures explained albinism before genes were known, and what the evidence now says."
+   "context": "This card shows how different cultures explained albinism before genes were known, and what the evidence now says.",
+   "tier": "opt"
   },
   {
    "concept": "Vitiligo is different: white patches that appear later in life",
@@ -248,7 +258,8 @@
     }
    ],
    "art": "Two hands side by side: one evenly brown, one brown with clear white patches over the knuckles, with a small zoom-in showing skin with melanocytes and skin without.",
-   "context": "This card separates vitiligo from albinism, because the two are often confused and both carry false beliefs in India."
+   "context": "This card separates vitiligo from albinism, because the two are often confused and both carry false beliefs in India.",
+   "tier": "rec"
   },
   {
    "concept": "A leucistic animal can make melanin, but their pigment cells never reached parts of the skin",
@@ -271,7 +282,8 @@
     }
    ],
    "art": "A side view of an unborn animal with dots travelling from a strip on the back down towards the belly and legs, most arriving, some stopping halfway. Beside it, the grown dog with white feet and belly.",
-   "context": "This card explains leucism, a second cause of white animals, and gives the eye test that tells it from albinism."
+   "context": "This card explains leucism, a second cause of white animals, and gives the eye test that tells it from albinism.",
+   "tier": "rec"
   },
   {
    "concept": "White tigers are not albino: they make the black pigment and not the orange",
@@ -298,7 +310,8 @@
     }
    ],
    "art": "A white tiger with clear dark stripes and blue eyes lying beside an orange sister, with a small label pointing to the stripes: 'black melanin still made'.",
-   "context": "This card uses India's most famous white animal to show a third cause: one kind of melanin switched off and the other kept."
+   "context": "This card uses India's most famous white animal to show a third cause: one kind of melanin switched off and the other kept.",
+   "tier": "rec"
   },
   {
    "concept": "In some animals, temperature decides where the colour appears",
@@ -313,7 +326,8 @@
    "perspectives": [],
    "one_view": "The heat-sensitive enzyme of Siamese cats and Himalayan rabbits has been tested directly and is agreed.",
    "art": "A Siamese kitten drawn three times, growing: all white at birth, faint dark ears at three weeks, full dark ears, mask, paws and tail as a young cat, with a small thermometer beside ear and belly.",
-   "context": "This card shows that a colour gene works together with temperature, so colour is not decided by genes alone."
+   "context": "This card shows that a colour gene works together with temperature, so colour is not decided by genes alone.",
+   "tier": "opt"
   },
   {
    "concept": "Some kinds of animal are white by nature, with all their pigment working",
@@ -328,7 +342,8 @@
    "perspectives": [],
    "one_view": "How polar bear hair and egret feathers are built has been seen under microscopes and is agreed.",
    "art": "A polar bear with a zoom-in circle showing clear hollow hairs over black skin, beside a cattle egret with dark eyes and a yellow beak standing on a buffalo's back.",
-   "context": "This card adds a fourth cause of white: a kind of animal built white, with nothing missing."
+   "context": "This card adds a fourth cause of white: a kind of animal built white, with nothing missing.",
+   "tier": "opt"
   },
   {
    "concept": "An albino plant has no chlorophyll, cannot make food, and dies when the seed's store is used up",
@@ -343,7 +358,8 @@
    "perspectives": [],
    "one_view": "That a seedling without chlorophyll cannot feed on light and dies has been seen in every crop studied and is agreed.",
    "art": "A row of five maize seedlings in a tray, four green and one white, with a small calendar showing day 5 (all standing) and day 14 (the white one fallen).",
-   "context": "This card shows why losing chlorophyll is far more serious for a plant than losing melanin is for an animal."
+   "context": "This card shows why losing chlorophyll is far more serious for a plant than losing melanin is for an animal.",
+   "tier": "rec"
   },
   {
    "concept": "Moong sprouts grown in the dark and cream leaf patches are pale but alive, because something else feeds them",
@@ -358,7 +374,8 @@
    "perspectives": [],
    "one_view": "Each of these has been observed directly: sprouts turning green in light, and sugar moving from green patches to cream patches.",
    "art": "Two panels: pale moong sprouts coming out of an open cupboard and turning green on a windowsill, and a money plant leaf half cream and half green with sugar arrows from the green half to the cream half.",
-   "context": "This card shows two ways a pale plant stays alive: on the seed's store, and on sugar from green patches next to her."
+   "context": "This card shows two ways a pale plant stays alive: on the seed's store, and on sugar from green patches next to her.",
+   "tier": "rec"
   },
   {
    "concept": "A plant with no chlorophyll at all can live white for years when a green plant feeds her: the redwood shoot and the ghost pipe",
@@ -372,7 +389,8 @@
    "perspectives": [],
    "one_view": "That the ghost pipe is fed through a fungus has been shown directly. What the white redwood shoots give back to their parent tree is debated, and is given under the challenging views.",
    "art": "Two panels: a white shoot joined by a root to a tall green redwood, and a ghost pipe joined by threads of fungus to a tree root.",
-   "context": "This card shows how a plant with no chlorophyll at all can still live: a green tree feeds her."
+   "context": "This card shows how a plant with no chlorophyll at all can still live: a green tree feeds her.",
+   "tier": "opt"
   },
   {
    "concept": "A white pomegranate, white strawberry or white jamun is healthy: only the red pigment is low",
@@ -399,7 +417,8 @@
     }
    ],
    "art": "A red pomegranate and a white pomegranate cut open side by side, each on a twig with the same dark green leaves.",
-   "context": "This card answers the question that started this lesson: is a white pomegranate albino? No, and here is why."
+   "context": "This card answers the question that started this lesson: is a white pomegranate albino? No, and here is why.",
+   "tier": "opt"
   },
   {
    "concept": "How people use white and see-through animals and plants in science and farming",
@@ -422,7 +441,8 @@
     }
    ],
    "art": "A nearly clear zebrafish in a dish with internal organs visible, beside a tray of seedlings where three white ones stand out among green ones under a label 'the test worked'.",
-   "context": "This card shows where missing pigment is put to use in laboratories, fields and sun protection."
+   "context": "This card shows where missing pigment is put to use in laboratories, fields and sun protection.",
+   "tier": "opt"
   },
   {
    "concept": "Why do cave animals lose their colour? Scientists disagree",
@@ -448,7 +468,11 @@
     }
    ],
    "art": "A cross-section of a hillside: a sunlit river with dark-backed fish above, and a black cave pool with white, eyeless fish of the same shape below.",
-   "context": "This card takes up the lesson's open question, why some living beings lose a colour and keep living, with the views scientists hold."
+   "context": "This card takes up the lesson's open question, why some living beings lose a colour and keep living, with the views scientists hold.",
+   "tier": "opt",
+   "quiz": [
+    15
+   ]
   },
   {
    "concept": "There is no sharp line between 'pale' and 'albinism'",
@@ -474,7 +498,8 @@
     }
    ],
    "art": "A row of ten tumblers filled from empty to full with dark liquid, and a child's hand holding a marker over the row, unsure where to draw a line.",
-   "context": "This card shows where the science runs out: 'albinism' is a useful word with no sharp edge."
+   "context": "This card shows where the science runs out: 'albinism' is a useful word with no sharp edge.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -3344,7 +3369,8 @@
    ],
    "a": 1,
    "why": "Scientists disagree about whether losing pigment helped cave animals or simply did them no harm. The other two questions have clear answers.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 21
   },
   {
    "t": "mcq",

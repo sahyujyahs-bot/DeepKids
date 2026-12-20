@@ -99,6 +99,30 @@
    "meaning": "A tie that joins one polymer chain to another.",
    "example": "Sulfur makes cross-links in tyre rubber.",
    "art": "Two long chains drawn side by side with short rungs between them like a ladder."
+  },
+  {
+   "term": "Electron shell",
+   "meaning": "A layer around the middle of an atom where electrons sit. The first shell holds 2 electrons, and the next two hold 8 each in the first twenty atoms.",
+   "example": "Carbon has 6 electrons: 2 in the first shell and 4 in the second.",
+   "art": "An atom drawn as rings round a middle, with dots on each ring."
+  },
+  {
+   "term": "Covalent bond",
+   "meaning": "A pair of electrons shared by two atoms. The sharing holds the atoms together.",
+   "example": "Each carbon in a polythene chain shares four pairs, one with each neighbour.",
+   "art": "Two atoms touching, with two dots in the space between them."
+  },
+  {
+   "term": "Hydrogen bond",
+   "meaning": "A weak pull between a hydrogen on one molecule and an oxygen or nitrogen on another. It is much weaker than a shared pair.",
+   "example": "Water gets between the hydrogen bonds of hair, so a wet curl stretches.",
+   "art": "Two chains side by side with small dotted lines joining them."
+  },
+  {
+   "term": "Proton",
+   "meaning": "A tiny part in the middle of an atom that carries a plus charge. An atom has as many protons as electrons.",
+   "example": "Carbon has 6 protons, so it has 6 electrons around it.",
+   "art": "An atom with a middle of plus signs and minus dots on rings around it."
   }
  ],
  "explanations": [
@@ -113,7 +137,1006 @@
     "Glucose monomers joined into starch in rice and cellulose in cotton. n C6H12O6 → (C6H10O5)n + n H2O."
    ],
    "perspectives": [],
-   "art": "A chain of paper clips, one clip circled and labelled monomer, and the whole chain labelled polymer."
+   "art": "A chain of paper clips, one clip circled and labelled monomer, and the whole chain labelled polymer.",
+   "tier": "req",
+   "more": [
+    "Before the chains, look at the atoms that build them. An atom has a middle with protons, the tiny parts that carry a plus charge, and electrons, which carry a minus charge, around it in shells. The first shell holds 2 electrons, the next holds 8, and the third also holds 8 in these first atoms. An atom has as many electrons as protons, and they fill the shells from the inside. The electrons in the last shell decide what an atom does.",
+    {
+     "type": "atom",
+     "title": "The atoms in a plastic or a protein: hydrogen, carbon, nitrogen, oxygen",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 electron: 1. One short of a full first shell"
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "note": "6 electrons: 2, 4. Four short of a full second shell"
+      },
+      {
+       "el": "N",
+       "z": 7,
+       "note": "7 electrons: 2, 5. Three short"
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 electrons: 2, 6. Two short"
+      }
+     ]
+    },
+    "Each atom joins others by sharing pairs of electrons, until its last shell is full. That shared pair is a covalent bond. Carbon needs four, so it makes four bonds. This is why carbon can be the backbone of a long chain. Hydrogen makes one, nitrogen three and oxygen two.",
+    {
+     "type": "molecule",
+     "title": "Ethylene, the monomer of polythene",
+     "formula": "C2H4",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 1.3,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.8,
+       "y": 0.9
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.8,
+       "y": -0.9
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 2.1,
+       "y": 0.9
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 2.1,
+       "y": -0.9
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       1,
+       4,
+       1
+      ],
+      [
+       1,
+       5,
+       1
+      ]
+     ],
+     "say": "The two carbons share two pairs, a double bond. Each carbon also shares one pair with each of two hydrogens, so each carbon has four bonds."
+    },
+    "Making polythene opens the double bond. Each carbon lets go of one of its two shared pairs and uses it to join the next ethylene.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 CH2=CH2 → (−CH2−CH2−CH2−CH2−)",
+       "say": "Two ethylene molecules open their double bonds and join into one piece of chain with single bonds. The 4 carbons and 8 hydrogens are the same before and after. The two end carbons each have a free bond, because the chain carries on.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.3,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.8,
+           "y": 0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.8,
+           "y": -0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.1,
+           "y": 0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.1,
+           "y": -0.9
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           1,
+           4,
+           1
+          ],
+          [
+           1,
+           5,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.3,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.8,
+           "y": 0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.8,
+           "y": -0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.1,
+           "y": 0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.1,
+           "y": -0.9
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           1,
+           4,
+           1
+          ],
+          [
+           1,
+           5,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0.0,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.2,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 2.4,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 3.5999999999999996,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.0,
+           "y": 1.1
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.0,
+           "y": -1.1
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.2,
+           "y": 1.1
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.2,
+           "y": -1.1
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.4,
+           "y": 1.1
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.4,
+           "y": -1.1
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 3.5999999999999996,
+           "y": 1.1
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 3.5999999999999996,
+           "y": -1.1
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           1,
+           2,
+           1
+          ],
+          [
+           2,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ],
+          [
+           0,
+           5,
+           1
+          ],
+          [
+           1,
+           6,
+           1
+          ],
+          [
+           1,
+           7,
+           1
+          ],
+          [
+           2,
+           8,
+           1
+          ],
+          [
+           2,
+           9,
+           1
+          ],
+          [
+           3,
+           10,
+           1
+          ],
+          [
+           3,
+           11,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "n CH2=CH2 → (−CH2−CH2−)n",
+       "say": "A factory repeats this n times, thousands of times, so the chain grows very long."
+      }
+     ]
+    },
+    "Living things build chains too. An amino acid has an amine end with nitrogen and an acid end with carbon and oxygen. Glycine is the smallest amino acid.",
+    {
+     "type": "molecule",
+     "title": "Glycine, the smallest amino acid",
+     "formula": "C2H5NO2",
+     "atoms": [
+      {
+       "el": "N",
+       "z": 7,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.8
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": -0.8
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 1.2,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.2,
+       "y": 1.1
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.2,
+       "y": -1.1
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 2.4,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 2.4,
+       "y": 1.15
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 3.3,
+       "y": -0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 4.2,
+       "y": -0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       3,
+       4,
+       1
+      ],
+      [
+       3,
+       5,
+       1
+      ],
+      [
+       3,
+       6,
+       1
+      ],
+      [
+       6,
+       7,
+       2
+      ],
+      [
+       6,
+       8,
+       1
+      ],
+      [
+       8,
+       9,
+       1
+      ]
+     ],
+     "say": "Nitrogen has three bonds, oxygen two and carbon four. The acid end, with the double-bonded oxygen and the oxygen with a hydrogen, is the end that gives up its OH."
+    },
+    {
+     "type": "molecule",
+     "title": "Water, the piece that leaves",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Oxygen shares one pair with each hydrogen. The two pairs of dots on top are the oxygen's own electrons."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 C2H5NO2 → C4H8N2O3 + H2O",
+       "say": "Two glycines join by a new bond between the carbon of one and the nitrogen of the other. The OH from one end and an H from the other leave together as water. Each side has 4 carbons, 10 hydrogens, 2 nitrogens and 4 oxygens.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": -0.8
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.2,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.2,
+           "y": 1.1
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.2,
+           "y": -1.1
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 2.4,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 2.4,
+           "y": 1.15
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 3.3,
+           "y": -0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 4.2,
+           "y": -0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ],
+          [
+           3,
+           5,
+           1
+          ],
+          [
+           3,
+           6,
+           1
+          ],
+          [
+           6,
+           7,
+           2
+          ],
+          [
+           6,
+           8,
+           1
+          ],
+          [
+           8,
+           9,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": -0.8
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.2,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.2,
+           "y": 1.1
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.2,
+           "y": -1.1
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 2.4,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 2.4,
+           "y": 1.15
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 3.3,
+           "y": -0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 4.2,
+           "y": -0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ],
+          [
+           3,
+           5,
+           1
+          ],
+          [
+           3,
+           6,
+           1
+          ],
+          [
+           6,
+           7,
+           2
+          ],
+          [
+           6,
+           8,
+           1
+          ],
+          [
+           8,
+           9,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.8
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": -0.8
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.2,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.2,
+           "y": 1.1
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.2,
+           "y": -1.1
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 2.4,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 2.4,
+           "y": 1.15
+          },
+          {
+           "el": "N",
+           "z": 7,
+           "x": 3.6,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 3.6,
+           "y": -1.1
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 4.8,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 4.8,
+           "y": 1.1
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 4.8,
+           "y": -1.1
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 6.0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 6.0,
+           "y": 1.15
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 6.9,
+           "y": -0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 7.8,
+           "y": -0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ],
+          [
+           3,
+           5,
+           1
+          ],
+          [
+           3,
+           6,
+           1
+          ],
+          [
+           6,
+           7,
+           2
+          ],
+          [
+           6,
+           8,
+           1
+          ],
+          [
+           8,
+           9,
+           1
+          ],
+          [
+           8,
+           10,
+           1
+          ],
+          [
+           10,
+           11,
+           1
+          ],
+          [
+           10,
+           12,
+           1
+          ],
+          [
+           10,
+           13,
+           1
+          ],
+          [
+           13,
+           14,
+           2
+          ],
+          [
+           13,
+           15,
+           1
+          ],
+          [
+           15,
+           16,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Starch and cellulose",
@@ -126,7 +1149,62 @@
     "Termites and cows depend on microbes to digest cellulose."
    ],
    "perspectives": [],
-   "art": "Two drawings of glucose chains: a coiled chain labelled starch, and straight chains lying side by side labelled cellulose."
+   "art": "Two drawings of glucose chains: a coiled chain labelled starch, and straight chains lying side by side labelled cellulose.",
+   "tier": "rec",
+   "more": [
+    "Glucose, C6H12O6, is a ring of five carbons and one oxygen with OH groups and hydrogens around it. It has 24 atoms, too many to draw here atom by atom, so this card shows the equation and the water.",
+    {
+     "type": "molecule",
+     "title": "Water, the piece that leaves at every join",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Oxygen shares one pair with each hydrogen. In the equation, one of these leaves at every join, and the same one comes back when the chain is cut."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "n C6H12O6 → (C6H10O5)n + n H2O",
+       "say": "Each glucose that joins the chain loses one water. In each step, one glucose gives an OH and the next gives an H, and together they leave as water. One glucose has 6 carbons, 12 hydrogens and 6 oxygens. One chain unit has 6, 10 and 5, and the water has the other 2 hydrogens and 1 oxygen."
+      },
+      {
+       "eq": "(C6H10O5)n + n H2O → n C6H12O6",
+       "say": "The enzyme in your saliva puts a water back into each join. The water cuts the chain back into sugar. Atoms are the same before and after, only the joins change."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Lined-up chains, strong direction",
@@ -139,7 +1217,8 @@
     "Nylon thread is stretched in the factory so the chains line up."
    ],
    "perspectives": [],
-   "art": "Two sheets drawn with arrows: lined-up fibres with a pull along them labelled strong, and a pull across them labelled weak."
+   "art": "Two sheets drawn with arrows: lined-up fibres with a pull along them labelled strong, and a pull across them labelled weak.",
+   "tier": "req"
   },
   {
    "concept": "Short fibres, long thread",
@@ -152,7 +1231,8 @@
     "Silk is different. A silkworm's cocoon gives one very long fibre."
    ],
    "perspectives": [],
-   "art": "A cotton yarn drawn very large, showing short fibres overlapping each other in a spiral, with a pull arrow and little arrows showing the squeeze."
+   "art": "A cotton yarn drawn very large, showing short fibres overlapping each other in a spiral, with a pull arrow and little arrows showing the squeeze.",
+   "tier": "rec"
   },
   {
    "concept": "Water, heat and plasticisers",
@@ -165,7 +1245,209 @@
     "A soft PVC garden hose has plasticiser added, and a stiff PVC pipe is the same polymer without it."
    ],
    "perspectives": [],
-   "art": "Two drawings of chains: tight together labelled stiff, and with small dots between them labelled bendy."
+   "art": "Two drawings of chains: tight together labelled stiff, and with small dots between them labelled bendy.",
+   "tier": "rec",
+   "more": [
+    "The weak ties in hair, wool and cotton are hydrogen bonds. A hydrogen bond is not a shared pair. It is a small pull. A hydrogen on one chain is a little plus. An oxygen or nitrogen on the next is a little minus. It is far weaker than a bond that shares a pair, so water and heat can loosen it. Water is drawn first, since it is the one that gets between the chains.",
+    {
+     "type": "molecule",
+     "title": "Water, the molecule that loosens the ties",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "The oxygen end pulls electrons a little more, so it is a little minus. The hydrogen ends are a little plus. That is why water fits between chains and holds on to them."
+    },
+    "Glycerine is drawn next. It has three OH ends, so it also holds on to chains and keeps them apart.",
+    {
+     "type": "molecule",
+     "title": "Glycerine, the plasticiser",
+     "formula": "C3H8O3",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 1.2,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 2.4,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 1.2
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": -1.2
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 2.4,
+       "y": 1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.1,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": -1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.2,
+       "y": 1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 3.5,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 2.4,
+       "y": -1.2
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": 2.4
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.2,
+       "y": -2.4
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 2.4,
+       "y": 2.4
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       1,
+       4,
+       1
+      ],
+      [
+       2,
+       5,
+       1
+      ],
+      [
+       0,
+       6,
+       1
+      ],
+      [
+       0,
+       7,
+       1
+      ],
+      [
+       1,
+       8,
+       1
+      ],
+      [
+       2,
+       9,
+       1
+      ],
+      [
+       2,
+       10,
+       1
+      ],
+      [
+       3,
+       11,
+       1
+      ],
+      [
+       4,
+       12,
+       1
+      ],
+      [
+       5,
+       13,
+       1
+      ]
+     ],
+     "say": "Three carbons in a row, each with one OH. Each carbon has four bonds, each oxygen two and each hydrogen one."
+    }
+   ]
   },
   {
    "concept": "Thermoplastics and thermosets",
@@ -178,7 +1460,22 @@
     "Tyre rubber is tied by cross-links made with sulfur."
    ],
    "perspectives": [],
-   "art": "Left: noodle-like chains sliding past each other in heat. Right: chains tied at many points into a net, with a flame beneath that does not loosen it."
+   "art": "Left: noodle-like chains sliding past each other in heat. Right: chains tied at many points into a net, with a flame beneath that does not loosen it.",
+   "tier": "rec",
+   "more": [
+    "In tyre rubber the cross-links are made with sulfur. Sulfur is atom number 16. It has 6 electrons in its last shell, two short of a full one, so it makes two bonds. One sulfur can join one chain to its neighbour.",
+    {
+     "type": "atom",
+     "title": "Sulfur, the atom that ties rubber chains",
+     "atoms": [
+      {
+       "el": "S",
+       "z": 16,
+       "note": "16 electrons: 2, 8, 6. Two short of a full third shell"
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Is a handle one giant molecule?",
@@ -199,7 +1496,8 @@
      "explanation": "No. A molecule means a group of atoms with a set size and shape. A net that could be any size is a network, not a molecule."
     }
    ],
-   "art": "A black cooker handle with a zoom-in circle showing a net of tied chains, and a question mark over it."
+   "art": "A black cooker handle with a zoom-in circle showing a net of tied chains, and a question mark over it.",
+   "tier": "opt"
   }
  ],
  "agreed": [

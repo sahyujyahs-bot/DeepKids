@@ -174,7 +174,8 @@
    ],
    "perspectives": [],
    "art": "Four panels: a rubber band stretched and back, a sponge squeezed and back, a ruler bent and back, a ball squashed and back.",
-   "context": "This card explains the main idea of the whole unit: what it means for something to be elastic."
+   "context": "This card explains the main idea of the whole unit: what it means for something to be elastic.",
+   "tier": "req"
   },
   {
    "concept": "More pull, more stretch",
@@ -220,7 +221,8 @@
      }
     ],
     "note": "Each 5 coins made the band about 1 cm longer. The line is straight."
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "The elastic limit: spring back, stay stretched, or snap",
@@ -234,7 +236,8 @@
    ],
    "perspectives": [],
    "art": "Three hands: one pulling a rubber band that springs back, one pulling playdough that stays long, one bending a dry twig that snaps.",
-   "context": "Remember the pen spring that came back from small pulls but stayed long after a big one? This card explains what happened."
+   "context": "Remember the pen spring that came back from small pulls but stayed long after a big one? This card explains what happened.",
+   "tier": "req"
   },
   {
    "concept": "Deep down: a shape is a balance of pulls",
@@ -249,7 +252,8 @@
    ],
    "perspectives": [],
    "art": "A zoom in four steps: a pen spring; the wire; rows of atoms held by small arrows that balance; one row slipped along, each atom beside new neighbours.",
-   "context": "This card zooms in far past anything a microscope can show. It explains why things spring back, and why a big pull changes them for good."
+   "context": "This card zooms in far past anything a microscope can show. It explains why things spring back, and why a big pull changes them for good.",
+   "tier": "rec"
   },
   {
    "concept": "A long band is many springs in a row",
@@ -263,7 +267,8 @@
    ],
    "perspectives": [],
    "art": "Two rubber bands hooked in a chain holding a cup of coins, beside two bands side by side holding the same cup, with rulers showing the chain twice as long.",
-   "context": "Why does a long band stretch more than a short one, and a thick band less? This card explains, from coins down to atoms."
+   "context": "Why does a long band stretch more than a short one, and a thick band less? This card explains, from coins down to atoms.",
+   "tier": "opt"
   },
   {
    "concept": "Rubber is different: tangled chains",
@@ -276,7 +281,8 @@
    ],
    "perspectives": [],
    "art": "A bowl of tangled noodles, then the same noodles pulled straight, then rubber chains tangled and straightened beside them.",
-   "context": "A steel spring and a rubber band both spring back, but for different reasons. This card explains rubber's secret."
+   "context": "A steel spring and a rubber band both spring back, but for different reasons. This card explains rubber's secret.",
+   "tier": "opt"
   },
   {
    "concept": "Springs: stretch springs and squash springs",
@@ -290,7 +296,8 @@
    ],
    "perspectives": [],
    "art": "Two springs side by side: a stretch spring with tight coils being pulled, and a squash spring with gaps being pressed.",
-   "context": "Springs are hiding in pens, beds and cycles. This card explains the two main kinds."
+   "context": "Springs are hiding in pens, beds and cycles. This card explains the two main kinds.",
+   "tier": "req"
   },
   {
    "concept": "Stretching stores energy",
@@ -304,7 +311,8 @@
    ],
    "perspectives": [],
    "art": "A child pulling back a bamboo bow, with a glowing band showing energy stored in the bent bow.",
-   "context": "Why does a stretched catapult fling a paper ball? This card explains that stretching stores energy."
+   "context": "Why does a stretched catapult fling a paper ball? This card explains that stretching stores energy.",
+   "tier": "req"
   },
   {
    "concept": "Bouncing is a squash and a spring back",
@@ -317,7 +325,8 @@
    ],
    "perspectives": [],
    "art": "A slow-motion strip: a ball falling, squashing flat on the floor, then springing back up a little lower than it started.",
-   "context": "Why do some balls bounce high and others don't bounce at all? This card explains what a bounce really is."
+   "context": "Why do some balls bounce high and others don't bounce at all? This card explains what a bounce really is.",
+   "tier": "opt"
   },
   {
    "concept": "Springs in living things",
@@ -331,7 +340,8 @@
    ],
    "perspectives": [],
    "art": "A child mid-jump with the Achilles tendon glowing; around them a kangaroo, a flea, a spider web and a mantis shrimp.",
-   "context": "Your body is full of springs. This card looks at the elastic parts of living things, from tendons to flea legs."
+   "context": "Your body is full of springs. This card looks at the elastic parts of living things, from tendons to flea legs.",
+   "tier": "rec"
   },
   {
    "concept": "Bend, don't break: why springy things survive",
@@ -344,7 +354,8 @@
    ],
    "perspectives": [],
    "art": "A tall bamboo bending in a strong wind beside a dry stick snapping.",
-   "context": "Is it better to be stiff or to bend? This card explains why bending and springing back can be stronger than being stiff."
+   "context": "Is it better to be stiff or to bend? This card explains why bending and springing back can be stronger than being stiff.",
+   "tier": "opt"
   },
   {
    "concept": "The Earth is springy: earthquakes and a ringing planet",
@@ -357,7 +368,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away of the ground with two blocks of rock bent like a pressed ruler, then springing back with shaking lines above.",
-   "context": "Can the ground stretch and spring back like a rubber band? This card shows how the bending of rock causes earthquakes."
+   "context": "Can the ground stretch and spring back like a rubber band? This card shows how the bending of rock causes earthquakes.",
+   "tier": "rec"
   },
   {
    "concept": "Space itself stretches: gravitational waves",
@@ -370,7 +382,8 @@
    ],
    "perspectives": [],
    "art": "Two black holes spiralling together, sending rings of stretched and squeezed space across a grid towards a tiny Earth.",
-   "context": "Stretching is not only for rubber bands. This card is about space itself stretching and squeezing."
+   "context": "Stretching is not only for rubber bands. This card is about space itself stretching and squeezing.",
+   "tier": "rec"
   },
   {
    "concept": "What is space, that it can stretch?",
@@ -394,7 +407,8 @@
     }
    ],
    "art": "A child holding a stretched rubber band up to a starry sky, with a question mark made of rippling grid lines.",
-   "context": "Scientists have measured space stretching. This card asks a question nobody can yet answer: what is space, that it can stretch?"
+   "context": "Scientists have measured space stretching. This card asks a question nobody can yet answer: what is space, that it can stretch?",
+   "tier": "opt"
   }
  ],
  "agreed": [

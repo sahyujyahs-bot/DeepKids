@@ -157,7 +157,8 @@
     "Leave salty water in a shallow steel plate in the sun. The water evaporates, and the salt that was dissolved in it is left behind as a white crust. Only the water turns into vapour, so the salt can be recovered."
    ],
    "perspectives": [],
-   "art": "A zoom view of a water surface: a crowd of particles with short and long arrows, and two long-arrowed particles at the top flying off into the air."
+   "art": "A zoom view of a water surface: a crowd of particles with short and long arrows, and two long-arrowed particles at the top flying off into the air.",
+   "tier": "req"
   },
   {
    "concept": "Water leaves only at the surface, so a bigger surface loses more",
@@ -171,7 +172,8 @@
     "Salt makers in Thoothukudi let sea water into wide, shallow pans, not deep tanks."
    ],
    "perspectives": [],
-   "art": "The same amount of water drawn in a wide shallow plate and in a tall narrow tumbler, with many arrows leaving the plate and only a few leaving the tumbler."
+   "art": "The same amount of water drawn in a wide shallow plate and in a tall narrow tumbler, with many arrows leaving the plate and only a few leaving the tumbler.",
+   "tier": "req"
   },
   {
    "concept": "Why warmth speeds up evaporation",
@@ -184,7 +186,8 @@
     "A puddle on a tar road vanishes sooner than a puddle of the same size under a tree."
    ],
    "perspectives": [],
-   "art": "Two tumblers side by side, one in sunshine and one in shade, with a zoom circle on each showing longer speed arrows in the sunny one."
+   "art": "Two tumblers side by side, one in sunshine and one in shade, with a zoom circle on each showing longer speed arrows in the sunny one.",
+   "tier": "req"
   },
   {
    "concept": "Why moving air and dry air speed up evaporation",
@@ -197,7 +200,8 @@
     "A towel hung in a closed bathroom after a bath stays wet. The same towel on the balcony dries."
    ],
    "perspectives": [],
-   "art": "A wet cloth under a ceiling fan, with arrows carrying escaped particles sideways, beside a wet cloth in a closed bathroom with particles going both ways."
+   "art": "A wet cloth under a ceiling fan, with arrows carrying escaped particles sideways, beside a wet cloth in a closed bathroom with particles going both ways.",
+   "tier": "req"
   },
   {
    "concept": "Why evaporation cools what is left: temperature is an average",
@@ -211,7 +215,8 @@
     "A dog pants on a hot day. Water evaporates from her tongue and cools her blood."
    ],
    "perspectives": [],
-   "art": "A row of twelve particles with speed numbers above them, the two highest circled and leaving, and the average line of the rest drawn lower."
+   "art": "A row of twelve particles with speed numbers above them, the two highest circled and leaving, and the average line of the rest drawn lower.",
+   "tier": "rec"
   },
   {
    "concept": "Condensation with particles: the reverse of evaporation",
@@ -224,7 +229,8 @@
     "The outside of a cold water bottle taken from the fridge is wet within a minute in Chennai in August."
    ],
    "perspectives": [],
-   "art": "A zoom view of a cold steel surface: fast vapour particles arriving with long arrows and slow ones stuck together in a small drop."
+   "art": "A zoom view of a cold steel surface: fast vapour particles arriving with long arrows and slow ones stuck together in a small drop.",
+   "tier": "req"
   },
   {
    "concept": "Four changes of state, and what each needs",
@@ -238,7 +244,8 @@
     "Condensation: drops under the lid of a tiffin box packed with hot idlis."
    ],
    "perspectives": [],
-   "art": "A triangle with ice, water and vapour at its corners and four arrows labelled melting, freezing, evaporation and condensation, red for heat going in and blue for heat going out."
+   "art": "A triangle with ice, water and vapour at its corners and four arrows labelled melting, freezing, evaporation and condensation, red for heat going in and blue for heat going out.",
+   "tier": "opt"
   },
   {
    "concept": "Boiling is not the same as evaporation",
@@ -251,7 +258,8 @@
     "A wet floor dries at 30 degrees without ever boiling."
    ],
    "perspectives": [],
-   "art": "Two pans side by side: one of warm water with a few arrows leaving the surface, and one boiling with large bubbles rising from the bottom."
+   "art": "Two pans side by side: one of warm water with a few arrows leaving the surface, and one boiling with large bubbles rising from the bottom.",
+   "tier": "rec"
   },
   {
    "concept": "The water cycle explained with particles",
@@ -265,7 +273,8 @@
     "A tree is part of the cycle. A large oak tree can send about 150,000 litres of water into the air from its leaves in a year."
    ],
    "perspectives": [],
-   "art": "A cut-away picture of sea, sky and hills with six zoom circles: particles leaving the sea, mixing in air, cooling, joining on a dust speck, falling as a raindrop, and flowing in a river."
+   "art": "A cut-away picture of sea, sky and hills with six zoom circles: particles leaving the sea, mixing in air, cooling, joining on a dust speck, falling as a raindrop, and flowing in a river.",
+   "tier": "rec"
   },
   {
    "concept": "Dew point: how to tell how much vapour is in the air",
@@ -278,7 +287,8 @@
     "On a humid summer day in Chennai the dew point can be about 25 degrees. On a cold, dry winter morning in Delhi it can be 5 degrees or lower."
    ],
    "perspectives": [],
-   "art": "A steel tumbler with a thermometer and floating ice, a clear band at the top of the outside and a misty band below."
+   "art": "A steel tumbler with a thermometer and floating ice, a clear band at the top of the outside and a misty band below.",
+   "tier": "opt"
   },
   {
    "concept": "How living beings use evaporation",
@@ -291,7 +301,8 @@
     "A leaf in full sunshine stays cooler than a stone beside it."
    ],
    "perspectives": [],
-   "art": "Four small panels: a sweating child drinking water, a panting dog, bees fanning at a hive entrance, and a leaf with a zoom on a tiny open hole."
+   "art": "Four small panels: a sweating child drinking water, a panting dog, bees fanning at a hive entrance, and a leaf with a zoom on a tiny open hole.",
+   "tier": "opt"
   },
   {
    "concept": "Should lakes and canals be covered to stop evaporation?",
@@ -317,7 +328,8 @@
      "explanation": "Evaporation cools the land and feeds the rain. Covering a few reservoirs changes little. But the saved water is small beside what better pipes and less waste would save."
     }
    ],
-   "art": "A long canal roofed with solar panels crossing dry fields, with a kingfisher perched on the edge of the last panel."
+   "art": "A long canal roofed with solar panels crossing dry fields, with a kingfisher perched on the edge of the last panel.",
+   "tier": "opt"
   },
   {
    "concept": "Can light knock water particles out without heating the water?",
@@ -329,7 +341,8 @@
     "If the effect is real, it could make machines that dry things or clean salty water using less energy."
    ],
    "perspectives": [],
-   "art": "A laboratory bench with a dish of wet gel under a green lamp, and a scientist reading a balance beside it."
+   "art": "A laboratory bench with a dish of wet gel under a green lamp, and a scientist reading a balance beside it.",
+   "tier": "opt"
   }
  ],
  "agreed": [

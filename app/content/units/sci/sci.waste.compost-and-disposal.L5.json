@@ -187,7 +187,8 @@
     "In Once Alive or Never Alive, an eggshell and a coconut shell are organic, though they rot slowly."
    ],
    "perspectives": [],
-   "art": "Two groups of waste on a table, one with peels, paper, cotton and a leaf, the other with glass, steel and foil, and a plastic bottle standing on the line between them."
+   "art": "Two groups of waste on a table, one with peels, paper, cotton and a leaf, the other with glass, steel and foil, and a plastic bottle standing on the line between them.",
+   "tier": "req"
   },
   {
    "concept": "What decomposers do to organic waste, with air and without air",
@@ -201,7 +202,8 @@
     "Indore sends wet waste to a large plant that makes gas for city buses."
    ],
    "perspectives": [],
-   "art": "A split picture: on the left an airy compost heap with steam rising and a label 'with air', on the right a sealed tank with a pipe carrying gas to a flame and a label 'without air'."
+   "art": "A split picture: on the left an airy compost heap with steam rising and a label 'with air', on the right a sealed tank with a pipe carrying gas to a flame and a label 'without air'.",
+   "tier": "req"
   },
   {
    "concept": "Open dumps and landfills: what happens under the heap",
@@ -214,7 +216,8 @@
     "In A Dump That Does Not Leak, you build a small lined dump and test whether it leaks."
    ],
    "perspectives": [],
-   "art": "A cut-away comparing two heaps: an open dump with dark liquid seeping into a well, and a lined landfill with pipes carrying the liquid to a tank."
+   "art": "A cut-away comparing two heaps: an open dump with dark liquid seeping into a well, and a lined landfill with pipes carrying the liquid to a tank.",
+   "tier": "req"
   },
   {
    "concept": "Burning does not destroy waste",
@@ -227,7 +230,8 @@
     "In Where Did the Peel Go, you draw what leaves a burning peel and where it ends up."
    ],
    "perspectives": [],
-   "art": "A burning heap of mixed waste with arrows showing grey smoke and unseen gases rising, and a small pile of ash left on the ground."
+   "art": "A burning heap of mixed waste with arrows showing grey smoke and unseen gases rising, and a small pile of ash left on the ground.",
+   "tier": "req"
   },
   {
    "concept": "Plastic is many materials: the number in the triangle",
@@ -244,7 +248,8 @@
     "Code 7 is used for all other plastics, and for mixtures of plastics."
    ],
    "perspectives": [],
-   "art": "Seven small plastic things in a row, each with its triangle and number drawn large beside it: a drink bottle, a shampoo bottle, a pipe, a milk packet, a takeaway box, a disposable cup and a mixed-plastic toy."
+   "art": "Seven small plastic things in a row, each with its triangle and number drawn large beside it: a drink bottle, a shampoo bottle, a pipe, a milk packet, a takeaway box, a disposable cup and a mixed-plastic toy.",
+   "tier": "req"
   },
   {
    "concept": "Recycling, downcycling and what is never recycled",
@@ -258,7 +263,8 @@
     "In Scrunch and Peel, you find three materials in one juice carton."
    ],
    "perspectives": [],
-   "art": "Three loops side by side: a tight closed loop for a glass bottle, a spiral that gets smaller for paper, and a single arrow from a plastic bottle to a jacket that ends in a bin."
+   "art": "Three loops side by side: a tight closed loop for a glass bottle, a spiral that gets smaller for paper, and a single arrow from a plastic bottle to a jacket that ends in a bin.",
+   "tier": "rec"
   },
   {
    "concept": "How waste harms soil, water, air and living beings",
@@ -272,7 +278,8 @@
     "A farmer near a factory drain finds that her wheat seeds do not sprout well, and a soil test finds metals in the field."
    ],
    "perspectives": [],
-   "art": "Four small scenes: a cow eating from a plastic bag at a bin, a flooded street with bags over a drain, fish gasping at the surface of a green pond, and smoke from a dump drifting over houses."
+   "art": "Four small scenes: a cow eating from a plastic bag at a bin, a flooded street with bags over a drain, fish gasping at the surface of a green pond, and smoke from a dump drifting over houses.",
+   "tier": "rec"
   },
   {
    "concept": "Keeping soil clean",
@@ -285,7 +292,8 @@
     "A factory that treats its waste water before letting it out."
    ],
    "perspectives": [],
-   "art": "A woman farmer spraying a neem mixture on vegetable plants, with a pit of dark manure beside the field."
+   "art": "A woman farmer spraying a neem mixture on vegetable plants, with a pit of dark manure beside the field.",
+   "tier": "rec"
   },
   {
    "concept": "Hazardous waste and e-waste at home",
@@ -298,7 +306,8 @@
     "India makes millions of tonnes of e-waste every year, the third most of any country."
    ],
    "perspectives": [],
-   "art": "A small red box with a lid on a shelf, holding batteries, a strip of tablets and a wrapped bundle marked 'glass', and beside it a cardboard box with an old phone and a charger."
+   "art": "A small red box with a lid on a shelf, holding batteries, a strip of tablets and a wrapped bundle marked 'glass', and beside it a cardboard box with an old phone and a charger.",
+   "tier": "rec"
   },
   {
    "concept": "The waste hierarchy and India's waste rules",
@@ -313,7 +322,8 @@
     "To dispose, send only what is left to a landfill."
    ],
    "perspectives": [],
-   "art": "An upside-down triangle in five coloured bands labelled from the top: refuse and reduce, reuse, recycle, recover, dispose."
+   "art": "An upside-down triangle in five coloured bands labelled from the top: refuse and reduce, reuse, recycle, recover, dispose.",
+   "tier": "rec"
   },
   {
    "concept": "How two Indian cities changed",
@@ -326,7 +336,8 @@
     "In The Last Landfill, you run a city and choose what to build first."
    ],
    "perspectives": [],
-   "art": "A waste truck with three separate coloured boxes stopping at a doorway, with a woman tipping a green bin into the green box."
+   "art": "A waste truck with three separate coloured boxes stopping at a doorway, with a woman tipping a green bin into the green box.",
+   "tier": "opt"
   },
   {
    "concept": "Cleanliness begins with our own habits",
@@ -339,7 +350,8 @@
     "A school wall painted with a slogan about keeping the street clean."
    ],
    "perspectives": [],
-   "art": "Two labelled buckets by a kitchen door, with a girl dropping a peel in one and her little brother holding a chips packet over the other."
+   "art": "Two labelled buckets by a kitchen door, with a girl dropping a peel in one and her little brother holding a chips packet over the other.",
+   "tier": "rec"
   },
   {
    "concept": "The people who sort our waste",
@@ -352,7 +364,8 @@
     "In The Scrap Price Chart, you find out what each material earns for the person who collects it."
    ],
    "perspectives": [],
-   "art": "A woman in gloves and an apron at a sorting table, holding a plastic bottle up to her ear and squeezing it, with sacks of sorted plastic behind her."
+   "art": "A woman in gloves and an apron at a sorting table, holding a plastic bottle up to her ear and squeezing it, with sacks of sorted plastic behind her.",
+   "tier": "opt"
   },
   {
    "concept": "Should a city burn its waste to make electricity?",
@@ -378,7 +391,8 @@
      "explanation": "Burning has a small place, for the dry waste that truly cannot be recycled. It should come after segregation, composting and recycling, and never replace them."
     }
    ],
-   "art": "A waste-to-energy plant with a tall chimney next to blocks of flats, and people on a balcony looking at it."
+   "art": "A waste-to-energy plant with a tall chimney next to blocks of flats, and people on a balcony looking at it.",
+   "tier": "opt"
   },
   {
    "concept": "There is no 'away': the same atoms go round",
@@ -391,7 +405,8 @@
     "A plastic bag does not rot. It cracks into smaller and smaller pieces of the same plastic."
    ],
    "perspectives": [],
-   "art": "A circle of arrows joining a leaf, a mushroom, soil, a seedling and a child eating, with a plastic bottle lying outside the circle."
+   "art": "A circle of arrows joining a leaf, a mushroom, soil, a seedling and a child eating, with a plastic bottle lying outside the circle.",
+   "tier": "opt"
   }
  ],
  "agreed": [

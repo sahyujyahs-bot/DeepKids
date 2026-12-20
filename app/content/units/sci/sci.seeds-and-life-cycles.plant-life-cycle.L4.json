@@ -145,7 +145,8 @@
     "A raw mango is sour. A ripe mango is sweet, and you can smell it from across the room."
    ],
    "art": "A raw mango and a ripe mango, each cut open, with labels for hard, sour and green on one and soft, sweet and yellow on the other.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Ethylene: the ripening gas",
@@ -158,7 +159,8 @@
     "A grape picked green will stay sour. It will not ripen in a bag."
    ],
    "art": "A cross-section of a paper bag with a ripe banana, a raw mango and a raw tomato, and wavy lines from the banana to the other fruit.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Ripening at home, and what not to do",
@@ -171,7 +173,8 @@
     "A green tomato on a kitchen shelf ripens in a few days, but in the fridge it stays green and pale."
    ],
    "art": "A cardboard box with a loose lid on a warm shelf, holding mangoes and ripe bananas, and a hand lifting the lid to let in air.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Do plants send messages through the air?",
@@ -192,7 +195,8 @@
      "who": "Some other scientists",
      "explanation": "The damaged plant releases chemicals as a by-product of the damage, and the neighbours happen to overhear. Calling it a warning puts a purpose where there may be none, and some experiments have been hard to repeat."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "A leaf's last job: senescence",
@@ -205,7 +209,8 @@
     "Coriander kept in the fridge next to ripe fruit goes yellow sooner."
    ],
    "art": "A leaf yellow at the tip and green at the stalk, with small arrows showing sugars and minerals moving down the stalk into the stem.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Why does an annual plant die after making seeds?",
@@ -226,7 +231,8 @@
      "who": "Scientists who favour the signal idea",
      "explanation": "Developing seeds make a chemical message that tells the leaves to start senescence, even if food is still available. Some plants die after seeding even when they are well fed, which fits a signal."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "Annual, biennial and perennial: three ways to spend a life",
@@ -239,7 +245,8 @@
     "Perennial: mango, neem, banyan, coconut, hibiscus and tulsi."
    ],
    "art": "Three rows on a timeline. An annual plant from seed to seed in one year, a carrot over two years, and a mango tree over many years.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "One big flowering or many small ones",
@@ -252,7 +259,8 @@
     "A banana stem flowers once, but the clump lives on through suckers."
    ],
    "art": "An agave plant with a tall flower stalk, next to a mango tree with flowers and fruit and a timeline showing one flowering and many flowerings.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Saving up for the second year",
@@ -265,7 +273,8 @@
     "Ginger and turmeric pieces left in a damp place put out buds and roots."
    ],
    "art": "A carrot, a potato, a ginger root and an onion, each with a green shoot growing, and a small arrow from the food store to the shoot.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "How plants tell the season: day length",
@@ -278,7 +287,8 @@
     "Flower growers cover chrysanthemums with dark cloth to bring on blooms for a festival."
    ],
    "art": "Three plants side by side under a long day, a short day and a lamp at night, with flower buds on some and none on others.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Remembering winter: flowering after a cold spell",
@@ -291,7 +301,8 @@
     "In some places, mango trees flower after a cool dry spell."
    ],
    "art": "A bulb under snow, then the same bulb sprouting in spring, with a thermometer showing cold and warm.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Ferns: a life cycle with two bodies",
@@ -304,7 +315,8 @@
     "A moss capsule on a thin stalk releases spores."
    ],
    "art": "A ring with four pictures: a big fern with spore dots, a spore, a tiny heart-shaped plant on damp soil, and a baby fern growing from the heart.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Copies and variety: cuttings, grafts and seedless fruit",
@@ -317,7 +329,8 @@
     "All the bananas of one kind in a plantation are clones from suckers."
    ],
    "art": "A mango twig being tied onto a young mango stem, and next to it a mango tree grown from a stone with different-looking fruit.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "How old can a plant be?",
@@ -338,7 +351,8 @@
      "who": "Other tree scientists",
      "explanation": "Big old trees do decline. They have more dead wood, rot in the centre, and carry a huge weight to feed, so they grow more slowly and are easier to kill. They simply decline very slowly."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "Tree rings: a diary in wood",
@@ -351,7 +365,8 @@
     "A very narrow ring marks a drought year in the whole area."
    ],
    "art": "A cut log with rings, with a few labelled: wide ring, good rain year; narrow ring, drought year; and the bark at the edge.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   }
  ],
  "agreed": [

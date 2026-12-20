@@ -58,7 +58,8 @@
    ],
    "perspectives": [],
    "context": "This card says why every living being needs water.",
-   "art": "A child, a crow, a cow, an elephant and a tulsi plant, each getting water in their own way."
+   "art": "A child, a crow, a cow, an elephant and a tulsi plant, each getting water in their own way.",
+   "tier": "req"
   },
   {
    "concept": "Water covers most of Earth",
@@ -72,7 +73,8 @@
    ],
    "perspectives": [],
    "context": "This card says that most of Earth is covered by water, and that only a little of it is fresh water.",
-   "art": "A round picture of Earth from space, mostly blue, with India in view. Small labels point to the sea, a river, a lake and snow on the mountains."
+   "art": "A round picture of Earth from space, mostly blue, with India in view. Small labels point to the sea, a river, a lake and snow on the mountains.",
+   "tier": "req"
   },
   {
    "concept": "What clean water is like",
@@ -86,7 +88,8 @@
    ],
    "perspectives": [],
    "context": "This card says what clean water looks, tastes and smells like.",
-   "art": "A clear glass of water held up to a window, next to a glass of brown muddy river water. Two small arrows say 'clear' and 'muddy'."
+   "art": "A clear glass of water held up to a window, next to a glass of brown muddy river water. Two small arrows say 'clear' and 'muddy'.",
+   "tier": "rec"
   },
   {
    "concept": "Water gets inside things",
@@ -100,7 +103,8 @@
    ],
    "perspectives": [],
    "context": "This card says what happened in the poha test, and why we cook rice and dal in water.",
-   "art": "A close-up of one poha flake in water, with tiny blue arrows going into it, next to a flake in yellow oil with the oil sitting around the outside."
+   "art": "A close-up of one poha flake in water, with tiny blue arrows going into it, next to a flake in yellow oil with the oil sitting around the outside.",
+   "tier": "rec"
   },
   {
    "concept": "Water washes things clean",
@@ -114,7 +118,8 @@
    ],
    "perspectives": [],
    "context": "This card says how water washes things.",
-   "art": "A steel plate with dried dal sitting in water, and a child's hand wiping the dal off easily with a cloth."
+   "art": "A steel plate with dried dal sitting in water, and a child's hand wiping the dal off easily with a cloth.",
+   "tier": "opt"
   },
   {
    "concept": "Do plants feel thirsty?",
@@ -136,7 +141,8 @@
     }
    ],
    "context": "This card asks if plants feel thirsty, and gives two views.",
-   "art": "A potted plant with drooping leaves and roots reaching down towards a damp patch of soil at the bottom of the pot."
+   "art": "A potted plant with drooping leaves and roots reaching down towards a damp patch of soil at the bottom of the pot.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "These are the agreed working words of chemistry. The edges of the idea are argued, and later cards say where.",
    "art": "A glass of clear salty water with a zoomed-in circle showing water particles with salt particles spread evenly among them, and labels solute, solvent and solution.",
-   "context": "This card gives the three words, solute, solvent and solution, and the four signs of a solution."
+   "context": "This card gives the three words, solute, solvent and solution, and the four signs of a solution.",
+   "tier": "req"
   },
   {
    "concept": "Soluble and insoluble are the two ends of one scale",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "Solubilities are measured values and are agreed. The words soluble and insoluble are convenient labels placed on that scale.",
    "art": "A long scale with a heap of 200 grams of sugar at one end, 36 grams of salt further along, and a single speck labelled chalk and an even smaller speck labelled sand at the far end.",
-   "context": "This card turns soluble and insoluble from two boxes into a scale with numbers."
+   "context": "This card turns soluble and insoluble from two boxes into a scale with numbers.",
+   "tier": "req"
   },
   {
    "concept": "A dissolved solute keeps all its mass, though the volumes do not simply add up",
@@ -64,7 +66,8 @@
    "perspectives": [],
    "one_view": "These are measured results and are agreed. They are among the best evidence that matter is made of particles with gaps between them.",
    "art": "A kitchen scale showing 100 g of water and 10 g of salt separately and then 110 g together, beside two measuring cylinders of 50 mL pouring into one that reads about 97 mL.",
-   "context": "This card gives the weighing evidence that a dissolved solute is all still there."
+   "context": "This card gives the weighing evidence that a dissolved solute is all still there.",
+   "tier": "req"
   },
   {
    "concept": "Three kinds of mixture with water: solution, suspension and colloid",
@@ -87,7 +90,8 @@
     }
    ],
    "art": "Three glasses in a dark room with a torch beam passing through each: invisible in salt water, a bright line in watery milk, and a cloudy glow in muddy water with mud collecting at the bottom.",
-   "context": "This card sorts mixtures by the size of their particles and gives a torch test to tell them apart."
+   "context": "This card sorts mixtures by the size of their particles and gives a torch test to tell them apart.",
+   "tier": "req"
   },
   {
    "concept": "Every way of separating a mixture uses one difference between its parts",
@@ -102,7 +106,8 @@
    "perspectives": [],
    "one_view": "This is the logic behind all separation and is not disputed. The following cards apply it to mixtures with water.",
    "art": "Four small scenes: fingers picking a stone from rice, a sieve with flour falling through, a woman winnowing grain in a breeze, and a magnet lifting pins from buttons, each labelled with the difference used.",
-   "context": "This card gives the one idea behind all separating: find a difference and use it."
+   "context": "This card gives the one idea behind all separating: find a difference and use it.",
+   "tier": "req"
   },
   {
    "concept": "Settling and pouring off: letting the heavier part sink",
@@ -117,7 +122,8 @@
    "perspectives": [],
    "one_view": "Settling and decanting are everyday practice and their working is agreed. Settled water looks clear but can still hold germs and dissolved substances, so clear does not mean safe to drink.",
    "art": "A pot of muddy water shown at the start, after an hour and after a lump of alum is stirred in, with mud collecting at the bottom, and a hand tipping the pot to pour off the clear top.",
-   "context": "This card gives the first way to separate an insoluble solid from water, using weight."
+   "context": "This card gives the first way to separate an insoluble solid from water, using weight.",
+   "tier": "req"
   },
   {
    "concept": "Filtering: a wall of holes that sorts by size",
@@ -140,7 +146,8 @@
     }
    ],
    "art": "A funnel lined with filter paper, sand held in the paper and clear liquid dripping below, with a zoomed-in circle showing large sand grains stopped at a hole and tiny salt particles passing through with the water.",
-   "context": "This card explains filtering, and why it catches insoluble solids and cannot catch dissolved ones."
+   "context": "This card explains filtering, and why it catches insoluble solids and cannot catch dissolved ones.",
+   "tier": "req"
   },
   {
    "concept": "Evaporating: the water leaves as a gas and the dissolved solid stays behind",
@@ -155,7 +162,8 @@
    "perspectives": [],
    "one_view": "The working of evaporation as a separating method is agreed. Slow evaporation gives larger crystals, which another lesson on crystals takes up.",
    "art": "A row of shallow salt pans by the sea with water turning to wavy arrows rising in sunshine, heaps of white salt on the banks, and a worker with a long rake.",
-   "context": "This card gives the method that gets a dissolved solid back, by using the fact that water becomes a gas and salt does not."
+   "context": "This card gives the method that gets a dissolved solid back, by using the fact that water becomes a gas and salt does not.",
+   "tier": "rec"
   },
   {
    "concept": "Distilling: catching the water as well",
@@ -178,7 +186,8 @@
     }
    ],
    "art": "A closed pot of salty water over heat with a tube leading down through a cooling jacket to a second pot collecting clear drops, with salt left in the first pot.",
-   "context": "This card gives the method that recovers the solvent too, and its long history."
+   "context": "This card gives the method that recovers the solvent too, and its long history.",
+   "tier": "opt"
   },
   {
    "concept": "Chromatography: separating two dissolved things from each other",
@@ -197,7 +206,8 @@
    ],
    "art": "A strip of paper standing in a shallow dish of water, with a black dot near the bottom and separate bands of blue, pink and yellow climbing above it.",
    "context": "This card gives a method for the hardest case: two dissolved substances mixed together.",
-   "one_view": "Only one view exists. How a solvent carries colours at different speeds along paper is well tested and not disputed."
+   "one_view": "Only one view exists. How a solvent carries colours at different speeds along paper is well tested and not disputed.",
+   "tier": "rec"
   },
   {
    "concept": "Separating a mixture of three: choosing the methods and putting them in order",
@@ -211,7 +221,8 @@
    "perspectives": [],
    "one_view": "The logic of ordering the steps follows from the properties of the parts. There can be more than one order that works.",
    "art": "A flow chart of three steps: a magnet lifting pins from a dry mixture, a funnel filtering sand from salty water, and a dish in the Sun leaving salt, with the property used written under each arrow.",
-   "context": "This card puts the methods together and shows why their order matters."
+   "context": "This card puts the methods together and shows why their order matters.",
+   "tier": "rec"
   },
   {
    "concept": "A filter fine enough for dissolved salt: reverse osmosis, and a disagreement about using it at home",
@@ -237,7 +248,8 @@
     }
    ],
    "art": "A cut-away tube with a thin membrane across it, a pump pushing salty water from one side, clear water coming out the other side, and a pipe carrying extra-salty water away.",
-   "context": "This card shows a modern filter that can hold back dissolved salt, with its costs and a real disagreement."
+   "context": "This card shows a modern filter that can hold back dissolved salt, with its costs and a real disagreement.",
+   "tier": "opt"
   },
   {
    "concept": "Solutions are not only liquids: air and metal alloys are solutions too",
@@ -252,7 +264,8 @@
    "perspectives": [],
    "one_view": "That gases and solids can form solutions is standard chemistry and is agreed.",
    "art": "A Chola-style bronze figure with a zoomed-in circle showing two kinds of metal particles evenly mixed, beside a jar of air with a similar zoomed-in circle of mixed gas particles.",
-   "context": "This card widens the idea of a solution beyond things dissolved in water."
+   "context": "This card widens the idea of a solution beyond things dissolved in water.",
+   "tier": "rec"
   },
   {
    "concept": "Why water dissolves so many things: a molecule with two differently charged ends",
@@ -274,7 +287,8 @@
     }
    ],
    "art": "A bent water molecule with a minus sign at the oxygen end and plus signs at the hydrogen ends, and several such molecules surrounding one positive ion and one negative ion pulled from a salt crystal.",
-   "context": "This card explains at the level of molecules why water dissolves salt and sugar and does not dissolve oil."
+   "context": "This card explains at the level of molecules why water dissolves salt and sugar and does not dissolve oil.",
+   "tier": "opt"
   },
   {
    "concept": "Is dissolving a physical change or a chemical change? Chemists do not fully agree",
@@ -300,7 +314,8 @@
     }
    ],
    "art": "Two zoomed-in glasses: one with whole sugar molecules floating among water molecules, one with a salt crystal breaking into separate positive and negative ions, and a question mark between two boxes labelled physical and chemical.",
-   "context": "This card gives an open disagreement about how to classify dissolving, and shows that a label can fail to fit."
+   "context": "This card gives an open disagreement about how to classify dissolving, and shows that a label can fail to fit.",
+   "tier": "rec"
   },
   {
    "concept": "Living bodies are solutions at work, and a kidney is a filter that takes back what the body needs",
@@ -315,7 +330,8 @@
    "perspectives": [],
    "one_view": "How kidneys filter and return solutes is well measured and agreed.",
    "art": "A kidney with one tiny filter enlarged: blood entering a knot of fine vessels, liquid passing into a tube, most of it returning to the blood along the tube, and a small stream leaving as urine.",
-   "context": "This card finds solutions, filtering and separating inside the child's own body and in trees."
+   "context": "This card finds solutions, filtering and separating inside the child's own body and in trees.",
+   "tier": "opt"
   },
   {
    "concept": "The sea is a solution that evaporation has been concentrating for billions of years",
@@ -337,7 +353,8 @@
     }
    ],
    "art": "A mountain with rain falling, a river running to the sea carrying tiny dots of minerals, the Sun lifting plain water from the sea as arrows, and the dots staying behind in the sea.",
-   "context": "This card shows dissolving and evaporating working over the whole planet to make the sea salty."
+   "context": "This card shows dissolving and evaporating working over the whole planet to make the sea salty.",
+   "tier": "opt"
   },
   {
    "concept": "There is no perfectly pure water outside a laboratory, and 'pure' means different things to different people",
@@ -360,7 +377,8 @@
     }
    ],
    "art": "Four glasses of clear water labelled rain, river, tap and bottled, each with a small tag listing what is dissolved in it, and a fifth glass labelled laboratory with an empty tag.",
-   "context": "This card shows that all the water we meet is a solution, and separates the chemist's meaning of pure from the everyday one."
+   "context": "This card shows that all the water we meet is a solution, and separates the chemist's meaning of pure from the everyday one.",
+   "tier": "opt"
   },
   {
    "concept": "What is liquid water like inside? Scientists still argue",
@@ -381,7 +399,8 @@
     }
    ],
    "art": "Two zoomed-in pictures of water molecules joined by dotted links: one showing patches of an open, ice-like pattern beside tightly packed patches, the other showing one even jumble, with 'which?' written between.",
-   "context": "This card ends the ladder at an open question about the solvent every other card depends on."
+   "context": "This card ends the ladder at an open question about the solvent every other card depends on.",
+   "tier": "opt"
   }
  ],
  "agreed": [

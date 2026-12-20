@@ -119,7 +119,8 @@
     "Hilsa fish live in the sea and swim up large rivers such as the Ganga to lay their eggs."
    ],
    "perspectives": [],
-   "art": "Two scales: on one side a short stay with little food, on the other a long journey with a big pile of insects, tipping toward the journey."
+   "art": "Two scales: on one side a short stay with little food, on the other a long journey with a big pile of insects, tipping toward the journey.",
+   "tier": "req"
   },
   {
    "concept": "Day length: why the far north is a summer nursery",
@@ -132,7 +133,8 @@
     "Waders breeding on the Arctic tundra feed their chicks during the bright nights."
    ],
    "perspectives": [],
-   "art": "The Earth tilted toward a lamp, with a dot near the top staying lit as a ball spins, and a dot near the middle half in light."
+   "art": "The Earth tilted toward a lamp, with a dot near the top staying lit as a ball spins, and a dot near the middle half in light.",
+   "tier": "req"
   },
   {
    "concept": "Fuel: fat, and a body rebuilt for the journey",
@@ -145,7 +147,8 @@
     "Before the journey, a bird eats far more than usual. Scientists call this extra eating hyperphagia."
    ],
    "perspectives": [],
-   "art": "A godwit before and after fattening, with a cut-away showing a small gut and large wing muscles in the fat bird, and a large gut in the lean bird."
+   "art": "A godwit before and after fattening, with a cut-away showing a small gut and large wing muscles in the fat bird, and a large gut in the lean bird.",
+   "tier": "req"
   },
   {
    "concept": "Stopovers: a flyway is a chain",
@@ -159,7 +162,8 @@
     "Rosy starlings fly thousands of kilometres each winter, from Russia and Mongolia to India."
    ],
    "perspectives": [],
-   "art": "A chain of lakes on a map between the Arctic and India, with one link drawn broken and a flock above it looking for another."
+   "art": "A chain of lakes on a map between the Arctic and India, with one link drawn broken and a flock above it looking for another.",
+   "tier": "rec"
   },
   {
    "concept": "Other travellers: fish, turtles and mountain animals",
@@ -172,7 +176,8 @@
     "Many Himalayan birds move to lower slopes in winter."
    ],
    "perspectives": [],
-   "art": "Three panels: an olive ridley turtle on a beach at night, a hilsa fish in a river, and a bird moving down a snowy mountain slope."
+   "art": "Three panels: an olive ridley turtle on a beach at night, a hilsa fish in a river, and a bird moving down a snowy mountain slope.",
+   "tier": "rec"
   },
   {
    "concept": "How does a bird know when to leave?",
@@ -194,7 +199,8 @@
      "explanation": "Birds in constant light and constant warmth still go through their migration season at about the right time of year. A yearly clock in the body seems to keep the time, and the light only adjusts it."
     }
    ],
-   "art": "A caged bird at night leaning toward the south with a faint clock face in her chest and a window showing shortening days."
+   "art": "A caged bird at night leaning toward the south with a faint clock face in her chest and a window showing shortening days.",
+   "tier": "rec"
   },
   {
    "concept": "Thin air and strong winds: the bar-headed goose",
@@ -207,7 +213,8 @@
     "Cranes and eagles use rising warm air to climb without flapping."
    ],
    "perspectives": [],
-   "art": "Bar-headed geese flying over a snowy mountain ridge, going up and down along the slopes with a wind arrow behind them."
+   "art": "Bar-headed geese flying over a snowy mountain ridge, going up and down along the slopes with a wind arrow behind them.",
+   "tier": "opt"
   },
   {
    "concept": "How we know: rings, tags and radar",
@@ -220,7 +227,8 @@
     "eBird maps show when a winter visitor reaches your city."
    ],
    "perspectives": [],
-   "art": "Four small pictures: a ring on a leg, a tag on a goose's back, a radar screen with blobs of birds, and a phone showing a bird sighting."
+   "art": "Four small pictures: a ring on a leg, a tag on a goose's back, a radar screen with blobs of birds, and a phone showing a bird sighting.",
+   "tier": "rec"
   },
   {
    "concept": "When the journey goes wrong: lost links and wrong timing",
@@ -233,7 +241,8 @@
     "The Yellow Sea mudflats lost up to about two thirds of their area over about 50 years, by one estimate."
    ],
    "perspectives": [],
-   "art": "A calendar where the peak of insects comes earlier than the peak of hungry chicks, drawn as two hills that no longer line up."
+   "art": "A calendar where the peak of insects comes earlier than the peak of hungry chicks, drawn as two hills that no longer line up.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "Counting the forces on a body is a method that all physics and engineering share.",
    "art": "A clay pot hanging in a three-rope sling from a beam, with one arrow down from the pot and three arrows up along the ropes.",
-   "context": "This card shows that a still thing can have several forces on it, and gives a way to count them."
+   "context": "This card shows that a still thing can have several forces on it, and gives a way to count them.",
+   "tier": "req"
   },
   {
    "concept": "The resultant force is the one force that would do the same as all the forces together",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "The resultant is defined by a rule of adding, and it has been checked by measurement since the 1600s.",
    "art": "A scooter with three small arrows behind it and one short arrow against it, and beside it the same scooter with a single arrow labelled '200 newtons, resultant'.",
-   "context": "This card says what a resultant force is: one force that can stand in for many. (Level 4 met the net force in words. Here it gets a rule.)"
+   "context": "This card says what a resultant force is: one force that can stand in for many. (Level 4 met the net force in words. Here it gets a rule.)",
+   "tier": "req"
   },
   {
    "concept": "Up-and-down forces and sideways forces are two separate sums",
@@ -65,7 +67,8 @@
    "perspectives": [],
    "one_view": "Adding forces line by line is standard practice. The rule for forces at a slant is taught in the lesson on the size and direction of forces.",
    "art": "A trunk with four arrows, the up and down pair drawn in one colour and the forward and backward pair in another, with two small sums written beside it.",
-   "context": "This card teaches how to handle forces that point along two different lines: one sum for each line."
+   "context": "This card teaches how to handle forces that point along two different lines: one sum for each line.",
+   "tier": "req"
   },
   {
    "concept": "Stillness is evidence: it lets you work out a force that nobody measured",
@@ -80,7 +83,8 @@
    "perspectives": [],
    "one_view": "This is Newton's first law used backwards, and it is the basis of all weighing.",
    "art": "A lamp on a chain with a toy hanging under it, with a known arrow down marked '20 + 5' and a question-marked arrow up along the chain.",
-   "context": "This card names equilibrium and shows how stillness lets you find an unknown force."
+   "context": "This card names equilibrium and shows how stillness lets you find an unknown force.",
+   "tier": "req"
   },
   {
    "concept": "The resultant shows how the motion will change, and not which way the thing is moving now",
@@ -95,7 +99,8 @@
    "perspectives": [],
    "one_view": "This is Newton's second law. It is taught with numbers in the lesson on Newton's second law.",
    "art": "A ball at three points of an upward throw, each with a velocity arrow of different length and the same downward force arrow.",
-   "context": "This card corrects a common mix-up between the direction of motion and the direction of the resultant force."
+   "context": "This card corrects a common mix-up between the direction of motion and the direction of the resultant force.",
+   "tier": "req"
   },
   {
    "concept": "Two supports share a load, and the share depends on where the load sits",
@@ -110,7 +115,8 @@
    "perspectives": [],
    "one_view": "The sharing rule follows from the balance of turning effects, which Archimedes proved for the lever in the 3rd century BCE.",
    "art": "Two people carrying a pole on their shoulders in three panels, the bundle at the middle, at a quarter and above one shoulder, with arrows of changing length at each shoulder.",
-   "context": "This card explains how two supports divide a load. The main test of this lesson checks it with two rubber bands."
+   "context": "This card explains how two supports divide a load. The main test of this lesson checks it with two rubber bands.",
+   "tier": "rec"
   },
   {
    "concept": "A zero resultant is not enough for stillness: two equal and opposite forces can spin a thing",
@@ -125,7 +131,8 @@
    "perspectives": [],
    "one_view": "Both conditions for stillness are agreed. The rule for turning effects is taught in the lesson on levers.",
    "art": "A ruler seen from above with one arrow pushing up at its left end and one pulling down at its right end, and a curved arrow showing it spin.",
-   "context": "This card adds the second condition for stillness: forces can cancel and still make a thing turn."
+   "context": "This card adds the second condition for stillness: forces can cancel and still make a thing turn.",
+   "tier": "rec"
   },
   {
    "concept": "The gravity arrow is already a resultant, and it acts at the centre of gravity",
@@ -140,7 +147,8 @@
    "perspectives": [],
    "one_view": "The centre of gravity is a defined point, and its place can be measured for any object.",
    "art": "An odd-shaped piece of cardboard hanging from a pin with a weighted thread, two pencil lines crossing on it, and a finger balancing it at the crossing point.",
-   "context": "This card shows that the single arrow of gravity is itself a resultant, and where it must be drawn."
+   "context": "This card shows that the single arrow of gravity is itself a resultant, and where it must be drawn.",
+   "tier": "opt"
   },
   {
    "concept": "Every piece of a still thing is balanced too, so there are forces inside it: tension and compression",
@@ -163,7 +171,8 @@
     }
    ],
    "art": "A hanging chain of five links with small arrows showing tension growing towards the top, beside a stack of five books with arrows showing compression growing towards the bottom.",
-   "context": "This card looks inside a still thing and finds two kinds of hidden force: pulling apart and squeezing together."
+   "context": "This card looks inside a still thing and finds two kinds of hidden force: pulling apart and squeezing together.",
+   "tier": "req"
   },
   {
    "concept": "The shape of a still thing can decide its inner forces: the hanging chain and the arch",
@@ -178,7 +187,8 @@
    "perspectives": [],
    "one_view": "The link between hanging chains and arches is proved by mathematics and used in building.",
    "art": "A hanging chain above and the same curve turned upside down below as a stone arch, with arrows pulling along the chain and pushing along the arch.",
-   "context": "This card shows how a shape can make every inner force a pull, or every inner force a push."
+   "context": "This card shows how a shape can make every inner force a pull, or every inner force a push.",
+   "tier": "opt"
   },
   {
    "concept": "Tensegrity: sticks that float in a net of pulls",
@@ -201,7 +211,8 @@
     }
    ],
    "art": "Three sticks floating at angles inside a web of tight strings, none of the sticks touching, beside a bicycle wheel with its top spokes marked as pulling.",
-   "context": "This card shows a kind of balance in which stiff parts are held apart by pulls alone."
+   "context": "This card shows a kind of balance in which stiff parts are held apart by pulls alone.",
+   "tier": "opt"
   },
   {
    "concept": "The wobbly table: sometimes the balance rules cannot say how a load is shared",
@@ -216,7 +227,8 @@
    "perspectives": [],
    "one_view": "This limit of the balance rules is a mathematical fact, and engineers allow for it in every building.",
    "art": "A three-legged stool sitting firmly on bumpy ground beside a four-legged table with one leg just off the floor.",
-   "context": "This card shows a limit of the balance rules: stillness does not always tell you how the forces are shared."
+   "context": "This card shows a limit of the balance rules: stillness does not always tell you how the forces are shared.",
+   "tier": "opt"
   },
   {
    "concept": "The air pushes on every still thing with large forces that balance",
@@ -231,7 +243,8 @@
    "perspectives": [],
    "one_view": "Air pressure has been measured since Evangelista Torricelli made the first barometer in Italy in the 1640s.",
    "art": "A sheet of paper on a table with a dense row of small arrows pressing down on it and an equal row pressing up from beneath.",
-   "context": "This card finds a very large pair of balanced forces that is on everything around us: the push of the air."
+   "context": "This card finds a very large pair of balanced forces that is on everything around us: the push of the air.",
+   "tier": "rec"
   },
   {
    "concept": "Balanced forces still do something: they squeeze, stretch and store strain",
@@ -246,7 +259,8 @@
    "perspectives": [],
    "one_view": "That balanced forces strain a body is measured in every strength test of a material.",
    "art": "A ball of dough between two palms shown before and after, round and then flat, with equal arrows from each palm.",
-   "context": "This card corrects the idea that balanced forces do nothing: they do not move the whole thing, yet they strain it. (Level 4 began this with palms and a lemon.)"
+   "context": "This card corrects the idea that balanced forces do nothing: they do not move the whole thing, yet they strain it. (Level 4 began this with palms and a lemon.)",
+   "tier": "rec"
   },
   {
    "concept": "Living beings hold still by balancing forces, in each cell and in the whole body",
@@ -269,7 +283,8 @@
     }
    ],
    "art": "A firm plant cell with arrows pushing out on the cell wall and arrows pulling in, beside a child standing with eyes shut and a small wobbly line showing sway above the head.",
-   "context": "This card finds balanced forces in living beings: the pressure that keeps a leaf firm, and the constant small corrections that keep a body upright."
+   "context": "This card finds balanced forces in living beings: the pressure that keeps a leaf firm, and the constant small corrections that keep a body upright.",
+   "tier": "rec"
   },
   {
    "concept": "Mountains float: the Himalaya are held up by a balance deep in the Earth",
@@ -291,7 +306,8 @@
     }
    ],
    "art": "A cut-away of the Earth's crust with a tall mountain range above and a deep root of crust below it, beside an iceberg drawn the same way.",
-   "context": "This card takes balanced forces to the scale of a mountain range, using a discovery made in India."
+   "context": "This card takes balanced forces to the scale of a mountain range, using a discovery made in India.",
+   "tier": "rec"
   },
   {
    "concept": "There are two ways to find a balance: add the force arrows, or look for the lowest place",
@@ -314,7 +330,8 @@
     }
    ],
    "art": "A marble at the bottom of a round kadai with two arrows, and beside it the same kadai with a dotted marble higher up the side and a curved arrow rolling down.",
-   "context": "This card gives a second way of finding where a thing will rest, without drawing any forces."
+   "context": "This card gives a second way of finding where a thing will rest, without drawing any forces.",
+   "tier": "opt"
   },
   {
    "concept": "Is the sideways shove you feel in a turning bus a real force?",
@@ -340,7 +357,8 @@
     }
    ],
    "art": "A bus turning left seen from above, with a standing passenger's straight dotted path, and beside it the view from inside with an arrow pushing the passenger to the right.",
-   "context": "This card looks at a force that seems to appear from nowhere when a vehicle turns, and at the argument over what to call it."
+   "context": "This card looks at a force that seems to appear from nowhere when a vehicle turns, and at the argument over what to call it.",
+   "tier": "opt"
   },
   {
    "concept": "An old Indian idea and a modern guess: the world as a balance that adds up to zero",
@@ -366,7 +384,8 @@
     }
    ],
    "art": "A lamp with wick, oil and flame labelled as three that work together, beside a pair of scale pans holding a large plus and a large minus in level balance.",
-   "context": "This card sets a Samkhya teaching beside a modern guess in cosmology. Both picture the world as a balance, and neither has been confirmed."
+   "context": "This card sets a Samkhya teaching beside a modern guess in cosmology. Both picture the world as a balance, and neither has been confirmed.",
+   "tier": "opt"
   }
  ],
  "agreed": [

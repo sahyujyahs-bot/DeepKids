@@ -145,7 +145,8 @@
    ],
    "perspectives": [],
    "art": "A torch shining through three aligned cards with holes onto a wall spot, and a second picture with the middle card moved so the light stops.",
-   "context": "Before we can understand how light gets into the eye, we need to know how light travels. This card gives the first rule."
+   "context": "Before we can understand how light gets into the eye, we need to know how light travels. This card gives the first rule.",
+   "tier": "req"
   },
   {
    "concept": "Rays and ray diagrams",
@@ -159,7 +160,8 @@
    ],
    "perspectives": [],
    "art": "A lamp, a mango and an eye with three straight arrows drawn with a ruler.",
-   "context": "Ray diagrams are how scientists draw light. This card explains the drawing."
+   "context": "Ray diagrams are how scientists draw light. This card explains the drawing.",
+   "tier": "req"
   },
   {
    "concept": "Every point of a thing sends rays in all directions",
@@ -173,7 +175,8 @@
    ],
    "perspectives": [],
    "art": "A mango with rays going out from its top, middle and bottom in all directions, and one eye catching a few of them.",
-   "context": "We know light goes straight. This card explains why a plain surface cannot show a picture."
+   "context": "We know light goes straight. This card explains why a plain surface cannot show a picture.",
+   "tier": "req"
   },
   {
    "concept": "A hole or a lens sorts the rays into a picture",
@@ -187,7 +190,8 @@
    ],
    "perspectives": [],
    "art": "A candle, a lens and a screen with an upside-down candle picture, and straight rays from the flame tip bent to meet at one point.",
-   "context": "The eye makes a picture on the retina. This card explains how a lens does that."
+   "context": "The eye makes a picture on the retina. This card explains how a lens does that.",
+   "tier": "req"
   },
   {
    "concept": "Focusing: the lens changes shape",
@@ -201,7 +205,8 @@
    ],
    "perspectives": [],
    "art": "A thick rounded lens focusing a near pencil, and a thinner flat lens focusing a far tree, both on the same retina.",
-   "context": "A lens bends light. This card explains how the eye adjusts the lens for near and far."
+   "context": "A lens bends light. This card explains how the eye adjusts the lens for near and far.",
+   "tier": "req"
   },
   {
    "concept": "Short sight and long sight",
@@ -215,7 +220,8 @@
    ],
    "perspectives": [],
    "art": "Two eyes, one with rays meeting in front of the retina and a glasses lens fixing it, and one with rays meeting behind and a reading lens fixing it.",
-   "context": "Sometimes the picture is not sharp. This card explains why, and how glasses help."
+   "context": "Sometimes the picture is not sharp. This card explains why, and how glasses help.",
+   "tier": "opt"
   },
   {
    "concept": "Why far things look small",
@@ -229,7 +235,8 @@
    ],
    "perspectives": [],
    "art": "Two children, one close and one far, with straight lines from their heads and feet to an eye, making a wide angle and a narrow angle.",
-   "context": "Things that are far away look small. This card says exactly why."
+   "context": "Things that are far away look small. This card says exactly why.",
+   "tier": "rec"
   },
   {
    "concept": "Two eyes and depth",
@@ -243,7 +250,8 @@
    ],
    "perspectives": [],
    "art": "A child's two eyes seeing a pencil against a wall, with the left view and right view overlapped, and the jump marked.",
-   "context": "In the Near Pencil, Far Pencil test, you swap eyes and a pencil seems to jump. This card explains what the jump is and what it tells the brain."
+   "context": "In the Near Pencil, Far Pencil test, you swap eyes and a pencil seems to jump. This card explains what the jump is and what it tells the brain.",
+   "tier": "req"
   },
   {
    "concept": "Depth with one eye",
@@ -257,7 +265,8 @@
    ],
    "perspectives": [],
    "art": "A painting of a road with converging lines, a house overlapping a tree, and smaller far hills drawn in haze, with labels for each clue.",
-   "context": "You might think depth needs two eyes. This card says what happens when there is only one."
+   "context": "You might think depth needs two eyes. This card says what happens when there is only one.",
+   "tier": "rec"
   },
   {
    "concept": "Hunters and hunted: where the eyes sit",
@@ -271,7 +280,8 @@
    ],
    "perspectives": [],
    "art": "A top-down drawing of an owl with two forward wedges of view overlapping, and a deer with two wide side wedges covering almost a full circle.",
-   "context": "Different animals put their eyes in different places. This card explains why."
+   "context": "Different animals put their eyes in different places. This card explains why.",
+   "tier": "rec"
   },
   {
    "concept": "The sharp spot and the edges",
@@ -285,7 +295,8 @@
    ],
    "perspectives": [],
    "art": "A person looking at a word with a small bright circle showing the sharp spot, and the surrounding view blurred.",
-   "context": "Cone cells see colour, and rod cells work in dim light. This card says where they are in the retina, and what that means for what you see."
+   "context": "Cone cells see colour, and rod cells work in dim light. This card says where they are in the retina, and what that means for what you see.",
+   "tier": "opt"
   },
   {
    "concept": "What you see is a moment old",
@@ -298,7 +309,8 @@
    ],
    "perspectives": [],
    "art": "A fielder running towards a spot on the ground ahead of a falling ball, with a dotted line to where the ball will land.",
-   "context": "What you see seems to be happening right now. This card says that it is slightly old."
+   "context": "What you see seems to be happening right now. This card says that it is slightly old.",
+   "tier": "opt"
   },
   {
    "concept": "The Moon looks bigger near the horizon",
@@ -324,7 +336,8 @@
     }
    ],
    "art": "The Moon near a row of trees and a house on the horizon looking large, and the Moon high above in empty sky looking small, with a lentil at arm's length covering each.",
-   "context": "The Moon looks different sizes at different times. This card gives the main ideas about why, and says that scientists do not agree."
+   "context": "The Moon looks different sizes at different times. This card gives the main ideas about why, and says that scientists do not agree.",
+   "tier": "rec"
   },
   {
    "concept": "Why we have a blind spot and an octopus does not",
@@ -338,7 +351,8 @@
    ],
    "perspectives": [],
    "art": "A cutaway human eye with nerve fibres in front of the retina and a blind spot, beside an octopus eye with the nerve fibres behind.",
-   "context": "Each of your eyes has a blind spot, a place with no light-catching cells. This card says why it is there."
+   "context": "Each of your eyes has a blind spot, a place with no light-catching cells. This card says why it is there.",
+   "tier": "rec"
   },
   {
    "concept": "Two pictures that join in the eye",
@@ -364,7 +378,8 @@
     }
    ],
    "art": "A thaumatrope disc spinning, with a bird and a cage joining into a single picture of a bird in a cage.",
-   "context": "You will make a card that joins two pictures. This card says what scientists think is going on."
+   "context": "You will make a card that joins two pictures. This card says what scientists think is going on.",
+   "tier": "opt"
   }
  ],
  "agreed": [

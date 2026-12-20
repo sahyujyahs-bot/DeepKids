@@ -100,6 +100,24 @@
    "meaning": "A cell that joins hydrogen and oxygen into water and gives an electric current as it does so. It is electrolysis of water run backwards.",
    "example": "Some buses run on fuel cells, which run 2 H2 + O2 → 2 H2O. Only water comes out of their exhaust pipes.",
    "art": "A bus with a tank marked H2 on its roof and drops of water falling from its exhaust pipe."
+  },
+  {
+   "term": "Shell",
+   "meaning": "A layer around the centre of an atom where electrons sit. The first shell holds 2 electrons, the next 8, and the third 8 for the first 20 elements.",
+   "example": "A sodium atom has 11 electrons: 2 in the first shell, 8 in the second and 1 in the third.",
+   "art": "An atom drawn as a small centre with three rings around it, and dots on the rings: 2, 8 and 1."
+  },
+  {
+   "term": "Outer electron",
+   "meaning": "An electron in the outermost shell of an atom. Outer electrons decide what the atom does, because they are the ones that can leave, arrive or be shared.",
+   "example": "Sodium has one outer electron, and it gives it away easily.",
+   "art": "A sodium atom with its single outermost dot ringed in red."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "Two or more atoms joined by sharing electrons, which move as one thing.",
+   "example": "A water molecule is one oxygen atom sharing electrons with two hydrogen atoms.",
+   "art": "A water molecule drawn as one large circle with two small circles joined to it."
   }
  ],
  "explanations": [
@@ -114,7 +132,74 @@
     "A gold ring stays bright for centuries, because gold atoms hold their electrons strongly."
    ],
    "perspectives": [],
-   "art": "A zoomed-in piece of metal drawn as rows of balls with small dots moving freely between them, and one ball at the edge drifting away into a liquid."
+   "art": "A zoomed-in piece of metal drawn as rows of balls with small dots moving freely between them, and one ball at the edge drifting away into a liquid.",
+   "tier": "req",
+   "more": [
+    "Here is why an atom has the electrons it has. The centre of an atom has plus charges, and each plus charge is balanced by one electron. So an atom has no charge overall.",
+    "Electrons sit in shells. The first shell holds 2, the next holds 8, and the third holds 8 too, for the first 20 elements. Inner shells fill first, and what is left sits in the outer shell.",
+    {
+     "type": "atom",
+     "title": "Three metal atoms, with every electron counted",
+     "atoms": [
+      {
+       "el": "Na",
+       "z": 11,
+       "note": "11 electrons: 2, 8, 1. One outer electron, held loosely."
+      },
+      {
+       "el": "Mg",
+       "z": 12,
+       "note": "12 electrons: 2, 8, 2. Two outer electrons."
+      },
+      {
+       "el": "Al",
+       "z": 13,
+       "note": "13 electrons: 2, 8, 3. Three outer electrons."
+      }
+     ]
+    },
+    "The outer electrons are the ones that move. A metal atom has only a few, so it can give them away. When sodium gives away its outer electron, it becomes a sodium ion.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "Na → Na^+ + e^−",
+       "say": "Sodium loses its one outer electron. It now has 11 plus charges and 10 electrons, so it has a charge of plus 1.",
+       "pic": [
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "→",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        "1 electron"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "metal",
+     "title": "Inside a metal: plus ions in rows, with free electrons moving between them",
+     "rows": 3,
+     "cols": 5,
+     "say": "The blue circles are atoms that gave up their outer electrons. The red dots are those electrons. They move freely, and that is why a metal carries a current."
+    },
+    "Zinc is element 30, which is past the atoms we draw here. Its change is written in the same way, with two electrons leaving.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "Zn → Zn^2+ + 2 e^−",
+       "say": "One zinc atom becomes a zinc ion with a charge of plus 2. It leaves two electrons behind in the metal."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "The lemon cell",
@@ -127,7 +212,113 @@
     "The same two metals work in a potato, in vinegar or in salt water."
    ],
    "perspectives": [],
-   "art": "A cut-away lemon with a zinc nail on the left and a copper wire on the right, arrows showing electrons going from the nail through an outside wire to the copper, and small grey ions drifting from the nail into the juice."
+   "art": "A cut-away lemon with a zinc nail on the left and a copper wire on the right, arrows showing electrons going from the nail through an outside wire to the copper, and small grey ions drifting from the nail into the juice.",
+   "tier": "req",
+   "more": [
+    "Here are the two changes in the lemon cell, drawn one at a time. At the copper, a hydrogen ion is a hydrogen atom without its one electron.",
+    {
+     "type": "atom",
+     "title": "A hydrogen atom and a hydrogen ion",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 electron in the first shell, which has room for 1 more."
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "charge": 1,
+       "note": "The ion has no electron left. It has one plus charge and nothing to balance it."
+      }
+     ]
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "Zn → Zn^2+ + 2 e^−",
+       "say": "At the zinc nail, one zinc atom gives two electrons to the wire and becomes an ion in the juice."
+      },
+      {
+       "eq": "2 H^+ + 2 e^− → H2",
+       "say": "At the copper, two hydrogen ions each take an electron. They join as one hydrogen molecule. Two H on each side, and a charge of 0 on each side.",
+       "pic": [
+        "2",
+        {
+         "el": "H",
+         "z": 1,
+         "charge": 1
+        },
+        "+",
+        "2 electrons",
+        "→",
+        {
+         "formula": "H2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "molecule",
+     "title": "Hydrogen gas, H2",
+     "formula": "H2",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.15,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ]
+     ],
+     "say": "The two hydrogen atoms share one pair of electrons. These molecules are the tiny bubbles on the copper."
+    },
+    "Add the two steps, and the electrons cancel out. What is left is the whole change.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "Zn + 2 H^+ → Zn^2+ + H2",
+       "say": "The nail is used up and hydrogen gas is made. One zinc and two H on each side, and a charge of plus 2 on each side."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "The metal ladder",
@@ -140,7 +331,117 @@
     "Gold is found as nuggets. Iron is found only as ore."
    ],
    "perspectives": [],
-   "art": "A ladder with eight metals written on its rungs, an arrow pointing down beside it labelled 'electrons go this way', and a zinc nail and a copper wire drawn at their rungs."
+   "art": "A ladder with eight metals written on its rungs, an arrow pointing down beside it labelled 'electrons go this way', and a zinc nail and a copper wire drawn at their rungs.",
+   "tier": "req",
+   "more": [
+    "Aluminium sits near the top of the ladder, so it gives electrons easily. Here are its atom and its oxide skin, drawn.",
+    {
+     "type": "atom",
+     "title": "Aluminium and oxygen, as atoms and as ions",
+     "atoms": [
+      {
+       "el": "Al",
+       "z": 13,
+       "note": "Aluminium has 13 electrons. It gives away its 3 outer ones."
+      },
+      {
+       "el": "Al",
+       "z": 13,
+       "charge": 3,
+       "note": "Now 10 electrons, 2 and 8. Charge plus 3."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 electrons: 2, 6. Room for 2 more."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "charge": -2,
+       "note": "It took 2, so it has 10 electrons. Charge minus 2."
+      }
+     ]
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "4 Al + 3 O2 → 2 Al2O3",
+       "say": "Aluminium gives electrons to oxygen. There are 4 Al and 6 O on each side.",
+       "pic": [
+        "4",
+        {
+         "el": "Al",
+         "z": 13
+        },
+        "+",
+        "3",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        "2 Al2O3"
+       ]
+      },
+      {
+       "eq": "2 Al^3+ + 3 O^2− → Al2O3",
+       "say": "Two Al ions with plus 3 each balance three O ions with minus 2 each. Plus 6 and minus 6 make a charge of 0.",
+       "pic": [
+        {
+         "el": "Al",
+         "z": 13,
+         "charge": 3
+        },
+        {
+         "el": "Al",
+         "z": 13,
+         "charge": 3
+        },
+        "+",
+        {
+         "el": "O",
+         "z": 8,
+         "charge": -2
+        },
+        {
+         "el": "O",
+         "z": 8,
+         "charge": -2
+        },
+        {
+         "el": "O",
+         "z": 8,
+         "charge": -2
+        },
+        "→",
+        "Al2O3"
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Volts and current",
@@ -153,7 +454,8 @@
     "A torch bulb needs many electrons each second, so lemons cannot light it."
    ],
    "perspectives": [],
-   "art": "Four lemon halves in a row lighting a tiny red LED faintly, and beside them one AA cell lighting a torch bulb brightly."
+   "art": "Four lemon halves in a row lighting a tiny red LED faintly, and beside them one AA cell lighting a torch bulb brightly.",
+   "tier": "req"
   },
   {
    "concept": "Inside the cells you buy",
@@ -166,7 +468,38 @@
     "A phone battery can be charged, because the change inside it can be pushed backwards."
    ],
    "perspectives": [],
-   "art": "An AA cell cut in half lengthwise, showing a thin zinc can on the outside, black paste inside and a dark carbon rod down the middle."
+   "art": "An AA cell cut in half lengthwise, showing a thin zinc can on the outside, black paste inside and a dark carbon rod down the middle.",
+   "tier": "rec",
+   "more": [
+    "A lithium atom has 3 electrons: 2 in the first shell and 1 outside. In a phone battery it loses that one and becomes a lithium ion, which moves from one layer to the other.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "Li → Li^+ + e^−",
+       "say": "Lithium gives up its outer electron. The ion keeps a full first shell of 2.",
+       "pic": [
+        {
+         "el": "Li",
+         "z": 3
+        },
+        "→",
+        {
+         "el": "Li",
+         "z": 3,
+         "charge": 1
+        },
+        "+",
+        "1 electron"
+       ]
+      },
+      {
+       "eq": "Zn → Zn^2+ + 2 e^−",
+       "say": "In the zinc-carbon cell, the zinc can gives two electrons in the same way as in the lemon."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Electrolysis splits water",
@@ -179,7 +512,375 @@
     "A phone charger pushes the change inside the phone's battery backwards."
    ],
    "perspectives": [],
-   "art": "A glass of water with two pencil leads joined to a pack of cells, many bubbles labelled hydrogen at the minus lead and half as many labelled oxygen at the plus lead."
+   "art": "A glass of water with two pencil leads joined to a pack of cells, many bubbles labelled hydrogen at the minus lead and half as many labelled oxygen at the plus lead.",
+   "tier": "rec",
+   "more": [
+    "Here are the molecules in electrolysis. In each picture, the dot and the cross are the two electrons of one shared pair.",
+    {
+     "type": "molecule",
+     "title": "A water molecule, H2O",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Oxygen shares one pair with each hydrogen. It keeps two more pairs to itself. That makes 8 around the oxygen."
+    },
+    {
+     "type": "molecule",
+     "title": "Oxygen gas: two oxygen atoms share two pairs",
+     "formula": "O2",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.15,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "say": "Two shared pairs make a double bond. Each oxygen keeps two more pairs to itself."
+    },
+    {
+     "type": "molecule",
+     "title": "The hydroxide ion, OH minus",
+     "formula": "OH^−",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0,
+       "valence": 7
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.1,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ]
+     ],
+     "say": "This is a water molecule that lost one hydrogen ion and kept its electron. The extra electron gives the whole ion a charge of minus 1."
+    },
+    "Now the two electrodes and the whole change, each with its pictures.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 H2O + 2 e^− → H2 + 2 OH^−",
+       "say": "At the minus electrode, water takes electrons. There are 4 H and 2 O on each side, and a charge of minus 2 on each side.",
+       "pic": [
+        "2",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        "2 electrons",
+        "→",
+        {
+         "formula": "H2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        "2",
+        {
+         "formula": "OH^−",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.1,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "2 H2O → O2 + 4 H^+ + 4 e^−",
+       "say": "At the plus electrode, water gives up electrons. There are 4 H and 2 O on each side, and a charge of 0 on each side.",
+       "pic": [
+        "2",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "+",
+        "4",
+        {
+         "el": "H",
+         "z": 1,
+         "charge": 1
+        },
+        "+",
+        "4 electrons"
+       ]
+      },
+      {
+       "eq": "2 H2O → 2 H2 + O2",
+       "say": "Put the two steps together, and the electrons cancel out. Two water molecules make two hydrogen molecules and one oxygen molecule.",
+       "pic": [
+        "2",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        "2",
+        {
+         "formula": "H2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Why iron rusts",
@@ -192,7 +893,120 @@
     "An iron nail kept in a dry tin stays grey for years."
    ],
    "perspectives": [],
-   "art": "A water drop on a steel plate seen from the side, with a small pit under the middle of the drop, arrows through the metal to the edge of the drop, and a ring of orange rust near the edge."
+   "art": "A water drop on a steel plate seen from the side, with a small pit under the middle of the drop, arrows through the metal to the edge of the drop, and a ring of orange rust near the edge.",
+   "tier": "rec",
+   "more": [
+    "Iron is element 26, past the atoms we draw, so its change is written in plain rows. The oxygen and water at the edge of the drop can be drawn.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "Fe → Fe^2+ + 2 e^−",
+       "say": "Under the drop, one iron atom gives two electrons and becomes an iron ion."
+      },
+      {
+       "eq": "O2 + 2 H2O + 4 e^− → 4 OH^−",
+       "say": "At the edge, oxygen and water take four electrons. There are 4 O and 4 H on each side, and a charge of minus 4 on each side.",
+       "pic": [
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "+",
+        "2",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        "4 electrons",
+        "→",
+        "4",
+        {
+         "formula": "OH^−",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.1,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "4 Fe + 3 O2 + 6 H2O → 4 Fe(OH)3",
+       "say": "The whole change. There are 4 Fe, 12 O and 12 H on each side."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Four ways to stop rust",
@@ -205,7 +1019,19 @@
     "A stainless steel tumbler holds water every day and does not rust."
    ],
    "perspectives": [],
-   "art": "Four small pictures: a painted gate, a galvanised bucket, a buried pipe joined by a wire to a box, and a shiny steel tumbler."
+   "art": "Four small pictures: a painted gate, a galvanised bucket, a buried pipe joined by a wire to a box, and a shiny steel tumbler.",
+   "tier": "rec",
+   "more": [
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "Zn → Zn^2+ + 2 e^−",
+       "say": "The zinc coat gives away its electrons, so the zinc is used up and the iron is spared."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Bodies move ions and electrons",
@@ -218,7 +1044,8 @@
     "Bacteria called Geobacter pass electrons to rust in mud where there is no air."
    ],
    "perspectives": [],
-   "art": "An electric eel in brown river water, with a small inset showing rows of flat cells stacked like coins along the eel's body."
+   "art": "An electric eel in brown river water, with a small inset showing rows of flat cells stacked like coins along the eel's body.",
+   "tier": "opt"
   },
   {
    "concept": "Rust and water in the world and in space",
@@ -231,7 +1058,273 @@
     "The space station makes oxygen for breathing by splitting water."
    ],
    "perspectives": [],
-   "art": "A red hill of iron ore on the left, a rusty gate in the middle and the red planet Mars on the right, joined by a thin orange line."
+   "art": "A red hill of iron ore on the left, a rusty gate in the middle and the red planet Mars on the right, joined by a thin orange line.",
+   "tier": "opt",
+   "more": [
+    "Here is each change in this card, drawn where the atoms are in our first 20. Iron is element 26, so its row is plain.",
+    {
+     "type": "molecule",
+     "title": "Carbon dioxide: one carbon between two oxygens",
+     "formula": "CO2",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.15,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.15,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       2
+      ]
+     ],
+     "say": "Carbon shares two pairs with each oxygen. The oxygens keep two lone pairs each."
+    },
+    {
+     "type": "molecule",
+     "title": "Carbon monoxide: carbon and oxygen share three pairs",
+     "formula": "CO",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0,
+       "valence": 5
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.15,
+       "y": 0,
+       "valence": 5
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       3
+      ]
+     ],
+     "say": "Three shared pairs make a triple bond. Each atom keeps one more pair to itself."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "Fe2O3 + 3 CO → 2 Fe + 3 CO2",
+       "say": "Carbon monoxide takes the oxygen from the iron ore. There are 2 Fe, 6 O and 3 C on each side."
+      },
+      {
+       "eq": "2 H2O → 2 H2 + O2",
+       "say": "The space station splits water with a current.",
+       "pic": [
+        "2",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        "2",
+        {
+         "formula": "H2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "2 H2 + O2 → 2 H2O",
+       "say": "A fuel cell joins hydrogen and oxygen, and gives a current. There are 4 H and 2 O on each side.",
+       "pic": [
+        "2",
+        {
+         "formula": "H2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        "2",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "What will store the world's electricity?",
@@ -256,7 +1349,29 @@
      "explanation": "Hydrogen made by splitting water can be stored for months and can run ships and steel plants. But more than half the energy is lost on the way there and back."
     }
    ],
-   "art": "A solar panel at midday with three arrows leading to a battery, a pile of salt and a tank marked H2."
+   "art": "A solar panel at midday with three arrows leading to a battery, a pile of salt and a tank marked H2.",
+   "tier": "opt",
+   "more": [
+    "Two of these batteries move ions. Each ion has lost its one outer electron, and the sodium ion is bigger than the lithium ion.",
+    {
+     "type": "atom",
+     "title": "A lithium ion and a sodium ion",
+     "atoms": [
+      {
+       "el": "Li",
+       "z": 3,
+       "charge": 1,
+       "note": "2 electrons, 3 plus charges. Charge plus 1."
+      },
+      {
+       "el": "Na",
+       "z": 11,
+       "charge": 1,
+       "note": "Ten electrons, 2 and 8, against 11 plus charges. Charge plus 1."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Did life begin at a natural battery?",
@@ -276,7 +1391,8 @@
      "explanation": "The building blocks of life join up best when they dry out and get wet again. That happens in ponds on land, and it does not happen on the sea floor."
     }
    ],
-   "art": "A pale chimney of rock on the dark sea floor with warm water rising from it, and a zoomed-in circle showing a thin mineral wall with plus signs on one side."
+   "art": "A pale chimney of rock on the dark sea floor with warm water rising from it, and a zoomed-in circle showing a thin mineral wall with plus signs on one side.",
+   "tier": "opt"
   }
  ],
  "agreed": [

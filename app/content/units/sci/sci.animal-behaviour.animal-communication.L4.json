@@ -115,7 +115,8 @@
     "A bonnet macaque picks through her friend's fur. That is a message on the touch channel."
    ],
    "perspectives": [],
-   "art": "A square cut into four parts, each showing one channel: an ant trail, a lizard with a bright throat fan, a calling koel and two macaques grooming."
+   "art": "A square cut into four parts, each showing one channel: an ant trail, a lizard with a bright throat fan, a calling koel and two macaques grooming.",
+   "tier": "req"
   },
   {
    "concept": "Pheromones are messages made of smell",
@@ -128,7 +129,8 @@
     "A house cat rubs her cheek on a chair leg and leaves her own smell there."
    ],
    "perspectives": [],
-   "art": "A cat rubbing her cheek against a chair leg, with a faint patch drawn on the wood where she rubbed."
+   "art": "A cat rubbing her cheek against a chair leg, with a faint patch drawn on the wood where she rubbed.",
+   "tier": "req"
   },
   {
    "concept": "Colours and displays are messages for the eyes",
@@ -141,7 +143,8 @@
     "A street dog tucks her tail and lowers her body to show she does not want a fight."
    ],
    "perspectives": [],
-   "art": "A male fan-throated lizard standing on a stone with a bright blue, black and orange throat fan pushed out."
+   "art": "A male fan-throated lizard standing on a stone with a bright blue, black and orange throat fan pushed out.",
+   "tier": "req"
   },
   {
    "concept": "A dance is a message made of movement",
@@ -154,7 +157,8 @@
     "A dancing frog in Karnataka waves a white foot beside a noisy stream."
    ],
    "perspectives": [],
-   "art": "A small brown frog on a wet rock beside a rushing stream, with one back leg stretched out and the white webbed foot spread wide."
+   "art": "A small brown frog on a wet rock beside a rushing stream, with one back leg stretched out and the white webbed foot spread wide.",
+   "tier": "req"
   },
   {
    "concept": "Calls and songs, and the sounds humans cannot hear",
@@ -167,7 +171,8 @@
     "An elephant mother rumbles, and her family far across the forest turns towards her."
    ],
    "perspectives": [],
-   "art": "A line showing sound from low to high, with an elephant at the low end, a child in the middle and a bat at the high end."
+   "art": "A line showing sound from low to high, with an elephant at the low end, a child in the middle and a bat at the high end.",
+   "tier": "rec"
   },
   {
    "concept": "Touch and vibration",
@@ -180,7 +185,8 @@
     "A spider runs along the exact thread that a trapped fly is shaking."
    ],
    "perspectives": [],
-   "art": "Two bonnet macaques on a wall, one parting the fur on the other's shoulder with her fingers."
+   "art": "Two bonnet macaques on a wall, one parting the fur on the other's shoulder with her fingers.",
+   "tier": "rec"
   },
   {
    "concept": "Echolocation: finding things with echoes",
@@ -193,7 +199,8 @@
     "Some blind people click their tongues and hear where walls and doors are."
    ],
    "perspectives": [],
-   "art": "A bat in flight with sound rings going out towards a moth, and fainter rings coming back to the bat's large ears."
+   "art": "A bat in flight with sound rings going out towards a moth, and fainter rings coming back to the bat's large ears.",
+   "tier": "rec"
   },
   {
    "concept": "Every channel has gains and costs",
@@ -206,7 +213,8 @@
     "In muddy river water, sound works, but sight does not."
    ],
    "perspectives": [],
-   "art": "A table with four rows for smell, sight, sound and touch, and ticks and crosses under the headings Works in the dark, Goes round corners, Lasts after the sender leaves and Fast."
+   "art": "A table with four rows for smell, sight, sound and touch, and ticks and crosses under the headings Works in the dark, Goes round corners, Lasts after the sender leaves and Fast.",
+   "tier": "rec"
   },
   {
    "concept": "A signal can be overheard, and a signal can be false",
@@ -219,7 +227,8 @@
     "A koel chick in a crow's nest begs, and the crows feed them."
    ],
    "perspectives": [],
-   "art": "A tiger moth with folded wings dropping towards the ground while a bat passes just above."
+   "art": "A tiger moth with folded wings dropping towards the ground while a bat passes just above.",
+   "tier": "rec"
   },
   {
    "concept": "Does a signal tell, or does it push?",
@@ -244,7 +253,8 @@
      "explanation": "Both are true. Animals think, feel and choose. A sender signals for their own reasons, and a receiver weighs the signal and decides. Most signals last only because both sides gain from them."
     }
    ],
-   "art": "Two thought bubbles over a calling monkey: one shows a leopard, and the other shows monkeys climbing a tree."
+   "art": "Two thought bubbles over a calling monkey: one shows a leopard, and the other shows monkeys climbing a tree.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -1,0 +1,3489 @@
+{
+  "id": "coding",
+  "name": "Coding",
+  "for": [
+    "Coding"
+  ],
+  "match": [
+    "code",
+    "coding",
+    "programming",
+    "scratch",
+    "python",
+    "computer",
+    "program"
+  ],
+  "about": "A child who codes, or wants to, learns what a computer really is: exact instructions, loops, decisions, bugs, binary, switches and networks. Almost every session needs only paper, cards and family members acting as robots, and a screen is an optional extra at the end.",
+  "sessions": [
+    {
+      "id": "robot",
+      "n": 1,
+      "title": "Be the robot: why a computer needs exact instructions",
+      "question": "If I tell a robot \"go to the door\", why might it walk into the wall?",
+      "minutes": 25,
+      "blocks": [
+        {
+          "type": "notice",
+          "text": "A computer cannot guess what you meant. It can only do what you wrote, one step at a time, exactly. Look at the picture: a robot must get from the start to the door. You can see the way at once. A robot cannot see anything unless you tell it. Today you will be the robot, and a family member will be the one who writes the instructions.",
+          "pic": {
+            "k": "draw",
+            "w": 120,
+            "h": 80,
+            "items": [
+              [
+                "thin",
+                "M20 8V72M36 8V72M52 8V72M68 8V72M84 8V72M100 8V72M20 8H100M20 24H100M20 40H100M20 56H100M20 72H100"
+              ],
+              [
+                "fill",
+                "M84 8H100V24H84Z"
+              ]
+            ],
+            "text": [
+              [
+                28,
+                77,
+                "start"
+              ],
+              [
+                92,
+                5,
+                "door"
+              ]
+            ],
+            "caption": "A grid of squares seen from above. A robot starts at the bottom left. A door is at the top right. There is no path drawn yet."
+          }
+        },
+        {
+          "type": "try",
+          "title": "Be the robot",
+          "need": "Paper, a pen, scissors (a grown-up can cut), a cup or any small thing for a goal, and a clear floor in one room.",
+          "steps": [
+            {
+              "t": "Make four cards from paper: forward, turn left, turn right, stop. Draw a big arrow on each, like the picture. One forward means one footstep of the robot, heel to toe.",
+              "pic": {
+                "k": "draw",
+                "w": 120,
+                "h": 52,
+                "items": [
+                  [
+                    "paper",
+                    "M6 6H30V36H6Z"
+                  ],
+                  [
+                    "paper",
+                    "M34 6H58V36H34Z"
+                  ],
+                  [
+                    "paper",
+                    "M62 6H86V36H62Z"
+                  ],
+                  [
+                    "paper",
+                    "M90 6H114V36H90Z"
+                  ],
+                  [
+                    "dark",
+                    "M18 30L18 12M16.3 15.1L18 12L19.7 15.1"
+                  ],
+                  [
+                    "dark",
+                    "M50 21L38 21M41.1 22.7L38 21L41.1 19.3"
+                  ],
+                  [
+                    "dark",
+                    "M66 21L78 21M74.9 19.3L78 21L74.9 22.7"
+                  ],
+                  [
+                    "fill",
+                    "M95 13H109V27H95Z"
+                  ]
+                ],
+                "text": [
+                  [
+                    18,
+                    44,
+                    "forward"
+                  ],
+                  [
+                    46,
+                    44,
+                    "left"
+                  ],
+                  [
+                    74,
+                    44,
+                    "right"
+                  ],
+                  [
+                    102,
+                    44,
+                    "stop"
+                  ]
+                ],
+                "caption": "Four paper cards: forward (an arrow up), turn left (an arrow to the left), turn right (an arrow to the right) and stop (a filled square)."
+              }
+            },
+            {
+              "t": "Put the cup on the floor a few steps away and a cushion in between. One person is the robot and must stand still, facing one way, and obey only the cards. The other is the programmer and lays out the cards in a row."
+            },
+            {
+              "t": "The robot reads the cards from left to right and does exactly what each says, even when it looks silly. The robot never fixes mistakes and never guesses. If the card says forward and a wall is there, the robot walks into the wall (gently, and stops)."
+            },
+            {
+              "t": "Swap places. Now try to reach the cup with the fewest cards. Count how many you used."
+            },
+            {
+              "t": "Last, make it harder: the robot starts facing a different way. What must the programmer add to the cards?"
+            }
+          ],
+          "record": [
+            {
+              "k": "cardsFirst",
+              "label": "Cards the first programme needed",
+              "unit": "cards"
+            },
+            {
+              "k": "bumps",
+              "label": "Times the robot bumped or missed the goal on the first try",
+              "unit": "times"
+            },
+            {
+              "k": "cardsBest",
+              "label": "Fewest cards that worked",
+              "unit": "cards"
+            }
+          ],
+          "safety": "Walk gently and keep the floor clear. The robot stops when the card says stop, or at any real danger."
+        },
+        {
+          "type": "predict",
+          "q": "You wrote: forward, forward, turn right, forward. Your robot followed every card, and still ended up in the wrong place. What is the most likely reason?",
+          "options": [
+            "The robot was being naughty",
+            "The cards did not say which way the robot was facing at the start, or how long one step is",
+            "The robot is broken"
+          ],
+          "answer": 1,
+          "why": "A computer does exactly what is written and nothing else. Cards that look clear to you can hide things you took for granted: which way the robot faces, how big a step is. Finding the missing piece is most of what a programmer does. If you guessed the robot was naughty, that is how it feels, but a robot never chooses to disobey."
+        },
+        {
+          "type": "play",
+          "pic": {
+            "k": "robot",
+            "size": 5,
+            "from": [
+              0,
+              4
+            ],
+            "goal": [
+              4,
+              0
+            ]
+          },
+          "do": "Use the arrow buttons to steer the robot from the bottom-left corner to the star. Say each step out loud as you press. Count how many presses the whole journey needs.",
+          "see": "The shortest way takes eight presses: four up and four across, such as up, up, up, up, right, right, right, right. Notice that the same arrow appears four times in a row. Writing the same press again and again is tiring and easy to get wrong. In the next session you will find a shorter way to say it."
+        },
+        {
+          "type": "know",
+          "title": "An algorithm is a list of exact steps",
+          "text": "An algorithm is a list of steps, in order, that gets a job done. A recipe is one. So is the way you wash your hands, and the way a kolam is drawn row by row. When an algorithm is written so exactly that a machine can follow it, we call it a program, and writing it is called coding.\n\nThree things matter. The steps must be in the right order. Each step must be clear enough that nothing is left to guess. And the list must end, so the job gets finished.\n\nThe word computer is older than the machines. For hundreds of years a computer was a person whose job was to work out numbers. Many of them were women. You will meet some of them in session 7.",
+          "unit": "math.position.position-words"
+        },
+        {
+          "type": "math",
+          "title": "Turns and steps",
+          "text": "A quarter turn is a quarter of a full circle. A full circle is 360 degrees, so a quarter turn is 90 degrees. Turning right and turning right again is two quarter turns, which makes a half turn: the robot faces the other way.",
+          "worked": [
+            {
+              "t": "Turn right, then turn right again",
+              "eq": "90 + 90 = 180"
+            },
+            {
+              "t": "Turn right four times in a row",
+              "eq": "4 × 90 = 360"
+            },
+            {
+              "t": "Forward 2, turn right, forward 4: how many squares did the robot walk in all?",
+              "eq": "2 + 4 = 6"
+            }
+          ],
+          "ask": [
+            {
+              "q": "The robot faces north. It turns right once, then left twice. Which way does it face now?",
+              "a": "West",
+              "hint": "Right is east. Left twice from east: north, then west."
+            },
+            {
+              "q": "How many right turns make the robot face the way it started, besides doing none?",
+              "a": "4",
+              "hint": "Each is a quarter of a full circle."
+            },
+            {
+              "q": "The robot needs 3 squares across and 2 squares up. What is the shortest number of forward steps, ignoring turns?",
+              "a": "5",
+              "hint": "3 + 2."
+            }
+          ]
+        },
+        {
+          "type": "people",
+          "who": "Muhammad ibn Musa al-Khwarizmi",
+          "when": "about 780 to about 850",
+          "where": "Baghdad, in the House of Wisdom",
+          "text": "He wrote clear step-by-step methods for doing sums and solving problems, and a book that explained to Arabic readers the Indian way of writing numbers with ten signs, including zero. When his book was translated into Latin, his name became \"Algoritmi\", and that is where our word algorithm comes from.",
+          "credit": "The number system he explained was made by Indian mathematicians over many centuries before him, and zero was used as a number in India. His book carried the idea across the world; it did not invent it."
+        },
+        {
+          "type": "notebook",
+          "prompt": "Draw your cards and write your best programme to reach the cup. Under it write one thing you took for granted that the robot did not know.",
+          "kind": "draw"
+        }
+      ]
+    },
+    {
+      "id": "repeat",
+      "n": 2,
+      "title": "Loops: say it once, do it many times",
+      "question": "Why does nobody write 'stamp' a hundred times? What is a shorter way to tell a computer to repeat?",
+      "minutes": 25,
+      "blocks": [
+        {
+          "type": "notice",
+          "text": "Look at the border of a sari, a kolam in front of a doorway, or the pattern on a bangle. The same shape comes again and again. The person who made it did not think up a new shape each time. She knew one small piece and a rule: do it again, then move along. That rule is what coders call a loop.",
+          "pic": {
+            "k": "draw",
+            "w": 120,
+            "h": 70,
+            "items": [
+              [
+                "dark",
+                "M20 26L30 40L20 54L10 40ZM47 26L57 40L47 54L37 40ZM74 26L84 40L74 54L64 40ZM101 26L111 40L101 54L91 40Z"
+              ],
+              [
+                "fill",
+                "M18.4 40A1.6 1.6 0 1 0 21.6 40A1.6 1.6 0 1 0 18.4 40ZM45.4 40A1.6 1.6 0 1 0 48.6 40A1.6 1.6 0 1 0 45.4 40ZM72.4 40A1.6 1.6 0 1 0 75.6 40A1.6 1.6 0 1 0 72.4 40ZM99.4 40A1.6 1.6 0 1 0 102.6 40A1.6 1.6 0 1 0 99.4 40Z"
+              ],
+              [
+                "thin",
+                "M4 62H116"
+              ]
+            ],
+            "text": [
+              [
+                60,
+                10,
+                "same shape, same shape, same shape"
+              ],
+              [
+                60,
+                68,
+                "a border drawn by a loop"
+              ]
+            ],
+            "caption": "A row of four identical diamonds with a dot in each, like the border of a kolam or a sari. The same shape repeats four times."
+          }
+        },
+        {
+          "type": "try",
+          "title": "A dance that repeats",
+          "need": "Paper, a pen, a few slips of paper for cards, and room to move.",
+          "steps": [
+            {
+              "t": "Invent a dance with four moves, for example clap, stamp, turn, jump. Write each on a card. This is one round."
+            },
+            {
+              "t": "Now the robot dance: your family stands up and does exactly what the cards say. To dance the round five times the long way, how many cards would you need to lay out? Count it before you start."
+            },
+            {
+              "t": "Make a repeat card. Lay the four cards in a box and write 'repeat 5 times' above it. Dance it again. Did the dance change? Did the number of cards change?",
+              "pic": {
+                "k": "draw",
+                "w": 120,
+                "h": 70,
+                "items": [
+                  [
+                    "paper",
+                    "M8 22H112V62H8Z"
+                  ],
+                  [
+                    "paper",
+                    "M14 28H34V56H14Z"
+                  ],
+                  [
+                    "paper",
+                    "M38 28H58V56H38Z"
+                  ],
+                  [
+                    "paper",
+                    "M62 28H82V56H62Z"
+                  ],
+                  [
+                    "paper",
+                    "M86 28H106V56H86Z"
+                  ],
+                  [
+                    "red",
+                    "M6 20H114"
+                  ]
+                ],
+                "text": [
+                  [
+                    24,
+                    44,
+                    "clap"
+                  ],
+                  [
+                    48,
+                    44,
+                    "stamp"
+                  ],
+                  [
+                    72,
+                    44,
+                    "turn"
+                  ],
+                  [
+                    96,
+                    44,
+                    "jump"
+                  ],
+                  [
+                    60,
+                    12,
+                    "repeat 4 times"
+                  ]
+                ],
+                "caption": "Four dance cards (clap, stamp, turn, jump) inside one long box labelled repeat 4 times, so the four cards are written only once."
+              }
+            },
+            {
+              "t": "Now a loop inside a loop. Make a new card: 'clap twice' as one card with 'repeat 2 times' over a clap, inside your big repeat. Dance it and listen for the claps."
+            },
+            {
+              "t": "Draw a border on paper using the rule: 'draw a diamond, move one hand-width right, repeat 6 times'. Count the cards you needed."
+            }
+          ],
+          "record": [
+            {
+              "k": "longWay",
+              "label": "Cards for 5 rounds written the long way",
+              "unit": "cards"
+            },
+            {
+              "k": "withLoop",
+              "label": "Cards when you use a repeat card (the four moves plus the repeat card)",
+              "unit": "cards"
+            },
+            {
+              "k": "diamonds",
+              "label": "Diamonds in your border",
+              "unit": "diamonds"
+            }
+          ]
+        },
+        {
+          "type": "predict",
+          "q": "A dance has 4 moves and is repeated 25 times. Written the long way it needs 100 cards. About how many cards does it need with a loop?",
+          "options": [
+            "100, a loop cannot save anything",
+            "About 5: the four moves and one repeat card",
+            "25"
+          ],
+          "answer": 1,
+          "why": "About five. The four moves are written once, and one more card says how many times. The dance is exactly the same dance, but the instructions are short, easy to read and easy to change: to dance it 30 times, you change one number. If you guessed 100, you were thinking of the long way, which is how things were written before anyone thought of loops."
+        },
+        {
+          "type": "play",
+          "pic": {
+            "k": "slider",
+            "label": "How many times the dance repeats",
+            "min": 1,
+            "max": 100,
+            "start": 4,
+            "unit": "times",
+            "show": [
+              {
+                "at": [
+                  1,
+                  3
+                ],
+                "say": "Only a few rounds. The long way is 4 to 12 cards. With a loop it is still about 5 cards."
+              },
+              {
+                "at": [
+                  4,
+                  12
+                ],
+                "say": "The long way is getting long. With a loop it is still about 5 cards: just the number changes."
+              },
+              {
+                "at": [
+                  13,
+                  40
+                ],
+                "say": "Writing the long way would fill many pages and one slip would be easy to miss. With a loop: about 5 cards."
+              },
+              {
+                "at": [
+                  41,
+                  100
+                ],
+                "say": "The long way is hundreds of cards. The loop is still about 5. This is why every programming language has loops."
+              }
+            ]
+          },
+          "do": "Slide the number of repeats up and down and read what it says about the long way and the loop.",
+          "see": "The loop stays about the same size however many times the dance repeats. That is the whole idea: a short list of instructions that do a very large amount of work."
+        },
+        {
+          "type": "know",
+          "title": "Loops, and the loop that never stops",
+          "text": "A loop is a short set of instructions with a number of times, or a rule for when to stop. 'Repeat 4 times: clap, stamp' is a loop. So is 'keep stirring until the sugar has gone'. The second kind stops when something is true instead of after a fixed number.\n\nA loop can go inside another loop. A kolam row repeats a shape, and the whole kolam repeats rows. Your clapping inside the big dance was a loop inside a loop.\n\nA loop that has no way to end is called an endless loop. A computer stuck in one just keeps doing the same thing and never finishes. People have it too: if you say 'Then what?' to every answer, you are in an endless loop.\n\nYour own body runs loops. Your breath and your heartbeat repeat all your life without anyone writing 'repeat' for them.",
+          "unit": "math.patterns.repeating-patterns"
+        },
+        {
+          "type": "math",
+          "title": "Which one will it be?",
+          "text": "Patterns that repeat let you find any item without listing them all. If red, blue, green repeats, the 1st is red, 2nd blue, 3rd green, 4th red again. To find the 50th, count how many full rounds fit and look at what is left over.",
+          "worked": [
+            {
+              "t": "The pattern has 3 items, so divide 50 by 3",
+              "eq": "50 ÷ 3 = 16 remainder 2"
+            },
+            {
+              "t": "16 full rounds, then 2 more items: the 2nd item is blue",
+              "eq": "the 50th is blue"
+            },
+            {
+              "t": "Check with a smaller number: the 5th. 5 ÷ 3 = 1 remainder 2",
+              "eq": "the 5th is blue too"
+            }
+          ],
+          "ask": [
+            {
+              "q": "The pattern clap, stamp, turn, jump repeats. What is the 30th move?",
+              "a": "stamp",
+              "hint": "30 ÷ 4 = 7 remainder 2, so it is the 2nd move."
+            },
+            {
+              "q": "Which move is the 100th?",
+              "a": "jump",
+              "hint": "100 ÷ 4 = 25 remainder 0, so the round has just finished: the last move."
+            },
+            {
+              "q": "A dance of 4 moves is repeated 25 times. How many moves does the dancer do in all?",
+              "a": "100",
+              "hint": "25 × 4."
+            }
+          ]
+        },
+        {
+          "type": "people",
+          "who": "Rani Siromoney and Gift Siromoney",
+          "when": "1970s",
+          "where": "Madras Christian College, Chennai",
+          "text": "They were mathematicians who asked whether the rules behind kolam patterns could be written as exact rules that a computer could follow. In the 1970s they and their colleagues wrote papers on how drawing kolams could be described with the kind of rules computer scientists call grammars. Rani Siromoney went on to teach and research computer science and mathematics in Chennai for many years.",
+          "credit": "The kolam rules were known by the women who drew them every morning, long before anyone wrote them down. The mathematicians learned from those drawings, and those women are the first programmers of the pattern."
+        },
+        {
+          "type": "history",
+          "title": "Cards that weave",
+          "text": "A loom has to lift different threads for each row of a cloth. In 1804 Joseph Marie Jacquard in France showed a loom that read holes in a row of stiff cards: a hole lets a thread through, no hole stops it, and the cards were strung in a long chain. The pattern was stored in the cards. Change the cards and the same loom wove a new pattern. Later, Charles Babbage planned to use the same kind of cards to give instructions to a calculating machine. You will meet that story again in session 7.",
+          "when": "1804"
+        },
+        {
+          "type": "notebook",
+          "prompt": "Write your dance as cards, with at least one loop. Draw the loop as a box. Then write how many cards you saved.",
+          "kind": "draw"
+        }
+      ]
+    },
+    {
+      "id": "binary",
+      "n": 3,
+      "title": "Two fingers up, two fingers down: counting in binary",
+      "question": "How can something that is only ever on or off write any number at all?",
+      "minutes": 30,
+      "blocks": [
+        {
+          "type": "notice",
+          "text": "Every computer, phone and calculator is made of tiny switches that are either on or off. There is nothing in between. Yet it can show a number like 13, or 5,000, or a whole film. The trick is that a row of on/off lamps can count, if each lamp is worth twice as much as the one to its right. Look at the five lamps in the picture. Which ones are on?",
+          "pic": {
+            "k": "draw",
+            "w": 120,
+            "h": 72,
+            "items": [
+              [
+                "thin",
+                "M10 30A8 8 0 1 0 26 30A8 8 0 1 0 10 30Z"
+              ],
+              [
+                "fill",
+                "M31 30A8 8 0 1 0 47 30A8 8 0 1 0 31 30Z"
+              ],
+              [
+                "fill",
+                "M52 30A8 8 0 1 0 68 30A8 8 0 1 0 52 30Z"
+              ],
+              [
+                "thin",
+                "M73 30A8 8 0 1 0 89 30A8 8 0 1 0 73 30Z"
+              ],
+              [
+                "fill",
+                "M94 30A8 8 0 1 0 110 30A8 8 0 1 0 94 30Z"
+              ]
+            ],
+            "text": [
+              [
+                18,
+                50,
+                "16"
+              ],
+              [
+                39,
+                50,
+                "8"
+              ],
+              [
+                60,
+                50,
+                "4"
+              ],
+              [
+                81,
+                50,
+                "2"
+              ],
+              [
+                102,
+                50,
+                "1"
+              ],
+              [
+                60,
+                66,
+                "lamp value"
+              ]
+            ],
+            "caption": "Five lamps with the values 16, 8, 4, 2 and 1. The lamps worth 8, 4 and 1 are on, so the number is 8 + 4 + 1 = 13."
+          }
+        },
+        {
+          "type": "try",
+          "title": "Count to 31 on one hand",
+          "need": "Your right hand, paper and a pen, and a friend or family member.",
+          "steps": [
+            {
+              "t": "Give each finger a value: thumb 16, first finger 8, middle finger 4, ring finger 2, little finger 1. A finger that is up counts. A finger that is folded does not.",
+              "pic": {
+                "k": "draw",
+                "w": 120,
+                "h": 72,
+                "items": [
+                  [
+                    "thin",
+                    "M10 30A8 8 0 1 0 26 30A8 8 0 1 0 10 30Z"
+                  ],
+                  [
+                    "fill",
+                    "M31 30A8 8 0 1 0 47 30A8 8 0 1 0 31 30Z"
+                  ],
+                  [
+                    "fill",
+                    "M52 30A8 8 0 1 0 68 30A8 8 0 1 0 52 30Z"
+                  ],
+                  [
+                    "thin",
+                    "M73 30A8 8 0 1 0 89 30A8 8 0 1 0 73 30Z"
+                  ],
+                  [
+                    "fill",
+                    "M94 30A8 8 0 1 0 110 30A8 8 0 1 0 94 30Z"
+                  ]
+                ],
+                "text": [
+                  [
+                    18,
+                    50,
+                    "16"
+                  ],
+                  [
+                    39,
+                    50,
+                    "8"
+                  ],
+                  [
+                    60,
+                    50,
+                    "4"
+                  ],
+                  [
+                    81,
+                    50,
+                    "2"
+                  ],
+                  [
+                    102,
+                    50,
+                    "1"
+                  ],
+                  [
+                    60,
+                    66,
+                    "lamp value"
+                  ]
+                ],
+                "caption": "Five lamps with the values 16, 8, 4, 2 and 1. The lamps worth 8, 4 and 1 are on, so the number is 8 + 4 + 1 = 13."
+              }
+            },
+            {
+              "t": "Make 13: put up the 8, the 4 and the 1 fingers, and fold the others. Check: 8 + 4 + 1 = 13."
+            },
+            {
+              "t": "Show 5, then 9, then 22 on your fingers. Write each as five 0s and 1s, with 1 for finger up and 0 for finger folded. Always start with the thumb."
+            },
+            {
+              "t": "Now the other way round. Ask your family member to show a number with their fingers while you look. Add up the values of the up fingers to find it."
+            },
+            {
+              "t": "Last, count from 0 to 10 on your fingers, slowly. Watch the pattern: which finger moves every time? Which moves least often?"
+            }
+          ],
+          "record": [
+            {
+              "k": "n5",
+              "label": "Your 5 written with 0s and 1s",
+              "unit": "code"
+            },
+            {
+              "k": "n22",
+              "label": "Your 22 written with 0s and 1s",
+              "unit": "code"
+            },
+            {
+              "k": "biggest",
+              "label": "The biggest number your one hand can make",
+              "unit": ""
+            }
+          ]
+        },
+        {
+          "type": "predict",
+          "q": "Five fingers can each be up or down. How many different numbers can one hand show, counting all-fingers-down as zero?",
+          "options": [
+            "10",
+            "25",
+            "32"
+          ],
+          "answer": 2,
+          "why": "Thirty-two, the numbers from 0 to 31. Each finger has two choices, and the choices multiply: 2 × 2 × 2 × 2 × 2 = 32. People often say 10 or 25 because they think of fingers as counters; here every finger is worth a different amount, so a few fingers go a long way."
+        },
+        {
+          "type": "play",
+          "pic": {
+            "k": "bits",
+            "n": 5
+          },
+          "do": "Tap the lamps to make any number from 0 to 31. Read which lamps are on. Then make 15, and then 16: what happens to the lamps when the number goes over 15?",
+          "see": "Each lamp is worth double the one on its right, so any number from 0 to 31 has exactly one way to be made. Going from 15 (01111) to 16 (10000) all the small lamps switch off and the next lamp up switches on, just like 99 to 100 in our usual numbers."
+        },
+        {
+          "type": "know",
+          "title": "Place value with two signs",
+          "text": "We usually count with ten signs, 0 to 9, and each place is worth ten times the one to its right: ones, tens, hundreds. That is called base ten. Binary uses only two signs, 0 and 1, and each place is worth two times the one to its right: 1, 2, 4, 8, 16, 32 and on.\n\nA single 0 or 1 is called a bit. Eight bits together are called a byte, and one byte can hold 256 different values, from 0 to 255.\n\nWhy do computers use binary? Because a switch has two states. It is easy and very reliable to make a switch that is clearly on or clearly off. It is much harder to make one that holds ten steady levels.\n\nBinary is not a better way to write numbers. It is a way that machines can do. People still count in tens, probably because we have ten fingers; other peoples have counted in fives, twelves, twenties and sixties.",
+          "unit": "math.number-sense.place-value"
+        },
+        {
+          "type": "math",
+          "title": "Doubling to 255",
+          "text": "Each lamp is twice the one before it. So lamps 1, 2, 4, 8, 16, 32, 64, 128 are the eight lamps of a byte. Turning on all eight gives the largest byte: one less than the next doubling.",
+          "worked": [
+            {
+              "t": "Write 13 as lamps worth 8, 4, 2, 1",
+              "eq": "8 + 4 + 0 + 1 = 13, so 1101"
+            },
+            {
+              "t": "Add all eight lamps of a byte",
+              "eq": "1 + 2 + 4 + 8 + 16 + 32 + 64 + 128 = 255"
+            },
+            {
+              "t": "Number of different bytes: two choices for each of 8 lamps",
+              "eq": "2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 = 256"
+            }
+          ],
+          "ask": [
+            {
+              "q": "Write 19 in lamps worth 16, 8, 4, 2, 1.",
+              "a": "10011",
+              "hint": "16 + 2 + 1 = 19."
+            },
+            {
+              "q": "What number is 11111?",
+              "a": "31",
+              "hint": "16 + 8 + 4 + 2 + 1."
+            },
+            {
+              "q": "What is 1010 in ordinary numbers?",
+              "a": "10",
+              "hint": "8 + 2."
+            }
+          ]
+        },
+        {
+          "type": "people",
+          "who": "Pingala",
+          "when": "uncertain; often placed between about 300 and 100 BCE, and perhaps earlier",
+          "where": "India",
+          "text": "Pingala wrote the Chandahshastra, a book about the metres of Sanskrit poetry. A line of verse is made of short sounds (laghu) and long sounds (guru). Pingala showed how to list every possible pattern of short and long syllables and how to find how many there are for a line of any length. Short and long are two signs, just like 0 and 1, and a line of n syllables has 2 × 2 × ... (n times) different patterns. His rules are written with a method of numbering that is very like binary counting.",
+          "credit": "The Chandahshastra came from a long tradition of poets, chanters and teachers who kept metres in memory. Later, in the 900s CE, a commentator named Halayudha explained Pingala's rules in great detail; his explanation includes a triangle of numbers that Europeans later called Pascal's triangle."
+        },
+        {
+          "type": "history",
+          "title": "Binary meets the machine",
+          "text": "In 1703 the German thinker Gottfried Wilhelm Leibniz published a paper on counting with only 0 and 1, and he wrote that it could be done with a machine. It took more than two hundred years for the idea to be built in switches. Some early electronic machines, such as ENIAC in 1945, still counted in tens, but designs from that time onward, such as the EDVAC plan, used binary because on and off is the easiest thing to build. Today a phone has billions of tiny switches.",
+          "when": "1703 to today"
+        },
+        {
+          "type": "notebook",
+          "prompt": "Draw your hand with five numbers on the fingers and show how you make 13 and 22. Then write your own birthday date in binary: day and month, each in lamps.",
+          "kind": "draw"
+        }
+      ]
+    },
+    {
+      "id": "pixels",
+      "n": 4,
+      "title": "Pictures made of numbers",
+      "question": "A photo on a phone is just numbers. How can a list of numbers draw a face?",
+      "minutes": 35,
+      "blocks": [
+        {
+          "type": "notice",
+          "text": "Look closely at a photo in a newspaper with a magnifying glass, or a printed ad. The picture falls apart into tiny dots. A screen does the same with tiny squares of light called pixels. Any picture can be broken into a grid of squares, and each square can be described with a number. A heart is eight columns and eight rows. Which squares are dark?",
+          "pic": {
+            "k": "draw",
+            "w": 120,
+            "h": 96,
+            "items": [
+              [
+                "thin",
+                "M20 6V86M30 6V86M40 6V86M50 6V86M60 6V86M70 6V86M80 6V86M90 6V86M100 6V86M20 6H100M20 16H100M20 26H100M20 36H100M20 46H100M20 56H100M20 66H100M20 76H100M20 86H100"
+              ],
+              [
+                "dark",
+                "M30 16H40V26H30ZM40 16H50V26H40ZM70 16H80V26H70ZM80 16H90V26H80ZM20 26H30V36H20ZM30 26H40V36H30ZM40 26H50V36H40ZM50 26H60V36H50ZM60 26H70V36H60ZM70 26H80V36H70ZM80 26H90V36H80ZM90 26H100V36H90ZM20 36H30V46H20ZM30 36H40V46H30ZM40 36H50V46H40ZM50 36H60V46H50ZM60 36H70V46H60ZM70 36H80V46H70ZM80 36H90V46H80ZM90 36H100V46H90ZM30 46H40V56H30ZM40 46H50V56H40ZM50 46H60V56H50ZM60 46H70V56H60ZM70 46H80V56H70ZM80 46H90V56H80ZM40 56H50V66H40ZM50 56H60V66H50ZM60 56H70V66H60ZM70 56H80V66H70ZM50 66H60V76H50ZM60 66H70V76H60Z"
+              ]
+            ],
+            "text": [
+              [
+                25.0,
+                91,
+                "A"
+              ],
+              [
+                35.0,
+                91,
+                "B"
+              ],
+              [
+                45.0,
+                91,
+                "C"
+              ],
+              [
+                55.0,
+                91,
+                "D"
+              ],
+              [
+                65.0,
+                91,
+                "E"
+              ],
+              [
+                75.0,
+                91,
+                "F"
+              ],
+              [
+                85.0,
+                91,
+                "G"
+              ],
+              [
+                95.0,
+                91,
+                "H"
+              ],
+              [
+                14,
+                12.0,
+                "1"
+              ],
+              [
+                14,
+                22.0,
+                "2"
+              ],
+              [
+                14,
+                32.0,
+                "3"
+              ],
+              [
+                14,
+                42.0,
+                "4"
+              ],
+              [
+                14,
+                52.0,
+                "5"
+              ],
+              [
+                14,
+                62.0,
+                "6"
+              ],
+              [
+                14,
+                72.0,
+                "7"
+              ],
+              [
+                14,
+                82.0,
+                "8"
+              ]
+            ],
+            "caption": "An eight by eight grid with squares filled in to make a heart. Columns are lettered A to H, rows are numbered 1 to 8."
+          }
+        },
+        {
+          "type": "try",
+          "title": "Send a picture by numbers",
+          "need": "Squared paper (or ruler and pencil), a pencil, a friend or a family member, and a pen for numbers.",
+          "steps": [
+            {
+              "t": "On squared paper make an 8 by 8 grid. Colour in squares to make a simple shape: a letter, a flower, a fish. Do not show it to anyone."
+            },
+            {
+              "t": "Describe it with numbers, row by row. Write 1 for a dark square and 0 for a white one. Eight numbers per row, eight rows. Cover your drawing.",
+              "pic": {
+                "k": "draw",
+                "w": 120,
+                "h": 70,
+                "items": [
+                  [
+                    "thin",
+                    "M20 10V20M30 10V20M40 10V20M50 10V20M60 10V20M70 10V20M80 10V20M90 10V20M100 10V20M20 10H100M20 20H100"
+                  ],
+                  [
+                    "dark",
+                    "M40 10H50V20H40ZM50 10H60V20H50ZM60 10H70V20H60Z"
+                  ]
+                ],
+                "text": [
+                  [
+                    25,
+                    34,
+                    "0"
+                  ],
+                  [
+                    35,
+                    34,
+                    "0"
+                  ],
+                  [
+                    45,
+                    34,
+                    "1"
+                  ],
+                  [
+                    55,
+                    34,
+                    "1"
+                  ],
+                  [
+                    65,
+                    34,
+                    "1"
+                  ],
+                  [
+                    75,
+                    34,
+                    "0"
+                  ],
+                  [
+                    85,
+                    34,
+                    "0"
+                  ],
+                  [
+                    95,
+                    34,
+                    "0"
+                  ],
+                  [
+                    60,
+                    52,
+                    "shortcut: 2 white, 3 black, 3 white"
+                  ]
+                ],
+                "caption": "One row of eight squares: two white, three black, three white. Written as 0s and 1s it is 00111000. The shortcut writes just 2, 3, 3."
+              }
+            },
+            {
+              "t": "Give only the number list to your friend, with an empty 8 by 8 grid. They colour a square dark where they see a 1. Now compare. Did the picture arrive?"
+            },
+            {
+              "t": "Make the list shorter. Instead of 00111000 write how many white, how many black, how many white: 2, 3, 3. Do this for every row and count the numbers you now need."
+            },
+            {
+              "t": "Find an error: change one number in the list on purpose and ask your friend to draw it. Did they find the mistake?"
+            }
+          ],
+          "record": [
+            {
+              "k": "plain",
+              "label": "Numbers you wrote the plain way (8 rows of 8)",
+              "unit": "numbers"
+            },
+            {
+              "k": "short",
+              "label": "Numbers with the shortcut",
+              "unit": "numbers"
+            },
+            {
+              "k": "picture",
+              "label": "Did your friend's picture match? (yes, nearly, no)",
+              "unit": ""
+            }
+          ]
+        },
+        {
+          "type": "predict",
+          "q": "An 8 by 8 picture with only black and white squares needs 64 ones and zeros. A colour photo of 1,000 by 1,000 squares needs many more. About how many squares is that?",
+          "options": [
+            "About 10,000",
+            "About 1,000,000",
+            "About 100 million"
+          ],
+          "answer": 1,
+          "why": "One million. 1,000 × 1,000 = 1,000,000 squares. Each colour square needs even more numbers than a black and white one, usually three: how much red, green and blue, each from 0 to 255. If you guessed less, picture how many squares there are across and down, and multiply."
+        },
+        {
+          "type": "play",
+          "pic": {
+            "k": "anim",
+            "w": 120,
+            "h": 96,
+            "items": [
+              [
+                "thin",
+                "M20 6V86M30 6V86M40 6V86M50 6V86M60 6V86M70 6V86M80 6V86M90 6V86M100 6V86M20 6H100M20 16H100M20 26H100M20 36H100M20 46H100M20 56H100M20 66H100M20 76H100M20 86H100"
+              ],
+              [
+                "dark",
+                "M30 16H40V26H30ZM40 16H50V26H40ZM70 16H80V26H70ZM80 16H90V26H80ZM20 26H30V36H20ZM30 26H40V36H30ZM40 26H50V36H40ZM50 26H60V36H50ZM60 26H70V36H60ZM70 26H80V36H70ZM80 26H90V36H80ZM90 26H100V36H90ZM20 36H30V46H20ZM30 36H40V46H30ZM40 36H50V46H40ZM50 36H60V46H50ZM60 36H70V46H60ZM70 36H80V46H70ZM80 36H90V46H80ZM90 36H100V46H90ZM30 46H40V56H30ZM40 46H50V56H40ZM50 46H60V56H50ZM60 46H70V56H60ZM70 46H80V56H70ZM80 46H90V56H80ZM40 56H50V66H40ZM50 56H60V66H50ZM60 56H70V66H60ZM70 56H80V66H70ZM50 66H60V76H50ZM60 66H70V76H60Z"
+              ],
+              [
+                "red",
+                "M20 11H100"
+              ]
+            ],
+            "text": [
+              [
+                25.0,
+                91,
+                "A"
+              ],
+              [
+                35.0,
+                91,
+                "B"
+              ],
+              [
+                45.0,
+                91,
+                "C"
+              ],
+              [
+                55.0,
+                91,
+                "D"
+              ],
+              [
+                65.0,
+                91,
+                "E"
+              ],
+              [
+                75.0,
+                91,
+                "F"
+              ],
+              [
+                85.0,
+                91,
+                "G"
+              ],
+              [
+                95.0,
+                91,
+                "H"
+              ],
+              [
+                14,
+                12.0,
+                "1"
+              ],
+              [
+                14,
+                22.0,
+                "2"
+              ],
+              [
+                14,
+                32.0,
+                "3"
+              ],
+              [
+                14,
+                42.0,
+                "4"
+              ],
+              [
+                14,
+                52.0,
+                "5"
+              ],
+              [
+                14,
+                62.0,
+                "6"
+              ],
+              [
+                14,
+                72.0,
+                "7"
+              ],
+              [
+                14,
+                82.0,
+                "8"
+              ]
+            ],
+            "caption": "The same heart grid. A red line sweeps down the rows, one row at a time, reading each square as black or white.",
+            "moves": [
+              {
+                "item": 2,
+                "path": "M20 11V80",
+                "dur": 6,
+                "loop": true
+              }
+            ]
+          },
+          "do": "Watch the red line read the heart one row at a time. Say each row in 0s and 1s as the line goes down.",
+          "see": "A computer reads a picture just like this, line by line. Row 3 is eight dark squares: 11111111. Row 1 is empty: 00000000. A rule for a whole screen is just the same, only with more rows and more squares."
+        },
+        {
+          "type": "know",
+          "title": "Pixels, and how a number becomes colour",
+          "text": "A picture on a screen is a grid of tiny squares called pixels. A black and white picture needs one bit for each pixel: 1 for dark, 0 for light. A colour picture gives each pixel three numbers from 0 to 255: how much red light, how much green light and how much blue light. Mixing the three lights at different strengths gives every colour you see on a phone.\n\nA photo with a million pixels is therefore three million numbers. To save space, computers use shortcuts like the one you made: instead of 0,0,1,1,1,0,0,0 they store '2 white, 3 black, 3 white'. Fax machines used this idea for many years.\n\nLetters are numbers too. Each letter is given a number and the computer stores the number. A standard called Unicode gives a number to the letters of Tamil, Telugu, Malayalam, Kannada, Devanagari, Bengali and many other scripts, so one phone can write all of them. Long before, the mathematician Aryabhata, who was born in 476 CE, wrote numbers using the letters of the Sanskrit alphabet in his book the Aryabhatiya.",
+          "unit": "math.position.position-words"
+        },
+        {
+          "type": "math",
+          "title": "A grid has names for its squares",
+          "text": "In maths a square on a grid can be named by its column and row, like A3 or (1, 3). This is the same idea as the coordinates you meet on a map. Two numbers are enough to say exactly where something is, and a computer uses them to place every pixel.",
+          "worked": [
+            {
+              "t": "The heart picture has 8 columns and 8 rows",
+              "eq": "8 × 8 = 64 squares"
+            },
+            {
+              "t": "Each square needs one bit, and 8 bits make one byte",
+              "eq": "64 ÷ 8 = 8 bytes"
+            },
+            {
+              "t": "A photo with 1,000 columns and 1,000 rows, three bytes for each square",
+              "eq": "1,000 × 1,000 × 3 = 3,000,000 bytes"
+            }
+          ],
+          "ask": [
+            {
+              "q": "In your 8 by 8 grid, what is the name of the square in the 3rd column and 5th row?",
+              "a": "C5",
+              "hint": "Columns are lettered, the third letter is C."
+            },
+            {
+              "q": "How many squares are in a grid 10 across and 6 down?",
+              "a": "60",
+              "hint": "10 × 6."
+            },
+            {
+              "q": "A row reads 1,1,0,0,0,1,1,1. How would you write it as white, black, white lengths, starting with the dark squares?",
+              "a": "2, 3, 3",
+              "hint": "Two dark, three white, three dark."
+            }
+          ]
+        },
+        {
+          "type": "history",
+          "title": "Pictures before computers",
+          "text": "People were making grid pictures long before screens. Kasuti embroidery in Karnataka counts threads of the cloth to place every stitch in a pattern. A kolam starts from a grid of dots. Cross-stitch and tile floors do the same. Most of this work was done by women, and they worked out how to turn a picture into counted squares by hand.\n\nThe first digital photograph is usually said to be a scan of a baby, made in 1957 in the United States by a team led by Russell Kirsch. It was a very small grid, only a couple of hundred squares across, in black, white and greys.",
+          "when": "from long ago to 1957"
+        },
+        {
+          "type": "people",
+          "who": "Russell Kirsch and his team",
+          "when": "1957",
+          "where": "National Bureau of Standards, United States",
+          "text": "Kirsch's team built a machine that turned a photo into numbers so that a computer could store it. Their first picture was of Kirsch's baby son, Walden. It is about 176 squares across and 176 down. Today's phone photos have thousands of squares across.",
+          "credit": "Kasuti workers, weavers and kolam makers had been turning pictures into counted squares for centuries before. The scanner's team added the machine."
+        },
+        {
+          "type": "notebook",
+          "prompt": "Stick or draw your 8 by 8 picture and write its number list beside it. Then draw a second picture of your own, and write its list in the shortcut way.",
+          "kind": "draw"
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "n": 5,
+      "title": "Rules, choices and a score that changes",
+      "question": "How does a computer decide what to do, and how does it remember a score?",
+      "minutes": 30,
+      "blocks": [
+        {
+          "type": "notice",
+          "text": "You make decisions with 'if' all day. If it is raining, take the umbrella. If the dal is hot, wait. A computer decides the same way. A program is mostly a list of questions that can only be answered yes or no, with an instruction for each answer. Look at the picture. Can you think of three 'if' rules your family follows at home?",
+          "pic": {
+            "k": "draw",
+            "w": 120,
+            "h": 80,
+            "items": [
+              [
+                "paper",
+                "M30 4H90V20H30Z"
+              ],
+              [
+                "cut",
+                "M60 20L60 34M61.2 31.7L60 34L58.8 31.7"
+              ],
+              [
+                "paper",
+                "M6 48H54V68H6Z"
+              ],
+              [
+                "paper",
+                "M66 48H114V68H66Z"
+              ],
+              [
+                "cut",
+                "M52 36L30 48M32.6 48.0L30 48L31.4 45.8"
+              ],
+              [
+                "cut",
+                "M68 36L90 48M88.6 45.8L90 48L87.4 48.0"
+              ]
+            ],
+            "text": [
+              [
+                60,
+                13,
+                "is it raining?"
+              ],
+              [
+                22,
+                40,
+                "yes"
+              ],
+              [
+                98,
+                40,
+                "no"
+              ],
+              [
+                30,
+                60,
+                "umbrella"
+              ],
+              [
+                90,
+                60,
+                "just go"
+              ]
+            ],
+            "caption": "A small decision picture. A box asks 'is it raining?'. An arrow marked yes leads to 'umbrella'. An arrow marked no leads to 'just go'."
+          }
+        },
+        {
+          "type": "try",
+          "title": "The decision game",
+          "need": "Ten slips of paper numbered 1 to 10, a pen, and a helper who draws slips from a pile.",
+          "steps": [
+            {
+              "t": "Write the rules on a page. Rule 1: if the number is even, clap. Rule 2: if the number is more than 6, stamp. If neither rule applies, nod. A number can follow both rules at once."
+            },
+            {
+              "t": "Write 'score' on a page and 0 beside it. This is a variable: a labelled box that holds a number that changes. Rule 3: each clap adds 2 to the score and each stamp adds 1."
+            },
+            {
+              "t": "You are the computer. Your helper turns over a slip. Follow the rules exactly, act them out, and cross out the old score and write the new one."
+            },
+            {
+              "t": "Do all ten slips, each once, in any order. Write down your final score and how many times you nodded."
+            },
+            {
+              "t": "Now break the rules. Ask the family: what should happen if the slip says 0? Or 11? Or 6 and a half? Add one new rule for a case the first rules do not cover."
+            }
+          ],
+          "record": [
+            {
+              "k": "finalScore",
+              "label": "Your final score after all ten slips",
+              "unit": "points"
+            },
+            {
+              "k": "nods",
+              "label": "How many times you nodded",
+              "unit": "times"
+            }
+          ]
+        },
+        {
+          "type": "predict",
+          "q": "One of these cards makes you clap and stamp at the same time. Which?",
+          "options": [
+            "6",
+            "8",
+            "9"
+          ],
+          "answer": 1,
+          "why": "Eight. It is even, so clap. It is more than 6, so stamp. Six is even but not more than 6, so only a clap. Nine is more than 6 but odd, so only a stamp. When two questions are both answered yes, a computer follows both rules."
+        },
+        {
+          "type": "play",
+          "pic": {
+            "k": "slider",
+            "label": "The number on the card",
+            "min": 1,
+            "max": 10,
+            "start": 8,
+            "unit": "",
+            "show": [
+              {
+                "at": [
+                  1,
+                  1
+                ],
+                "say": "Card 1: nod. Score goes up by 0."
+              },
+              {
+                "at": [
+                  2,
+                  2
+                ],
+                "say": "Card 2: clap. Score goes up by 2."
+              },
+              {
+                "at": [
+                  3,
+                  3
+                ],
+                "say": "Card 3: nod. Score goes up by 0."
+              },
+              {
+                "at": [
+                  4,
+                  4
+                ],
+                "say": "Card 4: clap. Score goes up by 2."
+              },
+              {
+                "at": [
+                  5,
+                  5
+                ],
+                "say": "Card 5: nod. Score goes up by 0."
+              },
+              {
+                "at": [
+                  6,
+                  6
+                ],
+                "say": "Card 6: clap. Score goes up by 2."
+              },
+              {
+                "at": [
+                  7,
+                  7
+                ],
+                "say": "Card 7: stamp. Score goes up by 1."
+              },
+              {
+                "at": [
+                  8,
+                  8
+                ],
+                "say": "Card 8: clap and stamp. Score goes up by 3."
+              },
+              {
+                "at": [
+                  9,
+                  9
+                ],
+                "say": "Card 9: stamp. Score goes up by 1."
+              },
+              {
+                "at": [
+                  10,
+                  10
+                ],
+                "say": "Card 10: clap and stamp. Score goes up by 3."
+              }
+            ]
+          },
+          "do": "Slide to each number from 1 to 10 and see what the rules do and how much the score goes up. Add up all ten.",
+          "see": "The score added up over all ten cards is 14. If your final score was different, the rules were followed differently somewhere, and that is a bug to find. It is hard to see the bug in your head and easy to find it by slowing down and writing each step."
+        },
+        {
+          "type": "know",
+          "title": "If, else, and a box that holds a number",
+          "text": "A condition is a question with only two answers: yes (true) or no (false). 'Is the number even?' is a condition. 'Is it more than 6?' is another. An if rule says: if this is true, do that. An else rule says what to do when it is not true.\n\nTwo conditions can be joined. 'Even and more than 6' is true only when both are true. 'Even or more than 6' is true when at least one is true.\n\nA variable is a name for a box that holds something that can change: a score, a count, a name. 'Score' started at 0 and went up. The computer remembers the number, until you or a rule change it.\n\nA program is built from these small pieces: steps in order, loops, conditions and variables. Games, apps and robots are all made of them, only in far larger numbers.",
+          "unit": "math.logic.puzzles"
+        },
+        {
+          "type": "math",
+          "title": "Counting with 'and' and 'or'",
+          "text": "Among the numbers 1 to 10, the rules sort every number into groups. You can count the groups to check your game.",
+          "worked": [
+            {
+              "t": "Even numbers among 1 to 10: 2, 4, 6, 8, 10",
+              "eq": "5 numbers"
+            },
+            {
+              "t": "More than 6: 7, 8, 9, 10",
+              "eq": "4 numbers"
+            },
+            {
+              "t": "Both even and more than 6: 8, 10",
+              "eq": "2 numbers"
+            },
+            {
+              "t": "Either one (even or more than 6), not counting twice: 5 + 4 − 2",
+              "eq": "7 numbers"
+            },
+            {
+              "t": "Neither (the nods): 10 − 7",
+              "eq": "3 numbers"
+            }
+          ],
+          "ask": [
+            {
+              "q": "What is the total score if the rules were: clap adds 2, stamp adds 1, over all ten cards?",
+              "a": "14",
+              "hint": "5 claps give 10, 4 stamps give 4."
+            },
+            {
+              "q": "Which cards make you nod?",
+              "a": "1, 3, 5",
+              "hint": "Odd and not more than 6."
+            },
+            {
+              "q": "If a new rule says: if the number is more than 8, also spin. How many cards make you spin?",
+              "a": "2",
+              "hint": "9 and 10."
+            }
+          ]
+        },
+        {
+          "type": "people",
+          "who": "Panini",
+          "when": "about the 5th to 4th century BCE (scholars give different dates)",
+          "where": "Shalatura, in the Gandhara region, in present-day Pakistan",
+          "text": "Panini wrote the Ashtadhyayi, which sets out the grammar of Sanskrit in about four thousand very short rules. The rules work like a set of instructions: a rule applies when certain conditions are true, and rules can make other rules apply. With them a person can build correct words and sentences from roots and endings. Some computer scientists have pointed to its method as one of the earliest examples of a formal rule system.",
+          "credit": "Panini built on grammar scholars before him, whom he names in his own book, and later teachers such as Katyayana and Patanjali explained and extended his work. Teachers across India carried the book in memory for centuries. Few women grammarians are named in the records that survive; ask your family who taught you your own language first."
+        },
+        {
+          "type": "history",
+          "title": "True and false, and a teacher with string",
+          "text": "In 1854 George Boole of England published a book showing that reasoning with yes and no, and with 'and', 'or' and 'not', could be done like arithmetic. Today every computer uses Boole's logic. His wife, Mary Everest Boole (1832 to 1916), was a mathematician and teacher who devised ways for children to see maths with their hands, including pictures made by stitching string between holes in a card. She also wrote about how to teach.",
+          "when": "1854"
+        },
+        {
+          "type": "notebook",
+          "prompt": "Write your three if rules from home. Then write your own game rules for the cards, with a score, and play three rounds.",
+          "kind": "write"
+        }
+      ]
+    },
+    {
+      "id": "bugs",
+      "n": 6,
+      "title": "Bugs: how to find what went wrong",
+      "question": "My program does the wrong thing and I cannot see why. How do I hunt down the mistake?",
+      "minutes": 30,
+      "blocks": [
+        {
+          "type": "notice",
+          "text": "Every person who writes a program makes mistakes, even the best ones. Mistakes in a program are called bugs, and finding and fixing them is called debugging. Look at the picture. The robot follows every card exactly, and still stops one square short of the door. Nothing is wrong with the robot. One number in the instructions is wrong.",
+          "pic": {
+            "k": "anim",
+            "w": 120,
+            "h": 80,
+            "items": [
+              [
+                "thin",
+                "M20 8V72M36 8V72M52 8V72M68 8V72M84 8V72M100 8V72M20 8H100M20 24H100M20 40H100M20 56H100M20 72H100"
+              ],
+              [
+                "fill",
+                "M84 8H100V24H84Z"
+              ],
+              [
+                "fold",
+                "M28 64L28 32L92 32L92 16"
+              ],
+              [
+                "red",
+                "M24.5 64A3.5 3.5 0 1 0 31.5 64A3.5 3.5 0 1 0 24.5 64Z"
+              ]
+            ],
+            "text": [
+              [
+                28,
+                77,
+                "start"
+              ],
+              [
+                92,
+                5,
+                "door"
+              ],
+              [
+                76,
+                45,
+                "stops here"
+              ]
+            ],
+            "caption": "The grid from session 1. The dotted line is the way to the door. The red dot, the robot, follows the cards but its instruction for the long middle part says forward 3 instead of forward 4, so it stops one square short of the corner.",
+            "moves": [
+              {
+                "item": 3,
+                "path": "M28 64L28 32L76 32",
+                "dur": 5,
+                "loop": true
+              }
+            ]
+          }
+        },
+        {
+          "type": "try",
+          "title": "Hunt the bug",
+          "need": "Slips of paper for cards, a pen, a cup or a cushion as the goal, a helper (the bug maker), a toy or a pet to explain things to, and a clear floor.",
+          "steps": [
+            {
+              "t": "Write a six card dance: forward 3, turn right, forward 2, turn left, forward 2, bow. Test it once so you know where the dance ends. Mark the spot.",
+              "pic": {
+                "k": "draw",
+                "w": 120,
+                "h": 60,
+                "items": [
+                  [
+                    "paper",
+                    "M4 12H21V42H4Z"
+                  ],
+                  [
+                    "paper",
+                    "M23 12H40V42H23Z"
+                  ],
+                  [
+                    "paper",
+                    "M42 12H59V42H42Z"
+                  ],
+                  [
+                    "paper",
+                    "M61 12H78V42H61Z"
+                  ],
+                  [
+                    "paper",
+                    "M80 12H97V42H80Z"
+                  ],
+                  [
+                    "paper",
+                    "M99 12H116V42H99Z"
+                  ],
+                  [
+                    "red",
+                    "M42 8L42 46"
+                  ]
+                ],
+                "text": [
+                  [
+                    12.5,
+                    28,
+                    "F3"
+                  ],
+                  [
+                    31.5,
+                    28,
+                    "R"
+                  ],
+                  [
+                    50.5,
+                    28,
+                    "F2"
+                  ],
+                  [
+                    69.5,
+                    28,
+                    "L"
+                  ],
+                  [
+                    88.5,
+                    28,
+                    "F2"
+                  ],
+                  [
+                    107.5,
+                    28,
+                    "bow"
+                  ],
+                  [
+                    60,
+                    56,
+                    "F = forward, R = right, L = left"
+                  ]
+                ],
+                "caption": "Six cards in a row: forward 3, turn right, forward 2, turn left, forward 2, bow. A red line marks where a bug could be hiding."
+              }
+            },
+            {
+              "t": "Now close your eyes. Your helper puts in two bugs: they swap two cards, and change one number. They do not say which."
+            },
+            {
+              "t": "Run the dance. It ends in the wrong place. Do NOT guess. Run it again one card at a time, and mark the floor after each card. Compare each mark with the marks from the correct dance."
+            },
+            {
+              "t": "Find where the paths first part. The card just before is where the bug is hiding. Fix it and test again. Count how many test runs you needed."
+            },
+            {
+              "t": "Say your cards out loud to a toy or a pet, one by one, as if they cannot see anything. Programmers do this: explaining slowly often shows the mistake."
+            }
+          ],
+          "record": [
+            {
+              "k": "bugKind1",
+              "label": "What was the first bug? (wrong order, wrong number, missing step)",
+              "unit": ""
+            },
+            {
+              "k": "tests",
+              "label": "How many test runs did you need to fix both bugs?",
+              "unit": "runs"
+            }
+          ]
+        },
+        {
+          "type": "predict",
+          "q": "A dance of eight cards ends in the wrong place. What is the quickest way to find the bug?",
+          "options": [
+            "Rewrite all eight cards from the start",
+            "Run it one card at a time and see where it first goes wrong",
+            "Ask a friend to guess"
+          ],
+          "answer": 1,
+          "why": "Run it one card at a time. The first card where the real path parts from the path you wanted is where the bug is, or just before it. Rewriting everything might make new bugs, and guessing is slow. If you picked the first, many people do, because rewriting feels safe, but it throws away the seven cards that were right."
+        },
+        {
+          "type": "play",
+          "pic": {
+            "k": "anim",
+            "w": 120,
+            "h": 80,
+            "items": [
+              [
+                "thin",
+                "M20 8V72M36 8V72M52 8V72M68 8V72M84 8V72M100 8V72M20 8H100M20 24H100M20 40H100M20 56H100M20 72H100"
+              ],
+              [
+                "fill",
+                "M84 8H100V24H84Z"
+              ],
+              [
+                "fold",
+                "M28 64L28 32L92 32L92 16"
+              ],
+              [
+                "red",
+                "M24.5 64A3.5 3.5 0 1 0 31.5 64A3.5 3.5 0 1 0 24.5 64Z"
+              ]
+            ],
+            "text": [
+              [
+                28,
+                77,
+                "start"
+              ],
+              [
+                92,
+                5,
+                "door"
+              ],
+              [
+                76,
+                45,
+                "stops here"
+              ]
+            ],
+            "caption": "The grid from session 1. The dotted line is the way to the door. The red dot, the robot, follows the cards but its instruction for the long middle part says forward 3 instead of forward 4, so it stops one square short of the corner.",
+            "moves": [
+              {
+                "item": 3,
+                "path": "M28 64L28 32L76 32",
+                "dur": 5,
+                "loop": true
+              }
+            ]
+          },
+          "do": "Watch the red dot. It is the robot. It follows the cards but stops short. Which card would you change, and to what?",
+          "see": "The cards said forward 3 on the long row, but the row needs forward 4. This kind of bug, one too few or one too many, is the most common in all of programming. Fixing it means changing one number, and then running the whole thing again to check nothing else broke."
+        },
+        {
+          "type": "know",
+          "title": "Four kinds of bug, and ways to catch them",
+          "text": "Bugs mostly come in a few kinds. The cards may be in the wrong order. A step may be missing. A number may be a little wrong. Or an instruction may be unclear, so it means one thing to you and another to the machine.\n\nWays to find them: run the program one step at a time. Change only one thing at a time, so you know what fixed it. Write down what you expected next to what happened. Explain each step aloud to someone, or to a toy. Test small pieces first before the whole. Ask someone else to read it, because a fresh pair of eyes sees what yours skip.\n\nA bug does not mean you are bad at coding. It means you are coding. Experts spend a large part of their time finding bugs, and they are glad when they find one, because a bug that is found cannot surprise anyone later."
+        },
+        {
+          "type": "math",
+          "title": "One too many, one too few",
+          "text": "The fence post problem: 10 fence posts in a row have 9 gaps between them, not 10. Counting gaps instead of posts, or the other way round, is an off by one bug. Check by drawing a small case.",
+          "worked": [
+            {
+              "t": "Posts in a row: 10",
+              "eq": "gaps = 10 − 1 = 9"
+            },
+            {
+              "t": "Count from 3 to 7, including both",
+              "eq": "7 − 3 + 1 = 5 numbers"
+            },
+            {
+              "t": "Five children stand in a line holding hands",
+              "eq": "hands joined = 5 − 1 = 4"
+            }
+          ],
+          "ask": [
+            {
+              "q": "Eight children in a line. How many gaps between neighbours?",
+              "a": "7",
+              "hint": "One fewer than the number of children."
+            },
+            {
+              "q": "A loop says 'repeat while the counter goes from 1 to 10'. How many times does it run?",
+              "a": "10",
+              "hint": "1, 2, ... 10 including both ends."
+            },
+            {
+              "q": "A rope has 12 knots in a line. How many pieces of rope between them?",
+              "a": "11",
+              "hint": "One fewer."
+            }
+          ]
+        },
+        {
+          "type": "people",
+          "who": "Grace Hopper",
+          "when": "1906 to 1992",
+          "where": "United States Navy and Harvard, then business computers",
+          "text": "Grace Hopper was a mathematician who joined the United States Navy in World War II and programmed the Harvard Mark I computer. In 1952 she wrote a program called a compiler, which turned instructions written in something close to words into the numbers a machine uses. Before that, programmers wrote the numbers by hand. She pushed for programs to be written in plain words, which led to the language COBOL, used for banks and governments. She worked all her life to make programming easier for more people.",
+          "credit": "Others worked on COBOL's design too, among them Jean Sammet, who is named in the record. Many people at the time doubted that machines could work from words. She showed that they could be made to."
+        },
+        {
+          "type": "history",
+          "title": "The famous moth",
+          "text": "In September 1947, the team working on the Harvard Mark II computer in the United States found a real moth stuck in one of its relays, which are small electric switches. They taped it into the logbook and wrote beside it that it was the first actual case of a bug being found. The word bug for a fault in a machine was already in use among engineers, so the joke was that this time it was a real insect. The moth is in a museum in the United States. The moth, of course, was someone whose life ended there, and the people who taped it in were not being unkind: they wanted to remember what stopped the machine.",
+          "when": "1947"
+        },
+        {
+          "type": "open",
+          "q": "Could a program ever be completely free of bugs, and could we ever be sure?",
+          "views": [
+            {
+              "who": "Alan Turing, 1936",
+              "view": "He showed that there can be no single checker that can look at any program and always tell whether it will finish or run forever. So no tool can check every possible program."
+            },
+            {
+              "who": "Edsger Dijkstra, a Dutch computer scientist",
+              "view": "He wrote in about 1970 that testing can show that bugs are present but never that none are left. He argued programs should be built so that they can be proved correct, which people can do for small and careful programs."
+            },
+            {
+              "who": "Engineers who build safety software today",
+              "view": "They test very carefully, check each other's work, and prove small, important parts correct. They say a bug-free program is possible for small tasks and hard to be sure of for large ones."
+            }
+          ]
+        },
+        {
+          "type": "notebook",
+          "prompt": "Write the story of a bug you found, in a dance or anything else, in three lines: what I expected, what happened, what I changed.",
+          "kind": "write"
+        }
+      ]
+    },
+    {
+      "id": "first",
+      "n": 7,
+      "title": "The first programmers, and the human computers",
+      "question": "Who wrote the first programs, who were the first computers, and why do so few people know their names?",
+      "minutes": 35,
+      "blocks": [
+        {
+          "type": "notice",
+          "text": "The first computers were people. In offices and observatories, rooms of workers did sums by hand, and the job was called computing. Many of them were women. When machines arrived, women were the people who learned to give them instructions, and often they were not named. Today you will do what they did: share a big job so that a team finishes sooner.",
+          "pic": {
+            "k": "draw",
+            "w": 120,
+            "h": 80,
+            "items": [
+              [
+                "paper",
+                "M6 6H34V46H6Z"
+              ],
+              [
+                "paper",
+                "M46 6H74V46H46Z"
+              ],
+              [
+                "paper",
+                "M86 6H114V46H86Z"
+              ],
+              [
+                "cut",
+                "M20 48L50 64M48.6 61.8L50 64L47.4 64.0"
+              ],
+              [
+                "cut",
+                "M60 48L60 62M61.2 59.7L60 62L58.8 59.7"
+              ],
+              [
+                "cut",
+                "M100 48L70 64M72.6 64.0L70 64L71.4 61.8"
+              ],
+              [
+                "paper",
+                "M40 62H80V76H40Z"
+              ]
+            ],
+            "text": [
+              [
+                20,
+                28,
+                "1 to 10"
+              ],
+              [
+                60,
+                28,
+                "11 to 20"
+              ],
+              [
+                100,
+                28,
+                "21 to 30"
+              ],
+              [
+                60,
+                72,
+                "add the 3 sums"
+              ]
+            ],
+            "caption": "Three people each add ten of the thirty numbers. Arrows carry their three answers to one more person, who adds the three answers together."
+          }
+        },
+        {
+          "type": "try",
+          "title": "A team of human computers",
+          "need": "A pencil, paper, a clock or phone with seconds, and two or three helpers.",
+          "steps": [
+            {
+              "t": "Write the numbers 1 to 30 in a list on a page. The job is to add them all up. Make two copies of the list."
+            },
+            {
+              "t": "Round one: one person adds all thirty numbers, in order, and the timer runs. Write the time and the answer."
+            },
+            {
+              "t": "Round two: three people split the list: the first adds 1 to 10, the second 11 to 20, the third 21 to 30, at the same time. When all three finish, one more person adds the three sums. Time everything from the start.",
+              "pic": {
+                "k": "draw",
+                "w": 120,
+                "h": 80,
+                "items": [
+                  [
+                    "paper",
+                    "M6 6H34V46H6Z"
+                  ],
+                  [
+                    "paper",
+                    "M46 6H74V46H46Z"
+                  ],
+                  [
+                    "paper",
+                    "M86 6H114V46H86Z"
+                  ],
+                  [
+                    "cut",
+                    "M20 48L50 64M48.6 61.8L50 64L47.4 64.0"
+                  ],
+                  [
+                    "cut",
+                    "M60 48L60 62M61.2 59.7L60 62L58.8 59.7"
+                  ],
+                  [
+                    "cut",
+                    "M100 48L70 64M72.6 64.0L70 64L71.4 61.8"
+                  ],
+                  [
+                    "paper",
+                    "M40 62H80V76H40Z"
+                  ]
+                ],
+                "text": [
+                  [
+                    20,
+                    28,
+                    "1 to 10"
+                  ],
+                  [
+                    60,
+                    28,
+                    "11 to 20"
+                  ],
+                  [
+                    100,
+                    28,
+                    "21 to 30"
+                  ],
+                  [
+                    60,
+                    72,
+                    "add the 3 sums"
+                  ]
+                ],
+                "caption": "Three people each add ten of the thirty numbers. Arrows carry their three answers to one more person, who adds the three answers together."
+              }
+            },
+            {
+              "t": "Compare the answers. They should be the same. If they are not, there is a bug. Go back and find it."
+            },
+            {
+              "t": "If you have more helpers, try five people with six numbers each."
+            }
+          ],
+          "record": [
+            {
+              "k": "t1",
+              "label": "Time for one person",
+              "unit": "s"
+            },
+            {
+              "k": "t3",
+              "label": "Time for three people",
+              "unit": "s"
+            },
+            {
+              "k": "answer",
+              "label": "The total of 1 to 30",
+              "unit": ""
+            }
+          ]
+        },
+        {
+          "type": "predict",
+          "q": "Three people share thirty numbers, ten each. About how long does the team take compared with one person working alone?",
+          "options": [
+            "Exactly one third of the time",
+            "A little more than one third",
+            "About the same"
+          ],
+          "answer": 1,
+          "why": "A little more than a third. The three can add their tens at once, but after that someone has to add up the three answers, and that last step cannot start before the others finish. Real computers face just the same limit, and it shapes how they are designed."
+        },
+        {
+          "type": "play",
+          "pic": {
+            "k": "slider",
+            "label": "People sharing the 30 numbers",
+            "min": 1,
+            "max": 10,
+            "start": 3,
+            "unit": "people",
+            "show": [
+              {
+                "at": [
+                  1,
+                  1
+                ],
+                "say": "1 person: the longest chain is 29 additions (one person adds all 30 numbers)."
+              },
+              {
+                "at": [
+                  2,
+                  2
+                ],
+                "say": "2 people: the longest chain is 15 additions (each adds their own share, then one person adds the 2 sums)."
+              },
+              {
+                "at": [
+                  3,
+                  3
+                ],
+                "say": "3 people: the longest chain is 11 additions (each adds their own share, then one person adds the 3 sums)."
+              },
+              {
+                "at": [
+                  4,
+                  4
+                ],
+                "say": "4 people: the longest chain is 10 additions (each adds their own share, then one person adds the 4 sums)."
+              },
+              {
+                "at": [
+                  5,
+                  5
+                ],
+                "say": "5 people: the longest chain is 9 additions (each adds their own share, then one person adds the 5 sums)."
+              },
+              {
+                "at": [
+                  6,
+                  6
+                ],
+                "say": "6 people: the longest chain is 9 additions (each adds their own share, then one person adds the 6 sums)."
+              },
+              {
+                "at": [
+                  7,
+                  7
+                ],
+                "say": "7 people: the longest chain is 10 additions (each adds their own share, then one person adds the 7 sums)."
+              },
+              {
+                "at": [
+                  8,
+                  8
+                ],
+                "say": "8 people: the longest chain is 10 additions (each adds their own share, then one person adds the 8 sums)."
+              },
+              {
+                "at": [
+                  9,
+                  9
+                ],
+                "say": "9 people: the longest chain is 11 additions (each adds their own share, then one person adds the 9 sums)."
+              },
+              {
+                "at": [
+                  10,
+                  10
+                ],
+                "say": "10 people: the longest chain is 11 additions (each adds their own share, then one person adds the 10 sums)."
+              }
+            ]
+          },
+          "do": "Slide the number of people from 1 to 10. Read how many additions are in the longest chain, which tells how long the team takes.",
+          "see": "One person needs 29 additions. A team of five or six needs only nine. More people than that help less, because the last step, adding up the sums, grows. Past a point, adding people makes it slower: this is a real problem that people who design computers meet all the time."
+        },
+        {
+          "type": "know",
+          "title": "Why computers were people, and what a program is",
+          "text": "Before machines, a person who computed worked from written rules, line by line, and often a whole team shared one long calculation, like your three people. A program is the same idea written for a machine: a list of rules so exact that no one has to think about what the next step means.\n\nThe first machines were built to do jobs people had done by hand: tables of numbers for ships, shells and stars. Someone had to work out the order of steps, the loops and the decisions. That someone was called a programmer. At first, programming was thought to be easy, like typing, and so it was often given to women. It turned out to be one of the hardest and most creative parts of the work."
+        },
+        {
+          "type": "people",
+          "who": "Ada Lovelace",
+          "when": "1815 to 1852",
+          "where": "London, England",
+          "text": "Ada Lovelace was a mathematician. Her mother had her taught mathematics from childhood, and the scientist Mary Somerville was her friend and teacher. In 1843 she translated an article about Charles Babbage's planned calculating machine, the Analytical Engine, and added notes that were three times longer than the article. In one note she set out, step by step, how the machine could work out a series of numbers called Bernoulli numbers. Many people call it the first computer program. She also wrote that the engine might one day compose music, if rules for music could be put into numbers: she saw that a machine for numbers could work on anything that can be written as signs.",
+          "credit": "Babbage designed the engine, and it was never built in his lifetime. Historians still discuss how much of the program in her notes came from her and how much from conversations with him, but the notes were published under her initials, A.A.L., and her letters show how much she worked on them herself."
+        },
+        {
+          "type": "people",
+          "who": "Kay McNulty, Betty Jennings, Betty Snyder, Marlyn Wescoff, Fran Bilas and Ruth Lichterman",
+          "when": "1945 to 1946",
+          "where": "University of Pennsylvania, United States",
+          "text": "These six women were chosen from many to work on ENIAC, one of the first large electronic computers. There was no manual and no programming language. They had to learn the machine from its wiring drawings, and they programmed it by plugging in cables and setting hundreds of switches by hand. They worked out the instructions for a shell-path table, and found faults in the machine, too. Their work made the public showing of ENIAC in February 1946 possible.",
+          "credit": "At the public showing, the women who had set the machine up were not named in the news, and for decades their work went uncredited. Researchers, among them a student named Kathy Kleiman, later found their names, and they have since been honoured. If you can, find their names in a book and say them aloud."
+        },
+        {
+          "type": "people",
+          "who": "Katherine Johnson and Dorothy Vaughan",
+          "when": "Johnson 1918 to 2020, Vaughan 1910 to 2008",
+          "where": "NASA's Langley laboratory, Virginia, United States",
+          "text": "Katherine Johnson was a mathematician who worked out flight paths for American spacecraft, including the 1961 flight of Alan Shepard. When John Glenn was about to fly round the Earth in 1962, he asked for her to check the numbers that the electronic computer had given, by hand. Dorothy Vaughan led a group of Black women mathematicians and, when electronic computers arrived, taught herself and her team the programming language FORTRAN.",
+          "credit": "At that time in Virginia, Black women had to work in a separate building. Their work was essential and for many years it was not celebrated. Johnson was given the Presidential Medal of Freedom in 2015."
+        },
+        {
+          "type": "history",
+          "title": "The human computers of the Survey of India",
+          "text": "The Great Trigonometrical Survey of India measured the land of the whole subcontinent with chains, telescopes and many, many sums. One of its leading computers was Radhanath Sikdar (1813 to 1870), a mathematician from Bengal who joined in 1831 as a young man and later became its Chief Computer. His calculations are often credited with showing that a mountain called Peak XV was the highest in the world; it was later named Everest. Many Indian computers like him worked behind the names of the English officers, and the mountain's local names, including Chomolungma in Tibetan and Sagarmatha in Nepali, were older than any of those.",
+          "when": "1830s to 1850s"
+        },
+        {
+          "type": "notebook",
+          "prompt": "Write a letter to one of these women, in your own words, telling her what you did today and what you learned from her work. Or draw yourself as a human computer in a team.",
+          "kind": "write"
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "n": 8,
+      "title": "How many steps? Finding and sorting the clever way",
+      "question": "Two ways of finding something both work. How can I tell which is faster, without trying them on a computer?",
+      "minutes": 40,
+      "blocks": [
+        {
+          "type": "notice",
+          "text": "Imagine finding one word in a dictionary with a thousand pages. You could read every page from the start. Or you could open it in the middle, see if your word is before or after, and throw away half the book at once. Both ways work. One of them is so much faster that it hardly seems fair. Computers must choose the quick way, because they search through millions of things.",
+          "pic": {
+            "k": "draw",
+            "w": 120,
+            "h": 76,
+            "items": [
+              [
+                "paper",
+                "M8.0 28H20.0V44H8.0ZM21.5 28H33.5V44H21.5ZM35.0 28H47.0V44H35.0ZM48.5 28H60.5V44H48.5ZM62.0 28H74.0V44H62.0ZM75.5 28H87.5V44H75.5ZM89.0 28H101.0V44H89.0ZM102.5 28H114.5V44H102.5Z"
+              ],
+              [
+                "red",
+                "M48.5 24H60.5V48H48.5Z"
+              ],
+              [
+                "cut",
+                "M60 66L52 50M51.9 52.6L52 50L54.1 51.5"
+              ],
+              [
+                "thin",
+                "M8 52H62"
+              ]
+            ],
+            "text": [
+              [
+                14,
+                38,
+                "1"
+              ],
+              [
+                28,
+                38,
+                "2"
+              ],
+              [
+                41,
+                38,
+                "3"
+              ],
+              [
+                55,
+                38,
+                "4"
+              ],
+              [
+                68,
+                38,
+                "5"
+              ],
+              [
+                82,
+                38,
+                "6"
+              ],
+              [
+                95,
+                38,
+                "7"
+              ],
+              [
+                109,
+                38,
+                "8"
+              ],
+              [
+                60,
+                12,
+                "find 6: look in the middle first"
+              ],
+              [
+                80,
+                70,
+                "4 is too small"
+              ]
+            ],
+            "caption": "Eight cards in order, 1 to 8. A red box marks the middle card, 4. Looking for 6, the 4 is too small, so the first four cards need never be looked at again."
+          }
+        },
+        {
+          "type": "try",
+          "title": "Find, guess and sort",
+          "need": "Sixteen small slips of paper, numbered 1 to 16, a pen, and a helper.",
+          "steps": [
+            {
+              "t": "Lay the slips face down in order from 1 to 16 in one row. Your helper secretly picks a target number, say 12, and tells you the number to find."
+            },
+            {
+              "t": "Way A: turn slips over one by one from the left until you find it. Count how many you turned."
+            },
+            {
+              "t": "Way B: turn the middle slip. If your target is bigger, forget the left half. If it is smaller, forget the right half. Turn the middle of what is left and repeat. Count how many slips you turned.",
+              "pic": {
+                "k": "draw",
+                "w": 120,
+                "h": 76,
+                "items": [
+                  [
+                    "paper",
+                    "M8.0 28H20.0V44H8.0ZM21.5 28H33.5V44H21.5ZM35.0 28H47.0V44H35.0ZM48.5 28H60.5V44H48.5ZM62.0 28H74.0V44H62.0ZM75.5 28H87.5V44H75.5ZM89.0 28H101.0V44H89.0ZM102.5 28H114.5V44H102.5Z"
+                  ],
+                  [
+                    "red",
+                    "M48.5 24H60.5V48H48.5Z"
+                  ],
+                  [
+                    "cut",
+                    "M60 66L52 50M51.9 52.6L52 50L54.1 51.5"
+                  ],
+                  [
+                    "thin",
+                    "M8 52H62"
+                  ]
+                ],
+                "text": [
+                  [
+                    14,
+                    38,
+                    "1"
+                  ],
+                  [
+                    28,
+                    38,
+                    "2"
+                  ],
+                  [
+                    41,
+                    38,
+                    "3"
+                  ],
+                  [
+                    55,
+                    38,
+                    "4"
+                  ],
+                  [
+                    68,
+                    38,
+                    "5"
+                  ],
+                  [
+                    82,
+                    38,
+                    "6"
+                  ],
+                  [
+                    95,
+                    38,
+                    "7"
+                  ],
+                  [
+                    109,
+                    38,
+                    "8"
+                  ],
+                  [
+                    60,
+                    12,
+                    "find 6: look in the middle first"
+                  ],
+                  [
+                    80,
+                    70,
+                    "4 is too small"
+                  ]
+                ],
+                "caption": "Eight cards in order, 1 to 8. A red box marks the middle card, 4. Looking for 6, the 4 is too small, so the first four cards need never be looked at again."
+              }
+            },
+            {
+              "t": "Guess my number: your helper thinks of a number from 1 to 100 and only answers 'higher' or 'lower'. Always guess the middle of what is left. Count your guesses."
+            },
+            {
+              "t": "Sorting: mix up six slips and lay them out. You may only swap two slips that are next to each other. Put them in order and count your swaps."
+            }
+          ],
+          "record": [
+            {
+              "k": "flipsA",
+              "label": "Slips turned over with way A",
+              "unit": "slips"
+            },
+            {
+              "k": "flipsB",
+              "label": "Slips turned over with way B",
+              "unit": "slips"
+            },
+            {
+              "k": "guesses",
+              "label": "Guesses to find a number from 1 to 100",
+              "unit": "guesses"
+            },
+            {
+              "k": "swaps",
+              "label": "Swaps to sort your six slips",
+              "unit": "swaps"
+            }
+          ]
+        },
+        {
+          "type": "predict",
+          "q": "A dictionary of 1,000 pages is in order. Opening in the middle and throwing away half each time, what is the most checks you need to find a word?",
+          "options": [
+            "About 10",
+            "About 100",
+            "About 500"
+          ],
+          "answer": 0,
+          "why": "About 10. One check halves the pages: 1,000 becomes 500, then 250, 125, 63, 32, 16, 8, 4, 2, 1. That is ten halvings. Reading page by page might take 1,000. If you guessed a bigger number, that is the slow way, which still works but needs far more steps."
+        },
+        {
+          "type": "play",
+          "pic": {
+            "k": "slider",
+            "label": "Cards in a row, in order",
+            "min": 1,
+            "max": 1000,
+            "start": 16,
+            "unit": "cards",
+            "show": [
+              {
+                "at": [
+                  1,
+                  1
+                ],
+                "say": "One card: one look either way."
+              },
+              {
+                "at": [
+                  2,
+                  3
+                ],
+                "say": "Between 2 and 3 cards. Looking one at a time may take up to 3 looks. Halving takes at most 2."
+              },
+              {
+                "at": [
+                  4,
+                  7
+                ],
+                "say": "Between 4 and 7 cards. Looking one at a time may take up to 7 looks. Halving takes at most 3."
+              },
+              {
+                "at": [
+                  8,
+                  15
+                ],
+                "say": "Between 8 and 15 cards. Looking one at a time may take up to 15 looks. Halving takes at most 4."
+              },
+              {
+                "at": [
+                  16,
+                  31
+                ],
+                "say": "Between 16 and 31 cards. Looking one at a time may take up to 31 looks. Halving takes at most 5."
+              },
+              {
+                "at": [
+                  32,
+                  63
+                ],
+                "say": "Between 32 and 63 cards. Looking one at a time may take up to 63 looks. Halving takes at most 6."
+              },
+              {
+                "at": [
+                  64,
+                  127
+                ],
+                "say": "Between 64 and 127 cards. Looking one at a time may take up to 127 looks. Halving takes at most 7."
+              },
+              {
+                "at": [
+                  128,
+                  255
+                ],
+                "say": "Between 128 and 255 cards. Looking one at a time may take up to 255 looks. Halving takes at most 8."
+              },
+              {
+                "at": [
+                  256,
+                  511
+                ],
+                "say": "Between 256 and 511 cards. Looking one at a time may take up to 511 looks. Halving takes at most 9."
+              },
+              {
+                "at": [
+                  512,
+                  1000
+                ],
+                "say": "Between 512 and 1,000 cards. Looking one at a time may take up to 1,000 looks. Halving takes at most 10."
+              }
+            ]
+          },
+          "do": "Slide the number of cards up. Watch how many checks looking one at a time might take, and how many halving takes.",
+          "see": "Looking one at a time grows as fast as the list. Halving grows very slowly: a thousand cards need only ten checks. Every time the list doubles, halving needs just one more check."
+        },
+        {
+          "type": "know",
+          "title": "Counting steps, not seconds",
+          "text": "To decide which way is faster, we do not time it. A fast computer would hide the difference. We count steps, and see how the count grows as the job gets bigger. Looking one at a time takes about as many steps as there are cards. Halving takes about the number of times you can halve the list before one is left.\n\nThis only works when the list is in order. That is why sorting matters: putting things in order once makes every search after it fast. Libraries put books in order for the same reason.\n\nSorting itself can be slow or fast. Swapping only neighbours is simple, but for a long list it takes a huge number of swaps. Cleverer ways split the list into halves, sort the halves and join them, and need far fewer steps. People who study this are asking: what is the least work a job truly needs?",
+          "unit": "math.data.sorting-and-tallies"
+        },
+        {
+          "type": "math",
+          "title": "Doubling and halving",
+          "text": "Each time you halve the list, you ask one question. So the number of questions is the number of times you can halve the list until only one card is left. It is the same as the number of doublings from 1 up to the list's size.",
+          "worked": [
+            {
+              "t": "Double 1 again and again: 1, 2, 4, 8, 16, 32, 64, 128",
+              "eq": "2 to the power 7 is 128"
+            },
+            {
+              "t": "128 is bigger than 100, so a list of 100 can be halved in at most this many checks",
+              "eq": "7 checks"
+            },
+            {
+              "t": "A list of 1,000: 2 to the power 10 is 1,024",
+              "eq": "10 checks"
+            }
+          ],
+          "ask": [
+            {
+              "q": "What is the most guesses you need to find a number from 1 to 16, answering higher or lower?",
+              "a": "5",
+              "hint": "Halving 16 takes four rounds, and a final guess confirms it."
+            },
+            {
+              "q": "What is the most guesses for 1 to 1,000?",
+              "a": "10",
+              "hint": "1,024 is bigger than 1,000."
+            },
+            {
+              "q": "A list is doubled from 100 cards to 200 cards. How many more checks does halving need?",
+              "a": "1",
+              "hint": "It goes from 7 to 8."
+            }
+          ]
+        },
+        {
+          "type": "people",
+          "who": "Shakuntala Devi",
+          "when": "1929 to 2013",
+          "where": "Bengaluru, India",
+          "text": "Shakuntala Devi was a mathematician and writer from Karnataka, famous for doing very large sums in her head. She travelled the world showing her skill. In 1980 in London, Guinness World Records recorded her multiplying two numbers of thirteen digits each, in her head, in about half a minute. She also wrote books on maths and puzzles for children and adults, so that others could enjoy numbers.",
+          "credit": "She started performing as a young girl, with little formal schooling, and she worked out her own methods. Computers can do such sums faster now, but her methods show that clever step-counting is not only for machines."
+        },
+        {
+          "type": "history",
+          "title": "A fast way to know if a number is prime",
+          "text": "A prime is a number bigger than 1 that only 1 and itself divide into exactly, like 7 or 13. For a very large number, checking by trying every divisor is hopelessly slow. In 2002 three people at the Indian Institute of Technology Kanpur, Manindra Agrawal and two of his students, Neeraj Kayal and Nitin Saxena, published a method that answers the question for sure, using a number of steps that grows slowly as the number gets bigger. Two of the three were students at the time. The method is called AKS after their initials.",
+          "when": "2002"
+        },
+        {
+          "type": "open",
+          "q": "Is there always a fast way to find the best answer?",
+          "views": [
+            {
+              "who": "Computer scientists, on a problem called the travelling salesperson",
+              "view": "Given many towns, find the shortest trip that visits each. We know ways to check any one trip quickly, and we only know slow ways to find the best one. Most researchers believe there is no fast way, but nobody has proved it."
+            },
+            {
+              "who": "The Clay Mathematics Institute",
+              "view": "It listed the question, known as P versus NP, as one of seven Millennium Prize Problems in 2000 and offered a million dollars for a proof either way. It has not been won at the time of writing."
+            }
+          ]
+        },
+        {
+          "type": "notebook",
+          "prompt": "Draw the halving picture for finding 11 in a row of 16, crossing out the half you throw away each time. Write how many checks you needed.",
+          "kind": "draw"
+        }
+      ]
+    },
+    {
+      "id": "switch",
+      "n": 9,
+      "title": "A computer is a heap of switches, and India builds its own",
+      "question": "How can a pile of on/off switches add numbers and make decisions, and who built the first computers in India?",
+      "minutes": 35,
+      "blocks": [
+        {
+          "type": "notice",
+          "text": "A staircase in many homes has a light that can be switched on or off from the top and from the bottom. Two switches, one lamp. A computer is a bit like that, but with billions of tiny switches, joined in clever ways so that some switches control others. Look at the picture. What would you do with two switches in a row, one after the other?",
+          "pic": {
+            "k": "draw",
+            "w": 120,
+            "h": 76,
+            "items": [
+              [
+                "dark",
+                "M12 58V16H100V58H12"
+              ],
+              [
+                "paper",
+                "M30 10H44V22H30Z"
+              ],
+              [
+                "paper",
+                "M70 10H84V22H70Z"
+              ],
+              [
+                "fill",
+                "M94 38A6 6 0 1 0 106 38A6 6 0 1 0 94 38Z"
+              ]
+            ],
+            "text": [
+              [
+                37,
+                6,
+                "top"
+              ],
+              [
+                77,
+                6,
+                "bottom"
+              ],
+              [
+                88,
+                38,
+                "light"
+              ]
+            ],
+            "caption": "A staircase light with a switch at the top and another at the bottom of the stairs, so that either one can turn the light on or off."
+          }
+        },
+        {
+          "type": "try",
+          "title": "Be the switches",
+          "need": "Two or three helpers, paper and a pen. No electricity is needed.",
+          "steps": [
+            {
+              "t": "Two helpers are switches A and B. Arm up means on, arm down means off. You are the lamp. You may only clap, meaning light on, when the rule says so."
+            },
+            {
+              "t": "Rule AND: the lamp lights only if A and B are both up. Try all four ways the arms can be: down-down, down-up, up-down, up-up. Write each answer in a table."
+            },
+            {
+              "t": "Rule OR: the lamp lights if A or B or both are up. Fill the table again."
+            },
+            {
+              "t": "Now the adder. Each helper holds up 0 or 1 finger. You must say two things: the sum digit and the carry digit. If both show 1: 1 + 1 is 10 in binary, so the sum digit is 0 and the carry is 1. Fill in the four rows."
+            },
+            {
+              "t": "Check your rules: the carry is on only when both are on (AND). The sum digit is on when exactly one is on."
+            }
+          ],
+          "record": [
+            {
+              "k": "andCount",
+              "label": "How many of the four cases lit the lamp with AND",
+              "unit": "cases"
+            },
+            {
+              "k": "orCount",
+              "label": "How many of the four cases lit the lamp with OR",
+              "unit": "cases"
+            },
+            {
+              "k": "sumCount",
+              "label": "How many of the four cases had a sum digit of 1",
+              "unit": "cases"
+            }
+          ],
+          "safety": "If you look at a real torch with a grown-up, use only the torch's small batteries. Never touch wall sockets or mains wires."
+        },
+        {
+          "type": "predict",
+          "q": "Two switches in a row (one after the other) with a lamp. When does the lamp light?",
+          "options": [
+            "When either switch is on",
+            "When both switches are on",
+            "Never"
+          ],
+          "answer": 1,
+          "why": "When both are on. The current has to pass through both. That is an AND. Put the two side by side, so the current can pass through either, and the lamp lights if either is on. That is an OR. All the logic in a computer is built from these ideas, over and over.",
+          "pic": {
+            "k": "draw",
+            "w": 120,
+            "h": 76,
+            "items": [
+              [
+                "dark",
+                "M12 58V16H100V58H12"
+              ],
+              [
+                "paper",
+                "M30 10H44V22H30Z"
+              ],
+              [
+                "paper",
+                "M56 10H70V22H56Z"
+              ],
+              [
+                "fill",
+                "M94 38A6 6 0 1 0 106 38A6 6 0 1 0 94 38Z"
+              ]
+            ],
+            "text": [
+              [
+                37,
+                6,
+                "A"
+              ],
+              [
+                63,
+                6,
+                "B"
+              ],
+              [
+                88,
+                38,
+                "lamp"
+              ],
+              [
+                60,
+                72,
+                "two switches in a row"
+              ]
+            ],
+            "caption": "A loop of wire with two switches, A and B, one after the other, and a lamp. The lamp lights only if the current can go all the way round, which needs both switches closed."
+          }
+        },
+        {
+          "type": "play",
+          "pic": {
+            "k": "slider",
+            "label": "Which switches are on? 0 none, 1 only A, 2 only B, 3 both",
+            "min": 0,
+            "max": 3,
+            "start": 3,
+            "unit": "",
+            "show": [
+              {
+                "at": [
+                  0,
+                  0
+                ],
+                "say": "Both switches off. In a row: the lamp is off. Side by side: the lamp is off."
+              },
+              {
+                "at": [
+                  1,
+                  1
+                ],
+                "say": "Only A on. In a row: off, because the current is stopped at B. Side by side: on, because it can go through A."
+              },
+              {
+                "at": [
+                  2,
+                  2
+                ],
+                "say": "Only B on. In a row: off. Side by side: on."
+              },
+              {
+                "at": [
+                  3,
+                  3
+                ],
+                "say": "Both on. In a row: on. Side by side: on."
+              }
+            ]
+          },
+          "do": "Slide through the four cases. Read what happens to a lamp with the switches in a row and a lamp with the switches side by side.",
+          "see": "In a row needs both on: that is AND. Side by side needs only one: that is OR. Every decision in a computer is made from little rules like these."
+        },
+        {
+          "type": "know",
+          "title": "Switches that switch switches",
+          "text": "Early computers used switches you could see. A relay is a switch pushed shut by an electromagnet. A vacuum tube is a glass bulb that lets current pass or stops it, with no moving parts. ENIAC had more than 17,000 of them, and it filled a large room.\n\nIn 1947 at Bell Laboratories in the United States, people made the transistor, a switch made of a solid piece of a material called a semiconductor. A tiny electric signal can turn the current in it on or off. Transistors are small, last long, use little electricity and can be made in huge numbers on a flat piece of silicon, called a chip. A chip in a phone has billions.\n\nA group of switches joined together to make a decision is called a gate. A gate that gives yes only when both inputs are yes is an AND gate. Joined together, gates can add, compare, remember and move numbers. A program tells the gates, in order, what to do next. Nothing else is inside: no tiny person, no magic, only switches.",
+          "unit": "sci.electricity.switches"
+        },
+        {
+          "type": "math",
+          "title": "Adding in binary",
+          "text": "In binary, 0 + 0 = 0, 0 + 1 = 1, 1 + 0 = 1, and 1 + 1 = 10 (read it as one-zero, which is two). The 1 on the left is the carry, just like carrying in ordinary adding when 9 + 1 gives 10.",
+          "worked": [
+            {
+              "t": "Add 5 and 3. 5 is 101 and 3 is 011",
+              "eq": "101 + 011"
+            },
+            {
+              "t": "Right column: 1 + 1 = 10: write 0, carry 1. Middle column: 0 + 1 + carry 1 = 10: write 0, carry 1. Left column: 1 + 0 + carry 1 = 10: write 0, carry 1. Then write the last carry",
+              "eq": "1000"
+            },
+            {
+              "t": "1000 in lamps is 8",
+              "eq": "5 + 3 = 8"
+            }
+          ],
+          "ask": [
+            {
+              "q": "What is 1 + 1 + 1 in binary?",
+              "a": "11",
+              "hint": "Three is 2 + 1."
+            },
+            {
+              "q": "Add 2 and 3 in binary: 10 + 11.",
+              "a": "101",
+              "hint": "That is 5."
+            },
+            {
+              "q": "What is the sum digit and the carry for 1 + 0?",
+              "a": "1 and 0",
+              "hint": "Only one is on, and the carry needs both."
+            }
+          ]
+        },
+        {
+          "type": "people",
+          "who": "Claude Shannon and Kathleen Booth",
+          "when": "Shannon 1937, Booth late 1940s",
+          "where": "Massachusetts Institute of Technology, United States; Birkbeck College, London",
+          "text": "In 1937 Claude Shannon, then a student, showed that circuits of switches could do the logic that George Boole had written down, and so any logic could be built from switches. Kathleen Booth, a mathematician and engineer, worked on some of the first British computers, designing circuits and writing instructions for them in an early assembly language, a way of writing programs in short names instead of numbers.",
+          "credit": "Booth's contributions were for a long time known less widely than those of the men she worked with, her husband Andrew Booth among them. She later became a professor in Canada."
+        },
+        {
+          "type": "history",
+          "title": "India builds its own computers",
+          "text": "In the 1950s the Indian Statistical Institute in Kolkata, led by P. C. Mahalanobis, brought one of the first computers to India. Soon after, at the Tata Institute of Fundamental Research in Mumbai, a team led by Rangaswamy Narasimhan built an Indian computer from scratch, called TIFRAC, which was finished around 1960. In the early 1960s the Indian Institutes of Technology set up computer centres where students could learn to program, and teachers such as V. Rajaraman, who later taught at the Indian Institute of Science in Bengaluru, wrote some of the first computer books used in India. Much later, in 1991, C-DAC in Pune, with Vijay Bhatkar leading, showed PARAM, an Indian supercomputer. Women ran and programmed these machines too, though records of their names are harder to find. If someone in your family worked with computers long ago, ask them about it.",
+          "when": "1950s to 1991"
+        },
+        {
+          "type": "notebook",
+          "prompt": "Fill in the AND, OR and adder tables you made. Draw two switches and a lamp wired in a row, then side by side.",
+          "kind": "draw"
+        }
+      ]
+    },
+    {
+      "id": "nerves",
+      "n": 10,
+      "title": "Your own signals: nerves, reflexes and thinking machines",
+      "question": "How does a message get from my finger to my brain, and is my brain a computer?",
+      "minutes": 35,
+      "blocks": [
+        {
+          "type": "notice",
+          "text": "Touch the end of your nose. How did you know where it was without looking? A message travelled from your fingertip to your brain in a tiny fraction of a second, and another travelled from your brain to your arm. These are not wires. They are living cells, called neurons, and they are doing something very like what a computer does with switches.",
+          "pic": {
+            "k": "draw",
+            "w": 120,
+            "h": 76,
+            "items": [
+              [
+                "paper",
+                "M12 40A10 10 0 1 0 32 40A10 10 0 1 0 12 40Z"
+              ],
+              [
+                "thin",
+                "M32 40H100M100 40L112 28M100 40L113 40M100 40L112 52M22 30L14 20M22 30L24 18M12 40L6 40M16 48L8 56"
+              ]
+            ],
+            "text": [
+              [
+                22,
+                64,
+                "cell body"
+              ],
+              [
+                66,
+                32,
+                "a long fibre"
+              ],
+              [
+                104,
+                66,
+                "passes it on"
+              ]
+            ],
+            "caption": "A nerve cell, a neuron. It has a round body on the left, a long fibre going to the right, and small branches at the end where it passes a message to the next cell."
+          }
+        },
+        {
+          "type": "try",
+          "title": "The squeeze that goes round",
+          "need": "A circle of four to eight people, or the same few people sitting in a circle, a phone or a clock with seconds, and paper and a pen.",
+          "steps": [
+            {
+              "t": "Sit in a ring holding hands. The starter holds the timer and squeezes the next person's hand, the moment the timer starts.",
+              "pic": {
+                "k": "draw",
+                "w": 120,
+                "h": 80,
+                "items": [
+                  [
+                    "paper",
+                    "M36 40A24 24 0 1 0 84 40A24 24 0 1 0 36 40Z"
+                  ],
+                  [
+                    "fill",
+                    "M79 40A5 5 0 1 0 89 40A5 5 0 1 0 79 40Z"
+                  ],
+                  [
+                    "fill",
+                    "M67 60A5 5 0 1 0 77 60A5 5 0 1 0 67 60Z"
+                  ],
+                  [
+                    "fill",
+                    "M44 60A5 5 0 1 0 54 60A5 5 0 1 0 44 60Z"
+                  ],
+                  [
+                    "fill",
+                    "M31 40A5 5 0 1 0 41 40A5 5 0 1 0 31 40Z"
+                  ],
+                  [
+                    "fill",
+                    "M43 20A5 5 0 1 0 53 20A5 5 0 1 0 43 20Z"
+                  ],
+                  [
+                    "fill",
+                    "M67 20A5 5 0 1 0 77 20A5 5 0 1 0 67 20Z"
+                  ]
+                ],
+                "text": [
+                  [
+                    60,
+                    40,
+                    "start"
+                  ],
+                  [
+                    60,
+                    76,
+                    "squeeze goes round"
+                  ]
+                ],
+                "caption": "Six people sit in a ring holding hands. Each one is a small circle on the edge of a bigger circle. A squeeze starts at the top and goes round to the starter."
+              }
+            },
+            {
+              "t": "Each person squeezes the next as soon as they feel a squeeze. The last squeezes the starter, who stops the timer. Do it three times and write the middle time. Count the people."
+            },
+            {
+              "t": "Round two: everyone must count aloud as they pass: the starter says 1, the next person says 2, and so on, saying the next number as they squeeze. This is like a variable that goes up by one at each step."
+            },
+            {
+              "t": "Time it three times as well. Is it slower? By how much?"
+            },
+            {
+              "t": "Extra if you have a ruler: a friend holds it from the top and drops it without warning while you hold your fingers open at the bottom. Catch it. The place where you caught it tells you your reaction time (see the maths)."
+            }
+          ],
+          "record": [
+            {
+              "k": "people",
+              "label": "How many people were in the ring",
+              "unit": "people"
+            },
+            {
+              "k": "lap1",
+              "label": "Time round the ring, squeeze only (the middle of three)",
+              "unit": "s"
+            },
+            {
+              "k": "lap2",
+              "label": "Time round the ring while counting aloud (the middle of three)",
+              "unit": "s"
+            }
+          ]
+        },
+        {
+          "type": "predict",
+          "q": "When each person must also count aloud as they pass the squeeze, the ring will go…",
+          "options": [
+            "Faster, because counting makes you alert",
+            "About the same",
+            "Slower, because there is a little thinking at each step"
+          ],
+          "answer": 2,
+          "why": "Slower. Passing a squeeze is fast: your body does it almost without deciding. Adding thinking, even as small as adding one, takes extra time at every step, and the steps add up. Your brain is quick at many things and slower at others, and a computer also takes longer when a program has more steps."
+        },
+        {
+          "type": "play",
+          "pic": {
+            "k": "anim",
+            "w": 120,
+            "h": 76,
+            "items": [
+              [
+                "paper",
+                "M12 40A10 10 0 1 0 32 40A10 10 0 1 0 12 40Z"
+              ],
+              [
+                "thin",
+                "M32 40H100M100 40L112 28M100 40L113 40M100 40L112 52M22 30L14 20M22 30L24 18M12 40L6 40M16 48L8 56"
+              ],
+              [
+                "red",
+                "M29 40A3 3 0 1 0 35 40A3 3 0 1 0 29 40Z"
+              ]
+            ],
+            "text": [
+              [
+                22,
+                64,
+                "cell body"
+              ],
+              [
+                66,
+                32,
+                "a long fibre"
+              ],
+              [
+                104,
+                66,
+                "passes it on"
+              ]
+            ],
+            "caption": "A nerve cell, a neuron. A red dot, a nerve pulse, runs from the round body along the long fibre to the small branches at the end, then starts again.",
+            "moves": [
+              {
+                "item": 2,
+                "path": "M32 40H100",
+                "dur": 2,
+                "loop": true
+              }
+            ]
+          },
+          "do": "Watch the red dot run down the fibre again and again. Imagine thousands of these side by side in one nerve, all carrying messages.",
+          "see": "A neuron's message is a short electrical pulse that runs along the neuron's long fibre. It is all or nothing: the pulse either goes, or it does not. A strong touch does not make a bigger pulse; it makes more pulses each second. In a way it is a lot like a switch, which is why people compare brains with computers, and why they also argue about it."
+        },
+        {
+          "type": "know",
+          "title": "Neurons, signals and the difference from a machine",
+          "text": "Your body is wired with nerves. Each nerve is a bundle of long fibres that belong to neurons, living cells that carry pulses. When you touch something, neurons in your skin start a pulse that runs to your spine and brain. At the end of one neuron there is a tiny gap before the next. A chemical message crosses the gap and starts a pulse in the next cell. So a message is passed along a chain, like your squeeze.\n\nSignals travel at different speeds, from a walking pace along thin fibres to around a hundred metres every second along the fastest ones. A reflex such as pulling your hand off something hot goes through your spine and does not wait for the brain, so it is quick.\n\nThe human brain has about 86 billion neurons, according to one careful count by Suzana Herculano-Houzel and her colleagues, who dissolved the cells of brains to count them. Many other animals have nervous systems too, from the few hundred neurons of a tiny worm to the many billions in elephants, and the lives they lead are shaped by them.\n\nBrains and computers both pass signals, but they are different. A brain is grown from living cells, not built. Learning changes which cells talk to which, very many things happen at the same time, and a brain can keep working with parts damaged. A computer does what it is told, very fast and exactly. People disagree about how much alike they really are.",
+          "unit": "sci.mind.brain-and-nerves"
+        },
+        {
+          "type": "math",
+          "title": "How fast is your reaction?",
+          "text": "A dropped ruler speeds up as it falls. The longer you wait to catch it, the further it falls. Physicists work out the time from the distance the ruler fell. For a fall of 10 cm the time is about 0.14 seconds, for 20 cm about 0.20 seconds, for 30 cm about 0.25 seconds.",
+          "worked": [
+            {
+              "t": "The ruler fell 10 cm before you caught it",
+              "eq": "about 0.14 seconds"
+            },
+            {
+              "t": "The ruler fell 20 cm",
+              "eq": "about 0.20 seconds"
+            },
+            {
+              "t": "The ring of six people took 1.8 seconds. How long per person, on average?",
+              "eq": "1.8 ÷ 6 = 0.3 seconds"
+            }
+          ],
+          "ask": [
+            {
+              "q": "A ring of 8 people takes 2.4 seconds. How long does each person take?",
+              "a": "0.3 seconds",
+              "hint": "2.4 ÷ 8."
+            },
+            {
+              "q": "If every person took 0.3 seconds, how long for 20 people?",
+              "a": "6 seconds",
+              "hint": "20 × 0.3."
+            },
+            {
+              "q": "Is your reaction time shorter or longer than the time each person took to pass the squeeze?",
+              "a": "Check with your own numbers",
+              "hint": "Compare your results."
+            }
+          ]
+        },
+        {
+          "type": "people",
+          "who": "Santiago Ramón y Cajal and Rita Levi-Montalcini",
+          "when": "Cajal 1852 to 1934, Levi-Montalcini 1909 to 2012",
+          "where": "Spain; Italy and the United States",
+          "text": "Cajal looked at slices of brain through a microscope and drew what he saw, showing that the brain is made of separate cells, the neurons, that pass messages across gaps. He shared the 1906 Nobel Prize with Camillo Golgi, whose stain had made the cells visible. Rita Levi-Montalcini was an Italian scientist who studied how nerve cells grow. During the Second World War, as a Jewish woman she was banned from working in a university, so she set up a small lab in her own bedroom and carried on. In the early 1950s she and colleagues found a substance called nerve growth factor, and she shared the 1986 Nobel Prize for it.",
+          "credit": "Levi-Montalcini worked with others, including Stanley Cohen, who shared the prize, and her story shows how much science was done in places no one thought to look."
+        },
+        {
+          "type": "open",
+          "q": "Could a machine ever have a mind, or feel anything? How would we know?",
+          "views": [
+            {
+              "who": "Alan Turing, 1950",
+              "view": "He asked if a machine could ever talk so well that we could not tell it from a person, and he thought that question was more useful to ask than whether the machine 'really thinks'."
+            },
+            {
+              "who": "John Searle, 1980",
+              "view": "He imagined a person in a room following rule books to answer messages in Chinese without understanding any Chinese, and argued that following rules is not the same as understanding."
+            },
+            {
+              "who": "Ada Lovelace, 1843",
+              "view": "She wrote that the Analytical Engine could do whatever we know how to order it to do, but did not make anything up by itself. People still argue about whether that is true of today's machines."
+            },
+            {
+              "who": "A group of scientists at Cambridge, 2012",
+              "view": "They signed a statement that many animals, including mammals, birds and the octopus, have the body parts that make feelings and awareness, so animals are not machines. How a mind comes from matter, in animals or machines, is not settled."
+            }
+          ]
+        },
+        {
+          "type": "notebook",
+          "prompt": "Draw a neuron and a chain of three of them passing a pulse. Write the time it took your ring to pass a squeeze, with the number of people, and what you think made counting slower.",
+          "kind": "draw"
+        }
+      ]
+    },
+    {
+      "id": "net",
+      "n": 11,
+      "title": "The internet is a post office, and who it forgets",
+      "question": "How does a message get from my home to my cousin far away, and is the computer on the other side fair to everyone?",
+      "minutes": 35,
+      "blocks": [
+        {
+          "type": "notice",
+          "text": "When you send a message to a cousin in another city, nothing travels through the air like a shout. Your message is cut into small parts, each with the address, and each part is passed from one machine to the next, like parcels from post office to post office. Look at the map. There are many roads. Which one will your message take?",
+          "pic": {
+            "k": "draw",
+            "w": 120,
+            "h": 80,
+            "items": [
+              [
+                "thin",
+                "M14 40L48 14M14 40L48 66M48 14L84 14M48 66L84 66M84 14L108 40M84 66L108 40M48 14L48 66"
+              ],
+              [
+                "paper",
+                "M8 40A6 6 0 1 0 20 40A6 6 0 1 0 8 40Z"
+              ],
+              [
+                "paper",
+                "M42 14A6 6 0 1 0 54 14A6 6 0 1 0 42 14Z"
+              ],
+              [
+                "paper",
+                "M42 66A6 6 0 1 0 54 66A6 6 0 1 0 42 66Z"
+              ],
+              [
+                "paper",
+                "M78 14A6 6 0 1 0 90 14A6 6 0 1 0 78 14Z"
+              ],
+              [
+                "paper",
+                "M78 66A6 6 0 1 0 90 66A6 6 0 1 0 78 66Z"
+              ],
+              [
+                "paper",
+                "M102 40A6 6 0 1 0 114 40A6 6 0 1 0 102 40Z"
+              ]
+            ],
+            "text": [
+              [
+                14,
+                54,
+                "you"
+              ],
+              [
+                108,
+                54,
+                "cousin"
+              ],
+              [
+                66,
+                8,
+                "a post office"
+              ]
+            ],
+            "caption": "A map of six post offices joined by roads. You are on the left and your cousin is on the right. A message can travel the top road, the bottom road, or switch between them."
+          }
+        },
+        {
+          "type": "try",
+          "title": "The postcard internet",
+          "need": "Ten slips of paper or small cards, a pen, and three or four family members who will be post offices in different rooms.",
+          "steps": [
+            {
+              "t": "Write a message of about ten words, such as 'Please come to Ammamma's house on Sunday for dal and rice'. Do not use anyone's real address."
+            },
+            {
+              "t": "Cut the message into five packets of two words each. Write the number of each packet, 1 to 5, and 'to: cousin' on each, in the corner."
+            },
+            {
+              "t": "Give the packets to different family members. They carry them to the cousin by different routes, one around the table, one through the other room. Packets must not go in the order you gave them."
+            },
+            {
+              "t": "The cousin puts the packets in number order and reads the message. Did it all arrive?"
+            },
+            {
+              "t": "Do it again but secretly remove one packet on the way. The cousin must notice which number is missing, and send a message back: 'please send packet 3 again'. Then the original sender sends only that packet."
+            }
+          ],
+          "record": [
+            {
+              "k": "packets",
+              "label": "How many packets did your message have",
+              "unit": "packets"
+            },
+            {
+              "k": "late",
+              "label": "Which packet arrived last",
+              "unit": ""
+            }
+          ],
+          "safety": "Do not use real names of strangers, addresses or phone numbers on any card."
+        },
+        {
+          "type": "predict",
+          "q": "One packet of your message is lost on the way. What do computers do?",
+          "options": [
+            "They give up and show an error forever",
+            "They ask for just that one packet to be sent again",
+            "They send everything again from the start"
+          ],
+          "answer": 1,
+          "why": "They ask for just that one packet again. Each packet is numbered, so the receiver can see which number is missing. This is why a video can arrive in the right order even when its parts took different roads and some got lost on the way."
+        },
+        {
+          "type": "play",
+          "pic": {
+            "k": "anim",
+            "w": 120,
+            "h": 80,
+            "items": [
+              [
+                "thin",
+                "M14 40L48 14M14 40L48 66M48 14L84 14M48 66L84 66M84 14L108 40M84 66L108 40M48 14L48 66"
+              ],
+              [
+                "paper",
+                "M8 40A6 6 0 1 0 20 40A6 6 0 1 0 8 40Z"
+              ],
+              [
+                "paper",
+                "M42 14A6 6 0 1 0 54 14A6 6 0 1 0 42 14Z"
+              ],
+              [
+                "paper",
+                "M42 66A6 6 0 1 0 54 66A6 6 0 1 0 42 66Z"
+              ],
+              [
+                "paper",
+                "M78 14A6 6 0 1 0 90 14A6 6 0 1 0 78 14Z"
+              ],
+              [
+                "paper",
+                "M78 66A6 6 0 1 0 90 66A6 6 0 1 0 78 66Z"
+              ],
+              [
+                "paper",
+                "M102 40A6 6 0 1 0 114 40A6 6 0 1 0 102 40Z"
+              ],
+              [
+                "red",
+                "M11.4 40A2.6 2.6 0 1 0 16.6 40A2.6 2.6 0 1 0 11.4 40Z"
+              ],
+              [
+                "red",
+                "M11.4 40A2.6 2.6 0 1 0 16.6 40A2.6 2.6 0 1 0 11.4 40Z"
+              ],
+              [
+                "red",
+                "M11.4 40A2.6 2.6 0 1 0 16.6 40A2.6 2.6 0 1 0 11.4 40Z"
+              ]
+            ],
+            "text": [
+              [
+                14,
+                56,
+                "you"
+              ],
+              [
+                108,
+                56,
+                "cousin"
+              ]
+            ],
+            "caption": "Three red dots, the packets of one message, travel from you on the left to your cousin on the right, by the top road, the bottom road and the middle road. They arrive at different times.",
+            "moves": [
+              {
+                "item": 7,
+                "path": "M14 40L48 14L84 14L108 40",
+                "dur": 3,
+                "loop": true
+              },
+              {
+                "item": 8,
+                "path": "M14 40L48 66L84 66L108 40",
+                "dur": 4,
+                "loop": true
+              },
+              {
+                "item": 9,
+                "path": "M14 40L48 14L48 66L84 66L108 40",
+                "dur": 5,
+                "loop": true
+              }
+            ]
+          },
+          "do": "Watch three packets leave you together. See which arrives first, second and last.",
+          "see": "The packets take different roads, and the short road does not always win, because a road can be busy. They arrive in a different order than they left, which is why the numbers matter. The cousin's computer puts them back in order before showing you the message."
+        },
+        {
+          "type": "know",
+          "title": "The internet, and staying safe on it",
+          "text": "The internet is not one machine. It is a huge number of networks joined together, with special machines called routers that pass each packet to the next on its way. Every machine has a number that works as an address. The packets of one message may take different roads and be put together at the end.\n\nThe roads are cables of glass fibre, radio and satellite links. Most of the messages between countries travel through cables that lie on the sea floor. Several of the cables that reach India come ashore in coastal cities such as Mumbai and Chennai.\n\nThe web is only one use of the internet, the one that shows pages. Messages, videos and games use it too.\n\nStaying safe: ask a grown-up before you make any account. Never put your full name, address, phone number, school, photo or where you will be on any website or in any game. Treat a password like a toothbrush: it is yours and you do not share it. People online may not be who they say. If something makes you uneasy, close it and tell a grown-up, and you will not be in trouble.",
+          "unit": "sci.light.light-carries-messages"
+        },
+        {
+          "type": "math",
+          "title": "Numbers for addresses",
+          "text": "An address is a number made of 32 bits in the older system, usually shown as four numbers between 0 and 255. Each part is one byte, 8 bits, which holds 256 different values.",
+          "worked": [
+            {
+              "t": "One part of an address has 8 bits",
+              "eq": "2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 = 256"
+            },
+            {
+              "t": "Four parts, one after another",
+              "eq": "256 × 256 × 256 × 256 = 4,294,967,296"
+            },
+            {
+              "t": "About how many is that",
+              "eq": "about 4.3 billion"
+            }
+          ],
+          "ask": [
+            {
+              "q": "Why were 4.3 billion addresses not enough for the whole world in the end?",
+              "a": "There are billions of people, and each has several devices",
+              "hint": "A newer system with far more addresses is now in use."
+            },
+            {
+              "q": "How many bits are in four parts of 8 bits?",
+              "a": "32",
+              "hint": "4 × 8."
+            },
+            {
+              "q": "A message is cut into packets of 2 words. How many packets does a message of 17 words need?",
+              "a": "9",
+              "hint": "8 packets hold 16 words and one more is needed."
+            }
+          ]
+        },
+        {
+          "type": "people",
+          "who": "Elizabeth Feinler and Radia Perlman",
+          "when": "Feinler 1970s and 1980s, Perlman 1985",
+          "where": "SRI International and Digital Equipment Corporation, United States",
+          "text": "Elizabeth Feinler led the group at SRI that kept the early directory of the network and helped create the system of names, such as .com and .org, that we type instead of numbers. Radia Perlman invented a method, in 1985, that lets a network with loops find a safe route without sending messages round and round forever. It helped make large networks work.",
+          "credit": "Vint Cerf and Bob Kahn, who designed the main rules for sending packets in 1974, are widely known. Feinler and Perlman are less often named, though machines everywhere still use their work."
+        },
+        {
+          "type": "history",
+          "title": "A test that found a gap",
+          "text": "In 2018 Joy Buolamwini of the Massachusetts Institute of Technology and Timnit Gebru, who was then at Microsoft Research, published a study of computer programs that look at a photo and say whether a face is a woman or a man. They found that the programs they tested made far more mistakes with darker-skinned women than with lighter-skinned men. One reason the study pointed to was the examples the programs had learned from, which contained many more lighter faces. The programs were not unkind. They were taught from unfair examples. The same thing can happen with languages: far more text on the internet is in a few big languages, such as English, than in Tamil, Telugu, Kannada or Malayalam, so a machine may understand these less well. A fair machine needs examples from everyone.",
+          "when": "2018"
+        },
+        {
+          "type": "open",
+          "q": "Who should decide what a machine learns from, and who should check it?",
+          "views": [
+            {
+              "who": "Joy Buolamwini and the Algorithmic Justice League",
+              "view": "They argue that systems that make decisions about people should be tested on people of every kind before use, and the results published."
+            },
+            {
+              "who": "Researchers building data for Indian languages, such as the AI4Bharat group at IIT Madras",
+              "view": "They are making open collections of text and speech in many Indian languages so that machines work for more people."
+            },
+            {
+              "who": "Some companies whose products were tested",
+              "view": "Some said afterwards that they had added more varied examples and improved their results. Others argue that better testing alone is not enough, and that some uses should not be allowed."
+            }
+          ]
+        },
+        {
+          "type": "notebook",
+          "prompt": "Write the message you sent and how you cut it into packets. Then write your own safety rules for the internet, five lines that you will keep.",
+          "kind": "write"
+        }
+      ]
+    },
+    {
+      "id": "make",
+      "n": 12,
+      "title": "Make a robot dance or a game for your family, and debug it",
+      "question": "Can I make something real with instructions, and when it breaks, can I fix it?",
+      "minutes": 40,
+      "blocks": [
+        {
+          "type": "notice",
+          "text": "You now have a toolbox: steps in order, loops that repeat, if rules that decide, a variable that keeps a score, and a way to hunt bugs. Today you make something real with it, for your family to play, and you watch what happens when someone else follows your instructions exactly. That is the hardest and best test of all.",
+          "pic": {
+            "k": "draw",
+            "w": 120,
+            "h": 70,
+            "items": [
+              [
+                "paper",
+                "M4 16H25V44H4Z"
+              ],
+              [
+                "paper",
+                "M27 16H48V44H27Z"
+              ],
+              [
+                "paper",
+                "M50 16H71V44H50Z"
+              ],
+              [
+                "paper",
+                "M73 16H94V44H73Z"
+              ],
+              [
+                "paper",
+                "M96 16H117V44H96Z"
+              ]
+            ],
+            "text": [
+              [
+                14.5,
+                32,
+                "steps"
+              ],
+              [
+                37.5,
+                32,
+                "repeat"
+              ],
+              [
+                60.5,
+                32,
+                "if"
+              ],
+              [
+                83.5,
+                32,
+                "score"
+              ],
+              [
+                106.5,
+                32,
+                "fix"
+              ],
+              [
+                60,
+                8,
+                "your toolbox"
+              ],
+              [
+                60,
+                62,
+                "five ideas, one routine"
+              ]
+            ],
+            "caption": "Five paper cards in a row labelled steps, repeat, if, score and fix. They are the five tools you have learned."
+          }
+        },
+        {
+          "type": "try",
+          "title": "Make it, test it, fix it",
+          "need": "Paper, pens, slips for cards, small things for a game board (cups, coins, cushions), a toy to be the robot if you like, a timer, and your family.",
+          "steps": [
+            {
+              "t": "Choose one: a robot dance routine, or a floor game. For the dance, the family is the robot. For the game, make a board on the floor with a start, a goal, and one or two obstacles."
+            },
+            {
+              "t": "Plan on one page. It must use at least: a loop (something that repeats), an if rule (something that depends on what happens), and a score or counter that changes. For example: 'Repeat 4 times: step forward. If you land on a cup, add 1 to your score and turn left.' Say clearly how it ends.",
+              "pic": {
+                "k": "draw",
+                "w": 120,
+                "h": 70,
+                "items": [
+                  [
+                    "paper",
+                    "M4 16H25V44H4Z"
+                  ],
+                  [
+                    "paper",
+                    "M27 16H48V44H27Z"
+                  ],
+                  [
+                    "paper",
+                    "M50 16H71V44H50Z"
+                  ],
+                  [
+                    "paper",
+                    "M73 16H94V44H73Z"
+                  ],
+                  [
+                    "paper",
+                    "M96 16H117V44H96Z"
+                  ]
+                ],
+                "text": [
+                  [
+                    14.5,
+                    32,
+                    "steps"
+                  ],
+                  [
+                    37.5,
+                    32,
+                    "repeat"
+                  ],
+                  [
+                    60.5,
+                    32,
+                    "if"
+                  ],
+                  [
+                    83.5,
+                    32,
+                    "score"
+                  ],
+                  [
+                    106.5,
+                    32,
+                    "fix"
+                  ],
+                  [
+                    60,
+                    8,
+                    "your toolbox"
+                  ],
+                  [
+                    60,
+                    62,
+                    "five ideas, one routine"
+                  ]
+                ],
+                "caption": "Five paper cards in a row labelled steps, repeat, if, score and fix. They are the five tools you have learned."
+              }
+            },
+            {
+              "t": "Write the instructions as cards or plain lines, exactly as a computer would need them. Say which way to face at the start and how big a step is."
+            },
+            {
+              "t": "Test it alone first, slowly, with a toy as the robot. Fix every bug you find. Count your tests."
+            },
+            {
+              "t": "Now the real test: a family member follows your instructions exactly, without help from you. You may not explain, you may not point. Watch and write down every place they stumble. Every stumble is a bug in your instructions, not in the person."
+            },
+            {
+              "t": "Fix the bugs. Run it again with another family member. Repeat until someone can play it from start to finish."
+            },
+            {
+              "t": "Optional, if you have a screen: with a grown-up, you can make the same idea in a block-coding tool such as Scratch. Do not put your name, school, photo or location in it, and ask before making an account."
+            }
+          ],
+          "record": [
+            {
+              "k": "bugsFound",
+              "label": "Bugs found by your family",
+              "unit": "bugs"
+            },
+            {
+              "k": "tests",
+              "label": "Number of tests until it worked from start to finish",
+              "unit": "tests"
+            },
+            {
+              "k": "cards",
+              "label": "Number of cards or lines in your final instructions",
+              "unit": "cards"
+            }
+          ],
+          "safety": "Keep the floor clear, play gently, and stop if anyone is not comfortable. Do not use anything sharp, hot or breakable."
+        },
+        {
+          "type": "predict",
+          "q": "Your first version is finished and you are sure it is right. A family member who has never seen it follows it. What is most likely to happen?",
+          "options": [
+            "It works perfectly, because you checked it",
+            "They find something you never thought of",
+            "It only fails if the instructions are very long"
+          ],
+          "answer": 1,
+          "why": "They find something you never thought of. You know what you meant, so you read your own instructions as you wished them to be. A fresh person reads exactly what is written. That is why people who make apps and games ask others to try them, and why you were not allowed to explain."
+        },
+        {
+          "type": "know",
+          "title": "Small first, test early, change one thing",
+          "text": "Good programmers do not write everything and then test. They make a small piece that works, test it, and then add the next piece. When a bug appears, the new piece is the likely cause.\n\nWhen something breaks, change only one thing and run it again. If you change three things and it works, you do not know which one fixed it.\n\nWatch someone else use what you made. Their mistakes show you what was unclear, and that is more useful than being told it is good.\n\nWhen you are ready for a screen, the skills carry over: loops, if rules, variables and bug hunting are the same in every language. Scratch, made by a team at the Massachusetts Institute of Technology and shared free in 2007, lets you snap blocks together. Python, created by Guido van Rossum in 1991 and named after a comedy group, uses short lines of text. Neither is better. They are different ways to write the same ideas."
+        },
+        {
+          "type": "math",
+          "title": "How many cases must I test?",
+          "text": "Each if rule has two outcomes, yes or no. With several rules, the cases multiply. Counting them tells you how many tests to try, and why bugs hide in rare combinations.",
+          "worked": [
+            {
+              "t": "Two rules, each yes or no",
+              "eq": "2 × 2 = 4 cases"
+            },
+            {
+              "t": "Three rules",
+              "eq": "2 × 2 × 2 = 8 cases"
+            },
+            {
+              "t": "Four rules",
+              "eq": "2 × 2 × 2 × 2 = 16 cases"
+            }
+          ],
+          "ask": [
+            {
+              "q": "How many cases do five yes or no rules make?",
+              "a": "32",
+              "hint": "16 × 2."
+            },
+            {
+              "q": "A game has 3 rules and a score from 0 to 9. A test for every combination of rules and every score: how many tests?",
+              "a": "80",
+              "hint": "8 combinations of rules times 10 scores."
+            },
+            {
+              "q": "You test one case every 30 seconds. How long to test all 16 cases?",
+              "a": "8 minutes",
+              "hint": "16 × 30 seconds = 480 seconds."
+            }
+          ]
+        },
+        {
+          "type": "people",
+          "who": "Cynthia Solomon, Seymour Papert and Wally Feurzeig",
+          "when": "1967",
+          "where": "Bolt Beranek and Newman and the Massachusetts Institute of Technology, United States",
+          "text": "They created Logo, one of the first programming languages made for children. A child gave a small robot called a turtle instructions like forward and turn, and the turtle drew on paper or on a screen. Papert believed that children learn best by making things and fixing what goes wrong, and Solomon helped develop the language and bring it to children.",
+          "credit": "Cynthia Solomon is less often mentioned than Papert, though she was among Logo's makers and has spent a lifetime helping children learn through making. Your robot with its cards today is a close cousin of the turtle."
+        },
+        {
+          "type": "history",
+          "title": "The long line you have walked",
+          "text": "Pingala counted patterns of short and long sounds, many centuries ago. Panini wrote a grammar as exact rules, probably around the 5th or 4th century BCE. About 800 CE, al-Khwarizmi's books carried the Indian number system and the idea of exact methods across the world. In 1804 Jacquard's loom read patterns from holes in cards. In 1843 Ada Lovelace wrote a program for a machine that did not yet exist. In 1937 Claude Shannon showed that switches can do logic. In 1945 six women programmed ENIAC with cables, and in 1947 the transistor was made. In 1952 Grace Hopper wrote a compiler. India built TIFRAC around 1960. In 1967 Logo gave children a turtle. In the 1970s Rani Siromoney and her colleagues described kolams with rules. In 2018 a study showed how unfair examples make unfair machines. And today you made a program of your own.",
+          "when": "many centuries ago to today"
+        },
+        {
+          "type": "notebook",
+          "prompt": "Write your final instructions as a clean card for the family, with a list of the bugs you found and how you fixed each. Add a note to the next child who plays it.",
+          "kind": "write"
+        }
+      ]
+    }
+  ],
+  "book": {
+    "title": "My Coding Book",
+    "closing": "By the end your child has a book in their own hand: robot instruction cards and a path drawn on a grid, a dance written with loops, a finger chart and their birthday in binary, an 8 by 8 picture sent as numbers, their own decision rules with a score, a bug hunt and the story of a bug, a letter to one of the first programmers, a map of halving a search, a table of switches that add, a drawing of nerve cells with their own ring timings, a postcard message cut into packets with five rules for staying safe online, and one real thing they made: a robot dance or a game that their family played from instructions alone, with a list of the bugs they fixed. They also have a list of open questions: whether a program can be free of bugs, whether there is always a fast way, whether a machine can have a mind, and who should decide what machines learn from."
+  }
+}

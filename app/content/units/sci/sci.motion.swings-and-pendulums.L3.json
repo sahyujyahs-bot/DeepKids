@@ -111,7 +111,8 @@
      "explanation": "Built the first pendulum clock, turning the idea into a way to keep time."
     }
    ],
-   "art": "A pendulum with three labels: pivot at the top, string, and bob at the bottom, next to a swing labelled the same way."
+   "art": "A pendulum with three labels: pivot at the top, string, and bob at the bottom, next to a swing labelled the same way.",
+   "tier": "req"
   },
   {
    "concept": "Why a pendulum swings back and forth",
@@ -134,7 +135,8 @@
      "explanation": "Describe the pull of gravity as a restoring force, which always points back to the middle. The bob overshoots because of its speed, so it swings."
     }
    ],
-   "art": "A pendulum drawn at five points of a swing, with long speed arrows at the bottom and no arrow at the two ends."
+   "art": "A pendulum drawn at five points of a swing, with long speed arrows at the bottom and no arrow at the two ends.",
+   "tier": "req"
   },
   {
    "concept": "What changes the swing time: the length",
@@ -157,7 +159,8 @@
      "explanation": "In 1656 built the first pendulum clock. In 1673 he showed that the time is only nearly constant, and that wide swings take slightly longer."
     }
    ],
-   "art": "Three pendulums side by side: a long one swinging slowly, a short one swinging quickly, and a long one with a heavier bob swinging at the same pace as the first."
+   "art": "Three pendulums side by side: a long one swinging slowly, a short one swinging quickly, and a long one with a heavier bob swinging at the same pace as the first.",
+   "tier": "req"
   },
   {
    "concept": "Very wide swings take a little longer",
@@ -179,7 +182,8 @@
      "explanation": "Showed that a very wide swing takes a little longer, and that only small swings are equal."
     }
    ],
-   "art": "Two pendulums of the same length, one with a tiny swing and one swinging up almost level with the pivot, with a clock face next to each."
+   "art": "Two pendulums of the same length, one with a tiny swing and one swinging up almost level with the pivot, with a clock face next to each.",
+   "tier": "opt"
   },
   {
    "concept": "Why a swing slows down and stops",
@@ -201,7 +205,8 @@
      "explanation": "Use an escapement, a part that gives the pendulum a tiny push every swing. It replaces what is lost so the clock keeps going."
     }
    ],
-   "art": "A pendulum with a flat card swinging, with tiny air lines pushing against the card, and a smaller and smaller arc drawn behind it."
+   "art": "A pendulum with a flat card swinging, with tiny air lines pushing against the card, and a smaller and smaller arc drawn behind it.",
+   "tier": "rec"
   },
   {
    "concept": "Pushing at the right moment: resonance",
@@ -224,7 +229,8 @@
      "explanation": "When London's Millennium Bridge opened in 2000, people's steps made it sway, and the sway made people step in time with it. The bridge had to be fixed with dampers."
     }
    ],
-   "art": "A child pushing a swing just as it reaches the back of its path, with a small push arrow and a growing curved path drawn above."
+   "art": "A child pushing a swing just as it reaches the back of its path, with a small push arrow and a growing curved path drawn above.",
+   "tier": "rec"
   },
   {
    "concept": "How pendulums keep time in clocks",
@@ -247,7 +253,8 @@
      "explanation": "The pendulum clock made timekeeping hundreds of times more exact."
     }
    ],
-   "art": "The inside of a wall clock: a long pendulum with a brass disc and a nut underneath, and a toothed wheel at the top that moves one tooth with each swing."
+   "art": "The inside of a wall clock: a long pendulum with a brass disc and a nut underneath, and a toothed wheel at the top that moves one tooth with each swing.",
+   "tier": "rec"
   },
   {
    "concept": "Living things that swing like pendulums",
@@ -269,7 +276,8 @@
      "explanation": "Find that gibbons swing arm over arm through trees like a pendulum, saving energy. Different animals discovered the same swing."
     }
    ],
-   "art": "A hoolock gibbon hanging from a branch by one long arm, swinging forward towards the next branch, with a curved arrow showing the swing."
+   "art": "A hoolock gibbon hanging from a branch by one long arm, swinging forward towards the next branch, with a curved arrow showing the swing.",
+   "tier": "rec"
   }
  ],
  "agreed": [

@@ -71,7 +71,8 @@
      "explanation": "Listed ways of knowing: perception, inference, comparison and trusted word."
     }
    ],
-   "art": "Four simple pictures in a circle: an eye (notice), a question mark (ask), a hand holding a cup (try), and a mouth speaking (tell)."
+   "art": "Four simple pictures in a circle: an eye (notice), a question mark (ask), a hand holding a cup (try), and a mouth speaking (tell).",
+   "tier": "req"
   },
   {
    "concept": "Anyone curious can be a scientist",
@@ -94,7 +95,8 @@
      "explanation": "Adds tools, training and sharing of results so others can check. Many 'citizen scientists' now help with real research."
     }
    ],
-   "art": "A girl on a pebbly beach brushing sand from a long fossil skeleton, with cliffs behind her and a small dog at her side."
+   "art": "A girl on a pebbly beach brushing sand from a long fossil skeleton, with cliffs behind her and a small dog at her side.",
+   "tier": "req"
   },
   {
    "concept": "Why soap turns haldi red",
@@ -117,7 +119,8 @@
      "explanation": "Explain that the yellow colouring in turmeric, curcumin, changes colour in alkali. This is why turmeric is an indicator, and why lemon juice, an acid, turns it back."
     }
    ],
-   "art": "Three squares of yellow haldi paper: one with a red spot labelled 'soap', one still yellow labelled 'lemon', and one where a red spot is turning back to yellow."
+   "art": "Three squares of yellow haldi paper: one with a red spot labelled 'soap', one still yellow labelled 'lemon', and one where a red spot is turning back to yellow.",
+   "tier": "rec"
   },
   {
    "concept": "Discoveries come from everywhere",
@@ -140,7 +143,8 @@
      "explanation": "Show that Indian, Chinese, Arab, African and American peoples made many key discoveries, such as zero, paper and the compass."
     }
    ],
-   "art": "A round world with small pictures on it: a woman with old books in China, a man on a ship near India, an old astronomer in India looking at stars, and a girl on a beach in England."
+   "art": "A round world with small pictures on it: a woman with old books in China, a man on a ship near India, an old astronomer in India looking at stars, and a girl on a beach in England.",
+   "tier": "rec"
   }
  ],
  "agreed": [

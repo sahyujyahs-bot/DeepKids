@@ -36,7 +36,8 @@
    "perspectives": [],
    "one_view": "That atoms join by sharing electrons is agreed. The Class 4 lesson 'Molecules' tells how people came to know that molecules are real.",
    "art": "A water molecule drawn as one large red ball with two small white balls joined to it, beside a drop of water.",
-   "context": "This card says what a molecule and a bond are, starting from the pull between positive and negative charge."
+   "context": "This card says what a molecule and a bond are, starting from the pull between positive and negative charge.",
+   "tier": "req"
   },
   {
    "concept": "The outer electrons of an atom do the joining, and they sit round the atom in groups",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "That outer electrons make the bonds is agreed throughout chemistry. The lesson on elements says why atoms in one column of the table have the same number of outer electrons.",
    "art": "An onion-like drawing of an atom with the outer layer of electrons marked, and two bonds drawn as joined pairs of dots.",
-   "context": "This card says which electrons make bonds, and what a group of electrons is. The rule for shapes needs both."
+   "context": "This card says which electrons make bonds, and what a group of electrons is. The rule for shapes needs both.",
+   "tier": "req"
   },
   {
    "concept": "A small molecule gets its shape from one rule: the groups of electrons round the middle atom spread as far apart as they can",
@@ -77,7 +79,8 @@
     }
    ],
    "art": "A paper ball with two dots at opposite poles, three dots around the middle and four dots at the corners of a pyramid, each labelled with its angle.",
-   "context": "This card gives the one rule behind the shapes of small molecules. The paper-ball test checks it."
+   "context": "This card gives the one rule behind the shapes of small molecules. The paper-ball test checks it.",
+   "tier": "req"
   },
   {
    "concept": "Methane is the four-way shape: four hydrogens at the corners of a pyramid around one carbon",
@@ -92,7 +95,8 @@
    "perspectives": [],
    "one_view": "The angle and the bond length are measured and agreed. What a bond is, exactly, is discussed in the Class 4 lesson 'Molecules'.",
    "art": "A methane molecule drawn as a grey ball with four white balls on sticks pointing to the corners of a pyramid, beside a camera tripod.",
-   "context": "This card shows the four-group shape in a real molecule that many Indian homes and vehicles burn."
+   "context": "This card shows the four-group shape in a real molecule that many Indian homes and vehicles burn.",
+   "tier": "opt"
   },
   {
    "concept": "A pair of electrons that joins no atom still takes room, which bends water and makes ammonia a pyramid",
@@ -107,7 +111,8 @@
    "perspectives": [],
    "one_view": "The angles are measured. Quantum chemists can compute them from first principles for small molecules, and the results agree with the rule that lone pairs push harder.",
    "art": "Three drawings side by side, methane, ammonia and water, each with its lone pairs shown as faint clouds on the middle atom and its bond angle marked.",
-   "context": "This card explains why water is bent and ammonia is a pyramid: unshared pairs of electrons take up room too."
+   "context": "This card explains why water is bent and ammonia is a pyramid: unshared pairs of electrons take up room too.",
+   "tier": "req"
   },
   {
    "concept": "Carbon dioxide is straight and water is bent, so their pulls cancel in one and add in the other",
@@ -123,7 +128,8 @@
    "perspectives": [],
    "one_view": "The shapes and the way pulls add are measured and agreed. The Class 4 lesson 'Molecules' tells how water's ends make it cling and dome.",
    "art": "Two molecules, carbon dioxide drawn straight with two equal arrows pointing opposite ways, and water drawn bent with two arrows that add into one.",
-   "context": "This card shows shape at work. The same kind of bond gives a gas in a straight molecule and a clinging liquid in a bent one."
+   "context": "This card shows shape at work. The same kind of bond gives a gas in a straight molecule and a clinging liquid in a bent one.",
+   "tier": "req"
   },
   {
    "concept": "Carbon can close into a cage: a football-shaped molecule with 12 pentagons and 20 hexagons",
@@ -150,7 +156,8 @@
     }
    ],
    "art": "A football, with its pentagons coloured black, beside a model of a carbon ball with five-sided and six-sided rings marked in the same way.",
-   "context": "This card shows the rule of spreading groups building a large shape: a hollow ball of 60 carbon atoms."
+   "context": "This card shows the rule of spreading groups building a large shape: a hollow ball of 60 carbon atoms.",
+   "tier": "opt"
   },
   {
    "concept": "Some molecules come in a left-hand form and a right-hand form",
@@ -165,7 +172,8 @@
    "perspectives": [],
    "one_view": "That molecules come in mirror-image forms is measured and agreed. Why living beings use only one hand of each is an open question, listed with the open questions.",
    "art": "Two mirror-image molecules drawn on either side of a mirror line, each with four different coloured balls on a middle atom, beside a left hand and a right hand.",
-   "context": "This card adds a fact about shape that counting atoms cannot show: mirror-image molecules are different molecules."
+   "context": "This card adds a fact about shape that counting atoms cannot show: mirror-image molecules are different molecules.",
+   "tier": "opt"
   },
   {
    "concept": "A molecule's shape is a shape in motion: bonds stretch a hundred trillion times a second, and ammonia flips inside out",
@@ -188,7 +196,8 @@
     }
    ],
    "art": "A long-exposure picture of a dancing figure beside a blurred ball-and-stick drawing of water, with faint ghost positions of the atoms.",
-   "context": "This card corrects the still picture: every shape in this lesson is an average of fast motion."
+   "context": "This card corrects the still picture: every shape in this lesson is an average of fast motion.",
+   "tier": "opt"
   },
   {
    "concept": "No light microscope can show a molecule, so scientists read shapes from X-ray spots, infrared fingerprints, a sharp tip and frozen drops",
@@ -219,7 +228,8 @@
     }
    ],
    "art": "Four small panels, an X-ray spot pattern, an infrared strip with dark lines, a sharp tip feeling a pentacene molecule, and a frozen drop under an electron beam.",
-   "context": "This card tells how shapes too small to see are known, and credits people who read them first."
+   "context": "This card tells how shapes too small to see are known, and credits people who read them first.",
+   "tier": "rec"
   },
   {
    "concept": "Air molecules fly about 500 metres every second, yet each one bumps into another about 7 billion times a second",
@@ -234,7 +244,8 @@
    "perspectives": [],
    "one_view": "The speeds and bump rates follow from temperature and are agreed. How they were first worked out is in the Class 4 lesson 'Molecules'.",
    "art": "A zigzag path of a single air molecule through a crowd of other molecules, with the distance between bumps marked as 70 nanometres.",
-   "context": "This card gives the speed of molecules and how often they bump. Reactions begin with bumps."
+   "context": "This card gives the speed of molecules and how often they bump. Reactions begin with bumps.",
+   "tier": "req"
   },
   {
    "concept": "Most bumps do nothing: a reaction needs a bump hard enough to climb a hill of energy",
@@ -258,7 +269,8 @@
     }
    ],
    "art": "A rolling ball, drawn at three speeds, with only the fastest one getting over a hill, and a thermometer beside it showing more fast balls when it is warmer.",
-   "context": "This card explains why billions of bumps a second lead to very few reactions, and why heat speeds reactions up."
+   "context": "This card explains why billions of bumps a second lead to very few reactions, and why heat speeds reactions up.",
+   "tier": "req"
   },
   {
    "concept": "Even an energetic bump does nothing unless the molecules meet the right way round",
@@ -273,7 +285,8 @@
    "perspectives": [],
    "one_view": "The idea is agreed. For each reaction, the share of well-aimed bumps is found by experiment.",
    "art": "Two molecules drawn with one reactive end each, bumping at three angles, with only the one where the reactive ends touch marked with a tick.",
-   "context": "This card adds the second thing a bump needs: the right parts of the two molecules must meet."
+   "context": "This card adds the second thing a bump needs: the right parts of the two molecules must meet.",
+   "tier": "rec"
   },
   {
    "concept": "Inside a bump, bonds break and form in a few hundred femtoseconds, and flashes of laser light have filmed it",
@@ -288,7 +301,8 @@
    "perspectives": [],
    "one_view": "The timing is measured. Whether the top of the energy hill is a thing, or only a point on a graph, is argued by specialists.",
    "art": "A film strip of a molecule breaking in two, in six frames, with a laser flash above the first and second frames and the times marked in femtoseconds.",
-   "context": "This card shows the moment a bond breaks, and how it was first filmed."
+   "context": "This card shows the moment a bond breaks, and how it was first filmed.",
+   "tier": "opt"
   },
   {
    "concept": "Bumps also make molecules wander, and wandering is slow over long distances: twice as far takes four times as long",
@@ -303,7 +317,8 @@
    "perspectives": [],
    "one_view": "The sums follow from the work of Albert Einstein in 1905 and Jean Perrin's tests. How they showed that molecules are real is told in the Class 4 lesson 'Molecules'.",
    "art": "A wandering path of a single protein in a cell, with a ruler showing 1 micrometre and a scale of times, 0.05 seconds for 1 micrometre, 14 hours for 1 millimetre.",
-   "context": "This card shows why bumping moves things well across a cell and badly across a body."
+   "context": "This card shows why bumping moves things well across a cell and badly across a body.",
+   "tier": "opt"
   },
   {
    "concept": "A protein is a long chain of amino acids that folds itself into one shape, and heat can undo the shape",
@@ -326,7 +341,8 @@
     }
    ],
    "art": "A string of coloured beads curling into a compact folded shape, and a cooked egg white beside a raw one.",
-   "context": "This card moves from small molecules to giant ones, and shows that a protein's work depends on its folded shape."
+   "context": "This card moves from small molecules to giant ones, and shows that a protein's work depends on its folded shape.",
+   "tier": "rec"
   },
   {
    "concept": "Proteins fold in a second, so they cannot be trying shapes at random",
@@ -353,7 +369,8 @@
     }
    ],
    "art": "A rugged hill drawn like a funnel, with a string of beads sliding down the funnel towards one small folded shape at the bottom.",
-   "context": "This card gives a puzzle about folding and what computers have and have not solved."
+   "context": "This card gives a puzzle about folding and what computers have and have not solved.",
+   "tier": "opt"
   },
   {
    "concept": "An enzyme is a protein with a pocket that holds molecules the right way round, so that far more bumps work",
@@ -380,7 +397,8 @@
     }
    ],
    "art": "Three drawings of an enzyme and a molecule, a rigid lock and key, a pocket that closes around the molecule, and a wobbling enzyme with the molecule catching one of its shapes.",
-   "context": "This card brings the two needs of a reaction together: an enzyme supplies the aim and lowers the hill."
+   "context": "This card brings the two needs of a reaction together: an enzyme supplies the aim and lowers the hill.",
+   "tier": "rec"
   },
   {
    "concept": "One molecule in your eye changes shape when the smallest amount of light hits it, and that starts the signal for seeing",
@@ -395,7 +413,8 @@
    "perspectives": [],
    "one_view": "The first step is measured and agreed. How later nerve signals become the experience of seeing is not known. Science has no final answer to why there is any inner experience.",
    "art": "A kinked retinal molecule on the left, a packet of light arriving, and a straightened retinal on the right, inside a drawn rod cell at the back of an eye.",
-   "context": "This card shows a change of shape in one molecule starting the sense of sight."
+   "context": "This card shows a change of shape in one molecule starting the sense of sight.",
+   "tier": "opt"
   },
   {
    "concept": "Smell begins when a smell molecule fits receptors in the nose, and the nose reads a pattern",
@@ -409,7 +428,8 @@
    "perspectives": [],
    "art": "A nose with receptors drawn as pockets of different shapes, a jasmine flower giving out several molecules, and a keyboard chord drawn beside the pattern of lit pockets.",
    "context": "This card shows that smell begins with molecules fitting receptor proteins, and that a smell is a pattern.",
-   "one_view": "That smell begins with a molecule fitting receptors is agreed. The next card says what scientists still argue about."
+   "one_view": "That smell begins with a molecule fitting receptors is agreed. The next card says what scientists still argue about.",
+   "tier": "opt"
   },
   {
    "concept": "Scientists still argue about what a smell receptor reads: the shape of the molecule, its wiggle, or both",
@@ -434,7 +454,8 @@
     }
    ],
    "art": "Two smell molecules with the same shape but a different wiggle, drawn as springs, beside a nose.",
-   "context": "This card gives a live disagreement among scientists about how smell works, with a test that could settle it."
+   "context": "This card gives a live disagreement among scientists about how smell works, with a test that could settle it.",
+   "tier": "rec"
   },
   {
    "concept": "A chilli burns and mint cools because their molecules fit sensors that report temperature",
@@ -457,7 +478,8 @@
     }
    ],
    "art": "A chilli and a mint leaf, each with an arrow to a different drawn lock-shaped sensor in a skin, and labels showing that one opens to heat and one to cool air.",
-   "context": "This card shows that a feeling of heat or cold can come from a molecule's shape fitting a sensor."
+   "context": "This card shows that a feeling of heat or cold can come from a molecule's shape fitting a sensor.",
+   "tier": "rec"
   },
   {
    "concept": "Computers can follow molecules bump by bump, though exact sums are possible only for the smallest ones",
@@ -480,7 +502,8 @@
     }
    ],
    "art": "A protein drawn as a large grey ball of strings, with one small bright pocket inside a circle marked quantum and the rest marked balls and springs.",
-   "context": "This card says what computers can and cannot work out about molecules, and why experiments still decide."
+   "context": "This card says what computers can and cannot work out about molecules, and why experiments still decide.",
+   "tier": "opt"
   }
  ],
  "agreed": [

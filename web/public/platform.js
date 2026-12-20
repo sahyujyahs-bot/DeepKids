@@ -7,7 +7,7 @@
   const C=window.DK_CONFIG||{},T=window.DK_TEST||null;
   const $=s=>document.querySelector(s);
   const ready=!!(C.supabaseUrl&&C.supabaseAnonKey)||!!T;
-  let sb=null,session=null,uid=null,GUEST=false,plus={until:null,trial:null,credits:0,prices:[],packs:[],payments:false,subscription:null,history:[],loaded:false};
+  let sb=null,session=null,uid=null,GUEST=false,plus={until:null,trial:null,credits:0,tutorCredits:0,prices:[],packs:[],tutorPacks:[],payments:false,subscription:null,history:[],loaded:false};
   /* config ai: false = Claude off; "plus" = only families with DeepKids Plus; true = every signed-in family */
   const AI=T?(T.ai??true):C.ai;
   /* AI works while the family has credits; the app (everything but AI) works in the free week and while membership is paid */
@@ -153,19 +153,29 @@
       d.addEventListener("cancel",e=>{e.preventDefault();d.close();d.remove();res(false)});
       document.body.appendChild(d);try{d.showModal()}catch(e){d.setAttribute("open","")}d.querySelector(".dk-ai-go").focus()})}
   function makeSample(){
-    async function call(input,opts={}){if(!await aiConsent(opts))throw err("cancelled","You chose not to use AI this time.");
+    async function call(input,opts={}){if(!opts.consented&&!await aiConsent(opts))throw err("cancelled","You chose not to use AI this time.");
       const run=document.createElement("div");run.className="dk-ai-run";run.textContent="✦ Using DeepKids AI…";document.body.appendChild(run);
       try{return await callAI(input,opts)}finally{run.remove()}}
     async function callAI(input,opts={}){const imgs=[];for(const b of (opts.images||[]).slice(0,8)){const s=await shrink(b,1568,.85);imgs.push({media_type:s.type&&s.type.startsWith("image/")?s.type:"image/jpeg",data:await toB64(s)})}
       const docs=[];for(const b of (opts.docs||[]).slice(0,2))docs.push({media_type:"application/pdf",data:await toB64(b)});
-      const body={input,images:imgs,docs,tier:opts.modelTier||"default",log:opts.log};
+      const tutorCall=opts.log?.kind==="tutor";
+      const body={input,context:opts.context,images:imgs,docs,tier:opts.modelTier||"default",log:opts.log,stream:!!opts.onText&&tutorCall};
       let r;try{r=await fetch(C.functionsUrl||(C.supabaseUrl+"/functions/v1/claude"),{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+await token(),apikey:C.supabaseAnonKey||""},body:JSON.stringify(body),signal:opts.signal})}catch(e){throw err("unavailable","Couldn't reach DeepKids just now.")}
+      /* a lesson reply arrives as lines while it is written: {"d":words}, then {"done":true,...} or {"error":{...}} */
+      if(r.ok&&(r.headers.get("content-type")||"").includes("ndjson")){let acc="",buf="",fin=null;const rd=r.body.getReader(),dec=new TextDecoder();
+        for(;;){const {value,done}=await rd.read();if(value)buf+=dec.decode(value,{stream:true});const ls=buf.split("\n");buf=done?"":ls.pop();
+          for(const l of ls){if(!l.trim())continue;let o;try{o=JSON.parse(l)}catch(e){continue}
+            if(o.d){acc+=o.d;try{opts.onText({text:acc,delta:o.d})}catch(e){}}else if(o.error)throw err(o.error.code||"unavailable",o.error.message);else if(o.done)fin=o}
+          if(done)break}
+        if(!fin)throw err("unavailable","Claude didn't answer. Try again.");
+        if(typeof fin.credits==="number")plus[tutorCall?"tutorCredits":"credits"]=fin.credits;
+        return {text:fin.text,truncated:fin.truncated,streamed:true}}
       let j=null;try{j=await r.json()}catch(e){}
-      if(r.status===402){plus.credits=0;window.dispatchEvent(new Event("dk-needs-credits"))}
-      if(j&&typeof j.credits==="number")plus.credits=j.credits;
+      if(r.status===402){plus[tutorCall?"tutorCredits":"credits"]=0;if(!tutorCall)window.dispatchEvent(new Event("dk-needs-credits"))}
+      if(j&&typeof j.credits==="number")plus[tutorCall?"tutorCredits":"credits"]=j.credits;
       if(!r.ok)throw err(j?.code||(r.status===429?"rate_limited":r.status===401?"not_granted":"unavailable"),j?.message||("HTTP "+r.status));
       return j}
-    const sample=async(input,opts)=>{const j=await call(input,opts);if(opts?.onText)try{opts.onText({text:j.text,delta:j.text})}catch(e){}return {text:j.text||"",truncated:!!j.truncated}};
+    const sample=async(input,opts)=>{const j=await call(input,opts);if(opts?.onText&&!j.streamed)try{opts.onText({text:j.text,delta:j.text})}catch(e){}return {text:j.text||"",truncated:!!j.truncated}};
     sample.json=async(input,opts)=>{const j=await call(input,{...opts,json:true});if(j.json===undefined||j.json===null)throw err("invalid_json","No JSON in the answer");return j.json};
     sample.limits=async()=>({images:true,docs:true});
     return Object.freeze(sample)}
@@ -209,9 +219,9 @@
   const visitId=Math.random().toString(36).slice(2,10)+Date.now().toString(36);
   function visit(kind,name,seconds){if(!uid||GUEST)return;try{Promise.resolve(sb.from("visits").insert({user_id:uid,visit:visitId,kind,name:name||null,seconds:seconds??null})).catch(()=>{})}catch(e){}}
 
-  function install(){Object.assign(caps,{db:makeDb(),user:makeUser(),sample:(AI===true||(AI&&plusOn()))?makeSample():null,assets:makeAssets(),showcase:makeShowcase(),request:makeRequest(),chats:makeChats(),downloads});
+  function install(){Object.assign(caps,{db:makeDb(),user:makeUser(),sample:(AI===true||(AI&&(plusOn()||plus.tutorCredits>0)))?makeSample():null,assets:makeAssets(),showcase:makeShowcase(),request:makeRequest(),chats:makeChats(),downloads});
     window.claude=Object.freeze({use:async name=>caps[name]||null});
-    window.DK_PLATFORM={name:"web",visit,edits:makeEdits(),lookup:q=>fn("lookup",{q}),websearch:q=>fn("websearch",{q}),signOut:async()=>{await sb.auth.signOut();location.reload()},user:()=>session?.user||null,plus:()=>({...plus,on:plusOn(),member:memberOn()})};
+    window.DK_PLATFORM={name:"web",visit,edits:makeEdits(),lookup:q=>fn("lookup",{q}),websearch:q=>fn("websearch",{q}),signOut:async()=>{await sb.auth.signOut();location.reload()},user:()=>session?.user||null,plus:()=>({...plus,on:plusOn(),member:memberOn()}),speak:async(text,voice)=>{const r=await fetch(C.functionsUrl?C.functionsUrl.replace(/claude$/,"speak"):C.supabaseUrl+"/functions/v1/speak",{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+await token(),apikey:C.supabaseAnonKey||""},body:JSON.stringify({text,voice})});if(r.status===402){plus.tutorCredits=0;throw err("needs_plan","IAm's voice needs credits.")}if(!r.ok)throw err(r.status===429?"rate_limited":"unavailable","The voice didn't answer.");const c=parseInt(r.headers.get("x-credits"),10);if(c>=0)plus.tutorCredits=c;return await r.blob()},usage:async()=>{const {data,error}=await sb.from("ai_ledger").select("at,kind,place,credits").gte("at",new Date(Date.now()-30*864e5).toISOString()).order("at",{ascending:false}).limit(2000);if(error)throw error;return data||[]}};
     if(plus.payments)Object.assign(window.DK_PLATFORM,{upgrade,subscribe,switchPlan,cancelSubscription,refreshPlus:plusStatus})}
 
   /* ---------- without signing in: the family's plan stays on this phone; no database, photos or AI ---------- */
@@ -221,11 +231,11 @@
     window.DK_PLATFORM={name:"web",guest:true,edits:{list:async()=>[],canEdit:async()=>false},signOut:async()=>{try{localStorage.removeItem("dk-guest")}catch(e){}location.reload()},plans:()=>fetch(C.supabaseUrl+"/functions/v1/plus",{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+(C.supabaseAnonKey||""),apikey:C.supabaseAnonKey||""},body:JSON.stringify({action:"plans"})}).then(r=>r.json()),signIn:async()=>{try{await sb.auth.signInWithOAuth({provider:"google",options:{redirectTo:location.origin+location.pathname}})}catch(e){location.reload()}},user:()=>null,plus:()=>({on:false}),guestLeft}}
 
   /* ---------- DeepKids Plus: status and Razorpay checkout ---------- */
-  async function plusStatus(){try{const j=await Promise.race([fn("plus",{action:"status"}),new Promise((_,rej)=>setTimeout(()=>rej(err("timeout")),6000))]);plus={until:j.valid_until||null,trial:j.trial_ends||null,credits:j.credits||0,prices:j.prices||[],packs:j.packs||[],payments:!!j.payments,subscription:j.subscription||null,history:j.history||[],loaded:true}}catch(e){console.warn("plus status",e)}}
+  async function plusStatus(){try{const j=await Promise.race([fn("plus",{action:"status"}),new Promise((_,rej)=>setTimeout(()=>rej(err("timeout")),6000))]);plus={until:j.valid_until||null,trial:j.trial_ends||null,credits:j.credits||0,tutorCredits:j.tutor_credits||0,prices:j.prices||[],packs:j.packs||[],tutorPacks:j.tutor_packs||[],payments:!!j.payments,subscription:j.subscription||null,history:j.history||[],loaded:true}}catch(e){console.warn("plus status",e)}}
   const inr=n=>"₹"+Number(n).toLocaleString("en-IN");
   const per=p=>p.months===1?"Monthly":p.months===12?"Yearly":p.months+" months";
   const monthly=p=>p.months>1?` <small>(${inr(Math.round(p.inr/p.months))}/month)</small>`:"";
-  const packName=p=>p.credits+" AI credits";
+  const packName=p=>p.credits+" AI credits",tutorPackName=p=>p.credits+" AI Tutor credits";
   /* always shown, even with one choice, so a parent sees the price before paying */
   function pick(list,title,name,extra){if(!list.length)return Promise.resolve(null);
     return new Promise(res=>{const d=document.createElement("dialog");d.className="dkpay";
@@ -251,16 +261,17 @@
   /* from one plan to another (monthly to yearly): the new one starts the day the current period ends, and is paid for like a new subscription */
   const switchPlan=months=>subscribe(months,"switch");
   async function cancelSubscription(){await fn("plus",{action:"cancel"});await plusStatus();return true}
-  /* AI credits: a one-off pack; true when the family has credits */
-  async function upgrade(){
-    const item=await pick(plus.packs,"Top up AI credits",packName);if(!item)return false;
-    await razorpay();const ord=await fn("plus",{action:"order",credits:item.credits});
+  /* AI credits, or with {kind:"tutor"} the AI Tutor's own credits: a one-off pack; true when the family has credits of that kind */
+  async function upgrade({kind}={}){
+    const tutor=kind==="tutor",have=()=>tutor?plus.tutorCredits>0:plusOn();
+    const item=await pick(tutor?plus.tutorPacks:plus.packs,tutor?"Top up AI Tutor credits":"Top up AI credits",tutor?tutorPackName:packName);if(!item)return false;
+    await razorpay();const ord=await fn("plus",{action:"order",credits:item.credits,kind});
     document.querySelectorAll("dialog[open]").forEach(d=>d.close());
     return new Promise(res=>{let done=false;const fin=v=>{if(!done){done=true;res(v)}};
       const rzp=new window.Razorpay({key:ord.key_id,order_id:ord.order_id,amount:ord.amount,currency:ord.currency,name:"DeepKids",description:"DeepKids · "+ord.what,
         prefill:{email:ord.email,name:ord.name},theme:{color:"#8E8DD8"},
         modal:{ondismiss:()=>fin(false)},
-        handler:async r=>{try{const v=await fn("plus",{action:"verify",...r});plus.credits=v.credits??plus.credits;await plusStatus();if(plusOn()&&!caps.sample&&AI)caps.sample=makeSample();fin(plusOn())}catch(e){fin(false)}}});
+        handler:async r=>{try{const v=await fn("plus",{action:"verify",...r});plus.credits=v.credits??plus.credits;plus.tutorCredits=v.tutor_credits??plus.tutorCredits;await plusStatus();if((plusOn()||plus.tutorCredits>0)&&!caps.sample&&AI)caps.sample=makeSample();fin(have())}catch(e){fin(false)}}});
       rzp.open()})}
   /* after the free week: the app waits here until a subscription is on; what the family did is kept */
   function paywall(){return new Promise(res=>{

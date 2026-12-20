@@ -170,7 +170,8 @@
    ],
    "perspectives": [],
    "art": "A row of bright red gunja seeds beside a row of identical coins, and a notebook pulled by a cup of coins.",
-   "context": "In the coin-pull test, you counted coins to put a number on a pull. This card explains why that works."
+   "context": "In the coin-pull test, you counted coins to put a number on a pull. This card explains why that works.",
+   "tier": "req"
   },
   {
    "concept": "Why two careful people get different numbers",
@@ -184,7 +185,8 @@
    ],
    "perspectives": [],
    "art": "A child and a grown-up at the same table, the child's cup holding six big coins and the grown-up's cup holding twelve small ones, both pulling the same notebook.",
-   "context": "Did you and a grown-up get different coin numbers for the same notebook? This card explains why both can be right."
+   "context": "Did you and a grown-up get different coin numbers for the same notebook? This card explains why both can be right.",
+   "tier": "req"
   },
   {
    "concept": "The newton: one unit the whole world shares",
@@ -227,7 +229,8 @@
       "emoji": "🍶"
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "What does a force do?",
@@ -241,7 +244,8 @@
    ],
    "perspectives": [],
    "art": "A ball rolling down a wooden slope onto a long smooth floor, and beside it a ball floating among stars with dotted lines showing it getting faster each second.",
-   "context": "What is a force, and how do scientists decide how big one newton is? This card explains what a force does to movement."
+   "context": "What is a force, and how do scientists decide how big one newton is? This card explains what a force does to movement.",
+   "tier": "req"
   },
   {
    "concept": "How a forcemeter works",
@@ -255,7 +259,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away drawing of a forcemeter: the fixed top, the spring, the pointer and the hook, shown twice, with 1 N and then 2 N hanging and the spring twice as long.",
-   "context": "A forcemeter turns a pull into a number of newtons. This card shows what is inside, and why it works."
+   "context": "A forcemeter turns a pull into a number of newtons. This card shows what is inside, and why it works.",
+   "tier": "req"
   },
   {
    "concept": "Reading a forcemeter properly",
@@ -279,7 +284,8 @@
     "value": 3.5,
     "unit": "N",
     "label": "The pointer is on 3 and a half newtons."
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Weight is a force",
@@ -321,7 +327,8 @@
       "emoji": "🪐"
      }
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Putting a number on a push",
@@ -335,7 +342,8 @@
    ],
    "perspectives": [],
    "art": "A child pressing a bathroom scale with one finger, then with both palms, the dial higher in the second picture.",
-   "context": "A forcemeter shows pulls. This card is about how we put a number on pushes, from bathroom scales to squashed balloons."
+   "context": "A forcemeter shows pulls. This card is about how we put a number on pushes, from bathroom scales to squashed balloons.",
+   "tier": "rec"
   },
   {
    "concept": "What is a push, underneath?",
@@ -349,7 +357,8 @@
    ],
    "perspectives": [],
    "art": "A finger pressing a table, with a zoom circle showing the fuzzy electron clouds of the skin and the table pushing apart, never quite touching.",
-   "context": "When you push something, what is really happening? This card zooms in to the atoms."
+   "context": "When you push something, what is really happening? This card zooms in to the atoms.",
+   "tier": "rec"
   },
   {
    "concept": "Tiny forces and huge forces",
@@ -413,7 +422,8 @@
       "200 million million million"
      ]
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "The tiniest forces, inside living things",
@@ -427,7 +437,8 @@
    ],
    "perspectives": [],
    "art": "A glowing laser beam holding a tiny bead, tied to a two-legged molecule walking along a thread inside a cell.",
-   "context": "Can we put a number on forces too small to feel at all? This card goes inside your body, to forces a million million times smaller than an apple's pull."
+   "context": "Can we put a number on forces too small to feel at all? This card goes inside your body, to forces a million million times smaller than an apple's pull.",
+   "tier": "opt"
   },
   {
    "concept": "Weighing the Earth with a twisting wire",
@@ -440,7 +451,8 @@
    ],
    "perspectives": [],
    "art": "A dark wooden shed, inside a rod with two small balls hanging on a wire, two big balls beside them, and a telescope poking through the wall.",
-   "context": "How do you put a number on a pull that is smaller than a grain of sand's weight? This card is about how one experiment weighed the Earth."
+   "context": "How do you put a number on a pull that is smaller than a grain of sand's weight? This card is about how one experiment weighed the Earth.",
+   "tier": "opt"
   },
   {
    "concept": "Who decides how big a unit is?",
@@ -453,7 +465,8 @@
    ],
    "perspectives": [],
    "art": "A shiny metal cylinder under three glass bell jars, and beside it a tall modern machine with a magnet and a pan.",
-   "context": "Every forcemeter is checked against an agreed kilogram. This card is about who keeps the kilogram, and why that changed in 2019."
+   "context": "Every forcemeter is checked against an agreed kilogram. This card is about who keeps the kilogram, and why that changed in 2019.",
+   "tier": "opt"
   },
   {
    "concept": "Fair weights in India's history",
@@ -467,7 +480,8 @@
    ],
    "perspectives": [],
    "art": "A row of small polished stone cubes of doubling sizes on a cloth, beside a modern digital shop scale with a stamp on it.",
-   "context": "Why do fair weights matter? This card goes back 4,500 years, to India's first standard weights."
+   "context": "Why do fair weights matter? This card goes back 4,500 years, to India's first standard weights.",
+   "tier": "opt"
   },
   {
    "concept": "What is a force, really?",
@@ -492,7 +506,8 @@
     }
    ],
    "art": "A mango falling from a tree, with three thought bubbles: invisible strings, a curved sheet, and tiny particles flying between Earth and mango.",
-   "context": "We can count forces in newtons. This card asks a harder question that scientists still argue about: what is a force?"
+   "context": "We can count forces in newtons. This card asks a harder question that scientists still argue about: what is a force?",
+   "tier": "rec"
   },
   {
    "concept": "Does measuring change what you measure?",
@@ -513,7 +528,8 @@
     }
    ],
    "art": "A tiny glowing cloud of atoms, a laser beam touching it, and a magnifying glass with a question mark.",
-   "context": "Every measurement disturbs things a little. This card follows that idea down to the smallest force ever measured."
+   "context": "Every measurement disturbs things a little. This card follows that idea down to the smallest force ever measured.",
+   "tier": "opt"
   }
  ],
  "agreed": [

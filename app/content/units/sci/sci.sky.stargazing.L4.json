@@ -132,7 +132,8 @@
    ],
    "perspectives": [],
    "art": "A long-exposure photograph of the night sky with concentric star trails round a bright centre, and a note that each arc is 15 degrees per hour.",
-   "context": "This card explains the main idea behind the turning sky: it is the Earth that turns."
+   "context": "This card explains the main idea behind the turning sky: it is the Earth that turns.",
+   "tier": "req"
   },
   {
    "concept": "The Pole Star and the point the sky turns round",
@@ -146,7 +147,8 @@
    ],
    "perspectives": [],
    "art": "The Saptarishi with a line through its two pointer stars, a measuring hand showing five gaps, and the Pole Star at the end with a stick marking the north horizon.",
-   "context": "This card explains what the Pole Star is and how to find it."
+   "context": "This card explains what the Pole Star is and how to find it.",
+   "tier": "req"
   },
   {
    "concept": "The height of the Pole Star equals your latitude",
@@ -160,7 +162,8 @@
    ],
    "perspectives": [],
    "art": "A globe with a long line along its axis towards the Pole Star, and small observers at the pole, the equator and Chennai, each with a flat horizon card and a pointing straw.",
-   "context": "This card explains why the Pole Star stands higher the further north you go. The ball-and-straw model shows the same idea."
+   "context": "This card explains why the Pole Star stands higher the further north you go. The ball-and-straw model shows the same idea.",
+   "tier": "req"
   },
   {
    "concept": "Stars that never set, and stars you never see",
@@ -174,7 +177,8 @@
    ],
    "perspectives": [],
    "art": "A circle on a star map round the Pole Star, its size equal to the observer's latitude, with stars inside labelled never sets and stars far outside labelled sets.",
-   "context": "This card explains why some stars are up all night and others are never seen from where you live."
+   "context": "This card explains why some stars are up all night and others are never seen from where you live.",
+   "tier": "req"
   },
   {
    "concept": "Why the evening sky changes with the seasons",
@@ -188,7 +192,8 @@
    ],
    "perspectives": [],
    "art": "The Sun at the middle, the Earth at four points on its orbit, and for each point an arrow showing which group of stars is straight behind the Earth at midnight.",
-   "context": "This card explains why different stars are up in different months. The lamp-and-cards activity shows the same idea."
+   "context": "This card explains why different stars are up in different months. The lamp-and-cards activity shows the same idea.",
+   "tier": "rec"
   },
   {
    "concept": "Parallax: measuring distance with two viewpoints",
@@ -202,7 +207,8 @@
    ],
    "perspectives": [],
    "art": "A thumb in front of a face seen from two eyes, beside the Sun with the Earth at opposite points of its orbit seeing a star shift against faraway stars.",
-   "context": "This card explains how distances to stars are measured. The thumb and wall experiment shows the same idea."
+   "context": "This card explains how distances to stars are measured. The thumb and wall experiment shows the same idea.",
+   "tier": "rec"
   },
   {
    "concept": "How bright a star looks and how bright it really is",
@@ -216,7 +222,8 @@
    ],
    "perspectives": [],
    "art": "A near small lamp and a far huge lamp that look equally bright, with a ruler beside them, and a second picture where the far one is shown to be much bigger.",
-   "context": "This card explains why bright-looking stars are not always the nearest or the most powerful."
+   "context": "This card explains why bright-looking stars are not always the nearest or the most powerful.",
+   "tier": "rec"
   },
   {
    "concept": "A star's colour shows its temperature",
@@ -230,7 +237,8 @@
    ],
    "perspectives": [],
    "art": "Orion with red Betelgeuse at one shoulder and blue-white Rigel at one foot, and a row of five star colours below with temperatures from cool to hot.",
-   "context": "This card explains how astronomers learn a star's temperature from its colour alone."
+   "context": "This card explains how astronomers learn a star's temperature from its colour alone.",
+   "tier": "rec"
   },
   {
    "concept": "Planets and stars: who wanders, and who twinkles",
@@ -244,7 +252,8 @@
    ],
    "perspectives": [],
    "art": "Starlight passing through bumpy layers of air to a child's eye and flickering, next to a planet's wider disc of light that stays steady.",
-   "context": "This card explains how to tell a planet from a star, and why twinkling happens."
+   "context": "This card explains how to tell a planet from a star, and why twinkling happens.",
+   "tier": "rec"
   },
   {
    "concept": "The Pole Star will not always be the Pole Star",
@@ -258,7 +267,8 @@
    ],
    "perspectives": [],
    "art": "A spinning top wobbling, with a circle in the sky traced by its axis and small labels for Thuban, Polaris and Vega along the circle with their years.",
-   "context": "This card explains why even the Pole Star changes over thousands of years."
+   "context": "This card explains why even the Pole Star changes over thousands of years.",
+   "tier": "opt"
   },
   {
    "concept": "How did the people of the Pacific find tiny islands?",
@@ -280,7 +290,8 @@
     }
    ],
    "art": "A double-hulled canoe under a sky full of stars, with a navigator at the steering paddle looking at a star near the horizon and a bird flying ahead.",
-   "context": "This card is about a real argument: how did the first Pacific voyagers find their way across the open ocean?"
+   "context": "This card is about a real argument: how did the first Pacific voyagers find their way across the open ocean?",
+   "tier": "rec"
   }
  ],
  "agreed": [

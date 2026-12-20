@@ -65,7 +65,8 @@
    ],
    "perspectives": [],
    "context": "This card says what a habitat is.",
-   "art": "A child pointing from a pond to a tree to a stone, with a fish, a crow and an earthworm in each."
+   "art": "A child pointing from a pond to a tree to a stone, with a fish, a crow and an earthworm in each.",
+   "tier": "req"
   },
   {
    "concept": "Under a stone: dark, damp and cool",
@@ -79,7 +80,8 @@
    ],
    "perspectives": [],
    "context": "This card says why the ground under a stone is a home for small animals.",
-   "art": "A stone lifted on one side, showing dark soil with an earthworm, a curled-up pill bug and ants carrying white young, and dry pale ground in the sun around it."
+   "art": "A stone lifted on one side, showing dark soil with an earthworm, a curled-up pill bug and ants carrying white young, and dry pale ground in the sun around it.",
+   "tier": "req"
   },
   {
    "concept": "One tree is home to many",
@@ -93,7 +95,8 @@
    ],
    "perspectives": [],
    "context": "This card says how one tree can be home to many living beings.",
-   "art": "A big banyan tree with a crow's nest, a squirrel, mynas eating figs, an ant line on the trunk, a spider web and green moss on the bark."
+   "art": "A big banyan tree with a crow's nest, a squirrel, mynas eating figs, an ant line on the trunk, a spider web and green moss on the bark.",
+   "tier": "rec"
   },
   {
    "concept": "A pond is a home in water",
@@ -107,7 +110,8 @@
    ],
    "perspectives": [],
    "context": "This card says who lives in and around a pond.",
-   "art": "A pond with fish below, tadpoles at the edge, a pond skater on top, a dragonfly above, a lotus and an egret standing in the shallows."
+   "art": "A pond with fish below, tadpoles at the edge, a pond skater on top, a dragonfly above, a lotus and an egret standing in the shallows.",
+   "tier": "rec"
   },
   {
    "concept": "A park has many small habitats",
@@ -121,7 +125,8 @@
    ],
    "perspectives": [],
    "context": "This card says how one park is many homes.",
-   "art": "A slice of park: a butterfly on a flower at the top, a grasshopper in the grass in the middle, and earthworm tunnels in the soil below."
+   "art": "A slice of park: a butterfly on a flower at the top, a grasshopper in the grass in the middle, and earthworm tunnels in the soil below.",
+   "tier": "rec"
   },
   {
    "concept": "Do small animals choose their home?",
@@ -143,7 +148,11 @@
     }
    ],
    "context": "This card asks if small animals choose where they live.",
-   "art": "Pill bugs crossing a dry tile floor quickly, with motion lines, and several pill bugs resting together under the edge of a flowerpot."
+   "art": "Pill bugs crossing a dry tile floor quickly, with motion lines, and several pill bugs resting together under the edge of a flowerpot.",
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   }
  ],
  "agreed": [
@@ -1599,7 +1608,8 @@
    ],
    "a": 0,
    "why": "Ant young ones are kept in the dark and damp. When the pot was lifted, the ants moved them to a darker place.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 6
   },
   {
    "t": "mcq",

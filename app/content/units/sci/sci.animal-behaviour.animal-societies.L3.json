@@ -124,7 +124,8 @@
     "A street dog group in your neighbourhood may sleep in the same spot every night and chase off strange dogs together."
    ],
    "perspectives": [],
-   "art": "A pigeon crowd at a grain shop on one side, and an elephant family walking close together on the other, with a question mark between them."
+   "art": "A pigeon crowd at a grain shop on one side, and an elephant family walking close together on the other, with a question mark between them.",
+   "tier": "req"
   },
   {
    "concept": "An elephant family is led by the oldest female",
@@ -137,7 +138,8 @@
     "A teenage male elephant starts to wander away from his family, and after a while lives on his own."
    ],
    "perspectives": [],
-   "art": "An Asian elephant family walking in a line through a forest: an old female at the front, younger females, and two small calves in the middle."
+   "art": "An Asian elephant family walking in a line through a forest: an old female at the front, younger females, and two small calves in the middle.",
+   "tier": "rec"
   },
   {
    "concept": "Why the oldest female leads",
@@ -163,7 +165,8 @@
      "explanation": "Asian elephant families there often split into small groups and join up again. So what is true in Africa may not be exactly true in India. We need to study each kind of elephant."
     }
    ],
-   "art": "An old elephant with a trunk raised, listening, while her family waits behind her."
+   "art": "An old elephant with a trunk raised, listening, while her family waits behind her.",
+   "tier": "rec"
   },
   {
    "concept": "An ant colony: a queen and her worker daughters",
@@ -176,7 +179,8 @@
     "Termites live in colonies too, but a termite colony has a king as well as a queen."
    ],
    "perspectives": [],
-   "art": "A cut-away of an ant nest: the queen in a deep room, young workers carrying eggs nearby, older workers walking out of the entrance."
+   "art": "A cut-away of an ant nest: the queen in a deep room, young workers carrying eggs nearby, older workers walking out of the entrance.",
+   "tier": "req"
   },
   {
    "concept": "How ants share news of food",
@@ -189,7 +193,8 @@
     "Ants passing each other on a trail tap antennae. They smell where the other ant has been."
    ],
    "perspectives": [],
-   "art": "A line of ants between a crack in the wall and a piece of laddu, with faint dotted scent marks on the floor."
+   "art": "A line of ants between a crack in the wall and a piece of laddu, with faint dotted scent marks on the floor.",
+   "tier": "rec"
   },
   {
    "concept": "How a colony decides without a leader",
@@ -202,7 +207,8 @@
     "People on a busy railway platform make paths through the crowd without anyone in charge."
    ],
    "perspectives": [],
-   "art": "Two drops of sugar water, one crowded with ants and one with just two, and thick and thin scent trails leading to each."
+   "art": "Two drops of sugar water, one crowded with ants and one with just two, and thick and thin scent trails leading to each.",
+   "tier": "req"
   },
   {
    "concept": "Is a colony one mind?",
@@ -228,7 +234,8 @@
      "explanation": "Both are true at once. Each ant has her own small mind, and the colony has a larger one made of them."
     }
    ],
-   "art": "A drawing of an ant colony shaped like one big ant, made of thousands of small ants."
+   "art": "A drawing of an ant colony shaped like one big ant, made of thousands of small ants.",
+   "tier": "rec"
   },
   {
    "concept": "A wolf pack is a family",
@@ -241,7 +248,8 @@
     "Street dogs in Indian cities are related to wolves. They often live in small groups too."
    ],
    "perspectives": [],
-   "art": "A wolf mother and father lying on a rock, three young wolves playing below, and two pups at the den."
+   "art": "A wolf mother and father lying on a rock, three young wolves playing below, and two pups at the den.",
+   "tier": "rec"
   },
   {
    "concept": "Humans live in societies too",
@@ -254,7 +262,8 @@
     "In many Indian homes, children learn recipes, songs and festival customs from their grandmothers."
    ],
    "perspectives": [],
-   "art": "A grandmother teaching a girl to sort tamarind on a veranda, with an elephant matriarch and calf drawn faintly in the clouds behind them."
+   "art": "A grandmother teaching a girl to sort tamarind on a veranda, with an elephant matriarch and calf drawn faintly in the clouds behind them.",
+   "tier": "opt"
   }
  ],
  "agreed": [

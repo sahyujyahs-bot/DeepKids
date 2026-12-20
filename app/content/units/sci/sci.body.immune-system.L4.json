@@ -125,7 +125,8 @@
     "A cold: the quick defence gives you a runny nose, and the learning defence clears the virus a few days later."
    ],
    "perspectives": [],
-   "art": "Two columns. On the left, a quick sprinter with the label minutes to hours. On the right, a slower runner carrying a notebook, with the label days, and a memory shelf."
+   "art": "Two columns. On the left, a quick sprinter with the label minutes to hours. On the right, a slower runner carrying a notebook, with the label days, and a memory shelf.",
+   "tier": "req"
   },
   {
    "concept": "Antigens and antibodies: shapes that fit",
@@ -138,7 +139,8 @@
     "Antibodies sticking to bacteria make them easy for white blood cells to eat."
    ],
    "perspectives": [],
-   "art": "A lock-shaped spike on a virus with a Y-shaped antibody key fitting in, and a different antibody that does not fit beside it."
+   "art": "A lock-shaped spike on a virus with a Y-shaped antibody key fitting in, and a different antibody that does not fit beside it.",
+   "tier": "req"
   },
   {
    "concept": "B cells and T cells: the two kinds of learning cells",
@@ -151,7 +153,8 @@
     "A killer T cell breaks open a cell that has a virus inside it."
    ],
    "perspectives": [],
-   "art": "A B cell sending out Y-shaped antibodies at free-floating germs, and a T cell touching a larger body cell that has a virus hidden inside."
+   "art": "A B cell sending out Y-shaped antibodies at free-floating germs, and a T cell touching a larger body cell that has a virus hidden inside.",
+   "tier": "req"
   },
   {
    "concept": "The body chooses a defender. It does not copy the germ.",
@@ -164,7 +167,8 @@
     "The copies make identical antibodies, and the body starts to win the fight."
    ],
    "perspectives": [],
-   "art": "A shelf of many B cells each with a different Y shape, a germ touching one of them, and that one splitting into a crowd."
+   "art": "A shelf of many B cells each with a different Y shape, a germ touching one of them, and that one splitting into a crowd.",
+   "tier": "rec"
   },
   {
    "concept": "First time slow, second time fast: memory cells",
@@ -177,7 +181,8 @@
     "Colds keep coming back because there are more than 200 different viruses that cause them."
    ],
    "perspectives": [],
-   "art": "A graph with two lines of antibody amounts over days. The first line rises slowly and low. The second line rises quickly and high."
+   "art": "A graph with two lines of antibody amounts over days. The first line rises slowly and low. The second line rises quickly and high.",
+   "tier": "req"
   },
   {
    "concept": "Lymph nodes: where cells meet and learn",
@@ -190,7 +195,8 @@
     "Swelling that goes back down after a week or two."
    ],
    "perspectives": [],
-   "art": "A neck with several bean-shaped nodes joined by thin lymph tubes, with one node swollen and crowded with cells."
+   "art": "A neck with several bean-shaped nodes joined by thin lymph tubes, with one node swollen and crowded with cells.",
+   "tier": "opt"
   },
   {
    "concept": "The two defences talk to each other",
@@ -203,7 +209,8 @@
     "A germ stopped by tears may never reach a lymph node."
    ],
    "perspectives": [],
-   "art": "A scout cell at a cut holding a piece of germ, walking along a thin tube to a lymph node and showing it to a waiting T cell."
+   "art": "A scout cell at a cut holding a piece of germ, walking along a thin tube to a lymph node and showing it to a waiting T cell.",
+   "tier": "opt"
   },
   {
    "concept": "How a vaccine teaches the body",
@@ -216,7 +223,8 @@
     "Hepatitis B vaccine uses a piece of the virus, and tetanus vaccine uses a harmless form of the poison."
    ],
    "perspectives": [],
-   "art": "Four small syringes, each with a different picture inside: a sleepy germ, a crossed-out germ, a single spike, and a tiny curl of instructions."
+   "art": "Four small syringes, each with a different picture inside: a sleepy germ, a crossed-out germ, a single spike, and a tiny curl of instructions.",
+   "tier": "req"
   },
   {
    "concept": "Why some vaccines need boosters, and why flu changes",
@@ -229,7 +237,8 @@
     "Many different cold viruses, so many colds."
    ],
    "perspectives": [],
-   "art": "A row of flu virus pictures with slightly different spikes each year, and a memory key that fits the first one well and the later ones less well."
+   "art": "A row of flu virus pictures with slightly different spikes each year, and a memory key that fits the first one well and the later ones less well.",
+   "tier": "rec"
   },
   {
    "concept": "Herd protection: protecting people who cannot be protected",
@@ -242,7 +251,8 @@
     "A town where a germ dies out after reaching only a few people."
    ],
    "perspectives": [],
-   "art": "A grid of houses where most are green-shielded, and a few unshielded houses in between, with a red germ trail stopping at the shields."
+   "art": "A grid of houses where most are green-shielded, and a few unshielded houses in between, with a red germ trail stopping at the shields.",
+   "tier": "rec"
   },
   {
    "concept": "Babies borrow memory",
@@ -255,7 +265,8 @@
     "The vaccine schedule starting just as borrowed antibodies fade."
    ],
    "perspectives": [],
-   "art": "A mother and a baby, with small Y-shaped antibodies drifting from the mother to the baby along a thin line."
+   "art": "A mother and a baby, with small Y-shaped antibodies drifting from the mother to the baby along a thin line.",
+   "tier": "opt"
   },
   {
    "concept": "When the defence goes wrong: allergies and more",
@@ -268,7 +279,8 @@
     "A person whose body attacks its own insulin cells, as in type 1 diabetes."
    ],
    "perspectives": [],
-   "art": "A child sneezing beside a flower, with a tiny alarm bell ringing in the nose and a thought bubble showing a harmless pollen grain wearing a germ mask."
+   "art": "A child sneezing beside a flower, with a tiny alarm bell ringing in the nose and a thought bubble showing a harmless pollen grain wearing a germ mask.",
+   "tier": "rec"
   },
   {
    "concept": "Down to the genes: how a body makes billions of shapes",
@@ -281,7 +293,8 @@
     "Billions of shapes come from a few hundred pieces."
    ],
    "perspectives": [],
-   "art": "Three bags of coloured pieces, with one piece picked from each and joined in a row to make a Y-shaped antibody."
+   "art": "Three bags of coloured pieces, with one piece picked from each and joined in a row to make a Y-shaped antibody.",
+   "tier": "opt"
   },
   {
    "concept": "What nobody knows yet",
@@ -303,7 +316,8 @@
      "explanation": "The immune system may be better understood as working together with the nervous system and the hormones. It is linked to sleep, stress and the gut, so it is not a separate army on its own."
     }
    ],
-   "art": "A large question mark above a shelf of Y-shaped keys, with a few keys lit and many keys dark."
+   "art": "A large question mark above a shelf of Y-shaped keys, with a few keys lit and many keys dark.",
+   "tier": "opt"
   }
  ],
  "agreed": [

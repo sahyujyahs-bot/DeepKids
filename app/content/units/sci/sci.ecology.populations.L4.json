@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "This is the working definition ecologists share. Where to draw the edge of 'one place' is a choice each study makes and states.",
    "art": "A town street with every crow circled in the same colour and a tally in the corner.",
-   "context": "This card says what a population is, the thing whose number this lesson follows."
+   "context": "This card says what a population is, the thing whose number this lesson follows.",
+   "tier": "req"
   },
   {
    "concept": "Births and arrivals add, deaths and departures take away",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "This is bookkeeping, and it is true of every population. The debates are about what drives the births and deaths.",
    "art": "A bucket labelled 'population' with two taps filling it (births, arrivals) and two holes draining it (deaths, departures).",
-   "context": "This card gives the four ways a population's number can change."
+   "context": "This card gives the four ways a population's number can change.",
+   "tier": "req"
   },
   {
    "concept": "Multiplying is far faster than adding",
@@ -63,7 +65,8 @@
    "perspectives": [],
    "one_view": "The arithmetic of multiplying is not in dispute. What stops it in real places is the subject of the rest of the lesson.",
    "art": "A family tree of rabbit pairs widening month by month, with the numbers 1, 2, 3, 5, 8, 13 down the side.",
-   "context": "This card shows why a population that is not held back grows faster and faster."
+   "context": "This card shows why a population that is not held back grows faster and faster.",
+   "tier": "req"
   },
   {
    "concept": "Many young with little care, or few young with much care",
@@ -86,7 +89,8 @@
     }
    ],
    "art": "A rabbit doe with a crowd of small kits on one side, and on the other a ring of elephants around one calf.",
-   "context": "This card compares two ways of having young, to show why rabbits can multiply so quickly."
+   "context": "This card compares two ways of having young, to show why rabbits can multiply so quickly.",
+   "tier": "req"
   },
   {
    "concept": "Christmas Day, 1859: how the rabbits arrived",
@@ -100,7 +104,8 @@
    "perspectives": [],
    "one_view": "The dates come from records of the time, and the 2022 DNA study matched them. No serious rival account exists.",
    "art": "A sailing ship at a dock with a wooden crate of rabbits being unloaded, and a man in a hunting coat waiting.",
-   "context": "This card tells how wild rabbits came to Australia, the start of the lesson's main story."
+   "context": "This card tells how wild rabbits came to Australia, the start of the lesson's main story.",
+   "tier": "opt"
   },
   {
    "concept": "From two dozen to hundreds of crores",
@@ -114,7 +119,8 @@
    "perspectives": [],
    "one_view": "The spread is recorded in government reports of the time. The total number is a rough estimate, and the card says so.",
    "art": "Four small maps of Australia for 1860, 1880, 1900 and 1920, with a brown patch growing from one corner until it covers the southern two-thirds.",
-   "context": "This card gives the numbers and speed of the rabbits' rise."
+   "context": "This card gives the numbers and speed of the rabbits' rise.",
+   "tier": "opt"
   },
   {
    "concept": "Why there, and not at home? What was missing in Australia",
@@ -136,7 +142,8 @@
     }
    ],
    "art": "Two panels: a rabbit in Spain surrounded by a lynx, an eagle, a fox and snow, and a rabbit in Australia surrounded only by open grass and sunshine.",
-   "context": "This card explains why the same animal multiplied in Australia and was held down at home."
+   "context": "This card explains why the same animal multiplied in Australia and was held down at home.",
+   "tier": "req"
   },
   {
    "concept": "What the rabbits did to the land and to others",
@@ -158,7 +165,8 @@
     }
    ],
    "art": "A bare, eroded hillside dotted with rabbit holes, with one fenced square in the middle where shrubs and young trees grow thickly.",
-   "context": "This card shows how one population's rise changed the land and the numbers of other species."
+   "context": "This card shows how one population's rise changed the land and the numbers of other species.",
+   "tier": "req"
   },
   {
    "concept": "Fences, guns and poison: why killing many did not work",
@@ -172,7 +180,8 @@
    "perspectives": [],
    "one_view": "The fence dates and the failure of shooting are on record, and the arithmetic is agreed. The arguments are about what should have been done, and they come later.",
    "art": "A long wire fence running to the horizon across red earth, with rabbits on both sides of it.",
-   "context": "This card explains why fences and killing did not bring the rabbits' number down for long."
+   "context": "This card explains why fences and killing did not bring the rabbits' number down for long.",
+   "tier": "rec"
   },
   {
    "concept": "The myxoma virus, and the woman who pushed to try the virus",
@@ -186,7 +195,8 @@
    "perspectives": [],
    "one_view": "These events are documented. Whether releasing the virus was right is a separate question with several sides, given in a later card.",
    "art": "A woman doctor in 1930s dress holding a letter, beside a map of the Murray river with mosquitoes drawn over it.",
-   "context": "This card tells how a virus was used against the rabbits, and who argued for it."
+   "context": "This card tells how a virus was used against the rabbits, and who argued for it.",
+   "tier": "rec"
   },
   {
    "concept": "The virus changed, and so did the rabbits",
@@ -200,7 +210,8 @@
    "perspectives": [],
    "one_view": "Fenner's yearly tests are among the best records of two populations changing together. The explanation is in the next card.",
    "art": "Two line graphs side by side: 'how deadly the virus is' falling over the years, and 'how many tested rabbits die' also falling.",
-   "context": "This card reports how both the virus and the rabbits changed within a few years of 1950."
+   "context": "This card reports how both the virus and the rabbits changed within a few years of 1950.",
+   "tier": "rec"
   },
   {
    "concept": "Why the deadliest virus lost",
@@ -226,7 +237,8 @@
     }
    ],
    "art": "Three rabbits in a row marked 'fierce', 'middle' and 'mild', each with a number of mosquitoes above showing how many carry the virus onward: few, many, few.",
-   "context": "This card explains why a milder form of the virus spread better than the deadliest one."
+   "context": "This card explains why a milder form of the virus spread better than the deadliest one.",
+   "tier": "rec"
   },
   {
    "concept": "A second virus, and where the number stands today",
@@ -240,7 +252,8 @@
    "perspectives": [],
    "one_view": "The events are recorded. The estimates of numbers are rough, and the card says so.",
    "art": "A timeline from 1859 to today with a jagged line: a steep climb, a cliff at 1950, a slow climb, a second cliff at 1995, and a wobble since.",
-   "context": "This card brings the rabbit story up to the present."
+   "context": "This card brings the rabbit story up to the present.",
+   "tier": "opt"
   },
   {
    "concept": "The same rabbit is too many in Australia and too few in Spain",
@@ -255,7 +268,8 @@
    "perspectives": [],
    "one_view": "The counts on both continents are published. The card states them side by side and leaves the judging to the reader.",
    "art": "A split picture: on the left, people in Spain opening a crate to release rabbits near a lynx. On the right, people in Australia ploughing up a rabbit warren.",
-   "context": "This card sets the rabbit in Australia beside the rabbit in Spain, to question the words 'too many'."
+   "context": "This card sets the rabbit in Australia beside the rabbit in Spain, to question the words 'too many'.",
+   "tier": "opt"
   },
   {
    "concept": "Is it right to set a disease on an animal?",
@@ -284,7 +298,8 @@
     }
    ],
    "art": "A balance scale with a rabbit on one pan and a bilby with a small shrub on the other, and four people of different kinds standing around it talking.",
-   "context": "This card gives four views on whether people should use disease to control an animal they introduced."
+   "context": "This card gives four views on whether people should use disease to control an animal they introduced.",
+   "tier": "rec"
   },
   {
    "concept": "Newcomers in India, and Indian species abroad",
@@ -307,7 +322,8 @@
     }
    ],
    "art": "A forest floor thick with lantana bushes in flower, an elephant pushing through, and in one corner a craftswoman weaving a lantana-stem chair.",
-   "context": "This card gives Indian examples of populations that rose fast after people moved them."
+   "context": "This card gives Indian examples of populations that rose fast after people moved them.",
+   "tier": "opt"
   },
   {
    "concept": "Is 'invasive' a fair word?",
@@ -329,7 +345,8 @@
     }
    ],
    "art": "A market basket with tomato, chilli, potato and guava, each with a tiny tag showing a ship and the words 'arrived after 1500'.",
-   "context": "This card questions the words we use for species that people have moved."
+   "context": "This card questions the words we use for species that people have moved.",
+   "tier": "opt"
   },
   {
    "concept": "Bringing in an enemy: sometimes a cure, sometimes a second problem",
@@ -343,7 +360,8 @@
    "perspectives": [],
    "one_view": "These successes and failures are on record. The engineering lesson that came from them, to test for years first, is agreed.",
    "art": "Two panels: a huge warty toad sitting unbothered in a sugarcane field full of beetles, and a small striped beetle eating a parthenium leaf.",
-   "context": "This card shows what people learned about using one species to control another."
+   "context": "This card shows what people learned about using one species to control another.",
+   "tier": "rec"
   },
   {
    "concept": "A bamboo that holds the rats down for 47 years, then feeds them all at once",
@@ -365,7 +383,8 @@
     }
    ],
    "art": "A hillside of bamboo in flower with pear-shaped fruits falling, rats on the ground among the fruit, and a small rice terrace below.",
-   "context": "This card gives an Indian example of a natural rise and crash, driven by a plant's timing."
+   "context": "This card gives an Indian example of a natural rise and crash, driven by a plant's timing.",
+   "tier": "rec"
   },
   {
    "concept": "Locusts change their bodies when their number rises",
@@ -379,7 +398,8 @@
    "perspectives": [],
    "one_view": "The change and its trigger have been shown in the laboratory many times. Why some rains lead to swarms and others do not is still being worked out.",
    "art": "A single green locust alone on a twig, and beside it a crowd of yellow-and-black locusts packed on a stem, with an arrow between them.",
-   "context": "This card shows that a rising number can change the animals themselves."
+   "context": "This card shows that a rising number can change the animals themselves.",
+   "tier": "opt"
   },
   {
    "concept": "India's vultures: a crash that raised another number",
@@ -393,7 +413,8 @@
    "perspectives": [],
    "one_view": "The counts and the cause are published and accepted. The estimate of human deaths is one study's figure, and the card says so.",
    "art": "A bare tree with one vulture where there used to be dozens, and below it a pack of dogs around a dead cow.",
-   "context": "This card gives an Indian example of a population crash, and of the rise it caused in another species."
+   "context": "This card gives an Indian example of a population crash, and of the rise it caused in another species.",
+   "tier": "opt"
   },
   {
    "concept": "Even a simple rule can give numbers that nobody can forecast",
@@ -415,7 +436,8 @@
     }
    ],
    "art": "Three small graphs in a row from the same rule: a line that levels off, a line that zigzags evenly, and a line that jumps about with no pattern.",
-   "context": "This card shows that rises and falls can come from a simple rule itself, and asks whether real populations do this."
+   "context": "This card shows that rises and falls can come from a simple rule itself, and asks whether real populations do this.",
+   "tier": "opt"
   }
  ],
  "agreed": [

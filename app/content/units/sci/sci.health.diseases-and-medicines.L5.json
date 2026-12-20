@@ -181,7 +181,8 @@
     "A cough that lasts more than two weeks needs a test for tuberculosis. Cough syrup will not show the cause."
    ],
    "perspectives": [],
-   "art": "A doctor listening to a child's chest with a stethoscope while the mother points to a calendar on the wall."
+   "art": "A doctor listening to a child's chest with a stethoscope while the mother points to a calendar on the wall.",
+   "tier": "req"
   },
   {
    "concept": "Five kinds of cause",
@@ -197,7 +198,8 @@
     "Diseases that are inherited include sickle cell disease and thalassaemia."
    ],
    "perspectives": [],
-   "art": "Five small panels in a row: a germ under a lens, an empty plate with one grain, a pancreas with a few dim cells, a smoking chimney, and a family tree with two marked squares."
+   "art": "Five small panels in a row: a germ under a lens, an empty plate with one grain, a pancreas with a few dim cells, a smoking chimney, and a family tree with two marked squares.",
+   "tier": "req"
   },
   {
    "concept": "Common infectious diseases: the germ, the road and the protection",
@@ -212,7 +214,8 @@
     "Measles and polio are caused by viruses. Both are prevented by vaccines given to babies."
    ],
    "perspectives": [],
-   "art": "A chart with three columns headed water and food, mosquito and air, with a tap, a mosquito and a cough drawn at the top and small disease names below."
+   "art": "A chart with three columns headed water and food, mosquito and air, with a tap, a mosquito and a cough drawn at the top and small disease names below.",
+   "tier": "req"
   },
   {
    "concept": "Deficiency diseases: the cure is the missing nutrient",
@@ -227,7 +230,8 @@
     "Beriberi is prevented by vitamin B1 from unpolished rice, whole grains and dals."
    ],
    "perspectives": [],
-   "art": "A table with two columns: on the left a pale face, a bent leg bone and a swollen neck, and on the right greens with lemon, sunshine with milk, and a packet of iodised salt."
+   "art": "A table with two columns: on the left a pale face, a bent leg bone and a swollen neck, and on the right greens with lemon, sunshine with milk, and a packet of iodised salt.",
+   "tier": "rec"
   },
   {
    "concept": "Long-term diseases: medicines that control and do not cure",
@@ -241,7 +245,8 @@
     "A person with high blood pressure may take one tablet daily for decades and stay well."
    ],
    "perspectives": [],
-   "art": "A girl of about twelve holding an inhaler with a spacer, and beside her an older man testing a drop of blood on a small meter."
+   "art": "A girl of about twelve holding an inhaler with a spacer, and beside her an older man testing a drop of blood on a small meter.",
+   "tier": "rec"
   },
   {
    "concept": "Diseases of the way we live",
@@ -255,7 +260,8 @@
     "A boy swaps a sugary drink for water or buttermilk each day. Over the years this helps keep his weight healthy."
    ],
    "perspectives": [],
-   "art": "A row of three pictures: a blood pressure cuff on an arm, a thirsty girl with a bottle of water, and a family walking in a park at sunset."
+   "art": "A row of three pictures: a blood pressure cuff on an arm, a thirsty girl with a bottle of water, and a family walking in a park at sunset.",
+   "tier": "rec"
   },
   {
    "concept": "Tobacco and alcohol: harm to the whole family",
@@ -268,7 +274,8 @@
     "A girl whose uncle smokes indoors has a cough every winter. Her family asks him to smoke outside, and then to stop."
    ],
    "perspectives": [],
-   "art": "Two pictures side by side: a snuffed-out bidi beside a small child coughing, and a closed liquor bottle with a family sharing a meal behind it."
+   "art": "Two pictures side by side: a snuffed-out bidi beside a small child coughing, and a closed liquor bottle with a family sharing a meal behind it.",
+   "tier": "rec"
   },
   {
    "concept": "What a medicine does, and what only the body can do",
@@ -282,7 +289,8 @@
     "A cast holds a child's broken arm still for four to six weeks while bone cells bridge the break."
    ],
    "perspectives": [],
-   "art": "An arm in a plaster cast beside a cut-away drawing of the bone inside, with new bone bridging a crack."
+   "art": "An arm in a plaster cast beside a cut-away drawing of the bone inside, with new bone bridging a crack.",
+   "tier": "req"
   },
   {
    "concept": "How a medicine reaches the place where it works",
@@ -296,7 +304,8 @@
     "Insulin is a protein. The stomach would digest it like food, so it is injected."
    ],
    "perspectives": [],
-   "art": "An outline of a child's body with a dotted path from mouth to stomach to intestine to liver to heart and out to the whole body."
+   "art": "An outline of a child's body with a dotted path from mouth to stomach to intestine to liver to heart and out to the whole body.",
+   "tier": "opt"
   },
   {
    "concept": "How a medicine leaves the body, and why doses are spaced",
@@ -310,7 +319,8 @@
     "A medicine with a long half-life may be given once a day, or once a week."
    ],
    "perspectives": [],
-   "art": "A clear glass of pale brown water with a FULL line and a HALF line, and a line graph beside it that climbs in saw-teeth and levels off."
+   "art": "A clear glass of pale brown water with a FULL line and a HALF line, and a line graph beside it that climbs in saw-teeth and levels off.",
+   "tier": "rec"
   },
   {
    "concept": "The dose: enough to work, and too little to harm",
@@ -324,7 +334,8 @@
     "Iron tablets look like sweets to a toddler, so they are kept locked away."
    ],
    "perspectives": [],
-   "art": "Three glasses of tea water from pale to very dark, labelled 'too little', 'works' and 'too much'."
+   "art": "Three glasses of tea water from pale to very dark, labelled 'too little', 'works' and 'too much'.",
+   "tier": "req"
   },
   {
    "concept": "Side effects: a medicine goes everywhere",
@@ -338,7 +349,8 @@
     "A person allergic to penicillin carries a card that says so."
    ],
    "perspectives": [],
-   "art": "An outline of a body with a tablet's path shown as dots reaching the nose, the brain, the gut and the skin at once."
+   "art": "An outline of a body with a tablet's path shown as dots reaching the nose, the brain, the gut and the skin at once.",
+   "tier": "rec"
   },
   {
    "concept": "Getting better anyway: why a remedy seems to work",
@@ -352,7 +364,8 @@
     "In the Wilted Stems Trial, plain water and sugar water revived about the same number of stems."
    ],
    "perspectives": [],
-   "art": "A line graph of how bad a cold feels over ten days, rising to a peak on day three and falling, with a small spoon drawn at the peak."
+   "art": "A line graph of how bad a cold feels over ten days, rising to a peak on day three and falling, with a small spoon drawn at the peak.",
+   "tier": "opt"
   },
   {
    "concept": "The fair trial: how doctors find out whether a medicine works",
@@ -366,7 +379,8 @@
     "A trial of India's Rotavac vaccine gave it or a placebo to 6,799 babies in Delhi, Pune and Vellore."
    ],
    "perspectives": [],
-   "art": "Two rows of people each holding an identical white tablet, with a coin above them and a doctor holding a sealed envelope."
+   "art": "Two rows of people each holding an identical white tablet, with a coin above them and a doctor holding a sealed envelope.",
+   "tier": "req"
   },
   {
    "concept": "The placebo effect: how much can a dummy do?",
@@ -393,7 +407,8 @@
      "explanation": "He gave people with a painful gut disease dummy pills and told them truthfully that the pills were dummies. They still reported more relief than people given nothing. He thinks the care and the routine of treatment matter in themselves."
     }
    ],
-   "art": "Two identical inhalers on a table and a breathing meter between them, with one dial high and one dial low."
+   "art": "Two identical inhalers on a table and a breathing meter between them, with one dial high and one dial low.",
+   "tier": "rec"
   },
   {
    "concept": "Old remedies: which ones work?",
@@ -420,7 +435,8 @@
      "explanation": "Old remedies are a list of good guesses made by careful observers. Most will fail a trial, and a few will become important medicines. So the old books should be read and tested, and neither worshipped nor thrown away."
     }
    ],
-   "art": "A sarpagandha plant with red and black berries beside an old palm-leaf manuscript and a modern blood pressure cuff."
+   "art": "A sarpagandha plant with red and black berries beside an old palm-leaf manuscript and a modern blood pressure cuff.",
+   "tier": "opt"
   },
   {
    "concept": "Other animals use medicines too",
@@ -443,7 +459,8 @@
      "explanation": "For caterpillars and many insects, the taste for bitter leaves when ill is probably inherited, and no learning is needed. For apes there are still only a few clear cases, so more watching is needed before anyone can be sure."
     }
    ],
-   "art": "An orangutan with a small wound on his face chewing a green leaf, sitting high in a rainforest tree."
+   "art": "An orangutan with a small wound on his face chewing a green leaf, sitting high in a rainforest tree.",
+   "tier": "opt"
   },
   {
    "concept": "Protection: stopping a disease before it starts",
@@ -457,7 +474,8 @@
     "The iodine in iodised salt costs only a few paise a day, and it prevents goitre."
    ],
    "perspectives": [],
-   "art": "A row of small pictures: a tap with a filter, a bar of soap, a mosquito net, a vaccine card, a plate of mixed food and a child running."
+   "art": "A row of small pictures: a tap with a filter, a bar of soap, a mosquito net, a vaccine card, a plate of mixed food and a child running.",
+   "tier": "opt"
   },
   {
    "concept": "Medicines at home: the rules",
@@ -471,7 +489,8 @@
     "A grandmother's blood pressure tablets can badly harm a toddler who finds them."
    ],
    "perspectives": [],
-   "art": "A locked medicine box on a high kitchen shelf, with a measuring cup beside it and a small child far below reaching only as high as the counter."
+   "art": "A locked medicine box on a high kitchen shelf, with a measuring cup beside it and a small child far below reaching only as high as the counter.",
+   "tier": "rec"
   }
  ],
  "agreed": [

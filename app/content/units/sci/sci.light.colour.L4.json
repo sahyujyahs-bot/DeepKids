@@ -139,7 +139,8 @@
    ],
    "perspectives": [],
    "art": "A white wall with three circles of light, red, green and blue, overlapping, with labels for yellow, cyan, magenta and white.",
-   "context": "You may think that mixing colours always makes them darker and muddier. This card shows the other kind of mixing, where colours get brighter."
+   "context": "You may think that mixing colours always makes them darker and muddier. This card shows the other kind of mixing, where colours get brighter.",
+   "tier": "req"
   },
   {
    "concept": "Why red and green lights look yellow",
@@ -153,7 +154,8 @@
    ],
    "perspectives": [],
    "art": "Two eyes viewing a lemon and a phone screen showing yellow, with arrows to the same three cone signals and a speech bubble saying yellow.",
-   "context": "The red and green torches made a yellow wall. This card explains where the yellow came from, if it is not in the torches."
+   "context": "The red and green torches made a yellow wall. This card explains where the yellow came from, if it is not in the torches.",
+   "tier": "req"
   },
   {
    "concept": "Coloured shadows",
@@ -167,7 +169,8 @@
    ],
    "perspectives": [],
    "art": "A pencil in front of a white wall lit from the left by a red torch and from the right by a green torch, with the green shadow and red shadow labelled.",
-   "context": "In Two Torches, Two Shadows, a pencil in front of a red torch and a green torch has one red shadow and one green shadow. This card says why each shadow has the colour it has."
+   "context": "In Two Torches, Two Shadows, a pencil in front of a red torch and a green torch has one red shadow and one green shadow. This card says why each shadow has the colour it has.",
+   "tier": "rec"
   },
   {
    "concept": "Filters take colours away",
@@ -181,7 +184,8 @@
    ],
    "perspectives": [],
    "art": "A torch beam passing through one yellow and one cyan filter, with arrows showing red, green and blue light entering and only green coming out.",
-   "context": "Lights add colours together. This card is about the opposite thing: sheets that take colours away."
+   "context": "Lights add colours together. This card is about the opposite thing: sheets that take colours away.",
+   "tier": "req"
   },
   {
    "concept": "Inks, dyes and paints",
@@ -195,7 +199,8 @@
    ],
    "perspectives": [],
    "art": "A colour printer cartridge with four small tanks of cyan, magenta, yellow and black ink, and a page with overlapping squares of the three colours.",
-   "context": "Paints seem to behave oppositely from lights. This card explains why."
+   "context": "Paints seem to behave oppositely from lights. This card explains why.",
+   "tier": "req"
   },
   {
    "concept": "Why a thing can look bright in one light and dark in another",
@@ -209,7 +214,8 @@
    ],
    "perspectives": [],
    "art": "A grid of five coloured papers under red, green and blue light, with the bright ones glowing and the dark ones nearly black.",
-   "context": "A green leaf looks nearly black under red light. This card gives the rule behind that, and you can use the rule for any colour."
+   "context": "A green leaf looks nearly black under red light. This card gives the rule behind that, and you can use the rule for any colour.",
+   "tier": "rec"
   },
   {
    "concept": "Complementary colours and afterimages",
@@ -223,7 +229,8 @@
    ],
    "perspectives": [],
    "art": "A cyan stripe flag and the faint orange-white-green flag appearing on a white wall, with arrows showing tired cells in the retina.",
-   "context": "In The Wrong-Colour Flag, you stare at a flag drawn in the wrong colours, then look at a white wall and see the flag in other colours. This card says why the colours change."
+   "context": "In The Wrong-Colour Flag, you stare at a flag drawn in the wrong colours, then look at a white wall and see the flag in other colours. This card says why the colours change.",
+   "tier": "rec"
   },
   {
    "concept": "Dots that blend",
@@ -237,7 +244,8 @@
    ],
    "perspectives": [],
    "art": "A dot painting seen close up as separate coloured dots, and from far away as a smooth picture of a garden.",
-   "context": "Dots on paper and dots on a screen both make colours in your eye. This card explains how."
+   "context": "Dots on paper and dots on a screen both make colours in your eye. This card explains how.",
+   "tier": "rec"
   },
   {
    "concept": "The brain adjusts for the colour of light",
@@ -251,7 +259,8 @@
    ],
    "perspectives": [],
    "art": "A white sheet lit by a yellow lamp and the same sheet in daylight, both drawn white, with an eye and a brain between them.",
-   "context": "The light that reaches your eye from a white thing changes colour when the lamp changes, yet you still see the thing as white. This card says what your brain does."
+   "context": "The light that reaches your eye from a white thing changes colour when the lamp changes, yet you still see the thing as white. This card says what your brain does.",
+   "tier": "opt"
   },
   {
    "concept": "Different eyes, different colours",
@@ -265,7 +274,8 @@
    ],
    "perspectives": [],
    "art": "A dog, a person and a bird each looking at a flower, with three different pictures of the flower in thought bubbles.",
-   "context": "Not everyone sees colour the same way. This card says how eyes differ."
+   "context": "Not everyone sees colour the same way. This card says how eyes differ.",
+   "tier": "opt"
   },
   {
    "concept": "Is yellow in the light or in us?",
@@ -291,7 +301,8 @@
     }
    ],
    "art": "A yellow wall with three people looking at it, each with a different thought bubble: wavelengths, cone signals and a feeling.",
-   "context": "A red torch and a green torch make a white wall look yellow, though there is no yellow light in the room. This card gives the main answers people have to the question of where the yellow is."
+   "context": "A red torch and a green torch make a white wall look yellow, though there is no yellow light in the room. This card gives the main answers people have to the question of where the yellow is.",
+   "tier": "rec"
   }
  ],
  "agreed": [

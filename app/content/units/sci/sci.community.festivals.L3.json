@@ -150,7 +150,8 @@
    ],
    "perspectives": [],
    "art": "A labelled drawing of a mela: a bamboo stall, a potter with clay pots, a cook frying vadai, a giant wheel, a police booth and a Lost and Found booth.",
-   "context": "This card is about a mela: what it is built from, who works there, and what people do."
+   "context": "This card is about a mela: what it is built from, who works there, and what people do.",
+   "tier": "req"
   },
   {
    "concept": "Food, dress and customs at festivals",
@@ -164,7 +165,8 @@
    ],
    "perspectives": [],
    "art": "Four small pictures: a pongal pot boiling over, a sadya on a banana leaf, a plate of Ugadi pachadi, and a bowl of seviyan.",
-   "context": "This card is about what people eat, wear and do at festivals in different parts of India."
+   "context": "This card is about what people eat, wear and do at festivals in different parts of India.",
+   "tier": "req"
   },
   {
    "concept": "Eid-ul-Fitr: the festival after Ramzan",
@@ -178,7 +180,8 @@
    ],
    "perspectives": [],
    "art": "A family in new clothes outside an open idgah, hugging, with a bowl of seviyan in front of them.",
-   "context": "This card is about Eid-ul-Fitr, and what families do to celebrate it."
+   "context": "This card is about Eid-ul-Fitr, and what families do to celebrate it.",
+   "tier": "rec"
   },
   {
    "concept": "Durga Puja and Dussehra: nine nights and a tenth day",
@@ -205,7 +208,8 @@
     }
    ],
    "art": "A big pandal with a ten-armed Durga idol on one side, and on the other side a tall Ravana figure with a crowd watching.",
-   "context": "This card is about Durga Puja and Dussehra, and how the same nine nights are kept in different ways."
+   "context": "This card is about Durga Puja and Dussehra, and how the same nine nights are kept in different ways.",
+   "tier": "rec"
   },
   {
    "concept": "Deepawali: the festival of lights",
@@ -232,7 +236,8 @@
     }
    ],
    "art": "A balcony at night with rows of small clay diyas, a rangoli at the door and a child holding a plate of sweets.",
-   "context": "This card is about Deepawali, the festival of lights."
+   "context": "This card is about Deepawali, the festival of lights.",
+   "tier": "req"
   },
   {
    "concept": "Christmas: the birth of Jesus",
@@ -246,7 +251,8 @@
    ],
    "perspectives": [],
    "art": "A small crib with the baby Jesus, Mary, Joseph and a cow in a stable, with a paper star lantern hanging above it.",
-   "context": "This card is about Christmas, and how families keep it in India."
+   "context": "This card is about Christmas, and how families keep it in India.",
+   "tier": "rec"
   },
   {
    "concept": "One harvest festival with many names",
@@ -260,7 +266,8 @@
    ],
    "perspectives": [],
    "art": "A map of India with five small pictures: a pongal pot in Tamil Nadu, ellu bella in Karnataka, a bonfire in Punjab, pitha in Assam and kites in Gujarat.",
-   "context": "This card is about the January harvest festival, and its different names across India."
+   "context": "This card is about the January harvest festival, and its different names across India.",
+   "tier": "req"
   },
   {
    "concept": "Spring festivals: flowers, food and a new year",
@@ -274,7 +281,8 @@
    ],
    "perspectives": [],
    "art": "Three small pictures: a vishukkani with a lit lamp and yellow flowers, a child placing flowers on a doorstep, and a priest offering sal flowers under a tall tree.",
-   "context": "This card is about spring festivals in different states, and how their customs compare."
+   "context": "This card is about spring festivals in different states, and how their customs compare.",
+   "tier": "rec"
   },
   {
    "concept": "Festivals that follow the Sun, and festivals that follow the Moon",
@@ -288,7 +296,8 @@
    ],
    "perspectives": [],
    "art": "Two calendar pages side by side: one with Pongal circled on 14 January in three different years, and one with Diwali circled on a different date each year.",
-   "context": "This card is about why some festival dates stay the same and others move each year."
+   "context": "This card is about why some festival dates stay the same and others move each year.",
+   "tier": "rec"
   },
   {
    "concept": "Our national festivals",
@@ -302,7 +311,8 @@
    ],
    "perspectives": [],
    "art": "Three small pictures: the flag at the Red Fort, a decorated tableau in the Republic Day parade, and a portrait of Gandhi with a spinning wheel.",
-   "context": "This card is about India's three national festivals and what each one remembers."
+   "context": "This card is about India's three national festivals and what each one remembers.",
+   "tier": "rec"
   },
   {
    "concept": "Why turmeric turns red",
@@ -316,7 +326,8 @@
    ],
    "perspectives": [],
    "art": "Three steel bowls in a row: yellow turmeric water, the same water turned red with soap, and the red water turning yellow again where lemon juice is poured in.",
-   "context": "This card explains the turmeric test: why turmeric turns red with soap and yellow again with lemon."
+   "context": "This card explains the turmeric test: why turmeric turns red with soap and yellow again with lemon.",
+   "tier": "rec"
   },
   {
    "concept": "Where festival colours come from",
@@ -330,7 +341,8 @@
    ],
    "perspectives": [],
    "art": "A plate holding small heaps of yellow turmeric, red kumkum, white rice flour and orange palash flowers.",
-   "context": "This card is about the colours of festivals, and what they are made of."
+   "context": "This card is about the colours of festivals, and what they are made of.",
+   "tier": "opt"
   },
   {
    "concept": "Why do people celebrate festivals?",
@@ -356,7 +368,8 @@
     }
    ],
    "art": "A crowd of people of all ages pulling a big temple chariot together with long ropes.",
-   "context": "This card is about the reasons people give for having festivals. There is more than one answer."
+   "context": "This card is about the reasons people give for having festivals. There is more than one answer.",
+   "tier": "req"
   }
  ],
  "agreed": [

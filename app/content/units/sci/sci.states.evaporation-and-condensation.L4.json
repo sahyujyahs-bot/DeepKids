@@ -133,7 +133,8 @@
    ],
    "perspectives": [],
    "art": "Three zoomed-in liquid surfaces side by side: alcohol with many particles escaping, water with a few and oil with almost none.",
-   "context": "This card explains why the six liquids in the Drop Race leave at different speeds."
+   "context": "This card explains why the six liquids in the Drop Race leave at different speeds.",
+   "tier": "req"
   },
   {
    "concept": "Evaporation takes heat from what is left",
@@ -147,7 +148,8 @@
    ],
    "perspectives": [],
    "art": "A hand with a drop of sanitiser on it, fast particles flying off the drop carrying red heat arrows away, and the skin below shown turning blue.",
-   "context": "In the Drop Race, the drop of sanitiser on your hand felt colder than the drop of water. This card explains why."
+   "context": "In the Drop Race, the drop of sanitiser on your hand felt colder than the drop of water. This card explains why.",
+   "tier": "req"
   },
   {
    "concept": "Condensation gives the heat back",
@@ -161,7 +163,8 @@
    ],
    "perspectives": [],
    "art": "A sea surface with heat arrows going up in vapour, a cloud forming above with heat arrows going out of it, and warm air rising from the cloud.",
-   "context": "This card explains where the heat goes when vapour turns back into drops."
+   "context": "This card explains where the heat goes when vapour turns back into drops.",
+   "tier": "req"
   },
   {
    "concept": "How a fridge and an air conditioner move heat",
@@ -175,7 +178,8 @@
    ],
    "perspectives": [],
    "art": "A fridge with a pipe loop: a cold pipe inside labelled evaporates and a warm pipe at the back labelled condenses, with heat arrows going out.",
-   "context": "This card explains how a fridge cools its inside by warming the room, which you feel in the Feel the Heat Leave activity."
+   "context": "This card explains how a fridge cools its inside by warming the room, which you feel in the Feel the Heat Leave activity.",
+   "tier": "rec"
   },
   {
    "concept": "Air can carry only so much water vapour, and warm air carries much more",
@@ -189,7 +193,8 @@
    ],
    "perspectives": [],
    "art": "A bar chart of grams of water vapour a cubic metre of air can carry at 10, 20, 30 and 40 degrees, with the bars growing taller.",
-   "context": "This card gives the numbers behind the idea that warm air carries more water vapour."
+   "context": "This card gives the numbers behind the idea that warm air carries more water vapour.",
+   "tier": "req"
   },
   {
    "concept": "Relative humidity and dew point",
@@ -203,7 +208,8 @@
    ],
    "perspectives": [],
    "art": "A thermometer showing 30 degrees air temperature and a second mark at 24 degrees dew point, with a cold glass below the dew point misted.",
-   "context": "This card explains relative humidity and dew point, which you use in the Will It Mist? game."
+   "context": "This card explains relative humidity and dew point, which you use in the Will It Mist? game.",
+   "tier": "rec"
   },
   {
    "concept": "Boiling, pressure and the pressure cooker",
@@ -217,7 +223,8 @@
    ],
    "perspectives": [],
    "art": "Three pans on a mountain slope, at sea level, at Ooty and on Everest, each with a thermometer reading 100, 92 and 70.",
-   "context": "This card explains why a lid-on pan does not boil hotter, and why a pressure cooker does."
+   "context": "This card explains why a lid-on pan does not boil hotter, and why a pressure cooker does.",
+   "tier": "rec"
   },
   {
    "concept": "Why a lid keeps the water in the pan",
@@ -231,7 +238,8 @@
    ],
    "perspectives": [],
    "art": "Two pans, one open with vapour drifting away and the water level low, and one with a lid and drops running down the lid back into the pan.",
-   "context": "This card explains the result of the Lid On or Lid Off experiment."
+   "context": "This card explains the result of the Lid On or Lid Off experiment.",
+   "tier": "rec"
   },
   {
    "concept": "Thirsty things: how salt pulls water from the air",
@@ -245,7 +253,8 @@
    ],
    "perspectives": [],
    "art": "A dish of salt with a thin wet film on the grains and dots from the air landing on them, beside a dry sealed jar.",
-   "context": "This card explains why salt turns damp in a humid box, which you see in the Thirsty Things experiment."
+   "context": "This card explains why salt turns damp in a humid box, which you see in the Thirsty Things experiment.",
+   "tier": "rec"
   },
   {
    "concept": "Solids can turn straight into gas",
@@ -259,7 +268,8 @@
    ],
    "perspectives": [],
    "art": "A camphor tablet beside a smaller one a week later, with wavy smell lines rising, and an ice cube in a freezer with frost forming on the wall.",
-   "context": "This card explains how a solid can evaporate, which you watch in the Vanishing Kapoor activity."
+   "context": "This card explains how a solid can evaporate, which you watch in the Vanishing Kapoor activity.",
+   "tier": "rec"
   },
   {
    "concept": "Hot and humid: the wet-bulb limit",
@@ -282,7 +292,8 @@
     }
    ],
    "art": "Two people in the heat, one in a dry desert with sweat drying off and one in a humid city with sweat dripping off, and wet-bulb thermometers beside each.",
-   "context": "This card explains why humid heat is more dangerous than dry heat at the same air temperature, and where scientists disagree."
+   "context": "This card explains why humid heat is more dangerous than dry heat at the same air temperature, and where scientists disagree.",
+   "tier": "opt"
   },
   {
    "concept": "A warmer world carries more water vapour",
@@ -296,7 +307,8 @@
    ],
    "perspectives": [],
    "art": "A warm sea with more vapour rising into a taller, darker cloud and heavy rain falling on a city.",
-   "context": "This card links the numbers for warm air to what is happening to rain and heat in a warming world."
+   "context": "This card links the numbers for warm air to what is happening to rain and heat in a warming world.",
+   "tier": "opt"
   }
  ],
  "agreed": [

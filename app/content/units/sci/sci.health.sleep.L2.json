@@ -77,7 +77,8 @@
    ],
    "perspectives": [],
    "context": "This card says what sleep is, and how you can tell someone is asleep.",
-   "art": "A child asleep in bed with soft muscles and closed eyes, and small sound lines from a fan that stop before reaching her ear."
+   "art": "A child asleep in bed with soft muscles and closed eyes, and small sound lines from a fan that stop before reaching her ear.",
+   "tier": "req"
   },
   {
    "concept": "What sleep does for you",
@@ -91,7 +92,8 @@
    ],
    "perspectives": [],
    "context": "This card says three things sleep does for your body and your brain.",
-   "art": "A sleeping child with three small pictures around the bed: a growing height chart, a plaster on a knee, and a thought bubble holding picture cards."
+   "art": "A sleeping child with three small pictures around the bed: a growing height chart, a plaster on a knee, and a thought bubble holding picture cards.",
+   "tier": "req"
   },
   {
    "concept": "Why animals sleep at all",
@@ -117,7 +119,8 @@
     }
    ],
    "context": "This card is about a question nobody has fully answered: why humans and other animals need sleep at all.",
-   "art": "Three small panels: a brain with links being trimmed, a brain with water washing through, and a bat asleep in a dark cave."
+   "art": "Three small panels: a brain with links being trimmed, a brain with water washing through, and a bat asleep in a dark cave.",
+   "tier": "rec"
   },
   {
    "concept": "How a bedtime routine helps you fall asleep",
@@ -131,7 +134,8 @@
    ],
    "perspectives": [],
    "context": "This card says how doing the same calm steps every night helps you fall asleep.",
-   "art": "A strip of four pictures: a child washing her face, brushing teeth, listening to a story under a dim lamp, and asleep with the light off."
+   "art": "A strip of four pictures: a child washing her face, brushing teeth, listening to a story under a dim lamp, and asleep with the light off.",
+   "tier": "rec"
   },
   {
    "concept": "How humans and other animals sleep",
@@ -145,7 +149,8 @@
    ],
    "perspectives": [],
    "context": "This card is about the many ways humans and other animals sleep.",
-   "art": "A night picture: a bat hanging upside down, crows crowded in a big tree, a parrot with her beak tucked in, and a child asleep at a window."
+   "art": "A night picture: a bat hanging upside down, crows crowded in a big tree, a parrot with her beak tucked in, and a child asleep at a window.",
+   "tier": "rec"
   }
  ],
  "agreed": [

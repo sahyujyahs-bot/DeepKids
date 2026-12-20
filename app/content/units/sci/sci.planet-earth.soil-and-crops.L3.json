@@ -126,7 +126,8 @@
    ],
    "perspectives": [],
    "art": "A zoomed-in drawing of soil: big sand grains, smaller silt grains, tiny clay flakes, a dark bit of humus, a water drop and an air bubble in the gaps, and a root hair passing through.",
-   "context": "What is in a handful of soil? This card lists the parts."
+   "context": "What is in a handful of soil? This card lists the parts.",
+   "tier": "req"
   },
   {
    "concept": "How rock becomes soil",
@@ -140,7 +141,8 @@
    ],
    "perspectives": [],
    "art": "Four small pictures: a hot sun over a cracked rock, ice in a crack on a mountain, a root splitting a stone, and pebbles rolling in a river.",
-   "context": "Where did the grains in soil come from? This card explains how solid rock breaks into sand and clay."
+   "context": "Where did the grains in soil come from? This card explains how solid rock breaks into sand and clay.",
+   "tier": "req"
   },
   {
    "concept": "Sand, silt and clay, and why they settle in layers",
@@ -154,7 +156,8 @@
    ],
    "perspectives": [],
    "art": "A tall jar of water with layers: coarse sand at the bottom, fine silt above it, a thin layer of clay, cloudy water, and small dark bits floating on top.",
-   "context": "Remember the soil jar, where you shook soil in water and let it settle? This card explains why the layers form in that order."
+   "context": "Remember the soil jar, where you shook soil in water and let it settle? This card explains why the layers form in that order.",
+   "tier": "req"
   },
   {
    "concept": "Humus: how dead plants become part of soil",
@@ -168,7 +171,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away of the ground under a tree: whole fallen leaves on top, broken leaf bits below, dark humus below that, and roots reaching up into it.",
-   "context": "Where does the dark part of soil come from? This card explains humus."
+   "context": "Where does the dark part of soil come from? This card explains humus.",
+   "tier": "req"
   },
   {
    "concept": "Earthworms: how their bodies fit life in soil",
@@ -182,7 +186,8 @@
    ],
    "perspectives": [],
    "art": "A large drawing of an earthworm with labels: rings, tiny bristles on the rings, slimy skin, the thicker band near the front, and the mouth end.",
-   "context": "Earthworms live where no light reaches and there is no open air. How does their body manage? This card explains."
+   "context": "Earthworms live where no light reaches and there is no open air. How does their body manage? This card explains.",
+   "tier": "opt"
   },
   {
    "concept": "What earthworms do for soil",
@@ -196,7 +201,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away of a lawn: a worm in a tunnel pulling a leaf down, curly castings on the surface, rain water running down the tunnel, and a root following it.",
-   "context": "Is a worm in the soil good or bad for plants? This card explains what earthworms do."
+   "context": "Is a worm in the soil good or bad for plants? This card explains what earthworms do.",
+   "tier": "rec"
   },
   {
    "concept": "Soils of India and the crops grown in them",
@@ -210,7 +216,8 @@
    ],
    "perspectives": [],
    "art": "A map of India with four colours: red soil in the south, black soil on the Deccan, pale alluvial soil along the Ganga and the river deltas, and laterite along the west coast, each with a small crop drawn on it.",
-   "context": "Why does soil look red in one part of India and black in another? This card explains, and names a crop for each soil."
+   "context": "Why does soil look red in one part of India and black in another? This card explains, and names a crop for each soil.",
+   "tier": "rec"
   },
   {
    "concept": "Why crops need soil, and why it must be kept",
@@ -224,7 +231,8 @@
    ],
    "perspectives": [],
    "art": "Two hill slopes after rain: one bare, with brown water and soil running off, and one with rows of tea bushes and clear water.",
-   "context": "Plants make food from sunlight, so why do crops need soil at all? This card explains."
+   "context": "Plants make food from sunlight, so why do crops need soil at all? This card explains.",
+   "tier": "rec"
   },
   {
    "concept": "How water and wind carry soil away",
@@ -238,7 +246,8 @@
    ],
    "perspectives": [],
    "art": "Two pictures: brown water cutting a deep gully into a bare slope in the rains, and wind blowing sand across dry fields at the edge of a desert.",
-   "context": "How does soil get carried off? This card explains gullies, ravines and the wind."
+   "context": "How does soil get carried off? This card explains gullies, ravines and the wind.",
+   "tier": "rec"
   },
   {
    "concept": "What lost soil costs",
@@ -261,7 +270,8 @@
     }
    ],
    "art": "A hillside drain with a small stone check dam, brown water slowing behind it, and green plants growing in the settled soil.",
-   "context": "What happens after the soil washes away? This card explains the costs, and one way to slow the water."
+   "context": "What happens after the soil washes away? This card explains the costs, and one way to slow the water.",
+   "tier": "rec"
   },
   {
    "concept": "Roots and soil life sense and choose",
@@ -283,7 +293,8 @@
     }
    ],
    "art": "A cut-away of a pot: a root bending towards a damp patch, fine white fungus threads wrapped around the root tips, and a worm turning away from a torch beam at the top.",
-   "context": "What are the living things in soil doing down there? This card is about how they sense and choose."
+   "context": "What are the living things in soil doing down there? This card is about how they sense and choose.",
+   "tier": "opt"
   }
  ],
  "agreed": [

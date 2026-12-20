@@ -149,7 +149,8 @@
    ],
    "perspectives": [],
    "art": "A tiny Earth next to a curved edge of the Sun that fills most of the page, to show the size.",
-   "context": "This card says what the Sun is, how big it is, and what it is made of."
+   "context": "This card says what the Sun is, how big it is, and what it is made of.",
+   "tier": "req"
   },
   {
    "concept": "How the Sun makes its light",
@@ -162,7 +163,8 @@
    ],
    "perspectives": [],
    "art": "Four small hydrogen dots squeezing together into one helium dot in the Sun's core, with a burst of light spreading outwards.",
-   "context": "This card answers a common question: is the Sun burning? Here is what really makes its light."
+   "context": "This card answers a common question: is the Sun burning? Here is what really makes its light.",
+   "tier": "req"
   },
   {
    "concept": "How long sunlight takes to reach us",
@@ -183,7 +185,8 @@
     }
    ],
    "art": "A wiggly zigzag line inside the Sun from the core to the surface, then one straight arrow across space to a small Earth, labelled 8 minutes.",
-   "context": "This card is about the journey of sunlight. Part of it is measured exactly, and part can only be worked out."
+   "context": "This card is about the journey of sunlight. Part of it is measured exactly, and part can only be worked out.",
+   "tier": "opt"
   },
   {
    "concept": "Sunlight turns into heat where it is absorbed",
@@ -197,7 +200,8 @@
    ],
    "perspectives": [],
    "art": "Sunlight falling on a black road and a white wall side by side: the arrows go into the road with heat lines rising, and bounce off the wall.",
-   "context": "This card answers the puzzle from the start of the unit: where does the warmth of sunlight come from?"
+   "context": "This card answers the puzzle from the start of the unit: where does the warmth of sunlight come from?",
+   "tier": "req"
   },
   {
    "concept": "A lens gathers sunlight into a dot",
@@ -210,7 +214,8 @@
    ],
    "perspectives": [],
    "art": "A magnifying glass above black paper, with lines of sunlight bending through it and meeting in a tiny bright dot, and a thin thread of smoke.",
-   "context": "This card explains what happened in the Sun Dot experiment, when a magnifying glass made paper smoke."
+   "context": "This card explains what happened in the Sun Dot experiment, when a magnifying glass made paper smoke.",
+   "tier": "rec"
   },
   {
    "concept": "Why we never look straight at the Sun",
@@ -223,7 +228,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away eye with the Sun's light entering and meeting in one tiny dot on the retina at the back, next to a magnifying glass making a dot on paper.",
-   "context": "This card explains the rule that matters most in this lesson: never look straight at the Sun, and why."
+   "context": "This card explains the rule that matters most in this lesson: never look straight at the Sun, and why.",
+   "tier": "rec"
   },
   {
    "concept": "The light we cannot see: infrared and ultraviolet",
@@ -236,7 +242,8 @@
    ],
    "perspectives": [],
    "art": "A rainbow of light from a prism on a table, with thermometers in each colour and one past the red end reading the highest.",
-   "context": "This card is about the parts of sunlight that our eyes cannot see, and what they do."
+   "context": "This card is about the parts of sunlight that our eyes cannot see, and what they do.",
+   "tier": "opt"
   },
   {
    "concept": "Living things use sunlight",
@@ -249,7 +256,8 @@
    ],
    "perspectives": [],
    "art": "A garden lizard flat on a sunlit compound wall, and below it a row of paddy plants with sunlight arrows landing on their leaves.",
-   "context": "This card is about how plants and animals use the Sun's light and warmth."
+   "context": "This card is about how plants and animals use the Sun's light and warmth.",
+   "tier": "rec"
   },
   {
    "concept": "What colour is the Sun?",
@@ -262,7 +270,8 @@
    ],
    "perspectives": [],
    "art": "Three suns in a row: white in a black sky from space, pale yellow at noon in a blue sky, and orange at sunset over the sea.",
-   "context": "This card answers a question children often ask: is the Sun really yellow?"
+   "context": "This card answers a question children often ask: is the Sun really yellow?",
+   "tier": "opt"
   }
  ],
  "agreed": [

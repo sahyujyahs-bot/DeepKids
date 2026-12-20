@@ -35,7 +35,8 @@
    "one_view": "What counts as a fossil is a matter of definition that palaeontologists share. The age limit of about 10,000 years is a convention and not a sharp line.",
    "art": "Four small fossils in a row: a stone bone, a coiled shell, a three-toed footprint in rock and a leaf print on a split piece of coal.",
    "context": "This card says what a fossil is and separates body fossils from trace fossils.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "How a bone turns to stone: burial, water and minerals",
@@ -50,7 +51,8 @@
    "one_view": "The steps of permineralisation have been studied in fossils of every age and copied in laboratories, and are agreed.",
    "art": "Four panels: an animal's body on a riverbank, mud covering the skeleton, layers piling up with water seeping down, and a stone skeleton inside rock.",
    "context": "This card gives the usual way a bone, shell or tree trunk becomes a fossil.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Moulds, casts, footprints, amber and ice: other ways to become a fossil",
@@ -73,7 +75,8 @@
     }
    ],
    "art": "A shell-shaped hollow in grey rock beside its stone cast, a lump of golden amber holding an insect, and a mammoth in frozen ground.",
-   "context": "This card describes the other ways fossils form, and a question of right and wrong about one source."
+   "context": "This card describes the other ways fossils form, and a question of right and wrong about one source.",
+   "tier": "rec"
   },
   {
    "concept": "Almost nobody becomes a fossil, so the rocks hold only a small sample of past life",
@@ -96,7 +99,8 @@
     }
    ],
    "art": "A wide scene of many animals on land and in water, with only two or three near the muddy river bottom outlined to show who might become fossils.",
-   "context": "This card explains why fossils are rare and why the record favours sea animals with shells."
+   "context": "This card explains why fossils are rare and why the record favours sea animals with shells.",
+   "tier": "rec"
   },
   {
    "concept": "Layers of rock lie in order: the lower layer is the older one",
@@ -111,7 +115,8 @@
    "one_view": "The ordering of layers and the use of index fossils have been tested wherever people have dug and drilled, and are agreed.",
    "art": "A cliff face of four coloured layers, each holding a different shell shape, with a stack of dated newspapers drawn beside it.",
    "context": "This card explains how the order of rock layers gives the order of past life.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Putting years on rocks: clocks made of atoms",
@@ -126,7 +131,8 @@
    "one_view": "The steady rates of these atomic changes have been measured for over a century, and independent methods agree, so the ages are accepted science.",
    "art": "A row of 16 dots, with 8 changed colour after one half-life, 12 after two and 14 after three, beside a layer of grey ash between two fossil layers.",
    "context": "This card explains how scientists know the ages of rocks and fossils in years.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Deep time in plain terms: three great eras of large, visible life",
@@ -149,7 +155,8 @@
     }
    ],
    "art": "A 24-hour clock face with a long plain band for single cells, then three coloured wedges near midnight labelled Paleozoic, Mesozoic and Cenozoic.",
-   "context": "This card places the dinosaurs in the Earth's history, with the three eras and a one-day model."
+   "context": "This card places the dinosaurs in the Earth's history, with the three eras and a one-day model.",
+   "tier": "rec"
   },
   {
    "concept": "Mary Anning read the cliffs of Lyme Regis, and others took the credit",
@@ -176,7 +183,8 @@
     }
    ],
    "art": "A woman in a long dress and bonnet on a stormy beach below grey cliffs, chipping at a long-snouted skeleton in the rock, with a small dog beside her.",
-   "context": "This card tells who Mary Anning was, what she found, and why her name was left out."
+   "context": "This card tells who Mary Anning was, what she found, and why her name was left out.",
+   "tier": "rec"
   },
   {
    "concept": "What a dinosaur is: a land reptile with legs held straight under the body",
@@ -191,7 +199,8 @@
    "one_view": "The features that define the dinosaur group are agreed among palaeontologists, though the exact branching at the base of the family tree is still being revised.",
    "art": "A lizard with legs sprawled to the sides beside a small dinosaur with legs straight under the hips, and outlines of a plesiosaur and a pterosaur marked 'not dinosaurs'.",
    "context": "This card says what makes an animal a dinosaur, and which famous ancient reptiles were not.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "India's dinosaurs and fossil sites",
@@ -206,7 +215,8 @@
    "one_view": "These finds are described in published scientific papers and held in Indian museums and institutes.",
    "art": "A map of India with small drawings at Jabalpur, Telangana, Balasinor, Ariyalur, Thiruvakkarai and the Siwalik hills showing a bone, a long-necked dinosaur, eggs, an ammonite, a stone log and a giant tortoise.",
    "context": "This card names the main dinosaur and fossil sites of India and the people who found them.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "The same fossils on far-apart lands show that the continents were once joined",
@@ -229,7 +239,8 @@
     }
    ],
    "art": "A map of the southern continents fitted together like puzzle pieces, with a band of tongue-shaped leaves crossing from South America through Africa, India and Antarctica to Australia.",
-   "context": "This card shows how fossils proved that continents move, with India at the centre of the evidence."
+   "context": "This card shows how fossils proved that continents move, with India at the centre of the evidence.",
+   "tier": "opt"
   },
   {
    "concept": "Feathers in stone: the fossils that joined birds to dinosaurs",
@@ -244,7 +255,8 @@
    "one_view": "The feathered fossils are real objects held in museums and studied by many teams, and their meaning is accepted by nearly all palaeontologists. The one well-known dissent is given in the next card.",
    "art": "A slab of pale stone holding a small skeleton with a long tail, clawed hands and clear feather prints fanned out from the arms and tail.",
    "context": "This card tells how fossil finds linked birds to dinosaurs, and who found them.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "A bird is a living dinosaur",
@@ -271,7 +283,8 @@
     }
    ],
    "art": "A crow and a Velociraptor skeleton drawn in the same pose, with matching colours on the wishbone, the three-fingered hand, the hollow leg bone and the three-toed foot.",
-   "context": "This card gives the shared features that make birds a branch of the dinosaurs, and the other views."
+   "context": "This card gives the shared features that make birds a branch of the dinosaurs, and the other views.",
+   "tier": "rec"
   },
   {
    "concept": "What fossils can and cannot tell us about colour and behaviour",
@@ -294,7 +307,8 @@
     }
    ],
    "art": "A magnified fossil feather showing tiny sausage-shaped and round packets, beside a small fuzzy dinosaur with a ringed reddish-brown and pale tail.",
-   "context": "This card shows how much, and how little, fossils reveal about how dinosaurs looked and lived."
+   "context": "This card shows how much, and how little, fossils reveal about how dinosaurs looked and lived.",
+   "tier": "rec"
   },
   {
    "concept": "Extinction means every member of a kind has died",
@@ -317,7 +331,8 @@
     }
    ],
    "art": "Three elephant-like skulls side by side labelled Indian elephant, African elephant and mammoth, with their differently shaped teeth drawn below.",
-   "context": "This card explains what extinction is and how people first proved that it happens."
+   "context": "This card explains what extinction is and how people first proved that it happens.",
+   "tier": "req"
   },
   {
    "concept": "Sixty-six million years ago: the evidence for an asteroid",
@@ -332,7 +347,8 @@
    "one_view": "That a large asteroid struck at this time is accepted by almost all scientists. How much of the extinction the asteroid caused is debated, and has its own card.",
    "art": "A cliff section with a thin dark line between lower layers holding dinosaur bones and upper layers without, and a small inset of a crater on the coast of Mexico.",
    "context": "This card gives the evidence that an asteroid struck the Earth at the end of the age of non-bird dinosaurs.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The Deccan Traps: India's giant lava flows of the same time",
@@ -347,7 +363,8 @@
    "one_view": "The size and age of the Deccan Traps are measured and agreed. Their part in the extinction is the debated question of the next card.",
    "art": "A stepped hillside of the Western Ghats showing dark horizontal bands of lava rock, with a cave temple cut into one band.",
    "context": "This card describes the Deccan lava flows and why they matter to the story of the extinction.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Asteroid, volcanoes or both? How much each did is debated",
@@ -373,7 +390,8 @@
     }
    ],
    "art": "A balance scale with an asteroid on one pan and a cracked, lava-pouring landscape on the other, and a faint dotted arrow from the asteroid to the lava.",
-   "context": "This card gives the open debate about what caused the extinction of 66 million years ago, with India's Deccan at its centre."
+   "context": "This card gives the open debate about what caused the extinction of 66 million years ago, with India's Deccan at its centre.",
+   "tier": "rec"
   },
   {
    "concept": "Who came through, and why? Mostly small animals, and nobody is sure of the reasons",
@@ -400,7 +418,8 @@
     }
    ],
    "art": "A burnt, fern-covered landscape with a few small animals: a ground bird pecking seeds, a shrew-like mammal at a burrow, a crocodile in a stream and a turtle.",
-   "context": "This card looks at who survived the great dying and gives the main ideas about why."
+   "context": "This card looks at who survived the great dying and gives the main ideas about why.",
+   "tier": "rec"
   },
   {
    "concept": "The fossils of our own time: what will remain of us?",
@@ -423,7 +442,8 @@
     }
    ],
    "art": "A cut-away of future rock layers holding a flattened plastic bottle, a brick, a coin and a chicken's wishbone, with a puzzled future digger above.",
-   "context": "This card turns the idea of fossils towards the present and asks what record our own time is leaving."
+   "context": "This card turns the idea of fossils towards the present and asks what record our own time is leaving.",
+   "tier": "opt"
   }
  ],
  "agreed": [

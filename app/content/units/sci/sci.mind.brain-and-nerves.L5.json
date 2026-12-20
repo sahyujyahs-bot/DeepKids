@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "The weight, softness and coverings of the brain are measured anatomy, on which there is one view.",
    "art": "A cutaway of a head showing, from outside in, hair and skin, skull bone, three thin coverings, a layer of clear fluid, and the soft folded brain floating inside.",
-   "context": "This card starts with the brain as a physical thing: how soft it is and how it is protected."
+   "context": "This card starts with the brain as a physical thing: how soft it is and how it is protected.",
+   "tier": "req"
   },
   {
    "concept": "A living brain is pinkish because thin blood vessels bring the oxygen it needs",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "The brain's blood supply and oxygen use have been measured many times, and scientists agree on them.",
    "art": "A pinkish brain covered with a fine net of red and blue vessels, beside a grey preserved brain in a jar, with a small label showing '2 in 100 of weight, 20 in 100 of oxygen'.",
-   "context": "This card explains the brain's colour and what the colour tells us about how hard the brain works."
+   "context": "This card explains the brain's colour and what the colour tells us about how hard the brain works.",
+   "tier": "rec"
   },
   {
    "concept": "The brain controls nearly every function of the body, and the body also informs and feeds the brain",
@@ -73,7 +75,8 @@
     }
    ],
    "art": "A figure with arrows running down from the brain to legs, heart and tongue, and an equal number of arrows running up from the gut, heart and hands to the brain.",
-   "context": "This card gives the board's statement about control and then shows the traffic in the other direction."
+   "context": "This card gives the board's statement about control and then shows the traffic in the other direction.",
+   "tier": "rec"
   },
   {
    "concept": "A neuron is a cell who sends signals, and a human brain has about 86 billion of them",
@@ -88,7 +91,8 @@
    "perspectives": [],
    "one_view": "The parts of a neuron can be seen under a microscope, and the count has been repeated. Scientists agree on both.",
    "art": "One neuron drawn large: a cell body with tree-like branches labelled dendrites, one long fibre labelled axon ending in small buttons, and a tiny person beside it to show that the axon can be a metre long.",
-   "context": "This card introduces the cell that the rest of the lesson is built on."
+   "context": "This card introduces the cell that the rest of the lesson is built on.",
+   "tier": "req"
   },
   {
    "concept": "A neuron's signal is a brief electrical spike that is always the same size",
@@ -103,7 +107,8 @@
    "perspectives": [],
    "one_view": "The spike and the ion gates behind it have been measured directly and are agreed. How long signals take to cross the body is covered in the Class 4 lesson on brain and nerves.",
    "art": "A long axon with a row of small gates, the first few open with dots rushing in, and above it a line graph showing one sharp spike moving along.",
-   "context": "This card explains what a nerve signal is made of, using only salts and tiny gates."
+   "context": "This card explains what a nerve signal is made of, using only salts and tiny gates.",
+   "tier": "req"
   },
   {
    "concept": "Neurons pass signals across a tiny gap using chemical messengers",
@@ -130,7 +135,8 @@
     }
    ],
    "art": "A close view of the end of one axon and the surface of the next neuron, with a narrow gap between them, small packets releasing dots, and the dots fitting into shaped sockets on the far side.",
-   "context": "This card explains how a signal gets from one neuron to the next, and an old argument about whether there is a gap at all."
+   "context": "This card explains how a signal gets from one neuron to the next, and an old argument about whether there is a gap at all.",
+   "tier": "req"
   },
   {
    "concept": "About half the cells in the brain are not neurons, and they do essential work",
@@ -153,7 +159,8 @@
     }
    ],
    "art": "A neuron in the centre with a star-shaped cell touching both a blood vessel and a synapse, a second cell wrapping the axon in a coat, and a small branched cell nibbling at an unused synapse.",
-   "context": "This card adds the brain's other cells, who were overlooked for a hundred years."
+   "context": "This card adds the brain's other cells, who were overlooked for a hundred years.",
+   "tier": "opt"
   },
   {
    "concept": "The brain has three main parts, and the largest, the cerebrum, does speaking, hearing, smelling, thinking and remembering",
@@ -168,7 +175,8 @@
    "perspectives": [],
    "one_view": "The three-part division by position and main job is standard anatomy, and the board teaches it. The cards after this one show where the picture is too tidy.",
    "art": "A side view of the brain in three colours: the large folded cerebrum on top with four lobes lightly marked, the smaller cerebellum at the back below it, and the brain stem running down to the spinal cord.",
-   "context": "This card gives the three main parts of the brain and the jobs of the largest one."
+   "context": "This card gives the three main parts of the brain and the jobs of the largest one.",
+   "tier": "req"
   },
   {
    "concept": "The cerebellum makes the muscles work together, for walking, lifting and balance",
@@ -191,7 +199,8 @@
     }
    ],
    "art": "A child lifting a full tumbler, with an arrow from the cerebrum to the arm marked 'move', and looped arrows between the arm and the cerebellum marked 'check and correct'.",
-   "context": "This card gives the cerebellum's job as the board teaches it, and then the fuller account."
+   "context": "This card gives the cerebellum's job as the board teaches it, and then the fuller account.",
+   "tier": "req"
   },
   {
    "concept": "The brain stem, the lowest part, runs heartbeat, breathing and other automatic actions",
@@ -206,7 +215,8 @@
    "perspectives": [],
    "one_view": "The automatic jobs of the brain stem are well mapped, and scientists agree on them.",
    "art": "The base of the brain with the thumb-sized brain stem highlighted, and four small symbols beside it: a heart, a pair of lungs, a throat swallowing and a sleeping face.",
-   "context": "This card completes the three parts with the one that keeps you alive without being asked."
+   "context": "This card completes the three parts with the one that keeps you alive without being asked.",
+   "tier": "req"
   },
   {
    "concept": "Injuries, careful mapping and scanners showed which part does what",
@@ -233,7 +243,8 @@
     }
    ],
    "art": "A side view of the brain with two marked spots at the front and side, and above it a strip of brain surface with a stretched little figure drawn along it whose hands and lips are far too large.",
-   "context": "This card shows how the brain's map was drawn, and how far a map of parts can be trusted."
+   "context": "This card shows how the brain's map was drawn, and how far a map of parts can be trusted.",
+   "tier": "rec"
   },
   {
    "concept": "Two popular sayings about the brain are false: 'we use only 10 per cent' and 'left-brained or right-brained people'",
@@ -248,7 +259,8 @@
    "perspectives": [],
    "one_view": "Both sayings have been tested and found false. They are here because many children and grown-ups have heard them stated as fact.",
    "art": "A brain scan lit in patches all over, beside a crossed-out picture of a brain with only a small corner lit, and a crossed-out brain split into a 'sums' half and a 'painting' half.",
-   "context": "This card clears away two things that many people think they know about the brain."
+   "context": "This card clears away two things that many people think they know about the brain.",
+   "tier": "opt"
   },
   {
    "concept": "Heart or head? People long disagreed about where thinking and feeling happen",
@@ -275,7 +287,8 @@
     }
    ],
    "art": "Two old scholars, one pointing to the chest and one to the head, with a faint outline of a person between them and question marks over both places.",
-   "context": "This card looks at how people in India and Greece reasoned about where the mind is, before neurons were known."
+   "context": "This card looks at how people in India and Greece reasoned about where the mind is, before neurons were known.",
+   "tier": "opt"
   },
   {
    "concept": "Learning changes the brain: synapses that are used grow stronger",
@@ -298,7 +311,8 @@
     }
    ],
    "art": "Two neurons shown twice: first joined by one thin link, then, after a row of practice marks, joined by a thick link and two new ones, with juggling balls in the background.",
-   "context": "This card gives the evidence that the brain is physically changed by what a being does."
+   "context": "This card gives the evidence that the brain is physically changed by what a being does.",
+   "tier": "req"
   },
   {
    "concept": "A child's brain has more synapses than a grown-up's, and use decides which are kept",
@@ -313,7 +327,8 @@
    "perspectives": [],
    "one_view": "The rise and fall in synapse numbers has been confirmed by later counts and scans. What is argued is how firmly the early years close off later learning, and the next card takes that up.",
    "art": "Three small squares of brain wiring: sparse at birth, very dense at about age three, and less dense but with bold, thick pathways in an adult.",
-   "context": "This card explains how a growing brain is shaped by removing connections as well as by making them."
+   "context": "This card explains how a growing brain is shaped by removing connections as well as by making them.",
+   "tier": "opt"
   },
   {
    "concept": "Are there windows for learning that close? Children in Delhi who gained sight late showed the windows are wider than thought",
@@ -340,7 +355,8 @@
     }
    ],
    "art": "A girl of about twelve holding a ball in one hand and a cube in the other, looking at them with great concentration, in a clinic waiting room with a Delhi street outside.",
-   "context": "This card tests the idea that the brain can learn some things only in early childhood, using work done in India."
+   "context": "This card tests the idea that the brain can learn some things only in early childhood, using work done in India.",
+   "tier": "opt"
   },
   {
    "concept": "The brain keeps changing in old age and after injury",
@@ -363,7 +379,8 @@
     }
    ],
    "art": "An elderly woman in a white sari writing in an exercise book beside a much younger learner, with a faint glow drawn over the back of each one's head.",
-   "context": "This card shows that an old brain and an injured brain still rebuild themselves, and gives one question that is still open."
+   "context": "This card shows that an old brain and an injured brain still rebuild themselves, and gives one question that is still open.",
+   "tier": "rec"
   },
   {
    "concept": "Brains come in many designs, and sensing and deciding happen without brains too",
@@ -386,7 +403,8 @@
     }
    ],
    "art": "A row of beings with their neurons shown as dots: an octopus with most dots in the arms, a honeybee with a tiny cluster, an elephant with a large cluster at the back of the head, a crow, and a slime mould and a root tip with a question mark.",
-   "context": "This card places the human brain among the many ways that living beings sense and decide."
+   "context": "This card places the human brain among the many ways that living beings sense and decide.",
+   "tier": "opt"
   },
   {
    "concept": "How do signals between neurons go with inner experience? Science does not know",
@@ -412,7 +430,8 @@
     }
    ],
    "art": "A piece of jaggery on a tongue, an arrow to a cluster of firing neurons, and then a wide gap with a question mark before a soft glow labelled 'the taste'.",
-   "context": "This card marks the place where the science of the brain runs out, and gives the main views."
+   "context": "This card marks the place where the science of the brain runs out, and gives the main views.",
+   "tier": "rec"
   },
   {
    "concept": "Engineers copy the brain and connect to it",
@@ -435,7 +454,8 @@
     }
    ],
    "art": "A living neuron on the left with its branches, and on the right a diagram of circles joined by lines of different thickness, with a small ear implant drawn between them.",
-   "context": "This card shows two ways that knowledge of neurons is used: building learning machines and linking devices to nerves."
+   "context": "This card shows two ways that knowledge of neurons is used: building learning machines and linking devices to nerves.",
+   "tier": "opt"
   }
  ],
  "agreed": [

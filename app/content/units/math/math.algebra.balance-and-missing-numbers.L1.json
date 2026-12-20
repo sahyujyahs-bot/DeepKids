@@ -133,7 +133,8 @@
      }
     ],
     "title": "Which pan goes down?"
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "The sign = means 'is the same as'",
@@ -170,7 +171,8 @@
      }
     ],
     "title": "Both sides are five"
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Many sums can make the same number",
@@ -224,7 +226,8 @@
      ]
     ],
     "title": "All of these are level"
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "True and false number sentences",
@@ -261,7 +264,8 @@
      }
     ],
     "title": "Is 2 + 2 = 5 true?"
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "How to make a tilted balance level",
@@ -299,7 +303,8 @@
      }
     ],
     "title": "Add 2 to the light side"
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Do the same to both sides, and it stays level",
@@ -338,7 +343,8 @@
      }
     ],
     "title": "One more on each side"
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Equal in what way?",
@@ -386,7 +392,8 @@
       "how the piles look"
      ]
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Honeybees can learn 'the same'",
@@ -409,7 +416,8 @@
      "explanation": "Some scientists ask whether simpler kinds of learning could explain the result. They want more tests before saying how bees think. Both groups agree that bees do far more than react by habit."
     }
    ],
-   "art": "A honeybee flying into a Y-shaped tunnel with a blue patch at the entrance, a blue patch on one arm and a yellow patch on the other."
+   "art": "A honeybee flying into a Y-shaped tunnel with a blue patch at the entrance, a blue patch on one arm and a yellow patch on the other.",
+   "tier": "opt"
   },
   {
    "concept": "Equal days and equal nights",
@@ -442,7 +450,8 @@
       "shaded": 1
      }
     ]
-   }
+   },
+   "tier": "opt"
   }
  ],
  "agreed": [

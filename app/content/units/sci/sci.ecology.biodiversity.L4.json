@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "This is how the word is defined and used. What should be counted, and how, is where people differ, and the next cards show it.",
    "art": "A banyan tree with small circles zooming in on an ant, a myna, a squirrel, a spider, moss and a tiny fig wasp.",
-   "context": "This card says what biodiversity means, using one tree a child can stand under."
+   "context": "This card says what biodiversity means, using one tree a child can stand under.",
+   "tier": "req"
   },
   {
    "concept": "Variety exists at three levels: inside one species, between species, and between places",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "The three levels are the standard way to describe biodiversity, used in the international agreement on it made in 1992. Some scientists add a fourth, the variety of jobs that species do.",
    "art": "Three rows: five different mangoes, then five different trees, then five small landscapes from desert to reef.",
-   "context": "This card shows that variety is found inside a species and between whole places, not only between species."
+   "context": "This card shows that variety is found inside a species and between whole places, not only between species.",
+   "tier": "req"
   },
   {
    "concept": "Two counts are needed: how many kinds, and how evenly they are spread",
@@ -65,7 +67,8 @@
    "perspectives": [],
    "one_view": "Richness and evenness are both standard measures. Scientists argue about which single number best sums up a place, and many say no single number can.",
    "art": "Two balconies side by side with 20 pots each, one with four plant kinds in equal blocks and one nearly all money plant.",
-   "context": "This card gives the two measurements behind the word biodiversity, with numbers a child can check."
+   "context": "This card gives the two measurements behind the word biodiversity, with numbers a child can check.",
+   "tier": "req"
   },
   {
    "concept": "Nobody knows how many species there are, and here is how people have tried to estimate it",
@@ -93,7 +96,8 @@
     }
    ],
    "art": "A tall rainforest tree with white sheets spread beneath it and a scientist sorting hundreds of small beetles into trays.",
-   "context": "This card says honestly that the total number of species is unknown, and shows how one scientist tried to work it out."
+   "context": "This card says honestly that the total number of species is unknown, and shows how one scientist tried to work it out.",
+   "tier": "rec"
   },
   {
    "concept": "India is a megadiverse country",
@@ -108,7 +112,8 @@
    "perspectives": [],
    "one_view": "The list is an agreed way of counting. The exact share of species depends on which groups are counted and changes as new species are described.",
    "art": "A map of the world with 17 countries shaded and India drawn larger, filled with small animals and plants.",
-   "context": "This card places India among the countries richest in species, with the two numbers that show it."
+   "context": "This card places India among the countries richest in species, with the two numbers that show it.",
+   "tier": "req"
   },
   {
    "concept": "Why do warm lands hold more kinds? India has many kinds of place, and scientists argue about the rest",
@@ -135,7 +140,8 @@
     }
    ],
    "art": "A globe with a wide bright band of many small animals round the middle, thinning to a few near the poles, and three question marks beside it.",
-   "context": "This card explains India's richness by its many kinds of place, and then gives an unsolved puzzle about the whole Earth."
+   "context": "This card explains India's richness by its many kinds of place, and then gives an unsolved puzzle about the whole Earth.",
+   "tier": "rec"
   },
   {
    "concept": "Four biodiversity hotspots touch India",
@@ -162,7 +168,8 @@
     }
    ],
    "art": "A map of India with four regions shaded: the Himalaya, the Western Ghats, the North-east and the Nicobar Islands, each region with one animal drawn beside it.",
-   "context": "This card names the four hotspots that touch India and gives the criticism that hotspots leave out grasslands and deserts."
+   "context": "This card names the four hotspots that touch India and gives the criticism that hotspots leave out grasslands and deserts.",
+   "tier": "req"
   },
   {
    "concept": "Each species does work that others depend on: what happened when India's vultures died",
@@ -177,7 +184,8 @@
    "perspectives": [],
    "one_view": "That diclofenac killed the vultures is supported by tests on dead birds and by feeding trials, and is agreed. The size of the harm to people is an estimate and is still being studied.",
    "art": "Two pictures of the same field: one with a ring of vultures round a carcass and clean bones nearby, one with no vultures, a rotting carcass and a pack of dogs.",
-   "context": "This card gives the first reason variety matters: every species does a job, shown by a real loss in India."
+   "context": "This card gives the first reason variety matters: every species does a job, shown by a real loss in India.",
+   "tier": "req"
   },
   {
    "concept": "Some species hold up many others",
@@ -200,7 +208,8 @@
     }
    ],
    "art": "A stone arch with a starfish drawn on the top stone, and beside it a fig tree in fruit crowded with hornbills, monkeys and squirrels.",
-   "context": "This card shows that some species support many others, and that the idea came from a test on a seashore."
+   "context": "This card shows that some species support many others, and that the idea came from a test on a seashore.",
+   "tier": "rec"
   },
   {
    "concept": "Variety inside one crop is a safeguard against a bad year",
@@ -227,7 +236,8 @@
     }
    ],
    "art": "A field divided into strips of rice of different heights and colours, with flood water covering the short strips and the tall strip standing above it.",
-   "context": "This card gives the second reason variety matters: variety within one crop protects against a bad year."
+   "context": "This card gives the second reason variety matters: variety within one crop protects against a bad year.",
+   "tier": "rec"
   },
   {
    "concept": "Does more variety always make a place steadier? Scientists have argued about this for sixty years",
@@ -254,7 +264,8 @@
     }
    ],
    "art": "Two see-saws: one balanced on a single block, one resting on many small blocks of different sizes, with a question mark over each.",
-   "context": "This card shows a real debate: whether more species always means a steadier place."
+   "context": "This card shows a real debate: whether more species always means a steadier place.",
+   "tier": "opt"
   },
   {
    "concept": "Endangered means at high risk of dying out, and the Red List says how the risk is judged",
@@ -269,7 +280,8 @@
    "perspectives": [],
    "one_view": "The steps and their rules are agreed and published. People do argue about single species, and about whether mammals and birds get too much of the attention.",
    "art": "A ladder-shaped scale of seven coloured steps from green 'least concern' to black 'extinct', with a crow, a rhinoceros, a tiger and a bustard placed on their steps.",
-   "context": "This card explains the word endangered and the scale used all over the world to judge risk."
+   "context": "This card explains the word endangered and the scale used all over the world to judge risk.",
+   "tier": "opt"
   },
   {
    "concept": "Endangered animals of India, and where each one lives",
@@ -284,7 +296,8 @@
    "perspectives": [],
    "one_view": "These are records and counts. The numbers are estimates and change with each new count, so each is written with 'about'.",
    "art": "A map of India with nine animals drawn where they live: tiger, lion, bustard, gharial, lion-tailed macaque, Nilgiri tahr, snow leopard, red panda and river dolphin.",
-   "context": "This card names endangered animals of India that a child can learn, with the place each one lives."
+   "context": "This card names endangered animals of India that a child can learn, with the place each one lives.",
+   "tier": "opt"
   },
   {
    "concept": "The main reason species decline is the loss of their home, and four other causes add to it",
@@ -307,7 +320,8 @@
     }
    ],
    "art": "A forest drawn as a jigsaw with pieces missing and a road cutting through, and four small pictures in the corners for hunting, pollution, an invading shrub and a hot sun.",
-   "context": "This card gives the causes of decline, with loss of home first, and says fairly who uses the land."
+   "context": "This card gives the causes of decline, with loss of home first, and says fairly who uses the land.",
+   "tier": "req"
   },
   {
    "concept": "Extinct means none are left: what India has lost, and the argument about a 'sixth mass extinction'",
@@ -334,7 +348,8 @@
     }
    ],
    "art": "A faded drawing of a cheetah and a pink-headed duck beside a calendar page marked 1952, with a row of empty picture frames stretching away.",
-   "context": "This card says what extinction is, what India has lost, and how scientists differ about the size of today's losses."
+   "context": "This card says what extinction is, what India has lost, and how scientists differ about the size of today's losses.",
+   "tier": "opt"
   },
   {
    "concept": "Some species have come back, and counting them honestly was half the battle",
@@ -357,7 +372,8 @@
     }
    ],
    "art": "A camera strapped to a tree trunk at night, catching a tiger mid-stride, with two photographs beside it showing two different stripe patterns.",
-   "context": "This card gives the good news of recoveries, and the story of how India learnt to count tigers truthfully."
+   "context": "This card gives the good news of recoveries, and the story of how India learnt to count tigers truthfully.",
+   "tier": "opt"
   },
   {
    "concept": "Communities in India protected living beings long before there were laws",
@@ -380,7 +396,8 @@
     }
    ],
    "art": "A small dense patch of old forest with a simple stone shrine at its edge, surrounded by open farmland, with a hornbill flying in.",
-   "context": "This card credits the communities of India who protected living beings by custom, and says honestly where custom is weakening."
+   "context": "This card credits the communities of India who protected living beings by custom, and says honestly where custom is weakening.",
+   "tier": "rec"
   },
   {
    "concept": "Laws and protected areas",
@@ -395,7 +412,8 @@
    "perspectives": [],
    "one_view": "That these laws exist and what they say is a matter of record. Whether they are fair and whether they work is argued, and the next card gives the argument.",
    "art": "A signboard at a forest gate reading 'National Park', with a village, a tank and farms just outside the boundary, and elephants walking across the line.",
-   "context": "This card lists the main laws and kinds of protected place in India, and notes that much wildlife lives outside them."
+   "context": "This card lists the main laws and kinds of protected place in India, and notes that much wildlife lives outside them.",
+   "tier": "rec"
   },
   {
    "concept": "Fences or neighbours? The argument about people inside protected forests",
@@ -422,7 +440,8 @@
     }
    ],
    "art": "A forest drawn twice: once ringed by a fence with a guard post and no houses, and once with a small village inside, people collecting honey and a tiger walking a nearby path.",
-   "context": "This card presents the strongest forms of two opposite ways to protect a forest, and a third view between them."
+   "context": "This card presents the strongest forms of two opposite ways to protect a forest, and a third view between them.",
+   "tier": "rec"
   },
   {
    "concept": "Spare or share? The argument about farms and wild land",
@@ -449,7 +468,8 @@
     }
    ],
    "art": "Two landscapes side by side: one with a block of dense crops beside a block of untouched forest, one with a patchwork of small fields, trees, hedges and ponds throughout.",
-   "context": "This card gives a current debate about how farming and wildlife can share the land."
+   "context": "This card gives a current debate about how farming and wildlife can share the land.",
+   "tier": "rec"
   },
   {
    "concept": "Whom is biodiversity for? Use to people, or each being's own right",
@@ -476,7 +496,8 @@
     }
    ],
    "art": "A weighing scale with a heap of coins, fruit and a glass of water on one pan and a single small purple frog on the other, the scale not yet settled.",
-   "context": "This card asks the question beneath all the others: why protect a species at all? It gives the main answers and where each one struggles."
+   "context": "This card asks the question beneath all the others: why protect a species at all? It gives the main answers and where each one struggles.",
+   "tier": "opt"
   },
   {
    "concept": "People build things to keep variety: animal crossings, seed banks and new ways of counting",
@@ -491,7 +512,8 @@
    "perspectives": [],
    "one_view": "These structures and tools exist and are in use. How much they help, set against the roads and dams that made them necessary, is still being measured.",
    "art": "A highway raised on tall pillars through a forest, with a tiger and a herd of deer walking beneath it.",
-   "context": "This card shows engineering used to protect variety, with Indian examples."
+   "context": "This card shows engineering used to protect variety, with Indian examples.",
+   "tier": "opt"
   }
  ],
  "agreed": [

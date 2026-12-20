@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "Deciding what is inside the account, and counting all of it, is how every physicist works. Later cards show where the idea is tested and where it becomes hard.",
    "art": "A shopkeeper's account book on one side and a physics notebook on the other, each with columns for Before, After and Total, and a coin and a marble beside them.",
-   "context": "This card gives the lesson's main idea, conservation, through a shop account."
+   "context": "This card gives the lesson's main idea, conservation, through a shop account.",
+   "tier": "req"
   },
   {
    "concept": "Momentum is mass multiplied by velocity: a measure of how much motion a thing carries",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "Momentum has one agreed definition. A later card tells how thinkers argued for a century over whether it was the right measure of motion.",
    "art": "A tennis ball and a cricket ball arriving at the same speed with a short and a long arrow, and a slow and a fast cricket ball with a short and a long arrow.",
-   "context": "This card defines momentum, the amount that the first ledger counts."
+   "context": "This card defines momentum, the amount that the first ledger counts.",
+   "tier": "req"
   },
   {
    "concept": "Momentum has a direction, so one way counts as plus and the opposite way as minus",
@@ -64,7 +66,8 @@
    "perspectives": [],
    "one_view": "Counting direction with plus and minus is agreed. René Descartes left direction out in 1644, and a later card shows what went wrong for him.",
    "art": "Two equal trolleys rolling towards each other, one labelled plus 6 and the other minus 6, with 'total 0' written between them.",
-   "context": "This card adds direction to momentum, without which no ledger balances."
+   "context": "This card adds direction to momentum, without which no ledger balances.",
+   "tier": "req"
   },
   {
    "concept": "The momentum ledger: the total before a collision equals the total after it",
@@ -79,7 +82,8 @@
    "perspectives": [],
    "one_view": "Conservation of momentum has been tested on trolleys, wagons, planets and particles, and has never been seen to fail.",
    "art": "Two trolleys drawn before and after a sticky collision, each labelled with its mass, its speed and its momentum, with a small ledger table underneath.",
-   "context": "This card states the first conservation law and shows it predicting a speed."
+   "context": "This card states the first conservation law and shows it predicting a speed.",
+   "tier": "req"
   },
   {
    "concept": "Two cars pulled together from rest meet nearer the heavier one",
@@ -94,7 +98,8 @@
    "perspectives": [],
    "one_view": "This result follows directly from the momentum ledger. Real cars have some rubbing in the wheels, so the 20 and 10 centimetres are close guides and not exact.",
    "art": "Two cars of different weight on a line, joined by a stretched band, with start marks at 0 and 30 centimetres and a star marking the meeting point at 20.",
-   "context": "This card explains the Meeting Point test and answers the lesson's opening question."
+   "context": "This card explains the Meeting Point test and answers the lesson's opening question.",
+   "tier": "rec"
   },
   {
    "concept": "The ledger balances because pushes come in equal and opposite pairs",
@@ -109,7 +114,8 @@
    "perspectives": [],
    "one_view": "This link between force, time and momentum is Newton's second law, and it is measured and agreed. The Class 5 lesson on Newton's laws explains the pairs of pushes.",
    "art": "Two trolleys touching in a collision with equal arrows pushing each way, and a clock face showing the same short time for both.",
-   "context": "This card gives the reason the momentum ledger balances, using Newton's laws."
+   "context": "This card gives the reason the momentum ledger balances, using Newton's laws.",
+   "tier": "opt"
   },
   {
    "concept": "Movement energy grows with the square of the speed",
@@ -124,7 +130,8 @@
    "perspectives": [],
    "one_view": "The formula for kinetic energy is agreed and measured. What energy is, underneath the formula, is taken up in a later card.",
    "art": "The same trolley at speed 3 and at speed 6, with bars beside each showing momentum 6 and 12, and kinetic energy 9 and 36.",
-   "context": "This card defines the energy of movement, which the second ledger needs."
+   "context": "This card defines the energy of movement, which the second ledger needs.",
+   "tier": "req"
   },
   {
    "concept": "The energy ledger: in a sticky collision, some movement energy turns into heat and sound",
@@ -139,7 +146,8 @@
    "perspectives": [],
    "one_view": "These numbers are exact and agreed. A collision that keeps all its kinetic energy is rare, and a later card describes it.",
    "art": "The two trolleys again, with a bar showing 9 joules before and a shorter bar showing 6 joules after, and a small orange bar labelled heat, sound and dents.",
-   "context": "This card shows the two ledgers side by side in one collision, and where they differ."
+   "context": "This card shows the two ledgers side by side in one collision, and where they differ.",
+   "tier": "req"
   },
   {
    "concept": "Joule measured how much heat falling weights make, and found that heat is a deep pocket",
@@ -162,7 +170,8 @@
     }
    ],
    "art": "A tub of water with a paddle on a string, two weights hanging on pulleys, and a thermometer reading a tiny rise.",
-   "context": "This card gives the evidence that lost movement energy really turns into heat."
+   "context": "This card gives the evidence that lost movement energy really turns into heat.",
+   "tier": "opt"
   },
   {
    "concept": "The bounciness of a collision can be given a number from 0 to 1",
@@ -177,7 +186,8 @@
    "perspectives": [],
    "one_view": "The number is a measured property of a pair of surfaces, and it is defined in one agreed way.",
    "art": "A ball dropped from a marked 100 centimetre height and bouncing to a mark at 60 centimetres, with a row of other balls and their heights beside it.",
-   "context": "This card gives a way to measure how much movement energy a collision keeps."
+   "context": "This card gives a way to measure how much movement energy a collision keeps.",
+   "tier": "rec"
   },
   {
    "concept": "In a perfect bounce both ledgers balance, and together they fix what happens",
@@ -192,7 +202,8 @@
    "perspectives": [],
    "one_view": "These results follow from two laws that are tested to great accuracy. Real bounces fall a little short, because some energy always goes to heat.",
    "art": "Two pairs of trolleys, heavy hitting light and light hitting heavy, each pair drawn before and after with speed arrows of different lengths.",
-   "context": "This card uses both ledgers together to predict bounces between unequal things."
+   "context": "This card uses both ledgers together to predict bounces between unequal things.",
+   "tier": "req"
   },
   {
    "concept": "A thing that bounces back hands over twice the momentum of a thing that stops",
@@ -207,7 +218,8 @@
    "perspectives": [],
    "one_view": "This follows directly from the momentum ledger and has no competing view.",
    "art": "A ball hitting a wall and sticking, beside a ball hitting a wall and returning, with change arrows of one length and two lengths.",
-   "context": "This card shows why direction in the ledger matters in practice."
+   "context": "This card shows why direction in the ledger matters in practice.",
+   "tier": "rec"
   },
   {
    "concept": "Two equal balls that meet in a glancing bounce leave at a right angle to each other",
@@ -222,7 +234,8 @@
    "perspectives": [],
    "one_view": "The right-angle rule follows from the two ledgers for equal balls in a perfect bounce, and players of pool and billiards rely on it.",
    "art": "A marble hitting the side of a second marble, with a dashed line along the first marble's path and two solid lines leaving at a right angle.",
-   "context": "This card takes the ledgers off the straight line and onto the floor."
+   "context": "This card takes the ledgers off the straight line and onto the floor.",
+   "tier": "opt"
   },
   {
    "concept": "The balance point of a tumbling or bursting thing keeps to a smooth path",
@@ -237,7 +250,8 @@
    "perspectives": [],
    "one_view": "This is the momentum ledger stated for a whole group, and it has no competing view.",
    "art": "A spinning ruler drawn at five moments, with a dotted smooth arc passing through its balance point each time, and a burst firework spreading around the same kind of arc.",
-   "context": "This card extends the meeting-point idea to anything that spins or breaks apart."
+   "context": "This card extends the meeting-point idea to anything that spins or breaks apart.",
+   "tier": "opt"
   },
   {
    "concept": "Spinning has a ledger of its own, so a dancer who draws her arms in spins faster",
@@ -252,7 +266,8 @@
    "perspectives": [],
    "one_view": "Conservation of angular momentum is measured from spinning stools to spinning stars, and is agreed.",
    "art": "A dancer spinning with arms wide and then with arms in, with a curved arrow growing longer, and a pair of weights at two distances beside her.",
-   "context": "This card adds the third ledger, for turning."
+   "context": "This card adds the third ledger, for turning.",
+   "tier": "rec"
   },
   {
    "concept": "The Earth and the Moon share one spin ledger, so the Moon drifts away as the day grows longer",
@@ -267,7 +282,8 @@
    "perspectives": [],
    "one_view": "The Moon's drift is measured directly by laser, and the spin ledger accounts for it. No competing explanation is in use.",
    "art": "The Earth with two tidal bulges, a small arrow showing slowing spin, and the Moon a little further out than a dotted earlier position, with '3.8 centimetres a year' beside it.",
-   "context": "This card shows a conservation law at work across the Earth and the Moon over millions of years."
+   "context": "This card shows a conservation law at work across the Earth and the Moon over millions of years.",
+   "tier": "rec"
   },
   {
    "concept": "For a hundred years thinkers argued over which measure of motion nature keeps",
@@ -294,7 +310,8 @@
     }
    ],
    "art": "A tray of flour with dents of different depths, and a marble above it at two drop heights, with labels showing twice the speed and four times the dent.",
-   "context": "This card tells how the two ledgers were told apart, through a real and long disagreement."
+   "context": "This card tells how the two ledgers were told apart, through a real and long disagreement.",
+   "tier": "opt"
   },
   {
    "concept": "Energy is a number that never changes, and nobody knows what energy is",
@@ -321,7 +338,8 @@
     }
    ],
    "art": "A playroom with numbered wooden blocks, one under a rug and one in a locked box, and a row of labelled jars: movement, height, spring, heat, sound, light, food.",
-   "context": "This card says honestly where science runs out on the word 'energy'."
+   "context": "This card says honestly where science runs out on the word 'energy'.",
+   "tier": "rec"
   },
   {
    "concept": "Symmetry: some changes leave a thing exactly as it was",
@@ -336,7 +354,8 @@
    "perspectives": [],
    "one_view": "That the laws are the same at all places, times and directions is a claim that is tested constantly, and it has held so far. The debates listed later show how hard it is being tested.",
    "art": "A kolam shown at four quarter turns, beside a map pin, a clock and a compass standing for sameness of place, time and direction.",
-   "context": "This card introduces symmetry with a kolam, ready for Noether's discovery."
+   "context": "This card introduces symmetry with a kolam, ready for Noether's discovery.",
+   "tier": "opt"
   },
   {
    "concept": "Noether's discovery: each sameness in nature's laws gives one conserved amount",
@@ -359,7 +378,8 @@
     }
    ],
    "art": "A three-row chart with a map pin joined by an arrow to 'momentum', a clock joined to 'energy' and a compass joined to 'spin', and a thrown ball with a steady sideways arrow and a changing up-and-down arrow.",
-   "context": "This card gives the reason behind every conservation law in the lesson, told through a thrown ball."
+   "context": "This card gives the reason behind every conservation law in the lesson, told through a thrown ball.",
+   "tier": "rec"
   },
   {
    "concept": "The whole universe is not the same from one age to the next, so its total energy is in question",
@@ -386,7 +406,8 @@
     }
    ],
    "art": "A balloon with dots, drawn small and then large, with a wavy line of light on the surface that is longer on the large balloon.",
-   "context": "This card shows a place where a conservation law is honestly in doubt, for a reason Noether supplied."
+   "context": "This card shows a place where a conservation law is honestly in doubt, for a reason Noether supplied.",
+   "tier": "opt"
   },
   {
    "concept": "Long before the ledgers, thinkers in India and Rome taught that something lasts while forms change",
@@ -413,7 +434,8 @@
     }
    ],
    "art": "A gold ring, a lump of gold and a bangle in a row, with one thread of light running through all three.",
-   "context": "This card sets the conservation laws beside older answers to the same question, and says fairly how they differ."
+   "context": "This card sets the conservation laws beside older answers to the same question, and says fairly how they differ.",
+   "tier": "opt"
   }
  ],
  "agreed": [

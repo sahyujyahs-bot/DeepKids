@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "That plants are made of cells has been seen under microscopes for more than 350 years and is agreed. Whether the cell or the whole plant is the true unit is argued, and a later card gives both sides.",
    "art": "A hibiscus leaf with a magnifying circle showing it packed with tiny box-shaped rooms, and a second circle showing one room with green dots inside.",
-   "context": "This card says what a cell is and how small it is, so that the rest of the lesson has its main word."
+   "context": "This card says what a cell is and how small it is, so that the rest of the lesson has its main word.",
+   "tier": "req"
   },
   {
    "concept": "Inside a plant cell: a thin skin, a living jelly and a nucleus",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "These parts can be seen and photographed, and their jobs have been tested many times. There is one view on what they are.",
    "art": "One plant cell cut open like a box, with labels on the wall, the thin membrane just inside it, the clear cytoplasm with arrows showing it streaming, and a round nucleus.",
-   "context": "This card opens one cell to show that a cell is alive and has working parts."
+   "context": "This card opens one cell to show that a cell is alive and has working parts.",
+   "tier": "req"
   },
   {
    "concept": "Every plant cell lives inside a stiff wall, and animal cells have no wall",
@@ -65,7 +67,8 @@
    "perspectives": [],
    "one_view": "That plant cells have walls and animal cells do not is seen in every sample and is agreed.",
    "art": "A round soft animal cell beside a box-shaped plant cell, the plant cell drawn as a balloon pressed inside a cardboard box.",
-   "context": "This card gives the main difference between plant and animal cells, and why a plant can stand without bones."
+   "context": "This card gives the main difference between plant and animal cells, and why a plant can stand without bones.",
+   "tier": "req"
   },
   {
    "concept": "The wall is made of cellulose, the same material as paper and cotton",
@@ -80,7 +83,11 @@
    "perspectives": [],
    "one_view": "What cellulose is and how its chains are built is settled chemistry. How the cell lays the threads in exactly the right directions is still being worked out.",
    "art": "A chain of beads becoming a bundle, the bundle becoming a thread, and threads laid crosswise into a sheet, beside a cotton boll, a sheet of paper and a log.",
-   "context": "This card says what the cell wall is made of, and shows that familiar things are made of it."
+   "context": "This card says what the cell wall is made of, and shows that familiar things are made of it.",
+   "tier": "opt",
+   "quiz": [
+    4
+   ]
   },
   {
    "concept": "Water pressing on the walls from inside keeps a plant firm",
@@ -95,7 +102,8 @@
    "perspectives": [],
    "one_view": "Turgor is measured directly with fine glass probes pushed into single cells, and is agreed. How a root takes water in from the soil is taught in another lesson.",
    "art": "Two rows of cells: in the first each cell has a fat blue sac pressing against its wall and the leaf above stands flat, and in the second the sacs are shrunken and the leaf hangs down.",
-   "context": "This card explains why a watered plant is firm and a dry plant droops, using water pressure inside each cell."
+   "context": "This card explains why a watered plant is firm and a dry plant droops, using water pressure inside each cell.",
+   "tier": "req"
   },
   {
    "concept": "Green cells hold chloroplasts, who are descended from free-living bacteria",
@@ -118,7 +126,8 @@
     }
    ],
    "art": "A leaf cell with many green lens-shaped bodies inside, and beside it a free-swimming green bacterium of the same shape, joined by a dotted arrow marked 'very long ago'.",
-   "context": "This card explains what makes a leaf green, and tells how a woman scientist's rejected idea about it turned out to be right."
+   "context": "This card explains what makes a leaf green, and tells how a woman scientist's rejected idea about it turned out to be right.",
+   "tier": "rec"
   },
   {
    "concept": "Cells of one kind, working together, form a tissue",
@@ -141,7 +150,8 @@
     }
    ],
    "art": "A slice across a young stem, with the outer skin layer, the pale packing inside and a ring of darker pipe bundles each labelled.",
-   "context": "This card moves from single cells to groups of cells, and names the three tissue systems."
+   "context": "This card moves from single cells to groups of cells, and names the three tissue systems.",
+   "tier": "req"
   },
   {
    "concept": "Leaf skin under a microscope: cells that lock together like a jigsaw, under a coat of wax",
@@ -156,7 +166,8 @@
    "perspectives": [],
    "one_view": "This is what the skin of a leaf looks like, and anyone with a microscope can check it.",
    "art": "A microscope view of leaf skin: clear wavy-edged cells fitted together like a jigsaw, with five or six pairs of small green bean-shaped cells scattered among them.",
-   "context": "This card describes what you see when leaf skin is looked at under a microscope."
+   "context": "This card describes what you see when leaf skin is looked at under a microscope.",
+   "tier": "opt"
   },
   {
    "concept": "Stomata are pores, and two guard cells open and close each one",
@@ -179,7 +190,8 @@
     }
    ],
    "art": "Two drawings of one stoma: closed, with two straight slack guard cells touching, and open, with two swollen curved guard cells and a gap between them, arrows showing water going in.",
-   "context": "This card explains what a stoma is and how the two guard cells open and shut it."
+   "context": "This card explains what a stoma is and how the two guard cells open and shut it.",
+   "tier": "req"
   },
   {
    "concept": "A leaf cannot take in air without losing water",
@@ -195,7 +207,11 @@
    "perspectives": [],
    "one_view": "Open stomata let water out. This is measured with instruments clipped to leaves, and it is agreed. Whether transpiration is only a cost to the plant, or also useful, is discussed. It cools the leaf and helps carry minerals up.",
    "art": "A cut-away leaf with an open pore, a red arrow of carbon dioxide going in and many blue arrows of water vapour going out.",
-   "context": "This card gives the central trade of a leaf: opening for air means losing water."
+   "context": "This card gives the central trade of a leaf: opening for air means losing water.",
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   },
   {
    "concept": "Different plants place and time their stomata differently, and old leaves record old air",
@@ -210,7 +226,8 @@
    "perspectives": [],
    "one_view": "These patterns are observed and agreed. How a growing leaf 'knows' how many stomata to make is partly understood. Older leaves on the same plant sense the air and send a signal to the young ones.",
    "art": "Four leaves in a row, a hibiscus with dots underneath, a lotus with dots on top, a rice leaf with dots on both sides and a cactus with a moon above it.",
-   "context": "This card shows that stomata differ from plant to plant, and that old leaves keep a record of the air they grew in."
+   "context": "This card shows that stomata differ from plant to plant, and that old leaves keep a record of the air they grew in.",
+   "tier": "opt"
   },
   {
    "concept": "Xylem is a set of pipes that carries water and minerals up from the roots",
@@ -225,7 +242,8 @@
    "perspectives": [],
    "one_view": "What xylem is and what it carries are agreed. How the water is moved up it is the debate, and a later card gives it.",
    "art": "A stem cut lengthways showing a column of cells with thick ringed walls and no end walls, with blue arrows going up through it.",
-   "context": "This card introduces the water pipes, briefly, because the next cards depend on them."
+   "context": "This card introduces the water pipes, briefly, because the next cards depend on them.",
+   "tier": "rec"
   },
   {
    "concept": "Phloem is a set of living pipes that carries sugar to wherever the plant needs it",
@@ -252,7 +270,8 @@
     }
    ],
    "art": "A stem cut lengthways with a column of living cells joined by sieve plates, orange arrows running both down to a root and up to a fruit.",
-   "context": "This card explains how sugar travels, and says honestly that the accepted explanation is still being tested."
+   "context": "This card explains how sugar travels, and says honestly that the accepted explanation is still being tested.",
+   "tier": "rec"
   },
   {
    "concept": "How does water reach the top of a tall tree? We think the leaves pull it up, and not everyone has agreed",
@@ -279,7 +298,11 @@
     }
    ],
    "art": "A tall tree with a single blue thread running from a root hair to a leaf pore, a small Sun pulling water vapour off the leaf, and a drinking straw beside the trunk marked '10 metres at most'.",
-   "context": "This card gives the main explanation of how water climbs a tree, the evidence, and the scientists who questioned it, including J. C. Bose."
+   "context": "This card gives the main explanation of how water climbs a tree, the evidence, and the scientists who questioned it, including J. C. Bose.",
+   "tier": "opt",
+   "quiz": [
+    14
+   ]
   },
   {
    "concept": "Roots also push water up a little",
@@ -294,7 +317,8 @@
    "perspectives": [],
    "one_view": "Root pressure is measured directly and is agreed to be real and small. Its part in repairing the pipes is still studied.",
    "art": "A grass blade at dawn with a clear drop at the very tip, and a small arrow from the root upward marked 'push'.",
-   "context": "This card adds the second, smaller force that moves water in a plant, and shows where to see it."
+   "context": "This card adds the second, smaller force that moves water in a plant, and shows where to see it.",
+   "tier": "opt"
   },
   {
    "concept": "New cells are made only at growing points, and one plant cell can sometimes rebuild a whole plant",
@@ -309,7 +333,8 @@
    "perspectives": [],
    "one_view": "Where plants make new cells is seen directly and is agreed. What decides the job each new cell takes is partly known and is an active field of study.",
    "art": "A root tip cut lengthways: small square dividing cells at the tip, long stretched cells behind, and further back skin cells each with one long hair reaching into soil.",
-   "context": "This card says where a plant's new cells come from and how one cell can hold the plan of the whole plant."
+   "context": "This card says where a plant's new cells come from and how one cell can hold the plan of the whole plant.",
+   "tier": "opt"
   },
   {
    "concept": "Is a plant many cells, or one body divided into rooms?",
@@ -336,7 +361,8 @@
     }
    ],
    "art": "A row of plant cells with thin threads passing through the walls from one cell to the next, and beside it a long feathery seaweed labelled 'one cell'.",
-   "context": "This card gives a debate that most school books leave out: whether the cell or the whole plant is the true unit."
+   "context": "This card gives a debate that most school books leave out: whether the cell or the whole plant is the true unit.",
+   "tier": "rec"
   },
   {
    "concept": "A plant senses and decides, pore by pore",
@@ -359,7 +385,8 @@
     }
    ],
    "art": "A pair of guard cells drawn large, with four small arrows arriving from a sun, a root, a dry wind and a cloud of carbon dioxide, and the pore half open.",
-   "context": "This card looks at the stoma as a place where a plant takes in information and acts. It gives the old Indian view and the cautious scientific one."
+   "context": "This card looks at the stoma as a place where a plant takes in information and acts. It gives the old Indian view and the cautious scientific one.",
+   "tier": "opt"
   },
   {
    "concept": "When a water thread snaps, a pipe fills with air, and nobody is sure how plants mend it",
@@ -382,7 +409,8 @@
     }
    ],
    "art": "Three xylem pipes side by side, two filled with blue water and the middle one holding a long silver bubble, with a fine mesh drawn in the pits between them.",
-   "context": "This card shows a part of plant science that is not settled: what happens when a water pipe breaks."
+   "context": "This card shows a part of plant science that is not settled: what happens when a water pipe breaks.",
+   "tier": "opt"
   },
   {
    "concept": "People build with plant cell walls, and engineers copy the pipes",
@@ -397,7 +425,8 @@
    "perspectives": [],
    "one_view": "These uses are facts of craft and industry. People do argue about how much wood and paper can be used while leaving enough forest standing.",
    "art": "A row of things made of cell walls: a coir rope, a cotton towel, a jute bag, a bamboo ladder, a notebook and a wooden door, each with a small circle showing its fibres.",
-   "context": "This card connects cell walls and pipes to things in the child's home, and to machines built on the same ideas."
+   "context": "This card connects cell walls and pipes to things in the child's home, and to machines built on the same ideas.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -2177,7 +2206,8 @@
    ],
    "a": 1,
    "why": "Cotton and paper are both mostly cellulose, the material of plant cell walls. The cells that made the walls have died or been removed. Neither is wax.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 4
   },
   {
    "t": "mcq",
@@ -2237,7 +2267,8 @@
    ],
    "a": 2,
    "why": "Open pores let carbon dioxide in, which the plant needs, but they also let water out. In hot dry air the plant loses water fast and may wilt. It still makes sugar, and it does not stop taking in air.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 10
   },
   {
    "t": "mcq",
@@ -2297,7 +2328,8 @@
    ],
    "a": 2,
    "why": "Scientists disagree about whether plants refill pipes blocked by air and how. Water taken in through the roots and given off by leaves is measured and agreed.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 14
   },
   {
    "t": "mcq",

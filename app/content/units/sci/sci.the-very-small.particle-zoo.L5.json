@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "That protons and neutrons are made of quarks has been confirmed by many experiments since 1968.",
    "art": "A zoom-in series of four circles: a grain of rice, an atom, a nucleus of protons and neutrons, and one proton holding three quarks.",
-   "context": "This card names the three particles that all everyday matter is made of."
+   "context": "This card names the three particles that all everyday matter is made of.",
+   "tier": "req"
   },
   {
    "concept": "Quarks carry fractions of electric charge, and the fractions add up to whole numbers",
@@ -56,7 +57,8 @@
     }
    ],
    "art": "Three quark cards laid in a row, two marked '+2/3' and one marked '-1/3', with a sum underneath equal to +1 and the word 'proton'.",
-   "context": "This card shows how quark charges add to give the proton and the neutron."
+   "context": "This card shows how quark charges add to give the proton and the neutron.",
+   "tier": "req"
   },
   {
    "concept": "Quarks are never found alone, because the force that holds them does not weaken with distance",
@@ -70,7 +72,8 @@
    "perspectives": [],
    "one_view": "No free quark has been seen in any experiment, and the theory of the strong force explains why. That theory has passed many tests, though a full mathematical proof of the trapping is still missing.",
    "art": "Two quarks joined by a stretched band, and below it the band snapped with a new pair of quarks at the break, making two short bands.",
-   "context": "This card explains why nobody has ever caught a single quark."
+   "context": "This card explains why nobody has ever caught a single quark.",
+   "tier": "req"
   },
   {
    "concept": "The three quarks give only about one hundredth of a proton's mass",
@@ -96,7 +99,8 @@
     }
    ],
    "art": "A bar 100 squares long with 1 square coloured and labelled 'the quarks' own mass' and 99 squares labelled 'energy of motion and of the gluon force'.",
-   "context": "This card answers the puzzle in the summary: where the proton's mass comes from."
+   "context": "This card answers the puzzle in the summary: where the proton's mass comes from.",
+   "tier": "req"
   },
   {
    "concept": "The neutrino: a particle that hardly ever bumps into anything, so trillions pass through you unnoticed",
@@ -109,7 +113,8 @@
    "perspectives": [],
    "one_view": "The existence of neutrinos and how seldom they interact are measured. What their exact masses are is an open question listed later.",
    "art": "The Sun on one side, the Earth in the middle with a tiny person on it, and many thin straight lines passing through both the Earth and the person without bending.",
-   "context": "This card introduces the neutrino and why it passes through everything."
+   "context": "This card introduces the neutrino and why it passes through everything.",
+   "tier": "req"
   },
   {
    "concept": "How the neutrino was found: a guess in 1930, a catch in 1956, and a deep mine in Karnataka",
@@ -123,7 +128,8 @@
    "perspectives": [],
    "one_view": "These catches are well documented, and the detections of neutrinos are agreed.",
    "art": "A deep mine shaft with a detector at the bottom, and one thin straight line coming down from the sky through the rock.",
-   "context": "This card tells how the neutrino was guessed and caught, including India's early part."
+   "context": "This card tells how the neutrino was guessed and caught, including India's early part.",
+   "tier": "opt"
   },
   {
    "concept": "Nature made two heavier copies of each matter particle, and nobody knows why",
@@ -145,7 +151,8 @@
     }
    ],
    "art": "A table of three columns labelled family 1, 2 and 3, each with four boxes, the particles drawn larger in each column to the right.",
-   "context": "This card lays out the three families of matter particles and the unanswered question of why there are three."
+   "context": "This card lays out the three families of matter particles and the unanswered question of why there are three.",
+   "tier": "opt"
   },
   {
    "concept": "Before big machines, particles were found in rays from space, and Bibha Chowdhuri caught some on photographic plates",
@@ -160,7 +167,8 @@
    "perspectives": [],
    "one_view": "The cosmic-ray record is well documented. How much credit Chowdhuri and Bose were owed is a matter of historical judgement, and most historians now say their work was undervalued.",
    "art": "A woman placing a wrapped photographic plate on a rocky hillside with snow peaks behind, and a magnified circle showing a thin dotted track across the plate.",
-   "context": "This card shows how particles were first found without machines, and credits an Indian woman physicist."
+   "context": "This card shows how particles were first found without machines, and credits an Indian woman physicist.",
+   "tier": "rec"
   },
   {
    "concept": "Forces are carried by particles too: the photon, the gluon, and the W and Z",
@@ -182,7 +190,8 @@
     }
    ],
    "art": "Four small scenes in a row: an apple falling, a magnet holding a pin, three quarks tied by springs, and a neutron changing into a proton, each labelled with its force and its carrier, with a question mark for gravity.",
-   "context": "This card introduces the four forces and the particles that carry three of them."
+   "context": "This card introduces the four forces and the particles that carry three of them.",
+   "tier": "req"
   },
   {
    "concept": "All particles belong to one of two clans: bosons, named after Satyendra Nath Bose, and fermions",
@@ -196,7 +205,8 @@
    "perspectives": [],
    "one_view": "The division of all known particles into bosons and fermions is established and has no exceptions among them.",
    "art": "On the left, people each sitting in their own seat in a cinema row, labelled fermions. On the right, a crowd all dancing the same step on one spot, labelled bosons.",
-   "context": "This card sorts every particle into two clans and credits the Indian physicist one clan is named for."
+   "context": "This card sorts every particle into two clans and credits the Indian physicist one clan is named for.",
+   "tier": "opt"
   },
   {
    "concept": "The weak force changes one particle into another, and it is why the Sun shines",
@@ -218,7 +228,8 @@
     }
    ],
    "art": "A neutron with one of its down quarks changing into an up quark, a short wiggly line labelled W leaving it, and an electron and a neutrino flying out.",
-   "context": "This card explains the force that transforms particles, and credits Sudarshan and Salam."
+   "context": "This card explains the force that transforms particles, and credits Sudarshan and Salam.",
+   "tier": "rec"
   },
   {
    "concept": "Fields are the real stuff of the universe, and a particle is a ripple in a field",
@@ -246,7 +257,8 @@
     }
    ],
    "art": "A wide calm sheet of water with one small round ripple on it labelled 'an electron', and a second sheet below with a different ripple labelled 'a photon'.",
-   "context": "This card gives the modern answer to 'what is a particle?', and says where that answer stops."
+   "context": "This card gives the modern answer to 'what is a particle?', and says where that answer stops.",
+   "tier": "rec"
   },
   {
    "concept": "The Standard Model is one table of 17 kinds of particle",
@@ -260,7 +272,8 @@
    "perspectives": [],
    "one_view": "The list of 17 and the tests it has passed are agreed. Its gaps are set out in a later card.",
    "art": "A neat grid of 17 labelled tiles in four colours: six quarks, six leptons, four force carriers, and one Higgs tile set apart.",
-   "context": "This card gathers all the particles into the one table physicists use."
+   "context": "This card gathers all the particles into the one table physicists use.",
+   "tier": "opt"
   },
   {
    "concept": "The Higgs field gives quarks, electrons and the W and Z their own mass",
@@ -282,7 +295,8 @@
     }
    ],
    "art": "A room filled evenly with a pale haze, with a photon drawn as a straight fast arrow through it and a W particle drawn as a slow, heavy ball.",
-   "context": "This card explains what the Higgs field is and what share of mass it accounts for."
+   "context": "This card explains what the Higgs field is and what share of mass it accounts for.",
+   "tier": "rec"
   },
   {
    "concept": "A collider makes new particles by turning the energy of motion into mass",
@@ -304,7 +318,8 @@
     }
    ],
    "art": "An aerial view of countryside with a large circle drawn under it, two thin beams going opposite ways round the circle, and a star-burst where they cross.",
-   "context": "This card explains what a collider does and gives the main numbers for the largest one."
+   "context": "This card explains what a collider does and gives the main numbers for the largest one.",
+   "tier": "opt"
   },
   {
    "concept": "To see smaller things you need more energy, which is why the machines are so big",
@@ -318,7 +333,8 @@
    "perspectives": [],
    "one_view": "The link between energy and the smallest detail that can be seen follows from tested wave physics.",
    "art": "Three probes side by side: a wide wave washing over a small pebble without showing it, a medium wave showing its outline, and a very fine wave showing its bumps.",
-   "context": "This card explains why studying the smallest things needs the largest machines."
+   "context": "This card explains why studying the smallest things needs the largest machines.",
+   "tier": "rec"
   },
   {
    "concept": "Nobody sees a Higgs boson: detectors record the pieces, and the proof is in the counting",
@@ -340,7 +356,8 @@
     }
    ],
    "art": "A cross-section of a round detector in rings, with curved tracks spreading from the centre and two straight green bars pointing outward, beside a graph with a small bump.",
-   "context": "This card explains how a particle that lasts almost no time can be said to be found."
+   "context": "This card explains how a particle that lasts almost no time can be said to be found.",
+   "tier": "rec"
   },
   {
    "concept": "The Higgs boson was found at CERN in 2012, with Indian teams in the experiments",
@@ -355,7 +372,8 @@
    "perspectives": [],
    "one_view": "The discovery has been confirmed by both experiments many times over with far more data.",
    "art": "A large hall with a huge barrel-shaped detector several storeys tall and small human figures beside it, and a screen showing a graph with one small bump circled.",
-   "context": "This card tells how the Higgs boson was found and names India's part."
+   "context": "This card tells how the Higgs boson was found and names India's part.",
+   "tier": "opt"
   },
   {
    "concept": "What the Standard Model leaves out: gravity, dark matter, neutrino masses and the missing antimatter",
@@ -377,7 +395,8 @@
     }
    ],
    "art": "The grid of 17 tiles with four empty outlined tiles beside it labelled 'gravity?', 'dark matter?', 'neutrino mass?' and 'why these numbers?'.",
-   "context": "This card says plainly what the table of particles cannot explain."
+   "context": "This card says plainly what the table of particles cannot explain.",
+   "tier": "rec"
   },
   {
    "concept": "Is a quark the end of the road? Old and new answers to 'what is the smallest thing?'",
@@ -403,7 +422,8 @@
     }
    ],
    "art": "A staircase going down with steps labelled grain, atom, nucleus, proton, quark, and a last step fading into mist with a question mark.",
-   "context": "This card asks if quarks are the smallest things, and sets ancient Indian and Greek answers honestly beside the modern one."
+   "context": "This card asks if quarks are the smallest things, and sets ancient Indian and Greek answers honestly beside the modern one.",
+   "tier": "opt"
   }
  ],
  "agreed": [

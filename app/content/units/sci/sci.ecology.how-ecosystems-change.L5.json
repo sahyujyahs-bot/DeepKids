@@ -143,7 +143,8 @@
     "A village tank that dries out fully in a drought year is a disturbance for the fish and the water plants."
    ],
    "perspectives": [],
-   "art": "A tall forest with one large fallen trunk, a bright gap in the leaves above, and small seedlings in the light on the ground."
+   "art": "A tall forest with one large fallen trunk, a bright gap in the leaves above, and small seedlings in the light on the ground.",
+   "tier": "req"
   },
   {
    "concept": "Succession: who comes back, and why in that order",
@@ -156,7 +157,8 @@
     "On new ash at Mount St Helens, prairie lupines were the first plants. Their fallen leaves added nitrogen, and their stems trapped other seeds blown by the wind."
    ],
    "perspectives": [],
-   "art": "A strip of land shown at five ages from left to right: bare soil, grasses, shrubs, young sun-loving trees, and tall trees with seedlings in their shade."
+   "art": "A strip of land shown at five ages from left to right: bare soil, grasses, shrubs, young sun-loving trees, and tall trees with seedlings in their shade.",
+   "tier": "req"
   },
   {
    "concept": "Starting with nothing, and starting with soil",
@@ -169,7 +171,8 @@
     "A new concrete wall has no soil. Its first settlers are algae, mosses and lichens, where water drips."
    ],
    "perspectives": [],
-   "art": "Left: a bare grey rock with a few lichens. Right: a burnt slope already full of green shoots. A label under each says how old the patch is."
+   "art": "Left: a bare grey rock with a few lichens. Right: a burnt slope already full of green shoots. A label under each says how old the patch is.",
+   "tier": "req"
   },
   {
    "concept": "Does succession have an end?",
@@ -195,7 +198,8 @@
      "explanation": "Gleason was closer to the truth about how communities form. But Clements was right that living beings change a place for each other, and that late stages change slowly."
     }
    ],
-   "art": "An old forest with one very large fallen trunk covered in moss and seedlings, and young trees of different heights around it."
+   "art": "An old forest with one very large fallen trunk covered in moss and seedlings, and young trees of different heights around it.",
+   "tier": "opt"
   },
   {
    "concept": "A landscape is a patchwork, and the mix can stay steady",
@@ -208,7 +212,8 @@
     "Elephants push over trees and open clearings. The clearings fill with young plants that deer and gaur feed on."
    ],
    "perspectives": [],
-   "art": "A forest from above as a quilt of patches in four shades of green, each labelled with an age: 1 year, 10 years, 40 years, 300 years."
+   "art": "A forest from above as a quilt of patches in four shades of green, each labelled with an age: 1 year, 10 years, 40 years, 300 years.",
+   "tier": "req"
   },
   {
    "concept": "How much disturbance is best?",
@@ -234,7 +239,8 @@
      "explanation": "The idea still explains real patterns, especially among forest trees. It must be tested with care, comparing the same kind of place under different amounts of disturbance."
     }
    ],
-   "art": "Three small landscapes side by side: one all dark old forest, one a mixed patchwork, one nearly all bare and grassy."
+   "art": "Three small landscapes side by side: one all dark old forest, one a mixed patchwork, one nearly all bare and grassy.",
+   "tier": "opt"
   },
   {
    "concept": "The wolves of Yellowstone: what happened",
@@ -247,7 +253,8 @@
     "On the coast of North America, sea otters returning to a bay were followed by fewer sea urchins and more kelp."
    ],
    "perspectives": [],
-   "art": "A wide snowy valley with a river, a pack of wolves on a ridge, a herd of elk below and young willows along the river bank."
+   "art": "A wide snowy valley with a river, a pack of wolves on a ridge, a herd of elk below and young willows along the river bank.",
+   "tier": "rec"
   },
   {
    "concept": "The wolves of Yellowstone: what scientists argue about",
@@ -273,7 +280,8 @@
      "explanation": "Wolves made elk avoid risky valleys. Trees returned, banks held firm, and rivers ran straighter. Scientists on both sides above say this part goes beyond the evidence."
     }
    ],
-   "art": "A willow bush beside a stream with two scientists: one holding a measuring pole against its height, the other measuring round its leafy top."
+   "art": "A willow bush beside a stream with two scientists: one holding a measuring pole against its height, the other measuring round its leafy top.",
+   "tier": "rec"
   },
   {
    "concept": "Why putting one piece back does not always rewind a place",
@@ -286,7 +294,8 @@
     "A coral reef that loses its plant-eating fish can become covered in seaweed, and young corals then find no bare rock to settle on."
    ],
    "perspectives": [],
-   "art": "Two cut-away pictures of a stream: one shallow and wide with a beaver dam, tall willows and water just under the grass, and one cut deep with dry banks and short willows."
+   "art": "Two cut-away pictures of a stream: one shallow and wide with a beaver dam, tall willows and water just under the grass, and one cut deep with dry banks and short willows.",
+   "tier": "rec"
   },
   {
    "concept": "Restoration: find what is blocking recovery",
@@ -299,7 +308,8 @@
     "A hillside beside a healthy forest, closed to cattle for ten years, usually needs no planting at all."
    ],
    "perspectives": [],
-   "art": "Three small scenes: a fence keeping goats out of young saplings, people planting mixed seedlings among tea bushes, and a channel bringing sea water into a mudflat."
+   "art": "Three small scenes: a fence keeping goats out of young saplings, people planting mixed seedlings among tea bushes, and a channel bringing sea water into a mudflat.",
+   "tier": "rec"
   },
   {
    "concept": "Rivers and wetlands: give the water back its path",
@@ -312,7 +322,8 @@
     "On the Elwha, sand carried down the freed river rebuilt beaches at the river's mouth."
    ],
    "perspectives": [],
-   "art": "A marsh with reeds and water birds in the front, a raised road cutting across it, and blocks of flats standing on filled land behind."
+   "art": "A marsh with reeds and water birds in the front, a raised road cutting across it, and blocks of flats standing on filled land behind.",
+   "tier": "rec"
   },
   {
    "concept": "The ecosystem that belongs to the place is not always a forest",
@@ -325,7 +336,8 @@
     "In the Rann of Kutch, salt desert is the natural ecosystem, and wild asses live there."
    ],
    "perspectives": [],
-   "art": "A wide dry grassland with blackbuck and a lark in the sky, and at one edge a square block of planted trees in straight rows with a red question mark over it."
+   "art": "A wide dry grassland with blackbuck and a lark in the sky, and at one edge a square block of planted trees in straight rows with a red question mark over it.",
+   "tier": "rec"
   },
   {
    "concept": "Following the idea further: atoms, energy and deep time",
@@ -338,7 +350,8 @@
     "The layer of fern spores above the asteroid layer is called the fern spike."
    ],
    "perspectives": [],
-   "art": "A zoom-in series: a lichen on rock, then mineral grains and a root with small round lumps on it, then a layer of rock with fern shapes in it."
+   "art": "A zoom-in series: a lichen on rock, then mineral grains and a root with small round lumps on it, then a layer of rock with fern shapes in it.",
+   "tier": "opt"
   }
  ],
  "agreed": [

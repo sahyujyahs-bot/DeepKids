@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "The conservation of energy has passed every test for more than 170 years. Why it holds, and whether it holds for the whole universe, come in later cards.",
    "art": "A torch drawn dim, with arrows leaving it labelled light, heat and a little sound, and a box beside it marked 'total: the same as before'.",
-   "context": "This card states the rule the whole lesson counts with: energy moves and changes, and the total stays the same."
+   "context": "This card states the rule the whole lesson counts with: energy moves and changes, and the total stays the same.",
+   "tier": "req"
   },
   {
    "concept": "An energy chain can carry numbers: the joule",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "The joule is a unit fixed by international agreement.",
    "art": "A hand lifting a tomato from floor to table beside a 1 metre ruler, labelled 'about 1 joule', with an idli labelled 'about 2 lakh joules'.",
-   "context": "This card gives the unit that lets us put numbers on an energy chain."
+   "context": "This card gives the unit that lets us put numbers on an energy chain.",
+   "tier": "req"
   },
   {
    "concept": "At every link of a chain, the energy splits: part goes on, and part goes somewhere else",
@@ -65,7 +67,8 @@
    "perspectives": [],
    "one_view": "That real transfers always send some energy to unintended places is measured in every machine. The reason, counting arrangements, is in the Class 5 lesson on the laws of energy.",
    "art": "A sagging V-channel with a marble released at a mark on the left, a row of three marbles at the bottom, and the last marble reaching a lower mark on the right, with small 'click' marks at each contact.",
-   "context": "This card gives the result of the Marble Relay: a little energy leaves the chain at every link."
+   "context": "This card gives the result of the Marble Relay: a little energy leaves the chain at every link.",
+   "tier": "req"
   },
   {
    "concept": "Efficiency: the share of the energy that goes where we want it",
@@ -80,7 +83,8 @@
    "perspectives": [],
    "one_view": "Efficiency is a definition. The figures for each machine are measured and vary a little with make and use.",
    "art": "A bar divided into 100 small squares shown three times: 5 squares coloured for a filament bulb, about 35 for an LED bulb, about 90 for an electric motor.",
-   "context": "This card turns the split into one number that lets machines be compared."
+   "context": "This card turns the split into one number that lets machines be compared.",
+   "tier": "req"
   },
   {
    "concept": "Along a chain, the efficiencies multiply, so long chains deliver little",
@@ -95,7 +99,8 @@
    "perspectives": [],
    "one_view": "Multiplying the links is arithmetic. The figures for power stations and power lines are published yearly and change a little from year to year.",
    "art": "A chain of four boxes, coal, power station, power lines, LED bulb, with the numbers 100, 35, 29 and 10 on the arrows between them and a heat arrow leaving each box.",
-   "context": "This card shows why the number of links matters: shares multiply."
+   "context": "This card shows why the number of links matters: shares multiply.",
+   "tier": "req"
   },
   {
    "concept": "A Sankey diagram draws an energy chain as arrows whose widths show the amounts",
@@ -110,7 +115,8 @@
    "perspectives": [],
    "one_view": "A Sankey diagram is a way of drawing. It adds no new science, and it makes missing energy easy to spot.",
    "art": "A broad arrow entering from the left labelled '100 J coal', with three downward branches labelled as heat at the power station, the lines and the lamp, and a thin arrow leaving on the right labelled '10 J light'.",
-   "context": "This card gives a drawing tool that shows a whole energy chain at a glance."
+   "context": "This card gives a drawing tool that shows a whole energy chain at a glance.",
+   "tier": "opt"
   },
   {
    "concept": "The energy that leaves a chain is nearly always heat, spread too thinly to use again",
@@ -125,7 +131,8 @@
    "perspectives": [],
    "one_view": "That waste energy ends as spread-out heat is measured wherever anyone has looked.",
    "art": "Four small scenes, a phone, a mixer jar, a brake drum and a wire, each with wavy heat lines, all joined by arrows to one large faintly glowing cloud labelled 'the surroundings, very slightly hotter'.",
-   "context": "This card follows the wasted share to where it ends up."
+   "context": "This card follows the wasted share to where it ends up.",
+   "tier": "req"
   },
   {
    "concept": "Whether heat counts as waste depends on what you wanted",
@@ -149,7 +156,8 @@
     }
    ],
    "art": "The same glowing filament bulb drawn twice: over a reading desk with most of its output crossed out as waste, and in a box of chicks with most of its output ticked as useful.",
-   "context": "This card shows that 'wasted' is a label that comes from a purpose, and that the same heat can be either."
+   "context": "This card shows that 'wasted' is a label that comes from a purpose, and that the same heat can be either.",
+   "tier": "rec"
   },
   {
    "concept": "Engineers catch energy before it spreads, and send it back into the chain",
@@ -164,7 +172,8 @@
    "perspectives": [],
    "one_view": "Energy recovery is everyday engineering. The exact share recovered depends on the route, the timetable and the machine.",
    "art": "An electric metro train slowing into a station with an arrow from its wheels up to the overhead wire and along to a second train that is speeding up.",
-   "context": "This card shows how part of the wasted share can be caught and reused."
+   "context": "This card shows how part of the wasted share can be caught and reused.",
+   "tier": "rec"
   },
   {
    "concept": "India's star labels and the switch to LED bulbs: efficiency as public policy",
@@ -179,7 +188,8 @@
    "perspectives": [],
    "one_view": "The labels and programme figures are published by the Government of India. How much energy the country saves as a result is discussed in the card on the rebound effect.",
    "art": "An Indian appliance star label with five stars, three of them filled, beside a 9 watt LED bulb and a 60 watt filament bulb giving the same circle of light.",
-   "context": "This card shows efficiency at work in Indian shops and homes."
+   "context": "This card shows efficiency at work in Indian shops and homes.",
+   "tier": "opt"
   },
   {
    "concept": "The kitchen's energy chain: chulha, gas stove and induction stove",
@@ -206,7 +216,8 @@
     }
    ],
    "art": "Three stoves side by side, a mud chulha, a gas stove and an induction stove, each with the same pot and a bar beneath showing 10 to 15, 50 and 85 squares coloured out of 100.",
-   "context": "This card applies efficiency to cooking, and shows that the best choice depends on more than one number."
+   "context": "This card applies efficiency to cooking, and shows that the best choice depends on more than one number.",
+   "tier": "rec"
   },
   {
    "concept": "A body is an energy changer too, and a person on a bicycle is among the most efficient travellers known",
@@ -221,7 +232,8 @@
    "perspectives": [],
    "one_view": "The efficiency of muscle and the cost of travel for different animals have been measured many times with close agreement.",
    "art": "A girl on a bicycle beside a walking girl, each with a food-energy bar above, the cyclist's bar one fifth as long, and small heat lines rising from both.",
-   "context": "This card finds the same split of useful movement and heat inside the body."
+   "context": "This card finds the same split of useful movement and heat inside the body.",
+   "tier": "opt"
   },
   {
    "concept": "Living energy chains: about 1 part in a hundred of sunlight is stored by plants, and about 1 part in 10 passes up at each step of feeding",
@@ -244,7 +256,8 @@
     }
    ],
    "art": "A pyramid of three layers, a wide layer of grass, a narrower layer of deer and a small top layer with one tiger, labelled 10,000, 1,000 and 100 joules, with heat arrows leaving each layer.",
-   "context": "This card uses multiplying efficiencies to explain why there are few large hunters and many plants."
+   "context": "This card uses multiplying efficiencies to explain why there are few large hunters and many plants.",
+   "tier": "opt"
   },
   {
    "concept": "Cold light: a firefly turns chemical energy into light with very little heat",
@@ -259,7 +272,8 @@
    "perspectives": [],
    "one_view": "That firefly light is made chemically with little heat is agreed. The exact share of reactions that give light was corrected in 2008 and may be refined again.",
    "art": "A firefly on a leaf at dusk with a glowing tail and no heat lines, beside a filament bulb with many heat lines, and a small sign on each showing a hand that can or cannot touch.",
-   "context": "This card shows a living being who avoids the heat step that makes old lamps so wasteful."
+   "context": "This card shows a living being who avoids the heat step that makes old lamps so wasteful.",
+   "tier": "opt"
   },
   {
    "concept": "Does better efficiency always mean less energy used? The rebound effect",
@@ -285,7 +299,8 @@
     }
    ],
    "art": "A see-saw with a single LED bulb on one side labelled 'each lamp uses less' and a whole street of lit windows on the other labelled 'more lamps are lit'.",
-   "context": "This card gives a real debate: a more efficient machine does not by itself guarantee that less energy is used in all."
+   "context": "This card gives a real debate: a more efficient machine does not by itself guarantee that less energy is used in all.",
+   "tier": "rec"
   },
   {
    "concept": "Why the total of energy never changes: Emmy Noether's answer",
@@ -300,7 +315,8 @@
    "perspectives": [],
    "one_view": "Noether's theorem is a proved piece of mathematics and is used across all of modern physics.",
    "art": "A calendar week with a small figure lifting a stone easily on 'Tuesday' and the stone falling hard on 'Wednesday', crossed out, and beside it a woman at a blackboard.",
-   "context": "This card gives the deepest known reason for the rule that the whole lesson has been using."
+   "context": "This card gives the deepest known reason for the rule that the whole lesson has been using.",
+   "tier": "rec"
   },
   {
    "concept": "Is energy conserved for the whole expanding universe? Physicists give different answers",
@@ -326,7 +342,8 @@
     }
    ],
    "art": "A balloon being blown up with a wavy line drawn on it, the wave stretching longer as the balloon grows, and a question mark beside a small 'energy' meter.",
-   "context": "This card says honestly where the rule 'energy is never lost' is still being discussed, at the scale of the whole universe."
+   "context": "This card says honestly where the rule 'energy is never lost' is still being discussed, at the scale of the whole universe.",
+   "tier": "rec"
   },
   {
    "concept": "Nothing comes from nothing: an Indian debate about causes that is older than the science of energy",
@@ -352,7 +369,8 @@
     }
    ],
    "art": "A heap of sesame seeds beside a small pot of oil, and a lump of clay beside a finished clay pot, with a question mark between each pair.",
-   "context": "This card places the idea of conservation in a much older argument about whether anything new can come to be."
+   "context": "This card places the idea of conservation in a much older argument about whether anything new can come to be.",
+   "tier": "opt"
   }
  ],
  "agreed": [

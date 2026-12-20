@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "This is an everyday observation that anyone can repeat, so there is one view to give.",
    "art": "Two steel tumblers rolling at the same speed, one empty and one full of rice, each meeting a finger, with a small and a large 'push' mark.",
-   "context": "This card starts from what your hand already knows: both heaviness and speed make a mover hard to stop."
+   "context": "This card starts from what your hand already knows: both heaviness and speed make a mover hard to stop.",
+   "tier": "req"
   },
   {
    "concept": "Momentum is mass multiplied by velocity",
@@ -65,7 +66,8 @@
     }
    ],
    "art": "A cycle and rider marked '50 kg, 4 m/s, momentum 200' beside a truck marked '20,000 kg, 10 m/s, momentum 2,00,000'.",
-   "context": "This card names momentum and works it out for a cycle, a truck and a cricket ball."
+   "context": "This card names momentum and works it out for a cycle, a truck and a cricket ball.",
+   "tier": "req"
   },
   {
    "concept": "Momentum has a direction, so two momentums can add up or cancel",
@@ -80,7 +82,8 @@
    "perspectives": [],
    "one_view": "That momentum adds with its direction is checked in every collision ever measured, so there is one view to give.",
    "art": "Two equal trolleys with arrows pointing at each other marked +2 and -2, then the same two stuck together and still, marked 'total 0'.",
-   "context": "This card shows that momentum has a direction, so equal and opposite momentums cancel to zero."
+   "context": "This card shows that momentum has a direction, so equal and opposite momentums cancel to zero.",
+   "tier": "req"
   },
   {
    "concept": "A parked truck has no momentum, and a flying mosquito has some",
@@ -95,7 +98,11 @@
    "perspectives": [],
    "one_view": "This follows directly from the definition of momentum, so there is one view to give.",
    "art": "A parked truck marked 'momentum 0' and a mosquito in flight marked 'momentum: tiny, but more than 0'.",
-   "context": "This card separates momentum from heaviness: a thing at rest has none."
+   "context": "This card separates momentum from heaviness: a thing at rest has none.",
+   "tier": "opt",
+   "quiz": [
+    2
+   ]
   },
   {
    "concept": "Momentum is not force. A force is what changes momentum",
@@ -110,7 +117,8 @@
    "perspectives": [],
    "one_view": "The difference between force and momentum is part of the agreed definitions of physics, so there is one view to give.",
    "art": "A ball in mid-air with a momentum arrow and the label 'no push here', and beside it the ball touching a bat with a force arrow at the point of contact.",
-   "context": "This card separates two words that are often mixed up: a force acts on a thing, and momentum is carried by a thing."
+   "context": "This card separates two words that are often mixed up: a force acts on a thing, and momentum is carried by a thing.",
+   "tier": "req"
   },
   {
    "concept": "A big force for a short time and a small force for a long time can make the same change in momentum",
@@ -125,7 +133,8 @@
    "perspectives": [],
    "one_view": "This rule is Newton's second law written for momentum, and it is tested constantly, so there is one view to give.",
    "art": "Two catches of the same ball: stiff hands with a tall thin bar marked 'big force, short time', and hands moving back with a low wide bar marked 'small force, long time'.",
-   "context": "This card shows why catching with moving hands hurts less: the same change in momentum is spread over more time."
+   "context": "This card shows why catching with moving hands hurts less: the same change in momentum is spread over more time.",
+   "tier": "req"
   },
   {
    "concept": "Seat belts, helmets and airbags protect you by making the stop take longer",
@@ -140,7 +149,8 @@
    "perspectives": [],
    "one_view": "Crash tests and hospital records agree that belts and helmets save lives, so there is one view to give.",
    "art": "A side view of a car stopping suddenly with a belted child held gently in the seat, and beside it a helmet cut open to show the foam layer squashing.",
-   "context": "This card uses momentum to explain why seat belts, airbags and helmets work."
+   "context": "This card uses momentum to explain why seat belts, airbags and helmets work.",
+   "tier": "req"
   },
   {
    "concept": "When things push only on each other, their total momentum stays the same",
@@ -155,7 +165,8 @@
    "perspectives": [],
    "one_view": "Conservation of momentum has held in every measurement from carrom coins to galaxies, so there is one view to give.",
    "art": "Two equal coins before a hit with one arrow on the left coin, and after the hit with the same-sized arrow on the right coin, joined by an equals sign.",
-   "context": "This card states the law of conservation of momentum and explains the word 'conserved'."
+   "context": "This card states the law of conservation of momentum and explains the word 'conserved'.",
+   "tier": "req"
   },
   {
    "concept": "Recoil: when you push something forward, you are pushed backward",
@@ -171,7 +182,8 @@
    "perspectives": [],
    "one_view": "Recoil follows directly from conservation of momentum and is seen everywhere, so there is one view to give.",
    "art": "A child stepping from a small canoe to a jetty with a forward arrow on the child and an equal backward arrow on the canoe.",
-   "context": "This card shows recoil: a forward push always comes with an equal backward one."
+   "context": "This card shows recoil: a forward push always comes with an equal backward one.",
+   "tier": "req"
   },
   {
    "concept": "A rocket moves by throwing gas backward, and needs no air to push against",
@@ -186,7 +198,8 @@
    "perspectives": [],
    "one_view": "Every spacecraft that has changed course in space confirms this, so there is one view to give.",
    "art": "A rocket in black space with a large backward arrow on its exhaust gas and an equal forward arrow on the rocket, and no ground or air drawn.",
-   "context": "This card explains rockets by recoil and corrects the idea that a rocket pushes against air."
+   "context": "This card explains rockets by recoil and corrects the idea that a rocket pushes against air.",
+   "tier": "rec"
   },
   {
    "concept": "On a carrom board, a straight hit and a glancing hit share out the momentum differently",
@@ -201,7 +214,8 @@
    "perspectives": [],
    "one_view": "The sharing of momentum in collisions is measured and agreed, so there is one view to give.",
    "art": "A carrom board seen from above with a striker hitting a coin off-centre, and arrows showing the coin leaving up-left and the striker leaving up-right.",
-   "context": "This card applies conservation of momentum to carrom shots, including shots at an angle."
+   "context": "This card applies conservation of momentum to carrom shots, including shots at an angle.",
+   "tier": "opt"
   },
   {
    "concept": "In bouncy and in sticky collisions momentum is conserved, but the energy of movement is not always kept",
@@ -216,7 +230,8 @@
    "perspectives": [],
    "one_view": "This difference between the two quantities is measured in every collision experiment, so there is one view to give.",
    "art": "Two clay balls flying together and sticking in a still lump with small heat marks, beside two steel balls flying together and bouncing apart.",
-   "context": "This card shows a collision where momentum is conserved while kinetic energy turns into heat and bending."
+   "context": "This card shows a collision where momentum is conserved while kinetic energy turns into heat and bending.",
+   "tier": "rec"
   },
   {
    "concept": "Momentum is not energy: one mover has both numbers, and they grow differently with speed",
@@ -247,7 +262,8 @@
     }
    ],
    "art": "A car drawn at two speeds: at the lower speed a short momentum arrow and one energy block, at double the speed an arrow twice as long and four energy blocks.",
-   "context": "This card separates momentum from kinetic energy and tells how scientists argued for a century over which one measures motion."
+   "context": "This card separates momentum from kinetic energy and tells how scientists argued for a century over which one measures motion.",
+   "tier": "rec"
   },
   {
    "concept": "The row of hanging steel balls: why one ball in means one ball out",
@@ -270,7 +286,8 @@
     }
    ],
    "art": "A Newton's cradle with the left ball raised, and a second drawing with the right ball swung out and the middle balls still, with small sums for momentum and energy beside each.",
-   "context": "This card uses momentum and kinetic energy together to explain the row of clicking steel balls, and says where the simple picture falls short."
+   "context": "This card uses momentum and kinetic energy together to explain the row of clicking steel balls, and says where the simple picture falls short.",
+   "tier": "rec"
   },
   {
    "concept": "When you jump, the Earth moves too",
@@ -285,7 +302,8 @@
    "perspectives": [],
    "one_view": "The Earth's recoil is too small to measure, but it follows from a law that has never failed, so there is one view to give.",
    "art": "A child in mid-jump with an upward arrow, and the Earth below with a downward arrow so small that a magnifying glass is drawn over it.",
-   "context": "This card follows conservation of momentum to a surprising place: every jump and every step moves the Earth."
+   "context": "This card follows conservation of momentum to a surprising place: every jump and every step moves the Earth.",
+   "tier": "opt"
   },
   {
    "concept": "When a rolling ball stops, its momentum has gone into the floor and the Earth",
@@ -308,7 +326,8 @@
     }
    ],
    "art": "A ball rolling to a stop on a floor, with small arrows passing from the ball into the floor and spreading down into a drawing of the Earth.",
-   "context": "This card answers a fair question: if momentum is conserved, where does it go when things stop?"
+   "context": "This card answers a fair question: if momentum is conserved, where does it go when things stop?",
+   "tier": "opt"
   },
   {
    "concept": "'Conserved' is one of the biggest ideas in science: energy, momentum and electric charge",
@@ -323,7 +342,8 @@
    "perspectives": [],
    "one_view": "These conservation laws are among the most thoroughly tested statements in science, so there is one view to give.",
    "art": "Three pairs of 'before' and 'after' boxes with equals signs between them, labelled energy, momentum and electric charge, each showing a different sharing of the same total.",
-   "context": "This card widens the idea: momentum is one of several quantities that nature keeps the same."
+   "context": "This card widens the idea: momentum is one of several quantities that nature keeps the same.",
+   "tier": "rec"
   },
   {
    "concept": "Some missing momentum and energy led physicists to a particle nobody had seen",
@@ -337,7 +357,8 @@
    "perspectives": [],
    "one_view": "The neutrino has been detected many times since 1956, so there is one view to give.",
    "art": "An atom throwing out an electron in one direction, with a dotted arrow in another direction marked 'missing momentum' and a faint particle on it labelled 'neutrino'.",
-   "context": "This card tells how trusting a conservation law led to the discovery of the neutrino."
+   "context": "This card tells how trusting a conservation law led to the discovery of the neutrino.",
+   "tier": "opt"
   },
   {
    "concept": "Light has no mass, and still carries momentum",
@@ -352,7 +373,8 @@
    "perspectives": [],
    "one_view": "The momentum of light has been measured since about 1900 and is used by spacecraft, so there is one view to give.",
    "art": "A square, shiny sail in space with rays of sunlight striking it and a small arrow showing the sail being pushed away from the Sun.",
-   "context": "This card says plainly that 'mass times velocity' is a simplification, because light has momentum and no mass."
+   "context": "This card says plainly that 'mass times velocity' is a simplification, because light has momentum and no mass.",
+   "tier": "opt"
   },
   {
    "concept": "Why is anything conserved? Emmy Noether found that each conservation law comes from a sameness in nature",
@@ -374,7 +396,8 @@
     }
    ],
    "art": "Two identical carrom boards drawn a short distance apart with an equals sign between them, and an arrow from the pair to the words 'momentum is conserved'.",
-   "context": "This card gives Emmy Noether's discovery: conservation laws come from the sameness of nature's laws in every place and at every time."
+   "context": "This card gives Emmy Noether's discovery: conservation laws come from the sameness of nature's laws in every place and at every time.",
+   "tier": "rec"
   },
   {
    "concept": "Physicists long thought that left-right sameness was conserved, and one experiment showed it is not",
@@ -388,7 +411,8 @@
    "perspectives": [],
    "one_view": "Wu's result was repeated by other teams within weeks and is not disputed, so there is one view to give.",
    "art": "A spinning atom throwing electrons mostly upward, beside its mirror image throwing them mostly downward with a cross through it.",
-   "context": "This card shows that a conservation law is a claim that can fail a test, and tells how Chien-Shiung Wu showed one that did."
+   "context": "This card shows that a conservation law is a claim that can fail a test, and tells how Chien-Shiung Wu showed one that did.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -2856,7 +2880,8 @@
    ],
    "a": 2,
    "why": "Momentum is mass times velocity. A parked lorry has a velocity of zero, so its momentum is zero. Mass alone does not give momentum.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 4
   },
   {
    "t": "mcq",

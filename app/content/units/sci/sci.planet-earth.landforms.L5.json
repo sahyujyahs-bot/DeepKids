@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "That landforms are raised by forces inside the Earth and worn down at the surface is agreed among geologists.",
    "art": "A long strip of land seen from the side: snow mountain, hills, plain with a river, plateau, desert dunes, a coast and a small island, each labelled.",
-   "context": "This card says what a landform is and names the two sets of forces that the other cards use."
+   "context": "This card says what a landform is and names the two sets of forces that the other cards use.",
+   "tier": "req"
   },
   {
    "concept": "Weathering breaks rock into pieces in the place where it stands",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "How weathering works is agreed. The rate differs greatly with the kind of rock and the climate.",
    "art": "A large rock in three stages: whole, cracked with a small tree growing from the crack, and broken into boulders, gravel and sand.",
-   "context": "This card explains weathering, the first part of wearing down."
+   "context": "This card explains weathering, the first part of wearing down.",
+   "tier": "req"
   },
   {
    "concept": "Erosion carries the pieces away, and deposition drops them somewhere else",
@@ -65,7 +67,8 @@
    "perspectives": [],
    "one_view": "Erosion and deposition are measured in rivers, deserts and coasts, and are agreed.",
    "art": "A river running from a steep mountain valley with boulders, through hills with gravel, to a flat plain where the river drops layers of fine mud.",
-   "context": "This card explains erosion and deposition, which later cards use for the plains, the deltas and the desert."
+   "context": "This card explains erosion and deposition, which later cards use for the plains, the deltas and the desert.",
+   "tier": "req"
   },
   {
    "concept": "India lies north of the Equator and east of Greenwich, and the Tropic of Cancer crosses it",
@@ -80,7 +83,8 @@
    "perspectives": [],
    "one_view": "Latitude, longitude and area are measured and agreed. The numbers depend on how borders are drawn, as a later card says.",
    "art": "A globe turned to India, with the Equator, the Tropic of Cancer and the Greenwich line marked, and a box showing 8 to 37 north and 68 to 97 east.",
-   "context": "This card places India on the world map using latitude and longitude."
+   "context": "This card places India on the world map using latitude and longitude.",
+   "tier": "opt"
   },
   {
    "concept": "India has neighbours on land and across the sea, and maps disagree about a few lines",
@@ -103,7 +107,8 @@
     }
    ],
    "art": "A map of India with its six land neighbours and two sea neighbours, a few border lines drawn dotted.",
-   "context": "This card names India's neighbours and shows that borders and lengths are agreements."
+   "context": "This card names India's neighbours and shows that borders and lengths are agreements.",
+   "tier": "opt"
   },
   {
    "concept": "One clock serves a country where the Sun rises two hours apart",
@@ -130,7 +135,8 @@
     }
    ],
    "art": "A map of India with two clocks, one in Arunachal Pradesh showing a dawn sky and one in Gujarat showing a night sky at the same moment.",
-   "context": "This card shows how the width of the land reaches into daily life."
+   "context": "This card shows how the width of the land reaches into daily life.",
+   "tier": "opt"
   },
   {
    "concept": "India has 28 states and 8 Union Territories, and most states were drawn by language",
@@ -153,7 +159,8 @@
     }
    ],
    "art": "A map of India coloured by state with the eight Union Territories marked by stars.",
-   "context": "This card names the states and Union Territories and says how the lines were drawn."
+   "context": "This card names the states and Union Territories and says how the lines were drawn.",
+   "tier": "opt"
   },
   {
    "concept": "The Himalaya rose where India pushed into Asia, and stands as three ranges side by side",
@@ -168,7 +175,8 @@
    "perspectives": [],
    "one_view": "The origin and the three ranges of the Himalaya are agreed. Nepal and China measured Everest again in 2020 CE and gave 8,848.86 metres.",
    "art": "A side view of the Himalaya with three steps: tall snowy Himadri at the back, middle Himachal with a hill station, and low Shiwalik hills in front, with Everest and Kangchenjunga marked.",
-   "context": "This card says how the Himalaya were made and describes their three ranges."
+   "context": "This card says how the Himalaya were made and describes their three ranges.",
+   "tier": "req"
   },
   {
    "concept": "Passes are the low gaps where people cross the mountains",
@@ -183,7 +191,8 @@
    "perspectives": [],
    "one_view": "The locations and heights of passes are surveyed and agreed. Their closing dates depend on the winter.",
    "art": "A mountain range seen from the side with four dips marked as passes, a road winding up one and a snow-covered one closed.",
-   "context": "This card describes the gaps in the mountains and how people use them."
+   "context": "This card describes the gaps in the mountains and how people use them.",
+   "tier": "opt"
   },
   {
    "concept": "Snow and ice on the Himalaya feed three great rivers, so they flow all year",
@@ -198,7 +207,8 @@
    "perspectives": [],
    "one_view": "The sources and the snow-fed nature of the northern rivers are mapped and agreed. How much the glaciers will shrink is studied in climate science.",
    "art": "A map of the northern rivers from three glacier sources on the Himalaya to the sea, with a thin line for the dry season and a thick line for the wet season.",
-   "context": "This card shows how the Himalaya feed the rivers of the north."
+   "context": "This card shows how the Himalaya feed the rivers of the north.",
+   "tier": "rec"
   },
   {
    "concept": "The rivers built the northern plains from mud eroded off the mountains",
@@ -213,7 +223,8 @@
    "perspectives": [],
    "one_view": "The way rivers build plains is measured and agreed.",
    "art": "A cross-section showing mountains on the left, a river carrying brown silt, slowing on a flat plain and dropping layers.",
-   "context": "This card shows how the plains were made from the mountains' broken rock."
+   "context": "This card shows how the plains were made from the mountains' broken rock.",
+   "tier": "req"
   },
   {
    "concept": "The plains are fertile and crowded, and India's first cities grew on river plains",
@@ -240,7 +251,8 @@
     }
    ],
    "art": "A plain with a river, golden wheat fields, and in the distance a walled brick city with straight lanes and drains.",
-   "context": "This card links the soil of the plains with farming and with early cities."
+   "context": "This card links the soil of the plains with farming and with early cities.",
+   "tier": "opt"
   },
   {
    "concept": "The peninsular plateau is a block of very old, hard rock that tilts gently to the east",
@@ -255,7 +267,8 @@
    "perspectives": [],
    "one_view": "The shape and old age of the plateau are agreed from rocks and surveys.",
    "art": "A map of India with the Central Highlands shaded north of the Narmada river and the Deccan shaded south of it, with the Aravalli on the west.",
-   "context": "This card introduces the plateau, its age and its tilt."
+   "context": "This card introduces the plateau, its age and its tilt.",
+   "tier": "req"
   },
   {
    "concept": "The north-west Deccan was built by floods of lava about 66 million years ago",
@@ -270,7 +283,8 @@
    "perspectives": [],
    "one_view": "That the Deccan Traps are lava flows is agreed. Their effect on life at the time is argued in a later card.",
    "art": "A hillside showing flat steps of dark rock, each a lava flow, with a faint glow of lava pouring from a crack in the ground.",
-   "context": "This card describes how the lava country of the Deccan was made."
+   "context": "This card describes how the lava country of the Deccan was made.",
+   "tier": "req"
   },
   {
    "concept": "Black soil is weathered lava rock, and it holds water for cotton",
@@ -285,7 +299,8 @@
    "perspectives": [],
    "one_view": "The way basalt becomes black soil is agreed from soil science.",
    "art": "A field of black soil with deep cracks in summer, and a field with cotton plants in the rains.",
-   "context": "This card links the lava of the Deccan with its soil and crops."
+   "context": "This card links the lava of the Deccan with its soil and crops.",
+   "tier": "rec"
   },
   {
    "concept": "The Deccan lava may have helped end the age of the large dinosaurs, and scientists argue about it",
@@ -312,7 +327,8 @@
     }
    ],
    "art": "A split picture: on one side a space rock striking the Earth, on the other side lava pouring out in India, with a dinosaur skeleton between.",
-   "context": "This card shows that the lava plateau is part of a famous scientific argument."
+   "context": "This card shows that the lava plateau is part of a famous scientific argument.",
+   "tier": "opt"
   },
   {
    "concept": "The Western Ghats are the high edge of the plateau, and the Eastern Ghats are lower and broken",
@@ -327,7 +343,8 @@
    "perspectives": [],
    "one_view": "The shape of the two Ghats is surveyed and agreed. Geologists still study exactly when and how the western edge was raised.",
    "art": "A map of southern India with the Western Ghats as a long dark line near the west coast, the Eastern Ghats as broken patches, and the Palakkad Gap marked.",
-   "context": "This card describes the two rims of the plateau and the main gap in the western one."
+   "context": "This card describes the two rims of the plateau and the main gap in the western one.",
+   "tier": "opt"
   },
   {
    "concept": "Most rivers of the plateau begin near the west coast and flow east",
@@ -342,7 +359,8 @@
    "perspectives": [],
    "one_view": "The courses and slopes of these rivers are mapped and agreed.",
    "art": "A map of the plateau with three rivers starting near the west coast, crossing the peninsula eastwards to the Bay of Bengal, and two shorter rivers going west.",
-   "context": "This card explains why the rivers of the south flow east."
+   "context": "This card explains why the rivers of the south flow east.",
+   "tier": "rec"
   },
   {
    "concept": "The Thar is a desert because the rain-bearing wind passes it by",
@@ -357,7 +375,8 @@
    "perspectives": [],
    "one_view": "The Thar's location and rainfall are measured and agreed.",
    "art": "A desert of rolling dunes with a camel, a thin line of Aravalli hills on the left, and an arrow of monsoon wind passing along them.",
-   "context": "This card says where the Thar lies and why it is dry."
+   "context": "This card says where the Thar lies and why it is dry.",
+   "tier": "req"
   },
   {
    "concept": "Trees and bushes of the Thar save water, and the Bishnoi people protect them",
@@ -380,7 +399,8 @@
     }
    ],
    "art": "A khejri tree on a sandy plain with a woman in a bright dress hugging its trunk, and a chinkara gazelle nearby.",
-   "context": "This card shows how living beings of the Thar, people among them, live with little water."
+   "context": "This card shows how living beings of the Thar, people among them, live with little water.",
+   "tier": "opt"
   },
   {
    "concept": "The Luni river sinks into the sand, and reaches the sea side only in a very wet year",
@@ -395,7 +415,8 @@
    "perspectives": [],
    "one_view": "Why a river can vanish in sand is explained by soil and heat, and is agreed.",
    "art": "A map of the Luni river starting in the Aravalli, getting thinner across the desert and ending in a salt marsh, with a dry riverbed in the middle.",
-   "context": "This card explains why the Luni disappears into the sand."
+   "context": "This card explains why the Luni disappears into the sand.",
+   "tier": "rec"
   },
   {
    "concept": "India's two coasts differ, and its two island groups were made in different ways",
@@ -410,7 +431,8 @@
    "perspectives": [],
    "one_view": "The shape of the coasts and the origin of the two island groups are mapped and agreed.",
    "art": "A map of the peninsula with a thin green strip on the west coast, a wide strip with deltas on the east, mountain-top islands in the Bay of Bengal and coral rings in the Arabian Sea.",
-   "context": "This card completes the tour with the coasts and the islands."
+   "context": "This card completes the tour with the coasts and the islands.",
+   "tier": "opt"
   },
   {
    "concept": "Mountains and hills block, lift and steer the wind, and so shape India's climate",
@@ -425,7 +447,8 @@
    "perspectives": [],
    "one_view": "The effect of mountains and plains on rain and temperature is measured and agreed.",
    "art": "A cross-section from the Arabian Sea over the Western Ghats to the Deccan, with clouds rising on the sea side and sun on the plateau side.",
-   "context": "This card shows how the land shapes India's rain and temperature."
+   "context": "This card shows how the land shapes India's rain and temperature.",
+   "tier": "rec"
   },
   {
    "concept": "Natural vegetation follows the rain, the heat and the height",
@@ -440,7 +463,8 @@
    "perspectives": [],
    "one_view": "The link between rain, heat, height and vegetation is shown by long studies of plants and is agreed.",
    "art": "A map of India with colour patches for rainforest, deciduous forest, thorn scrub, mangrove and mountain forest, with a plant icon in each.",
-   "context": "This card links land and rain with the plants that grow."
+   "context": "This card links land and rain with the plants that grow.",
+   "tier": "opt"
   },
   {
    "concept": "Each landform offers different soil, minerals and crops, and people see those gifts in different ways",
@@ -467,7 +491,8 @@
     }
    ],
    "art": "A map of India with small icons on each region: wheat on the plains, coal in Jharkhand, cotton on the Deccan, tea in Assam, salt on the coast.",
-   "context": "This card links landforms with crops and minerals, and with different views of using them."
+   "context": "This card links landforms with crops and minerals, and with different views of using them.",
+   "tier": "opt"
   },
   {
    "concept": "How should the Western Ghats be protected, and who decides?",
@@ -494,7 +519,8 @@
     }
    ],
    "art": "A map of the Western Ghats with two outlines: a wide one for the first panel and a narrower one for the second, and small icons of a tree, a dam and a house.",
-   "context": "This card ends the ladder with a real argument about how people should live on a landform."
+   "context": "This card ends the ladder with a real argument about how people should live on a landform.",
+   "tier": "opt"
   }
  ],
  "agreed": [

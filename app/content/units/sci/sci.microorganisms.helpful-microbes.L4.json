@@ -131,7 +131,8 @@
     "Palm sap, called neera, ferments within hours in the heat. It turns into toddy because yeast change the sugar in the sap into alcohol."
    ],
    "art": "A diagram: sugar going into a microbe on the left, and gas bubbles, acid and alcohol coming out on the right.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Yeast: the fungus behind bread, dosa and appam",
@@ -144,7 +145,8 @@
     "In the bottle and balloon test, the balloon fills with the carbon dioxide that the yeast make."
    ],
    "art": "Three drawings in a row: a dormant yeast cell, the same cell with a small bud, and the bud breaking off as a new cell.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Curd: bacteria turn milk sugar into acid",
@@ -157,7 +159,8 @@
     "Paneer is not made by bacteria. It is made by adding lemon juice or vinegar, which are acids, to hot milk."
    ],
    "art": "A cut-away of milk with sugar, fat and protein drawn as dots, then the same milk with bacteria making acid and the protein joining into a net that holds water.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Idli and dosa batter: a team of microbes",
@@ -170,7 +173,8 @@
     "Dosa, uttapam and many other batters work in the same way."
    ],
    "art": "A rice and dal batter with bubbles, showing a few bacteria and yeast cells inside one bubble, and a steamer with idlis next to it.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "What microbes need: food, water and the right warmth",
@@ -183,7 +187,8 @@
     "Leftover cooked rice kept in the fridge stays safe for longer than rice left out in the heat."
    ],
    "art": "A thermometer with a green zone in the middle for warm, a blue zone at the bottom for the fridge, and a red zone at the top for hot, with a small microbe drawn in each zone.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Trapping the gas: why dough and batter rise",
@@ -196,7 +201,8 @@
     "A balloon over a bottle of yeast and sugar water catches the gas and shows how much was made."
    ],
    "art": "A stretching dough net holding gas bubbles, next to a balloon stretching as it fills.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Fermented food or spoiled food?",
@@ -209,7 +215,8 @@
     "Leftover rice left in a warm kitchen all day can grow bacteria that cause food poisoning."
    ],
    "art": "Two bowls: one of fresh sour curd and one of mouldy bread, with a tick on the curd and a cross on the bread.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Fermented foods across India",
@@ -222,7 +229,8 @@
     "Kinema from Sikkim, hawaijar from Manipur and akhuni from Nagaland, all made from soybeans."
    ],
    "art": "A map of India with small drawings of idli, appam, dhokla, kanji, kinema, hawaijar and akhuni in their regions.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Microbes inside you: gut bacteria",
@@ -244,7 +252,8 @@
      "who": "Careful critics",
      "explanation": "Many products sold as good for gut bacteria have not been tested well. Some studies were small or have not been repeated. A person should be careful before spending money or changing medical treatment."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "Other jobs of helpful microbes",
@@ -257,7 +266,8 @@
     "Vinegar is made when bacteria turn alcohol into acid."
    ],
    "art": "A compost heap with a thermometer showing a warm centre, and next to it a petri dish with mould and a clear ring around the mould.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Choosing our microbes: pasteurised milk and starters",
@@ -270,7 +280,8 @@
     "Sourdough bread uses a starter that has been fed with flour and water for days, years or even centuries."
    ],
    "art": "Three steps drawn left to right: milk being heated in a pan, the milk cooling with a thermometer, and a spoon of starter curd being stirred in.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   }
  ],
  "agreed": [

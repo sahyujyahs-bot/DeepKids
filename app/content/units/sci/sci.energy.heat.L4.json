@@ -144,7 +144,8 @@
     "A big pot of rasam stays hot for much longer than a small bowl of it at the same temperature."
    ],
    "art": "A katori and a bucket of water, both with thermometers reading 40, and many small particles drawn inside the bucket for each one in the katori.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Measuring heat: the calorie and the joule",
@@ -157,7 +158,8 @@
     "One calorie is about 4.2 joules, so the cup of tea needs about 26,000 joules."
    ],
    "art": "A litre bottle of water with a thermometer, and a chapati beside it with an arrow labelled 100 kilocalories.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "How much heat it takes: amount, material and change",
@@ -170,7 +172,8 @@
     "A gold bangle needs very little heat to warm up, because gold needs only about 0.03 of a calorie for each gram and each degree."
    ],
    "art": "A table with five materials in a row (water, oil, sand, steel, gold) and bars for their specific heats, with water the tallest.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Why water holds so much heat",
@@ -192,7 +195,8 @@
      "who": "Careful physicists",
      "explanation": "The links are only part of the story. Water's particles can also store heat as spin and wobble, and the rules of quantum physics decide how much heat each of these can take. The full numbers are still being worked out."
     }
-   ]
+   ],
+   "tier": "req"
   },
   {
    "concept": "Sea, sand and sky: why places warm differently",
@@ -206,7 +210,8 @@
     "In 1856, Eunice Foote, an American scientist, is reported to have put thermometers in glass tubes of different gases in the sunshine. The tubes warmed by different amounts, so different materials take up the sun's heat differently."
    ],
    "art": "A map of India with a coast city and a desert city, and two small graphs of day and night temperature, flat for the coast and steep for the desert.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Sharing heat: where a mixture ends up",
@@ -219,7 +224,8 @@
     "A hot idli steamer plate dropped into a basin of water warms the water by a few degrees."
    ],
    "art": "A jug of hot water and a bigger jug of cold water pouring into a bucket, with three numbers on the thermometers: 80, 20 and 35.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Heat in, but no change in temperature: melting and boiling",
@@ -232,7 +238,8 @@
     "Steam at 100 degrees burns your skin worse than water at 100 degrees, because the steam gives out all its hidden heat as it turns back to water."
    ],
    "art": "A line graph of temperature against time with a flat piece at 0 and another flat piece at 100, and arrows for heat going in all the time.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Making heat from movement",
@@ -245,7 +252,8 @@
     "A meteor glows as it falls into the air, because the air in front of it is squashed so hard that it becomes very hot."
    ],
    "art": "A paddle wheel in a jar of water turned by a weight on a string, with a thermometer in the water.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Things grow bigger when they are warm",
@@ -258,7 +266,8 @@
     "A thick glass of cold water can crack if you pour boiling water in, because the inside grows before the outside."
    ],
    "art": "A railway track with a small gap between two rails, and a thermometer reading 40 in the sun.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Cooling by evaporation",
@@ -271,7 +280,8 @@
     "Dogs pant, and elephants flap their wet ears, to lose heat by evaporation."
    ],
    "art": "A clay matka with tiny water drops seeping through its wall and arrows of heat leaving with the evaporating water.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "A body that stays at 37 degrees",
@@ -284,7 +294,8 @@
     "A hen's body is about 41 degrees, warmer than yours."
    ],
    "art": "A child with thermometer reading 37, a hen reading 41 and a lizard on a rock, with arrows for heat in and out.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "The coldest and the hottest",
@@ -306,7 +317,8 @@
      "who": "Some physicists",
      "explanation": "Hot and cold do not work the same way. There is a coldest temperature. There may also be a hottest one, but to find it we would need a theory that joins gravity and quantum physics, and nobody has that theory yet."
     }
-   ]
+   ],
+   "tier": "opt"
   }
  ],
  "agreed": [

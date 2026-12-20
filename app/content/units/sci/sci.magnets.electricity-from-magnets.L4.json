@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "That a moving magnet causes a current in a nearby coil has been measured countless times since 1831, and no scientist disputes it.",
    "art": "A bar magnet being pushed into a coil of copper wire whose two ends go to a small meter with a needle swung to one side.",
-   "context": "This card gives the main idea of the lesson: a moving magnet can make a current in a coil of wire."
+   "context": "This card gives the main idea of the lesson: a moving magnet can make a current in a coil of wire.",
+   "tier": "req"
   },
   {
    "concept": "A magnet that stays still makes no current, however strong it is",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "This is a measured result that every test repeats: steady magnetism through a coil gives no current.",
    "art": "Two panels: a magnet moving into a coil with the meter needle swung over, and the same magnet resting still inside the coil with the needle at zero.",
-   "context": "This card shows that the strength of the magnet is not enough. Only a change makes a current."
+   "context": "This card shows that the strength of the magnet is not enough. Only a change makes a current.",
+   "tier": "req"
   },
   {
    "concept": "It does not matter which one moves, the magnet or the coil",
@@ -76,7 +78,8 @@
     }
    ],
    "art": "Two drawings side by side: a hand moving a magnet into a still coil, and a hand moving a coil over a still magnet, with the same meter reading in both.",
-   "context": "This card shows that the current depends on the magnet and coil moving compared with each other, and not on which one we call still."
+   "context": "This card shows that the current depends on the magnet and coil moving compared with each other, and not on which one we call still.",
+   "tier": "req"
   },
   {
    "concept": "Faster movement, more turns of wire and a stronger magnet each give a bigger electrical push",
@@ -91,7 +94,8 @@
    "perspectives": [],
    "one_view": "These three rules were measured by Faraday and have been checked ever since, so there is one view to give.",
    "art": "Three small pictures: a slow magnet and a fast magnet, a coil with few turns and a coil with many, a weak magnet and a strong one, each with a small and a large meter reading.",
-   "context": "This card says what decides how big the electrical push is, and names that push as voltage."
+   "context": "This card says what decides how big the electrical push is, and names that push as voltage.",
+   "tier": "req"
   },
   {
    "concept": "Push the magnet in and the current goes one way. Pull it out and the current goes the other way",
@@ -106,7 +110,8 @@
    "perspectives": [],
    "one_view": "The reversal of the current is seen on any meter, so there is one view to give.",
    "art": "A magnet going into a coil with the meter needle to the left, and the magnet coming out with the needle to the right, with arrows on the wire showing the current turned round.",
-   "context": "This card shows that the current's direction follows the direction of the movement, and names alternating and direct current."
+   "context": "This card shows that the current's direction follows the direction of the movement, and names alternating and direct current.",
+   "tier": "rec"
   },
   {
    "concept": "A bicycle dynamo is a magnet spun by the tyre beside a coil of wire",
@@ -121,7 +126,8 @@
    "perspectives": [],
    "one_view": "How a bicycle dynamo is built can be seen by opening one, so there is one view to give.",
    "art": "A cut-open bottle dynamo showing the ribbed wheel on the tyre, the spinning round magnet, the still coil around it and a wire leading to the lamp.",
-   "context": "This card opens up the bicycle dynamo and shows the moving magnet and the still coil inside."
+   "context": "This card opens up the bicycle dynamo and shows the moving magnet and the still coil inside.",
+   "tier": "req"
   },
   {
    "concept": "The current pushes back against the movement that makes it: Lenz's law",
@@ -136,7 +142,8 @@
    "perspectives": [],
    "one_view": "Lenz's law has matched every measurement since 1834, so there is one view to give.",
    "art": "A magnet being pushed towards a coil, with the coil's near end marked N and a small arrow showing the coil repelling the magnet.",
-   "context": "This card gives Lenz's law: the current made by a moving magnet always resists that movement."
+   "context": "This card gives Lenz's law: the current made by a moving magnet always resists that movement.",
+   "tier": "rec"
   },
   {
    "concept": "The push-back has to happen, because energy cannot come from nothing",
@@ -150,7 +157,8 @@
    "perspectives": [],
    "one_view": "Every measurement of induction fits the conservation of energy, so there is one view to give.",
    "art": "A hand turning a crank joined to a small generator and a bright lamp, with an arrow marked 'your work' going in and an arrow marked 'light and heat' coming out.",
-   "context": "This card explains why the current must resist the movement: otherwise energy would come from nowhere."
+   "context": "This card explains why the current must resist the movement: otherwise energy would come from nowhere.",
+   "tier": "opt"
   },
   {
    "concept": "A generator does not make energy. It changes the energy of movement into electrical energy",
@@ -172,7 +180,8 @@
     }
    ],
    "art": "A generator drawn as a box with a turning shaft going in on one side and wires coming out on the other, with equal-sized arrows in and out and a small wavy arrow marked 'heat'.",
-   "context": "This card says that a generator only passes energy on, and admits that science cannot say what energy finally is."
+   "context": "This card says that a generator only passes energy on, and admits that science cannot say what energy finally is.",
+   "tier": "req"
   },
   {
    "concept": "A motor and a generator are the same machine run in opposite directions",
@@ -187,7 +196,8 @@
    "perspectives": [],
    "one_view": "Engineers build and measure such machines every day, so there is one view to give.",
    "art": "One small motor drawn twice: on the left a cell joined to it and the shaft spinning, on the right a hand spinning the shaft and an LED joined to it glowing.",
-   "context": "This card shows that the machine you spin in the investigation is the same machine that spins a toy's wheels."
+   "context": "This card shows that the machine you spin in the investigation is the same machine that spins a toy's wheels.",
+   "tier": "req"
   },
   {
    "concept": "A turbine is a wheel with blades that steam, water or wind pushes round",
@@ -202,7 +212,8 @@
    "perspectives": [],
    "one_view": "This is how power stations are built, and it can be seen by visiting one, so there is one view to give.",
    "art": "A turbine wheel with blades on a long shaft joined to a generator, with three arrows marked steam, water and wind pointing at the blades.",
-   "context": "This card names the turbine, the wheel that turns the generator in a power station."
+   "context": "This card names the turbine, the wheel that turns the generator in a power station.",
+   "tier": "rec"
   },
   {
    "concept": "India makes most of its electricity by burning coal to make steam that turns turbines",
@@ -229,7 +240,8 @@
     }
    ],
    "art": "A simple line diagram of a coal power station: furnace, pipes of boiling water, steam jet, turbine, generator and wires leaving on pylons.",
-   "context": "This card follows most of India's electricity back to steam turbines heated by coal, and gives three views on its cost."
+   "context": "This card follows most of India's electricity back to steam turbines heated by coal, and gives three views on its cost.",
+   "tier": "rec"
   },
   {
    "concept": "Falling water and wind turn the same kind of generator",
@@ -252,7 +264,8 @@
     }
    ],
    "art": "A hillside dam with a pipe running down to a turbine house on the left, and a row of wind turbines on a ridge on the right, with wires from both joining one line of pylons.",
-   "context": "This card shows two more ways India turns its generators, with falling water and with wind."
+   "context": "This card shows two more ways India turns its generators, with falling water and with wind.",
+   "tier": "opt"
   },
   {
    "concept": "Not all electricity comes from moving magnets: solar cells and torch cells use none",
@@ -267,7 +280,8 @@
    "perspectives": [],
    "one_view": "These other ways of making a current are well measured, so there is one view to give.",
    "art": "Three small pictures in a row: a solar panel in the Sun, a cut-open torch cell, and a generator, with only the generator showing a magnet.",
-   "context": "This card stops a false simplification: induction is the main way to make electricity, and not the only way."
+   "context": "This card stops a false simplification: induction is the main way to make electricity, and not the only way.",
+   "tier": "rec"
   },
   {
    "concept": "Mains current goes forward and back 50 times each second, because generators turn",
@@ -282,7 +296,8 @@
    "perspectives": [],
    "one_view": "The frequency and voltage of the mains are set by law and measured all the time, so there is one view to give.",
    "art": "A wavy line going above and below a middle line, marked 'one second' with 50 small waves, beside a small drawing of a magnet turning in a coil.",
-   "context": "This card links the back-and-forth current in house wiring to the turning of the generators, with a safety warning."
+   "context": "This card links the back-and-forth current in house wiring to the turning of the generators, with a safety warning.",
+   "tier": "opt"
   },
   {
    "concept": "A changing current in one coil makes a current in a second coil that it never touches",
@@ -297,7 +312,8 @@
    "perspectives": [],
    "one_view": "Transformers are built and measured by the million, so there is one view to give.",
    "art": "Two coils wound on opposite sides of an iron ring, one joined to a wavy alternating supply and the other to a lamp, with dotted loops of magnetism running round the ring.",
-   "context": "This card shows induction with no moving magnet at all: one coil's changing current makes a current in another."
+   "context": "This card shows induction with no moving magnet at all: one coil's changing current makes a current in another.",
+   "tier": "opt"
   },
   {
    "concept": "Is the magnetic field a real thing in space, or a way of doing the sums?",
@@ -327,7 +343,8 @@
     }
    ],
    "art": "A magnet with curved field lines drawn around it reaching a coil across a gap, and a small question mark in the gap.",
-   "context": "This card asks what carries the magnet's effect across empty space, and gives four answers people have held."
+   "context": "This card asks what carries the magnet's effect across empty space, and gives four answers people have held.",
+   "tier": "opt"
   },
   {
    "concept": "Changing magnetism makes electric force, and changing electric force makes magnetism: together they travel as light",
@@ -342,7 +359,8 @@
    "perspectives": [],
    "one_view": "That light and radio are electromagnetic waves has been tested for over a century, so there is one view to give.",
    "art": "A wave drawn as two sets of arrows at right angles, one marked electric and one marked magnetic, moving away from a small aerial.",
-   "context": "This card follows induction outward to light and radio waves, which are changing electric and magnetic fields making each other."
+   "context": "This card follows induction outward to light and radio waves, which are changing electric and magnetic fields making each other.",
+   "tier": "opt"
   },
   {
    "concept": "The Earth is a magnet too, so things that move across it get tiny currents",
@@ -364,7 +382,8 @@
     }
    ],
    "art": "A river flowing under a bridge with two wires hanging into the water and joined to a meter, and faint curved lines of the Earth's magnetic field passing through the scene.",
-   "context": "This card takes induction outdoors: rivers, seas and power lines all move in the Earth's own magnetic field."
+   "context": "This card takes induction outdoors: rivers, seas and power lines all move in the Earth's own magnetic field.",
+   "tier": "opt"
   },
   {
    "concept": "Why does changing magnetism push electric charge at all? Nobody knows the final reason",
@@ -386,7 +405,8 @@
     }
    ],
    "art": "A staircase of 'why?' cards going down from a lamp to a generator to a magnet and coil to a last card that is blank.",
-   "context": "This card says honestly where the explanation of induction ends and the open questions begin."
+   "context": "This card says honestly where the explanation of induction ends and the open questions begin.",
+   "tier": "rec"
   }
  ],
  "agreed": [

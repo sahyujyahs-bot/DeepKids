@@ -176,7 +176,8 @@
     "Doing work: a lift carrying people up, a pump filling the roof tank, you carrying a school bag."
    ],
    "perspectives": [],
-   "art": "A kitchen scene with five labelled arrows pointing at a mixie, a flame, a cooker whistle, a fridge and a hand lifting a pot."
+   "art": "A kitchen scene with five labelled arrows pointing at a mixie, a flame, a cooker whistle, a fridge and a hand lifting a pot.",
+   "tier": "req"
   },
   {
    "concept": "Every working thing is an energy changer",
@@ -191,7 +192,8 @@
     "A child running takes in the chemical energy of food. She gives out movement and heat."
    ],
    "perspectives": [],
-   "art": "A row of four machines, each drawn as a box with one labelled arrow going in on the left and two or three labelled arrows coming out on the right."
+   "art": "A row of four machines, each drawn as a box with one labelled arrow going in on the left and two or three labelled arrows coming out on the right.",
+   "tier": "req"
   },
   {
    "concept": "Six sources of energy we use every day",
@@ -207,7 +209,8 @@
     "Flowing water turns the turbines at the Idukki dam in Kerala, and it turns the stone of a gharat in the hills."
    ],
    "perspectives": [],
-   "art": "Six panels: clothes drying in sunshine, a girl eating dosa, a gas stove, a fan with a plug, wind turbines on a ridge and water falling through a dam."
+   "art": "Six panels: clothes drying in sunshine, a girl eating dosa, a gas stove, a fan with a plug, wind turbines on a ridge and water falling through a dam.",
+   "tier": "req"
   },
   {
    "concept": "Some books list seven kinds of energy",
@@ -219,7 +222,8 @@
     "Hydro means water. Hydro energy is the energy of flowing and falling water, so it is in our list as flowing water."
    ],
    "perspectives": [],
-   "art": "A page from a school book with a list of seven kinds of energy, and a girl's finger moving each one into one of six labelled boxes."
+   "art": "A page from a school book with a list of seven kinds of energy, and a girl's finger moving each one into one of six labelled boxes.",
+   "tier": "opt"
   },
   {
    "concept": "The Sun at work: drying, cooking and electricity",
@@ -233,7 +237,8 @@
     "A solar cooker on a school roof cooks a pot of khichdi by afternoon."
    ],
    "perspectives": [],
-   "art": "A roof in bright sunshine with a solar water heater, a box cooker with a shiny lid and a flat solar panel, and grain drying on a mat below."
+   "art": "A roof in bright sunshine with a solar water heater, a box cooker with a shiny lid and a flat solar panel, and grain drying on a mat below.",
+   "tier": "rec"
   },
   {
    "concept": "Wind at work: moving air carries energy",
@@ -246,7 +251,8 @@
     "A blown-up balloon let go with its mouth open flies across the room."
    ],
    "perspectives": [],
-   "art": "A paper pinwheel in a child's hand, a windmill pumping water into a field, and a balloon shooting across a room with lines for the air."
+   "art": "A paper pinwheel in a child's hand, a windmill pumping water into a field, and a balloon shooting across a room with lines for the air.",
+   "tier": "rec"
   },
   {
    "concept": "Follow the energy back: an energy chain",
@@ -260,7 +266,8 @@
     "Sun → water vapour → rain → river → dam turbine → wires → train."
    ],
    "perspectives": [],
-   "art": "A long arrow chain across the page: the Sun, a paddy field, a plate of rice, a girl's leg, a cycle pedal."
+   "art": "A long arrow chain across the page: the Sun, a paddy field, a plate of rice, a girl's leg, a cycle pedal.",
+   "tier": "req"
   },
   {
    "concept": "Stored energy: energy that waits",
@@ -275,7 +282,8 @@
     "A banana in your school bag holds stored chemical energy that your body can use later."
    ],
    "perspectives": [],
-   "art": "A phone battery, a stretched rubber band, a gas cylinder, a roof tank and a banana, each with a small clock beside it to show waiting."
+   "art": "A phone battery, a stretched rubber band, a gas cylinder, a roof tank and a banana, each with a small clock beside it to show waiting.",
+   "tier": "req"
   },
   {
    "concept": "A still table has energy too",
@@ -289,7 +297,8 @@
     "Mass: all matter is stored energy, and the Sun shines because it turns a tiny part of its mass into light and heat."
    ],
    "perspectives": [],
-   "art": "A plain wooden table with four labelled arrows: one to a zoom-in of shaking particles, one to a small flame on a wood chip, one to the gap between the table top and the floor, and one to the symbol E = mc²."
+   "art": "A plain wooden table with four labelled arrows: one to a zoom-in of shaking particles, one to a small flame on a wood chip, one to the gap between the table top and the floor, and one to the symbol E = mc².",
+   "tier": "req"
   },
   {
    "concept": "Why the table's energy does nothing",
@@ -303,7 +312,8 @@
     "Hot tea in a cool room: heat energy moves out until both are the same."
    ],
    "perspectives": [],
-   "art": "Two bottles on one table: a misted cold bottle with arrows of warmth going into it and a coin jumping, and a plain bottle with no arrows and a still coin."
+   "art": "Two bottles on one table: a misted cold bottle with arrows of warmth going into it and a coin jumping, and a plain bottle with no arrows and a still coin.",
+   "tier": "rec"
   },
   {
    "concept": "Still air is not still inside",
@@ -317,7 +327,8 @@
     "Liquid helium stays liquid even close to absolute zero, because its particles keep moving."
    ],
    "perspectives": [],
-   "art": "A quiet bedroom with a zoom-in circle of air showing dots with arrows in every direction, and a small label '500 metres a second'."
+   "art": "A quiet bedroom with a zoom-in circle of air showing dots with arrows in every direction, and a small label '500 metres a second'.",
+   "tier": "opt"
   },
   {
    "concept": "What a fan really does",
@@ -331,7 +342,8 @@
     "A matka keeps water cool because water dries off its damp outside."
    ],
    "perspectives": [],
-   "art": "A table fan blowing on an ice cube on a plate with a pool of melt water, beside a second ice cube behind a cardboard wall that is still large."
+   "art": "A table fan blowing on an ice cube on a plate with a pool of melt water, beside a second ice cube behind a cardboard wall that is still large.",
+   "tier": "rec"
   },
   {
    "concept": "Electricity: how a town gets its energy",
@@ -345,7 +357,8 @@
     "A solar street light makes and stores its own electricity."
    ],
    "perspectives": [],
-   "art": "A map-like picture: a coal power station, a dam and a field of solar panels, all joined by lines of pylons to a small town with houses, a hospital and a train."
+   "art": "A map-like picture: a coal power station, a dam and a field of solar panels, all joined by lines of pylons to a small town with houses, a hospital and a train.",
+   "tier": "rec"
   },
   {
    "concept": "Five rules for using electricity safely",
@@ -359,7 +372,8 @@
     "A kite is stuck on a power line. Leave it there."
    ],
    "perspectives": [],
-   "art": "Five small panels, each with a green tick or red cross: dry hands on a switch, a pin near a socket, a frayed wire, a kite near power lines, a hand pulling a plug by its body."
+   "art": "Five small panels, each with a green tick or red cross: dry hands on a switch, a pin near a socket, a frayed wire, a kite near power lines, a hand pulling a plug by its body.",
+   "tier": "rec"
   },
   {
    "concept": "Using energy well, and keeping the air clean",
@@ -376,7 +390,8 @@
     "Walk or cycle for short trips, instead of using a vehicle that burns fuel."
    ],
    "perspectives": [],
-   "art": "A kitchen with a lidded pot on a small flame and an LED bulb above, and through the window a clothesline in bright sunshine."
+   "art": "A kitchen with a lidded pot on a small flame and an LED bulb above, and through the window a clothesline in bright sunshine.",
+   "tier": "rec"
   },
   {
    "concept": "Old ways of using nature's energy well",
@@ -389,7 +404,8 @@
     "A dhow with a triangular sail carries goods along the Gujarat coast with no engine."
    ],
    "perspectives": [],
-   "art": "A cut-away of a hill house with cattle below and a family above, beside a courtyard house with arrows of warm air rising and cool air flowing in."
+   "art": "A cut-away of a hill house with cattle below and a family above, beside a courtyard house with arrows of warm air rising and cool air flowing in.",
+   "tier": "rec"
   },
   {
    "concept": "Living bodies are energy changers that never switch off",
@@ -403,7 +419,8 @@
     "A kite, the bird of prey, circles upward on warm rising air and saves her own energy."
    ],
    "perspectives": [],
-   "art": "A stone house in the mountains cut open to show cows on the ground floor and a family upstairs, with wavy lines of warmth rising through the floor."
+   "art": "A stone house in the mountains cut open to show cows on the ground floor and a family upstairs, with wavy lines of warmth rising through the floor.",
+   "tier": "opt"
   },
   {
    "concept": "Will everything one day reach one temperature?",
@@ -426,7 +443,8 @@
      "explanation": "We do not yet know what dark energy is. The universe may change in ways we cannot yet predict, so its end is still open."
     }
    ],
-   "art": "A row of tiny stars fading to dark over a long strip of paper, with the last panel showing an even grey sky."
+   "art": "A row of tiny stars fading to dark over a long strip of paper, with the last panel showing an even grey sky.",
+   "tier": "opt"
   }
  ],
  "agreed": [

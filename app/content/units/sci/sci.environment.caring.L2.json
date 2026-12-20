@@ -84,7 +84,8 @@
     "A woodlouse or an earthworm needs a damp, dark place, such as the underside of a stone or a rotting log, and in hot dry sun she soon dries out."
    ],
    "perspectives": [],
-   "art": "A circle showing a crow, a neem tree, a child, the Sun, a raincloud and soil, with arrows joining them."
+   "art": "A circle showing a crow, a neem tree, a child, the Sun, a raincloud and soil, with arrows joining them.",
+   "tier": "req"
   },
   {
    "concept": "How litter harms animals",
@@ -98,7 +99,8 @@
     "A turtle swallowing a floating plastic bag."
    ],
    "perspectives": [],
-   "art": "Three small pictures: a pigeon caught in string, a cow eating a plastic bag, and a turtle near a floating bag."
+   "art": "Three small pictures: a pigeon caught in string, a cow eating a plastic bag, and a turtle near a floating bag.",
+   "tier": "req"
   },
   {
    "concept": "Why plastic is the most dangerous litter",
@@ -112,7 +114,8 @@
     "A plastic bag can float in a lake for years."
    ],
    "perspectives": [],
-   "art": "A torn wet paper loop next to a whole, stretched plastic loop, beside a bowl of water."
+   "art": "A torn wet paper loop next to a whole, stretched plastic loop, beside a bowl of water.",
+   "tier": "rec"
   },
   {
    "concept": "How long plastic lasts",
@@ -133,7 +136,8 @@
      "explanation": "Some plastics may break down faster than we thought, for example in strong sunlight. The time depends on the kind of plastic and where it is."
     }
    ],
-   "art": "A plastic bag shown at four times: whole, cracked, in pieces, and as tiny bits in sand."
+   "art": "A plastic bag shown at four times: whole, cracked, in pieces, and as tiny bits in sand.",
+   "tier": "opt"
   },
   {
    "concept": "Ways we can care for our environment",
@@ -152,7 +156,8 @@
      "explanation": "Wangari Maathai was a scientist who studied animals' bodies. She saw that women in the Kenyan countryside walked further and further for firewood and water, because the trees had been cut. In 1977 she started the Green Belt Movement, and village women were paid a little for each young tree they grew and planted. Together they planted tens of millions of trees, and in 2004 she became the first African woman to win the Nobel Peace Prize."
     }
    ],
-   "art": "A family at home: one child snipping a rubber band with scissors, a parent holding a cloth bag, and a water bowl on the balcony with a sparrow drinking."
+   "art": "A family at home: one child snipping a rubber band with scissors, a parent holding a cloth bag, and a water bowl on the balcony with a sparrow drinking.",
+   "tier": "rec"
   },
   {
    "concept": "People in India who cared for the places they live",
@@ -172,7 +177,8 @@
      "explanation": "In 1979, when he was a teenager, Jadav Payeng found many snakes dead from the heat on a bare sandbank in the Brahmaputra river, where there was no shade. He began to plant bamboo and then trees, and kept planting almost every day for decades. His forest, now called Molai forest, covers hundreds of hectares, and deer, rhinos, tigers and elephants visit it. Almost nobody knew until 2008, when forest officers following a herd of elephants found it, and in 2015 he received the Padma Shri."
     }
    ],
-   "art": "Women with their arms round a tall tree in a hill village, a stork on a nest in a village tree, and a long road lined with big banyan trees."
+   "art": "Women with their arms round a tall tree in a hill village, a stork on a nest in a village tree, and a long road lined with big banyan trees.",
+   "tier": "rec"
   }
  ],
  "agreed": [

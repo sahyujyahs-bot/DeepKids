@@ -207,7 +207,8 @@
    ],
    "perspectives": [],
    "art": "A big circle of arrows with a hen, an egg and a chick, and a smaller circle with a cow and a calf.",
-   "context": "This card explains the main idea of the whole unit: what a life cycle is."
+   "context": "This card explains the main idea of the whole unit: what a life cycle is.",
+   "tier": "req"
   },
   {
    "concept": "The hen: an egg, a chick and a hen",
@@ -221,7 +222,8 @@
    ],
    "perspectives": [],
    "art": "Three pictures: a hen sitting on eggs, a wet chick breaking out of a shell, and a fluffy chick pecking near their mother.",
-   "context": "This card is about the life cycle of a hen, which has no big change of shape."
+   "context": "This card is about the life cycle of a hen, which has no big change of shape.",
+   "tier": "req"
   },
   {
    "concept": "Inside an egg",
@@ -236,7 +238,8 @@
    ],
    "perspectives": [],
    "art": "A cut-open egg with labels: shell with tiny holes, two skins, air pocket at the round end, white, twisted cords, yolk and a tiny white spot.",
-   "context": "This card explains what each part of a hen's egg does for the chick growing inside."
+   "context": "This card explains what each part of a hen's egg does for the chick growing inside.",
+   "tier": "rec"
   },
   {
    "concept": "The frog: from tadpole to frog",
@@ -250,7 +253,8 @@
    ],
    "perspectives": [],
    "art": "A circle: floating frogspawn, a tadpole with gills, a tadpole with back legs, a froglet with four legs and a tail stub, an adult frog.",
-   "context": "This card is about the life cycle of a frog, and how a tadpole changes into a frog."
+   "context": "This card is about the life cycle of a frog, and how a tadpole changes into a frog.",
+   "tier": "req"
   },
   {
    "concept": "The butterfly: egg, caterpillar, chrysalis and butterfly",
@@ -265,7 +269,8 @@
    ],
    "perspectives": [],
    "art": "A circle: a tiny egg on a curry leaf, a brown-and-white caterpillar, a green caterpillar, a green chrysalis on a stem, a black-and-yellow lime butterfly.",
-   "context": "This card is about the life cycle of a butterfly, which has four very different stages."
+   "context": "This card is about the life cycle of a butterfly, which has four very different stages.",
+   "tier": "req"
   },
   {
    "concept": "Metamorphosis: a body that rebuilds itself",
@@ -279,7 +284,8 @@
    ],
    "perspectives": [],
    "art": "A tadpole with their tail fading into tiny dots that flow along arrows into their growing legs. Next to the tadpole, a caterpillar outline with small glowing patches where wings and legs will grow.",
-   "context": "This card explains metamorphosis, the big change that turns a tadpole into a frog and a caterpillar into a butterfly."
+   "context": "This card explains metamorphosis, the big change that turns a tadpole into a frog and a caterpillar into a butterfly.",
+   "tier": "rec"
   },
   {
    "concept": "Three ways to grow up",
@@ -294,7 +300,8 @@
    ],
    "perspectives": [],
    "art": "Three rows: a chick growing into a hen. A small wingless grasshopper growing into a winged one. A caterpillar, chrysalis and butterfly.",
-   "context": "This card sorts animals into three kinds, by how they grow up."
+   "context": "This card sorts animals into three kinds, by how they grow up.",
+   "tier": "rec"
   },
   {
    "concept": "Why change shape at all?",
@@ -307,7 +314,8 @@
    ],
    "perspectives": [],
    "art": "Split picture: below a pond line, tadpoles nibbling slime on a stone. Above it, a frog catching a fly with their tongue.",
-   "context": "This card asks why some animals change their whole body as they grow up. Scientists have ideas but no final answer."
+   "context": "This card asks why some animals change their whole body as they grow up. Scientists have ideas but no final answer.",
+   "tier": "opt"
   },
   {
    "concept": "The switch: hormones and genes",
@@ -321,7 +329,8 @@
    ],
    "perspectives": [],
    "art": "A tadpole with a small glowing spot in their neck, sending glowing dots through their body towards new legs.",
-   "context": "This card explains how a young animal's body knows when to change: chemical messages called hormones."
+   "context": "This card explains how a young animal's body knows when to change: chemical messages called hormones.",
+   "tier": "rec"
   },
   {
    "concept": "Are they still the same animal?",
@@ -347,7 +356,8 @@
     }
    ],
    "art": "A caterpillar and a butterfly facing each other, with a dotted thought bubble joining them.",
-   "context": "This card asks a deep question: when a caterpillar becomes a butterfly, are they still the same animal?"
+   "context": "This card asks a deep question: when a caterpillar becomes a butterfly, are they still the same animal?",
+   "tier": "opt"
   },
   {
    "concept": "Maria Sibylla Merian: watching, not guessing",
@@ -360,7 +370,8 @@
    ],
    "perspectives": [],
    "art": "Maria Sibylla Merian at a wooden table with a magnifying glass, a caterpillar on a leaf and her painting of the same caterpillar next to the real one.",
-   "context": "This card tells the true story of Maria Sibylla Merian, who studied how caterpillars change."
+   "context": "This card tells the true story of Maria Sibylla Merian, who studied how caterpillars change.",
+   "tier": "opt"
   },
   {
    "concept": "Where the material in a body comes from, and where it goes",
@@ -373,7 +384,8 @@
    ],
    "perspectives": [],
    "art": "A big loop: a star exploding, dust becoming a planet, a plant, a caterpillar, a butterfly, a fallen butterfly in soil, and back to a plant.",
-   "context": "This card is about where the material in an animal's body comes from, and where that material goes when the animal dies."
+   "context": "This card is about where the material in an animal's body comes from, and where that material goes when the animal dies.",
+   "tier": "rec"
   },
   {
    "concept": "What nobody knows yet",
@@ -386,7 +398,8 @@
    ],
    "perspectives": [],
    "art": "A chrysalis hanging from a twig with a big question mark drawn faintly inside the case.",
-   "context": "This card lists questions about life cycles that scientists still cannot answer."
+   "context": "This card lists questions about life cycles that scientists still cannot answer.",
+   "tier": "rec"
   }
  ],
  "agreed": [

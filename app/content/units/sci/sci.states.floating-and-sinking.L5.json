@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "Density as mass divided by volume is an agreed definition. What mass itself is comes up in the last card.",
    "art": "Three cubes of equal size on three small scales: water reading 1 g, teak reading 0.65 g and steel reading 7.8 g.",
-   "context": "This card turns 'heavy for its size' into a number that can be measured and compared."
+   "context": "This card turns 'heavy for its size' into a number that can be measured and compared.",
+   "tier": "req"
   },
   {
    "concept": "The volume of a lumpy thing is found by the water it pushes aside",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "Measuring volume by displacement follows from the fact that two things cannot be in the same place. It is not disputed.",
    "art": "A measuring jug shown twice: at 500 mL with a potato held above it, and at 640 mL with the potato fully under water, with the difference marked as 140 mL.",
-   "context": "This card gives the way to measure volume that makes density possible for any shape."
+   "context": "This card gives the way to measure volume that makes density possible for any shape.",
+   "tier": "req"
   },
   {
    "concept": "A table of densities predicts floating: compare each number with water's 1",
@@ -69,7 +71,8 @@
    ],
    "art": "A vertical column of labelled materials ordered by density, with a blue line at 1 for water, cork, teak and ice drawn floating above the line, and glass, steel and gold drawn sunk below it.",
    "context": "This card gives the density numbers of common materials and the rule that predicts floating or sinking.",
-   "one_view": "Only one view exists about the rule. Comparing a density with water's is well tested and not disputed. The perspective above is about who first measured the numbers."
+   "one_view": "Only one view exists about the rule. Comparing a density with water's is well tested and not disputed. The perspective above is about who first measured the numbers.",
+   "tier": "req"
   },
   {
    "concept": "Liquids float on liquids, in order of density",
@@ -84,7 +87,8 @@
    "perspectives": [],
    "one_view": "The layering of liquids by density is measured and agreed.",
    "art": "A tall glass with three layers labelled honey, water and oil from bottom to top, a grape resting on the honey and a piece of cork on the oil.",
-   "context": "This card shows that liquids too arrange themselves by density, with the densest lowest."
+   "context": "This card shows that liquids too arrange themselves by density, with the densest lowest.",
+   "tier": "rec"
   },
   {
    "concept": "Upthrust: a liquid pushes up on anything in it, with a force equal to the weight of the liquid pushed aside",
@@ -99,7 +103,8 @@
    "perspectives": [],
    "one_view": "Archimedes' principle has been tested for more than two thousand years and holds for every liquid and gas.",
    "art": "A sealed bottle held under water with a large arrow pointing up labelled 'upthrust = weight of 1 litre of water' and a small arrow pointing down labelled 'weight of the bottle'.",
-   "context": "This card names the upward push of a liquid and gives the rule for its size."
+   "context": "This card names the upward push of a liquid and gives the rule for its size.",
+   "tier": "req"
   },
   {
    "concept": "A floating thing sinks in until the liquid it has pushed aside weighs as much as itself",
@@ -114,7 +119,8 @@
    "perspectives": [],
    "one_view": "This follows directly from Archimedes' principle and is agreed.",
    "art": "Three blocks floating in one tank: cork with one fifth under water, teak with about two-thirds under, and ice with nine-tenths under, each labelled with its density.",
-   "context": "This card gives the exact rule for how deep a floating thing sits."
+   "context": "This card gives the exact rule for how deep a floating thing sits.",
+   "tier": "req"
   },
   {
    "concept": "A steel ship floats because the ship as a whole, steel and air together, is less dense than water",
@@ -129,7 +135,8 @@
    "perspectives": [],
    "one_view": "The average density explanation of why ships float is agreed and is used in the design of every ship.",
    "art": "A cut-away cargo ship showing a thin steel hull around large air-filled holds, with the water line marked and a note: 'steel + air together: average density less than 1'.",
-   "context": "This card explains why ships float, using the average density of steel and air together."
+   "context": "This card explains why ships float, using the average density of steel and air together.",
+   "tier": "req"
   },
   {
    "concept": "Salty water is denser than fresh water, so the same ship floats higher in the sea than in a river",
@@ -144,7 +151,8 @@
    "perspectives": [],
    "one_view": "The densities of fresh and salt water and their effect on floating are measured and agreed.",
    "art": "The same ship drawn twice, in a river and in the sea, with a dotted line showing that it sits a little higher in the sea, and the water densities 1.000 and 1.025 written below.",
-   "context": "This card explains floating in salty water with the rule from the earlier cards."
+   "context": "This card explains floating in salty water with the rule from the earlier cards.",
+   "tier": "req"
   },
   {
    "concept": "The Plimsoll line: a density lesson painted on the side of every cargo ship",
@@ -166,7 +174,8 @@
     }
    ],
    "art": "The side of a cargo ship's hull with a circle crossed by a line and beside it a ladder of short lines lettered TF, F, T, S and W, with the sea surface touching the S line.",
-   "context": "This card shows the density of fresh, salt, hot and cold water turned into a safety rule for ships."
+   "context": "This card shows the density of fresh, salt, hot and cold water turned into a safety rule for ships.",
+   "tier": "rec"
   },
   {
    "concept": "A hydrometer reads the density of a liquid from how high a float stands in it",
@@ -189,7 +198,8 @@
     }
    ],
    "art": "A glass lactometer with a weighted bulb and a marked stem floating in a jar of milk, and the same lactometer sitting deeper in a jar of watered milk.",
-   "context": "This card shows how floating is used to measure a liquid's density, and the limit of trusting one reading."
+   "context": "This card shows how floating is used to measure a liquid's density, and the limit of trusting one reading.",
+   "tier": "opt"
   },
   {
    "concept": "Changing your own density: how submarines and fishes rise, sink and hang still",
@@ -204,7 +214,8 @@
    "perspectives": [],
    "one_view": "Submarines and swim bladders change average density in ways we understand well. How some deep-diving whales manage their density is still argued. That view is among the challenging ideas.",
    "art": "A submarine drawn twice, with tanks full of water while diving and full of air while rising, and beside it a fish with a small swim bladder shown inside the body.",
-   "context": "This card shows machines and living beings that control floating by changing their own average density."
+   "context": "This card shows machines and living beings that control floating by changing their own average density.",
+   "tier": "rec"
   },
   {
    "concept": "Ice floats on its own liquid, which is unusual, and the beings in cold lakes depend on it",
@@ -219,7 +230,8 @@
    "perspectives": [],
    "one_view": "The densities of ice and of water at different temperatures are measured and agreed. Why water arranges itself this way is still studied.",
    "art": "A cut-away frozen lake with a layer of ice on top, water at 4 degrees marked at the bottom, and fishes and water plants below the ice.",
-   "context": "This card shows an exception to the usual rule about solids and liquids, and what it means for living beings."
+   "context": "This card shows an exception to the usual rule about solids and liquids, and what it means for living beings.",
+   "tier": "rec"
   },
   {
    "concept": "Floating in air: balloons, smoke, and the small lift that air gives you",
@@ -234,7 +246,8 @@
    "perspectives": [],
    "one_view": "Upthrust in gases is measured and agreed, and very exact weighing in laboratories corrects for it.",
    "art": "A hot-air balloon with spread-out particles drawn inside and closer particles outside, a helium balloon on a string, and a child on a weighing scale with a tiny upward arrow labelled '36 g from the air'.",
-   "context": "This card extends floating and density from liquids to the air."
+   "context": "This card extends floating and density from liquids to the air.",
+   "tier": "opt"
   },
   {
    "concept": "Floating is not enough: a boat must also stay upright",
@@ -249,7 +262,8 @@
    "perspectives": [],
    "one_view": "The conditions for a floating body to be stable are worked out mathematically and are agreed.",
    "art": "Two steel tumblers in water, an empty one lying tipped over and one with coins at the bottom standing upright, beside a wide log raft and a tall narrow ship leaning dangerously.",
-   "context": "This card adds the second thing a boat needs after floating: staying upright."
+   "context": "This card adds the second thing a boat needs after floating: staying upright.",
+   "tier": "opt"
   },
   {
    "concept": "A steel needle resting on water is not floating by density: the water's surface is holding it",
@@ -263,7 +277,8 @@
    "perspectives": [],
    "one_view": "The difference between floating by upthrust and being held by surface tension is clear and agreed. It is here so that the density rule is not blamed for a case it does not cover.",
    "art": "A side view of a needle resting in a small dent on a water surface, with a water strider beside it, and a second picture of the needle sunk at the bottom after being pushed under.",
-   "context": "This card deals honestly with a dense object that stays on water, and gives a test to tell it from true floating."
+   "context": "This card deals honestly with a dense object that stays on water, and gives a test to tell it from true floating.",
+   "tier": "opt"
   },
   {
    "concept": "Boats of India were shaped by the waters they work in, and builders and engineers do not always agree",
@@ -285,7 +300,8 @@
     }
    ],
    "art": "Four boats in a row: a sewn masula boat on a surf beach, a long kettuvallam on a backwater, a large wooden uru under construction, and a round parisal on a river.",
-   "context": "This card shows floating, load and stability in the boats of India's coasts and rivers."
+   "context": "This card shows floating, load and stability in the boats of India's coasts and rivers.",
+   "tier": "opt"
   },
   {
    "concept": "Rock floats on rock: the Himalaya stand on deep roots, like an iceberg",
@@ -307,7 +323,8 @@
     }
    ],
    "art": "A cut-away of the Earth's crust under the Indian plains and the Himalaya, the crust thin under the plains and thick with a deep root under the mountains, resting on darker, denser rock, with a small iceberg beside it for comparison.",
-   "context": "This card applies the floating rule to continents and mountains."
+   "context": "This card applies the floating rule to continents and mountains.",
+   "tier": "opt"
   },
   {
    "concept": "Density across the universe: from a planet lighter than water to a star packed tighter than anything on Earth",
@@ -321,7 +338,8 @@
    "perspectives": [],
    "one_view": "These densities come from measured masses and sizes and are agreed, to the accuracy given.",
    "art": "A row of circles of different sizes labelled Saturn 0.7, water 1, Sun 1.4, Earth 5.5, and a tiny dot labelled neutron star with a spoon beside it.",
-   "context": "This card stretches density from the kitchen to planets and stars."
+   "context": "This card stretches density from the kitchen to planets and stars.",
+   "tier": "opt"
   },
   {
    "concept": "Density is built on mass, and what mass is has not been fully answered",
@@ -347,7 +365,8 @@
     }
    ],
    "art": "A weighing scale holding a block labelled 'mass', with a magnifying glass over it showing a swirl of energy inside tiny particles and a large question mark.",
-   "context": "This card marks where science runs out: density depends on mass, and mass is a working word without a final definition."
+   "context": "This card marks where science runs out: density depends on mass, and mass is a working word without a final definition.",
+   "tier": "rec"
   }
  ],
  "agreed": [

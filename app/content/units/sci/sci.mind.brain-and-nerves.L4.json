@@ -35,7 +35,8 @@
    "one_view": "The shape of neurons has been seen under microscopes since the late 1800s and is agreed. Whether neurons are truly separate cells was once fiercely argued, and that argument is told in a later card.",
    "art": "One neuron drawn large: a small body with branching dendrites, a long axon running across the page, and small end-branches, beside a cut cable showing many fibres.",
    "context": "This card describes the cell that carries messages, and says what a nerve is.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The message is a small electrical pulse made by charged particles crossing the cell's skin",
@@ -58,7 +59,8 @@
     }
    ],
    "art": "A close-up of an axon's skin with small gates opening one after another and dots of ions passing through, with a wave moving along the fibre.",
-   "context": "This card explains what a nerve message is made of."
+   "context": "This card explains what a nerve message is made of.",
+   "tier": "req"
   },
   {
    "concept": "Nerve messages travel at between about 1 and 100 metres each second",
@@ -73,7 +75,8 @@
    "one_view": "Nerve speeds have been measured many times in many animals since Helmholtz, and the figures are agreed.",
    "art": "Two fibres side by side as race tracks: a thick one with bead-like wrapping where a pulse leaps from gap to gap, and a thin bare one where a pulse crawls.",
    "context": "This card gives the speed of nerve messages with real numbers, and explains the two pains of a stubbed toe.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Between one nerve cell and the next is a tiny gap, crossed by a chemical",
@@ -100,7 +103,8 @@
     }
    ],
    "art": "The swollen end of one fibre facing the surface of the next cell, with small packets releasing dots that cross a narrow gap into matching sockets.",
-   "context": "This card explains how a message passes from one nerve cell to the next, and the long arguments about it."
+   "context": "This card explains how a message passes from one nerve cell to the next, and the long arguments about it.",
+   "tier": "req"
   },
   {
    "concept": "The nervous system does three jobs: sensing, working things out and acting",
@@ -115,7 +119,8 @@
    "one_view": "The division into sensory, linking and motor neurons is plain anatomy and is agreed.",
    "art": "A body outline with the brain and spinal cord in one colour and branching nerves in another, with inward arrows from a fingertip and outward arrows to an arm muscle.",
    "context": "This card lays out the parts of the nervous system and the direction messages travel.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "A reflex is a fast answer that does not wait for the brain to decide",
@@ -138,7 +143,8 @@
     }
    ],
    "art": "A hand jerking away from a hot tawa, with a short loop drawn from the finger to the spinal cord and back to the arm, and a longer line continuing up to the brain.",
-   "context": "This card explains what a reflex is and why your hand moves before you feel the burn."
+   "context": "This card explains what a reflex is and why your hand moves before you feel the burn.",
+   "tier": "req"
   },
   {
    "concept": "The brain can hold back a reflex, and new reflexes can be learned",
@@ -153,7 +159,8 @@
    "one_view": "That the brain adjusts reflexes and that bodies learn new ones has been shown in many animals, including us, and is agreed.",
    "art": "A child carefully setting down a steaming tumbler beside a crawling baby, with a small 'hold' arrow drawn from the brain down to the spinal cord.",
    "context": "This card shows that reflexes are not fixed: the brain can hold them back, and practice makes new ones.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Reaction time is the wait between a signal and your answer to it",
@@ -168,7 +175,8 @@
    "one_view": "Reaction time is defined by how it is measured, and the fall times of a ruler follow from the measured pull of gravity.",
    "art": "A ruler marked in centimetres with a second scale beside it in seconds: 5 cm beside 0.10 s, 20 cm beside 0.20 s, 30 cm beside 0.25 s.",
    "context": "This card defines reaction time and gives the table that turns the ruler's fall into seconds.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The kind of signal, what you expect, tiredness and practice all change reaction time",
@@ -183,7 +191,8 @@
    "one_view": "These effects have been measured in many thousands of people since the 1800s and are agreed.",
    "art": "Three small scenes with stopwatches: catching by sight, catching by a tap on the shoulder, and choosing between four coloured buttons, each with a different time.",
    "context": "This card shows what makes reaction time longer or shorter, and warns against using it to judge people.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "In sport and on the road, reacting is too slow, so the brain predicts",
@@ -206,7 +215,8 @@
     }
    ],
    "art": "A cricket pitch from the side with the ball's path drawn as dots a twentieth of a second apart, and the batter's eyes pointing ahead of the ball at the bounce point.",
-   "context": "This card uses numbers from cricket and the road to show why brains must predict as well as react."
+   "context": "This card uses numbers from cricket and the road to show why brains must predict as well as react.",
+   "tier": "rec"
   },
   {
    "concept": "The human brain has about 86 billion neurons, and uses about one-fifth of the body's energy at rest",
@@ -221,7 +231,8 @@
    "one_view": "The count of 86 billion has been repeated and is now the accepted figure. What each helper cell contributes to thinking is still being worked out.",
    "art": "A side view of the brain with the cerebrum, cerebellum and brainstem in three colours, and beside it a drop of liquid with many dots being counted on a grid.",
    "context": "This card gives the size, parts and cell count of the human brain, and credits the scientist who counted.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Different parts of the brain do different work, and no part works alone",
@@ -244,7 +255,8 @@
     }
    ],
    "art": "A brain from the side with four regions lightly shaded and labelled for speech, movement, touch and sight, and lines joining all four.",
-   "context": "This card explains what is true about brain regions and corrects two popular myths."
+   "context": "This card explains what is true about brain regions and corrects two popular myths.",
+   "tier": "req"
   },
   {
    "concept": "The brain changes with use, all through life",
@@ -259,7 +271,8 @@
    "one_view": "That brains change with experience is supported by many studies in people and other animals. Whether adult human brains also grow brand-new neurons is still argued.",
    "art": "Two brain outlines, before and after years of practice, with one small region drawn a little larger in the second and thicker lines joining cells.",
    "context": "This card shows that practice and experience physically change the brain.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "A bigger brain is not a cleverer brain, and brains cannot be ranked",
@@ -282,7 +295,8 @@
     }
    ],
    "art": "A sperm whale, an elephant, a human, a crow and a honeybee in a row, each with their brain drawn beside them and a small picture of something that animal does well.",
-   "context": "This card shows why neither size nor any single test can rank brains, and names the bias in old studies."
+   "context": "This card shows why neither size nor any single test can rank brains, and names the bias in old studies.",
+   "tier": "rec"
   },
   {
    "concept": "Nervous systems come in many shapes: octopus, jellyfish and honeybee",
@@ -297,7 +311,8 @@
    "one_view": "The anatomy of these nervous systems is well described. What experience is like for an octopus or a jellyfish is not known to anyone.",
    "art": "An octopus with small dots clustered along each arm, a jellyfish with a fine net through the bell, and a bee with a head brain and a chain of small centres.",
    "context": "This card shows that brains and nerves are arranged in many ways across the animals.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Messages without nerves: plants, slime moulds and single cells also sense and respond",
@@ -320,7 +335,8 @@
     }
    ],
    "art": "A touch-me-not leaf folding with a small wave moving along the stalk, a Venus flytrap with two trigger hairs numbered 1 and 2, and a yellow slime mould tracing a maze.",
-   "context": "This card looks at beings who have no nerves and yet sense, signal and respond, and gives both sides of the argument."
+   "context": "This card looks at beings who have no nerves and yet sense, signal and respond, and gives both sides of the argument.",
+   "tier": "rec"
   },
   {
    "concept": "Heart or head? The old argument about where the mind lives",
@@ -347,7 +363,8 @@
     }
    ],
    "art": "An ancient scroll showing a figure with a glowing heart beside a modern outline with brain, heart and gut all joined by lines running both ways.",
-   "context": "This card tells how people came to place the mind in the head, and what was right in the older view."
+   "context": "This card tells how people came to place the mind in the head, and what was right in the older view.",
+   "tier": "opt"
   },
   {
    "concept": "What is consciousness? Science has no final answer",
@@ -374,7 +391,8 @@
     }
    ],
    "art": "A child tasting a mango slice, with a brain scan beside her showing lit regions, and a large question mark in the space between the two pictures.",
-   "context": "This card says plainly where the science of the brain runs out, and gives the main views."
+   "context": "This card says plainly where the science of the brain runs out, and gives the main views.",
+   "tier": "rec"
   },
   {
    "concept": "Engineers now read and send nerve signals",
@@ -397,7 +415,8 @@
     }
    ],
    "art": "A head with small discs on the scalp and a wavy trace on paper, beside an ear with a small device behind it and a thin wire curling into the inner ear.",
-   "context": "This card shows how knowledge of nerve signals is used in medicine and engineering, and a question it raises."
+   "context": "This card shows how knowledge of nerve signals is used in medicine and engineering, and a question it raises.",
+   "tier": "opt"
   }
  ],
  "agreed": [

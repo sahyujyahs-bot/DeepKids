@@ -99,6 +99,24 @@
    "meaning": "Vulcanised rubber is rubber that has been heated with sulfur. The sulfur makes cross-links between the rubber chains, so the rubber stays springy in heat and cold.",
    "example": "Bicycle tyres and car tyres are made of vulcanised rubber. The sulfur ties are short bridges: chain–S–S–chain.",
    "art": "A bicycle tyre with a zoom-in circle showing wavy chains joined by small yellow dots."
+  },
+  {
+   "term": "Electron",
+   "meaning": "An electron is a tiny piece with a minus charge. Electrons move around the centre of every atom, in layers called shells.",
+   "example": "A hydrogen atom has one electron. An oxygen atom has eight.",
+   "art": "A big ball with plus in the middle and tiny dots moving round it in rings."
+  },
+  {
+   "term": "Shell",
+   "meaning": "A shell is one of the layers where an atom's electrons sit. The first shell holds 2 electrons. The next two hold 8 each.",
+   "example": "Carbon has 6 electrons. 2 sit in the first shell and 4 in the second.",
+   "art": "A ball with plus in the middle, two rings round it and dots sitting on the rings."
+  },
+  {
+   "term": "Ion",
+   "meaning": "An ion is an atom or a group of atoms with a charge, because it has gained or lost electrons.",
+   "example": "A sodium atom that gives away one electron becomes a sodium ion, with a plus charge.",
+   "art": "A sodium atom with its outer dot floating away, and a plus sign beside it."
   }
  ],
  "explanations": [
@@ -123,7 +141,365 @@
      "explanation": "Said they are truly very long molecules. Many chemists opposed him for years until the evidence won."
     }
    ],
-   "art": "A short water molecule of three balls beside a very long chain of balls that winds right across the page."
+   "art": "A short water molecule of three balls beside a very long chain of balls that winds right across the page.",
+   "tier": "req",
+   "more": [
+    "To see why atoms join, look inside one. Every atom has a centre called the nucleus, with plus charge, and electrons with minus charge around it.",
+    "The electrons sit in shells. The first shell holds 2 electrons, the next holds 8, and the third holds 8 more. A whole atom has as many electrons as plus charges in its nucleus.",
+    {
+     "type": "atom",
+     "title": "Hydrogen, carbon and oxygen atoms",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 electron: 1"
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "note": "6 electrons: 2, 4"
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 electrons: 2, 6"
+      }
+     ]
+    },
+    "The outer shell decides what an atom does. Hydrogen needs one more electron to fill its shell. Carbon needs four more. Oxygen needs two more.",
+    "Atoms with a gap in their outer shell often share electrons. Each shared pair fills a gap in both atoms and holds them together. This is a bond.",
+    "A water molecule has just 3 atoms. Oxygen shares one pair with each hydrogen.",
+    {
+     "type": "molecule",
+     "title": "A water molecule",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Oxygen shares one pair of electrons with each hydrogen. Every atom now has a full outer shell."
+    },
+    "Polythene is made from ethene. In ethene, two carbon atoms share two pairs of electrons, a double bond, and each carbon also holds two hydrogens.",
+    {
+     "type": "molecule",
+     "title": "An ethene molecule",
+     "formula": "CH2=CH2",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 1.15,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.7,
+       "y": -0.9
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.7,
+       "y": 0.9
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.85,
+       "y": -0.9
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.85,
+       "y": 0.9
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       1,
+       4,
+       1
+      ],
+      [
+       1,
+       5,
+       1
+      ]
+     ],
+     "say": "The two carbons share two pairs, so they are joined by a double bond. Each carbon also shares one pair with each of its two hydrogens."
+    },
+    "When many ethene molecules join, one of the two shared pairs between the carbons opens. Each carbon uses it to bond with the next carbon in the row.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "n CH2=CH2 → (CH2−CH2)n",
+       "say": "n is a huge number. n ethene molecules, each with a double bond, become one long chain of carbons joined by single bonds. Here is a short piece of it.",
+       "pic": [
+        {
+         "formula": "CH2=CH2",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.7,
+           "y": -0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.7,
+           "y": 0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.85,
+           "y": -0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.85,
+           "y": 0.9
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           1,
+           4,
+           1
+          ],
+          [
+           1,
+           5,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "(CH2−CH2)n",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0.6,
+           "valence": 3
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.1,
+           "y": 0,
+           "valence": 4
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 2.2,
+           "y": 0.6,
+           "valence": 4
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 3.3,
+           "y": 0,
+           "valence": 3
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.5,
+           "y": 1.5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.5,
+           "y": 1.5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.6,
+           "y": -0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.6,
+           "y": -0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.7,
+           "y": 1.5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.7,
+           "y": 1.5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.8,
+           "y": -0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 3.8,
+           "y": -0.9
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           1,
+           2,
+           1
+          ],
+          [
+           2,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ],
+          [
+           0,
+           5,
+           1
+          ],
+          [
+           1,
+           6,
+           1
+          ],
+          [
+           1,
+           7,
+           1
+          ],
+          [
+           2,
+           8,
+           1
+          ],
+          [
+           2,
+           9,
+           1
+          ],
+          [
+           3,
+           10,
+           1
+          ],
+          [
+           3,
+           11,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Why long chains tangle",
@@ -145,7 +521,50 @@
      "explanation": "In the 1920s he argued that they are truly giant molecules with strong bonds along the whole chain. He was doubted at first and won the Nobel Prize in 1953."
     }
    ],
-   "art": "Two bowls: a fork lifting a hanging clump of noodles from one, and a spoon of loose rice grains from the other."
+   "art": "Two bowls: a fork lifting a hanging clump of noodles from one, and a spoon of loose rice grains from the other.",
+   "tier": "req",
+   "more": [
+    "Small molecules, like water, are only a few atoms joined. They slide past each other easily.",
+    {
+     "type": "molecule",
+     "title": "A small molecule: water",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Three atoms only. Many of these can pass each other with no tangling, so water pours fast."
+    },
+    "A polymer chain is like thousands of these pieces in a row, so it is long enough to wind round its neighbours."
+   ]
   },
   {
    "concept": "How borax turns glue into slime",
@@ -167,7 +586,613 @@
      "explanation": "In 1839 he found that heating rubber with sulphur makes strong, lasting links between chains. His rubber does not flow, unlike slime."
     }
    ],
-   "art": "Three zoom-in circles: loose tangled chains, chains with a few dots tying them, and chains with many dots tying them into a tight net."
+   "art": "Three zoom-in circles: loose tangled chains, chains with a few dots tying them, and chains with many dots tying them into a tight net.",
+   "tier": "rec",
+   "more": [
+    "Borax is a salt. It has the metal sodium and the element boron, with oxygen. In water it breaks into pieces. Two of them matter here: boric acid, B(OH)3, and sodium hydroxide, NaOH.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "Na2B4O7 + 7 H2O → 4 B(OH)3 + 2 NaOH",
+       "say": "Borax takes in 7 waters. It gives 4 boric acids and 2 sodium hydroxides. Count the atoms on each side: 2 sodium, 4 boron, 14 oxygen and 14 hydrogen."
+      }
+     ]
+    },
+    "Boric acid is one boron atom bonded to three OH groups. Each OH is an oxygen sharing one pair with a hydrogen. Boron shares three pairs, one with each oxygen.",
+    {
+     "type": "molecule",
+     "title": "Boric acid, B(OH)3",
+     "formula": "B(OH)3",
+     "atoms": [
+      {
+       "el": "B",
+       "z": 5,
+       "x": 0,
+       "y": 0,
+       "valence": 3
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.15,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": -0.575,
+       "y": 1.0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": -0.575,
+       "y": -1.0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 2.0,
+       "y": 0.0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.0,
+       "y": 1.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -1.0,
+       "y": -1.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       1,
+       4,
+       1
+      ],
+      [
+       2,
+       5,
+       1
+      ],
+      [
+       3,
+       6,
+       1
+      ]
+     ],
+     "say": "Boron shares one pair with each of three oxygens. Each oxygen shares one pair with a hydrogen."
+    },
+    "Sodium hydroxide is held in a crystal by plus and minus charges. In water, sodium gives one electron to OH, so the two pieces float apart as ions. An ion is an atom or group with a charge.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "Na + OH → Na^+ + OH^−",
+       "say": "Sodium hands its one outer electron to the OH group. Sodium becomes a plus ion. The OH group becomes a minus ion, with one extra electron.",
+       "pic": [
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "+",
+        {
+         "formula": "OH",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        {
+         "formula": "OH^−",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "atom",
+     "title": "The sodium ion",
+     "atoms": [
+      {
+       "el": "Na",
+       "z": 11,
+       "charge": 1,
+       "note": "Sodium lost its one outer electron. It now has 10 electrons: 2, 8. It has 11 plus charges, so it is +1."
+      }
+     ]
+    },
+    "Next, boric acid reacts with water. It takes an OH from a water molecule and sends out a hydrogen ion. That makes the borate ion, B(OH)4−, which is the piece that ties chains together.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "B(OH)3 + 2 H2O ⇌ B(OH)4^− + H3O^+",
+       "say": "Boric acid and two waters become the borate ion and a hydronium ion. Count the atoms: 1 boron, 5 oxygen and 7 hydrogen on each side. The two-way arrow means the change runs both ways.",
+       "pic": [
+        {
+         "formula": "B(OH)3",
+         "atoms": [
+          {
+           "el": "B",
+           "z": 5,
+           "x": 0,
+           "y": 0,
+           "valence": 3
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -0.575,
+           "y": 1.0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -0.575,
+           "y": -1.0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.0,
+           "y": 0.0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.0,
+           "y": 1.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.0,
+           "y": -1.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           1,
+           4,
+           1
+          ],
+          [
+           2,
+           5,
+           1
+          ],
+          [
+           3,
+           6,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "⇌",
+        {
+         "formula": "B(OH)4^−",
+         "atoms": [
+          {
+           "el": "B",
+           "z": 5,
+           "x": 0,
+           "y": 0,
+           "valence": 4
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.15
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 1.15
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.15,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": -2.05
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 2.05
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -2.05,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.05,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ],
+          [
+           1,
+           5,
+           1
+          ],
+          [
+           2,
+           6,
+           1
+          ],
+          [
+           3,
+           7,
+           1
+          ],
+          [
+           4,
+           8,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H3O^+",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.575,
+           "y": 1.0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.575,
+           "y": -1.0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "The borate ion has one extra electron, which gives it a minus charge. H3O+ is a water molecule with an extra hydrogen ion on it, which gives it a plus charge.",
+    "The borate ion has OH groups on four sides. Two of them can bond to two different glue chains. That is the tie, a cross-link.",
+    {
+     "type": "molecule",
+     "title": "One tie between two glue chains",
+     "formula": "chain–O–B(OH)2–O–chain",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": -2.3,
+       "y": 0,
+       "valence": 1
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.15,
+       "y": 0
+      },
+      {
+       "el": "B",
+       "z": 5,
+       "x": 0,
+       "y": 0,
+       "valence": 4
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.15,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 2.3,
+       "y": 0,
+       "valence": 1
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": -1.15
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 1.15
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": -2.05
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": 2.05
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       2,
+       3,
+       1
+      ],
+      [
+       3,
+       4,
+       1
+      ],
+      [
+       2,
+       5,
+       1
+      ],
+      [
+       2,
+       6,
+       1
+      ],
+      [
+       5,
+       7,
+       1
+      ],
+      [
+       6,
+       8,
+       1
+      ]
+     ],
+     "say": "The two carbon atoms on the left and right belong to two different glue chains. Boron shares one pair with each of two oxygens that each hold on to a chain, and with two OH groups."
+    }
+   ]
   },
   {
    "concept": "Polymers that living beings make",
@@ -190,7 +1215,58 @@
      "explanation": "Find that proteins, cellulose, starch and DNA are all polymers. Life is built from chains, and the order of links carries the information."
     }
    ],
-   "art": "A silkworm spinning a white cocoon on a mulberry leaf, beside a rubber tree trunk with white latex running down a cut."
+   "art": "A silkworm spinning a white cocoon on a mulberry leaf, beside a rubber tree trunk with white latex running down a cut.",
+   "tier": "rec",
+   "more": [
+    "Starch is a chain of glucose pieces. Digestion cuts it back into glucose, and the cutting needs water. Each cut uses one water molecule.",
+    {
+     "type": "molecule",
+     "title": "The water that cuts one link",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "One water molecule goes into each cut. One OH and one H end up on the two pieces on either side."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "(C6H10O5)n + n H2O → n C6H12O6",
+       "say": "A starch chain of n links takes in n water molecules and becomes n glucose molecules. Count the atoms: 6n carbon, 12n hydrogen and 6n oxygen on each side. Glucose has 24 atoms, so it is drawn here as a word only."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Plastics: polymers people make",
@@ -212,7 +1288,621 @@
      "explanation": "Today find plastic waste in oceans and even tiny bits of plastic inside living beings. The same long chains that make plastic strong make it slow to break down."
     }
    ],
-   "art": "A milk packet, a water bottle and a bucket, each with a small triangle and a number on it, and a zoom-in showing long chains."
+   "art": "A milk packet, a water bottle and a bucket, each with a small triangle and a number on it, and a zoom-in showing long chains.",
+   "tier": "rec",
+   "more": [
+    "Plastics are made the same way as polythene in the first card. A double bond opens, and the small molecules join end to end.",
+    {
+     "type": "molecule",
+     "title": "Ethene, the small molecule for polythene",
+     "formula": "CH2=CH2",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 1.15,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.7,
+       "y": -0.9
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.7,
+       "y": 0.9
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.85,
+       "y": -0.9
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.85,
+       "y": 0.9
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       1,
+       4,
+       1
+      ],
+      [
+       1,
+       5,
+       1
+      ]
+     ],
+     "say": "Two carbons share two pairs of electrons, with two hydrogens on each."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "n CH2=CH2 → (CH2−CH2)n",
+       "say": "n ethene molecules become one long chain. A milk packet is polythene. Here is a short piece of the chain.",
+       "pic": [
+        {
+         "formula": "CH2=CH2",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.7,
+           "y": -0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.7,
+           "y": 0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.85,
+           "y": -0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.85,
+           "y": 0.9
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           1,
+           4,
+           1
+          ],
+          [
+           1,
+           5,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "(CH2−CH2)n",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0.6,
+           "valence": 3
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.1,
+           "y": 0,
+           "valence": 4
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 2.2,
+           "y": 0.6,
+           "valence": 4
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 3.3,
+           "y": 0,
+           "valence": 3
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.5,
+           "y": 1.5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.5,
+           "y": 1.5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.6,
+           "y": -0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.6,
+           "y": -0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.7,
+           "y": 1.5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.7,
+           "y": 1.5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.8,
+           "y": -0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 3.8,
+           "y": -0.9
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           1,
+           2,
+           1
+          ],
+          [
+           2,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ],
+          [
+           0,
+           5,
+           1
+          ],
+          [
+           1,
+           6,
+           1
+          ],
+          [
+           1,
+           7,
+           1
+          ],
+          [
+           2,
+           8,
+           1
+          ],
+          [
+           2,
+           9,
+           1
+          ],
+          [
+           3,
+           10,
+           1
+          ],
+          [
+           3,
+           11,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "molecule",
+     "title": "Propene, the small molecule for polypropylene",
+     "formula": "CH2=CH-CH3",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 1.15,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 2.3,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.7,
+       "y": -0.9
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.7,
+       "y": 0.9
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.15,
+       "y": 1.15
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 3.0,
+       "y": -0.9
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 3.0,
+       "y": 0.9
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 2.3,
+       "y": -1.15
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       0,
+       3,
+       1
+      ],
+      [
+       0,
+       4,
+       1
+      ],
+      [
+       1,
+       5,
+       1
+      ],
+      [
+       2,
+       6,
+       1
+      ],
+      [
+       2,
+       7,
+       1
+      ],
+      [
+       2,
+       8,
+       1
+      ]
+     ],
+     "say": "Propene has three carbons. The first two share a double bond. The third carbon holds three hydrogens."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "n CH2=CH–CH3 → (CH2−CH(CH3))n",
+       "say": "n propene molecules join into one chain, with a CH3 side group on every second carbon. The drawing shows one repeat unit, and the chain carries on at both ends.",
+       "pic": [
+        {
+         "formula": "CH2=CH-CH3",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 2.3,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.7,
+           "y": -0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.7,
+           "y": 0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 1.15
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 3.0,
+           "y": -0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 3.0,
+           "y": 0.9
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.3,
+           "y": -1.15
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ],
+          [
+           1,
+           5,
+           1
+          ],
+          [
+           2,
+           6,
+           1
+          ],
+          [
+           2,
+           7,
+           1
+          ],
+          [
+           2,
+           8,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "(CH2−CH(CH3))n",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0.6,
+           "valence": 3
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.1,
+           "y": 0,
+           "valence": 4
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.1,
+           "y": -1.15,
+           "valence": 4
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.5,
+           "y": 1.5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.5,
+           "y": 1.5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.0,
+           "y": 0.5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.3,
+           "y": -1.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.9,
+           "y": -1.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.1,
+           "y": -2.25
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           1,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ],
+          [
+           1,
+           5,
+           1
+          ],
+          [
+           2,
+           6,
+           1
+          ],
+          [
+           2,
+           7,
+           1
+          ],
+          [
+           2,
+           8,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Tying rubber's chains: vulcanised rubber",
@@ -234,7 +1924,74 @@
      "explanation": "Mixed rubber latex with the juice of morning glory vines centuries earlier to make strong rubber for balls and shoes."
     }
    ],
-   "art": "A rubber band and a flattened blob of slime side by side, each with a zoom-in of its tied chains."
+   "art": "A rubber band and a flattened blob of slime side by side, each with a zoom-in of its tied chains.",
+   "tier": "rec",
+   "more": [
+    "Sulfur is the 16th element. Its atom has 16 electrons: 2, 8, 6. Its outer shell has 6, so it needs 2 more. It gets them by sharing a pair with each of two neighbours.",
+    {
+     "type": "atom",
+     "title": "A sulfur atom",
+     "atoms": [
+      {
+       "el": "S",
+       "z": 16,
+       "note": "16 electrons: 2, 8, 6. It has room for 2 more."
+      }
+     ]
+    },
+    "A tie in vulcanised rubber is a short bridge of sulfur atoms. Each sulfur shares one pair with the other sulfur, and one pair with a carbon of a rubber chain.",
+    {
+     "type": "molecule",
+     "title": "One sulfur tie between two rubber chains",
+     "formula": "chain–S–S–chain",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "x": -1.15,
+       "y": 0,
+       "valence": 1
+      },
+      {
+       "el": "S",
+       "z": 16,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "S",
+       "z": 16,
+       "x": 1.15,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 2.3,
+       "y": 0,
+       "valence": 1
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       2,
+       3,
+       1
+      ]
+     ],
+     "say": "The two carbon atoms belong to two different rubber chains. The two sulfur atoms form the bridge between them."
+    }
+   ]
   }
  ],
  "agreed": [

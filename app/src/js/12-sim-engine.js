@@ -1,0 +1,276 @@
+/* 3D scenes (list: app/content/3d_sims/MASTER.md). A scene is one entry in SIMS, written in a 12-sims-<group>.js file:
+     SIMS["moon-phases"] = { title: "...", run(S) { ... } };
+   run gets a stage S with the 3D library (S.T), a scene and camera, and ways to add controls: S.slider, S.buttons,
+   S.toggle, S.say (the line under the picture), S.frame (code that runs every frame), S.inset (a second small view in a
+   corner, with a label), S.label (a name floating in the scene), S.sun and S.ambient (the two lights), and S.calm (a child who asked for less motion). The 3D library (web/public/vendor/three-*.js, built by app/build/three/build_three.sh) is fetched the
+   first time a scene opens, so the app stays small. A unit lists its scenes in u.sims (app/content/sims/map.json). */
+const SIMS = {};
+const THREE_SRC = "/vendor/three-0.170.0.js";
+let threeLoading = null;
+const threeLoad = () => {
+  if (window.THREE) return Promise.resolve();
+  if (!threeLoading)
+    threeLoading = new Promise((ok, no) => {
+      const s = document.createElement("script");
+      s.src = THREE_SRC;
+      s.onload = ok;
+      s.onerror = () => {
+        threeLoading = null;
+        no(new Error("3D library"));
+      };
+      document.head.append(s);
+    });
+  return threeLoading;
+};
+const simSays = (host, t) => {
+  const p = host.querySelector(".simsay");
+  if (p) p.textContent = t || "";
+};
+// the card for a scene: a picture-less poster and a button, opened only when tapped (like the Sketchfab models)
+function simCards(u) {
+  return u.sims
+    .map(
+      (m) =>
+        `<div class="fxslide"><div class="fxvid fxsim" data-sim="${esc(m.id)}"><button class="fxb" data-fx="sim">🔬 Try it in 3D</button></div><p><b>${esc(m.title)}</b>${m.why ? " " + esc(m.why) : ""}</p></div>`,
+    )
+    .join("");
+}
+async function simOpen(b) {
+  const host = b.parentNode,
+    sim = SIMS[host.dataset.sim];
+  if (!sim) return;
+  b.disabled = true;
+  b.textContent = "Loading…";
+  try {
+    await threeLoad();
+  } catch (e) {
+    b.disabled = false;
+    b.textContent = "🔬 Try it in 3D";
+    return toast("The 3D picture needs the internet the first time. Try again when you are online.");
+  }
+  host.classList.remove("fxvid");
+  host.innerHTML = `<div class="sim3d"><canvas class="simcv" role="img" aria-label="${esc(sim.title)}"></canvas></div><div class="simctl"></div><p class="mosay simsay" aria-live="polite"></p><div class="row"><button class="btn soft sm" data-fx="simreset">Start again</button></div>`;
+  simStart(host, sim);
+}
+function simReset(b) {
+  const host = b.closest(".fxsim");
+  host.simStop?.();
+  host.querySelector(".sim3d").innerHTML =
+    `<canvas class="simcv" role="img" aria-label="${esc(SIMS[host.dataset.sim].title)}"></canvas>`;
+  host.querySelector(".simctl").innerHTML = "";
+  simSays(host, "");
+  simStart(host, SIMS[host.dataset.sim]);
+}
+function simStart(host, sim) {
+  const T = window.THREE,
+    cv = host.querySelector(".simcv"),
+    ctl = host.querySelector(".simctl");
+  let gl;
+  try {
+    gl = new T.WebGLRenderer({ canvas: cv, antialias: true, alpha: true, preserveDrawingBuffer: true });
+  } catch (e) {
+    cv.replaceWith(
+      Object.assign(document.createElement("p"), {
+        className: "sm",
+        textContent: "This phone cannot draw 3D pictures.",
+      }),
+    );
+    return;
+  }
+  gl.setPixelRatio(Math.min(devicePixelRatio || 1, 2));
+  const scene = new T.Scene(),
+    camera = new T.PerspectiveCamera(45, 1, 0.1, 2000),
+    orbit = new T.OrbitControls(camera, cv),
+    frames = [],
+    insets = [],
+    labels = [],
+    sun = new T.DirectionalLight(0xffffff, 2),
+    ambient = new T.AmbientLight(0xffffff, 1.1),
+    clock = new T.Clock(),
+    S = {
+      T,
+      scene,
+      camera,
+      orbit,
+      gl,
+      sun,
+      ambient,
+      calm: motionCalm(),
+      // a name floating in the scene, always facing the child: S.label("Earth", [x, y, z]) gives the sprite to move;
+      // sprite.userData.set("new words") changes the words (long words shrink to fit)
+      label(text, [x, y, z], size = 1.2) {
+        const c = document.createElement("canvas"),
+          g = c.getContext("2d"),
+          map = new T.CanvasTexture(c),
+          sp = new T.Sprite(new T.SpriteMaterial({ map, depthTest: false, transparent: true }));
+        c.width = 512;
+        c.height = 64;
+        sp.userData.set = (t) => {
+          if (sp.userData.text === t) return;
+          sp.userData.text = t;
+          g.clearRect(0, 0, 512, 64);
+          g.font = "600 40px sans-serif";
+          const fs = Math.min(40, (40 * 240) / g.measureText(t).width);
+          g.font = `600 ${fs}px sans-serif`;
+          sp.userData.tw = (g.measureText(t).width / 512) * sp.scale.x; // how wide the words are in the scene, to keep them in view
+          g.textAlign = "center";
+          g.textBaseline = "middle";
+          g.lineWidth = 8;
+          g.strokeStyle = "rgba(5,8,20,.85)";
+          g.fillStyle = "#fff";
+          g.strokeText(t, 256, 34);
+          g.fillText(t, 256, 34);
+          map.needsUpdate = true;
+        };
+        sp.scale.set(size * 8, size, 1);
+        sp.userData.set(text);
+        labels.push(sp);
+        sp.position.set(x, y, z);
+        sp.renderOrder = 10;
+        sp.layers.set(1); // names show in the main view only, not in a small second view
+        scene.add(sp);
+        return sp;
+      },
+      // a second small view: S.inset(camera, "From Earth", [x, y, size]) with x and y from the bottom left, as fractions
+      inset(cam, label, [x, y, size]) {
+        const tag = document.createElement("span");
+        tag.className = "simtag";
+        tag.textContent = label;
+        // a view in the right half has its name lined up with its right edge, so a long name is not cut off
+        const right = x + size / 2 > 0.5;
+        Object.assign(tag.style, {
+          [right ? "right" : "left"]: `${(right ? 1 - x - size : x) * 100}%`,
+          bottom: `${(y + (size * 4) / 3) * 100}%`,
+        });
+        host.querySelector(".sim3d").append(tag);
+        insets.push({ cam, x, y, size });
+      },
+      say: (t) => simSays(host, t),
+      frame: (fn) => frames.push(fn),
+      // a slider: S.slider("Tilt", [0, 45, 23.5], "°", (v) => …); step is a fortieth of the range unless given
+      slider(label, [lo, hi, v0, step], unit, fn) {
+        const row = document.createElement("label"),
+          inp = document.createElement("input"),
+          out = document.createElement("b");
+        row.className = "morow";
+        row.innerHTML = `<span>${esc(label)}</span>`;
+        Object.assign(inp, { type: "range", min: lo, max: hi, step: step || (hi - lo) / 40, value: v0 });
+        const show = () => (out.textContent = `${+(+inp.value).toFixed(2)}${unit || ""}`);
+        inp.addEventListener("input", () => {
+          show();
+          fn(+inp.value);
+        });
+        row.append(inp, out);
+        ctl.append(row);
+        show();
+        fn(v0);
+        return { set: (v) => ((inp.value = v), show(), fn(+v)) };
+      },
+      // buttons in a row: S.buttons([["Reverse", () => …], …])
+      buttons(list) {
+        const row = document.createElement("div");
+        row.className = "row";
+        const bts = list.map(([label, fn]) => {
+          const bt = document.createElement("button");
+          bt.className = "btn soft sm";
+          bt.textContent = label;
+          bt.addEventListener("click", () => fn(bt));
+          row.append(bt);
+          return bt;
+        });
+        ctl.append(row);
+        return bts;
+      },
+      // an on/off switch (returns its button): S.toggle("Show the Sun's light", true, (on) => …)
+      toggle(label, on, fn) {
+        const bt = document.createElement("button");
+        bt.className = "chip";
+        bt.setAttribute("aria-pressed", on);
+        bt.textContent = label;
+        bt.addEventListener("click", () => {
+          on = !on;
+          bt.setAttribute("aria-pressed", on);
+          fn(on);
+        });
+        ctl.append(bt);
+        fn(on);
+        return bt;
+      },
+    };
+  sun.position.set(4, 8, 6);
+  camera.layers.enable(1);
+  orbit.enableDamping = true;
+  orbit.enablePan = false;
+  camera.position.set(0, 3, 9);
+  scene.add(ambient, sun);
+  const fit = () => {
+    const w = cv.clientWidth,
+      h = cv.clientHeight;
+    if (w && (cv.width !== Math.round(w * gl.getPixelRatio()) || cv.height !== Math.round(h * gl.getPixelRatio()))) {
+      gl.setSize(w, h, false);
+      camera.aspect = w / h;
+      camera.updateProjectionMatrix();
+    }
+  };
+  // a name near the edge of the picture is moved in just enough to be read whole (put back after drawing)
+  const keepLabelsInView = () => {
+    camera.updateMatrixWorld();
+    const tan = Math.tan((camera.fov * Math.PI) / 360),
+      v = new T.Vector3();
+    return labels.map((sp) => {
+      const home = sp.position.clone(),
+        depth = -home.clone().applyMatrix4(camera.matrixWorldInverse).z,
+        hw = sp.userData.tw / 2 / (depth * tan * camera.aspect),
+        hh = (sp.scale.y * 0.4) / (depth * tan);
+      if (depth > 0 && hw < 0.9 && hh < 0.9) {
+        v.copy(home).project(camera);
+        v.x = Math.max(-0.97 + hw, Math.min(0.97 - hw, v.x));
+        v.y = Math.max(-0.97 + hh, Math.min(0.97 - hh, v.y));
+        sp.position.copy(v.unproject(camera));
+      }
+      return home;
+    });
+  };
+  sim.run(S);
+  let raf = 0,
+    live = true;
+  const tick = () => {
+    if (!live || !cv.isConnected) return host.simStop?.();
+    raf = requestAnimationFrame(tick);
+    if (document.hidden || !cv.clientWidth) return clock.getDelta();
+    fit();
+    const dt = Math.min(clock.getDelta(), 0.1);
+    for (const fn of frames) fn(dt, clock.elapsedTime);
+    orbit.update();
+    gl.setScissorTest(false);
+    gl.setViewport(0, 0, cv.clientWidth, cv.clientHeight);
+    gl.setClearColor(0x000000, 0);
+    const kept = keepLabelsInView();
+    gl.render(scene, camera);
+    labels.forEach((sp, i) => sp.position.copy(kept[i]));
+    gl.setScissorTest(true);
+    for (const { cam, x, y, size } of insets) {
+      const w = size * cv.clientWidth,
+        r = [x * cv.clientWidth, y * cv.clientHeight, w, w];
+      gl.setViewport(...r);
+      gl.setScissor(...r);
+      gl.setClearColor(0x05070f, 1);
+      gl.clear();
+      cam.aspect = 1;
+      cam.updateProjectionMatrix();
+      gl.render(scene, cam);
+    }
+  };
+  host.simStop = () => {
+    live = false;
+    cancelAnimationFrame(raf);
+    orbit.dispose();
+    scene.traverse((o) => {
+      o.geometry?.dispose();
+      [].concat(o.material || []).forEach((m) => (m.map?.dispose(), m.dispose()));
+    });
+    gl.dispose();
+    host.simStop = null;
+  };
+  tick();
+}

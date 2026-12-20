@@ -46,7 +46,8 @@
     }
    ],
    "art": "A book on a table with a downward arrow labelled 'Earth's pull' and an equal upward arrow labelled 'push of the table'.",
-   "context": "This card shows that a still thing on a surface is being pushed up by that surface."
+   "context": "This card shows that a still thing on a surface is being pushed up by that surface.",
+   "tier": "req"
   },
   {
    "concept": "The push of a surface is called the normal force",
@@ -61,7 +62,8 @@
    "perspectives": [],
    "one_view": "This card gives the name scientists use and where the word comes from, and there is no dispute about either.",
    "art": "A carpenter's square standing on a floor to show a right angle, beside a child's foot on the floor with an arrow coming straight up out of the floor.",
-   "context": "This card names the push of a surface and explains the odd word 'normal'."
+   "context": "This card names the push of a surface and explains the odd word 'normal'.",
+   "tier": "req"
   },
   {
    "concept": "A hard table pushes because it bends a little, like a very stiff spring",
@@ -76,7 +78,8 @@
    "perspectives": [],
    "one_view": "The tiny bending of hard surfaces under a load has been measured directly, and scientists agree that this is how they push back.",
    "art": "Four drawings in a row of the same child sitting on a mattress, a plank, a table and a stone floor, with the dip under the child getting smaller each time and the same upward arrow in each.",
-   "context": "This card explains how a hard surface is able to push: it bends a tiny bit and springs back."
+   "context": "This card explains how a hard surface is able to push: it bends a tiny bit and springs back.",
+   "tier": "req"
   },
   {
    "concept": "The normal force grows and shrinks to match how hard the surface is pressed",
@@ -91,7 +94,8 @@
    "perspectives": [],
    "one_view": "That a support pushes back with exactly the force pressing on it can be measured with any weighing machine, and scientists agree on it.",
    "art": "A table with one book and a short upward arrow marked 10 newtons, and the same table with five books and a longer upward arrow marked 50 newtons.",
-   "context": "This card shows that the normal force is an answer that changes size with the press."
+   "context": "This card shows that the normal force is an answer that changes size with the press.",
+   "tier": "req"
   },
   {
    "concept": "A surface can push only so hard, and then it breaks or gives way",
@@ -106,7 +110,8 @@
    "perspectives": [],
    "one_view": "The strength limits of materials are measured in laboratories, and engineers everywhere use the same idea.",
    "art": "A child's foot breaking through a thin thermocol sheet, beside the same child standing safely on a plank laid across soft mud.",
-   "context": "This card gives the limit of the normal force: a surface can match the press only until it gives way."
+   "context": "This card gives the limit of the normal force: a surface can match the press only until it gives way.",
+   "tier": "rec"
   },
   {
    "concept": "The normal force points straight out of the surface, which is not always up",
@@ -121,7 +126,8 @@
    "perspectives": [],
    "one_view": "The direction of the normal force follows from its definition and is confirmed by measurement on slopes.",
    "art": "Three drawings: a book on a flat floor with an arrow straight up, a book on a tilted tray with an arrow leaning at right angles to the tray, and a hand on a wall with an arrow pointing sideways out of the wall.",
-   "context": "This card shows that 'normal' means at right angles to the surface, so the push can point up, sideways or at a slant."
+   "context": "This card shows that 'normal' means at right angles to the surface, so the push can point up, sideways or at a slant.",
+   "tier": "req"
   },
   {
    "concept": "The floor's push can be bigger or smaller than your weight",
@@ -136,7 +142,8 @@
    "perspectives": [],
    "one_view": "The change in the floor's push in a moving lift can be read on a weighing machine, and scientists agree on the explanation.",
    "art": "A child standing on a weighing machine in a lift, shown three times: still (300), starting upward (330) and slowing at the top (270), each number in newtons.",
-   "context": "This card shows that the floor's push is not always the same as the weight, using a lift and a jump."
+   "context": "This card shows that the floor's push is not always the same as the weight, using a lift and a jump.",
+   "tier": "req"
   },
   {
    "concept": "While the floor pushes on you, you are pushing on the floor",
@@ -151,7 +158,8 @@
    "perspectives": [],
    "one_view": "That forces appear in twos, one on each of the touching things, has been confirmed in every test made of it.",
    "art": "A hand pressing into a ball of dough, with one arrow from the hand into the dough and an equal arrow from the dough into the hand.",
-   "context": "This card turns from the surface's push on you to your push on the surface, and shows they always come together."
+   "context": "This card turns from the surface's push on you to your push on the surface, and shows they always come together.",
+   "tier": "req"
   },
   {
    "concept": "Newton's third law: every push comes with an equal push back",
@@ -174,7 +182,8 @@
     }
    ],
    "art": "A child on a towel pushing a wall, with an arrow on the wall labelled 'child pushes wall' and an equal, opposite arrow on the child labelled 'wall pushes child'.",
-   "context": "This card states the rule for the two forces of a pair: equal in size, opposite in direction, on different things."
+   "context": "This card states the rule for the two forces of a pair: equal in size, opposite in direction, on different things.",
+   "tier": "rec"
   },
   {
    "concept": "The two pushes are equal even when the two things are very unequal",
@@ -189,7 +198,8 @@
    "perspectives": [],
    "one_view": "Careful measurements of collisions between unequal things always give equal and opposite forces, and scientists agree on it.",
    "art": "A foot kicking a football with two equal arrows marked 100 newtons, one on the ball and one on the foot, the ball shown flying far and the foot only slightly slowed.",
-   "context": "This card clears up the commonest doubt about the third law: equal pushes can have very unequal results."
+   "context": "This card clears up the commonest doubt about the third law: equal pushes can have very unequal results.",
+   "tier": "rec"
   },
   {
    "concept": "The two pushes never cancel, because they act on different things",
@@ -204,7 +214,8 @@
    "perspectives": [],
    "one_view": "This is a matter of careful bookkeeping that follows from the law itself, and physicists do not disagree about it.",
    "art": "A girl pulling a cart by a rope, drawn twice: once with only the forces on the cart shown, and once with only the forces on the girl shown.",
-   "context": "This card solves the puzzle of why equal and opposite pushes do not stop everything from moving."
+   "context": "This card solves the puzzle of why equal and opposite pushes do not stop everything from moving.",
+   "tier": "rec"
   },
   {
    "concept": "A resting book has two pairs, and the table's push and the Earth's pull are not a pair",
@@ -219,7 +230,8 @@
    "perspectives": [],
    "one_view": "Physicists agree on how to pick out the pairs. The mix-up of balanced forces with third-law pairs is a common slip in schoolbooks, and it is not a scientific dispute.",
    "art": "A book on a table on a small drawing of the Earth, with four arrows in two colours: one colour for the pair between book and table, another for the pair between book and Earth.",
-   "context": "This card separates two things that look alike: balanced forces on one thing, and the two forces of a pair."
+   "context": "This card separates two things that look alike: balanced forces on one thing, and the two forces of a pair.",
+   "tier": "rec"
   },
   {
    "concept": "You walk because the ground pushes you forward",
@@ -234,7 +246,8 @@
    "perspectives": [],
    "one_view": "Measurements with plates set into the floor show the backward push of the foot and the forward push of the ground directly.",
    "art": "A walking child seen from the side, with an arrow at the back foot pointing backward into the floor and an equal arrow from the floor pointing forward on the foot.",
-   "context": "This card uses the third law to explain walking, and shows that nobody can push themselves."
+   "context": "This card uses the third law to explain walking, and shows that nobody can push themselves.",
+   "tier": "rec"
   },
   {
    "concept": "Swimmers, birds and rockets push something backward to go forward",
@@ -257,7 +270,8 @@
     }
    ],
    "art": "A swimmer, a crow, a squid and a rocket in a row, each with one arrow showing what they push backward and an equal arrow showing the push forward on them.",
-   "context": "This card carries the third law from the ground to water, air and empty space."
+   "context": "This card carries the third law from the ground to water, air and empty space.",
+   "tier": "rec"
   },
   {
    "concept": "Roots, worms and mushrooms push on the ground and are pushed back",
@@ -277,7 +291,8 @@
    ],
    "art": "A cut-through of soil showing a root tip bending round a stone, an earthworm gripping a burrow with bristles, and a mushroom cracking a thin layer of tar.",
    "context": "This card shows the same law at work in plants, worms and fungi.",
-   "one_view": "Only one honest view exists. The pair of equal forces is measured for roots, worms and mushrooms as for any other pair. Scientists do not dispute it."
+   "one_view": "Only one honest view exists. The pair of equal forces is measured for roots, worms and mushrooms as for any other pair. Scientists do not dispute it.",
+   "tier": "opt"
   },
   {
    "concept": "Engineers measure the ground's push and plan for the push back",
@@ -292,7 +307,8 @@
    "perspectives": [],
    "one_view": "This card lists uses of the law, and the measurements behind them are routine.",
    "art": "A runner's foot landing on a plate set in the floor, with a tall upward arrow and a small screen showing a force curve.",
-   "context": "This card shows how people use and measure the ground's push in sport, space and building."
+   "context": "This card shows how people use and measure the ground's push in sport, space and building.",
+   "tier": "opt"
   },
   {
    "concept": "Your hand does not sink into the table because the outer parts of atoms repel each other",
@@ -315,7 +331,8 @@
     }
    ],
    "art": "A zoom into the place where a fingertip meets a table, showing two layers of fuzzy electron clouds with a tiny gap and small arrows pushing them apart.",
-   "context": "This card follows the normal force down to atoms and electrons, to show what the push is made of."
+   "context": "This card follows the normal force down to atoms and electrons, to show what the push is made of.",
+   "tier": "opt"
   },
   {
    "concept": "For forces across a distance, the push back is carried by something in between",
@@ -338,7 +355,8 @@
     }
    ],
    "art": "The Sun and the Earth far apart with a ripple travelling between them, and a small spacecraft with a wide, thin sail being pushed by rays of sunlight.",
-   "context": "This card shows where the simple form of the third law stops, and the deeper rule that replaces it."
+   "context": "This card shows where the simple form of the third law stops, and the deeper rule that replaces it.",
+   "tier": "opt"
   },
   {
    "concept": "What is a force? Science uses the word and has no final definition",
@@ -365,7 +383,8 @@
     }
    ],
    "art": "A child pressing a hand on a table with a question mark where the arrow would be, and three small thought pictures: a spring scale, a field of ripples and a curved sheet.",
-   "context": "This card says where the science runs out: the word 'force' is used every day and has no final definition."
+   "context": "This card says where the science runs out: the word 'force' is used every day and has no final definition.",
+   "tier": "rec"
   }
  ],
  "agreed": [

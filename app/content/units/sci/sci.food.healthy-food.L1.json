@@ -60,7 +60,8 @@
    ],
    "perspectives": [],
    "context": "This card says why we need food and drink.",
-   "art": "A banana-leaf meal with rice, sambar, a vegetable, curd and a tumbler of water, with a child's healed knee in the corner."
+   "art": "A banana-leaf meal with rice, sambar, a vegetable, curd and a tumbler of water, with a child's healed knee in the corner.",
+   "tier": "req"
   },
   {
    "concept": "Your body needs water every day",
@@ -74,7 +75,8 @@
    ],
    "perspectives": [],
    "context": "This card says why we drink water every day.",
-   "art": "A simple drawing of a child with blue arrows: water going in from a tumbler, and coming out as sweat on the skin and mist from the mouth."
+   "art": "A simple drawing of a child with blue arrows: water going in from a tumbler, and coming out as sweat on the skin and mist from the mouth.",
+   "tier": "req"
   },
   {
    "concept": "Some water comes in your food",
@@ -88,7 +90,8 @@
    ],
    "perspectives": [],
    "context": "This card says where water hides in our food. It goes with the squeeze test.",
-   "art": "A cucumber cut open, with tiny drops on the cut face, next to a bowl of cooked rice and a heap of dry murmura."
+   "art": "A cucumber cut open, with tiny drops on the cut face, next to a bowl of cooked rice and a heap of dry murmura.",
+   "tier": "rec"
   },
   {
    "concept": "Why we like the foods we like",
@@ -114,7 +117,8 @@
     }
    ],
    "context": "This card is about the foods we like, and why our likes can change.",
-   "art": "A small child tasting a tiny piece of karela with a thoughtful face, while a grown-up smiles at her."
+   "art": "A small child tasting a tiny piece of karela with a thoughtful face, while a grown-up smiles at her.",
+   "tier": "rec"
   }
  ],
  "agreed": [

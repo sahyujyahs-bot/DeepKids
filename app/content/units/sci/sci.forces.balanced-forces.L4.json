@@ -40,7 +40,8 @@
    ],
    "art": "A mango hanging from a branch with a long arrow down labelled 'Earth pulls' and an equal arrow up along the stalk labelled 'stalk pulls'.",
    "context": "This card starts the lesson by showing that a single still object usually has several forces on it.",
-   "one_view": "Listing every force on an object, one arrow for each, is how every physics course starts, and no rival method is taught. What a force finally is stays open, and the last card of this lesson gives the views."
+   "one_view": "Listing every force on an object, one arrow for each, is how every physics course starts, and no rival method is taught. What a force finally is stays open, and the last card of this lesson gives the views.",
+   "tier": "req"
   },
   {
    "concept": "Forces in the same direction add up",
@@ -54,7 +55,8 @@
    "perspectives": [],
    "one_view": "That forces along one line add has been checked with spring balances for centuries and is used in every engineering sum.",
    "art": "An autorickshaw seen from the side with two people pushing from behind, two arrows of 200 and 250 newtons, and below them one long arrow of 450 newtons.",
-   "context": "This card gives the first rule for combining forces: same direction, add."
+   "context": "This card gives the first rule for combining forces: same direction, add.",
+   "tier": "req"
   },
   {
    "concept": "Forces in opposite directions take away, and what is left is the net force",
@@ -69,7 +71,8 @@
    "perspectives": [],
    "one_view": "The net force is a matter of arithmetic that every physicist does the same way. Simon Stevin of Flanders set out rules for combining forces in 1586.",
    "art": "A vegetable trolley with a long arrow of 300 newtons to the right, a short arrow of 100 to the left, and below it a single arrow of 200 to the right labelled 'net force'.",
-   "context": "This card gives the second rule, and the key idea of the whole lesson: the net force."
+   "context": "This card gives the second rule, and the key idea of the whole lesson: the net force.",
+   "tier": "req"
   },
   {
    "concept": "Balanced forces: the net force is zero, yet every force is still there",
@@ -84,7 +87,8 @@
    "perspectives": [],
    "one_view": "That balanced forces still strain an object is measured in every test of ropes, cables and beams.",
    "art": "A lemon squeezed between two palms with equal arrows pointing in, the lemon slightly flattened, and a note 'net force zero'.",
-   "context": "This card defines balance and corrects the common belief that a still object has no forces on it."
+   "context": "This card defines balance and corrects the common belief that a still object has no forces on it.",
+   "tier": "req"
   },
   {
    "concept": "Unbalanced forces change motion: they start, speed up, slow down or turn a thing",
@@ -99,7 +103,8 @@
    "perspectives": [],
    "one_view": "This is Isaac Newton's account of 1687, tested ever since. Older views are given on the next card.",
    "art": "Four small pictures of a ball with a net-force arrow: starting from rest, speeding up, slowing down and curving.",
-   "context": "This card says what unbalanced forces do, which is the other half of the rule that tug of war shows."
+   "context": "This card says what unbalanced forces do, which is the other half of the rule that tug of war shows.",
+   "tier": "req"
   },
   {
    "concept": "Balanced does not mean still: a thing moving steadily in a straight line is balanced too",
@@ -126,7 +131,8 @@
     }
    ],
    "art": "A cyclist on a flat road with a forward arrow of 30 newtons at the wheel and a backward arrow of 30 newtons labelled 'air and rubbing', and a speed dial steady at 15.",
-   "context": "This card pushes against the belief that movement always needs a net force, and gives the history of that belief."
+   "context": "This card pushes against the belief that movement always needs a net force, and gives the history of that belief.",
+   "tier": "req"
   },
   {
    "concept": "A top speed is the speed at which the forces come into balance by themselves",
@@ -141,7 +147,8 @@
    "perspectives": [],
    "one_view": "The growth of air and water drag with speed is measured in wind tunnels and test tanks. The lesson on how things fly uses the same idea for a falling paper spinner.",
    "art": "A falling raindrop shown at three heights: a long down arrow and tiny up arrow, then a larger up arrow, then two equal arrows with the label 'steady speed'.",
-   "context": "This card shows how an unbalanced situation can turn into a balanced one without anyone adjusting it."
+   "context": "This card shows how an unbalanced situation can turn into a balanced one without anyone adjusting it.",
+   "tier": "req"
   },
   {
    "concept": "Forces that are not in one line can balance too, when three or more pulls close a triangle",
@@ -161,7 +168,8 @@
    ],
    "art": "A cloth cradle hanging from two slanting ropes meeting at a knot, with three arrows at the knot, and beside it the same three arrows redrawn tip to tail as a closed triangle.",
    "context": "This card extends balance from a straight line to forces that pull in different directions.",
-   "one_view": "The closed triangle of arrows is exact geometry. Engineers use it every day, and no school of physics disputes it."
+   "one_view": "The closed triangle of arrows is exact geometry. Engineers use it every day, and no school of physics disputes it.",
+   "tier": "opt"
   },
   {
    "concept": "In a tug of war the rope pulls both teams with the same force, even when one is winning",
@@ -183,7 +191,8 @@
     }
    ],
    "art": "A tug-of-war rope with a rubber band tied in near each team, both bands stretched to the same length and a ruler under each.",
-   "context": "This card gives the surprising fact at the centre of the lesson: the rope does not take sides."
+   "context": "This card gives the surprising fact at the centre of the lesson: the rope does not take sides.",
+   "tier": "rec"
   },
   {
    "concept": "The team that wins is the one that pushes harder against the ground",
@@ -203,7 +212,8 @@
    ],
    "art": "One tug-of-war team drawn alone, leaning back, with a forward arrow at the hands labelled 'rope pulls 1,000' and a backward arrow at the feet labelled 'ground pushes 950'.",
    "context": "This card answers the question in the title by looking at the forces on one team at a time.",
-   "one_view": "That the ground's grip decides a tug of war follows from Newton's third law and can be measured with the rubber-band test. No rival explanation is argued today."
+   "one_view": "That the ground's grip decides a tug of war follows from Newton's third law and can be measured with the rubber-band test. No rival explanation is argued today.",
+   "tier": "rec"
   },
   {
    "concept": "Draw the forces on one thing at a time: the bullock and the cart",
@@ -217,7 +227,8 @@
    "perspectives": [],
    "one_view": "Drawing the forces on one body alone is the standard method in physics and engineering, and every student is taught it.",
    "art": "A bullock cart drawn twice: the cart alone with a forward arrow at the yoke and a small backward arrow at the axle, and the bullock alone with a forward arrow at the hooves and a backward arrow at the yoke.",
-   "context": "This card turns the tug-of-war solution into a general method, using a puzzle from the Indian road."
+   "context": "This card turns the tug-of-war solution into a general method, using a puzzle from the Indian road.",
+   "tier": "opt"
   },
   {
    "concept": "Two kinds of equal and opposite pairs, and how to tell them apart",
@@ -232,7 +243,8 @@
    "perspectives": [],
    "one_view": "The difference between the two kinds of pair follows from Newton's laws and is not disputed.",
    "art": "Two panels of a coconut on a palm: in the first, both arrows are on the coconut, labelled 'balanced pair', and in the second, one arrow is on the coconut and one on a small Earth, labelled 'Newton's pair'.",
-   "context": "This card separates two ideas that both sound like 'equal and opposite', which is the commonest confusion about forces."
+   "context": "This card separates two ideas that both sound like 'equal and opposite', which is the commonest confusion about forces.",
+   "tier": "rec"
   },
   {
    "concept": "Weighing is balancing: an unknown force is measured by a known one",
@@ -255,7 +267,8 @@
     }
    ],
    "art": "A hand-held pan balance with brinjals in one pan and metal weights in the other, the beam level, and beside it a row of seven small stone cubes of doubling size.",
-   "context": "This card shows the oldest practical use of balanced forces, with India's early standard weights."
+   "context": "This card shows the oldest practical use of balanced forces, with India's early standard weights.",
+   "tier": "opt"
   },
   {
    "concept": "Some balances restore themselves when nudged, and some fall apart",
@@ -270,7 +283,8 @@
    "perspectives": [],
    "one_view": "Stable and unstable balance are defined the same way throughout physics and engineering.",
    "art": "A round-bottomed Thanjavur doll shown tilted and then upright with a curved arrow of return, beside a pencil on its point tipping over.",
-   "context": "This card adds a question to ask of any balance: what happens if it is disturbed a little?"
+   "context": "This card adds a question to ask of any balance: what happens if it is disturbed a little?",
+   "tier": "opt"
   },
   {
    "concept": "Bridges and buildings are designed so that every part is balanced, with force to spare",
@@ -285,7 +299,8 @@
    "perspectives": [],
    "one_view": "The balance of forces in structures is calculated by the same rules everywhere, and written into building codes.",
    "art": "A cable-stayed bridge with a tall tower, arrows up along the cables and down from the deck, and an inset of a root bridge over a stream in a forest.",
-   "context": "This card shows where the idea of balance does its most visible work, in things that must not move."
+   "context": "This card shows where the idea of balance does its most visible work, in things that must not move.",
+   "tier": "rec"
   },
   {
    "concept": "Living beings sense unbalanced forces and act to restore balance",
@@ -308,7 +323,8 @@
     }
    ],
    "art": "A child standing on one leg with small arrows at the ankle showing tiny corrections, beside a curved coconut palm on a windy shore with a thick base.",
-   "context": "This card shows balance as something living beings do continuously, and not only a condition they are in."
+   "context": "This card shows balance as something living beings do continuously, and not only a condition they are in.",
+   "tier": "opt"
   },
   {
    "concept": "The churning rope: two pulls that take turns make a rod spin",
@@ -328,7 +344,8 @@
    ],
    "art": "A wooden churning rod in a clay pot with a rope wound round it and two hands pulling the ends in turn, with curved arrows showing the rod spinning both ways.",
    "context": "This card shows a case where opposite forces do not balance, because of where and when they act.",
-   "one_view": "Two equal and opposite pushes at different places can turn a thing without moving it. In mechanics this is called a couple, and it is measured and agreed. The old story is a different kind of account and is given in the view above."
+   "one_view": "Two equal and opposite pushes at different places can turn a thing without moving it. In mechanics this is called a couple, and it is measured and agreed. The old story is a different kind of account and is given in the view above.",
+   "tier": "opt"
   },
   {
    "concept": "A balance we see can hide millions of unbalanced pushes: the jiggle of a speck of dust",
@@ -347,7 +364,8 @@
    ],
    "art": "A large round speck surrounded by many tiny dots with arrows hitting it from all sides, a few more on the left than the right, and a wiggly path showing where the speck has wandered.",
    "context": "This card looks at balance on a much smaller scale and finds that it is an average.",
-   "one_view": "Brownian motion as the jostling of unseen particles was measured by Perrin and is agreed. No rival explanation remains, so this card gives one view."
+   "one_view": "Brownian motion as the jostling of unseen particles was measured by Perrin and is agreed. No rival explanation remains, so this card gives one view.",
+   "tier": "opt"
   },
   {
    "concept": "A star is a balance between gravity pulling in and pressure pushing out",
@@ -369,7 +387,8 @@
     }
    ],
    "art": "A cut-away Sun with arrows pointing inward labelled 'gravity' and equal arrows pointing outward labelled 'push of hot matter', and a small ship on a sea in one corner.",
-   "context": "This card carries balanced forces to the largest scale, with an Indian scientist's discovery and the dispute over it."
+   "context": "This card carries balanced forces to the largest scale, with an Indian scientist's discovery and the dispute over it.",
+   "tier": "opt"
   },
   {
    "concept": "What is a force? Science uses the word well and has no final definition of it",
@@ -399,7 +418,8 @@
     }
    ],
    "art": "A hanging mango drawn twice: once with two arrows, up and down, labelled 'Newton', and once with a single arrow up on a curved grid, labelled 'Einstein'.",
-   "context": "This card says honestly where the idea of force runs out, and invites the child to question it."
+   "context": "This card says honestly where the idea of force runs out, and invites the child to question it.",
+   "tier": "rec"
   }
  ],
  "agreed": [

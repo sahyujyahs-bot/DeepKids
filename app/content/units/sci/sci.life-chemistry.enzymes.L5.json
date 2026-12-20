@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "That cells run thousands of reactions is measured and agreed. The different views come with the questions of how and why, in the cards that follow.",
    "art": "A round cell drawn like a busy kitchen map, with many small arrows turning one shape into another along several paths.",
-   "context": "This card says what a chemical reaction is and shows how many of them one cell runs."
+   "context": "This card says what a chemical reaction is and shows how many of them one cell runs.",
+   "tier": "opt"
   },
   {
    "concept": "Left alone, most of these reactions would be far too slow for life",
@@ -48,7 +49,8 @@
    "perspectives": [],
    "one_view": "These speeds have been measured in laboratories. There is one honest view of the measurements.",
    "art": "A notebook on a shelf with cobwebs and a matchbox beside it, unlit, next to a clock face showing years.",
-   "context": "This card shows that a change can be possible and still not happen, which is the problem every cell must solve."
+   "context": "This card shows that a change can be possible and still not happen, which is the problem every cell must solve.",
+   "tier": "opt"
   },
   {
    "concept": "Why so slow: molecules must first get over an energy hill",
@@ -70,7 +72,8 @@
     }
    ],
    "art": "A ball in a small hollow at the top of a hill with a dotted arrow showing the lift over the rim and the long roll down.",
-   "context": "This card gives the reason reactions are slow: a first push of energy is needed, pictured as a hill."
+   "context": "This card gives the reason reactions are slow: a first push of energy is needed, pictured as a hill.",
+   "tier": "req"
   },
   {
    "concept": "A catalyst lowers the hill and is not used up, and enzymes are the catalysts of life",
@@ -84,7 +87,8 @@
    "perspectives": [],
    "one_view": "What a catalyst does is defined and measured. How enzymes manage to be so good at it is argued over, and that argument has its own card later.",
    "art": "Two hills side by side, a tall one and a low one, with the same ball rolling easily over the low hill beside a small folded enzyme.",
-   "context": "This card names the helper: a catalyst lowers the energy hill, and an enzyme is a catalyst that a cell makes."
+   "context": "This card names the helper: a catalyst lowers the energy hill, and an enzyme is a catalyst that a cell makes.",
+   "tier": "req"
   },
   {
    "concept": "How an enzyme lowers the hill: by holding the molecule in a pocket in just the right way",
@@ -106,7 +110,8 @@
     }
    ],
    "art": "A folded enzyme with a pocket, a substrate molecule bent slightly inside it, and two product pieces drifting away.",
-   "context": "This card explains the trick itself: an enzyme holds and bends the molecule so that less of a push is needed."
+   "context": "This card explains the trick itself: an enzyme holds and bends the molecule so that less of a push is needed.",
+   "tier": "req"
   },
   {
    "concept": "An enzyme cannot make an impossible change happen, and the same enzyme works in both directions",
@@ -120,7 +125,8 @@
    "perspectives": [],
    "one_view": "This follows from what a catalyst is, and every measurement agrees.",
    "art": "One low hill with small figures walking over it in both directions, and the same enzyme drawn at the top.",
-   "context": "This card sets the limit on what an enzyme can do: speed up a possible change, in either direction."
+   "context": "This card sets the limit on what an enzyme can do: speed up a possible change, in either direction.",
+   "tier": "rec"
   },
   {
    "concept": "An enzyme's pocket exists only because a long chain is folded and held by weak bonds",
@@ -134,7 +140,8 @@
    "perspectives": [],
    "one_view": "The folded shapes of thousands of enzymes have been mapped atom by atom with X-rays. There is one honest view of what holds them.",
    "art": "A string of coloured beads on the left and the same string folded into a ball with a pocket on the right, three far-apart beads meeting at the pocket.",
-   "context": "This card shows where the pocket comes from: a folded chain, held in shape by many weak bonds."
+   "context": "This card shows where the pocket comes from: a folded chain, held in shape by many weak bonds.",
+   "tier": "req"
   },
   {
    "concept": "Heat first speeds an enzyme up, then unfolds the chain, and an unfolded enzyme cannot work",
@@ -156,7 +163,8 @@
     }
    ],
    "art": "A thermometer rising beside three drawings of the same enzyme: folded and slow, folded and fast, then an open tangled chain.",
-   "context": "This card explains why heat ruins enzymes: the weak bonds let go and the pocket is lost."
+   "context": "This card explains why heat ruins enzymes: the weak bonds let go and the pocket is lost.",
+   "tier": "req"
   },
   {
    "concept": "Cold and dryness only slow enzymes down: a resting enzyme is not a ruined one",
@@ -170,7 +178,8 @@
    "perspectives": [],
    "one_view": "The difference between slowing and unfolding is measured and agreed. You can test it yourself with apple slices.",
    "art": "Two panels: an enzyme folded and still inside a snowflake outline, then the same enzyme at work in a sun outline, with an arrow marked 'back to room heat'.",
-   "context": "This card separates two things that look alike from outside: an enzyme stopped by cold or dryness, and an enzyme unfolded by heat."
+   "context": "This card separates two things that look alike from outside: an enzyme stopped by cold or dryness, and an enzyme unfolded by heat.",
+   "tier": "rec"
   },
   {
    "concept": "The heat that ruins one enzyme suits another: beings in hot springs have enzymes that stay folded",
@@ -184,7 +193,8 @@
    "perspectives": [],
    "one_view": "These temperature ranges are measured facts. They show that 'too hot' always means too hot for one particular fold.",
    "art": "A steaming hot spring, with tiny rod-shaped bacteria in a zoom circle and a thermometer marked 37, 70 and 100 next to the spring.",
-   "context": "This card pushes against the idea that heat ruins all enzymes at one temperature, using the bacteria of hot springs."
+   "context": "This card pushes against the idea that heat ruins all enzymes at one temperature, using the bacteria of hot springs.",
+   "tier": "opt"
   },
   {
    "concept": "Many enzymes need a small partner: a mineral atom or a piece made from a vitamin",
@@ -198,7 +208,8 @@
    "perspectives": [],
    "one_view": "Which enzymes need which partners has been worked out one by one.",
    "art": "An enzyme pocket with a small shining metal atom sitting inside it, and a tiny pile of grains and nuts beside a scale showing a very small weight.",
-   "context": "This card explains why enzymes need minerals and vitamins, and why such small amounts are enough."
+   "context": "This card explains why enzymes need minerals and vitamins, and why such small amounts are enough.",
+   "tier": "rec"
   },
   {
    "concept": "A cell switches enzymes on and off, so that nothing is made when enough is there",
@@ -220,7 +231,8 @@
     }
    ],
    "art": "A chain of five enzymes passing a molecule along, with the last product looping back to sit on the first enzyme like a hand on a tap.",
-   "context": "This card shows that enzymes are not always on: the cell controls them, often by letting the product slow its own making."
+   "context": "This card shows that enzymes are not always on: the cell controls them, often by letting the product slow its own making.",
+   "tier": "rec"
   },
   {
    "concept": "People make different enzymes in different amounts, as with lactase and milk",
@@ -242,7 +254,8 @@
     }
    ],
    "art": "Two tumblers, one of milk and one of buttermilk, with a zoom circle showing a lactase enzyme cutting a double sugar into two.",
-   "context": "This card shows that bodies differ in which enzymes they make, using lactase, and that a difference is not a fault."
+   "context": "This card shows that bodies differ in which enzymes they make, using lactase, and that a difference is not a fault.",
+   "tier": "req"
   },
   {
    "concept": "A cut apple browns because the knife lets an enzyme, their substrate and the air meet",
@@ -256,7 +269,8 @@
    "perspectives": [],
    "one_view": "The chemistry of browning is agreed. What the browning does for the plant is still studied, and the defence idea is the leading one.",
    "art": "A zoom into an apple cell before and after cutting: enzyme and substrate in separate compartments, then mixed together with oxygen arriving.",
-   "context": "This card explains the apple test: browning needs an enzyme, a substrate and oxygen together, and each can be held back."
+   "context": "This card explains the apple test: browning needs an enzyme, a substrate and oxygen together, and each can be held back.",
+   "tier": "opt"
   },
   {
    "concept": "People used enzymes for thousands of years before anyone had a word for them",
@@ -278,7 +292,8 @@
     }
    ],
    "art": "A row of starters from different places: a bowl of curd, a round dry marcha cake, a lump of dough and a pile of sprouted ragi.",
-   "context": "This card shows that using enzymes is very old knowledge, and tells where the word comes from."
+   "context": "This card shows that using enzymes is very old knowledge, and tells where the word comes from.",
+   "tier": "opt"
   },
   {
    "concept": "Black tea and green tea come from the same leaf: the difference is when heat stops the enzymes",
@@ -292,7 +307,8 @@
    "perspectives": [],
    "one_view": "The steps of tea making and the enzymes involved are well studied. There is one honest account of them.",
    "art": "Two paths from one tea bush: one through rolling, browning and hot drying to dark tea, the other through steaming straight away to green tea.",
-   "context": "This card shows people using heat on purpose, to let an enzyme work for a chosen time and then stop."
+   "context": "This card shows people using heat on purpose, to let an enzyme work for a chosen time and then stop.",
+   "tier": "rec"
   },
   {
    "concept": "Cheese-making uses an enzyme who makes one exact cut in milk protein",
@@ -314,7 +330,8 @@
     }
    ],
    "art": "A zoom into milk showing small protein balls with fuzzy coats, a scissor-like enzyme trimming a coat, and the balls clumping together.",
-   "context": "This card explains how an enzyme sets milk into cheese, and how that differs from making paneer with acid."
+   "context": "This card explains how an enzyme sets milk into cheese, and how that differs from making paneer with acid.",
+   "tier": "opt"
   },
   {
    "concept": "Raw papaya and fresh pineapple hold enzymes who cut proteins, until cooking unfolds them",
@@ -328,7 +345,8 @@
    "perspectives": [],
    "one_view": "What papain and bromelain do, and that heat stops them, is measured and agreed.",
    "art": "A raw green papaya with drops of white sap, a pineapple, and two bowls of jelly, one set firm and one runny.",
-   "context": "This card gives a kitchen case of enzymes cutting protein, and of heat ending their work."
+   "context": "This card gives a kitchen case of enzymes cutting protein, and of heat ending their work.",
+   "tier": "opt"
   },
   {
    "concept": "Washing powder holds enzymes from bacteria, which is why cooler water can clean better",
@@ -342,7 +360,8 @@
    "perspectives": [],
    "one_view": "How washing enzymes work is agreed. Read the packet with a grown-up, and keep all washing powder away from eyes and mouths.",
    "art": "A shirt with a food stain in a bucket of cool water, and a zoom circle showing scissor-like enzymes cutting a long stain molecule into short pieces.",
-   "context": "This card explains what enzymes do in washing powder, and why hot water is not always the better choice."
+   "context": "This card explains what enzymes do in washing powder, and why hot water is not always the better choice.",
+   "tier": "rec"
   },
   {
    "concept": "People cannot yet design an enzyme as good as a natural one, so they breed them",
@@ -364,7 +383,8 @@
     }
    ],
    "art": "A flow of many slightly different enzymes passing through a sieve, with one kept and copied again into the next round.",
-   "context": "This card shows where our understanding stops: we can use and breed enzymes far better than we can design them."
+   "context": "This card shows where our understanding stops: we can use and breed enzymes far better than we can design them.",
+   "tier": "opt"
   },
   {
    "concept": "Do enzymes use quantum tunnelling? Scientists disagree about how much it matters",
@@ -385,7 +405,8 @@
     }
    ],
    "art": "A hill with a faint dotted path going straight through its middle and a tiny particle halfway along the path.",
-   "context": "This card gives an open argument among scientists about one source of an enzyme's speed."
+   "context": "This card gives an open argument among scientists about one source of an enzyme's speed.",
+   "tier": "rec"
   },
   {
    "concept": "An enzyme does life's work, yet nobody can say whether one enzyme is alive, because 'life' has no final definition",
@@ -411,7 +432,8 @@
     }
    ],
    "art": "A line of drawings from a single enzyme to a virus, a dry seed, a bacterium and a tree, with a question mark moving along the line.",
-   "context": "This card says honestly where the science runs out: the word life has no final definition, and enzymes sit near its edge."
+   "context": "This card says honestly where the science runs out: the word life has no final definition, and enzymes sit near its edge.",
+   "tier": "opt"
   }
  ],
  "agreed": [

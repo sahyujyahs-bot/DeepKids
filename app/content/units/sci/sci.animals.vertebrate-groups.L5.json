@@ -144,7 +144,8 @@
     "The platypus has fur and milk like other mammals and lays eggs like a reptile or a bird. Her branch split from ours very early."
    ],
    "perspectives": [],
-   "art": "A tree drawn sideways with a time line under it, the five groups at the branch tips, and faint dotted twigs that end early to show relatives who died out."
+   "art": "A tree drawn sideways with a time line under it, the five groups at the branch tips, and faint dotted twigs that end early to show relatives who died out.",
+   "tier": "req"
   },
   {
    "concept": "The features of a group arrived one at a time",
@@ -157,7 +158,8 @@
     "Feathers are a feature of a side branch. In the Feature Ladder only the pigeon had them."
    ],
    "perspectives": [],
-   "art": "A staircase of six steps labelled backbone, lungs, four limbs, amnion, fur and milk, born alive, with one of the seven animals standing on each step and the pigeon beside the crocodile."
+   "art": "A staircase of six steps labelled backbone, lungs, four limbs, amnion, fur and milk, born alive, with one of the seven animals standing on each step and the pigeon beside the crocodile.",
+   "tier": "req"
   },
   {
    "concept": "Why some fish breathe air",
@@ -170,7 +172,8 @@
     "Mudskippers hop over the wet mud at Point Calimere in Tamil Nadu and at Coringa in Andhra Pradesh."
    ],
    "perspectives": [],
-   "art": "A cut-away drawing of a murrel's head showing the gills and, above them, an air chamber with a bubble of air inside, and an arrow from her mouth at the water surface."
+   "art": "A cut-away drawing of a murrel's head showing the gills and, above them, an air chamber with a bubble of air inside, and an arrow from her mouth at the water surface.",
+   "tier": "rec"
   },
   {
    "concept": "Lungs are older than legs",
@@ -183,7 +186,8 @@
     "When Tiktaalik's relatives moved into shallow water about 375 million years ago, they already had lungs."
    ],
    "perspectives": [],
-   "art": "Three fish in a row cut open to show a lung in a bichir, a lung in a lungfish, and a silver swim bladder in a carp, with an arrow from 'lung' to 'swim bladder'."
+   "art": "Three fish in a row cut open to show a lung in a bichir, a lung in a lungfish, and a silver swim bladder in a carp, with an arrow from 'lung' to 'swim bladder'.",
+   "tier": "req"
   },
   {
    "concept": "From fin to limb: Tiktaalik and Acanthostega",
@@ -196,7 +200,8 @@
     "Five fingers is not the oldest number. Acanthostega had eight."
    ],
    "perspectives": [],
-   "art": "Three limbs in a row with the bones drawn in and matching bones in matching colours: the fleshy fin of a lobe-finned fish, the fin of Tiktaalik with a wrist, and the eight-fingered limb of Acanthostega."
+   "art": "Three limbs in a row with the bones drawn in and matching bones in matching colours: the fleshy fin of a lobe-finned fish, the fin of Tiktaalik with a wrist, and the eight-fingered limb of Acanthostega.",
+   "tier": "req"
   },
   {
    "concept": "Why did animals with limbs first leave the water?",
@@ -222,7 +227,8 @@
      "explanation": "Warm, shallow water holds little oxygen. A flat head and a neck let an animal lift the nose into the air without swimming up. On this idea the body changed for breathing first, and walking was a later use for it."
     }
    ],
-   "art": "A wooded river bank 365 million years ago with a limbed fish-like animal resting half in the water, small millipedes on the mud and tall fern-like plants behind."
+   "art": "A wooded river bank 365 million years ago with a limbed fish-like animal resting half in the water, small millipedes on the mud and tall fern-like plants behind.",
+   "tier": "opt"
   },
   {
    "concept": "Mammals who lay eggs",
@@ -235,7 +241,8 @@
     "Kangaroos and other pouched mammals are on our side of the split. Their babies are born alive, very small, and finish growing in the pouch."
    ],
    "perspectives": [],
-   "art": "A platypus mother curled in a burrow with two small round eggs held between her belly and her tail, and a small drawing of a hatched baby taking milk from the fur on her belly."
+   "art": "A platypus mother curled in a burrow with two small round eggs held between her belly and her tail, and a small drawing of a hatched baby taking milk from the fur on her belly.",
+   "tier": "rec"
   },
   {
    "concept": "Milk is older than birth without an egg, and your DNA shows it",
@@ -248,7 +255,8 @@
     "Broken yolk genes in humans sit beside the same neighbouring genes as the working yolk genes of a hen."
    ],
    "perspectives": [],
-   "art": "Three strips of DNA one above the other, labelled hen, platypus and human: three bright blocks on the hen's, one bright and two faded on the platypus's, and three faded, cracked blocks on the human's."
+   "art": "Three strips of DNA one above the other, labelled hen, platypus and human: three bright blocks on the hen's, one bright and two faded on the platypus's, and three faded, cracked blocks on the human's.",
+   "tier": "opt"
   },
   {
    "concept": "In-between does not mean unfinished",
@@ -261,7 +269,8 @@
     "A snake lost her legs. Losing a feature is evolution too."
    ],
    "perspectives": [],
-   "art": "A platypus swimming under water with eyes closed, her bill sweeping over the mud, and faint ripple lines coming from a small prawn hidden under a stone."
+   "art": "A platypus swimming under water with eyes closed, her bill sweeping over the mud, and faint ripple lines coming from a small prawn hidden under a stone.",
+   "tier": "opt"
   },
   {
    "concept": "Birds are dinosaurs, so what is a reptile?",
@@ -283,7 +292,8 @@
      "explanation": "Others say 'reptile' is still a useful word for scaly animals who take their warmth from outside and lay shelled eggs on land. On this view a group can describe a way of living, as long as we remember that it is not a whole branch."
     }
    ],
-   "art": "A small family tree with three tips, a monitor lizard, a mugger crocodile and a crow, where the crocodile and the crow share a fork that the lizard is not on."
+   "art": "A small family tree with three tips, a monitor lizard, a mugger crocodile and a crow, where the crocodile and the crow share a fork that the lizard is not on.",
+   "tier": "req"
   },
   {
    "concept": "The same feature can arise many times",
@@ -296,7 +306,8 @@
     "A dolphin and a shark have the same smooth shape for fast swimming, but one is a mammal and the other a fish."
    ],
    "perspectives": [],
-   "art": "Four mothers with newborn live young beside them: a viper, a guppy, a shark and a cow, with a small label 'arose separately' under each."
+   "art": "Four mothers with newborn live young beside them: a viper, a guppy, a shark and a cow, with a small label 'arose separately' under each.",
+   "tier": "rec"
   },
   {
    "concept": "Old parts in new bodies",
@@ -309,7 +320,8 @@
     "Some pythons have two tiny claws near the tail, the leftovers of back legs."
    ],
    "perspectives": [],
-   "art": "A whale drawn from the side with the small hip bones shown inside her body, and below her a small four-legged hoofed animal wading in a river."
+   "art": "A whale drawn from the side with the small hip bones shown inside her body, and below her a small four-legged hoofed animal wading in a river.",
+   "tier": "rec"
   },
   {
    "concept": "How scientists check the family tree with DNA",
@@ -322,7 +334,8 @@
     "DNA can also tell which fish a piece of fish in a market came from."
    ],
    "perspectives": [],
-   "art": "Three short strips of letters one above the other, labelled human, cow and hen, with the letters that differ from the human strip circled: few on the cow's, more on the hen's."
+   "art": "Three short strips of letters one above the other, labelled human, cow and hen, with the letters that differ from the human strip circled: few on the cow's, more on the hen's.",
+   "tier": "rec"
   },
   {
    "concept": "Moving continents carried the branches apart",
@@ -335,7 +348,8 @@
     "In rocks about 68 million years old at Dholi Dungri in Gujarat, a fossil snake 3.5 metres long was found coiled round a dinosaur egg, beside a hatchling."
    ],
    "perspectives": [],
-   "art": "A map of the Indian Ocean long ago with India drawn as an island moving north, a small frog on India and a small frog on a fragment labelled Seychelles."
+   "art": "A map of the Indian Ocean long ago with India drawn as an island moving north, a small frog on India and a small frog on a fragment labelled Seychelles.",
+   "tier": "opt"
   }
  ],
  "agreed": [

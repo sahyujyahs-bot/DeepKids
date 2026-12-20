@@ -102,7 +102,8 @@
     "Eggshells, groundnut shells, old flowers and dry leaves."
    ],
    "perspectives": [],
-   "art": "A green bin with a peel, a groundnut shell, a dry leaf and some leftover rice, and tiny decomposers drawn near them."
+   "art": "A green bin with a peel, a groundnut shell, a dry leaf and some leftover rice, and tiny decomposers drawn near them.",
+   "tier": "req"
   },
   {
    "concept": "Dry waste: waste that does not rot quickly",
@@ -117,7 +118,8 @@
     "An old torn cloth."
    ],
    "perspectives": [],
-   "art": "A blue bin with a rinsed milk packet drying on a tap, a newspaper, a glass jar and a tin."
+   "art": "A blue bin with a rinsed milk packet drying on a tap, a newspaper, a glass jar and a tin.",
+   "tier": "req"
   },
   {
    "concept": "Where our waste goes",
@@ -131,7 +133,8 @@
     "A bag of mixed waste usually goes to the dump."
    ],
    "perspectives": [],
-   "art": "A picture map: a home in the middle, one road to a compost place with plants, one road to a sorting shed where women sort paper and bottles, and a dashed road from a mixed bag to a smoking dump."
+   "art": "A picture map: a home in the middle, one road to a compost place with plants, one road to a sorting shed where women sort paper and bottles, and a dashed road from a mixed bag to a smoking dump.",
+   "tier": "rec"
   },
   {
    "concept": "Where should dry leaves go?",
@@ -156,7 +159,8 @@
      "explanation": "Burning leaves is quick. But the smoke is bad for everyone's lungs, so many cities ask people not to burn leaves."
     }
    ],
-   "art": "A pile of dry leaves with three arrows: one to a green bin, one to a separate bag beside a compost pot, and one to a small fire crossed out."
+   "art": "A pile of dry leaves with three arrows: one to a green bin, one to a separate bag beside a compost pot, and one to a small fire crossed out.",
+   "tier": "opt"
   }
  ],
  "agreed": [

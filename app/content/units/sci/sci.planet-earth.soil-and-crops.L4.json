@@ -162,7 +162,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away of a garden: dark topsoil with roots, a worm and leaf bits, paler subsoil below, and a jar beside it with the soil settling into layers.",
-   "context": "What is soil really made of, and where do roots live? This card opens the unit with the parts of a handful of soil."
+   "context": "What is soil really made of, and where do roots live? This card opens the unit with the parts of a handful of soil.",
+   "tier": "req"
   },
   {
    "concept": "Texture decides how soil behaves with water",
@@ -176,7 +177,8 @@
    ],
    "perspectives": [],
    "art": "Three jars side by side: coarse sand with big gaps and water draining fast, clay with tiny gaps holding water, and loam in between, with a plant root in each.",
-   "context": "Why do pots of sand, clay and garden soil behave so differently when watered? This card explains it."
+   "context": "Why do pots of sand, clay and garden soil behave so differently when watered? This card explains it.",
+   "tier": "req"
   },
   {
    "concept": "Three kinds of water in soil: water that drains away, water that roots can use, and water held too tightly",
@@ -190,7 +192,8 @@
    ],
    "perspectives": [],
    "art": "A soil cross-section showing three sorts of water in three colours: water draining down through big gaps, water as a thin film around grains with a root hair drinking it, and water pressed tight to a clay flake.",
-   "context": "How can a soil have water in it and still not give any to a plant? This card explains the three kinds of water in soil."
+   "context": "How can a soil have water in it and still not give any to a plant? This card explains the three kinds of water in soil.",
+   "tier": "opt"
   },
   {
    "concept": "Capillary rise: how water climbs through soil",
@@ -204,7 +207,8 @@
    ],
    "perspectives": [],
    "art": "Three thin glass tubes standing in water, wide, medium and narrow, with the water climbing highest in the narrow tube, and beside them a cup of sand and a cup of fine soil.",
-   "context": "How does water climb up a cloth, or up through soil, with nobody pushing it? This card explains capillary rise."
+   "context": "How does water climb up a cloth, or up through soil, with nobody pushing it? This card explains capillary rise.",
+   "tier": "rec"
   },
   {
    "concept": "Why the top of a field dries, and what mulch does",
@@ -227,7 +231,8 @@
     }
    ],
    "art": "Two soil beds in the Sun: a bare one with arrows of vapour rising and a pale dry top, and one covered in straw with dark damp soil underneath and few arrows.",
-   "context": "Why does the top of bare soil dry out so fast? This card explains evaporation and mulch."
+   "context": "Why does the top of bare soil dry out so fast? This card explains evaporation and mulch.",
+   "tier": "rec"
   },
   {
    "concept": "What plants take from the soil: nitrogen, phosphorus and potassium",
@@ -241,7 +246,8 @@
    ],
    "perspectives": [],
    "art": "A young plant with three arrows from the roots labelled N for leaves, P for roots and flowers, K for water and health, beside a fertiliser bag showing three numbers.",
-   "context": "Plants make their own food, so why do farmers spread fertiliser? This card explains what plants take from the soil."
+   "context": "Plants make their own food, so why do farmers spread fertiliser? This card explains what plants take from the soil.",
+   "tier": "req"
   },
   {
    "concept": "Nitrogen from the air: the bean and the bacteria",
@@ -255,7 +261,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away of a bean root: nitrogen gas as paired dots going down from the air into a round root nodule with a pink inside, ammonia moving up into the plant and sugar moving down to the bacteria.",
-   "context": "How does a bean get nitrogen from the air when other plants cannot? This card explains the bean and the bacteria."
+   "context": "How does a bean get nitrogen from the air when other plants cannot? This card explains the bean and the bacteria.",
+   "tier": "req"
   },
   {
    "concept": "Why crop rotation works",
@@ -269,7 +276,8 @@
    ],
    "perspectives": [],
    "art": "A circle of four fields labelled rice, black gram, rice and fallow, with arrows showing the order, and small nitrogen drops going into the soil under the black gram.",
-   "context": "Why do farmers not grow the same crop in the same field every season? This card explains crop rotation."
+   "context": "Why do farmers not grow the same crop in the same field every season? This card explains crop rotation.",
+   "tier": "rec"
   },
   {
    "concept": "Growing crops together: intercropping and mixed fields",
@@ -292,7 +300,8 @@
     }
    ],
    "art": "A mixed field in three layers: tall maize stalks with bean vines climbing them, and broad squash leaves on the ground below, with roots shown at three depths.",
-   "context": "Why do some farmers grow several crops in one field? This card explains intercropping."
+   "context": "Why do some farmers grow several crops in one field? This card explains intercropping.",
+   "tier": "opt"
   },
   {
    "concept": "Weeds: plants that take from the crop",
@@ -306,7 +315,8 @@
    ],
    "perspectives": [],
    "art": "A farmer with a khurpi between rows of young plants, with weeds in her basket, and a thin water channel running along the row.",
-   "context": "Why do farmers pull out weeds soon after sowing? This card explains how weeds take from a crop."
+   "context": "Why do farmers pull out weeds soon after sowing? This card explains how weeds take from a crop.",
+   "tier": "rec"
   },
   {
    "concept": "Salt in the soil",
@@ -320,7 +330,8 @@
    ],
    "perspectives": [],
    "art": "A dry field with a white salt crust on top, irrigation water running in at one side and vapour rising, and a small salty drain at the far end.",
-   "context": "Why can watering a field for years make the soil worse? This card explains how salt builds up."
+   "context": "Why can watering a field for years make the soil worse? This card explains how salt builds up.",
+   "tier": "rec"
   },
   {
    "concept": "Acid and alkaline soils",
@@ -334,7 +345,8 @@
    ],
    "perspectives": [],
    "art": "A pH scale as a colour strip from red acid on the left to purple neutral in the middle to blue-green alkaline on the right, with a tea bush at the acid end and a chalky field at the alkaline end.",
-   "context": "Soils can be acidic or alkaline. What does that mean for plants? This card explains."
+   "context": "Soils can be acidic or alkaline. What does that mean for plants? This card explains.",
+   "tier": "rec"
   },
   {
    "concept": "Soils of India and the crops they suit",
@@ -349,7 +361,8 @@
    ],
    "perspectives": [],
    "art": "A map of India with four small panels: a sugarcane field on dark clay, groundnut on pale sand, wheat on the river plain, and a bare red field with a bag of lime beside it.",
-   "context": "Why do farmers in different places grow different crops? This card links four kinds of soil to the crops that suit them."
+   "context": "Why do farmers in different places grow different crops? This card links four kinds of soil to the crops that suit them.",
+   "tier": "rec"
   },
   {
    "concept": "Who is in charge of the trade between a bean and her bacteria?",
@@ -375,7 +388,8 @@
     }
    ],
    "art": "Two hands exchanging a sugar cube and a small nitrogen drop at a nodule in a bean root, with a question mark above.",
-   "context": "Does a bean choose her bacteria? Scientists disagree, and this card gives their views."
+   "context": "Does a bean choose her bacteria? Scientists disagree, and this card gives their views.",
+   "tier": "opt"
   },
   {
    "concept": "Nitrogen from factories, and what nobody knows yet",
@@ -389,7 +403,8 @@
    ],
    "perspectives": [],
    "art": "A fertiliser factory with tall pipes on one side and a bean field with nodules on the other, with a question mark above a rice plant growing its own tiny nitrogen helpers.",
-   "context": "Where does most of the nitrogen in our food come from, and what might change? This card also says what scientists do not know yet."
+   "context": "Where does most of the nitrogen in our food come from, and what might change? This card also says what scientists do not know yet.",
+   "tier": "opt"
   }
  ],
  "agreed": [

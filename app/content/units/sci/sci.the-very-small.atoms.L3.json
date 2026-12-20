@@ -163,7 +163,8 @@
    ],
    "perspectives": [],
    "art": "Three small models built from the same few kinds of coloured beads: a little house, a tree and a child.",
-   "context": "This card explains the main idea of the whole unit: what everything is made of."
+   "context": "This card explains the main idea of the whole unit: what everything is made of.",
+   "tier": "req"
   },
   {
    "concept": "How small is an atom?",
@@ -222,7 +223,8 @@
      }
     ]
    },
-   "how": "e1"
+   "how": "e1",
+   "tier": "req"
   },
   {
    "concept": "How we know atoms are real",
@@ -236,7 +238,8 @@
    ],
    "perspectives": [],
    "art": "A bumpy computer picture of single atoms in neat rows, a few arranged to spell three letters.",
-   "context": "Nobody has seen an atom with their own eyes. This card explains how scientists became sure atoms are real."
+   "context": "Nobody has seen an atom with their own eyes. This card explains how scientists became sure atoms are real.",
+   "tier": "req"
   },
   {
    "concept": "Who first thought of atoms?",
@@ -261,7 +264,8 @@
     }
    ],
    "art": "Two old thinkers on opposite sides of a map, one in India and one in Greece, each drawing dots in the sand.",
-   "context": "The idea of atoms is very old. This card is about who had it first, which is still argued about."
+   "context": "The idea of atoms is very old. This card is about who had it first, which is still argued about.",
+   "tier": "opt"
   },
   {
    "concept": "What an atom is made of",
@@ -275,7 +279,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away atom: a fuzzy outer cloud labelled electrons, a tiny centre of red and grey balls, and one ball opened to show three quarks.",
-   "context": "An atom is not the smallest thing after all. This card shows the parts inside an atom."
+   "context": "An atom is not the smallest thing after all. This card shows the parts inside an atom.",
+   "tier": "req"
   },
   {
    "concept": "An atom is almost all empty space",
@@ -288,7 +293,8 @@
    ],
    "perspectives": [],
    "art": "Arrows flying at a row of atoms: almost all pass straight through the empty space, one hits a tiny bright centre and bounces back.",
-   "context": "In the marble test, you roll marbles under a card and a few come back. This card is about the real experiment that showed atoms are almost all empty space."
+   "context": "In the marble test, you roll marbles under a card and a few come back. This card is about the real experiment that showed atoms are almost all empty space.",
+   "tier": "req"
   },
   {
    "concept": "Why things feel solid",
@@ -301,7 +307,8 @@
    ],
    "perspectives": [],
    "art": "A hand resting on a table, with a zoomed circle showing the electron clouds of the hand and table pressing on each other with a thin gap between them.",
-   "context": "If atoms are almost all empty space, why can you lean on a wall? This card explains."
+   "context": "If atoms are almost all empty space, why can you lean on a wall? This card explains.",
+   "tier": "opt"
   },
   {
    "concept": "Electrons are found in clouds, not on tracks",
@@ -314,7 +321,8 @@
    ],
    "perspectives": [],
    "art": "Two pictures side by side: the old planet-style atom with a red cross, and a soft glowing cloud around a dot with a green tick.",
-   "context": "Do electrons go round and round like planets? This card explains the cloud picture that scientists use instead."
+   "context": "Do electrons go round and round like planets? This card explains the cloud picture that scientists use instead.",
+   "tier": "rec"
   },
   {
    "concept": "The very small does not behave like the things we see",
@@ -328,7 +336,8 @@
    ],
    "perspectives": [],
    "art": "A dark screen slowly filling with single dots that, together, make neat bright and dark stripes.",
-   "context": "Balls and bicycles follow rules we can feel. This card is about the very different rules that tiny things follow."
+   "context": "Balls and bicycles follow rules we can feel. This card is about the very different rules that tiny things follow.",
+   "tier": "rec"
   },
   {
    "concept": "Looking means bumping: what 'observer' means",
@@ -341,7 +350,8 @@
    ],
    "perspectives": [],
    "art": "A tiny electron being knocked aside by a ray of light, next to a cricket ball that the same light does not move.",
-   "context": "People often say 'in quantum physics, looking changes things'. This card explains what that really means, and what it does not mean."
+   "context": "People often say 'in quantum physics, looking changes things'. This card explains what that really means, and what it does not mean.",
+   "tier": "rec"
   },
   {
    "concept": "What is the electron doing when nothing measures it?",
@@ -370,7 +380,8 @@
     }
    ],
    "art": "One electron cloud with three thought bubbles above it: a blank question mark, a dot riding a wave, and a branching tree.",
-   "context": "Scientists can predict what electrons do. This card is about what they still argue over: what an electron is like when nothing is measuring it."
+   "context": "Scientists can predict what electrons do. This card is about what they still argue over: what an electron is like when nothing is measuring it.",
+   "tier": "rec"
   },
   {
    "concept": "Every electron is exactly the same",
@@ -383,7 +394,8 @@
    ],
    "perspectives": [],
    "art": "Two identical glowing dots, one labelled 'in your finger' and one labelled 'in a star', with an equals sign between them.",
-   "context": "No two leaves or mangoes are exactly alike. This card is about particles that are perfectly alike, and the Indian scientist who counted them."
+   "context": "No two leaves or mangoes are exactly alike. This card is about particles that are perfectly alike, and the Indian scientist who counted them.",
+   "tier": "opt"
   },
   {
    "concept": "Your atoms are very old, and on loan",
@@ -396,7 +408,8 @@
    ],
    "perspectives": [],
    "art": "A child breathing out, the breath curling up into the sky towards a faraway exploding star.",
-   "context": "This card is about where the atoms in your body came from."
+   "context": "This card is about where the atoms in your body came from.",
+   "tier": "opt"
   },
   {
    "concept": "Particles from space pass through you",
@@ -414,7 +427,8 @@
     }
    ],
    "art": "A young woman scientist on a misty Darjeeling hillside setting down a wooden box of photographic plates, faint particle tracks drawn in the sky above.",
-   "context": "Not all particles stay inside atoms. This card is about particles that rain down from space, and an Indian scientist who caught their tracks."
+   "context": "Not all particles stay inside atoms. This card is about particles that rain down from space, and an Indian scientist who caught their tracks.",
+   "tier": "opt"
   },
   {
    "concept": "Is there a smallest thing?",
@@ -439,7 +453,8 @@
     }
    ],
    "art": "A pond with ripples spreading, the ripples drawn as tiny glowing dots where they peak.",
-   "context": "This card is about a question nobody can answer yet: is there a smallest thing?"
+   "context": "This card is about a question nobody can answer yet: is there a smallest thing?",
+   "tier": "opt"
   }
  ],
  "agreed": [

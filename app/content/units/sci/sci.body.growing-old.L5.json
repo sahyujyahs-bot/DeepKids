@@ -43,7 +43,8 @@
     }
    ],
    "art": "Two hands side by side, a child's and an elder's, each with a plaster on the same small scrape, and a calendar beneath each showing how many days it takes to heal.",
-   "context": "This card says what ageing means in biology, and where science runs out of a final definition."
+   "context": "This card says what ageing means in biology, and where science runs out of a final definition.",
+   "tier": "req"
   },
   {
    "concept": "The same number of years makes a mouse old and leaves a tortoise young",
@@ -59,7 +60,8 @@
    "perspectives": [],
    "one_view": "Lifespans are measured facts for beings kept in zoos or tagged and followed in the wild. For beings who are hard to follow, the numbers are estimates, and later cards say how they are made.",
    "art": "A long line marked from one day to 5,000 years on a stretched scale, with small pictures placed along it: a mayfly, a mouse, a dog, an elephant, a person, a tortoise, a whale and a pine tree.",
-   "context": "This card shows that different kinds of beings age at very different speeds, which is the puzzle the lesson works on."
+   "context": "This card shows that different kinds of beings age at very different speeds, which is the puzzle the lesson works on.",
+   "tier": "req"
   },
   {
    "concept": "A body is built of tiny living cells, and each cell carries instructions called DNA",
@@ -74,7 +76,8 @@
    "perspectives": [],
    "one_view": "That bodies are built of cells, and that DNA holds their instructions, has been seen and measured for many decades. What a living cell senses of her own work is not known.",
    "art": "A zoom-in drawing in three steps: a child's hand, then a patch of skin as a wall of cells, then one cell with a coiled thread of DNA inside and small protein shapes at work.",
-   "context": "This card gives the three words the rest of the lesson needs: cell, DNA and protein."
+   "context": "This card gives the three words the rest of the lesson needs: cell, DNA and protein.",
+   "tier": "req"
   },
   {
    "concept": "Every cell is damaged many times a day, and repair proteins mend nearly all of the damage",
@@ -97,7 +100,8 @@
     }
    ],
    "art": "A cell drawn as a workshop, with small arrows of damage arriving from sunlight and food, and small repair crews with tools fixing a long twisted thread.",
-   "context": "This card gives the first cause of ageing that most scientists accept: a little damage escapes repair, and it adds up."
+   "context": "This card gives the first cause of ageing that most scientists accept: a little damage escapes repair, and it adds up.",
+   "tier": "req"
   },
   {
    "concept": "Some parts of a body are replaced every few days and some are kept for life",
@@ -124,7 +128,8 @@
     }
    ],
    "art": "A body outline with different regions coloured by how old their cells are, from a few days in the gut to a whole life in the middle of the brain.",
-   "context": "This card shows that one body holds cells of many ages, which is why its parts do not age at one speed."
+   "context": "This card shows that one body holds cells of many ages, which is why its parts do not age at one speed.",
+   "tier": "opt"
   },
   {
    "concept": "Many cells die on purpose, in a tidy way, and this keeps a body in good shape",
@@ -151,7 +156,8 @@
     }
    ],
    "art": "A hand-shaped paddle with cells in the gaps between fingers drawn fading out, shown in three steps until the fingers stand apart.",
-   "context": "This card shows that a body is built and kept by the planned death of cells as well as by growth."
+   "context": "This card shows that a body is built and kept by the planned death of cells as well as by growth.",
+   "tier": "opt"
   },
   {
    "concept": "A badly damaged cell may stop dividing for good and stay where she is",
@@ -178,7 +184,8 @@
     }
    ],
    "art": "A tissue drawn as a street of cells, a few cells sitting still with small puffs of chemical drifting out, and neighbours turning pale.",
-   "context": "This card adds a second likely cause of ageing: cells who stop dividing and are not cleared away."
+   "context": "This card adds a second likely cause of ageing: cells who stop dividing and are not cleared away.",
+   "tier": "rec"
   },
   {
    "concept": "Cells recycle their own worn parts, and the recycling slows with age",
@@ -205,7 +212,8 @@
     }
    ],
    "art": "A cell with a worn part wrapped in a bubble moving towards a round recycling sac, where it breaks into small coloured pieces that float back out.",
-   "context": "This card adds a third cause of ageing: the clearing of worn parts inside cells slows down."
+   "context": "This card adds a third cause of ageing: the clearing of worn parts inside cells slows down.",
+   "tier": "rec"
   },
   {
    "concept": "Natural selection: a feature that helps a being leave young becomes more common",
@@ -220,7 +228,8 @@
    "perspectives": [],
    "one_view": "Natural selection was set out by Charles Darwin and Alfred Russel Wallace in 1858. It has been tested for more than 160 years and is one of the best-supported ideas in biology.",
    "art": "A field with an owl overhead and many mice, a few of them with slightly larger ears, shown across three generations with the large-eared mice becoming more common.",
-   "context": "This card explains natural selection, the idea needed to explain why ageing exists."
+   "context": "This card explains natural selection, the idea needed to explain why ageing exists.",
+   "tier": "req"
   },
   {
    "concept": "Harm that comes late in life is hardly tested by nature, so it stays",
@@ -235,7 +244,8 @@
    "perspectives": [],
    "one_view": "Most biologists accept that selection weakens late in life. Their disagreements are about what else matters, such as how a body spends its energy.",
    "art": "A bar chart of wild mice by age, tall at three months, tiny at one year and almost invisible at three years, with a small red mark at three years labelled 'harm that nobody tests'.",
-   "context": "This card gives the first reason nature leaves ageing in place."
+   "context": "This card gives the first reason nature leaves ageing in place.",
+   "tier": "req"
   },
   {
    "concept": "A body has a limited supply of energy, so more spent on having young can mean less spent on repair",
@@ -263,7 +273,8 @@
     }
    ],
    "art": "A pie of energy split between 'growing', 'repair' and 'young', shown for a mouse with a tiny repair slice and for a tortoise with a big repair slice.",
-   "context": "This card gives a second reason for ageing, and shows that scientists still disagree about how much it explains."
+   "context": "This card gives a second reason for ageing, and shows that scientists still disagree about how much it explains.",
+   "tier": "req"
   },
   {
    "concept": "A test on an island: opossums with no hunters aged more slowly",
@@ -286,7 +297,8 @@
     }
    ],
    "art": "Two maps side by side, a mainland with a hunting owl and a fox and a small island with none, and an opossum on each with a longer lifeline on the island.",
-   "context": "This card shows how scientists test an idea about ageing against the real world."
+   "context": "This card shows how scientists test an idea about ageing against the real world.",
+   "tier": "opt"
   },
   {
    "concept": "Bigger kinds of animals usually live longer, but birds, bats and people break the rule",
@@ -309,7 +321,8 @@
     }
    ],
    "art": "Three hearts of different sizes with beat counters, a mouse, an elephant and a person, each beside a running total that reaches about 0.6, 0.9 and 3 billion.",
-   "context": "This card gives a rule of thumb for how long different bodies live, and shows where the rule fails."
+   "context": "This card gives a rule of thumb for how long different bodies live, and shows where the rule fails.",
+   "tier": "opt"
   },
   {
    "concept": "Giant tortoises can live for more than a century, and a claim of great age needs a record",
@@ -332,7 +345,8 @@
     }
    ],
    "art": "A giant tortoise on grass with a small tag on the shell, and beside her a birth record, a photograph and a sheet of weights marked by year.",
-   "context": "This card shows how long tortoises live, and how scientists treat a claim of great age."
+   "context": "This card shows how long tortoises live, and how scientists treat a claim of great age.",
+   "tier": "rec"
   },
   {
    "concept": "Bowhead whales may live for more than two hundred years, and their age is read from clues",
@@ -355,7 +369,8 @@
     }
    ],
    "art": "A bowhead whale under Arctic ice with three small insets, an eye lens, a wax ear plug in layers and an old harpoon tip, each with an arrow to the whale.",
-   "context": "This card shows how scientists find the age of a long-lived animal whom nobody could follow from birth."
+   "context": "This card shows how scientists find the age of a long-lived animal whom nobody could follow from birth.",
+   "tier": "opt"
   },
   {
    "concept": "A whale has far more cells than a person, yet her cells go wrong no more often, and nobody fully knows why",
@@ -378,7 +393,8 @@
     }
    ],
    "art": "A whale and a mouse side by side with piles of cell-shaped dots, the whale's pile far taller, and a shield symbol beside each.",
-   "context": "This card gives an open puzzle about how large, long-lived bodies stay well."
+   "context": "This card gives an open puzzle about how large, long-lived bodies stay well.",
+   "tier": "opt"
   },
   {
    "concept": "Naked mole-rats and some bats live far longer than their size predicts",
@@ -401,7 +417,8 @@
     }
    ],
    "art": "A naked mole-rat and a small bat each next to a mouse of the same size, and a bar for each showing lifespan, the first two much longer than the mouse.",
-   "context": "This card gives two small animals who challenge the rule that small bodies live short lives."
+   "context": "This card gives two small animals who challenge the rule that small bodies live short lives.",
+   "tier": "opt"
   },
   {
    "concept": "A tree keeps adding new growth while old parts fall away, so a tree ages in her own way",
@@ -424,7 +441,8 @@
     }
    ],
    "art": "A banyan with several trunks and hanging roots beside a bristlecone pine on a rocky slope, each labelled with an age, and a rice plant beside them labelled 'five months'.",
-   "context": "This card shows that trees age in ways that are very different from the ways animals age."
+   "context": "This card shows that trees age in ways that are very different from the ways animals age.",
+   "tier": "opt"
   },
   {
    "concept": "With age, some abilities slow down and others keep growing",
@@ -447,7 +465,8 @@
     }
    ],
    "art": "A pair of lines on a graph, one for 'speed' falling gently with age and one for 'knowledge' rising, with a small picture of an elder teaching a child along the rising line.",
-   "context": "This card shows that ageing brings gains as well as losses."
+   "context": "This card shows that ageing brings gains as well as losses.",
+   "tier": "opt"
   },
   {
    "concept": "Elders hold knowledge that helps everyone around them, among elephants, orcas and people",
@@ -471,7 +490,8 @@
     }
    ],
    "art": "An elephant herd crossing a dry riverbed with the oldest female ahead, a small albatross on a nest beside an old ring on her leg, and a story circle of people under a tree.",
-   "context": "This card shows that elders carry useful knowledge in many kinds of beings."
+   "context": "This card shows that elders carry useful knowledge in many kinds of beings.",
+   "tier": "rec"
   },
   {
    "concept": "Ageism means treating a person as less able only because of their age",
@@ -495,7 +515,8 @@
     }
    ],
    "art": "A child holding an older person's hand while a speech bubble shows a kind question, with another bubble crossed out reading 'too old'.",
-   "context": "This card names a kind of unfairness, and gives the evidence that how we speak about age matters."
+   "context": "This card names a kind of unfairness, and gives the evidence that how we speak about age matters.",
+   "tier": "rec"
   },
   {
    "concept": "Caring for an older person means keeping them safe, strong, heard and in charge",
@@ -524,7 +545,8 @@
     }
    ],
    "art": "A bright home scene with an older person laughing with a child over a game, a walking stick in the corner, a night light in the passage and a grown-up writing a note.",
-   "context": "This card turns what the lesson has found into ways to care for the older people near you."
+   "context": "This card turns what the lesson has found into ways to care for the older people near you.",
+   "tier": "rec"
   },
   {
    "concept": "Can ageing be slowed? Scientists disagree about the aim, the methods and the limits",
@@ -551,7 +573,8 @@
     }
    ],
    "art": "A forked path with a signpost 'more years' on one fork and 'more good years' on the other, and a small researcher in a lab coat holding a lantern between them.",
-   "context": "This card shows how scientists argue about slowing ageing, and why the aim itself is debated."
+   "context": "This card shows how scientists argue about slowing ageing, and why the aim itself is debated.",
+   "tier": "opt"
   }
  ],
  "agreed": [

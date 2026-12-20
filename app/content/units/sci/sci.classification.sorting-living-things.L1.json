@@ -78,7 +78,8 @@
     }
    ],
    "context": "This card says what sorting is, and why scientists do it.",
-   "art": "A parent and a girl sitting on a floor mat, putting animal cards into two baskets."
+   "art": "A parent and a girl sitting on a floor mat, putting animal cards into two baskets.",
+   "tier": "req"
   },
   {
    "concept": "A good rule is one everyone can check",
@@ -101,7 +102,8 @@
     }
    ],
    "context": "This card says how to choose a sorting rule that works.",
-   "art": "A hen flapping up onto a low wall, and a bat flying past at dusk."
+   "art": "A hen flapping up onto a low wall, and a bat flying past at dusk.",
+   "tier": "req"
   },
   {
    "concept": "No two living beings are exactly the same",
@@ -124,7 +126,8 @@
     }
    ],
    "context": "This card is about what we found in the Leaf Twins experiment: even two leaves from one plant are different.",
-   "art": "Two pencil tracings of curry leaves side by side on white paper, with a small circle round the tip where they differ."
+   "art": "Two pencil tracings of curry leaves side by side on white paper, with a small circle round the tip where they differ.",
+   "tier": "rec"
   },
   {
    "concept": "Humans are animals, and we share groups with other animals",
@@ -147,7 +150,8 @@
     }
    ],
    "context": "This card is about where you belong when we sort animals.",
-   "art": "A boy standing in a chalk circle labelled with a drawing of two legs, next to a crow and a hen drawn in the same circle."
+   "art": "A boy standing in a chalk circle labelled with a drawing of two legs, next to a crow and a hen drawn in the same circle.",
+   "tier": "rec"
   }
  ],
  "agreed": [

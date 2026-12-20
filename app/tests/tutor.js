@@ -1,0 +1,503 @@
+// IAm teaching a unit by talking, with a stand-in for the AI that sends back scripted replies. It checks the plumbing:
+// the button, what IAm is told, how he marks parts done, what is remembered, and picking up in a later sitting.
+// (How well IAm teaches needs the real AI and a child.)   node app/tests/tutor.js http://127.0.0.1:8765/app.html
+const { chromium } = require("playwright");
+const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
+const ID = "sci.food.healthy-food.L1";
+(async () => {
+  const b = await chromium.launch(),
+    p = await (await b.newContext({ viewport: { width: 400, height: 860 } })).newPage(),
+    errs = [],
+    out = [];
+  p.on("pageerror", (e) => errs.push(e.message));
+  await p.goto(URL);
+  await p.waitForTimeout(300);
+  await p.fill("#lgPhone", "81234 56789");
+  await p.fill("#lgName", "S");
+  await p.click('[data-act="login"]');
+  await p.waitForTimeout(300);
+  await p.evaluate(() => {
+    Object.assign(S, { setup: true, child: "Liri", age: 6, board: "combined", subjects: ["sci"], levels: { sci: 1 } });
+    S.guide = { on: false };
+    S.tutorMute = true; // voice has its own test (tutorvoice.js)
+    ob = null;
+    render();
+  });
+  const ok = (name, v) => out.push(`${v ? "ok  " : "FAIL"} ${name}`);
+  const state = () =>
+    p.evaluate((id) => {
+      const D = fxSt().done[id] || {};
+      return {
+        done: Object.keys(D).filter((k) => k.startsWith("man:")),
+        mem: S.tutor?.units?.[id],
+        kid: S.tutor?.kid,
+        screen: document.querySelector("#fxTutor .fxmsgs")?.innerText,
+      };
+    }, ID);
+  // the AI stand-in: records what it was sent and answers from a list
+  const stub = (replies) =>
+    p.evaluate((replies) => {
+      window.SENT = [];
+      window.REPLIES = replies.map((r) => (r instanceof Object && !r.fail ? { wait: true, ...r } : r));
+      window.TAGGED = (r) => {
+        if (typeof r === "string") return { text: r };
+        if (!r) return { text: "" };
+        const k = r.kid || {};
+        return {
+          text: [
+            r.say !== undefined && "SAY: " + r.say,
+            r.done?.length && "DONE: " + r.done.join(" "),
+            r.wait && "WAIT: yes",
+            "SUM: " + (r.sum || ""),
+            "LIKES: " + (k.likes || []).join("; "),
+            "HARD: " + (k.hard || []).join("; "),
+            "STYLE: " + (k.style || ""),
+            "NOTES: " + (k.notes || []).join("; "),
+          ]
+            .filter(Boolean)
+            .join("\n"),
+        };
+      };
+      SAMPLE = async (prompt, opts) => {
+        SENT.push({ prompt: (opts?.context || "") + "\n" + prompt, opts });
+        const r = REPLIES.shift();
+        if (r instanceof Object && r.fail) throw Object.assign(new Error(r.fail), { code: r.fail });
+        return TAGGED(r);
+      };
+    }, replies);
+  const say = async (text) => {
+    await p.fill("#fxTutor textarea", text);
+    await p.click('#fxTutor [data-tut="send"]');
+    await p.waitForTimeout(250);
+  };
+
+  // 1. the button is on the unit's page; with AI locked it opens the Plus page, not a lesson
+  await p.evaluate((id) => fxOpen(id), ID);
+  await p.waitForTimeout(900);
+  ok("button on the unit page", !!(await p.$('#fxDlg [data-fx="tutor"]')));
+  await p.click('#fxDlg [data-fx="tutor"]');
+  await p.waitForTimeout(300);
+  ok("AI locked: the credits screen opens, no lesson", await p.evaluate(() => ui.sheet?.mode === "billing" && !TUT));
+  await p.evaluate(() => goBack());
+  await p.waitForTimeout(600);
+  await p.evaluate((id) => fxOpen(id), ID);
+  await p.waitForTimeout(900);
+
+  // 2. AI on: a first sitting asks the parent once, then IAm starts with the whole unit in front of him
+  await p.evaluate(() => (S.aiPlan = "on"));
+  const wait = (say, extra = {}) => ({ say, wait: true, move: { do: "stay" }, sum: "x", kid: {}, ...extra });
+  await stub([
+    wait("Hi {name}! Here's a puzzle. Is there water hiding inside a biscuit?", {
+      sum: "Started with the cucumber and biscuit puzzle.",
+      kid: { likes: ["space"], hard: [], style: "likes to guess first", notes: [] },
+    }),
+  ]);
+  await p.click('#fxDlg [data-fx="tutor"]');
+  await p.waitForTimeout(300);
+  ok("parent is told what is sent", /credit/.test((await state()).screen));
+  ok("nothing sent before the parent says Start", (await p.evaluate(() => SENT.length)) === 0);
+  await p.click('#fxTutor [data-tut="go"]');
+  await p.waitForTimeout(400);
+  let st = await state();
+  const first = await p.evaluate(() => SENT[0]);
+  ok("first reply shows, with the child's name filled in", /Hi Liri!/.test(st.screen));
+  ok("the name never goes to the AI", !/Liri/.test(first.prompt));
+  ok(
+    "the cheap model (Haiku), no second consent box",
+    first.opts.modelTier === "quick" && first.opts.consented === true,
+  );
+  ok("logged as the tutor", first.opts.log.kind === "tutor" && first.opts.log.place === "tutor:" + ID);
+  const order = await p.evaluate(() => TUT.flow.main.map((s) => s.id));
+  ok(
+    "the Main flow is the unit page's Main flow tab",
+    JSON.stringify(order) ===
+      JSON.stringify(
+        await p.evaluate(() => fxTabOrder(TUT.u, FXALL.sections, "main").map((i) => FXALL.sections[i].id)),
+      ),
+  );
+  const at = order.map((id) => first.prompt.indexOf("PART " + (order.indexOf(id) + 1) + " - " + id + ":"));
+  ok(
+    "every Main flow part is in the prompt, in order",
+    at.every((n, i) => n > 0 && (i === 0 || n > at[i - 1])),
+  );
+  ok(
+    "each part's own text is in full, not just its name",
+    await p.evaluate((pr) => TUT.flow.main.every((s) => pr.includes(tutText(s.id, 5000).slice(0, 80))), first.prompt),
+  );
+  ok(
+    "the optional parts are listed with what each is",
+    /OPTIONAL PARTS/.test(first.prompt) && /a1: The Feely Bag[^|]*\) - In this activity/.test(first.prompt),
+  );
+  ok(
+    "IAm is told to teach every part in order",
+    /Teach every Main flow part, fully, in the order listed/.test(first.prompt),
+  );
+  ok("remembers what the child likes", st.kid.likes.includes("space") && st.kid.style === "likes to guess first");
+
+  // 3. a side question that an optional part answers: IAm is handed that part's text
+  await stub([wait("Great question.")]);
+  await say("can we play the water keeper game");
+  const side = await p.evaluate(() => SENT[0].prompt);
+  ok("what they said is in the talk", /Child: can we play the water keeper/.test(side));
+  const ctxNow = await p.evaluate(() => SENT[0].opts.context);
+  ok(
+    "the unit goes as a separate part, the same on every turn, so the server can keep it",
+    ctxNow === first.opts.context && /PART 1 - /.test(ctxNow),
+  );
+  ok("what the child says is not in that kept part", !/water keeper/.test(ctxNow) && !/Child:/.test(ctxNow));
+
+  // 4. the parts IAm says he has finished are marked done, whatever they are, and the app knows
+  await stub([wait("You've got it.", { done: [order[0], order[1], "nonsense"], sum: "done two" })]);
+  await say("so water is inside food");
+  st = await state();
+  ok(
+    "parts he says are done are marked done",
+    st.done.includes("man:" + order[0]) && st.done.includes("man:" + order[1]),
+  );
+  ok("an id that is not in the unit is ignored", !st.done.includes("man:nonsense"));
+  await stub([wait("ok")]);
+  await say("what now");
+  const p2 = await p.evaluate(() => SENT[0].prompt);
+  ok("done parts are marked and their text is not sent again", /\[DONE\]/.test(p2));
+  ok("IAm is pointed at the next part to teach", new RegExp("The next part to teach is PART 3").test(p2));
+
+  // 4b. IAm keeps talking by himself until he needs an answer, up to a limit, and the child can cut in
+  const part = (t, w = false) => wait(t, { wait: w });
+  await stub([
+    part("Once upon a time."),
+    part("Then the pot."),
+    part("Then the rice."),
+    part("Now, what did the rice need?"),
+    part("never"),
+  ]);
+  await say("tell me the whole story");
+  await p.waitForTimeout(600);
+  let sent = await p.evaluate(() => SENT.map((x) => x.prompt));
+  ok("he carries on by himself until he asks something", sent.length === 4);
+  ok(
+    "a carry-on is not shown as something the child said",
+    /Carry straight on/.test(sent[1]) && !/Carry straight on/.test(sent[0]),
+  );
+  await stub([...Array.from({ length: 12 }, (_, i) => part("More story " + i)), part("Shall we go on?", true)]);
+  await say("more");
+  await p.waitForTimeout(1400);
+  sent = await p.evaluate(() => SENT.map((x) => x.prompt));
+  ok("there is no limit: he carries on until he needs an answer", sent.length === 13);
+  await p.evaluate(() => {
+    window.SENT = [];
+    let n = 0;
+    SAMPLE = async (prompt, o) => {
+      SENT.push((o?.context || "") + "\n" + prompt);
+      const k = n++;
+      await new Promise((r) => setTimeout(r, k === 0 ? 400 : 10));
+      return TAGGED({
+        say: k === 0 ? "OLD PIECE" : "Answer to the interruption.",
+        wait: true,
+        move: { do: "stay" },
+        sum: "x",
+        kid: {},
+      });
+    };
+    tutTurn("tell me");
+  });
+  await p.waitForTimeout(100);
+  await p.fill("#fxTutor textarea", "wait, why?");
+  await p.click('#fxTutor [data-tut="send"]');
+  await p.waitForTimeout(700);
+  const cut = await state();
+  ok(
+    "cutting in while he thinks: the old answer is dropped",
+    !/OLD PIECE/.test(cut.screen) && /Answer to the interruption/.test(cut.screen),
+  );
+  ok("and his next turn knows what they said", /Child: wait, why\?/.test(await p.evaluate(() => SENT[1])));
+
+  // 4c. replies with quotation marks (stories), plain text with no labels, and broken JSON are all still heard
+  await stub([
+    'SAY: Paati said, "come here, Kavya!" and Kavya ran.\nWAIT: yes\nSUM: story started',
+    "Just plain words with no labels at all, ok?",
+    '{"say": "She said "hello" and smiled", "wait": true, "sum": "x"}',
+  ]);
+  await say("tell it");
+  await say("and then");
+  await say("and then?");
+  await p.waitForTimeout(300);
+  const rough = (await state()).screen.split("tell it").pop();
+  ok("a story with quotation marks is shown whole", /Paati said, "come here, Kavya!" and Kavya ran\./.test(rough));
+  ok("a reply with no labels is still said", /Just plain words with no labels at all, ok\?/.test(rough));
+  ok("broken JSON is rescued, not lost", /She said "hello" and smiled/.test(rough));
+  ok("no lost my words message", !/lost my words/.test(rough));
+
+  // 4d. an empty answer is asked for again once, and words before the labels (or markdown labels) still count
+  await stub(["", "Second try worked, ok?"]);
+  await say("I don't know");
+  ok(
+    "an empty reply is asked for again",
+    (await state()).screen.includes("Second try worked") && (await p.evaluate(() => SENT.length)) === 2,
+  );
+  await stub(["Plain start of the reply, ok?\nSUM: something"]);
+  await say("hm");
+  ok("words before the labels are what he says", (await state()).screen.includes("Plain start of the reply"));
+  await stub(["**SAY:** Bold label here, ok?\n**WAIT:** yes"]);
+  await say("hm2");
+  ok(
+    "bold labels are read",
+    /Bold label here, ok\?/.test((await state()).screen) && !/\*\*/.test((await state()).screen),
+  );
+
+  // 5. a failing AI and an empty reply say so kindly
+  await stub([{ fail: "rate_limited" }]);
+  await say("hello");
+  st = await state();
+  ok(
+    "a failed call shows an error line",
+    /tomorrow|busy|try again|lot/i.test(st.screen.split("\n").slice(-1)[0] + st.screen),
+  );
+  await stub([""]);
+  await say("hello again");
+  ok("an empty reply asks to say it again", /say that again/.test((await state()).screen));
+
+  // 6. another sitting: closed, reopened (a new session of the app): IAm knows where they got to and what the child is like
+  await p.evaluate(() => document.getElementById("fxTutor").close());
+  const saved = await p.evaluate(() => JSON.stringify(S.tutor));
+  await p.evaluate(() => {
+    TUT = null;
+    FXALL = [];
+  });
+  await p.evaluate((id) => fxOpen(id), ID);
+  await p.waitForTimeout(700);
+  await stub([wait("Welcome back {name}.", { sum: "Back again." })]);
+  await p.click('#fxDlg [data-fx="tutor"]');
+  await p.waitForTimeout(300);
+  ok(
+    "a returning child is welcomed back",
+    /Welcome back/.test((await state()).screen) &&
+      /Carry on/.test(await p.evaluate(() => document.querySelector("#fxTutor [data-tut=go]").innerText)),
+  );
+  await p.click('#fxTutor [data-tut="go"]');
+  await p.waitForTimeout(400);
+  const back = await p.evaluate(() => SENT[0].prompt);
+  ok("IAm is told where they got to last time", /Where you got to last time: /.test(back));
+  ok("IAm is shown how the last sitting ended", /How that sitting ended:[\s\S]*You: /.test(back));
+  ok("IAm is told what the child likes", /They like: space/.test(back) && /likes to guess first/.test(back));
+  ok("parts done last time are still marked", /\[DONE\]/.test(back));
+  ok("memory is saved with the family's data", JSON.parse(saved).units[ID].turns >= 8);
+  ok(
+    "two devices' memories merge",
+    await p.evaluate(() => {
+      const m = mergeTutor(
+        { kid: { likes: ["a"], hard: [], notes: [], style: "" }, units: { x: { ts: 2, sum: "new" } } },
+        { kid: { likes: ["b"], hard: [], notes: [], style: "" }, units: { x: { ts: 1, sum: "old" }, y: { ts: 1 } } },
+      );
+      return m.units.x.sum === "new" && !!m.units.y && m.kid.likes.includes("a") && m.kid.likes.includes("b");
+    }),
+  );
+
+  // IAm offers the lesson when a unit opens, once for each unit while the app stays open
+  await p.evaluate(() => (S.tutorMute = false));
+  await p.evaluate(() => document.getElementById("fxTutor")?.close());
+  await p.waitForTimeout(600);
+  await p.evaluate((id) => (ui.tutOffered = new Set()) && fxOpen(id), ID);
+  await p.waitForTimeout(900);
+  ok(
+    "IAm offers the lesson in a cloud, and welcomes the child back",
+    await p.evaluate(() => /Welcome back/.test(document.querySelector(".tutoffer .fxm")?.innerText || "")),
+  );
+  ok(
+    "only the lion already on screen asks: no second one",
+    await p.evaluate(() => !document.querySelector(".tutoffer .iam") && !!document.getElementById("fxFab")),
+  );
+  await p.click('#fxDlg [data-fx="tutorno"]');
+  ok("Not now takes the cloud away", !(await p.$(".tutoffer")));
+  await p.evaluate((id) => fxOpen(id), ID);
+  await p.waitForTimeout(700);
+  ok("he does not ask again for the same unit", !(await p.$(".tutoffer")));
+  await p.evaluate((id) => (ui.tutOffered = new Set()) && fxOpen(id), ID);
+  await p.waitForTimeout(900);
+  await p.click('#fxDlg [data-fx="tutoryes"]');
+  await p.waitForTimeout(300);
+  ok(
+    "Yes opens the lesson",
+    await p.evaluate(() => document.getElementById("fxTutor").open && !document.querySelector(".tutoffer")),
+  );
+  // the running count of credits in the lesson
+  await p.evaluate(() => {
+    window.DK_PLATFORM = { plus: () => ({ tutorCredits: window.CR }) };
+    window.CR = 100;
+    TUT.from = undefined;
+    tutDraw();
+    window.CR = 97;
+    tutDraw();
+  });
+  ok(
+    "the lesson shows credits left and used",
+    (await p.evaluate(() => document.querySelector("#fxTutor .tutcr").innerText)) === "97 credits left · 3 used now",
+  );
+  // the plain IAm chat knows about the lessons
+  const recent = await p.evaluate((id) => {
+    S.tutor = { kid: { likes: ["space"], hard: [], style: "", notes: [] }, units: {} };
+    S.tutor.units[id] = {
+      ts: 5,
+      last: "2026-12-19",
+      sum: "Talked about biscuits and water.",
+      tail: [{ r: "ai", t: "So where did the water go?" }],
+    };
+    return tutRecent();
+  }, ID);
+  ok(
+    "the IAm chat is told about recent lessons",
+    /biscuits and water/.test(recent) && /where did the water go/.test(recent) && /newest first/.test(recent),
+  );
+  // where credits went
+  await p.evaluate(() => {
+    ui.usage = [
+      { kind: "tutor", place: "tutor:" + "sci.food.healthy-food.L1", credits: 3 },
+      { kind: "tutor", place: "tutor:" + "sci.food.healthy-food.L1", credits: 2 },
+      { kind: "iam", place: "", credits: 4 },
+      { kind: "voice", place: "speak", credits: 1.5 },
+    ];
+  });
+  const use = await p.evaluate(() => usageBody());
+  ok(
+    "credits are listed by lesson and by chat",
+    /6.5 AI Tutor credits and 4 AI credits used/.test(use) &&
+      /Chatting with IAm/.test(use) &&
+      /2 answers/.test(use) &&
+      /IAm's deep voice/.test(use),
+  );
+
+  // the AI Tutor part of the credits screen: two voices to hear and choose, a forecast for each, one top-up button
+  const card = await p.evaluate(() => {
+    window.UP = [];
+    window.PLAYED = [];
+    window.DK_PLATFORM = {
+      plus: () => ({
+        loaded: true,
+        credits: 5,
+        tutorCredits: 40,
+        tutorPacks: [{ credits: 50, inr: 150 }],
+        prices: [],
+        history: [],
+      }),
+      upgrade: async (o) => (UP.push(o.kind), true),
+    };
+    window.Audio = class {
+      constructor(src) {
+        PLAYED.push(src);
+      }
+      play() {
+        return Promise.resolve();
+      }
+      pause() {}
+    };
+    S.tutorPhone = false;
+    return tutorCard(window.DK_PLATFORM.plus());
+  });
+  ok(
+    "the AI Tutor card shows credits left, a forecast per voice and one top-up",
+    /40 left/.test(card) &&
+      /3 credits<\/b> \(about ₹9\)/.test(card) &&
+      /23 credits<\/b> \(about ₹69\)/.test(card) &&
+      (card.match(/data-act="tutorup"/g) || []).length === 1 &&
+      (card.match(/data-act="tutsample"/g) || []).length === 2,
+  );
+  await p.evaluate(() => {
+    ACT.tutchoose({ dataset: { v: "phone" } });
+    ACT.tutsample({ dataset: { v: "iam" } });
+    ACT.tutorup();
+  });
+  await p.waitForTimeout(300);
+  ok(
+    "choosing, hearing and topping up work",
+    await p.evaluate(() => S.tutorPhone === true && PLAYED[0] === "media/ui/iam-voice-hall.mp3" && UP[0] === "tutor"),
+  );
+  // IAm's deep voice comes in five styles; tapping one chooses it and plays its sample
+  const sty = await p.evaluate(() => {
+    PLAYED.length = 0;
+    ACT.tutstyle({ dataset: { s: "warm" } });
+    return [S.tutorStyle, PLAYED[0], tutStyle().rate, tutorCard(DK_PLATFORM.plus()).includes('data-s="deeper"')];
+  });
+  ok(
+    "a voice style can be chosen and heard",
+    sty[0] === "warm" && sty[1] === "media/ui/iam-voice-warm.mp3" && sty[2] === 0.8 && sty[3],
+  );
+  // the phone's voice: "Try another voice" moves to the next English voice, and the choice is kept
+  const vox = await p.evaluate(() => {
+    const V = [
+      { name: "B voice", lang: "en-US" },
+      { name: "A voice", lang: "en-IN" },
+      { name: "C voice", lang: "en-IN" },
+    ];
+    speechSynthesis.getVoices = () => V;
+    S.phoneVoice = "A voice";
+    _vv = null;
+    ACT.tutnextvoice();
+    return [S.phoneVoice, pickVoice().name];
+  });
+  ok("Try another voice goes to the next one and keeps it", vox[0] === "C voice" && vox[1] === "C voice");
+  // Woman / Man picks a voice by its name; the list picks any voice by name
+  const sex = await p.evaluate(() => {
+    const V = [
+      { name: "Veena", lang: "en-IN" },
+      { name: "Rishi", lang: "en-IN" },
+      { name: "Plain", lang: "en-US" },
+    ];
+    speechSynthesis.getVoices = () => V;
+    delete S.phoneVoice;
+    delete S.phoneGender;
+    _vv = null;
+    const w = pickVoice().name;
+    ACT.tutgender({ dataset: { g: "m" } });
+    const m = pickVoice().name;
+    ACT.tutgender({ dataset: { g: "f" } });
+    const f = pickVoice().name;
+    voxChoose("Plain");
+    const named = pickVoice().name;
+    // a phone whose voices have no sex in their names: Man lowers the pitch, and same-named voices stay apart
+    speechSynthesis.getVoices = () => [
+      { name: "English India", lang: "en-IN", voiceURI: "en-in-x-ena" },
+      { name: "English India", lang: "en-IN", voiceURI: "en-in-x-end" },
+    ];
+    delete S.phoneVoice;
+    _vv = null;
+    ACT.tutgender({ dataset: { g: "m" } });
+    const deep = voxUtter("hi").pitch;
+    voxTune("pitch", 0.8);
+    voxTune("rate", 0.9);
+    const tuned = voxUtter("hi");
+    voxTune("pitch", 0.6);
+    voxChoose("en-in-x-end");
+    const kept = pickVoice().voiceURI;
+    ACT.tutgender({ dataset: { g: "f" } });
+    return [
+      w,
+      m,
+      f,
+      named,
+      phoneVoiceChoice().includes('value="en-in-x-end"') &&
+        deep < 1 &&
+        tuned.pitch.toFixed(2) === "0.80" &&
+        tuned.rate.toFixed(2) === "0.90" &&
+        kept === "en-in-x-end" &&
+        voxUtter("hi").pitch > 1,
+    ];
+  });
+  ok(
+    "Woman and Man pick the voice, and the list picks one by name",
+    sex[0] === "Veena" && sex[1] === "Rishi" && sex[2] === "Veena" && sex[3] === "Plain" && sex[4],
+  );
+  // a lesson without AI Tutor credits sends the parent to the top-up instead of starting
+  await p.evaluate((id) => {
+    document.getElementById("fxTutor")?.close();
+    DK_PLATFORM.plus = () => ({ loaded: true, credits: 5, tutorCredits: 0, tutorPacks: [], prices: [], history: [] });
+    fxTutor(DATA.units[id]);
+  }, ID);
+  ok(
+    "no tutor credits: the credits screen opens",
+    await p.evaluate(() => !document.getElementById("fxTutor")?.open && ui.sheet?.mode === "billing"),
+  );
+
+  console.log(out.join("\n"));
+  console.log("errors", errs.length ? errs.join(" | ") : "none");
+  await b.close();
+  process.exit(out.some((l) => l.startsWith("FAIL")) || errs.length ? 1 : 0);
+})();

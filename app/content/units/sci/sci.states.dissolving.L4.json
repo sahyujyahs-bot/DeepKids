@@ -142,7 +142,8 @@
     }
    ],
    "art": "Three jars: salt in water, turmeric in oil and nail polish in remover, each with the words solute and solvent pointing to the right parts.",
-   "context": "This card explains the two parts of every solution, because the rest of the unit asks which solvent takes which solute."
+   "context": "This card explains the two parts of every solution, because the rest of the unit asks which solvent takes which solute.",
+   "tier": "req"
   },
   {
    "concept": "How strong a solution is: concentration",
@@ -165,7 +166,8 @@
     }
    ],
    "art": "A small cup and a big tumbler each with the same two salt dots, the small cup crowded and the tumbler spread out.",
-   "context": "This card explains what 'strong' and 'weak' mean for a solution, because the freezing and soda tests depend on how much is dissolved."
+   "context": "This card explains what 'strong' and 'weak' mean for a solution, because the freezing and soda tests depend on how much is dissolved.",
+   "tier": "req"
   },
   {
    "concept": "Three kinds of mixtures: solution, suspension and colloid",
@@ -188,7 +190,8 @@
     }
    ],
    "art": "Three glasses lit from the side by a torch: clear salt water with no beam, muddy water with a beam and mud at the bottom, and milk with a beam and nothing at the bottom.",
-   "context": "This card explains the three kinds of mixtures sorted in the Look, Torch and Wait activity."
+   "context": "This card explains the three kinds of mixtures sorted in the Look, Torch and Wait activity.",
+   "tier": "req"
   },
   {
    "concept": "Why water takes salt and sugar but not oil",
@@ -211,7 +214,8 @@
     }
    ],
    "art": "A zoomed-in water molecule with a red negative end and white positive ends, gripping a salt ion on one side and a sugar molecule on the other, with an oil molecule floating away.",
-   "context": "This card explains the rule 'like dissolves like', which you see at work in the Water or Oil test."
+   "context": "This card explains the rule 'like dissolves like', which you see at work in the Water or Oil test.",
+   "tier": "req"
   },
   {
    "concept": "Things that dissolve in oil",
@@ -234,7 +238,8 @@
     }
    ],
    "art": "A white plastic box with a yellow stain, a jar of warm oil with golden colour in it, and an arrow showing colour moving from the box to the oil.",
-   "context": "This card explains why turmeric and chilli colours go into oil in the Water or Oil test."
+   "context": "This card explains why turmeric and chilli colours go into oil in the Water or Oil test.",
+   "tier": "rec"
   },
   {
    "concept": "Why chilli burns and curd helps",
@@ -257,7 +262,8 @@
     }
    ],
    "art": "A grown-up with watering eyes holding a glass of water that is not helping, and a bowl of curd with a spoon beside it, with arrows showing the burn moving into the curd.",
-   "context": "This card explains why curd soothes a chilli burn better than water, using the idea that chilli heat dissolves in fat."
+   "context": "This card explains why curd soothes a chilli burn better than water, using the idea that chilli heat dissolves in fat.",
+   "tier": "rec"
   },
   {
    "concept": "Soap has one end for water and one for oil",
@@ -280,7 +286,8 @@
     }
    ],
    "art": "A greasy plate with tadpole-shaped soap molecules sticking their tails into a grease drop and their heads into the water.",
-   "context": "This card explains how soap lets oil and water mix, which you can see when you shake oil and water in a bottle with a drop of soap."
+   "context": "This card explains how soap lets oil and water mix, which you can see when you shake oil and water in a bottle with a drop of soap.",
+   "tier": "rec"
   },
   {
    "concept": "Gases dissolve in liquids too",
@@ -303,7 +310,8 @@
     }
    ],
    "art": "Two soda bottles being opened, a cold one with a gentle thread of bubbles and a warm one gushing foam, with dots showing gas leaving the liquid.",
-   "context": "This card explains the fizz test, in which a cold soda and a warm soda behave differently."
+   "context": "This card explains the fizz test, in which a cold soda and a warm soda behave differently.",
+   "tier": "rec"
   },
   {
    "concept": "Salt makes ice melt, and makes the mixture colder",
@@ -326,7 +334,8 @@
     }
    ],
    "art": "A pot of kulfi mixture sitting in a matka packed with ice and salt, with a thermometer in the ice reading far below zero.",
-   "context": "This card explains why salt on ice makes kulfi freeze, which you test in the Kulfi in a Bag experiment."
+   "context": "This card explains why salt on ice makes kulfi freeze, which you test in the Kulfi in a Bag experiment.",
+   "tier": "rec"
   },
   {
    "concept": "Cell skins: oil and water kept apart",
@@ -349,7 +358,8 @@
     }
    ],
    "art": "A zoomed-in cell skin as a double row of tadpole molecules, heads out in the water on both sides and tails together in the middle.",
-   "context": "This card links the oil and water rule to living cells, whose skins form by the same rule."
+   "context": "This card links the oil and water rule to living cells, whose skins form by the same rule.",
+   "tier": "opt"
   },
   {
    "concept": "Almost nothing is completely insoluble",
@@ -372,7 +382,8 @@
     }
    ],
    "art": "A cross-section of a limestone hill with raindrops sinking through it and a large cave below with stalactites hanging from the roof.",
-   "context": "This card is about the idea that even things we call insoluble dissolve a tiny bit, and what that can do over a very long time."
+   "context": "This card is about the idea that even things we call insoluble dissolve a tiny bit, and what that can do over a very long time.",
+   "tier": "rec"
   },
   {
    "concept": "The sea holds dissolved gas, as soda does",
@@ -395,7 +406,8 @@
     }
    ],
    "art": "Arrows of carbon dioxide going from the air into the surface of the sea, with a shelled snail and a coral below.",
-   "context": "This card applies the soda idea to the whole sea: gases dissolve in water, and more so when it is cold."
+   "context": "This card applies the soda idea to the whole sea: gases dissolve in water, and more so when it is cold.",
+   "tier": "opt"
   }
  ],
  "agreed": [

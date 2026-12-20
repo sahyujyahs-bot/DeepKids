@@ -108,7 +108,8 @@
     "Plastic in a drain does not rot, so every bag thrown in adds to the pile."
    ],
    "perspectives": [],
-   "art": "A balance scale: on one side, a small cloud of smoke and a rain cloud washing it away. On the other side, a huge cloud of smoke from many chimneys and vehicles, too heavy for the rain cloud to balance."
+   "art": "A balance scale: on one side, a small cloud of smoke and a rain cloud washing it away. On the other side, a huge cloud of smoke from many chimneys and vehicles, too heavy for the rain cloud to balance.",
+   "tier": "req"
   },
   {
    "concept": "Where air pollution comes from",
@@ -122,7 +123,8 @@
     "A building site next door leaves a grey layer on every window sill nearby."
    ],
    "perspectives": [],
-   "art": "A city scene with labels: a bus giving off black smoke, a building site with dust, a roadside rubbish fire, a factory chimney, and a kitchen window with cooking smoke."
+   "art": "A city scene with labels: a bus giving off black smoke, a building site with dust, a roadside rubbish fire, a factory chimney, and a kitchen window with cooking smoke.",
+   "tier": "req"
   },
   {
    "concept": "Indoor air: smoke inside the home",
@@ -136,7 +138,8 @@
     "Switching on the exhaust fan while cooking carries the smoke outside."
    ],
    "perspectives": [],
-   "art": "A kitchen in a flat with a pan sizzling on a gas stove, a thin haze rising, and an exhaust fan pulling it out through the wall."
+   "art": "A kitchen in a flat with a pan sizzling on a gas stove, a thin haze rising, and an exhaust fan pulling it out through the wall.",
+   "tier": "opt"
   },
   {
    "concept": "Tiny particles and your body",
@@ -150,7 +153,8 @@
     "People who walk to school along a busy road breathe more soot than those who walk along a quiet lane."
    ],
    "perspectives": [],
-   "art": "A side view of a child's head and chest, with arrows of air going in through the nose, big dust caught by nose hairs, smaller dust stuck in mucus, and a few tiny dots going down to the lungs."
+   "art": "A side view of a child's head and chest, with arrows of air going in through the nose, big dust caught by nose hairs, smaller dust stuck in mucus, and a few tiny dots going down to the lungs.",
+   "tier": "req"
   },
   {
    "concept": "Dust on leaves: a problem for the plant",
@@ -164,7 +168,8 @@
     "Banana and money plant leaves, which are smooth and waxy, shed water drops and dust quickly."
    ],
    "perspectives": [],
-   "art": "Two leaves side by side: one grey with dust and sunlight arrows bouncing off, one washed green after rain with sunlight going in."
+   "art": "Two leaves side by side: one grey with dust and sunlight arrows bouncing off, one washed green after rain with sunlight going in.",
+   "tier": "rec"
   },
   {
    "concept": "Making less smoke and dust",
@@ -177,7 +182,8 @@
     "A bus waiting at a signal with its engine switched off puffs no smoke while it waits."
    ],
    "art": "A kitchen with a gas stove and an open window, a compost pit with leaves, and a bus with its engine off at a red light.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Water and land pollution",
@@ -192,7 +198,8 @@
     "After festivals such as Ganesh Chaturthi in Maharashtra and Durga Puja in Kolkata, idols made of plaster of Paris and chemical paint dissolve slowly and leave waste in lakes and rivers. Clay idols do far less harm."
    ],
    "perspectives": [],
-   "art": "A cut-away picture: a rubbish heap on the ground, rain falling, dark water soaking down through soil to the groundwater, and a borewell pipe nearby."
+   "art": "A cut-away picture: a rubbish heap on the ground, rain falling, dark water soaking down through soil to the groundwater, and a borewell pipe nearby.",
+   "tier": "rec"
   },
   {
    "concept": "A dirty neighbourhood: litter, polythene and spit",
@@ -205,7 +212,8 @@
     "A heap of garbage near a tea stall draws flies all day."
    ],
    "art": "A street with a blocked drain full of polythene, a cow sniffing a bag and a clean dustbin beside it.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Noise pollution: sound that harms",
@@ -218,7 +226,8 @@
     "Music from a loudspeaker at midnight that keeps a baby, and her grandmother, awake."
    ],
    "art": "A busy road with horns drawn as jagged waves, and a child covering her ears.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Science and technology: help and harm",
@@ -240,7 +249,8 @@
      "who": "Many soil scientists and organic farmers",
      "explanation": "Too many chemicals harm the soil and the living beings in it over the years. Compost, cow dung manure and neem spray can do much of the same work with less harm."
     }
-   ]
+   ],
+   "tier": "rec"
   },
   {
    "concept": "How science shows our effect on the world",
@@ -253,7 +263,8 @@
     "A school measures the noise at the gate at 8 in the morning and at noon."
    ],
    "art": "A phone showing an AQI number, a sound meter, and a sticky card with a few specks.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Do house plants clean the air in a room?",
@@ -275,7 +286,8 @@
      "explanation": "A real room is not a sealed box. To clean the air as much as ordinary airflow through windows and doors does, a room would need to be packed with plants, far more than anyone keeps. Plants are good for people in other ways, but they are not an air filter."
     }
    ],
-   "art": "A small sealed glass box with one plant inside, next to a real living room with two pot plants and an open window with air arrows flowing through."
+   "art": "A small sealed glass box with one plant inside, next to a real living room with two pot plants and an open window with air arrows flowing through.",
+   "tier": "opt"
   }
  ],
  "agreed": [

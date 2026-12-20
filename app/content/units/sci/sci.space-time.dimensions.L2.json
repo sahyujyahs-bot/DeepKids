@@ -83,7 +83,8 @@
     "A kolam on the floor is made of flat shapes."
    ],
    "perspectives": [],
-   "art": "A square drawn on a slate next to a dice, with arrows showing two directions on the square and three on the dice."
+   "art": "A square drawn on a slate next to a dice, with arrows showing two directions on the square and three on the dice.",
+   "tier": "req"
   },
   {
    "concept": "Faces and edges of solids",
@@ -97,7 +98,8 @@
     "A ball has no flat faces at all."
    ],
    "perspectives": [],
-   "art": "A dice, a matchbox, a tumbler and a ball, with their flat faces shaded."
+   "art": "A dice, a matchbox, a tumbler and a ball, with their flat faces shaded.",
+   "tier": "req"
   },
   {
    "concept": "Inside every solid are flat slices",
@@ -111,7 +113,8 @@
     "A corner cut off a cube is a triangle."
    ],
    "perspectives": [],
-   "art": "A round potato cut into five slices, spread out in a row from small to big to small, with their traced circles below."
+   "art": "A round potato cut into five slices, spread out in a row from small to big to small, with their traced circles below.",
+   "tier": "rec"
   },
   {
    "concept": "A flat creature's world",
@@ -124,7 +127,8 @@
     "A ball passing through looks like a circle that grows and shrinks"
    ],
    "perspectives": [],
-   "art": "A small flat girl drawn on paper, inside a pencil circle, looking at a coin edge-on as a line."
+   "art": "A small flat girl drawn on paper, inside a pencil circle, looking at a coin edge-on as a line.",
+   "tier": "rec"
   },
   {
    "concept": "Is anything really flat?",
@@ -146,7 +150,8 @@
      "explanation": "Graphene is so thin that it behaves like a flat world. Tiny particles in it can move only along it and across it, not up. So they call it a 2D material."
     }
    ],
-   "art": "A pile of 100 sheets of paper next to a ruler showing 1 centimetre, and one single sheet seen from the side as a thin line."
+   "art": "A pile of 100 sheets of paper next to a ruler showing 1 centimetre, and one single sheet seen from the side as a thin line.",
+   "tier": "rec"
   }
  ],
  "agreed": [

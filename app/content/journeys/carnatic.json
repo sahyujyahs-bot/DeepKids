@@ -1,0 +1,3476 @@
+{
+ "id": "carnatic",
+ "name": "Carnatic music",
+ "for": [
+  "Music"
+ ],
+ "match": [
+  "carnatic",
+  "carnatic music",
+  "raga",
+  "raaga",
+  "sruti",
+  "tala",
+  "south indian music"
+ ],
+ "about": "Twelve sittings that take a child who loves Carnatic music through the whole system: why Sa is chosen and not fixed, the seven swaras and their twelve places, the number patterns of the first lessons, how exactly 72 parent scales come from three choices, what makes a raga, the counting of tala, the singing body, how a concert is planned and improvised, and the composers, the women musicians and the arguments that shaped the stage. Each sitting has something real to sing, clap, count or measure at home, starting with nothing but a voice and a steady hum, and adds pages to a book the child keeps.",
+ "sessions": [
+  {
+   "id": "sruti",
+   "n": 1,
+   "title": "Where is Sa?",
+   "question": "My teacher's Sa is lower than mine, and my friend's Sa is higher. So which one is the real Sa?",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Before a Carnatic singer sings one word, there is already a sound in the room: one long, steady hum from a tanpura or a sruti box. It does not stop until the concert ends. Every note of every song is sung against that hum. Today you need only your voice and one helper who can hum, and you find out what that steady sound is for.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fold",
+        "M8 56H112"
+       ],
+       [
+        "red",
+        "M8 56C16 56 18 44 26 44C34 44 34 30 44 30C54 30 54 48 64 48C72 48 74 22 84 22C94 22 96 40 104 44L112 56"
+       ],
+       [
+        "thin",
+        "M8 70H112"
+       ]
+      ],
+      "text": [
+       [
+        30,
+        64,
+        "the drone stays still"
+       ],
+       [
+        70,
+        14,
+        "the song moves"
+       ],
+       [
+        60,
+        77,
+        "time"
+       ]
+      ],
+      "caption": "A straight line for the drone, one steady note that never moves. A curving line above it for the song, which climbs and falls and comes back to the drone."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A steady hum and a song that moves",
+     "need": "Your voice, one helper who can hum, and a clock or someone to count seconds.",
+     "steps": [
+      {
+       "t": "Sit comfortably. Rest two fingers lightly on the front of your throat. Breathe in and hum 'mmm' on one easy note, not high and not low. Keep the note as still as you can until your breath runs out, while your helper counts the seconds. You will feel a buzz under your fingers."
+      },
+      {
+       "t": "Now your helper hums that same easy note and keeps it going, taking quick breaths when needed. This steady note is your drone. Over the drone, sing any song you know well, such as a lullaby or a rhyme, starting from the drone's note."
+      },
+      {
+       "t": "Ask your helper to hum a clearly higher note. Sing the same song again, starting from the new note. Is it still the same song?"
+      },
+      {
+       "t": "Last, both of you hum the same note. Your helper stays still. You slide your hum a tiny bit higher, very slowly, and then back. Listen for a slow wobble in the sound, 'wow, wow, wow', which fades when your two notes meet again. It can take a few tries to hear.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "fold",
+          "M8.0 22.0L9.7 17.9L11.5 15.3L13.2 15.3L14.9 17.9L16.7 22.0L18.4 26.1L20.1 28.7L21.9 28.7L23.6 26.1L25.3 22.0L27.1 17.9L28.8 15.3L30.5 15.3L32.3 17.9L34.0 22.0L35.7 26.1L37.5 28.7L39.2 28.7L40.9 26.1L42.7 22.0L44.4 17.9L46.1 15.3L47.9 15.3L49.6 17.9L51.3 22.0L53.1 26.1L54.8 28.7L56.5 28.7L58.3 26.1L60.0 22.0L61.7 17.9L63.5 15.3L65.2 15.3L66.9 17.9L68.7 22.0L70.4 26.1L72.1 28.7L73.9 28.7L75.6 26.1L77.3 22.0L79.1 17.9L80.8 15.3L82.5 15.3L84.3 17.9L86.0 22.0L87.7 26.1L89.5 28.7L91.2 28.7L92.9 26.1L94.7 22.0L96.4 17.9L98.1 15.3L99.9 15.3L101.6 17.9L103.3 22.0L105.1 26.1L106.8 28.7L108.5 28.7L110.3 26.1L112.0 22.0"
+         ],
+         [
+          "red",
+          "M8.0 22.0L9.7 17.3L11.5 15.0L13.2 16.3L14.9 20.5L16.7 25.5L18.4 28.7L20.1 28.4L21.9 24.8L23.6 19.8L25.3 15.9L27.1 15.2L28.8 17.9L30.5 22.7L32.3 27.2L34.0 29.0L35.7 27.2L37.5 22.7L39.2 17.9L40.9 15.2L42.7 15.9L44.4 19.8L46.1 24.8L47.9 28.4L49.6 28.7L51.3 25.5L53.1 20.5L54.8 16.3L56.5 15.0L58.3 17.3L60.0 22.0L61.7 26.7L63.5 29.0L65.2 27.7L66.9 23.5L68.7 18.5L70.4 15.3L72.1 15.6L73.9 19.2L75.6 24.2L77.3 28.1L79.1 28.8L80.8 26.1L82.5 21.3L84.3 16.8L86.0 15.0L87.7 16.8L89.5 21.3L91.2 26.1L92.9 28.8L94.7 28.1L96.4 24.2L98.1 19.2L99.9 15.6L101.6 15.3L103.3 18.5L105.1 23.5L106.8 27.7L108.5 29.0L110.3 26.7L112.0 22.0"
+         ],
+         [
+          "dark",
+          "M8.0 60.0L9.3 53.2L10.6 48.1L11.9 46.1L13.2 47.7L14.5 52.4L15.8 58.9L17.1 65.6L18.4 70.8L19.7 73.0L21.0 71.9L22.3 67.9L23.6 62.0L24.9 55.8L26.2 50.9L27.5 48.6L28.8 49.2L30.1 52.5L31.4 57.5L32.7 62.8L34.0 67.0L35.3 69.1L36.6 68.8L37.9 66.4L39.2 62.5L40.5 58.5L41.8 55.2L43.1 53.6L44.4 53.7L45.7 55.4L47.0 57.9L48.3 60.6L49.6 62.5L50.9 63.5L52.2 63.3L53.5 62.3L54.8 61.0L56.1 59.9L57.4 59.4L58.7 59.5L60.0 60.0L61.3 60.5L62.6 60.6L63.9 60.1L65.2 59.0L66.5 57.7L67.8 56.7L69.1 56.5L70.4 57.5L71.7 59.4L73.0 62.1L74.3 64.6L75.6 66.3L76.9 66.4L78.2 64.8L79.5 61.5L80.8 57.5L82.1 53.6L83.4 51.2L84.7 50.9L86.0 53.0L87.3 57.2L88.6 62.5L89.9 67.5L91.2 70.8L92.5 71.4L93.8 69.1L95.1 64.2L96.4 58.0L97.7 52.1L99.0 48.1L100.3 47.0L101.6 49.2L102.9 54.4L104.2 61.1L105.5 67.6L106.8 72.3L108.1 73.9L109.4 71.9L110.7 66.8L112.0 60.0"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          8,
+          "two notes, nearly the same"
+         ],
+         [
+          60,
+          77,
+          "together: loud, soft, loud"
+         ]
+        ],
+        "caption": "Two waves that are almost the same, drawn on top of each other. Below them, the two added together: the sound swells and fades, which is the wobble you hear."
+       }
+      }
+     ],
+     "record": [
+      {
+       "k": "humSecs",
+       "label": "Seconds you held one steady hum",
+       "unit": "s"
+      },
+      {
+       "k": "sameSong",
+       "label": "From the higher note, was it the same song? (yes or no)",
+       "unit": ""
+      },
+      {
+       "k": "wobble",
+       "label": "Did you hear the wobble? (yes, no or not sure)",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Yazhini is eight and her Sa is high. Her uncle Murugan's Sa is much lower. Their teacher, Kamala, has a Sa in between. Who has the correct Sa?",
+     "options": [
+      "The teacher, because she knows the most",
+      "The uncle, because low notes are the base",
+      "All three: each person chooses the Sa that suits their own voice"
+     ],
+     "answer": 2,
+     "why": "All three. In Carnatic music Sa is not one fixed note. It is the home note that each singer chooses to fit their own voice, and every other note is measured from it. If you guessed the teacher, that is a sensible guess: in a class everyone does sing at the teacher's Sa so that the voices match. But alone, each of the three would choose their own."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "wave",
+      "freq": [
+       1,
+       8,
+       2
+      ],
+      "amp": [
+       1,
+       10,
+       5
+      ]
+     },
+     "do": "Set the first slider to 2 and count the waves you can see. Now set it to 4 and count again. Then try 3. Last, move only the second slider.",
+     "see": "At 4 there are exactly twice as many waves in the same space as at 2. Two notes like that are a Sa and the next Sa above. At 3 there are one and a half times as many as at 2. That is a Sa and its Pa. The second slider makes the wave taller, which is loudness. It does not change the count, so it does not change the note.",
+     "wish": "A drone that the child can hear: one slider sets the Sa (a low hum that keeps sounding), and a second slider moves another note above it. The words show the ratio of the two (for example '3 to 2: Pa'), and the two waves are drawn one above the other so the child can see and hear when they lock together and when they wobble."
+    },
+    {
+     "type": "know",
+     "title": "Sa is a place you choose",
+     "text": "Every sound is something shaking. When you hum, two small folds in your throat shake, and they push the air in quick pulses. The number of shakes in one second is called the frequency. More shakes each second is a higher note. Fewer is a lower note.\n\nA piano or a harmonium has notes fixed at set frequencies. Carnatic music works another way. The singer picks one comfortable note and calls it Sa. That choice is called the sruti. Every other note is then found by its distance from Sa. This is why your song stayed the same song when you started from a higher hum: you kept all the distances and moved the whole song up together. What matters is how far each note is from Sa. That is called relative pitch.\n\nBecause everything hangs on Sa, the ear needs to hear Sa all the time. That is the job of the drone. A tanpura has four strings, usually one tuned to Pa, two to Sa, and one to the Sa below. They are plucked one after another, over and over, with no tune at all. A sruti box does the same job with reeds and air, and today many singers use a small electronic box or a phone.\n\nSingers name their Sa by counting the white keys of a harmonium. In Tamil this is called the kattai: 'one kattai' is the key called C, and 'five kattai' is G. Many women sing at about five or six, many men at about one or two, and children are often higher still. No kattai is better than another.\n\nThe wobble you listened for has a name: beats. When two notes are almost the same, their pushes on the air sometimes add up and sometimes cancel, so the sound swells and fades. The closer the notes, the slower the wobble. When it stops, the notes match. Musicians tune strings by listening for exactly this.",
+     "unit": "sci.sound.volume-and-pitch"
+    },
+    {
+     "type": "math",
+     "title": "Double it, and one and a half times",
+     "text": "Two distances from Sa are found the same way by musicians everywhere. The Sa above shakes exactly twice as fast as Sa. Pa shakes one and a half times as fast as Sa. So if you know Sa, you can work out both.",
+     "worked": [
+      {
+       "t": "Bhavani's Sa shakes 200 times each second. The Sa above her Sa:",
+       "eq": "200 × 2 = 400"
+      },
+      {
+       "t": "Half of 200 is 100. Her Pa is Sa and half of Sa again:",
+       "eq": "200 + 100 = 300"
+      },
+      {
+       "t": "Her brother Kabir's Sa is lower: 120 shakes each second. His upper Sa:",
+       "eq": "120 × 2 = 240"
+      },
+      {
+       "t": "His Pa:",
+       "eq": "120 + 60 = 180"
+      },
+      {
+       "t": "The numbers are different, but the pattern is the same: Sa, Pa and upper Sa are always like 2, 3 and 4.",
+       "eq": "200 : 300 : 400 = 120 : 180 : 240 = 2 : 3 : 4"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A singer's Sa shakes 160 times each second. How fast does her upper Sa shake? And her Pa?",
+       "a": "Upper Sa: 160 × 2 = 320. Pa: 160 + 80 = 240.",
+       "hint": "Double it. Then, for Pa, add half of 160 to 160."
+      },
+      {
+       "q": "The Sa below Sa shakes half as fast. If Sa is 220, what is the lower Sa?",
+       "a": "220 ÷ 2 = 110.",
+       "hint": "Halve it."
+      },
+      {
+       "q": "You held your hum for {humSecs} seconds. If your note shook 250 times each second, about how many shakes did your throat make in that one hum?",
+       "a": "Multiply 250 by your seconds. For 8 seconds it is 250 × 8 = 2,000 shakes.",
+       "hint": "250 for every second."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "The tanpura makers of Thanjavur and Miraj, and C. V. Raman",
+     "when": "The makers' craft is centuries old; Raman's paper is from 1921",
+     "where": "Thanjavur in Tamil Nadu, Miraj in Maharashtra, and Kolkata",
+     "text": "A tanpura does not sound like a guitar string. Each pluck blooms into a bright, buzzing ring that seems to hold many notes at once. The makers get this with two small things: a wide bridge with a gently curved top, and a piece of thread slipped between each string and the bridge. The string grazes the curved bridge as it shakes. Sliding the thread by a hair's width changes the whole sound. Thanjavur makers carve the body from jackfruit wood. Miraj makers use a large dried gourd. In 1921 the physicist C. V. Raman, working in Kolkata, published a short paper on the tanpura and the veena. He showed that the curved bridge is what gives these instruments their strong set of higher tones above the main note.",
+     "credit": "The curved bridge and the thread were worked out by craftspeople by ear, long before any physicist looked. Their names were not written down. Raman explained what they had already made."
+    },
+    {
+     "type": "open",
+     "q": "Why do Sa and Pa sound so settled together, while some other pairs of notes sound rough?",
+     "views": [
+      {
+       "who": "An old view, found among Greek thinkers who followed Pythagoras about 2,500 years ago, and in other old traditions",
+       "view": "Notes fit together when their numbers are simple, like 2 to 1 or 3 to 2. The simpler the numbers, the sweeter the pair."
+      },
+      {
+       "who": "Hermann von Helmholtz, a German scientist, in 1863",
+       "view": "Every note carries fainter, higher notes inside it. When two notes are played together and those higher notes fall close but not together, they make fast beats, and the ear hears roughness. Pairs like Sa and Pa have few such clashes."
+      },
+      {
+       "who": "Josh McDermott and others, in a study published in 2016",
+       "view": "They played pairs of notes to the Tsimane' people, who live in the Amazon forest in Bolivia and had heard very little Western music. The Tsimane' listeners rated the 'smooth' and the 'rough' pairs as equally pleasant. So what people enjoy seems to be learned, at least in part, from the music they grow up with."
+      },
+      {
+       "who": "Many researchers today",
+       "view": "The roughness is real and every ear can hear it. Whether it is liked or disliked is something each culture teaches. How much is ear and how much is habit is still being worked out."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Page 1 of your Carnatic book. Draw a long straight line for the drone, and above it draw the shape of the song you sang, going up and down. Write your three results. Then finish this sentence in your own words: 'Sa is not one fixed note because…'",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "swaras",
+   "n": 2,
+   "title": "Seven names, twelve places",
+   "question": "There are seven swaras. So why do people say there are twelve notes, and why are there sixteen names?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Sa Ri Ga Ma Pa Dha Ni. Seven short names, and after Ni comes Sa again, higher. You found last time that the upper Sa shakes twice as fast as Sa. Today you look at the space in between. Your voice can slide through that space without a single step, like a siren. Music picks out certain places to stand, and gives them names.",
+     "pic": {
+      "k": "draw",
+      "w": 100,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M30 6V76M70 6V76"
+       ],
+       [
+        "dark",
+        "M30 74.0H70"
+       ],
+       [
+        "thin",
+        "M30 68.5H70"
+       ],
+       [
+        "thin",
+        "M30 63.0H70"
+       ],
+       [
+        "thin",
+        "M30 57.5H70"
+       ],
+       [
+        "thin",
+        "M30 52.0H70"
+       ],
+       [
+        "thin",
+        "M30 46.5H70"
+       ],
+       [
+        "thin",
+        "M30 41.0H70"
+       ],
+       [
+        "dark",
+        "M30 35.5H70"
+       ],
+       [
+        "thin",
+        "M30 30.0H70"
+       ],
+       [
+        "thin",
+        "M30 24.5H70"
+       ],
+       [
+        "thin",
+        "M30 19.0H70"
+       ],
+       [
+        "thin",
+        "M30 13.5H70"
+       ],
+       [
+        "dark",
+        "M30 8.0H70"
+       ]
+      ],
+      "text": [
+       [
+        82,
+        75,
+        "Sa"
+       ],
+       [
+        82,
+        36,
+        "Pa"
+       ],
+       [
+        86,
+        9,
+        "upper Sa"
+       ],
+       [
+        14,
+        44,
+        "12 small steps"
+       ]
+      ],
+      "caption": "A ladder with a rung for Sa at the bottom, twelve small steps above it, and the upper Sa at the top. The rungs for Sa, Pa and upper Sa are drawn darker."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The siren, the steps and the name slips",
+     "need": "Your voice and a helper's drone hum, a sheet of paper, a pencil, a ruler and scissors.",
+     "steps": [
+      {
+       "t": "With your helper humming Sa, slide your voice smoothly up from Sa as far as is comfortable, like a siren, and back down. There are no steps at all. Your voice can stop anywhere."
+      },
+      {
+       "t": "Now sing up in steps: Sa, Ri, Ga, Ma, Pa, Dha, Ni, Sa, in any tune of these that you know. If you have not learnt one, ask someone at home who sings, or copy a recording. Count how many times your voice jumps to reach the upper Sa."
+      },
+      {
+       "t": "Draw a tall ladder with 13 rungs. Number them 1 to 13 from the bottom. Rung 1 is Sa and rung 13 is the upper Sa. That leaves twelve places, 1 to 12, before the pattern starts again."
+      },
+      {
+       "t": "Cut 16 small slips and write one name on each: Sa, R1, R2, R3, G1, G2, G3, M1, M2, Pa, D1, D2, D3, N1, N2, N3."
+      },
+      {
+       "t": "Place the slips on the rungs: Sa on 1. R1 on 2, R2 on 3, R3 on 4. G1 on 3, G2 on 4, G3 on 5. M1 on 6, M2 on 7. Pa on 8. D1 on 9, D2 on 10, D3 on 11. N1 on 10, N2 on 11, N3 on 12. Some rungs now hold two slips."
+      }
+     ],
+     "record": [
+      {
+       "k": "jumps",
+       "label": "Jumps your voice made from Sa up to the upper Sa",
+       "unit": "jumps"
+      },
+      {
+       "k": "twoNames",
+       "label": "Rungs that hold two slips",
+       "unit": "rungs"
+      },
+      {
+       "k": "slips",
+       "label": "Slips in all",
+       "unit": "slips"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Look at your ladder. Which two swaras have only one slip each, and so never change their place?",
+     "options": [
+      "Ri and Ga",
+      "Sa and Pa",
+      "Ma and Ni"
+     ],
+     "answer": 1,
+     "why": "Sa and Pa. Sa is home, and Pa is the note that sits most firmly against Sa (one and a half times as fast, as you worked out). These two have one place each. Ma has two places. Ri, Ga, Dha and Ni have three names each. If you chose Ma, you were close: Ma has fewer places than the other four."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Rung on the ladder",
+      "min": 1,
+      "max": 12,
+      "start": 1,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "Rung 1: Sa (Shadjam). Home. One name only."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "Rung 2: R1, Shuddha Rishabham. The lowest Ri, a small step above Sa."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "Rung 3: two names. R2 (Chatusruti Rishabham) or G1 (Shuddha Gandharam). Which name is used depends on the raga."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "Rung 4: two names. R3 (Shatsruti Rishabham) or G2 (Sadharana Gandharam)."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "Rung 5: G3, Antara Gandharam. The highest Ga."
+       },
+       {
+        "at": [
+         6,
+         6
+        ],
+        "say": "Rung 6: M1, Shuddha Madhyamam."
+       },
+       {
+        "at": [
+         7,
+         7
+        ],
+        "say": "Rung 7: M2, Prati Madhyamam. The higher Ma, right in the middle of the ladder."
+       },
+       {
+        "at": [
+         8,
+         8
+        ],
+        "say": "Rung 8: Pa (Panchamam). One name only."
+       },
+       {
+        "at": [
+         9,
+         9
+        ],
+        "say": "Rung 9: D1, Shuddha Dhaivatam."
+       },
+       {
+        "at": [
+         10,
+         10
+        ],
+        "say": "Rung 10: two names. D2 (Chatusruti Dhaivatam) or N1 (Shuddha Nishadam)."
+       },
+       {
+        "at": [
+         11,
+         11
+        ],
+        "say": "Rung 11: two names. D3 (Shatsruti Dhaivatam) or N2 (Kaisiki Nishadam)."
+       },
+       {
+        "at": [
+         12,
+         12
+        ],
+        "say": "Rung 12: N3, Kakali Nishadam. The highest Ni. One more small step and you are at the upper Sa, and everything repeats."
+       }
+      ]
+     },
+     "do": "Slide from 1 to 12, one rung at a time. Say each short name aloud. Stop at each rung that has two names.",
+     "see": "Sixteen names live on twelve rungs. Rungs 3, 4, 10 and 11 each carry two names. The sound at that rung is the same place on the ladder. The name tells you which job the note is doing in a raga: whether it is acting as the Ri or as the Ga, as the Dha or as the Ni."
+    },
+    {
+     "type": "know",
+     "title": "What the names say",
+     "text": "The seven swaras have long names: Shadjam, Rishabham, Gandharam, Madhyamam, Panchamam, Dhaivatam and Nishadam. Singers use the first sounds: Sa, Ri, Ga, Ma, Pa, Dha, Ni. Panchamam means 'the fifth', and Pa is the fifth swara. Madhyamam means 'the middle one'. Shadjam is usually explained as 'the one who gives birth to six', because the other six are found from Sa.\n\nBetween Sa and the upper Sa, Carnatic music uses twelve places. Sa and Pa are fixed. Ma has two places. Ri, Ga, Dha and Ni have three names each, but the top two places of Ri are the same as the bottom two of Ga, and the same happens with Dha and Ni. That is how sixteen names fit on twelve places.\n\nThe same seven names are used again higher and lower. The middle set is called madhya sthayi, the set above is tara sthayi, and the set below is mandra sthayi.\n\nA keyboard also has twelve keys from one note to the same note above, and the twelve places are close to those twelve keys. They are not exactly the same. A keyboard's steps are all made equal. A singer tunes each note by ear against the drone, and in many ragas a note is not held still at all but swings around its place. You will meet that in session 5.\n\nHere is what we know so far: twelve places is a very good map, and it is the one teachers use. It is still a map. What a singer's voice really does is richer than twelve dots, and people have argued for a long time about how to describe it.",
+     "unit": "sci.sound.music"
+    },
+    {
+     "type": "math",
+     "title": "Sixteen into twelve, and the numbers behind three notes",
+     "text": "First count the names, then find out why they fit. After that, use what you learnt in session 1 to find three notes from Sa with whole numbers.",
+     "worked": [
+      {
+       "t": "Names: Sa has 1, Ri 3, Ga 3, Ma 2, Pa 1, Dha 3, Ni 3.",
+       "eq": "1 + 3 + 3 + 2 + 1 + 3 + 3 = 16"
+      },
+      {
+       "t": "Four rungs hold two names each, so four names are 'extra'.",
+       "eq": "16 − 4 = 12"
+      },
+      {
+       "t": "Pa is often described as 3 shakes for every 2 of Sa. If Sa is 240:",
+       "eq": "240 ÷ 2 × 3 = 360"
+      },
+      {
+       "t": "The lower Ma (M1) is often described as 4 for every 3 of Sa:",
+       "eq": "240 ÷ 3 × 4 = 320"
+      },
+      {
+       "t": "The highest Ga (G3) is often described as 5 for every 4 of Sa:",
+       "eq": "240 ÷ 4 × 5 = 300"
+      },
+      {
+       "t": "So with Sa at 240, the notes Sa, G3, M1, Pa, upper Sa come out as:",
+       "eq": "240, 300, 320, 360, 480"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You counted {slips} slips and {twoNames} rungs with two slips. Take one from the other. What do you get, and what does that number mean?",
+       "a": "16 − 4 = 12: the number of different places on the ladder.",
+       "hint": "Each shared rung saves one place."
+      },
+      {
+       "q": "If Sa is 120, what is Pa (3 for every 2)? What is M1 (4 for every 3)?",
+       "a": "Pa: 120 ÷ 2 × 3 = 180. M1: 120 ÷ 3 × 4 = 160.",
+       "hint": "Divide by the bottom number first, then multiply."
+      },
+      {
+       "q": "From M1 up to Pa is one of the wider steps on the ladder. With Sa at 240, how many shakes apart are M1 and Pa?",
+       "a": "360 − 320 = 40.",
+       "hint": "Use the numbers in the worked steps."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "Swaras cut into rock",
+     "text": "The seven swara names are very old. The Natya Shastra, a Sanskrit book about theatre, dance and music put together roughly two thousand years ago, already names them. Old Tamil writing has its own seven names for the notes, beginning kural, tuttam, kaikkilai.\n\nAt Kudumiyanmalai, in Pudukkottai district of Tamil Nadu, a music lesson is cut into a rock face beside a temple. It sets out groups of swaras, four at a time, under seven headings, in letters of a style used around the 600s to 800s. A note at the end says a king who was a student of a teacher named Rudracharya had it made for the benefit of students. For a long time it was said to be the Pallava king Mahendravarman the First. Other scholars think a Pandya king is more likely, and the date is argued over too.\n\nOld books also link each swara to the call of an animal: the peacock for Sa, the bull for Ri, the goat for Ga, a water bird for Ma, the koel for Pa, the horse for Dha and the elephant for Ni. The lists are not the same in every book, and nobody measured the calls. It is a tradition and a way of remembering. It does tell us that people listened closely to the other animals who sing and call around them.",
+     "when": "About 2,000 years ago; the rock inscription about 1,200 to 1,400 years ago"
+    },
+    {
+     "type": "open",
+     "q": "Are there really 12 places in an octave, or 22, or more?",
+     "views": [
+      {
+       "who": "The Natya Shastra and later books such as Sarngadeva's Sangita Ratnakara (1200s)",
+       "view": "The space from Sa to the upper Sa is divided into 22 small steps called srutis, and each swara stands a set number of srutis from the one before."
+      },
+      {
+       "who": "Some modern musicians and scholars",
+       "view": "The 22 srutis can be given exact numbers, and a trained singer uses all 22, choosing a slightly higher or lower version of a note for each raga."
+      },
+      {
+       "who": "Arvindh Krishnaswamy, an engineer and musician who measured recordings of Carnatic musicians in the early 2000s",
+       "view": "In the recordings he studied he found twelve main places, not twenty-two fixed ones. Notes were bent and swung around those places far more than they were held on 22 exact points."
+      },
+      {
+       "who": "Many performers",
+       "view": "Counting fixed points misses what matters. In a raga a note is a movement, not a dot. The same Ga is sung differently in two ragas, and a number cannot hold that."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick or copy your ladder into your book with all 16 slips in place. Colour Sa and Pa in one colour, and the four rungs with two names in another. Underneath, write the sum that shows how 16 names fit on 12 places.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "varisai",
+   "n": 3,
+   "title": "The first lessons are number patterns",
+   "question": "Why do beginners sing the same swaras again and again in different orders, and how many orders are there?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A child's first Carnatic lessons have no songs. They are rows of swaras: s r g m p d n S, and then the same notes in twos, in zigzags and in little groups that climb like stairs. They are called sarali varisai, janta varisai and alankaras. Look at them the way a mathematician would. Each one is a pattern made by a rule. Today you sing some, and then you count how many are possible.",
+     "pic": {
+      "k": "draw",
+      "w": 124,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M10 66H110"
+       ],
+       [
+        "dark",
+        "M11.8 60a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+       ],
+       [
+        "fill",
+        "M19.8 55a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+       ],
+       [
+        "fill",
+        "M43.8 50a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+       ],
+       [
+        "fill",
+        "M51.8 45a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+       ],
+       [
+        "dark",
+        "M67.8 40a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+       ],
+       [
+        "fill",
+        "M75.8 35a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+       ],
+       [
+        "fill",
+        "M99.8 30a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+       ],
+       [
+        "dark",
+        "M107.8 25a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0Z"
+       ]
+      ],
+      "text": [
+       [
+        14,
+        74,
+        "s"
+       ],
+       [
+        22,
+        74,
+        "r"
+       ],
+       [
+        46,
+        74,
+        "g"
+       ],
+       [
+        54,
+        74,
+        "m"
+       ],
+       [
+        70,
+        74,
+        "p"
+       ],
+       [
+        78,
+        74,
+        "d"
+       ],
+       [
+        102,
+        74,
+        "n"
+       ],
+       [
+        112,
+        74,
+        "S"
+       ],
+       [
+        34,
+        30,
+        "1, 3, 1"
+       ],
+       [
+        92,
+        10,
+        "1, 3, 1"
+       ],
+       [
+        60,
+        18,
+        "2 in the middle"
+       ]
+      ],
+      "caption": "Eight dots climbing from Sa to the upper Sa in the raga Mayamalavagowla. The gaps between the dots are 1, 3, 1, then 2, then 1, 3, 1 small steps."
+     }
+    },
+    {
+     "type": "try",
+     "title": "One pattern, three speeds, and every order of three",
+     "need": "Your voice, your hands for clapping, three slips of paper and a pencil. Your ladder from session 2.",
+     "steps": [
+      {
+       "t": "Clap a slow, even beat, 8 claps, again and again. On each clap sing or say one swara: s r g m p d n S. Then come down on the next 8 claps: S n d p m g r s. (A capital S here means the upper Sa.) This is the first sarali varisai."
+      },
+      {
+       "t": "Keep the claps exactly as slow. Now fit two swaras into every clap. The way up takes only 4 claps, and up and down together take 8."
+      },
+      {
+       "t": "Same claps again. Fit four swaras into every clap. Go as far as you can without the claps speeding up. This is hard, and it is meant to be."
+      },
+      {
+       "t": "A janta varisai says each swara twice, with a small push on the second: s s r r g g m m, p p d d n n S S. Try it at the first speed."
+      },
+      {
+       "t": "Now the counting. Write s, r and g on three slips. Lay them in a row in every different order you can find, and sing each order. Write each one down so that you do not count any twice."
+      }
+     ],
+     "record": [
+      {
+       "k": "orders3",
+       "label": "Different orders of s, r and g you found",
+       "unit": "orders"
+      },
+      {
+       "k": "topSpeed",
+       "label": "Fastest speed you could keep steady (1, 2 or 4 swaras to a clap)",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "With three slips there are 6 orders. You add a fourth slip, m. How many orders of s, r, g, m are there?",
+     "options": [
+      "8",
+      "12",
+      "24"
+     ],
+     "answer": 2,
+     "why": "24. Each of your 6 orders of three slips can take the new slip in 4 different places: at the front, in either of the two gaps, or at the end. So there are 6 × 4 = 24. Many people guess 8, because one more slip feels like a little more. In this kind of counting, each new slip multiplies."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Swaras sung on each clap",
+      "min": 1,
+      "max": 3,
+      "start": 1,
+      "unit": "speed",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "First speed. 1 swara to a clap. A cycle of 8 claps holds 8 swaras: s r g m p d n S."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "Second speed. 2 swaras to a clap. The same 8 claps now hold 16 swaras: up and down once."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "Third speed. 4 swaras to a clap. The same 8 claps hold 32 swaras: up and down twice."
+       }
+      ]
+     },
+     "do": "Slide through the three speeds. Before you read the words each time, work out how many swaras fit into 8 claps.",
+     "see": "The claps never change. Only the number of swaras inside each clap changes, and it doubles each time: 1, 2, 4. Singers practise every exercise in all three speeds, so that the beat stays in the hands while the voice moves faster."
+    },
+    {
+     "type": "know",
+     "title": "Why the first raga is Mayamalavagowla",
+     "text": "These exercises are taught in one raga, Mayamalavagowla. On your ladder its notes are Sa, R1, G3, M1, Pa, D1, N3: rungs 1, 2, 5, 6, 8, 9, 12, and then 13 for the upper Sa.\n\nCount the gaps between the rungs: 1, 3, 1, then 2, then 1, 3, 1. The lower half, Sa to Ma, has the same shape as the upper half, Pa to Sa. And the whole row of gaps reads the same forwards and backwards. Many teachers say this evenness helps a beginner: the small steps sit right next to Sa and Pa, the two notes of the drone, so the ear can check them easily.\n\nThe exercises come in an order. Sarali varisai are plain rows and simple turns. Janta varisai double every swara. Alankaras are short shapes that climb the scale one rung at a time, such as s r g m, then r g m p, then g m p d. There are seven main alankaras, one for each of seven kinds of tala, so that a learner practises counting and singing together.\n\nRepeating a pattern changes the singer. Each time a movement is repeated, the pathways in the brain and the muscles of the throat that make it work a little more smoothly. After many repeats the pattern needs less attention, and attention is free for the next thing. Athletes, dancers and people learning to write letters use the same fact.",
+     "unit": "sci.mind.thinking-and-memory"
+    },
+    {
+     "type": "math",
+     "title": "Counting every order",
+     "text": "To count the orders of some swaras, think of filling places one at a time. For the first place you can choose any swara. For the next place there is one fewer to choose from. Multiply the choices.",
+     "worked": [
+      {
+       "t": "Three swaras, s r g. First place: 3 choices. Second: 2 left. Third: 1 left.",
+       "eq": "3 × 2 × 1 = 6"
+      },
+      {
+       "t": "Four swaras.",
+       "eq": "4 × 3 × 2 × 1 = 24"
+      },
+      {
+       "t": "Five swaras.",
+       "eq": "5 × 24 = 120"
+      },
+      {
+       "t": "All seven swaras.",
+       "eq": "7 × 6 × 5 × 4 × 3 × 2 × 1 = 5,040"
+      },
+      {
+       "t": "A climbing alankara takes groups of 4 from the 8 notes s r g m p d n S. The first group starts on s, the last one must start on p.",
+       "eq": "8 − 4 + 1 = 5 groups"
+      },
+      {
+       "t": "The gaps in Mayamalavagowla add up to the whole ladder.",
+       "eq": "1 + 3 + 1 + 2 + 1 + 3 + 1 = 12"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You found {orders3} orders of three slips. How many should there be? If you found fewer, which ones are missing?",
+       "a": "6: srg, sgr, rsg, rgs, gsr, grs.",
+       "hint": "Start two with s, two with r, two with g."
+      },
+      {
+       "q": "At third speed, 4 swaras fit in a clap. How many swaras fit in 2 cycles of 8 claps?",
+       "a": "4 × 8 = 32 in one cycle, so 64 in two.",
+       "hint": "First find one cycle."
+      },
+      {
+       "q": "An alankara climbs in groups of 3 (s r g, r g m, …) through the 8 notes s to S. How many groups?",
+       "a": "8 − 3 + 1 = 6 groups: the last is d n S.",
+       "hint": "On which note must the last group start?"
+      },
+      {
+       "q": "If you sang one order of the seven swaras every 5 seconds without stopping, 5,040 orders would take 25,200 seconds. How many hours is that?",
+       "a": "25,200 ÷ 60 = 420 minutes, and 420 ÷ 60 = 7 hours.",
+       "hint": "Seconds to minutes, then minutes to hours."
+      }
+     ],
+     "unit": "math.patterns.number-patterns"
+    },
+    {
+     "type": "people",
+     "who": "Purandara Dasa, and the first teachers whose names nobody wrote down",
+     "when": "Purandara Dasa lived from about 1484 to 1564",
+     "where": "The Vijayanagara kingdom, in and around Hampi in today's Karnataka",
+     "text": "Purandara Dasa was a singer-saint who composed a very large number of songs in Kannada, in words that ordinary people could follow. Tradition says it was he who set out the order of lessons still used today: sarali varisai, janta varisai, alankaras, then small songs called gitams, and that he chose Mayamalavagowla for the start. For this he is called Sangita Pitamaha, the grandfather of Carnatic music. Nearly every Carnatic musician alive has begun with these same rows of swaras.",
+     "credit": "We have no paper from his own time that shows him writing these exercises. The credit rests on a tradition handed from teacher to student, and scholars treat it as likely, not proved. Also, for most children the first teacher has been a mother, a grandmother or a neighbourhood music teacher, very often a woman, who taught these lessons for years. Those teachers are almost never named in the histories."
+    },
+    {
+     "type": "history",
+     "title": "A table of 5,040 orders, about 800 years ago",
+     "text": "You worked out that seven swaras can be put in 5,040 orders. Sarngadeva got there long ago. He wrote a great Sanskrit book on music, the Sangita Ratnakara, in the 1200s at Devagiri, the fort city now called Daulatabad in Maharashtra. His family had come there from Kashmir.\n\nIn it he sets out every order of the swaras, and gives a number table called the khandameru. With the table, a reader can take any number from 1 to 5,040 and find which order of swaras stands at that place in the list, or take an order and find its number, without writing out the whole list.\n\nIndian scholars of poetry had done this kind of counting even earlier, for patterns of long and short syllables. Musicians and poets were doing what is now called combinatorics, the maths of counting arrangements, as part of their own work.",
+     "when": "The 1200s"
+    },
+    {
+     "type": "open",
+     "q": "Should every beginner start with the same exercises in Mayamalavagowla?",
+     "views": [
+      {
+       "who": "Teachers who keep the traditional order",
+       "view": "The order has worked for centuries. Plain exercises build a steady sruti, a sure beat and a strong voice before words and feelings are added. Songs come easily afterwards."
+      },
+      {
+       "who": "Teachers who begin with songs",
+       "view": "Children fall in love with songs, not with drills. Start with small songs and bring in the exercises beside them, so that nobody gives up in the first months."
+      },
+      {
+       "who": "Teachers who begin in another raga",
+       "view": "Some begin with Shankarabharanam, whose notes are close to the scale used in much film and school music, because children already have it in their ears. Muthuswami Dikshitar wrote about forty small pieces in it, the nottuswarams, set to tunes he had heard played by European bands, and some teachers use these for beginners."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write out the first sarali varisai and one janta varisai in your book. Then invent a pattern of your own with a rule, using only s r g m p (for example 'two up, one back'). Write the rule in words, write the pattern, and sing it at first and second speed.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "mela",
+   "n": 4,
+   "title": "How seventy-two comes from three choices",
+   "question": "People say there are exactly 72 parent ragas. Why 72, and not 70 or 100?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at your ladder from session 2. To build a full scale you must pick one Ri, one Ga, one Ma, one Dha and one Ni. Sa and Pa are already fixed. That is all a parent scale is: a set of choices. About 370 years ago a scholar in Thanjavur counted every possible set and got 72. Today you count them yourself and check his answer.",
+     "pic": {
+      "k": "draw",
+      "w": 124,
+      "h": 80,
+      "items": [
+       [
+        "dark",
+        "M6 30H20V42H6Z"
+       ],
+       [
+        "paper",
+        "M32 30H54V42H32Z"
+       ],
+       [
+        "paper",
+        "M64 30H80V42H64Z"
+       ],
+       [
+        "dark",
+        "M88 30H94V42H88Z"
+       ],
+       [
+        "paper",
+        "M100 30H122V42H100Z"
+       ],
+       [
+        "thin",
+        "M20 36H32M54 36H64M80 36H88M94 36H100"
+       ]
+      ],
+      "text": [
+       [
+        13,
+        26,
+        "Sa"
+       ],
+       [
+        43,
+        26,
+        "Ri, Ga"
+       ],
+       [
+        72,
+        26,
+        "Ma"
+       ],
+       [
+        91,
+        26,
+        "Pa"
+       ],
+       [
+        111,
+        26,
+        "Dha, Ni"
+       ],
+       [
+        43,
+        52,
+        "6 ways"
+       ],
+       [
+        72,
+        52,
+        "2 ways"
+       ],
+       [
+        111,
+        52,
+        "6 ways"
+       ],
+       [
+        62,
+        70,
+        "6 × 2 × 6 = ?"
+       ]
+      ],
+      "caption": "A row of boxes for a scale. Sa and Pa are dark because they are fixed. The Ri and Ga box can be filled in 6 ways, the Ma box in 2 ways, and the Dha and Ni box in 6 ways."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Two caps on four rungs",
+     "need": "Paper, a pencil, and two small things of different colours, such as two bottle caps or two buttons.",
+     "steps": [
+      {
+       "t": "Draw four boxes in a row and number them 2, 3, 4, 5. These are the four rungs between Sa and Ma on your ladder, where Ri and Ga live."
+      },
+      {
+       "t": "One cap is Ri and the other is Ga. The rule of a parent scale: Ri must sit on a lower rung than Ga. They can never share a rung, and Ga can never be below Ri."
+      },
+      {
+       "t": "Find every way to place the two caps that keeps the rule. Write each one as a pair of rung numbers, such as (2, 3). Keep going until you are sure there are no more."
+      },
+      {
+       "t": "The rungs between Pa and the upper Sa are 9, 10, 11, 12. Dha and Ni live there, with the same rule: Dha below Ni. How many ways for them? You should not need the caps this time."
+      },
+      {
+       "t": "Ma can be on rung 6 or rung 7. Choose one Ri and Ga pair, one Ma and one Dha and Ni pair, and write out the seven rungs of your scale. You have just built one of the parent scales."
+      }
+     ],
+     "record": [
+      {
+       "k": "pairs",
+       "label": "Ways you found to place Ri and Ga",
+       "unit": "ways"
+      },
+      {
+       "k": "myScale",
+       "label": "The rungs of the scale you built (for example 1 2 5 6 8 9 12)",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "There are 6 ways to place Ri and Ga, 2 ways to choose Ma, and 6 ways to place Dha and Ni. How many different full scales is that?",
+     "options": [
+      "6 + 2 + 6 = 14",
+      "6 × 6 = 36",
+      "6 × 2 × 6 = 72"
+     ],
+     "answer": 2,
+     "why": "72. Every one of the 6 Ri and Ga pairs can go with every one of the 6 Dha and Ni pairs. That makes 36 scales. Each of those 36 can be sung with the lower Ma or with the higher Ma, which doubles it. If you added and got 14, you counted the choices themselves. To count whole scales you multiply, because each choice is combined with all the others."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "🎵",
+      "total": 36,
+      "pick": "Each note is one scale with the lower Ma. Cross them off six at a time: one row for each Ri and Ga pair."
+     },
+     "do": "Tap the notes off in rows of six, saying the Ri and Ga pair for each row: (2,3), (2,4), (2,5), (3,4), (3,5), (4,5). When all 36 are gone, say what you would have to do to reach 72.",
+     "see": "Six rows of six make 36. That is every scale with the lower Ma. Do the whole thing once more with the higher Ma and you have 36 + 36 = 72. The scales are numbered in just this order: 1 to 36 use the lower Ma and 37 to 72 use the higher Ma.",
+     "wish": "A melakarta builder: the child taps one Ri and Ga pair, one Ma and one Dha and Ni pair on a picture of the ladder. The seven chosen rungs light up, and the scale's number (1 to 72) and its name appear, and the scale is played if sound is possible. A grid of 72 small squares fills in as the child finds each one."
+    },
+    {
+     "type": "know",
+     "title": "The rules, and a number for every scale",
+     "text": "A parent scale is called a melakarta, or mela for short. The rules are few. A mela has all seven swaras. The swaras come in order going up, and in the same order coming down. Sa and Pa are fixed. Each of the others is chosen from its places on the ladder.\n\nRi and Ga share four rungs, and Ri must be lower. You found the six pairs. In swara names they are R1 G1, R1 G2, R1 G3, R2 G2, R2 G3 and R3 G3. Dha and Ni work the same way: D1 N1, D1 N2, D1 N3, D2 N2, D2 N3 and D3 N3.\n\nThe 72 are set out in a fixed order, so every mela has a number. They are grouped in twelve sets of six, called chakras. Inside one chakra the Ri and Ga pair stays the same and the Dha and Ni pair changes. Melas 1 to 36 use M1 and melas 37 to 72 use M2.\n\nYou already know one: Mayamalavagowla, the raga of the first lessons, is mela number 15. Shankarabharanam is 29, and Kalyani is 65. Those two differ in one note only, the Ma, which is why their numbers are exactly 36 apart.\n\nA mela is a set of seven notes. It is not yet music. From each mela come many other ragas, called janya ragas, 'born' ragas, which may leave notes out, take a zigzag path or use a note in a special way. You will meet them in the next session."
+    },
+    {
+     "type": "math",
+     "title": "Finding a mela's number",
+     "text": "Give the six pairs the numbers 1 to 6 in the order you found them. Then any mela's number can be worked out from its three choices.",
+     "worked": [
+      {
+       "t": "Why 6 pairs and not 9? Ri has 3 names and Ga has 3 names, so there are 9 pairings. But three of them break the rule (R2 with G1 is the same rung; R3 with G1 and R3 with G2 put Ri on or above Ga).",
+       "eq": "3 × 3 − 3 = 6"
+      },
+      {
+       "t": "Another way to see 6: choose 2 rungs out of 4. The lower one must be Ri, so the order is decided for you.",
+       "eq": "(4 × 3) ÷ 2 = 6"
+      },
+      {
+       "t": "All the melas.",
+       "eq": "6 × 6 × 2 = 72"
+      },
+      {
+       "t": "The rule for the number: take one from the Ri and Ga pair's number, multiply by 6, and add the Dha and Ni pair's number. Add 36 more if Ma is M2."
+      },
+      {
+       "t": "Mayamalavagowla: R1 G3 is pair 3. D1 N3 is pair 3. Ma is M1.",
+       "eq": "(3 − 1) × 6 + 3 = 15"
+      },
+      {
+       "t": "Shankarabharanam: R2 G3 is pair 5. D2 N3 is pair 5. Ma is M1.",
+       "eq": "(5 − 1) × 6 + 5 = 29"
+      },
+      {
+       "t": "Kalyani: the same pairs with M2.",
+       "eq": "29 + 36 = 65"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You found {pairs} ways to place Ri and Ga. Does that match the sum 3 × 3 − 3?",
+       "a": "Yes, both give 6: (2,3), (2,4), (2,5), (3,4), (3,5), (4,5).",
+       "hint": "List them starting with the lowest Ri."
+      },
+      {
+       "q": "Kharaharapriya has R2 G2 (pair 4), D2 N2 (pair 4) and M1. What is its number?",
+       "a": "(4 − 1) × 6 + 4 = 22.",
+       "hint": "Three sixes, and four more."
+      },
+      {
+       "q": "Mela number 1 is called Kanakangi. Which Ri, Ga, Ma, Dha and Ni must it have?",
+       "a": "The first pair each time and the lower Ma: R1 G1 M1 D1 N1. Every chosen note sits as low as the rules allow.",
+       "hint": "Pair 1, pair 1, M1."
+      },
+      {
+       "q": "Some melas use a pair where the two notes sit on next-door rungs at the very bottom or the very top: R1 G1, R3 G3, D1 N1 or D3 N3. A mela with none of these has only 4 choices for Ri and Ga and 4 for Dha and Ni. How many melas have none, and how many have at least one?",
+       "a": "4 × 4 × 2 = 32 have none. 72 − 32 = 40 have at least one.",
+       "hint": "Multiply the smaller numbers of choices, then take away from 72."
+      }
+     ],
+     "unit": "math.logic.puzzles"
+    },
+    {
+     "type": "know",
+     "title": "A number hidden in a name",
+     "text": "How does a musician remember which number goes with which mela? The names carry the answer in a code, an old Indian way of writing numbers with letters called katapayadi.\n\nIn this code each consonant stands for a digit. Ka is 1, kha is 2, ga is 3. Pa is 1, ma is 5. Ya is 1, ra is 2, sa is 7, ha is 8. The vowels joined to a letter do not count. To read a mela's number, take the first two syllables of its name, turn each into its digit, and then swap the two digits round.\n\nMayamalavagowla: Ma is 5, ya is 1. That gives 5 and 1, and swapped, 15. Harikambhoji: ha is 8, ri counts as ra, which is 2. That gives 8 and 2, and swapped, 28. Mechakalyani, the full name of Kalyani: me counts as ma, 5, and cha is 6, so 5 and 6, and swapped, 65.\n\nThis is why some melas have a longer official name than the one singers use. 'Maya' was added in front of Malavagowla, and 'Mecha' in front of Kalyani, so that the first two syllables would give the right number.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 60,
+      "items": [
+       [
+        "paper",
+        "M10 14H30V30H10Z"
+       ],
+       [
+        "paper",
+        "M34 14H54V30H34Z"
+       ],
+       [
+        "cut",
+        "M20 34L84 46M82.1 44.4L84 46L81.6 46.8"
+       ],
+       [
+        "cut",
+        "M44 34L68 46M66.6 43.9L68 46L65.5 46.1"
+       ],
+       [
+        "dark",
+        "M60 46H74V58H60Z"
+       ],
+       [
+        "dark",
+        "M78 46H92V58H78Z"
+       ]
+      ],
+      "text": [
+       [
+        20,
+        10,
+        "Ma"
+       ],
+       [
+        44,
+        10,
+        "ya"
+       ],
+       [
+        20,
+        25,
+        "5"
+       ],
+       [
+        44,
+        25,
+        "1"
+       ],
+       [
+        67,
+        55,
+        "1"
+       ],
+       [
+        85,
+        55,
+        "5"
+       ],
+       [
+        100,
+        24,
+        "swap them"
+       ]
+      ],
+      "caption": "The syllables Ma and ya stand for 5 and 1. Arrows show the two digits swapping places to make 15, the number of Mayamalavagowla."
+     }
+    },
+    {
+     "type": "people",
+     "who": "Venkatamakhin, and after him Govindacharya",
+     "when": "Venkatamakhin wrote in the middle of the 1600s; Govindacharya in the 1700s",
+     "where": "Thanjavur, Tamil Nadu",
+     "text": "Venkatamakhin was a scholar and musician at the court of the Nayak rulers of Thanjavur. In his Sanskrit book, the Chaturdandi Prakasika, he set out the scheme of 72 melas by working through every allowed choice, as you did. He was clear that he was counting what was possible. Only some of the 72 were ragas that people actually sang in his day. The rest were places on his chart, waiting. Later, Govindacharya gave the 72 the names used today, fitted to the letter code, and made each one a full scale with all seven notes going up and coming down.",
+     "credit": "Venkatamakhin built on earlier work. About a hundred years before him, Ramamatya, a scholar in the Vijayanagara kingdom, had written a book that grouped the ragas of his time under a set of parent scales. The idea of grouping ragas by parent was already there. What Venkatamakhin added was the complete count."
+    },
+    {
+     "type": "open",
+     "q": "Are all 72 melas real ragas, or are some only scales on a chart?",
+     "views": [
+      {
+       "who": "Venkatamakhin himself",
+       "view": "The chart shows everything that can exist. Many of its places had no raga in use in his own time."
+      },
+      {
+       "who": "Composers who took the chart as an invitation",
+       "view": "Kotiswara Iyer, a Tamil composer of the early 1900s, wrote a song in every one of the 72, and so did M. Balamuralikrishna (1930 to 2016). To them, each mela could be made into music by someone who cared to."
+      },
+      {
+       "who": "Musicians who are doubtful about the 40 melas with crowded notes",
+       "view": "When two notes sit on next-door rungs right beside Sa or Pa, the scale is hard to sing so that it feels like a raga with its own character. Some say these stay closer to arithmetic than to music."
+      },
+      {
+       "who": "V. N. Bhatkhande, who sorted Hindustani ragas in the early 1900s",
+       "view": "He chose only 10 parent scales, called thaats, picked from the ragas in actual use. A list can start from what is sung instead of from what can be counted."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the choice chart: a box for Ri and Ga with its 6 pairs, a box for Ma with 2, a box for Dha and Ni with 6, and the sum that gives 72. Underneath, write out the scale you built ({myScale}) and work out its mela number.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "raga",
+   "n": 5,
+   "title": "A raga is more than its notes",
+   "question": "Two ragas can use the very same notes. So what makes a raga itself?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Last time you built scales by choosing rungs. A scale is a list of notes. A raga is what a singer does with them. Listen to a few seconds of any Carnatic singer and you will hear that the notes are not sung like steps on a staircase. They slide, swing and lean on each other. Today you learn to hear that, to do it, and to draw it.",
+     "pic": {
+      "k": "draw",
+      "w": 100,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M30 6V76M70 6V76"
+       ],
+       [
+        "dark",
+        "M30 74.0H70"
+       ],
+       [
+        "fill",
+        "M48.2 74.0a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0Z"
+       ],
+       [
+        "thin",
+        "M30 68.5H70"
+       ],
+       [
+        "dark",
+        "M30 63.0H70"
+       ],
+       [
+        "fill",
+        "M48.2 63.0a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0Z"
+       ],
+       [
+        "thin",
+        "M30 57.5H70"
+       ],
+       [
+        "dark",
+        "M30 52.0H70"
+       ],
+       [
+        "fill",
+        "M48.2 52.0a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0Z"
+       ],
+       [
+        "thin",
+        "M30 46.5H70"
+       ],
+       [
+        "thin",
+        "M30 41.0H70"
+       ],
+       [
+        "dark",
+        "M30 35.5H70"
+       ],
+       [
+        "fill",
+        "M48.2 35.5a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0Z"
+       ],
+       [
+        "thin",
+        "M30 30.0H70"
+       ],
+       [
+        "dark",
+        "M30 24.5H70"
+       ],
+       [
+        "fill",
+        "M48.2 24.5a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0Z"
+       ],
+       [
+        "thin",
+        "M30 19.0H70"
+       ],
+       [
+        "thin",
+        "M30 13.5H70"
+       ],
+       [
+        "dark",
+        "M30 8.0H70"
+       ],
+       [
+        "fill",
+        "M48.2 8.0a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0Z"
+       ]
+      ],
+      "text": [
+       [
+        84,
+        75,
+        "Sa"
+       ],
+       [
+        84,
+        64,
+        "Ri"
+       ],
+       [
+        84,
+        53,
+        "Ga"
+       ],
+       [
+        84,
+        36,
+        "Pa"
+       ],
+       [
+        84,
+        25,
+        "Dha"
+       ],
+       [
+        14,
+        44,
+        "Mohanam"
+       ],
+       [
+        14,
+        50,
+        "5 rungs"
+       ]
+      ],
+      "caption": "The ladder with only five rungs marked between Sa and the upper Sa: Sa, Ri, Ga, Pa and Dha. These five are the notes of the raga Mohanam."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Plain, shaken and slid",
+     "need": "Your voice, a helper to hum the drone, paper and a pencil. For the last step, a phone or radio to play three pieces of music, or someone at home who sings.",
+     "steps": [
+      {
+       "t": "With the drone humming, sing Sa and then Ri, each held flat and still for four slow counts. This is a plain note."
+      },
+      {
+       "t": "Now hold Ri again, but let your voice swing gently up towards Ga and back, over and over, first slowly and then faster. You are still 'on Ri', but it has come alive. This swing is one kind of gamaka."
+      },
+      {
+       "t": "Slide from Sa up to Pa in one smooth glide with no steps, and slide back. That is another kind."
+      },
+      {
+       "t": "Voice drawing. Your helper sings one note three ways: plain, swung and slid. Each time, draw the sound as a line with your pencil, left to right, without lifting it. Then swap: you sing and your helper draws.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 60,
+        "items": [
+         [
+          "fold",
+          "M8 14H112"
+         ],
+         [
+          "red",
+          "M8.0 32.0L9.7 29.6L11.5 28.2L13.2 28.2L14.9 29.6L16.7 32.0L18.4 34.4L20.1 35.8L21.9 35.8L23.6 34.4L25.3 32.0L27.1 29.6L28.8 28.2L30.5 28.2L32.3 29.6L34.0 32.0L35.7 34.4L37.5 35.8L39.2 35.8L40.9 34.4L42.7 32.0L44.4 29.6L46.1 28.2L47.9 28.2L49.6 29.6L51.3 32.0L53.1 34.4L54.8 35.8L56.5 35.8L58.3 34.4L60.0 32.0L61.7 29.6L63.5 28.2L65.2 28.2L66.9 29.6L68.7 32.0L70.4 34.4L72.1 35.8L73.9 35.8L75.6 34.4L77.3 32.0L79.1 29.6L80.8 28.2L82.5 28.2L84.3 29.6L86.0 32.0L87.7 34.4L89.5 35.8L91.2 35.8L92.9 34.4L94.7 32.0L96.4 29.6L98.1 28.2L99.9 28.2L101.6 29.6L103.3 32.0L105.1 34.4L106.8 35.8L108.5 35.8L110.3 34.4L112.0 32.0"
+         ],
+         [
+          "dark",
+          "M8 54C40 54 60 44 112 42"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          8,
+          "plain"
+         ],
+         [
+          60,
+          24,
+          "swung"
+         ],
+         [
+          60,
+          58,
+          "slid"
+         ]
+        ],
+        "caption": "Three lines drawn from left to right. A flat line for a plain note, a wavy line for a swung note, and a line that glides upward for a slide."
+       }
+      },
+      {
+       "t": "The feeling test. Ask a grown-up to find three short Carnatic pieces in three different ragas, for example Mohanam, Shubhapantuvarali and Neelambari, or ask someone at home to sing three. Listen to about a minute of each. For each one, you and your helper each secretly write one feeling word and one time of day that seems to fit. Then compare."
+      }
+     ],
+     "record": [
+      {
+       "k": "agree",
+       "label": "Pieces (out of 3) where your feeling word and your helper's were close",
+       "unit": "of 3"
+      },
+      {
+       "k": "feelWords",
+       "label": "Your three feeling words",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "The ragas Arabhi and Devagandhari use almost exactly the same notes going up and the same notes coming down. Can a listener tell them apart?",
+     "options": [
+      "No. The same notes make the same raga",
+      "Yes, by the phrases, the speed and the way the notes are swung",
+      "Only if a violin is playing"
+     ],
+     "answer": 1,
+     "why": "Yes. People who know the two ragas tell them apart within a few seconds. Arabhi is usually brisk, with plain, bouncing notes. Devagandhari is slower, with long, heavy swings. If you thought the same notes must give the same raga, that is a fair thought, and it would be right if a raga were only a scale. It is more than that."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M10 26H110M10 52H110"
+       ],
+       [
+        "red",
+        "M10.0 52.0L11.7 49.0L13.3 46.8L15.0 46.0L16.7 46.8L18.3 49.0L20.0 52.0L21.7 55.0L23.3 57.2L25.0 58.0L26.7 57.2L28.3 55.0L30.0 52.0L31.7 49.0L33.3 46.8L35.0 46.0L36.7 46.8L38.3 49.0L40.0 52.0L41.7 55.0L43.3 57.2L45.0 58.0L46.7 57.2L48.3 55.0L50.0 52.0L51.7 49.0L53.3 46.8L55.0 46.0L56.7 46.8L58.3 49.0L60.0 52.0L61.7 55.0L63.3 57.2L65.0 58.0L66.7 57.2L68.3 55.0L70.0 52.0L71.7 49.0L73.3 46.8L75.0 46.0L76.7 46.8L78.3 49.0L80.0 52.0L81.7 55.0L83.3 57.2L85.0 58.0L86.7 57.2L88.3 55.0L90.0 52.0L91.7 49.0L93.3 46.8L95.0 46.0L96.7 46.8L98.3 49.0L100.0 52.0L101.7 55.0L103.3 57.2L105.0 58.0L106.7 57.2L108.3 55.0L110.0 52.0"
+       ],
+       [
+        "dark",
+        "M7.4 26a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0Z"
+       ],
+       [
+        "fill",
+        "M7.4 52a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        14,
+        "a plain Ga"
+       ],
+       [
+        60,
+        70,
+        "a swung Ga"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 2,
+        "path": "M10 26H110",
+        "dur": 5,
+        "loop": true
+       },
+       {
+        "item": 3,
+        "path": "M10.0 52.0L11.7 49.0L13.3 46.8L15.0 46.0L16.7 46.8L18.3 49.0L20.0 52.0L21.7 55.0L23.3 57.2L25.0 58.0L26.7 57.2L28.3 55.0L30.0 52.0L31.7 49.0L33.3 46.8L35.0 46.0L36.7 46.8L38.3 49.0L40.0 52.0L41.7 55.0L43.3 57.2L45.0 58.0L46.7 57.2L48.3 55.0L50.0 52.0L51.7 49.0L53.3 46.8L55.0 46.0L56.7 46.8L58.3 49.0L60.0 52.0L61.7 55.0L63.3 57.2L65.0 58.0L66.7 57.2L68.3 55.0L70.0 52.0L71.7 49.0L73.3 46.8L75.0 46.0L76.7 46.8L78.3 49.0L80.0 52.0L81.7 55.0L83.3 57.2L85.0 58.0L86.7 57.2L88.3 55.0L90.0 52.0L91.7 49.0L93.3 46.8L95.0 46.0L96.7 46.8L98.3 49.0L100.0 52.0L101.7 55.0L103.3 57.2L105.0 58.0L106.7 57.2L108.3 55.0L110.0 52.0",
+        "dur": 5,
+        "loop": true
+       }
+      ],
+      "caption": "Two dots travel from left to right. The top dot moves in a straight line: a plain note. The bottom dot follows a wavy path around the same line: the same note sung with a gamaka."
+     },
+     "do": "Watch both dots cross together. Hum along with the top dot, keeping your voice flat. Then hum along with the bottom dot, letting your voice rise and fall as it does.",
+     "see": "Both dots are 'on the same note' and take the same time. The bottom one keeps crossing the line without resting on it. In some ragas a note is sung so that it almost never sits still on its own rung. The swing is part of the note."
+    },
+    {
+     "type": "know",
+     "title": "What a raga is made of",
+     "text": "A raga begins with a choice of notes, taken from one of the 72 melas. Some ragas use all seven. Many use fewer. Mohanam uses five: Sa, R2, G3, Pa and D2, rungs 1, 3, 5, 8 and 10 on your ladder. It leaves out Ma and Ni altogether. This same set of five is found in music in many parts of the world. In Hindustani music the raga with these notes is called Bhoopali.\n\nNext comes the path. The way up, the arohana, and the way down, the avarohana, need not be the same. A raga may use five notes going up and seven coming down. Some ragas take a zigzag, stepping back before going on.\n\nThen come the things that no list can show. Each raga has its own favourite phrases, short turns of melody that a listener recognises the way you recognise a friend's walk from far away. Each has notes where the tune likes to rest and notes that are only touched in passing. And each has its own gamakas.\n\nOne way to think of it: two people can use the same 26 letters and still speak with different words and different accents. The notes are the letters. The raga is the accent, the favourite words and the way of speaking, all together."
+    },
+    {
+     "type": "know",
+     "title": "Gamaka: the note that moves",
+     "text": "Gamaka is the name for all the ways a note is moved: swung, slid into, flicked from above, pushed, stretched. Old books list ten kinds, or fifteen, depending on the book. The swing you tried is called kampita. The slide is called jaru.\n\nGamakas are the reason why Carnatic music is hard to play on an instrument with fixed keys, and why it is taught by ear. A teacher sings a phrase and the student sings it back, again and again, until the curve of it is right. Writing 'Ga' on paper tells you which rung. It does not tell you how the Ga is to be swung in this raga, and that is most of what there is to learn.\n\nIn the raga Todi, for example, the Ga is hardly ever sung as a still note. It hangs and sways below its rung. In Shankarabharanam the Ga is nearly always plain. Both are called Ga."
+    },
+    {
+     "type": "people",
+     "who": "Subbarama Dikshitar and A. M. Chinnaswami Mudaliar",
+     "when": "Subbarama Dikshitar lived from 1839 to 1906; their book was printed in 1904",
+     "where": "Ettayapuram, in the south of Tamil Nadu, and Madras",
+     "text": "Could gamakas be written down? Subbarama Dikshitar, a composer at the small court of Ettayapuram, tried. He was the grandson of Muthuswami Dikshitar's brother Baluswami, who adopted him. In his huge book, the Sangita Sampradaya Pradarshini, printed in Telugu script in 1904, he wrote out hundreds of compositions and invented a set of small signs to place above the swaras, one for each kind of gamaka. Musicians still study it to find out how the songs were sung in his family's line.",
+     "credit": "The book might not exist without A. M. Chinnaswami Mudaliar, an officer in the government offices in Madras who loved this music. He had spent his own money printing Carnatic songs in European staff notation in the 1890s, and it was he who urged Subbarama Dikshitar, already old, to write down everything he knew. Chinnaswami Mudaliar is seldom named."
+    },
+    {
+     "type": "open",
+     "q": "Does each raga belong to a feeling and a time of day?",
+     "views": [
+      {
+       "who": "Tradition, in both Carnatic and Hindustani music",
+       "view": "Yes. Bhupalam is a raga for dawn. Neelambari is for lullabies. Madhyamavati is sung at the very end, to close a concert in peace. Hindustani teachers keep an even fuller clock, with ragas for morning, afternoon, evening and night."
+      },
+      {
+       "who": "Many Carnatic musicians today",
+       "view": "The links are lovely, but they are habits, not rules. Almost all concerts are in the evening anyway, and a good singer can bring out more than one mood from the same raga."
+      },
+      {
+       "who": "Laura-Lee Balkwill and William Forde Thompson, in a study published in 1999",
+       "view": "They played pieces in Hindustani ragas to listeners in Canada who did not know Indian music. The listeners could tell, better than by luck, which pieces were meant to be joyful, sad or angry. They seemed to go by things like speed and how simple the tune was. So some of the feeling does cross between cultures, and some has to be learnt."
+      },
+      {
+       "who": "Researchers who study music and health",
+       "view": "Music really does change mood, breathing and heartbeat, and that can be measured. But there is no good evidence that a particular raga cures a particular illness, or that a raga can bring rain, as some famous stories say. Those are stories to enjoy, not results."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick in your voice drawings and label each line: plain, swung or slid. Then make a small table of your feeling test: the three ragas, your feeling word and time of day, and your helper's. Write one sentence about where you agreed and where you did not.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "tala",
+   "n": 6,
+   "title": "Tala: counting in circles",
+   "question": "How do a singer, a violinist and a drummer all arrive on the same beat without anyone conducting?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Watch a Carnatic singer's free hand, or the hands of the people in the audience. They clap, tap fingers one by one, and turn the palm over, again and again in the same order. Nobody is waving a stick at the front. Everyone is keeping the tala, a cycle of beats that goes round and round. In session 3 you clapped 8 even beats. Today those 8 beats get their proper shape.",
+     "pic": {
+      "k": "draw",
+      "w": 124,
+      "h": 80,
+      "items": [
+       [
+        "dark",
+        "M10 30H21V44H10Z"
+       ],
+       [
+        "paper",
+        "M23 30H34V44H23Z"
+       ],
+       [
+        "paper",
+        "M36 30H47V44H36Z"
+       ],
+       [
+        "paper",
+        "M49 30H60V44H49Z"
+       ],
+       [
+        "dark",
+        "M66 30H77V44H66Z"
+       ],
+       [
+        "paper",
+        "M79 30H90V44H79Z"
+       ],
+       [
+        "dark",
+        "M96 30H107V44H96Z"
+       ],
+       [
+        "paper",
+        "M109 30H120V44H109Z"
+       ]
+      ],
+      "text": [
+       [
+        15,
+        26,
+        "clap"
+       ],
+       [
+        41,
+        26,
+        "3 fingers"
+       ],
+       [
+        72,
+        26,
+        "clap"
+       ],
+       [
+        85,
+        26,
+        "wave"
+       ],
+       [
+        102,
+        26,
+        "clap"
+       ],
+       [
+        115,
+        26,
+        "wave"
+       ],
+       [
+        32,
+        54,
+        "4"
+       ],
+       [
+        76,
+        54,
+        "2"
+       ],
+       [
+        106,
+        54,
+        "2"
+       ],
+       [
+        62,
+        70,
+        "Adi tala: 4 + 2 + 2 = 8"
+       ]
+      ],
+      "caption": "Eight boxes in a row for the eight beats of Adi tala, in groups of 4, 2 and 2. The dark boxes are claps. The first group is a clap and three finger counts. The other two groups are a clap and a wave each."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Keep the cycle, then lay patterns over it",
+     "need": "Your two hands, a helper, and a little space to walk.",
+     "steps": [
+      {
+       "t": "Adi tala. Beat 1: clap your right palm down on your left palm or your knee. Beats 2, 3, 4: tap your little finger, then your ring finger, then your middle finger. Beat 5: clap. Beat 6: wave, which means turning the palm over and tapping its back. Beat 7: clap. Beat 8: wave. Go round until your hand does it without you thinking."
+      },
+      {
+       "t": "Your helper keeps Adi tala, slowly. You say 'ta ki ta, ta ki ta' without a break, one sound on every beat, starting with 'ta' on beat 1. Keep going and count the cycles. How many cycles go by before a 'ta' that starts a group lands on beat 1 again?"
+      },
+      {
+       "t": "Do the same with a group of five: 'ta ka ta ki ta'. Count the cycles again."
+      },
+      {
+       "t": "Now a group of four, 'ta ka di mi'. What happens?"
+      },
+      {
+       "t": "Two uneven talas, with claps only. Khanda Chapu has 5 quick counts: say 'ta ka, ta ki ta' and clap on the first sound of each group. Misra Chapu has 7: say 'ta ki ta, ta ka, di mi' and clap on the first sound of each group. Walk round the room to each one. They feel lopsided at first, like a skip."
+      }
+     ],
+     "record": [
+      {
+       "k": "cycles3",
+       "label": "Cycles before 'ta ki ta' came back to beat 1",
+       "unit": "cycles"
+      },
+      {
+       "k": "cycles5",
+       "label": "Cycles before 'ta ka ta ki ta' came back to beat 1",
+       "unit": "cycles"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "You say a group of six, 'ta ki ta ta ki ta', over Adi tala's 8 beats. After how many cycles does the group start on beat 1 again?",
+     "options": [
+      "6 cycles",
+      "3 cycles",
+      "It never does"
+     ],
+     "answer": 1,
+     "why": "3 cycles. Three cycles of 8 are 24 beats, and four groups of 6 are also 24, so both finish together there. Six cycles would work too, but the meeting comes earlier. If you guessed 6 because the group has 6 sounds, look at your own result for the group of three: was it 3, and what was it for five?"
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "wheel",
+      "a": [
+       5,
+       8,
+       8
+      ],
+      "b": [
+       3,
+       6,
+       3
+      ],
+      "beat": 0.5
+     },
+     "do": "Slide the outer ring to 8 (Adi), 6 (Rupaka), 5 or 7 and keep that tala with your hand as the hand goes round. Then set the inner ring to a group of 3 and watch where the two hands meet.",
+     "see": "A tala does not march in a line and stop. It goes round and comes back to beat 1, and musicians feel beat 1 as home. A group of three walks round the outer ring landing in a new spot each time, and the words tell you after how many beats both hands are home together again."
+    },
+    {
+     "type": "know",
+     "title": "How a tala is built",
+     "text": "A tala is a fixed number of beats that repeats without end. It is shown with the hand, using three actions: a clap, finger counts and a wave. A clap followed by finger counts is called a laghu. A clap followed by a wave is a drutam.\n\nAdi tala is a laghu of 4 followed by two drutams: 4 + 2 + 2 = 8. More songs are set to Adi than to any other tala. Rupaka tala has 6 counts. In lesson books it is a drutam and then a laghu, 2 + 4. In concerts it is usually shown in a quicker way as clap, clap, wave.\n\nThe chapu talas are uneven and are shown with claps only. Khanda Chapu has 5 counts, grouped 2 + 3. Misra Chapu has 7, grouped 3 + 2 + 2. Teachers do not all show them with exactly the same hand actions, but the grouping is the same.\n\nThe spoken sounds, ta, ta ka, ta ki ta, ta ka di mi, are the language of the drums. Saying rhythm aloud like this is called solkattu, and performing it on stage is an art of its own called konnakol.\n\nThis is how a whole stage of musicians stays together with nobody conducting. Each of them is keeping the same circle, in the hand or in the head, and they all know where beat 1 is.",
+     "unit": "math.patterns.repeating-patterns"
+    },
+    {
+     "type": "math",
+     "title": "When do two patterns meet?",
+     "text": "A group of 3 and a cycle of 8 start together. They finish together again at the first number that is in both the 3 times table and the 8 times table.",
+     "worked": [
+      {
+       "t": "The 8 times table: 8, 16, 24. The 3 times table reaches 24 too.",
+       "eq": "3 × 8 = 24 = 8 × 3"
+      },
+      {
+       "t": "So they meet after 24 beats, which is 3 cycles of Adi.",
+       "eq": "24 ÷ 8 = 3"
+      },
+      {
+       "t": "A group of 5: the first number in both tables is 40.",
+       "eq": "40 ÷ 8 = 5 cycles"
+      },
+      {
+       "t": "A group of 6: 24 is in both tables, so it meets early.",
+       "eq": "24 ÷ 8 = 3 cycles"
+      },
+      {
+       "t": "There are 7 basic talas in the lesson books, and the laghu in each can be 3, 4, 5, 7 or 9 beats long.",
+       "eq": "7 × 5 = 35 talas"
+      },
+      {
+       "t": "One of the seven, Triputa, is a laghu and two drutams. With a laghu of 4 it is Adi. With a laghu of 3 it has:",
+       "eq": "3 + 2 + 2 = 7 beats"
+      },
+      {
+       "t": "A drummer's ending: one phrase said three times, with equal rests between, to fill 16 beats exactly. With a phrase of 4 beats:",
+       "eq": "4 + 2 + 4 + 2 + 4 = 16"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You counted {cycles3} cycles for the group of three and {cycles5} for the group of five. What does the maths say they should be?",
+       "a": "3 cycles (24 beats) and 5 cycles (40 beats).",
+       "hint": "Find the first number in both times tables, then divide by 8."
+      },
+      {
+       "q": "Misra Chapu has 7 counts. You say 'ta ka di mi' (4) over it. After how many cycles do they start together again?",
+       "a": "The first number in both the 4 and the 7 times tables is 28. 28 ÷ 7 = 4 cycles.",
+       "hint": "7, 14, 21, 28…"
+      },
+      {
+       "q": "A phrase of 2 beats is said three times, with two equal rests, to fill one cycle of 8 beats. How long is each rest?",
+       "a": "The phrases use 6 beats, leaving 2 for the two rests: 1 beat each.",
+       "hint": "3 × 2 = 6. What is left of 8?"
+      },
+      {
+       "q": "A phrase of 5 beats, said three times with rests of 2 beats in between, is 19 beats long. A drummer wants it to end exactly at the end of 3 cycles of Adi. How many beats must she wait before she starts?",
+       "a": "3 cycles are 24 beats. 24 − 19 = 5 beats.",
+       "hint": "Work back from the end."
+      }
+     ],
+     "unit": "math.algebra.balance-and-missing-numbers"
+    },
+    {
+     "type": "people",
+     "who": "Thirukokarnam Ranganayaki Ammal and Sukanya Ramgopal",
+     "when": "Ranganayaki Ammal lived from 1910 to 1998; Sukanya Ramgopal was born in 1957",
+     "where": "Pudukkottai in Tamil Nadu; Chennai and Bengaluru",
+     "text": "For a long time the drums of Carnatic music were played almost only by men. Ranganayaki Ammal of Thirukokarnam learnt the mridangam from the great Pudukkottai Dakshinamurthi Pillai. At a music conference in Madras in 1927, when she was seventeen, she is recorded as the only woman among the mridangam players there. Sukanya Ramgopal went to the school of the teacher Harihara Sharma as a girl and wanted to learn the ghatam, the clay pot. His son, the famous ghatam player Vikku Vinayakram, is said to have doubted at first that a girl's hands could manage so hard an instrument. His father answered that the pot does not know who is playing it. She gave her first ghatam concert at the Music Academy in 1975 and later formed a group with six ghatams tuned to different notes.",
+     "credit": "Ranganayaki Ammal played for decades and received little notice outside Tamil Nadu. Sukanya Ramgopal has said that some senior artists did not want to share a stage with a woman playing the ghatam."
+    },
+    {
+     "type": "open",
+     "q": "Are humans the only animals who can keep a beat?",
+     "views": [
+      {
+       "who": "Aniruddh Patel and others, in a study published in 2009",
+       "view": "They tested Snowball, a sulphur-crested cockatoo who danced to pop songs. When the music was made faster or slower, Snowball changed his dancing to match. Patel suggested that keeping a beat may be possible only for animals who learn their calls by copying, such as parrots, songbirds and humans."
+      },
+      {
+       "who": "Peter Cook and others, in a study published in 2013",
+       "view": "They taught Ronan, a California sea lion, to nod her head in time to music, and she then kept time with songs she had never heard. Sea lions are not known for copying sounds, so the copying idea may be too narrow."
+      },
+      {
+       "who": "A team at the University of Tokyo, in a study published in 2022",
+       "view": "They fixed tiny movement sensors on rats and found that the rats made very small head movements in time with music, without any training. Perhaps a feeling for the beat is far more widespread among animals than was thought."
+      },
+      {
+       "who": "Researchers who are cautious",
+       "view": "Tests of a few animals with human music cannot settle the question. Many beings make rhythm together in their own way, such as frogs calling in turn and fireflies flashing together. The tests so far were built around what humans do."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw Adi tala as a ring of 8 marks and label each with its hand action. Then draw the ring again and mark where each 'ta' of 'ta ki ta' lands on the first trip round, the second and the third. Write the sum that explains why it takes 3 trips.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "voice",
+   "n": 7,
+   "title": "The instrument you were born with",
+   "question": "What is actually happening inside me when I sing, and how do I keep my voice and ears well?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A veena is carved, a mridangam is built, and both can be put away in a case. A singer's instrument is the singer. It is made of breath, two small folds in the throat, and the spaces of the throat, mouth and nose. In session 1 you felt the buzz in your throat. Today you find all three parts and measure what yours can do.",
+     "pic": {
+      "k": "draw",
+      "w": 110,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M40 44C28 46 26 70 40 72C48 72 50 60 50 48Z"
+       ],
+       [
+        "paper",
+        "M70 44C82 46 84 70 70 72C62 72 60 60 60 48Z"
+       ],
+       [
+        "thin",
+        "M55 48V24"
+       ],
+       [
+        "red",
+        "M51 30H59"
+       ],
+       [
+        "soft",
+        "M55 24C55 14 62 10 72 12C80 13 82 18 78 20H62"
+       ],
+       [
+        "cut",
+        "M55 62L55 50M53.8 52.2L55 50L56.2 52.2"
+       ]
+      ],
+      "text": [
+       [
+        22,
+        58,
+        "lungs"
+       ],
+       [
+        32,
+        31,
+        "voice folds"
+       ],
+       [
+        92,
+        16,
+        "mouth, nose"
+       ],
+       [
+        86,
+        60,
+        "1 air"
+       ],
+       [
+        86,
+        66,
+        "2 buzz"
+       ],
+       [
+        86,
+        72,
+        "3 shape"
+       ]
+      ],
+      "caption": "A simple drawing of two lungs joined to a windpipe. A red mark across the windpipe shows the voice folds. Above them is the space of the throat, mouth and nose. Air comes from the lungs, the folds make the buzz, and the spaces above shape the sound."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Find the three parts of your voice",
+     "need": "A clock with a seconds hand or someone to count, a small book, and a floor or bed to lie on.",
+     "steps": [
+      {
+       "t": "Breath. Lie on your back with the small book on your belly. Breathe in slowly through your nose. The book should rise. Breathe out and the book sinks. A muscle under your lungs is pulling down to let the air in, and your belly moves out of its way."
+      },
+      {
+       "t": "Sit up. Breathe in the same low way, and sing a steady 'aaa' at a comfortable loudness for as long as you can on one breath. Time it. Do it three times with a rest between, and keep your best time."
+      },
+      {
+       "t": "Buzz. Hum 'mmm' with two fingers on your throat. Slide the hum from low to high and feel the hard lump of your voice box move."
+      },
+      {
+       "t": "Shape. Hum 'mmm' and gently pinch your nose shut. What happens to the sound? Now sing 'aaa' and pinch your nose. What happens this time?"
+      },
+      {
+       "t": "Sing one steady note and change only the sound: 'aa, ee, oo, aa, ee, oo'. The note stays where it is. Feel what your tongue and lips are doing."
+      },
+      {
+       "t": "Say these slowly: ka, cha, ta, pa. Where does your tongue touch each time? Notice how the touching place walks from the back of your mouth to your lips."
+      }
+     ],
+     "record": [
+      {
+       "k": "breath",
+       "label": "Longest steady 'aaa' on one breath",
+       "unit": "s"
+      },
+      {
+       "k": "nose",
+       "label": "With your nose pinched, which sound stopped: mmm or aaa?",
+       "unit": ""
+      }
+     ],
+     "safety": "Stop and breathe normally if you feel dizzy. Sing at a comfortable loudness. This is not a shouting contest."
+    },
+    {
+     "type": "predict",
+     "q": "When you slide your voice from a low note to a high one, what are your voice folds doing?",
+     "options": [
+      "Moving further apart to let more air through",
+      "Being stretched longer, tighter and thinner, so that they shake faster",
+      "Staying the same while the tongue makes the note"
+     ],
+     "answer": 1,
+     "why": "Small muscles tip the voice box and stretch the folds, so that they are longer, tighter and thinner, and they shake faster. That was the lump you felt moving. The tongue and lips change the sound from 'aa' to 'ee', but as you found, they do not change the note. If you chose more air: more air mostly makes the sound louder."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "wave",
+      "freq": [
+       1,
+       10,
+       3
+      ],
+      "amp": [
+       1,
+       10,
+       4
+      ]
+     },
+     "do": "Pretend the first slider is how tightly your voice folds are stretched, and the second is how hard your breath is pushing. Make a low, soft note. Then a low, loud one. Then a high, soft one. Sing each one as you make it.",
+     "see": "The two sliders do not depend on each other. Tighter folds give more waves in the same space, which is a higher note. A stronger breath gives taller waves, which is a louder note. A trained singer can change one without the other. Singing high and soft is one of the hardest things to do, and one of the most practised."
+    },
+    {
+     "type": "know",
+     "title": "Air, buzz and shape",
+     "text": "Air. Your lungs cannot move by themselves. Below them is a wide, flat muscle called the diaphragm. When it pulls down, the lungs fill. For singing, the skill is in letting the air out slowly and evenly, so that a long phrase gets a steady stream. That is why your timed 'aaa' gets longer with practice.\n\nBuzz. In your voice box, the larynx, two folds of soft tissue lie across the windpipe. In a grown-up each one is roughly one to two and a half centimetres long. When you breathe they sit apart. When you sing they come together, and the air pushing through makes them open and close very fast, hundreds of times each second. Each opening lets out a puff of air. The row of puffs is the sound. Nobody had watched this happen in a living person until 1854, when Manuel García, a singing teacher, managed to see his own folds with a dentist's mirror and sunlight.\n\nShape. The buzz on its own is thin and harsh. The sound then passes through your throat, mouth and nose, and those spaces make some parts of it stronger. Change the space and the sound changes: that is the difference between 'aa', 'ee' and 'oo'. For 'mmm' the lips are shut and all the sound leaves through the nose, which is why pinching your nose stopped it.\n\nVoices change as bodies grow. Somewhere around the ages of ten to fifteen the voice box grows quickly. In boys the folds become much longer and thicker and the voice drops by about an octave, the distance from Sa down to the Sa below. In girls the voice lowers too, by a few notes. Singers then choose a new Sa. Nothing has gone wrong when this happens.",
+     "unit": "sci.body.how-we-breathe"
+    },
+    {
+     "type": "know",
+     "title": "Looking after a voice and two ears",
+     "text": "The voice folds are living tissue, covered in a thin, wet layer that lets them slide and shake freely. Three things help them, and doctors who treat singers agree on these. Drink enough water through the day. Do not shout or scream for long, because that slams the folds together and can make them swell. A hoarse voice is the sign of this, and in children who shout a lot, small bumps can form on the folds. And rest your voice when it is hoarse. If a voice stays hoarse for more than two or three weeks, a doctor should have a look.\n\nCarnatic teachers add their own old advice: sing long, slow, low notes early in the morning, and warm up before singing fast. Warming up gently is sensible for any muscle. Whether dawn is truly better than any other hour has not been measured, as far as we know.\n\nYour ears matter as much as your voice, because a singer tunes every note by listening. Deep in each ear, tiny hair cells turn sound into signals for the brain. Very loud sound, or loud sound for a long time, can kill them. In humans they do not grow back. In birds and fishes they do, and scientists are studying those animals to learn how. Until that is understood, the rule is: the louder the sound, the shorter the time you should stay near it. That includes headphones, and it includes sitting right in front of a loudspeaker at a concert.",
+     "unit": "sci.sound.noise-and-ears"
+    },
+    {
+     "type": "math",
+     "title": "How much music fits in one breath?",
+     "text": "Your timed breath tells you how long a phrase you can sing without stopping. Use it to plan.",
+     "worked": [
+      {
+       "t": "Ammu's longest 'aaa' was 12 seconds. Singing one swara each second, she can sing:",
+       "eq": "12 × 1 = 12 swaras"
+      },
+      {
+       "t": "At second speed she sings 2 swaras each second.",
+       "eq": "12 × 2 = 24 swaras"
+      },
+      {
+       "t": "One cycle of Adi tala at one beat a second lasts 8 seconds. How many whole cycles fit in her breath?",
+       "eq": "12 ÷ 8 = 1 cycle, with 4 seconds left"
+      },
+      {
+       "t": "If her note makes the folds open and close 300 times each second, then in 12 seconds they do it:",
+       "eq": "300 × 12 = 3,600 times"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your longest breath was {breath} seconds. At 2 swaras each second, how many swaras can you sing in one breath?",
+       "a": "Double your number of seconds.",
+       "hint": "Two for every second."
+      },
+      {
+       "q": "How many whole cycles of Adi tala, at one beat a second, fit in your breath of {breath} seconds?",
+       "a": "Divide your seconds by 8 and keep only the whole number. Under 8 seconds means you need to breathe inside the cycle, and working out where is part of learning a song.",
+       "hint": "How many eights go into your number?"
+      },
+      {
+       "q": "A long phrase lasts 20 seconds and Ammu's breath lasts 12. She wants to take one quick breath so that both parts are the same length. After how many seconds?",
+       "a": "After 10 seconds: two parts of 10, and each fits inside 12.",
+       "hint": "Half of 20."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "An alphabet arranged by the mouth",
+     "text": "When you said ka, cha, ta, pa, the touching place moved from the back of your mouth to your lips. That order is not an accident. It is the order of the alphabet in Telugu, Kannada, Malayalam, Hindi, Bengali and most other Indian scripts, and the hard consonants of Tamil run in the same direction.\n\nMore than two thousand years ago, grammarians studying Sanskrit sorted every speech sound by where in the mouth it is made and how the breath is used, and arranged the letters to match: throat, roof of the mouth, tongue curled back, teeth, lips. The old Tamil grammar, the Tolkappiyam, has a chapter on how sounds are born. It says that the air rises from low in the body and is shaped at the chest, the throat and the head, by the teeth, lips, tongue, nose and roof of the mouth.\n\nThese scholars had no mirrors for looking down a throat. They worked by saying sounds slowly and paying attention, exactly as you did today. Their sorting is close to the one that the science of speech sounds uses now.",
+     "when": "More than 2,000 years ago"
+    },
+    {
+     "type": "open",
+     "q": "Did the microphone make Carnatic singing better or weaker?",
+     "views": [
+      {
+       "who": "Amanda Weidman, an anthropologist who wrote about the Carnatic voice in 2006, and other historians",
+       "view": "Before microphones came into the concert halls of Madras, around the 1930s, a singer had to be heard at the back of a hall or a temple courtyard with no help. Microphones, records and radio changed what people expected a good voice to sound like: softer, closer and more inward."
+      },
+      {
+       "who": "Many singers",
+       "view": "The microphone lets a singer choose the Sa that suits the voice, instead of a high one that carries far. It lets fine, quiet gamakas be heard, and it has saved many voices from strain."
+      },
+      {
+       "who": "Some teachers and listeners",
+       "view": "Singers now lean on the machine and train the voice less for strength. And when the sound is turned up too high, the balance between voice, violin and mridangam is lost and everyone's ears suffer. A few small halls now hold concerts with no microphones at all."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your own body as a singing instrument and label three parts: where the air comes from, where the buzz is made, and where the sound is shaped. Write your longest breath ({breath} seconds) beside it. Then write three promises to your voice and one promise to your ears.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "concert",
+   "n": 8,
+   "title": "A concert: planned songs, unplanned music",
+   "question": "In a concert, how much is learnt by heart and how much is made up on the spot, and how do they make it up without getting lost?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at a Carnatic stage. Everyone sits on the floor, close together. The singer is in the middle. On one side is the violin and on the other the mridangam, facing each other so that they can watch each other's hands. Behind sits someone with the tanpura, and often a second drummer with a ghatam, a kanjira or a morsing. There is no printed music anywhere. Today you find out what they have all agreed on, and what they have not.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M8 70H112"
+       ],
+       [
+        "dark",
+        "M54 46a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z"
+       ],
+       [
+        "fill",
+        "M83 50a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z"
+       ],
+       [
+        "fill",
+        "M27 50a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z"
+       ],
+       [
+        "paper",
+        "M69 24a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z"
+       ],
+       [
+        "paper",
+        "M35 24a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        60,
+        "singer"
+       ],
+       [
+        94,
+        62,
+        "violin"
+       ],
+       [
+        26,
+        62,
+        "mridangam"
+       ],
+       [
+        84,
+        14,
+        "tanpura"
+       ],
+       [
+        34,
+        14,
+        "ghatam"
+       ],
+       [
+        60,
+        77,
+        "the audience sits here"
+       ]
+      ],
+      "caption": "A stage seen from above. The singer is in the centre. Seen from the audience, the mridangam is on the left and the violin on the right, facing each other. Behind them are the tanpura and the ghatam."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The landing game",
+     "need": "A helper to keep Adi tala, and a short line from any song or rhyme you know that fits into one cycle of 8 beats.",
+     "steps": [
+      {
+       "t": "Your helper keeps a slow Adi tala. Sing your line so that it starts on beat 1 and fills one cycle. Sing it a few times until it sits firmly. This is your home line."
+      },
+      {
+       "t": "Now sing the home line once, then fill the next cycle with made-up swaras, using only s r g p d, the notes of Mohanam. Say them if singing is too much at first. Then land back on the home line exactly on beat 1."
+      },
+      {
+       "t": "Try it five times with different swaras each time. Count how many times you landed on beat 1."
+      },
+      {
+       "t": "Make the fill two cycles long, 16 beats. It helps to plan in groups: three groups of 5 and one more beat, or 3 + 3 + 3 + 3 + 4."
+      },
+      {
+       "t": "Now the other game. Keep the words of your home line and keep each word on the same beat as before, but change the tune. Sing it three ways: once staying low, once climbing, once starting high and coming down."
+      },
+      {
+       "t": "Swap. Your helper sings a short fill and you copy it back at once, as a violinist does for a singer."
+      }
+     ],
+     "record": [
+      {
+       "k": "landed",
+       "label": "Landings on beat 1, out of 5 tries",
+       "unit": "of 5"
+      },
+      {
+       "k": "fill",
+       "label": "Your best way of grouping 16 beats (for example 5 5 6)",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A concert lasts about two and a half hours. How much of it was fixed before the musicians sat down?",
+     "options": [
+      "All of it. Every note was practised in advance",
+      "The songs are composed and learnt by heart, but large parts between and inside them are made on the spot",
+      "None of it. Everything is invented as they go"
+     ],
+     "answer": 1,
+     "why": "The songs were composed, often two hundred years ago, and learnt by heart. But before a song the singer may explore its raga freely, and inside it may make up new tunes for a line or new strings of swaras, and the drummers make up a solo. Often the accompanists have not been told the list of songs. They follow by ear."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "🥁",
+      "total": 16,
+      "pick": "16 beats to fill before the home line comes back. Cross them off in groups."
+     },
+     "do": "Cross off the 16 beats in groups, saying the swaras of each group as you tap: first try 5, 5 and 6. Start again and try 3, 3, 3, 3 and 4. Then find a grouping of your own.",
+     "see": "There are many ways to fill 16, and each one feels different against the tala. A singer making up swaras is doing this sum at speed: choosing groups that sound interesting and that still add up, so that the last swara falls just before the home line begins."
+    },
+    {
+     "type": "know",
+     "title": "The order of a concert",
+     "text": "Most concerts today follow a shape. They open with a varnam. A varnam is a composed piece that has both words and long passages of swaras, and it shows the main turns of its raga, so it warms up the voice, the fingers and the listeners together.\n\nThen come several kritis. A kriti is the main kind of Carnatic song, usually in three parts: the pallavi, which is the opening line that keeps coming back, the anupallavi, and one or more charanams. Some kritis are sung straight through. Others are opened out with improvising.\n\nOne piece is the main one and may last half an hour or more. After it, the mridangam player and the other drummers play alone. This solo is called the tani avartanam.\n\nSome concerts include a ragam-tanam-pallavi. It has almost no composed music at all: only one line of words, the pallavi, set in a tala. First the raga is sung freely. Then comes tanam, which has a pulse but no tala. Then the pallavi line is sung, stretched, sung at different speeds and decorated with swaras.\n\nThe last part is lighter: short pieces in many languages, perhaps a tillana, which is a quick, rhythmic piece that is also danced. The concert closes with a mangalam, a short song of blessing.\n\nThis shape is not ancient. It is credited to the singer Ariyakudi Ramanuja Iyengar (1890 to 1967), who settled on it in the 1920s and 1930s for city audiences. Before that, concerts were often longer and built round a few very long pieces."
+    },
+    {
+     "type": "know",
+     "title": "Four ways to make music on the spot",
+     "text": "Making music in the moment is called manodharma. A singer has four main ways of doing it.\n\nAlapana. The raga is sung with no words and no tala, on open sounds like 'aa' and 'ta da ri na'. The singer begins low and slow and shows the raga little by little.\n\nTanam. The raga again, but now with a steady pulse, on syllables like 'a nam tam'. It is closely tied to the way the veena is played.\n\nNiraval. The singer takes one line of the song, keeps the words on their beats, and gives the line new tunes again and again. You did this with your home line.\n\nKalpanaswaram. The singer makes up strings of swaras that lead back to the line, landing exactly at its starting point. The rounds begin short and grow. The violinist answers each one. You did this too.\n\nNone of this is made from nothing. A singer has spent years learning hundreds of songs and thousands of phrases in each raga, and practising the arithmetic of the tala. On stage, those pieces are put together in new ways, fast. A person speaking does the same: the words are known, and the sentence is new."
+    },
+    {
+     "type": "math",
+     "title": "The sums a singer does while singing",
+     "text": "To land on time, the groups of swaras must add up exactly to the beats there are to fill.",
+     "worked": [
+      {
+       "t": "Two cycles of Adi.",
+       "eq": "8 + 8 = 16 beats"
+      },
+      {
+       "t": "One way to fill them.",
+       "eq": "5 + 5 + 6 = 16"
+      },
+      {
+       "t": "Another way.",
+       "eq": "3 + 3 + 3 + 3 + 4 = 16"
+      },
+      {
+       "t": "Rounds of swaras often double in length: 1 cycle, then 2, then 4, then 8. Altogether:",
+       "eq": "1 + 2 + 4 + 8 = 15 cycles"
+      },
+      {
+       "t": "At 8 beats a cycle, that is:",
+       "eq": "15 × 8 = 120 beats"
+      },
+      {
+       "t": "At second speed there are 2 swaras to a beat, so in the longest round of 8 cycles the singer makes up:",
+       "eq": "8 × 8 × 2 = 128 swaras"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You landed {landed} times out of 5. How many times did you miss? What would you change to land more often?",
+       "a": "Take your number from 5. Most misses come from one group too many or too few, so planning the groups first helps.",
+       "hint": "5 take away your landings."
+      },
+      {
+       "q": "Fill 16 beats using only groups of 3 and groups of 5. Find two different ways.",
+       "a": "5 + 5 + 3 + 3 = 16, and 3 + 3 + 5 + 5 or 3 + 5 + 3 + 5: the same groups in a new order sound quite different. (Groups of 3 alone or 5 alone cannot make 16.)",
+       "hint": "Two fives are 10. What is left?"
+      },
+      {
+       "q": "A home line starts on beat 3 instead of beat 1. In a fill of one cycle that begins on beat 3, how many beats are there before beat 3 comes round again?",
+       "a": "8 beats. A full cycle is always 8, wherever on the ring you start.",
+       "hint": "Think of the ring from session 6."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "The people beside and behind the singer",
+     "when": "From about 1800 to now",
+     "where": "Madras, Thanjavur, Thiruvananthapuram and Manamadurai",
+     "text": "The violin came to South India from Europe a little over two hundred years ago. Baluswami Dikshitar, a brother of the composer Muthuswami Dikshitar, learnt it near Madras from a European bandsman, and Vadivelu, a musician at the court of Travancore, also made it his own. Carnatic players hold it in their own way, sitting on the floor with the end of the violin resting on the foot, so that the left hand is free to slide for gamakas. A. Kanyakumari, who comes from Andhra Pradesh, accompanied the singer M. L. Vasanthakumari for many years and received the Music Academy's highest title in 2016. The mridangam is carved from jackfruit wood and has a skin at each end. The ghatam is a clay pot made for sound. Many of the best are from Manamadurai in Tamil Nadu, where Meenakshi Kesavan shaped them for decades by beating each pot thousands of times. She received a national award from the Sangeet Natak Akademi for her work. The veena, the oldest of them, is seldom an accompanist. It gives its own concerts, and it has 24 frets, 12 for each octave, like your ladder.",
+     "credit": "An instrument is only as good as its maker, and makers are rarely on the poster. The skins of the mridangam have for generations been prepared and fitted by families of makers, many of them Dalit Christians in and around Thanjavur. T. M. Krishna's book Sebastian and Sons (2020) records their names and their knowledge. Another journey in this app goes into each instrument in depth."
+    },
+    {
+     "type": "open",
+     "q": "What happens in a musician's brain when the music is being made up?",
+     "views": [
+      {
+       "who": "Charles Limb and Allen Braun, in a study published in 2008",
+       "view": "They asked jazz pianists to play inside a brain scanner, first a piece they had memorised and then something made up. During the made-up music, a part at the front of the brain linked with watching and checking oneself became quieter, and a part linked with telling one's own story became busier. Perhaps making things up needs the inner checker to step back."
+      },
+      {
+       "who": "Carnatic teachers",
+       "view": "Manodharma grows out of thousands of learnt phrases and years of practice. A beginner cannot switch off the checker and get music. First the raga must live in the memory. Freedom comes after."
+      },
+      {
+       "who": "Brain scientists who are cautious",
+       "view": "A scanner shows where blood flow rises and falls, not how an idea forms. And lying still in a loud machine with a tiny keyboard is very unlike sitting on a stage with other musicians. The studies so far are small first steps."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the stage from above and label who sits where. Underneath, write the order of a concert as a list of six steps. Then write your home line and your best fill of 16 beats ({fill}).",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "songs",
+   "n": 9,
+   "title": "Songs that travelled five hundred years",
+   "question": "Who made the songs, and how did they reach us from a time with no recordings?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Most songs in a Carnatic concert are far older than anyone in the hall. Some were made two hundred years ago, some five hundred. No machine recorded them. They came to us carried in people's memories, sung by a teacher to a student, who became a teacher and sang them to the next. Today you test how well a tune survives that kind of journey, and you meet the people who made the songs.",
+     "pic": {
+      "k": "draw",
+      "w": 124,
+      "h": 70,
+      "items": [
+       [
+        "thin",
+        "M8 36H116"
+       ],
+       [
+        "dark",
+        "M13.6 36a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z"
+       ],
+       [
+        "dark",
+        "M31.6 36a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z"
+       ],
+       [
+        "fill",
+        "M75.6 36a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z"
+       ],
+       [
+        "fill",
+        "M79.6 36a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z"
+       ],
+       [
+        "fill",
+        "M83.6 36a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z"
+       ],
+       [
+        "dark",
+        "M105.6 36a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z"
+       ]
+      ],
+      "text": [
+       [
+        16,
+        28,
+        "Annamacharya"
+       ],
+       [
+        36,
+        48,
+        "Purandara Dasa"
+       ],
+       [
+        82,
+        28,
+        "the three of Tiruvarur"
+       ],
+       [
+        104,
+        48,
+        "Papanasam Sivan"
+       ],
+       [
+        14,
+        62,
+        "1400s"
+       ],
+       [
+        82,
+        62,
+        "about 1800"
+       ],
+       [
+        110,
+        62,
+        "1900s"
+       ]
+      ],
+      "caption": "A time line from the 1400s to the 1900s. Annamacharya and Purandara Dasa are near the start, three dots close together stand for the three composers of Tiruvarur around 1800, and Papanasam Sivan is in the 1900s."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The song telephone",
+     "need": "Three or four people at home (or the same people on different days), paper and a pencil.",
+     "steps": [
+      {
+       "t": "Make up a short tune of 8 swaras from s r g p d, for example 's r g p, g r s s'. Write it down and hide the paper."
+      },
+      {
+       "t": "Teach it by ear to one person, away from the others. Sing it, let them sing it back, and correct them until you are both happy. Do not show the paper."
+      },
+      {
+       "t": "That person teaches it, by ear only, to the next person, who teaches the next. You must not listen in."
+      },
+      {
+       "t": "The last person sings the tune to you. Write down what you hear, swara by swara, under your hidden version."
+      },
+      {
+       "t": "Count the swaras that changed. Then ask: was the last tune worse, or only different? Was anything added that you like?"
+      }
+     ],
+     "record": [
+      {
+       "k": "changed",
+       "label": "Swaras out of 8 that changed on the journey",
+       "unit": "of 8"
+      },
+      {
+       "k": "people",
+       "label": "People the tune passed through",
+       "unit": "people"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Annamacharya's songs were cut into sheets of copper and shut in a small stone room at the Tirumala temple. They were found again in 1922, about four hundred years later. What was missing?",
+     "options": [
+      "The words",
+      "The tunes",
+      "The name of the composer"
+     ],
+     "answer": 1,
+     "why": "The tunes. The copper sheets hold the words of thousands of songs, and the name of a raga is written above each one, but there are no swaras. The tunes that had been passed on by ear were no longer sung. The melodies we hear for his songs today were made in the 1900s by musicians such as Rallapalli Ananthakrishna Sharma and Nedunuri Krishnamurthy, in the ragas the sheets name where they could. Writing saved the words. Only singing could have saved the tunes."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Year",
+      "min": 1400,
+      "max": 2000,
+      "start": 1800,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         1400,
+         1499
+        ],
+        "say": "Annamacharya (1408 to 1503, by tradition) sings thousands of Telugu songs at Tirumala. In the Tamil country Arunagirinathar makes the Tiruppugazh, songs with tricky rhythms. Purandara Dasa is born about 1484."
+       },
+       {
+        "at": [
+         1500,
+         1599
+        ],
+        "say": "Purandara Dasa sings in Kannada in the Vijayanagara kingdom and dies in 1564. The next year Vijayanagara is defeated in war, and over time many musicians and scholars settle further south, in Thanjavur. Muthu Thandavar composes in Tamil at Chidambaram around this century; his dates are not certain."
+       },
+       {
+        "at": [
+         1600,
+         1699
+        ],
+        "say": "Thanjavur under the Nayak kings becomes a great home of music. Venkatamakhin sets out the 72 melas. Kshetrayya composes Telugu padams, slow songs of love that dancers and singers still perform."
+       },
+       {
+        "at": [
+         1700,
+         1759
+        ],
+        "say": "Maratha kings now rule Thanjavur and keep music at court. Arunachala Kavi (1711 to 1779) tells the Ramayana as Tamil songs. The poet Muddupalani, a woman of the Thanjavur court, writes in Telugu."
+       },
+       {
+        "at": [
+         1760,
+         1849
+        ],
+        "say": "Three composers are born in one town, Tiruvarur: Shyama Shastri (1762), Tyagaraja (1767) and Muthuswami Dikshitar (1775). In Travancore the king Swati Tirunal (1813 to 1846) composes in several languages. The violin joins Carnatic music."
+       },
+       {
+        "at": [
+         1850,
+         1919
+        ],
+        "say": "Gopalakrishna Bharati (1810 to 1896) composes in Tamil. Songs begin to be printed with notation, and Subbarama Dikshitar's great book comes out in 1904. The first gramophone records are made in India in the early 1900s. Abraham Pandithar publishes his book on Tamil music in 1917."
+       },
+       {
+        "at": [
+         1920,
+         1959
+        ],
+        "say": "1922: Annamacharya's copper sheets are found. 1925: the memorial to Tyagaraja at Tiruvaiyaru is completed. 1928: the Music Academy starts in Madras. 1943: the Tamil Isai Sangam starts. Papanasam Sivan (1890 to 1973) composes hundreds of Tamil songs. Radio carries concerts into homes."
+       },
+       {
+        "at": [
+         1960,
+         2000
+        ],
+        "say": "1966: M. S. Subbulakshmi sings at the United Nations in New York. Cassettes, and later the internet, let anyone hear any musician. Carnatic music is taught and sung on every continent."
+       }
+      ]
+     },
+     "do": "Slide slowly from 1400 to 2000. At each stop, find one name you have met already in this journey and one that is new.",
+     "see": "The music did not come from one place, one language or one century. It moved: from Tirumala and Hampi to Thanjavur, and later to Madras. Songs were made in Telugu, Kannada, Sanskrit, Tamil and Malayalam. And for most of this time line there was no way to record a sound."
+    },
+    {
+     "type": "math",
+     "title": "Sums on the time line",
+     "text": "Dates let you work out how long people lived and how long things lay hidden. Take the earlier year from the later one.",
+     "worked": [
+      {
+       "t": "Tyagaraja was born in 1767 and died in 1847.",
+       "eq": "1847 − 1767 = 80 years"
+      },
+      {
+       "t": "Muthuswami Dikshitar: 1775 to 1835.",
+       "eq": "1835 − 1775 = 60 years"
+      },
+      {
+       "t": "Shyama Shastri: 1762 to 1827.",
+       "eq": "1827 − 1762 = 65 years"
+      },
+      {
+       "t": "All three were alive together from the year the youngest was born until the year the first of them died.",
+       "eq": "1827 − 1775 = 52 years"
+      },
+      {
+       "t": "Annamacharya died in 1503 and his copper sheets were found in 1922.",
+       "eq": "1922 − 1503 = 419 years"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Purandara Dasa died in 1564. Tyagaraja was born in 1767. How many years lay between them?",
+       "a": "1767 − 1564 = 203 years.",
+       "hint": "Later year take away earlier year."
+      },
+      {
+       "q": "If a teacher passes a song to a student about every 25 years, about how many teachers has a song by Tyagaraja, made around 1825, passed through by 2025?",
+       "a": "2025 − 1825 = 200 years. 200 ÷ 25 = 8 teachers in a row.",
+       "hint": "First find the years, then divide by 25."
+      },
+      {
+       "q": "In your song telephone, {changed} swaras out of 8 changed after {people} people. If a real song passed through 8 teachers with that much change each time, what would be left? What must real teachers do differently from your game?",
+       "a": "Very little would be left. Real teachers correct a student for months, sing the song for years and check with others who learnt it. Even so, different lines of students do sing the same song a little differently today.",
+       "hint": "Think about how long you spent teaching your tune."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Shyama Shastri, Tyagaraja and Muthuswami Dikshitar",
+     "when": "1762 to 1827; 1767 to 1847; 1775 to 1835",
+     "where": "All three were born in Tiruvarur and lived in the Thanjavur country of Tamil Nadu",
+     "text": "These three are often called the Trinity of Carnatic music, and their songs fill most concerts. Tyagaraja lived at Tiruvaiyaru on the river Kaveri and sang mostly in Telugu, to Rama. About seven hundred of his songs are known, written down by his students. Tradition says he turned down an invitation to sing for the king. Muthuswami Dikshitar played the veena, travelled as far as Varanasi as a young man, and composed mostly in Sanskrit about the temples he visited, in slow, weighty tunes. Shyama Shastri was the priest of the goddess Kamakshi at a temple in Thanjavur. Fewer of his songs survive, and they are known for difficult talas such as Misra Chapu. Each signed his songs by weaving a name into the words: 'Tyagaraja', 'Guruguha' and 'Shyama Krishna'.",
+     "credit": "The word Trinity came into use long after they died, and calling three men the centre can hide others. In the Tamil town of Sirkazhi, Muthu Thandavar, Arunachala Kavi and Marimutha Pillai had composed in Tamil earlier, and some writers call them the Tamil Trinity. None of the six would be known to us without their students, most of whose names are forgotten."
+    },
+    {
+     "type": "people",
+     "who": "Tallapaka Annamacharya and Tallapaka Timmakka",
+     "when": "Annamacharya lived from 1408 to 1503, by tradition",
+     "where": "Tallapaka village and Tirumala, in today's Andhra Pradesh",
+     "text": "Annamacharya is said to have composed 32,000 songs in Telugu. About 14,000 survive, on the copper sheets that his son and later his family had cut. Some are songs of devotion and many are songs of love. He also sang against looking down on people for their birth: one famous song says that the same great spirit is in everyone, in the king asleep and the servant asleep alike. His wife Timmakka was a poet too. Her long poem Subhadra Kalyanam is in Telugu, and she is counted as the first woman poet in Telugu whose work we still have.",
+     "credit": "The scholar Veturi Prabhakara Sastri did much of the work of bringing the copper sheets to light and getting the songs printed. Timmakka is usually mentioned only as 'the wife of Annamacharya', though her poem stands by itself."
+    },
+    {
+     "type": "history",
+     "title": "Tamil songs and the Tamil Isai movement",
+     "text": "Tamil has a very old tradition of sung poetry. The Tevaram hymns, made between about the 600s and the 800s, are still sung in temples by singers called oduvars, in old Tamil melody types called pann. The poet Andal's Tiruppavai, from about the same age, is sung every year in the month of Margazhi.\n\nBy the early 1900s, though, most songs in a city concert were in Telugu or Sanskrit, the languages of the Trinity, even when the audience spoke Tamil. Abraham Pandithar (1859 to 1919), a Tamil Christian doctor of traditional medicine in Thanjavur, spent his own money on music conferences from 1912 and in 1917 published a huge book, the Karunamirtha Sagaram, arguing that this music had deep Tamil roots.\n\nIn 1941, at a conference at Annamalai University, Raja Sir Annamalai Chettiar called for Tamil songs to have a proper place in concerts. The writer Kalki Krishnamurthy and the leader C. Rajagopalachari supported him. The Tamil Isai Sangam was founded in Madras in 1943 and began its own yearly festival. The Music Academy and several leading musicians opposed the movement at first. In time each side moved: more Tamil songs entered every concert, and the Sangam welcomed songs in other languages.\n\nThe composer whose Tamil songs did the most to fill the new space was Papanasam Sivan (1890 to 1973). He made hundreds of kritis, and songs for films as well. His songs are now sung everywhere beside those of the Trinity.",
+     "when": "About 600 to 1973"
+    },
+    {
+     "type": "open",
+     "q": "Should a concert be sung in the language of the people listening?",
+     "views": [
+      {
+       "who": "The Tamil Isai movement of the 1940s",
+       "view": "Yes. People should be able to understand what is sung to them in their own land, and Tamil composers had been pushed aside for too long."
+      },
+      {
+       "who": "The Music Academy and many musicians of that time",
+       "view": "A song should be chosen for its music. The songs of the Trinity are the finest there are, and music speaks beyond words. Making rules about language harms the art."
+      },
+      {
+       "who": "Many musicians today",
+       "view": "Both things are true. Knowing the meaning deepens a song, and a great tune can move a listener who knows none of the words. A good concert has several languages in it."
+      },
+      {
+       "who": "Listeners who know none of the languages",
+       "view": "Carnatic concerts are heard with joy in Japan, France and the United States by people who do not follow a single word. What this tells us about words and music is still argued over."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your own time line from 1400 to today across two pages. Put on it every composer from this session, with the language each one sang in. Then write the two versions of your telephone tune one under the other and circle what changed.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "stage",
+   "n": 10,
+   "title": "Who was allowed on the stage?",
+   "question": "Has everyone always been welcome to learn this music and to sing it in front of others?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Last time you met the composers. Nearly all the names were men's. That is not because women did not make or carry music. For centuries, women were among its greatest keepers. It is because of who was written about, who was allowed where, and whose work was given to someone else. Today you look at the stage itself and ask who is on it, who is not, and who decided.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "thin",
+        "M8 56H112"
+       ],
+       [
+        "dark",
+        "M54 36a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z"
+       ],
+       [
+        "paper",
+        "M83 40a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z"
+       ],
+       [
+        "paper",
+        "M27 40a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z"
+       ],
+       [
+        "paper",
+        "M69 18a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z"
+       ],
+       [
+        "paper",
+        "M41 18a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        38,
+        "?"
+       ],
+       [
+        88,
+        42,
+        "?"
+       ],
+       [
+        32,
+        42,
+        "?"
+       ],
+       [
+        74,
+        20,
+        "?"
+       ],
+       [
+        46,
+        20,
+        "?"
+       ],
+       [
+        60,
+        65,
+        "who sits here, and who chose?"
+       ]
+      ],
+      "caption": "The same stage as in session 8, seen from above, but each of the five seats has a question mark on it."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Count the stage, and ask the elders",
+     "need": "A list of concerts: a newspaper's concert page, a festival programme, or ten concert videos chosen by a grown-up. Paper and a pencil. An older person who will answer two questions.",
+     "steps": [
+      {
+       "t": "Take ten concerts from your list, the first ten you find, without picking favourites. Make a tally chart with two columns: women and men."
+      },
+      {
+       "t": "For each concert, put a tally mark for the main artist. Then make a second chart for the mridangam or ghatam player, and a third for the violinist."
+      },
+      {
+       "t": "Look through the whole list. Is there a nagaswaram concert? A concert by a child? Musicians from outside India?"
+      },
+      {
+       "t": "Ask the oldest woman and the oldest man you can talk to: 'When you were small, who in your family or street was allowed to learn music or dance, and who was not? What was the reason given?' Write their answers in their own words."
+      }
+     ],
+     "record": [
+      {
+       "k": "womenMain",
+       "label": "Concerts out of 10 where the main artist was a woman",
+       "unit": "of 10"
+      },
+      {
+       "k": "womenDrum",
+       "label": "Concerts out of 10 where the drummer was a woman",
+       "unit": "of 10"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "In the early 1920s the place where Tyagaraja was buried, at Tiruvaiyaru, was overgrown and neglected. Who paid to build the memorial that stands there now?",
+     "options": [
+      "The king of the region",
+      "The famous men singers of the day, who collected the money together",
+      "A woman singer from Bengaluru, with her own earnings"
+     ],
+     "answer": 2,
+     "why": "Bangalore Nagarathnamma, a singer. She bought the land, had the memorial built with her own money, and it was completed in 1925. It is said that she sold her jewels to do it. If you guessed the famous men singers: two rival groups of them were already holding yearly festivals there, and they had not built it."
+    },
+    {
+     "type": "people",
+     "who": "Bangalore Nagarathnamma",
+     "when": "1878 to 1952",
+     "where": "Born in Nanjangud near Mysuru; lived in Bengaluru, Madras and Tiruvaiyaru",
+     "text": "Nagarathnamma was born into a devadasi family and was trained from childhood in singing, dance, Sanskrit, Kannada and Telugu. She became a famous concert singer and a scholar. In 1910 she printed a full, corrected edition of Radhika Santvanam, a Telugu poem by Muddupalani, a woman poet of the Thanjavur court in the 1700s. The British government banned the book the next year, and the ban was lifted only in 1947. After building Tyagaraja's memorial, she found that the festival groups would not let women sing before it. So she began her own festival at the back of the shrine, with women musicians. Around 1940 the groups joined into one festival, and women have sung there ever since. Her own memorial stands close to Tyagaraja's.",
+     "credit": "For decades the yearly festival at Tiruvaiyaru was described without her name. The writer V. Sriram's book The Devadasi and the Saint (2007) set out what she did."
+    },
+    {
+     "type": "people",
+     "who": "Veena Dhanammal and her family",
+     "when": "Dhanammal lived from 1867 to 1938",
+     "where": "George Town, Madras",
+     "text": "Dhanammal played the veena so softly that listeners had to sit in complete silence. She gave a recital in her own small house every Friday evening, and the best musicians of Madras came to sit on her floor and learn by listening. Her family, a devadasi family, held a great store of padams and javalis, slow and delicate songs that few others knew properly. Her granddaughters T. Brinda and T. Mukta became revered singers, and her granddaughter T. Balasaraswati became one of the greatest dancers of the century. Well-known singers, many of them men, went to Brinda to be taught.",
+     "credit": "Songs kept by families like hers were for a time looked down on as 'light' by people who had learnt them from those very families. Without Dhanammal's line, many of those songs would have been lost."
+    },
+    {
+     "type": "people",
+     "who": "M. S. Subbulakshmi, D. K. Pattammal and M. L. Vasanthakumari",
+     "when": "1916 to 2004; 1919 to 2009; 1928 to 1990",
+     "where": "Madurai; Kanchipuram; Madras",
+     "text": "These three singers changed what a concert by a woman could be. M. S. Subbulakshmi was the daughter of Shanmukhavadivu, a veena player of Madurai from a devadasi family. She made her first record as a child, sang at the United Nations in 1966, was the first woman given the Music Academy's highest title, in 1968, and in 1998 became the first musician to receive the Bharat Ratna. She gave away much of what she earned. D. K. Pattammal came from a Brahmin family in Kanchipuram, where girls were not expected to sing in public at all. She did, and she was the first woman to sing the ragam-tanam-pallavi in concerts, the hardest test of rhythm, which people had said was for men. M. L. Vasanthakumari, taught first by her mother Lalithangi, was known for quick, daring improvising, brought many songs of Purandara Dasa onto the concert stage, and trained singers who lead the field today.",
+     "credit": "For years some leading men drummers would not accompany women singers at all. Each of these three had to be better than excellent before she was given the same stage."
+    },
+    {
+     "type": "people",
+     "who": "Musicians of many families, faiths and countries",
+     "when": "The 1900s to now",
+     "where": "Across South India and beyond",
+     "text": "The nagaswaram, the long, loud pipe played at temples and weddings, has been the instrument of the Isai Vellalar and other communities for generations, and many singers say they learnt their ragas by listening to nagaswaram players such as T. N. Rajarathnam Pillai (1898 to 1956). Sheik Chinna Moulana (1924 to 1999), from a Muslim family, was among the most loved nagaswaram players of his time and made his home in the temple town of Srirangam. K. J. Yesudas, born in 1940 into a Christian family in Kochi, became one of the best-known Carnatic singers. Jon Higgins (1939 to 1984) came from the United States to learn and sang full concerts in Chennai. Today the stage has singers such as Aruna Sairam, Bombay Jayashri, Sudha Ragunathan, Sanjay Subrahmanyan and the sisters Ranjani and Gayatri, the veena player Jayanthi Kumaresh, and many more, and children learn this music in classes from Singapore to San Francisco.",
+     "credit": "Nagaswaram and tavil players are still seldom given the main evening concerts in the big city halls, although much of the music's raga knowledge came through them."
+    },
+    {
+     "type": "history",
+     "title": "From temple and court to the city hall",
+     "text": "For centuries, much of the music and dance of South India was kept alive by communities of hereditary artists. The women were often called devadasis, and the men of their families were dance teachers and nagaswaram and tavil players. A devadasi was dedicated to a temple when she was a girl. She did not marry in the usual way. She was trained for years in music, dance and poetry, and, unlike most women of her time, she could own land and pass it on to her daughters.\n\nThe system also had deep wrongs. The girls were given no choice. They depended on rich and powerful men, many were treated badly, and society came to look down on them. From the late 1800s reformers worked to end it. Dr Muthulakshmi Reddy (1886 to 1968), a doctor and the first woman to sit in a law-making council in British India, whose own mother came from a devadasi family, led the campaign in Madras. Moovalur Ramamirtham (1883 to 1962), who had grown up inside the system, campaigned with her. Bangalore Nagarathnamma and other devadasi artists argued the other way: that they were being called immoral unfairly, and that the law would take away their living, their property and their art without giving them anything. In 1947 a law in Madras ended the dedication of girls.\n\nIn those same years the music moved to city halls run by societies called sabhas. The Music Academy in Madras began in 1928. Girls from families that had never allowed it began to learn singing and the dance that was now named Bharatanatyam. Many hereditary artists, though, lost their work and their place. Historians such as Davesh Soneji and Lakshmi Subramanian have traced how the people who organised, performed in and listened to the new city concerts came largely from one group of castes, the Brahmins, and how that shaped which musicians were seen.",
+     "when": "The late 1800s to 1947 and after"
+    },
+    {
+     "type": "open",
+     "q": "Is the Carnatic stage open to everyone today?",
+     "views": [
+      {
+       "who": "T. M. Krishna, a singer, in his books A Southern Music (2013) and Sebastian and Sons (2020) and in many talks",
+       "view": "Not yet. The concert world is still run and filled mostly by one caste. Makers of instruments, nagaswaram players, and people of other castes and faiths are kept at the edges. The music should be taken to every neighbourhood, and its habits questioned. He has helped hold a music festival in a fishing village in Chennai and has sung songs from several faiths."
+      },
+      {
+       "who": "Musicians who disagree with him, among them the singers Ranjani and Gayatri, who withdrew from the Music Academy's 2024 conference when he was chosen for its highest title",
+       "view": "They said he had hurt a community that has given its life to keeping this music alive, and had spoken without respect of people they revere, such as Tyagaraja and M. S. Subbulakshmi. Others who disagree with him add that devotion is the heart of this music and that anyone who learns it with love is welcomed."
+      },
+      {
+       "who": "The Music Academy, in its reply at the time",
+       "view": "The title is given for excellence in music over a long career, and for nothing else."
+      },
+      {
+       "who": "Women percussionists such as Sukanya Ramgopal",
+       "view": "Doors have opened a great deal within one lifetime, but she has said that some senior artists did not want to share the stage with her. A stage can be open on paper and still hard to step onto."
+      },
+      {
+       "who": "You, with your tally chart",
+       "view": "You counted ten concerts yourself. Ten is a small number and one list is not the whole world, but it is evidence you gathered with your own eyes. What did it show?"
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick in your tally charts and write one sentence about what each shows. Write down what the two elders told you. Then choose one person from today whom you had never heard of, and write a page about them titled 'Someone who should be better known'.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "listen",
+   "n": 11,
+   "title": "Your raga diary",
+   "question": "How do people name a raga after hearing only a few seconds, and can I learn to do it?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "At a concert you may see people in the audience turn to each other and whisper a raga's name after three or four seconds of singing. They are not counting notes. They are recognising something, the way you know a friend's voice on the phone from one 'hello'. Today, and over the next few days, you train your own ears with three ragas and keep a diary of what you hear.",
+     "pic": {
+      "k": "draw",
+      "w": 128,
+      "h": 70,
+      "items": [
+       [
+        "thin",
+        "M12 22H116"
+       ],
+       [
+        "thin",
+        "M12.0 20V24"
+       ],
+       [
+        "thin",
+        "M20.6 20V24"
+       ],
+       [
+        "thin",
+        "M29.2 20V24"
+       ],
+       [
+        "thin",
+        "M37.8 20V24"
+       ],
+       [
+        "thin",
+        "M46.4 20V24"
+       ],
+       [
+        "thin",
+        "M55.0 20V24"
+       ],
+       [
+        "thin",
+        "M63.6 20V24"
+       ],
+       [
+        "thin",
+        "M72.2 20V24"
+       ],
+       [
+        "thin",
+        "M80.8 20V24"
+       ],
+       [
+        "thin",
+        "M89.4 20V24"
+       ],
+       [
+        "thin",
+        "M98.0 20V24"
+       ],
+       [
+        "thin",
+        "M106.6 20V24"
+       ],
+       [
+        "thin",
+        "M115.2 20V24"
+       ],
+       [
+        "fill",
+        "M9.4 22a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0Z"
+       ],
+       [
+        "fill",
+        "M26.599999999999998 22a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0Z"
+       ],
+       [
+        "fill",
+        "M43.8 22a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0Z"
+       ],
+       [
+        "fill",
+        "M69.60000000000001 22a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0Z"
+       ],
+       [
+        "fill",
+        "M86.80000000000001 22a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0Z"
+       ],
+       [
+        "fill",
+        "M112.60000000000001 22a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0Z"
+       ],
+       [
+        "thin",
+        "M12 52H116"
+       ],
+       [
+        "thin",
+        "M12.0 50V54"
+       ],
+       [
+        "thin",
+        "M20.6 50V54"
+       ],
+       [
+        "thin",
+        "M29.2 50V54"
+       ],
+       [
+        "thin",
+        "M37.8 50V54"
+       ],
+       [
+        "thin",
+        "M46.4 50V54"
+       ],
+       [
+        "thin",
+        "M55.0 50V54"
+       ],
+       [
+        "thin",
+        "M63.6 50V54"
+       ],
+       [
+        "thin",
+        "M72.2 50V54"
+       ],
+       [
+        "thin",
+        "M80.8 50V54"
+       ],
+       [
+        "thin",
+        "M89.4 50V54"
+       ],
+       [
+        "thin",
+        "M98.0 50V54"
+       ],
+       [
+        "thin",
+        "M106.6 50V54"
+       ],
+       [
+        "thin",
+        "M115.2 50V54"
+       ],
+       [
+        "dark",
+        "M9.4 52a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0Z"
+       ],
+       [
+        "dark",
+        "M35.199999999999996 52a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0Z"
+       ],
+       [
+        "dark",
+        "M52.4 52a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0Z"
+       ],
+       [
+        "dark",
+        "M78.2 52a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0Z"
+       ],
+       [
+        "dark",
+        "M95.4 52a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0Z"
+       ],
+       [
+        "dark",
+        "M112.60000000000001 52a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0Z"
+       ]
+      ],
+      "text": [
+       [
+        64,
+        10,
+        "Mohanam: gaps 2 2 3 2 3"
+       ],
+       [
+        64,
+        40,
+        "Hindolam: gaps 3 2 3 2 2"
+       ],
+       [
+        14,
+        66,
+        "Sa"
+       ],
+       [
+        114,
+        66,
+        "upper Sa"
+       ]
+      ],
+      "caption": "Two rows of thirteen small marks, from Sa to the upper Sa. On the top row, the five notes of Mohanam are shown as dots, with gaps of 2, 2, 3, 2 and 3 steps. On the bottom row are the five notes of Hindolam, with gaps of 3, 2, 3, 2 and 2."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Three ragas, three games",
+     "need": "A phone, computer or radio to play music, with a grown-up's help to find it. A helper for the games. Your book. This one is best spread over three or four days.",
+     "steps": [
+      {
+       "t": "Choose three ragas. Two are chosen for you: Mohanam and Hindolam. Both have five notes, and they sound very different. Pick the third yourself: Kalyani, Shankarabharanam or Mayamalavagowla."
+      },
+      {
+       "t": "On each day, listen to two pieces in one raga, by two different musicians. For each piece write in your diary: its name, who sang or played, three words of your own for how the raga moves, and one small phrase that you can hum back afterwards."
+      },
+      {
+       "t": "Game 1, higher or lower. Your helper sings or plays two notes, one after the other. You say whether the second was higher, lower or the same. Play ten rounds and make them harder by bringing the two notes closer."
+      },
+      {
+       "t": "Game 2, name the raga. Your helper gets nine short clips ready, three from each of your ragas, each about fifteen seconds long, and plays them in a mixed-up order. You name the raga each time. Count your score out of 9."
+      },
+      {
+       "t": "Game 3, sing it back. Your helper plays five seconds of a piece and stops. You sing back the last few notes you heard. This is how every Carnatic student learns."
+      }
+     ],
+     "record": [
+      {
+       "k": "hiLo",
+       "label": "Higher or lower: right answers out of 10",
+       "unit": "of 10"
+      },
+      {
+       "k": "score9",
+       "label": "Name the raga: right answers out of 9",
+       "unit": "of 9"
+      },
+      {
+       "k": "third",
+       "label": "The third raga you chose",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "In the raga game there are three ragas and nine clips. If you knew nothing and simply guessed every time, about how many would you expect to get right?",
+     "options": [
+      "None",
+      "About 3",
+      "About 6"
+     ],
+     "answer": 1,
+     "why": "About 3. With three ragas, a blind guess is right about one time in three, and a third of 9 is 3. So a score of 3 or 4 does not yet show that you can hear the difference. A score of 7, 8 or 9 is very hard to get by luck. If your first score was near 3, that is normal on the first day. Play again after two more days of listening and compare."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Which note of Mohanam you treat as the new Sa",
+      "min": 1,
+      "max": 5,
+      "start": 1,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "Start on Sa. Gaps: 2 2 3 2 3. Rungs 1, 3, 5, 8, 10. This is Mohanam itself."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "Start on Mohanam's Ri. Gaps: 2 3 2 3 2. Rungs 1, 3, 6, 8, 11. This is the raga Madhyamavati."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "Start on Mohanam's Ga. Gaps: 3 2 3 2 2. Rungs 1, 4, 6, 9, 11. This is Hindolam."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "Start on Mohanam's Pa. Gaps: 2 3 2 2 3. Rungs 1, 3, 6, 8, 10. This is the raga Shuddha Saveri."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "Start on Mohanam's Dha. Gaps: 3 2 2 3 2. Rungs 1, 4, 6, 8, 11. This is the raga Shuddha Dhanyasi."
+       }
+      ]
+     },
+     "do": "Slide through the five starts. Each time, read the gaps aloud and check that they are the same five numbers as Mohanam's, begun from a different place in the circle.",
+     "see": "Five ragas come out of one ring of gaps. Nothing about the distances changes. Only the place called 'home' changes, and the whole feeling changes with it. Musicians call this shift of Sa graha bhedam, and a skilled singer sometimes does it for a moment in the middle of a concert, to gasps from the audience."
+    },
+    {
+     "type": "know",
+     "title": "How ears learn a raga",
+     "text": "Your ear does not send the brain a list of note names. Hair cells along a coiled tube in the inner ear respond to different rates of shaking, and nerves carry that pattern to the brain. What the brain becomes good at, with practice, is patterns: this rise, that swing, this way of coming to rest. Every time you listen with attention, those patterns are stored a little more firmly, and the next time they are found faster.\n\nMost people cannot hear one note alone and name it. Being able to do that is called absolute pitch, and it is uncommon. Almost everyone, though, can learn relative pitch: hearing how notes stand to each other and to Sa. Ragas are made entirely of that kind of relation, which is why they can be learnt by nearly anyone who listens enough.\n\nTwo things help most. Listen to the same raga sung by different people, so that your brain keeps what is common to all of them and lets go of what belongs to one singer. And sing back what you hear, even quietly and badly. Trying to make a phrase yourself teaches your ear more than hearing it ten times.",
+     "unit": "sci.sound.hearing"
+    },
+    {
+     "type": "math",
+     "title": "Luck, and a ring of gaps",
+     "text": "Two pieces of maths are hiding in today's games: how much luck can explain, and how one pattern can be turned.",
+     "worked": [
+      {
+       "t": "Three ragas, one blind guess: the chance of being right is 1 in 3. Over 9 clips you expect about:",
+       "eq": "9 ÷ 3 = 3 right"
+      },
+      {
+       "t": "With two ragas only, a blind guess is right 1 time in 2. Over 10 clips:",
+       "eq": "10 ÷ 2 = 5 right"
+      },
+      {
+       "t": "Mohanam's gaps add up to the whole ladder.",
+       "eq": "2 + 2 + 3 + 2 + 3 = 12"
+      },
+      {
+       "t": "Write the gaps round a ring. Start reading from the third gap: 3, 2, 3, 2, 2. Build the rungs from 1 by adding each gap.",
+       "eq": "1, 4, 6, 9, 11 (and 13)"
+      },
+      {
+       "t": "Those rungs are Sa, G2, M1, D1 and N2: Hindolam."
+      }
+     ],
+     "ask": [
+      {
+       "q": "You scored {score9} out of 9. Is that more than luck alone would be expected to give? By how many?",
+       "a": "Luck gives about 3. Take 3 from your score. A gap of 4 or more is strong evidence that your ears are doing real work.",
+       "hint": "Your score take away 3."
+      },
+      {
+       "q": "In higher or lower there are three possible answers each time: higher, lower or the same. You scored {hiLo} out of 10. About how many would blind guessing give?",
+       "a": "About 10 ÷ 3, which is a little more than 3.",
+       "hint": "One in three."
+      },
+      {
+       "q": "Start Mohanam's ring from the second gap: 2, 3, 2, 3, 2. Which rungs do you land on, starting from 1?",
+       "a": "1, 3, 6, 8, 11, and then 13. That is Madhyamavati.",
+       "hint": "1 + 2, then + 3, then + 2…"
+      },
+      {
+       "q": "A ring of five gaps can be started in five places. Could two different starts ever give the same rungs?",
+       "a": "Only if the ring repeated itself part of the way round. Mohanam's ring, 2 2 3 2 3, does not, so all five starts give different ragas.",
+       "hint": "Try to find two starts that read the same."
+      }
+     ],
+     "unit": "math.probability.likely-and-unlikely"
+    },
+    {
+     "type": "history",
+     "title": "Carnatic and Hindustani: one root, two trees",
+     "text": "India has two great classical traditions of raga music: Carnatic in the south and Hindustani in the north. They share their roots. Both use the seven swaras, ragas and talas, and both look back to the same old books, up to Sarngadeva's Sangita Ratnakara in the 1200s.\n\nOver the following centuries the two grew apart. A common short version of the story says that the northern music changed, through meeting Persian and Central Asian music at the courts of the sultans and the Mughals, while the southern music stayed as it was. Historians say that is too simple. Both changed a great deal. Much of what we now call Carnatic music took its shape in Thanjavur between the 1600s and the 1800s, and the concert as you know it is about a hundred years old.\n\nHere are some differences you can hear today. A Carnatic concert is built round composed songs, with improvising woven into them, and a Hindustani recital usually unfolds one raga slowly for a long time. Carnatic notes carry heavier, more constant gamakas. Carnatic tala is kept with the hand, and Hindustani tala is carried by the tabla player's repeating pattern. And the same raga can have two names: Mohanam is Bhoopali in the north, and Hindolam is Malkauns. Now and then the same name means different ragas: the Todi of the south and the Todi of the north are not the same.\n\nListen to Hindolam and Malkauns one after the other. They have the same five notes, and you can decide for yourself how alike they are.",
+     "when": "From the 1200s to now"
+    },
+    {
+     "type": "open",
+     "q": "Can a computer learn to recognise a raga?",
+     "views": [
+      {
+       "who": "Researchers in the CompMusic project (2011 to 2017), led by Xavier Serra in Barcelona with a team at IIT Madras led by Hema Murthy",
+       "view": "To a large extent, yes. A program can follow the pitch of a recording, find Sa, count how long the music spends at each height, and look for repeated phrases. On good recordings of well-known ragas such methods name the raga correctly much of the time."
+      },
+      {
+       "who": "The same researchers, on what is still hard",
+       "view": "Ragas that share notes, old or noisy recordings, and ragas with few recordings to learn from remain difficult. The programs lean on things a human listener hardly thinks about, and miss things a listener finds obvious."
+      },
+      {
+       "who": "Many musicians",
+       "view": "Naming a raga is the smallest part of knowing it. A listener also knows when a phrase is beautiful, daring or wrong. And ragas keep changing as each generation sings them, so there is no fixed answer sheet."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Your raga diary: one page for each of your three ragas. On each page write the notes of the raga and their rungs, the pieces you heard and who performed them, your own three words, and a line drawing of one phrase, like the voice drawings from session 5. On a last page write your game scores from the first day and the last day.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "compose",
+   "n": 12,
+   "title": "Your own composition",
+   "question": "Can I make a piece of Carnatic music myself, write it so that others can read it, and teach it?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "You now have everything a composer uses. You have a Sa and a drone (session 1), the twelve places (2), patterns and their orders (3), the melas (4), what makes a raga (5), the tala (6), your voice (7), the skill of landing on time (8), the people who came before you (9 and 10), and trained ears (11). Today you put them together into sixteen beats of your own, sign them, and pass them on to another person by ear, the way every song in this music has travelled.",
+     "pic": {
+      "k": "draw",
+      "w": 124,
+      "h": 82,
+      "items": [
+       [
+        "paper",
+        "M8 14H19V28H8Z"
+       ],
+       [
+        "paper",
+        "M21 14H32V28H21Z"
+       ],
+       [
+        "paper",
+        "M34 14H45V28H34Z"
+       ],
+       [
+        "paper",
+        "M47 14H58V28H47Z"
+       ],
+       [
+        "paper",
+        "M64 14H75V28H64Z"
+       ],
+       [
+        "paper",
+        "M77 14H88V28H77Z"
+       ],
+       [
+        "paper",
+        "M94 14H105V28H94Z"
+       ],
+       [
+        "paper",
+        "M107 14H118V28H107Z"
+       ],
+       [
+        "paper",
+        "M8 42H19V56H8Z"
+       ],
+       [
+        "paper",
+        "M21 42H32V56H21Z"
+       ],
+       [
+        "paper",
+        "M34 42H45V56H34Z"
+       ],
+       [
+        "paper",
+        "M47 42H58V56H47Z"
+       ],
+       [
+        "paper",
+        "M64 42H75V56H64Z"
+       ],
+       [
+        "paper",
+        "M77 42H88V56H77Z"
+       ],
+       [
+        "paper",
+        "M94 42H105V56H94Z"
+       ],
+       [
+        "paper",
+        "M107 42H118V56H107Z"
+       ]
+      ],
+      "text": [
+       [
+        13.5,
+        24,
+        "s"
+       ],
+       [
+        26.5,
+        24,
+        "r"
+       ],
+       [
+        39.5,
+        24,
+        "g"
+       ],
+       [
+        52.5,
+        24,
+        ","
+       ],
+       [
+        69.5,
+        24,
+        "p"
+       ],
+       [
+        82.5,
+        24,
+        ","
+       ],
+       [
+        99.5,
+        24,
+        "g"
+       ],
+       [
+        112.5,
+        24,
+        "r"
+       ],
+       [
+        13.5,
+        52,
+        "g"
+       ],
+       [
+        26.5,
+        52,
+        "p"
+       ],
+       [
+        39.5,
+        52,
+        "d"
+       ],
+       [
+        52.5,
+        52,
+        "p"
+       ],
+       [
+        69.5,
+        52,
+        "g"
+       ],
+       [
+        82.5,
+        52,
+        "r"
+       ],
+       [
+        99.5,
+        52,
+        "s"
+       ],
+       [
+        112.5,
+        52,
+        ","
+       ],
+       [
+        62,
+        8,
+        "Mohanam, Adi tala: 4 + 2 + 2"
+       ],
+       [
+        62,
+        78,
+        "a comma means: hold the note"
+       ]
+      ],
+      "caption": "Two rows of eight boxes, each row grouped 4, 2 and 2 for Adi tala. The boxes hold a short tune in Mohanam: s r g comma, p comma, g r; then g p d p, g r, s comma."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Compose, write, sign and teach",
+     "need": "Your voice, a drone (a helper's hum, or a tanpura sound on a phone), your book, a pencil and an eraser, and one person who is willing to learn your piece.",
+     "steps": [
+      {
+       "t": "Choose your raga. Mohanam is a kind choice for a first piece, because any of its five notes sounds well after any other. Hindolam or your third raga from the diary will also work. Write its notes and their rungs at the top of the page."
+      },
+      {
+       "t": "With the drone on, wander in the raga for five minutes. Sing or hum little phrases. When one pleases you, sing it three times so that you do not lose it."
+      },
+      {
+       "t": "Choose your tala. For Adi, draw two rows of 8 boxes, each row grouped 4, 2 and 2. That is 16 beats: two cycles."
+      },
+      {
+       "t": "Fill the boxes, one swara to a box. Use a comma where you want to hold the note before it for one more beat. Give yourself three rules: begin on Sa, end on Sa or Pa, and use one shape twice, such as a pattern from session 3."
+      },
+      {
+       "t": "Sing it while keeping the tala with your hand. Change whatever is awkward to sing. Composers rub out far more than they keep."
+      },
+      {
+       "t": "Sign it. Composers weave a chosen name, a mudra, into their songs. Choose yours and write it under the piece with the raga and the tala. If you like, add words, one syllable under each swara."
+      },
+      {
+       "t": "Teach it. Sing the first row and have your learner sing it back until it is right, then the second row, then both. Do not show the page until they can sing all of it. Count how many times you had to sing it."
+      }
+     ],
+     "record": [
+      {
+       "k": "myRaga",
+       "label": "The raga of your piece",
+       "unit": ""
+      },
+      {
+       "k": "commas",
+       "label": "Commas (held beats) in your 16 boxes",
+       "unit": "commas"
+      },
+      {
+       "k": "teachTries",
+       "label": "Times you sang it before your learner had it",
+       "unit": "times"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Sana's piece has 16 boxes and she used 3 commas. How many swaras does she actually sing?",
+     "options": [
+      "16",
+      "19",
+      "13"
+     ],
+     "answer": 2,
+     "why": "13. Every box is one beat, and a comma is a beat where the last note is held, so no new swara is sung there. 16 − 3 = 13. If you said 16, you counted beats, which is the other thing a composer must always count. Both numbers matter: the beats must fill the tala, and the swaras are what the voice has to make."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "🎵",
+      "total": 16,
+      "pick": "Your 16 beats. Sing your piece and cross off one for every beat, held notes too."
+     },
+     "do": "Keep Adi tala with one hand and tap off a note with the other for every beat as you sing your piece. Do it twice. The second time, watch where your commas fall.",
+     "see": "If you reach your last swara just as the sixteenth note is crossed off, the piece fits its tala. If notes are left over, or you run out, a box somewhere has too much or too little in it. Finding and mending that is what composers call making the piece 'sit' in the tala."
+    },
+    {
+     "type": "know",
+     "title": "How Carnatic music is written",
+     "text": "Carnatic notation is light. It is a reminder for someone who has already heard the piece, not a full set of instructions.\n\nThe swaras are written by their letters: s r g m p d n. A comma after a swara means 'hold for one more count', and a semicolon means 'hold for two more'. An upright line | marks the end of each part of the tala, and a double line || marks the end of a cycle. In printed books a dot above a letter means the upper octave and a dot below means the lower one. In this journey a capital S has stood for the upper Sa, because a dot is easy to miss. Some books use a capital letter for a long note instead, so always check how a book explains its own signs. A line drawn over or under a group of swaras means they are sung at double speed. The raga and the tala are named at the top.\n\nWhat the page does not show is the gamakas. Subbarama Dikshitar tried to add signs for them in 1904, as you saw in session 5, and a few books do the same today. But most musicians still learn each song from a person and use the page only to jog the memory. That is why step 7 asked you to teach by ear first.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 40,
+      "items": [
+       [
+        "thin",
+        "M8 30H112"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        14,
+        "s r g ,  |  p ,  |  g r  ||"
+       ],
+       [
+        60,
+        38,
+        "commas hold, lines mark the tala"
+       ]
+      ],
+      "caption": "One cycle of written music: s r g comma, an upright line, p comma, an upright line, g r, and a double line at the end."
+     }
+    },
+    {
+     "type": "math",
+     "title": "Beats, swaras, and why you will never run out of tunes",
+     "text": "A composer counts two things at once: the beats, which the tala fixes, and the swaras, which the composer chooses.",
+     "worked": [
+      {
+       "t": "Two cycles of Adi.",
+       "eq": "2 × 8 = 16 beats"
+      },
+      {
+       "t": "With 3 commas the voice makes:",
+       "eq": "16 − 3 = 13 swaras"
+      },
+      {
+       "t": "How many different tunes are there? Take just 2 boxes and the 5 notes of Mohanam. Each box can hold any of the 5.",
+       "eq": "5 × 5 = 25 tunes"
+      },
+      {
+       "t": "With 3 boxes.",
+       "eq": "5 × 5 × 5 = 125 tunes"
+      },
+      {
+       "t": "With 4 boxes.",
+       "eq": "125 × 5 = 625 tunes"
+      },
+      {
+       "t": "With all 16 boxes, 5 is multiplied by itself 16 times. The answer is more than 152 thousand million, even before adding commas or the upper Sa."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your piece has {commas} commas. How many swaras do you sing in its 16 beats?",
+       "a": "16 take away your number of commas.",
+       "hint": "A comma is a beat with no new swara."
+      },
+      {
+       "q": "Hindolam also has 5 notes. How many different tunes of 3 boxes can be made in Hindolam?",
+       "a": "125, the same as in Mohanam: 5 × 5 × 5. But none of them will sound like a Mohanam tune.",
+       "hint": "The count depends only on how many notes there are."
+      },
+      {
+       "q": "With a raga of 7 notes, how many tunes fit in 2 boxes?",
+       "a": "7 × 7 = 49.",
+       "hint": "Each box has 7 choices."
+      },
+      {
+       "q": "You sang your piece {teachTries} times before your learner had it. If each singing took 16 seconds, how long was the lesson in singing time?",
+       "a": "Multiply 16 by your number of times. Ten times would be 160 seconds, a little under 3 minutes.",
+       "hint": "16 seconds for each time."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Ambujam Krishna and M. Balamuralikrishna",
+     "when": "1917 to 1989; 1930 to 2016",
+     "where": "Ambujam Krishna was born in Madurai; Balamuralikrishna in Andhra Pradesh",
+     "text": "Composing did not stop with the Trinity. Ambujam Krishna wrote several hundred songs in Tamil, Telugu, Sanskrit and other languages while bringing up a family. She wrote the words and chose how they should move, and asked leading musicians to set them to ragas. Her songs are sung in concerts today. M. Balamuralikrishna was giving concerts as a young boy. While still in his teens he is said to have composed a song in every one of the 72 melas you counted in session 4, and later he made new ragas of his own. Both began where you are now: with a raga, a tala and something they wanted to say.",
+     "credit": "Lists of Carnatic composers are still nearly all men. Women who composed, such as Ambujam Krishna, and women long before her whose songs were sung at home and in temples without a name attached, are left off more often than their work deserves."
+    },
+    {
+     "type": "open",
+     "q": "How few notes can a raga have?",
+     "views": [
+      {
+       "who": "The old rule, found in the old books and followed by most teachers",
+       "view": "A raga needs at least five notes. With fewer there is not enough room for a raga to have a character of its own."
+      },
+      {
+       "who": "M. Balamuralikrishna",
+       "view": "He made ragas with only four notes, such as Lavangi and Mahati, and even with three, composed songs in them and sang them in concerts. For him, if it can be sung as music and it moves the listener, it is a raga."
+      },
+      {
+       "who": "Musicians who were not persuaded",
+       "view": "A few notes sung up and down are a scale. A raga needs phrases, gamakas and a history of being sung by many people. One composer's invention is not yet that."
+      },
+      {
+       "who": "Time",
+       "view": "A new raga becomes real when other musicians take it up and sing it. Some of the ragas loved today were new and doubted once. Nobody can say in advance which will last."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "The fair copy. On a fresh page write the name of your piece, its raga with the rungs, its tala, and the 16 boxes with the tala lines, and sign it with your mudra and today's date.",
+     "kind": "write"
+    },
+    {
+     "type": "notebook",
+     "prompt": "The last page. Write who learnt your piece and how many times you had to sing it ({teachTries}). Ask your learner what was hardest and write down what they said. Then write three questions about this music that you still cannot answer. Those are where you go next.",
+     "kind": "write"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Carnatic Music Book",
+  "closing": "By the end your child has a book of about twenty-five pages in their own hand: a drawing of a drone and a song, the ladder of twelve places with its sixteen names, patterns they invented and every order of three swaras, the chart that gives 72 and the number of a scale they built, voice drawings of plain, swung and slid notes, the ring of Adi tala with a pattern laid over it, their own breath measured in seconds, a stage plan and a fill of sixteen beats, a time line of five hundred years, tally charts of who is on the stage and a page on someone who should be better known, a raga diary of three ragas with game scores, and one real thing made at the end: a short piece of their own in a raga and a tala, written out, signed, and taught by ear to another person. They also have a list of questions that nobody has settled yet."
+ }
+}

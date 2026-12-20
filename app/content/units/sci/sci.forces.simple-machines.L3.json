@@ -168,7 +168,8 @@
    ],
    "perspectives": [],
    "art": "A spoon opening a tin, a well pulley and a bicycle, each with arrows showing push in and push out.",
-   "context": "This card explains the main idea of the whole unit: what a simple machine is, and what it does for us."
+   "context": "This card explains the main idea of the whole unit: what a simple machine is, and what it does for us.",
+   "tier": "req"
   },
   {
    "concept": "The lever: fulcrum, load and effort",
@@ -183,7 +184,8 @@
    ],
    "perspectives": [],
    "art": "A spoon opening a tin lid, with labels: fulcrum at the rim, load at the lid, effort at the hand.",
-   "context": "Levers are the most common simple machine. This card names their three parts: fulcrum, load and effort."
+   "context": "Levers are the most common simple machine. This card names their three parts: fulcrum, load and effort.",
+   "tier": "req"
   },
   {
    "concept": "See-saw balance: weight and distance",
@@ -217,7 +219,8 @@
     ],
     "note": "Both sides make 10, so the ruler balances."
    },
-   "how": "e1"
+   "how": "e1",
+   "tier": "req"
   },
   {
    "concept": "No free gifts: a smaller push goes a longer way",
@@ -231,7 +234,8 @@
    ],
    "perspectives": [],
    "art": "A small arrow travelling a long curvy path and a big arrow travelling a short straight path, both reaching the same shelf.",
-   "context": "Can a machine give you more than you put in? This card explains the rule that every machine must obey."
+   "context": "Can a machine give you more than you put in? This card explains the rule that every machine must obey.",
+   "tier": "req"
   },
   {
    "concept": "Three families of levers",
@@ -245,7 +249,8 @@
    ],
    "perspectives": [],
    "art": "Three rows: a see-saw, a wheelbarrow and a pair of chimta tongs, each with fulcrum, load and effort marked in three colours.",
-   "context": "Not every lever looks like a see-saw. This card sorts levers into three families by what sits in the middle."
+   "context": "Not every lever looks like a see-saw. This card sorts levers into three families by what sits in the middle.",
+   "tier": "rec"
   },
   {
    "concept": "The inclined plane: a gentle slope instead of a big lift",
@@ -288,7 +293,8 @@
      }
     ],
     "note": "Push times distance is always 12. 12 x 1 = 6 x 2 = 4 x 3 = 3 x 4 = 12."
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Wheels, rollers and the wheel and axle",
@@ -302,7 +308,8 @@
    ],
    "perspectives": [],
    "art": "A tap with and without its handle, and a well winch with its long crank, a small arrow at the crank and a big arrow at the rope.",
-   "context": "Wheels are everywhere. This card explains the two different jobs a wheel can do."
+   "context": "Wheels are everywhere. This card explains the two different jobs a wheel can do.",
+   "tier": "rec"
   },
   {
    "concept": "Wedges and screws: inclined planes in disguise",
@@ -316,7 +323,8 @@
    ],
    "perspectives": [],
    "art": "A paper triangle wrapped round a pencil to make a spiral, next to a real screw.",
-   "context": "This card shows that two other simple machines, wedges and screws, are really ramps in disguise. You will meet them again in Class 4."
+   "context": "This card shows that two other simple machines, wedges and screws, are really ramps in disguise. You will meet them again in Class 4.",
+   "tier": "rec"
   },
   {
    "concept": "Your body is full of levers",
@@ -352,7 +360,8 @@
       "35 divided by 5 is 7"
      ]
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Tiny levers inside your muscles",
@@ -365,7 +374,8 @@
    ],
    "perspectives": [],
    "art": "A zoom from an arm to a muscle to threads sliding past each other, with tiny myosin heads grabbing a thread and their necks swinging like oars.",
-   "context": "Levers are not only big. This card zooms into a muscle to find levers made of single molecules."
+   "context": "Levers are not only big. This card zooms into a muscle to find levers made of single molecules.",
+   "tier": "opt"
   },
   {
    "concept": "The Earth and the Moon on a see-saw",
@@ -397,7 +407,8 @@
      }
     ],
     "note": "The balance point is inside the Earth, about 1,700 km below the surface."
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Who first used levers, ramps and wheels?",
@@ -427,7 +438,8 @@
     }
    ],
    "art": "A timeline strip: a farmer at a shaduf, an Indus Valley clay toy cart, Archimedes drawing in the sand, and a woman working a dhenki.",
-   "context": "This card asks who should get the credit for levers and wheels. The answer is less simple than most books say."
+   "context": "This card asks who should get the credit for levers and wheels. The answer is less simple than most books say.",
+   "tier": "opt"
   },
   {
    "concept": "How were giant stones raised long ago?",
@@ -452,7 +464,8 @@
     }
    ],
    "art": "Workers dragging a stone block on a sledge up a long mud-brick ramp beside a half-built pyramid, with posts and ropes on the ramp.",
-   "context": "Long before engines, people raised giant stones. This card is about how they may have done it with ramps and levers, and what is still unknown."
+   "context": "Long before engines, people raised giant stones. This card is about how they may have done it with ramps and levers, and what is still unknown.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -67,7 +67,8 @@
     }
    ],
    "context": "This card says what a light source is.",
-   "art": "A dark room with three glowing things: a torch, a phone screen and a diya flame, and a firefly glowing outside the window."
+   "art": "A dark room with three glowing things: a torch, a phone screen and a diya flame, and a firefly glowing outside the window.",
+   "tier": "req"
   },
   {
    "concept": "Shiny things only send back light",
@@ -90,7 +91,8 @@
     }
    ],
    "context": "This card is about shiny things that look bright but make no light.",
-   "art": "Two pictures: a torch beam on a steel spoon, which shines, and the torch pointed away, with the spoon dark."
+   "art": "Two pictures: a torch beam on a steel spoon, which shines, and the torch pointed away, with the spoon dark.",
+   "tier": "req"
   },
   {
    "concept": "A lamp makes light only while it is working",
@@ -113,7 +115,8 @@
     }
    ],
    "context": "This card says why a lamp stops shining.",
-   "art": "A torch drawn twice: switched on with a bright beam, and switched off with the room dark, and two cells beside it."
+   "art": "A torch drawn twice: switched on with a bright beam, and switched off with the room dark, and two cells beside it.",
+   "tier": "rec"
   },
   {
    "concept": "The Sun is a star, and our biggest light source",
@@ -136,7 +139,8 @@
     }
    ],
    "context": "This card is about the Sun, the light source we need most.",
-   "art": "A huge glowing Sun and the small round Earth far away, with one side of the Earth lit and the other side dark."
+   "art": "A huge glowing Sun and the small round Earth far away, with one side of the Earth lit and the other side dark.",
+   "tier": "rec"
   }
  ],
  "agreed": [

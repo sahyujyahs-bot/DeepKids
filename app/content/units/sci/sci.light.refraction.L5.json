@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "The link between the curve of a lens and its focal length can be measured with a ruler, and it follows from the rule of bending that earlier lessons gave.",
    "art": "A top view of a narrow and a wide round bottle with parallel rays entering each and crossing at a near point for the narrow one and a farther point for the wide one.",
-   "context": "This card gives the rule that the Water Lens test finds: sharper curve, shorter focal length."
+   "context": "This card gives the rule that the Water Lens test finds: sharper curve, shorter focal length.",
+   "tier": "req"
   },
   {
    "concept": "The power of a lens is measured in dioptres, and the powers of two lenses add",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "The dioptre is a unit of measurement agreed among opticians and physicists. The French eye doctor Ferdinand Monoyer proposed it in 1872.",
    "art": "Three lenses in a row labelled +2, +4 and -2, each with rays and its focal length marked in centimetres.",
-   "context": "This card turns focal length into the number printed on every pair of spectacles."
+   "context": "This card turns focal length into the number printed on every pair of spectacles.",
+   "tier": "req"
   },
   {
    "concept": "Where the object sits decides whether a lens shows it bigger and upright, or upside down",
@@ -64,7 +66,8 @@
    "perspectives": [],
    "one_view": "Both cases follow from tracing straight rays through the lens, and anyone can check them with a bottle and an arrow.",
    "art": "Two panels: an arrow close behind a bottle seen enlarged and upright, and an arrow far behind the bottle seen flipped left to right.",
-   "context": "This card explains why one lens can act as a magnifier or as a picture-maker, depending on distance."
+   "context": "This card explains why one lens can act as a magnifier or as a picture-maker, depending on distance.",
+   "tier": "req"
   },
   {
    "concept": "A magnifier works by letting you bring a thing closer than your eye could focus by itself",
@@ -79,7 +82,8 @@
    "perspectives": [],
    "one_view": "This is geometry, checked every time an optician tests a magnifier.",
    "art": "An ant seen from 25 centimetres filling a small angle at the eye, and the same ant seen from 5 centimetres through a lens filling a wide angle.",
-   "context": "This card says what magnifying really is: a bigger picture on the back of the eye."
+   "context": "This card says what magnifying really is: a bigger picture on the back of the eye.",
+   "tier": "req"
   },
   {
    "concept": "Your eye has two lenses, and the clear front window does most of the bending",
@@ -94,7 +98,8 @@
    "perspectives": [],
    "one_view": "The powers of the cornea and the lens are measured in eye clinics every day.",
    "art": "A side cutaway of a human eye with the cornea and lens labelled, rays bending strongly at the cornea and a little more at the lens, meeting on the retina.",
-   "context": "This card applies dioptres to the eye and shows that its lens is alive."
+   "context": "This card applies dioptres to the eye and shows that its lens is alive.",
+   "tier": "req"
   },
   {
    "concept": "The eye focuses by reshaping its lens, and the lens stiffens with age",
@@ -108,7 +113,8 @@
    "perspectives": [],
    "one_view": "The loss of focusing range with age has been measured in very many people and happens to nearly everyone.",
    "art": "Two eyes in cutaway: a child's with a fat bulging lens focused on a near beetle, and an older person's with a flatter lens and reading spectacles in front.",
-   "context": "This card explains how the eye changes focus and why most older people need reading spectacles."
+   "context": "This card explains how the eye changes focus and why most older people need reading spectacles.",
+   "tier": "req"
   },
   {
    "concept": "What the numbers on a spectacle prescription mean",
@@ -123,7 +129,8 @@
    "perspectives": [],
    "one_view": "The meaning of the numbers is a convention used by eye-care workers everywhere.",
    "art": "A prescription slip reading -2.00, beside an eye in cutaway with the focus falling short of the retina, and the same eye with a thin-centred lens moving the focus onto the retina.",
-   "context": "This card lets a family read a spectacle prescription and know what it says about an eye."
+   "context": "This card lets a family read a spectacle prescription and know what it says about an eye.",
+   "tier": "rec"
   },
   {
    "concept": "Why are more children becoming short-sighted? Scientists are still working it out",
@@ -149,7 +156,8 @@
     }
    ],
    "art": "Two school scenes side by side: children reading indoors under a tube light, and children playing in a bright shaded courtyard, with a small sun-brightness scale beside each.",
-   "context": "This card gives a live question about children's eyes, with what is known and what is not."
+   "context": "This card gives a live question about children's eyes, with what is known and what is not.",
+   "tier": "rec"
   },
   {
    "concept": "A clouded lens can be replaced: from Sushruta's needle to a plastic lens",
@@ -163,7 +171,8 @@
    "perspectives": [],
    "one_view": "Cataract surgery with a plastic lens is one of the most common and best-tested operations in the world.",
    "art": "A cloudy eye lens beside a small clear plastic lens with two curved holding arms, and a hospital in Madurai drawn small behind.",
-   "context": "This card shows lens science restoring sight, with India's part in it across many centuries."
+   "context": "This card shows lens science restoring sight, with India's part in it across many centuries.",
+   "tier": "opt"
   },
   {
    "concept": "Moken children learned to see clearly under water with their own eyes",
@@ -177,7 +186,8 @@
    "perspectives": [],
    "one_view": "Gislen's measurements were repeated, and the two causes were seen directly with cameras under water.",
    "art": "A child swimming near the sea floor reaching for a shell, with a zoom-in of the eye showing a very small pupil and a strongly bulged lens.",
-   "context": "This card shows that the living lens can be trained, and credits the people who showed it."
+   "context": "This card shows that the living lens can be trained, and credits the people who showed it.",
+   "tier": "opt"
   },
   {
    "concept": "A very small lens is a very strong magnifier: Leeuwenhoek's bead and the paper microscope",
@@ -191,7 +201,8 @@
    "perspectives": [],
    "one_view": "Leeuwenhoek's surviving lenses have been measured, and the rule that smaller means stronger is the same rule the bottles show.",
    "art": "A small brass plate with a pinhead lens held close to an eye, beside a folded paper microscope, and a circle showing tiny swimming single-celled beings.",
-   "context": "This card follows the curve rule down to the smallest lenses, which opened up the world of microbes."
+   "context": "This card follows the curve rule down to the smallest lenses, which opened up the world of microbes.",
+   "tier": "rec"
   },
   {
    "concept": "Two lenses multiply their magnifications, but a light microscope cannot show detail finer than about 200 nanometres",
@@ -206,7 +217,8 @@
    "perspectives": [],
    "one_view": "Abbe's limit follows from the wave behaviour of light and is confirmed by every microscope built.",
    "art": "A ladder of sizes from a hair to a red blood cell to a bacterium to a virus, with a dotted line marked '200 nanometres' between the bacterium and the virus.",
-   "context": "This card shows where magnifying with light stops, and why."
+   "context": "This card shows where magnifying with light stops, and why.",
+   "tier": "rec"
   },
   {
    "concept": "For a telescope, the width of the front lens matters more than the magnification",
@@ -220,7 +232,8 @@
    "perspectives": [],
    "one_view": "Light gathering goes by area, which is simple geometry, and astronomers confirm it nightly.",
    "art": "A small circle labelled 'your pupil, 7 mm' beside a large circle labelled 'lens, 70 mm' with 100 small circles packed inside it.",
-   "context": "This card corrects a common belief that a telescope is mainly about making things look bigger."
+   "context": "This card corrects a common belief that a telescope is mainly about making things look bigger.",
+   "tier": "rec"
   },
   {
    "concept": "A lens bends each colour by a different amount, which is why the biggest telescopes use mirrors",
@@ -235,7 +248,8 @@
    "perspectives": [],
    "one_view": "The colour error of lenses and its cures are measured and used by every lens maker.",
    "art": "A single lens splitting white light so that blue focuses nearer than red, and below it a curved mirror bringing all colours to one point.",
-   "context": "This card shows a built-in fault of lenses and how engineers worked round it."
+   "context": "This card shows a built-in fault of lenses and how engineers worked round it.",
+   "tier": "opt"
   },
   {
    "concept": "Light bends because the bent path is the quickest one",
@@ -261,7 +275,8 @@
     }
    ],
    "art": "A beach with a lifeguard's bent path across sand and water to a swimmer, and beside it a light ray bending at a water surface in the same shape.",
-   "context": "This card gives a deeper reason for bending, and a debate that a measurement settled."
+   "context": "This card gives a deeper reason for bending, and a debate that a measurement settled.",
+   "tier": "opt"
   },
   {
    "concept": "Cold air near the ground bends light downward, lifting far things into view",
@@ -276,7 +291,8 @@
    "perspectives": [],
    "one_view": "Superior mirages have been photographed and match sums done with measured air temperatures.",
    "art": "A cold sea with a ship below the horizon, curved rays bending down over the horizon to a watcher on shore, and the ship's image drawn floating in the sky.",
-   "context": "This card adds the second kind of mirage, in which the air acts as a lens that lifts far things."
+   "context": "This card adds the second kind of mirage, in which the air acts as a lens that lifts far things.",
+   "tier": "opt"
   },
   {
    "concept": "Is a mirage a mistake of the eye or of the judgement? Indian thinkers disagreed",
@@ -302,7 +318,8 @@
     }
    ],
    "art": "A deer on hot sand looking towards a shimmering patch, with a dotted ray curving from the sky down near the ground and up to the deer's eye.",
-   "context": "This card shows how a mirage was used in India to ask how we know anything by seeing."
+   "context": "This card shows how a mirage was used in India to ask how we know anything by seeing.",
+   "tier": "opt"
   },
   {
    "concept": "A single bacterium can be a lens",
@@ -324,7 +341,8 @@
     }
    ],
    "art": "A round green bacterium with parallel rays entering one side and meeting at a bright spot on the opposite inner wall, and an arrow showing the bacterium moving towards the light.",
-   "context": "This card shows that gathering light with a curved body is something living beings did long before eyes or glass."
+   "context": "This card shows that gathering light with a curved body is something living beings did long before eyes or glass.",
+   "tier": "opt"
   }
  ],
  "agreed": [

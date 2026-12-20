@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "This is a definition from mathematics, and it is agreed.",
    "art": "Two children with marbles, one marble moving from one pile to the other, with '+1' over one child and '−1' over the other and '= 0' between them.",
-   "context": "This card gives the meaning of zero-sum, the first of the lesson's two main ideas."
+   "context": "This card gives the meaning of zero-sum, the first of the lesson's two main ideas.",
+   "tier": "req"
   },
   {
    "concept": "The adding test: if the total never changes, the game is zero-sum",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "The test is simple arithmetic. Which real situations pass it is where people disagree, and later cards take that up.",
    "art": "A dosa divided three different ways on three plates, each plate labelled with two fractions that add up to one whole.",
-   "context": "This card gives a test anyone can do to find out if a situation is zero-sum."
+   "context": "This card gives a test anyone can do to find out if a situation is zero-sum.",
+   "tier": "req"
   },
   {
    "concept": "In a swap, both sides can gain though nothing new is made",
@@ -71,7 +73,8 @@
     }
    ],
    "art": "Two children swapping an eraser and a sharpener across a desk, each with a thought bubble showing a pencil being both sharpened and rubbed out.",
-   "context": "This card shows the simplest win-win, a swap, and explains what it is that grows."
+   "context": "This card shows the simplest win-win, a swap, and explains what it is that grows.",
+   "tier": "req"
   },
   {
    "concept": "Working together can make something that nobody could make alone",
@@ -86,7 +89,8 @@
    "perspectives": [],
    "one_view": "That joint work can exceed separate work is measured every day. The harder question, why beings cooperate when cheating pays, comes in later cards.",
    "art": "Two children carrying a long bench between them, and beside it one child alone unable to lift the same bench.",
-   "context": "This card shows a win-win in which the total itself grows because of working together."
+   "context": "This card shows a win-win in which the total itself grows because of working together.",
+   "tier": "req"
   },
   {
    "concept": "Some games are lose-lose: the total shrinks and everyone ends with less",
@@ -100,7 +104,8 @@
    "perspectives": [],
    "one_view": "The definition is agreed arithmetic. Whether a particular conflict was lose-lose is often argued by the people in it.",
    "art": "Two children holding the two halves of a snapped toy lorry, with '1 toy' crossed out and '0 toys' written below.",
-   "context": "This card completes the set: totals can stay fixed, grow or shrink."
+   "context": "This card completes the set: totals can stay fixed, grow or shrink.",
+   "tier": "rec"
   },
   {
    "concept": "The same event can be zero-sum in one count and win-win in another",
@@ -114,7 +119,8 @@
    "perspectives": [],
    "one_view": "This follows from the definitions. It matters because most real disagreements are about what to count.",
    "art": "A kabaddi match with three small scoreboards above it: points (one team up, one down), fitness (both up), and bruises (both down).",
-   "context": "This card warns that 'zero-sum' is only true of a chosen count, which the later cards use again and again."
+   "context": "This card warns that 'zero-sum' is only true of a chosen count, which the later cards use again and again.",
+   "tier": "opt"
   },
   {
    "concept": "Game theory is the mathematics of choices that depend on what others choose",
@@ -128,7 +134,8 @@
    "perspectives": [],
    "one_view": "The theorems are proved mathematics. How well real people and other animals follow them is tested in the cards ahead.",
    "art": "A grid of four boxes with two players' choices along the top and side, and a small stone, paper and scissors beside it.",
-   "context": "This card introduces game theory and the people who began it."
+   "context": "This card introduces game theory and the people who began it.",
+   "tier": "opt"
   },
   {
    "concept": "The prisoner's dilemma: each does what is best for themselves, and both end up worse off",
@@ -142,7 +149,8 @@
    "perspectives": [],
    "one_view": "The game's arithmetic is not in doubt. What people should do in it, and do in fact, is the subject of the next card.",
    "art": "A table of four boxes: both share (3 and 3), both keep (1 and 1), and the two mixed boxes (5 and 0), drawn with small piles of chana.",
-   "context": "This card sets out the most famous game in which sensible separate choices lead to a bad result for all."
+   "context": "This card sets out the most famous game in which sensible separate choices lead to a bad result for all.",
+   "tier": "req"
   },
   {
    "concept": "When players meet again and again, cooperation can pay",
@@ -164,7 +172,8 @@
     }
    ],
    "art": "Two rows of ten small hands, open for share and closed for keep, the second row copying the first row's move one step later.",
-   "context": "This card shows how repeating a game changes the best choice, with the result of a famous computer contest."
+   "context": "This card shows how repeating a game changes the best choice, with the result of a famous computer contest.",
+   "tier": "req"
   },
   {
    "concept": "Other animals also share with partners who share back",
@@ -186,7 +195,8 @@
     }
    ],
    "art": "Two vampire bats hanging side by side in a roost, one passing food mouth to mouth to the other, and a small cleaner fish at the gills of a large fish.",
-   "context": "This card looks for give-and-take outside the human world and finds it in bats and reef fish."
+   "context": "This card looks for give-and-take outside the human world and finds it in bats and reef fish.",
+   "tier": "opt"
   },
   {
    "concept": "Mutualism: two different kinds of living beings who both gain from living together",
@@ -201,7 +211,8 @@
    "perspectives": [],
    "one_view": "These partnerships are measured and agreed. Whether they are as friendly as they look is the next card.",
    "art": "A cut-away of soil showing a tree root wrapped in fine fungal threads with sugar arrows going down and mineral arrows going up, and beside it a dal plant with small round lumps on the roots.",
-   "context": "This card gives the biological word for a win-win between species, with examples from Indian fields and trees."
+   "context": "This card gives the biological word for a win-win between species, with examples from Indian fields and trees.",
+   "tier": "req"
   },
   {
    "concept": "A partnership is not always fair: partners can cheat, and scientists argue about who gains",
@@ -227,7 +238,8 @@
     }
    ],
    "art": "A dal plant root with two lumps: one plump with arrows going both ways, one shrivelled with the plant's supply arrow crossed out.",
-   "context": "This card shows that win-wins in nature are kept honest by checks, and that scientists disagree about some famous cases."
+   "context": "This card shows that win-wins in nature are kept honest by checks, and that scientists disagree about some famous cases.",
+   "tier": "rec"
   },
   {
    "concept": "Lynn Margulis showed that your own cells began as a partnership",
@@ -241,7 +253,8 @@
    "perspectives": [],
    "one_view": "The bacterial origin of mitochondria and chloroplasts is supported by their DNA and is accepted across biology.",
    "art": "A large round cell taking in a small rod-shaped bacterium, then a second picture of the same cell with many bean-shaped mitochondria inside.",
-   "context": "This card shows that the cells of every animal and plant are the result of an ancient win-win."
+   "context": "This card shows that the cells of every animal and plant are the result of an ancient win-win.",
+   "tier": "opt"
   },
   {
    "concept": "Hunter and hunted: zero-sum for the two of them, something else for the forest",
@@ -255,7 +268,8 @@
    "perspectives": [],
    "one_view": "That predator and prey numbers affect each other is well measured. Whether this adds up to a 'balance' is argued in the next card.",
    "art": "A tigress chasing a chital in the foreground, and behind them a graph with two wavy lines, deer and tigers, rising and falling one after the other.",
-   "context": "This card looks at the hardest case for win-win, hunting, at two scales."
+   "context": "This card looks at the hardest case for win-win, hunting, at two scales.",
+   "tier": "opt"
   },
   {
    "concept": "Does nature balance everything out? Most ecologists now say no",
@@ -281,7 +295,8 @@
     }
    ],
    "art": "A pair of weighing pans perfectly level and crossed out, and beside it a wobbling line graph that stays between two dotted limits for a long time and then jumps out.",
-   "context": "This card takes the lesson's big question about nature and gives the view of ecologists and of others."
+   "context": "This card takes the lesson's big question about nature and gives the view of ecologists and of others.",
+   "tier": "rec"
   },
   {
    "concept": "What nature does balance exactly: energy is never made or destroyed",
@@ -303,7 +318,8 @@
     }
    ],
    "art": "A ball at the top of a fall with a full bar labelled 'height energy', the ball halfway with the bar split between height and motion, and the ball landed with the bar labelled heat and sound, all three bars the same length.",
-   "context": "This card names the one balance in nature that is exact, and says honestly that nobody knows what energy is."
+   "context": "This card names the one balance in nature that is exact, and says honestly that nobody knows what energy is.",
+   "tier": "rec"
   },
   {
    "concept": "How win-win is possible when energy is a fixed total",
@@ -317,7 +333,8 @@
    "perspectives": [],
    "one_view": "This is standard physics and biology. It is here because people often think win-win must mean getting something from nothing.",
    "art": "The Earth with a broad arrow of sunlight coming in and a broad arrow of heat going out, and in between a tree and a fungus passing small parcels to each other.",
-   "context": "This card joins the two halves of the lesson: strict balance in physics and growing totals among living beings."
+   "context": "This card joins the two halves of the lesson: strict balance in physics and growing totals among living beings.",
+   "tier": "req"
   },
   {
    "concept": "Could the whole universe add up to zero? An idea some physicists take seriously",
@@ -339,7 +356,8 @@
     }
    ],
    "art": "A large plus sign made of stars and galaxies and a large minus sign made of curved lines of gravity, with an equals sign and a zero after them.",
-   "context": "This card takes zero-sum to the largest scale and marks clearly that it is an untested idea."
+   "context": "This card takes zero-sum to the largest scale and marks clearly that it is an untested idea.",
+   "tier": "opt"
   },
   {
    "concept": "Is the living world mainly a fight or mainly a partnership? Two old answers",
@@ -365,7 +383,8 @@
     }
    ],
    "art": "Two paintings of the same forest side by side: one showing chases and fights, the other showing shared nests, grooming and roots joined underground.",
-   "context": "This card gives the long argument over whether struggle or cooperation describes the world better."
+   "context": "This card gives the long argument over whether struggle or cooperation describes the world better.",
+   "tier": "opt"
   },
   {
    "concept": "Zero-sum thinking: people often see a fixed pie where there is none",
@@ -379,7 +398,8 @@
    "perspectives": [],
    "one_view": "The bias has been measured in several countries. How strong it is varies between people and cultures, and that is still being studied.",
    "art": "A child looking worried at a friend talking to a new child, with a thought bubble showing a pie being cut smaller, and a second thought bubble showing a pie growing larger.",
-   "context": "This card turns to our own minds and shows a common mistake about totals."
+   "context": "This card turns to our own minds and shows a common mistake about totals.",
+   "tier": "rec"
   },
   {
    "concept": "People can redesign a game so that more players win",
@@ -393,7 +413,8 @@
    "perspectives": [],
    "one_view": "These are working designs with measured results. Which problems can be redesigned this way, and which pies are truly fixed, is discussed in the big questions.",
    "art": "Two pairs of people with crossed arrows between them showing each donor giving to the other pair's patient, and beside it a circle of women with account books.",
-   "context": "This card ends the ladder with engineering: changing rules so that a zero-sum or stuck situation becomes a win-win."
+   "context": "This card ends the ladder with engineering: changing rules so that a zero-sum or stuck situation becomes a win-win.",
+   "tier": "opt"
   }
  ],
  "agreed": [

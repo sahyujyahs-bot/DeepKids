@@ -108,7 +108,8 @@
     "A pair of sarus cranes bow and leap together in a wet field."
    ],
    "perspectives": [],
-   "art": "A balcony wall with one pigeon bowing and turning, and another pigeon watching with her head tilted."
+   "art": "A balcony wall with one pigeon bowing and turning, and another pigeon watching with her head tilted.",
+   "tier": "req"
   },
   {
    "concept": "Finding your own species",
@@ -121,7 +122,8 @@
     "A female cricket walks towards the chirp pattern of her own species."
    ],
    "perspectives": [],
-   "art": "A pond at night with two kinds of frog calling, and a female frog swimming towards the one of her own kind."
+   "art": "A pond at night with two kinds of frog calling, and a female frog swimming towards the one of her own kind.",
+   "tier": "req"
   },
   {
    "concept": "Displays of colour and shape",
@@ -134,7 +136,8 @@
     "A fan-throated lizard flicks out a bright throat fan on a stone."
    ],
    "perspectives": [],
-   "art": "A bright yellow male bullfrog with two blue throat sacs sitting in shallow rainwater beside a dull green female."
+   "art": "A bright yellow male bullfrog with two blue throat sacs sitting in shallow rainwater beside a dull green female.",
+   "tier": "req"
   },
   {
    "concept": "Songs and calls",
@@ -147,7 +150,8 @@
     "A pair of sarus cranes call together in a duet."
    ],
    "perspectives": [],
-   "art": "A magpie robin singing on a rooftop water tank at dawn, with a second magpie robin listening from a nearby wire."
+   "art": "A magpie robin singing on a rooftop water tank at dawn, with a second magpie robin listening from a nearby wire.",
+   "tier": "rec"
   },
   {
    "concept": "Dances",
@@ -160,7 +164,8 @@
     "A pair of great crested grebes shake their heads at each other on a lake."
    ],
    "perspectives": [],
-   "art": "Two sarus cranes in a flooded field, one leaping with wings spread and the other bowing low."
+   "art": "Two sarus cranes in a flooded field, one leaping with wings spread and the other bowing low.",
+   "tier": "rec"
   },
   {
    "concept": "Nests and gifts",
@@ -173,7 +178,8 @@
     "A male kingfisher offers a small fish to a female."
    ],
    "perspectives": [],
-   "art": "A male baya weaver with a yellow head hanging under a half-built grass nest, with a brown female perched on the rim looking in."
+   "art": "A male baya weaver with a yellow head hanging under a half-built grass nest, with a brown female perched on the rim looking in.",
+   "tier": "rec"
   },
   {
    "concept": "Who chooses, and what the chooser learns",
@@ -186,7 +192,8 @@
     "A bright female painted-snipe displays to a duller male."
    ],
    "perspectives": [],
-   "art": "A peahen walking along a line of three displaying peacocks, with small footprints showing that she has already passed two of them."
+   "art": "A peahen walking along a line of three displaying peacocks, with small footprints showing that she has already passed two of them.",
+   "tier": "req"
   },
   {
    "concept": "A display has a cost",
@@ -199,7 +206,8 @@
     "A peacock sheds his whole train after the breeding season."
    ],
    "perspectives": [],
-   "art": "A calling frog in a pool at night with a bat swooping down towards the sound."
+   "art": "A calling frog in a pool at night with a bat swooping down towards the sound.",
+   "tier": "rec"
   },
   {
    "concept": "Courtship follows the seasons",
@@ -212,7 +220,8 @@
     "Baya weavers start to weave when the grass grows long."
    ],
    "perspectives": [],
-   "art": "A peacock displaying on a low wall under dark rain clouds, with the first raindrops falling."
+   "art": "A peacock displaying on a low wall under dark rain clouds, with the first raindrops falling.",
+   "tier": "rec"
   },
   {
    "concept": "Many ways to pair and raise young",
@@ -225,7 +234,8 @@
     "A male bronze-winged jacana leads the chicks across lotus leaves."
    ],
    "perspectives": [],
-   "art": "Four small scenes in one frame: a hornbill passing fruit into a slit in a tree, a peahen with chicks, a jacana father with chicks on lotus leaves, and two albatrosses sitting beside one chick."
+   "art": "Four small scenes in one frame: a hornbill passing fruit into a slit in a tree, a peahen with chicks, a jacana father with chicks on lotus leaves, and two albatrosses sitting beside one chick.",
+   "tier": "rec"
   },
   {
    "concept": "Why do choosers like what they like?",
@@ -250,7 +260,8 @@
      "explanation": "A chooser's eyes, ears and brain were already tuned to notice some things, such as the colour of ripe fruit. A display that matches what the senses already notice gets more attention."
     }
    ],
-   "art": "A peahen with three thought bubbles above her: a healthy chick, a shimmering feather, and a bright berry."
+   "art": "A peahen with three thought bubbles above her: a healthy chick, a shimmering feather, and a bright berry.",
+   "tier": "opt"
   }
  ],
  "agreed": [

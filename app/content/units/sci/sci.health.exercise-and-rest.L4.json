@@ -42,7 +42,8 @@
     }
    ],
    "art": "A cut-away drawing of a child's chest and arm, with the heart as a fist-sized pump and one red artery running down to the wrist, where two fingers rest.",
-   "context": "This card says what the heart is and what you are feeling when you count a pulse."
+   "context": "This card says what the heart is and what you are feeling when you count a pulse.",
+   "tier": "req"
   },
   {
    "concept": "A resting pulse is a number that differs between people, between ages and between animals",
@@ -58,7 +59,8 @@
    "perspectives": [],
    "one_view": "These are measured counts. The numbers for other animals are averages from a few measured individuals, so each is given as 'about'.",
    "art": "A row of four hearts of different sizes under a mouse, a child, an adult and an elephant, each with a number of beats per minute written below.",
-   "context": "This card gives real numbers for a heart at rest, in people and in other animals."
+   "context": "This card gives real numbers for a heart at rest, in people and in other animals.",
+   "tier": "opt"
   },
   {
    "concept": "When muscles work, the heart beats faster and pushes out more blood with each beat",
@@ -73,7 +75,8 @@
    "perspectives": [],
    "one_view": "How the heart and blood vessels respond to exercise has been measured directly for about a hundred years, and physiologists agree on it.",
    "art": "Two outlines of the same child, one sitting and one jumping, with thin red arrows to the legs in the first and thick red arrows in the second.",
-   "context": "This card explains why a pulse climbs in exercise: working muscles need more blood."
+   "context": "This card explains why a pulse climbs in exercise: working muscles need more blood.",
+   "tier": "req"
   },
   {
    "concept": "After you stop, the pulse comes down over several minutes, quickly at first and then slowly",
@@ -88,7 +91,8 @@
    "perspectives": [],
    "one_view": "The shape of the recovery curve is measured and agreed. What one person's curve means on one day is a question for a doctor, and this lesson does not judge it.",
    "art": "A line graph with minutes along the bottom and beats per minute up the side, showing a steep fall in the first minute and a gentle fall after.",
-   "context": "This card explains why the heart stays fast after the legs stop, and how the pulse returns to rest."
+   "context": "This card explains why the heart stays fast after the legs stop, and how the pulse returns to rest.",
+   "tier": "req"
   },
   {
    "concept": "A body changes where it is used: heart, muscles and bones grow stronger under load",
@@ -111,7 +115,8 @@
     }
    ],
    "art": "Two upper arm bones side by side, the right one thicker, under a drawing of a girl serving a tennis ball with her right arm.",
-   "context": "This card shows that exercise changes the body over weeks: the heart, muscles and bones rebuild to match their load."
+   "context": "This card shows that exercise changes the body over weeks: the heart, muscles and bones rebuild to match their load.",
+   "tier": "req"
   },
   {
    "concept": "Does moving help thinking? Probably a little, and scientists disagree about how much",
@@ -133,7 +138,8 @@
     }
    ],
    "art": "A child at a desk with a puzzle, and beside her the same child skipping, with a small question mark between the two pictures.",
-   "context": "This card asks whether exercise helps attention and learning, and gives the evidence on both sides."
+   "context": "This card asks whether exercise helps attention and learning, and gives the evidence on both sides.",
+   "tier": "rec"
   },
   {
    "concept": "How much movement? The world's health body suggests an hour a day for children, and most do not get it",
@@ -148,7 +154,8 @@
    "perspectives": [],
    "one_view": "The advice is a published guideline. The exact number of minutes is a judgment made from many studies, and the same document says that some activity is better than none.",
    "art": "A clock face with 60 minutes shaded in three separate coloured slices labelled skipping, walking and kho-kho.",
-   "context": "This card gives the amount of daily movement that health bodies suggest for children, and a simple way to judge effort."
+   "context": "This card gives the amount of daily movement that health bodies suggest for children, and a simple way to judge effort.",
+   "tier": "opt"
   },
   {
    "concept": "Is long sitting harmful in itself? A bus study began the question, and it is still argued",
@@ -170,7 +177,8 @@
     }
    ],
    "art": "A double-decker bus cut open to show a driver seated at the wheel and a conductor climbing the stairs with a ticket bag.",
-   "context": "This card tells how a study of bus workers linked sitting with heart disease, and why scientists still argue about the cause."
+   "context": "This card tells how a study of bus workers linked sitting with heart disease, and why scientists still argue about the cause.",
+   "tier": "opt"
   },
   {
    "concept": "Exercise is any movement that makes the body work, and there are many ways to do it",
@@ -185,7 +193,8 @@
    "perspectives": [],
    "one_view": "This is the definition used by the World Health Organization. It is wide on purpose, so that daily work and play are counted along with sport.",
    "art": "Six small scenes in a grid: a girl with a silambam staff, a child on a mallakhamb pole, a kho-kho chase, a boy carrying a water pot, a dancer and a wheelchair racer.",
-   "context": "This card widens the word exercise to cover work, play, dance and India's own movement arts, for every kind of body."
+   "context": "This card widens the word exercise to cover work, play, dance and India's own movement arts, for every kind of body.",
+   "tier": "rec"
   },
   {
    "concept": "Do other animals exercise? Wild mice ran on a wheel that nobody made them use",
@@ -207,7 +216,8 @@
     }
    ],
    "art": "A running wheel standing in garden grass at night with a wild mouse running inside and a small camera on a stick pointed at the wheel.",
-   "context": "This card asks whether non-human animals also move for the sake of moving, using a study of wild mice."
+   "context": "This card asks whether non-human animals also move for the sake of moving, using a study of wild mice.",
+   "tier": "opt"
   },
   {
    "concept": "Movement and repair run on food, and most of a child's fuel is spent while sitting still",
@@ -229,7 +239,8 @@
     }
    ],
    "art": "A plate of rice, sambar, vegetable and curd with three arrows leading to a brain, a heart and a leg muscle, the thickest arrow going to the brain.",
-   "context": "This card connects exercise to food: where the body's fuel comes from, what the word energy means, and how the fuel is spent."
+   "context": "This card connects exercise to food: where the body's fuel comes from, what the word energy means, and how the fuel is spent.",
+   "tier": "opt"
   },
   {
    "concept": "Hunger and fullness are signals sent between the gut and the brain, and fullness arrives late",
@@ -244,7 +255,8 @@
    "perspectives": [],
    "one_view": "The hormones and nerves are measured. The often-quoted figure of '20 minutes' for fullness is a rough guide and not a measured constant, so this card says 'many minutes'.",
    "art": "An outline of a body with a stomach and a brain joined by two arrows, one labelled 'empty: ghrelin' going up and one labelled 'stretched: nerves' going up, with a small clock beside them.",
-   "context": "This card explains how the body signals hunger and fullness, and why the feeling of fullness comes after a delay."
+   "context": "This card explains how the body signals hunger and fullness, and why the feeling of fullness comes after a delay.",
+   "tier": "rec"
   },
   {
    "concept": "Mindful eating means giving your attention to the meal, and attention changes how much people eat",
@@ -274,7 +286,8 @@
     }
    ],
    "art": "A child sitting cross-legged before a banana leaf meal with eyes on the food, and beside her a faded second picture of the same child eating while staring at a screen.",
-   "context": "This card says what mindful eating is, what experiments found about eating while distracted, and what older traditions advised."
+   "context": "This card says what mindful eating is, what experiments found about eating while distracted, and what older traditions advised.",
+   "tier": "opt"
   },
   {
    "concept": "Working muscles make heat, and the body sheds the heat with sweat and needs water back",
@@ -289,7 +302,8 @@
    "perspectives": [],
    "one_view": "Heat production by muscle and cooling by evaporation are measured physics and physiology.",
    "art": "A child's arm with tiny drops of sweat and wavy arrows rising from the skin, beside a steel tumbler of water.",
-   "context": "This card explains why exercise makes you hot and sweaty, why you need water, and how to stay safe in the heat."
+   "context": "This card explains why exercise makes you hot and sweaty, why you need water, and how to stay safe in the heat.",
+   "tier": "req"
   },
   {
    "concept": "Rest while awake is not an idle state: the resting brain stays almost as busy as the working brain",
@@ -312,7 +326,8 @@
     }
    ],
    "art": "A child lying on a mat with eyes open, and a small outline of a brain above with several areas glowing.",
-   "context": "This card looks at rest while awake, and shows that the brain keeps working when the body and attention rest."
+   "context": "This card looks at rest while awake, and shows that the brain keeps working when the body and attention rest.",
+   "tier": "rec"
   },
   {
    "concept": "Sleep is the deepest rest, and children of six to twelve need about nine to twelve hours of it",
@@ -326,7 +341,8 @@
    "perspectives": [],
    "one_view": "The amount is advice from a panel that reviewed many studies. Needs differ a little from child to child, which is why the advice is a range.",
    "art": "A night sky over a sleeping child with a small arrow from the brain to a leg bone labelled 'growth hormone'.",
-   "context": "This card places sleep beside exercise and food, as the time when most rebuilding is done."
+   "context": "This card places sleep beside exercise and food, as the time when most rebuilding is done.",
+   "tier": "req"
   },
   {
    "concept": "A body at hard play pulls in several times more air, so the air around you matters",
@@ -349,7 +365,8 @@
     }
    ],
    "art": "A strip of six coloured boxes from green to dark red labelled with the index bands, with a child skipping under the green end and playing indoors under the red end.",
-   "context": "This card begins the look at surroundings: why clean air matters most during hard play, and how India measures air."
+   "context": "This card begins the look at surroundings: why clean air matters most during hard play, and how India measures air.",
+   "tier": "rec"
   },
   {
    "concept": "A body rests fully only where it is safe: quiet, dark, clean water and trusted people",
@@ -365,7 +382,8 @@
    "perspectives": [],
    "one_view": "These are measured effects of noise, light and unfamiliar places on sleep. How to give every child a safe place is a question for families, schools and cities, and not a scientific dispute.",
    "art": "A quiet room at night with a curtain drawn against a street light, a child asleep and a covered pot of drinking water on a stool.",
-   "context": "This card completes the look at surroundings: what a place needs for a body to rest, eat and play safely."
+   "context": "This card completes the look at surroundings: what a place needs for a body to rest, eat and play safely.",
+   "tier": "rec"
   },
   {
    "concept": "Engineers have built tools that count the heart and steps, and one famous target began as an advertisement",
@@ -380,7 +398,8 @@
    "perspectives": [],
    "one_view": "How these devices work is known engineering. The history of the 10,000 steps target is documented.",
    "art": "A fitness band on a wrist drawn in cut-away, with a small green light shining into the skin and a sensor catching the light that returns.",
-   "context": "This card shows how engineers measure pulse and steps with light and motion sensors, and why a target number should be questioned."
+   "context": "This card shows how engineers measure pulse and steps with light and motion sensors, and why a target number should be questioned.",
+   "tier": "opt"
   },
   {
    "concept": "What is health? The word has several definitions, and none is final",
@@ -406,7 +425,8 @@
     }
    ],
    "art": "Three speech bubbles around the word 'health', one with a balance scale, one with a person steering a small boat in waves and one with a group of people holding hands.",
-   "context": "This card asks what the word health means and shows that science and tradition give several answers."
+   "context": "This card asks what the word health means and shows that science and tradition give several answers.",
+   "tier": "rec"
   }
  ],
  "agreed": [

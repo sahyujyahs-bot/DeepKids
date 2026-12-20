@@ -72,7 +72,8 @@
      "explanation": "Air is a mixture of gases, mainly nitrogen and oxygen."
     }
    ],
-   "art": "A cut-away drawing of a flat, with tiny dots of air filling every room, under the bed and inside the cupboards, and the Earth wrapped in a thin blue layer in a small circle in the corner."
+   "art": "A cut-away drawing of a flat, with tiny dots of air filling every room, under the bed and inside the cupboards, and the Earth wrapped in a thin blue layer in a small circle in the corner.",
+   "tier": "req"
   },
   {
    "concept": "Why we cannot see air",
@@ -95,7 +96,8 @@
      "explanation": "Air is clear because light passes straight through it. Over many kilometres, air does scatter light, and that makes the sky blue."
     }
    ],
-   "art": "A child looking up at a bright blue sky, with a faint drawing of tiny air bits high up sending blue light down to her eyes."
+   "art": "A child looking up at a bright blue sky, with a faint drawing of tiny air bits high up sending blue light down to her eyes.",
+   "tier": "req"
   },
   {
    "concept": "We feel air when it moves",
@@ -118,7 +120,8 @@
      "explanation": "Say air is a crowd of tiny gas particles, always moving and bumping into us. We feel wind when they push in one direction, but even still air presses on us all the time."
     }
    ],
-   "art": "A child's arm with tiny hairs bending as wavy wind lines pass over it, and a hand fan beside it."
+   "art": "A child's arm with tiny hairs bending as wavy wind lines pass over it, and a hand fan beside it.",
+   "tier": "rec"
   },
   {
    "concept": "Moving air pushes things",
@@ -141,7 +144,8 @@
      "explanation": "Explain that moving air pushes because its particles hit a surface and bounce back, giving it a shove. More speed means more shove."
     }
    ],
-   "art": "A row of pictures: a curtain swaying, a kite in the sky, a windmill turning, and a soap bubble drifting."
+   "art": "A row of pictures: a curtain swaying, a kite in the sky, a windmill turning, and a soap bubble drifting.",
+   "tier": "rec"
   },
   {
    "concept": "Living beings need air",
@@ -165,7 +169,8 @@
      "explanation": "Explain that cells use oxygen from air to release energy from food. Yet some microbes, deep in mud, live without oxygen at all, so not every being needs air."
     }
    ],
-   "art": "A child, a cat, a crow, a fish in a bowl and a potted tulsi plant, each with a soft curl of air going in."
+   "art": "A child, a cat, a crow, a fish in a bowl and a potted tulsi plant, each with a soft curl of air going in.",
+   "tier": "rec"
   }
  ],
  "agreed": [

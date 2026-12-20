@@ -7,6 +7,7 @@
 //   RAZORPAY_WEBHOOK_SECRET   the webhook is REQUIRED for renewals (then turn OFF "Enforce JWT verification" for this function)
 //   MEMBER_PRICES JSON, e.g. [{"months":1,"inr":199},{"months":12,"inr":1999}]   what a family pays each period
 //   AI_PACKS      JSON, e.g. [{"credits":100,"inr":99},{"credits":300,"inr":249}]
+//   TUTOR_PACKS   same shape, for the AI Tutor's own credits (falls back to AI_PACKS)
 //   TRIAL_DAYS    free days before membership is needed (default 7)
 //   ALLOWED_ORIGINS optional, default https://app.deepkids.in
 import { createClient } from "npm:@supabase/supabase-js@2.118.0";
@@ -44,6 +45,11 @@ const list = (name: string) => {
 };
 const prices = (): Price[] => list("MEMBER_PRICES").filter((x) => Number.isInteger(x.months) && x.months > 0 && x.months <= 24 && Number(x.inr) >= 1);
 const packs = (): Pack[] => list("AI_PACKS").filter((x) => Number.isInteger(x.credits) && x.credits > 0 && x.credits <= 5000 && Number(x.inr) >= 1);
+// AI Tutor credits are sold in their own packs (TUTOR_PACKS); until those are set, the AI packs' sizes and prices are used
+const tutorPacks = (): Pack[] => {
+  const own = list("TUTOR_PACKS").filter((x) => Number.isInteger(x.credits) && x.credits > 0 && x.credits <= 5000 && Number(x.inr) >= 1);
+  return own.length ? own : packs();
+};
 const planKey = (months: number) => `${months}m`;
 const periodName = (months: number) => (months === 1 ? "monthly" : months === 12 ? "yearly" : months + " months");
 
@@ -97,13 +103,18 @@ async function creditsOf(userId: string) {
   return data?.credits ?? 0;
 }
 
+async function tutorCreditsOf(userId: string) {
+  const { data } = await admin.from("tutor_credits").select("credits").eq("user_id", userId).maybeSingle();
+  return data?.credits ?? 0;
+}
+
 // An AI pack paid for: the call that flips created -> paid gives the credits, so a webhook and a verify never give them twice
 async function markPaid(orderId: string, paymentId: string) {
   const { data: pay } = await admin.from("payments").select("*").eq("order_id", orderId).maybeSingle();
-  if (!pay || pay.kind !== "ai") return null;
+  if (!pay || (pay.kind !== "ai" && pay.kind !== "tutor")) return null;
   if (pay.status !== "paid") {
     const { data: flipped } = await admin.from("payments").update({ status: "paid", payment_id: paymentId, paid_at: new Date().toISOString() }).eq("order_id", orderId).eq("status", "created").select("order_id");
-    if (flipped?.length) await admin.rpc("add_ai_credits", { p_user: pay.user_id, p_n: pay.credits });
+    if (flipped?.length) await admin.rpc(pay.kind === "tutor" ? "add_tutor_credits" : "add_ai_credits", { p_user: pay.user_id, p_n: pay.credits });
   }
   return await creditsOf(pay.user_id);
 }
@@ -196,14 +207,14 @@ Deno.serve(async (req) => {
 
   // what a plan costs is public: a family trying the app sees it before signing in (no user, no data)
   const peek = await req.clone().json().catch(() => ({}));
-  if (peek?.action === "plans") return reply(req, 200, { prices: prices(), packs: packs(), trial_days: TRIAL_DAYS });
+  if (peek?.action === "plans") return reply(req, 200, { prices: prices(), packs: packs(), tutor_packs: tutorPacks(), trial_days: TRIAL_DAYS });
 
   const jwt = (req.headers.get("authorization") ?? "").replace(/^Bearer\s+/i, "");
   const { data: who } = await admin.auth.getUser(jwt);
   const user = who?.user;
   if (!user) return reply(req, 401, { code: "not_granted", message: "Please sign in again." });
 
-  let body: { action?: string; months?: number; credits?: number; razorpay_payment_id?: string; razorpay_subscription_id?: string; razorpay_order_id?: string; razorpay_signature?: string };
+  let body: { action?: string; months?: number; credits?: number; razorpay_payment_id?: string; razorpay_subscription_id?: string; razorpay_order_id?: string; razorpay_signature?: string; kind?: string };
   try { body = await req.json(); } catch { return reply(req, 400, { code: "bad_request" }); }
   const ready = !!(KEY_ID && KEY_SECRET);
 
@@ -219,7 +230,8 @@ Deno.serve(async (req) => {
     return reply(req, 200, {
       ...(await planOf(user.id)),
       credits: await creditsOf(user.id),
-      prices: prices(), packs: packs(),
+      tutor_credits: await tutorCreditsOf(user.id),
+      prices: prices(), packs: packs(), tutor_packs: tutorPacks(),
       payments: ready && (prices().length > 0 || packs().length > 0),
       subscription: sub ? { status: sub.status, months: price?.months ?? Number(String(sub.plan_key).replace("m", "")), inr: price?.inr ?? null, current_end: sub.current_end, cancel_at_period_end: sub.cancel_at_period_end } : null,
       history: history ?? [],
@@ -229,24 +241,26 @@ Deno.serve(async (req) => {
   // AI credits: a one-off order. The pack is looked up here by size, so the app can never name its own price.
   if (body.action === "order") {
     if (!ready) return reply(req, 503, { code: "unavailable", message: "Payments aren't set up yet." });
-    const pack = packs().find((p) => p.credits === body.credits) ?? packs()[0];
+    const tutor = body.kind === "tutor";
+    const sold = tutor ? tutorPacks() : packs();
+    const pack = sold.find((p) => p.credits === body.credits) ?? sold[0];
     if (!pack) return reply(req, 503, { code: "unavailable", message: "This isn't open for sale yet." });
     const amount = Math.round(pack.inr * 100);
-    const { ok, j: order } = await rzp("POST", "/orders", { amount, currency: "INR", receipt: `dk_${user.id.slice(0, 8)}_${Date.now()}`, notes: { user_id: user.id, kind: "ai", product: "DeepKids", what: `${pack.credits} AI credits` } });
+    const { ok, j: order } = await rzp("POST", "/orders", { amount, currency: "INR", receipt: `dk_${user.id.slice(0, 8)}_${Date.now()}`, notes: { user_id: user.id, kind: tutor ? "tutor" : "ai", product: "DeepKids", what: `${pack.credits} ${tutor ? "AI Tutor" : "AI"} credits` } });
     if (!ok || !order?.id) return reply(req, 502, { code: "unavailable", message: "Couldn't start the payment. Try again." });
-    await admin.from("payments").insert({ order_id: order.id, user_id: user.id, amount, currency: "INR", kind: "ai", months: 0, credits: pack.credits });
-    return reply(req, 200, { key_id: KEY_ID, order_id: order.id, amount, currency: "INR", what: `${pack.credits} AI credits`, email: user.email ?? "", name: user.user_metadata?.full_name ?? "" });
+    await admin.from("payments").insert({ order_id: order.id, user_id: user.id, amount, currency: "INR", kind: tutor ? "tutor" : "ai", months: 0, credits: pack.credits });
+    return reply(req, 200, { key_id: KEY_ID, order_id: order.id, amount, currency: "INR", what: `${pack.credits} ${tutor ? "AI Tutor" : "AI"} credits`, email: user.email ?? "", name: user.user_metadata?.full_name ?? "" });
   }
 
   if (body.action === "verify") {
     const { razorpay_order_id: o, razorpay_payment_id: p, razorpay_signature: s } = body;
     if (!o || !p || !s || !KEY_SECRET) return reply(req, 400, { code: "bad_request" });
-    const { data: pay } = await admin.from("payments").select("user_id").eq("order_id", o).maybeSingle();
+    const { data: pay } = await admin.from("payments").select("user_id,kind").eq("order_id", o).maybeSingle();
     if (!pay || pay.user_id !== user.id) return reply(req, 404, { code: "not_found" });
     if (!same(await hmacHex(KEY_SECRET, `${o}|${p}`), s)) return reply(req, 400, { code: "bad_signature", message: "We couldn't confirm that payment." });
     await markPaid(o, p);
-    await emailFounder("DeepKids: AI credits bought", `A family bought AI credits.\nFrom: ${user.email ?? user.id}\nPayment: ${p}`);
-    return reply(req, 200, { ...(await planOf(user.id)), credits: await creditsOf(user.id) });
+    await emailFounder(`DeepKids: ${pay.kind === "tutor" ? "AI Tutor" : "AI"} credits bought`, `A family bought ${pay.kind === "tutor" ? "AI Tutor" : "AI"} credits.\nFrom: ${user.email ?? user.id}\nPayment: ${p}`);
+    return reply(req, 200, { ...(await planOf(user.id)), credits: await creditsOf(user.id), tutor_credits: await tutorCreditsOf(user.id) });
   }
 
   // Membership: start a subscription. During the free week nothing is charged until the week ends.

@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "The counts are from the lists kept by astronomers. They change as new moons are confirmed, so 'about' is the honest word.",
    "art": "A row of the eight planets with small dots beside each for its moons: none by Mercury and Venus, one by Earth, two by Mars, and thick clouds of dots by Jupiter and Saturn.",
-   "context": "This card says what a moon is and how many are known, before the lesson visits three of them."
+   "context": "This card says what a moon is and how many are known, before the lesson visits three of them.",
+   "tier": "req"
   },
   {
    "concept": "Ganymede is wider than the planet Mercury, and makes its own magnetic field",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "Ganymede's size and its magnetic field are measured. How so small a body keeps its core liquid is taken up in the next card.",
    "art": "Ganymede and Mercury side by side at the same scale, Ganymede slightly larger and cut open to show a small iron core, a rock layer and thick ice, with curved magnetic field lines round it.",
-   "context": "This card introduces the largest moon, and the surprise that an icy moon is hot enough inside to make magnetism."
+   "context": "This card introduces the largest moon, and the surprise that an icy moon is hot enough inside to make magnetism.",
+   "tier": "req"
   },
   {
    "concept": "A moon far from the Sun can be heated from inside, by being squeezed",
@@ -64,7 +66,8 @@
    "perspectives": [],
    "one_view": "Tidal heating was predicted and then seen within the same month, and the measured heat of Io matches it.",
    "art": "Jupiter with a moon at two points of an oval path, drawn slightly stretched when near and rounder when far, with small heat marks inside the moon.",
-   "context": "This card explains where a cold, small moon gets inner heat: from being stretched and squeezed by its planet."
+   "context": "This card explains where a cold, small moon gets inner heat: from being stretched and squeezed by its planet.",
+   "tier": "opt"
   },
   {
    "concept": "Europa has a salty ocean under its ice, with about twice the water of all the Earth's seas",
@@ -79,7 +82,8 @@
    "perspectives": [],
    "one_view": "Nearly all planetary scientists accept the ocean. Its depth, the thickness of the ice and whether anything lives there are not known.",
    "art": "A cutaway of Europa: a thin cracked white shell, a deep blue ocean layer, a rocky inside and a small metal core, with the Earth's ocean drawn as a much thinner blue line beside it for scale.",
-   "context": "This card describes Europa's hidden ocean and the signs on the surface that point to it."
+   "context": "This card describes Europa's hidden ocean and the signs on the surface that point to it.",
+   "tier": "req"
   },
   {
    "concept": "The ocean was found by magnetism: salt water answers a changing magnetic field",
@@ -94,7 +98,8 @@
    "perspectives": [],
    "one_view": "Induction is ordinary, tested physics. That Europa's signal means a salty ocean is accepted by nearly all who have studied the data.",
    "art": "Europa with Jupiter's field lines sweeping past, a ring of electric current drawn in a blue layer under the ice, and a small spacecraft with a boom measuring the moon's answering field.",
-   "context": "This card explains the method that found Europa's ocean from a passing spacecraft."
+   "context": "This card explains the method that found Europa's ocean from a passing spacecraft.",
+   "tier": "opt"
   },
   {
    "concept": "Titan is the only moon with thick air, and its air is mostly nitrogen like ours",
@@ -109,7 +114,8 @@
    "perspectives": [],
    "one_view": "Titan's size, air and temperature have been measured from orbit and on the ground.",
    "art": "An orange hazy globe beside Saturn's rings, and an inset of a small probe under a parachute coming down to a dim orange plain scattered with rounded pebbles.",
-   "context": "This card introduces Titan, the one moon with a thick atmosphere, and how people learned what lies under its haze."
+   "context": "This card introduces Titan, the one moon with a thick atmosphere, and how people learned what lies under its haze.",
+   "tier": "req"
   },
   {
    "concept": "On Titan it rains, and rivers run to seas, but the liquid is methane",
@@ -132,7 +138,8 @@
     }
    ],
    "art": "A Titan landscape under an orange sky: a branching river running between hills of ice to a dark smooth sea, with large slow raindrops falling.",
-   "context": "This card shows that Titan has weather and seas like the Earth's, made with a different liquid."
+   "context": "This card shows that Titan has weather and seas like the Earth's, made with a different liquid.",
+   "tier": "rec"
   },
   {
    "concept": "Moons come from at least three beginnings, and for some the beginning is argued over",
@@ -155,7 +162,8 @@
     }
    ],
    "art": "Three small panels: moons forming in a flat disc round a young planet, a passing body being caught into a backward path, and wreckage from a collision gathering into a moon.",
-   "context": "This card gives the three known ways a planet gets a moon, and one case that is still open."
+   "context": "This card gives the three known ways a planet gets a moon, and one case that is still open.",
+   "tier": "req"
   },
   {
    "concept": "Asteroids are leftover rock and metal, mostly between Mars and Jupiter, with a great deal of empty space between them",
@@ -170,7 +178,8 @@
    "perspectives": [],
    "one_view": "The positions, sizes and total mass of the asteroids are measured. Why no planet formed there is explained by Jupiter's pull in almost all models.",
    "art": "The Sun with the paths of Mars and Jupiter and a wide, sparse ring of dots between them, with an inset showing two tiny asteroids very far apart and a spacecraft passing between.",
-   "context": "This card says what asteroids are, where most of them are, and how little matter the belt really holds."
+   "context": "This card says what asteroids are, where most of them are, and how little matter the belt really holds.",
+   "tier": "req"
   },
   {
    "concept": "Pieces of two asteroids have been brought to the Earth, and they hold the building blocks of living chemistry",
@@ -193,7 +202,8 @@
     }
    ],
    "art": "A small capsule lying on desert ground under a parachute, and an inset of a gloved hand in a sealed glass box holding a dish of black gravel.",
-   "context": "This card tells what asteroids are made of, using the pieces that two spacecraft brought back."
+   "context": "This card tells what asteroids are made of, using the pieces that two spacecraft brought back.",
+   "tier": "opt"
   },
   {
    "concept": "Comets are ice and dust from the cold edge of the solar system",
@@ -208,7 +218,8 @@
    "perspectives": [],
    "one_view": "The Kuiper belt has been observed directly since 1992. The Oort cloud is inferred, and nearly all astronomers accept it as the best explanation of long-period comets.",
    "art": "The Sun and planets drawn very small at the centre, a ring beyond Neptune labelled Kuiper belt, and a huge faint shell far outside labelled Oort cloud, with one long comet path dipping in to the Sun.",
-   "context": "This card says where comets wait, and why some return often and others once in lakhs of years."
+   "context": "This card says where comets wait, and why some return often and others once in lakhs of years.",
+   "tier": "req"
   },
   {
    "concept": "People long took comets for warnings or for weather, until measurement showed they are far beyond the Moon",
@@ -235,7 +246,8 @@
     }
    ],
    "art": "Two observers in two distant towns looking at the same comet, with sight lines that are almost parallel, and beside them the Moon with sight lines that clearly cross.",
-   "context": "This card tells how comets were understood in India, Greece and China, and the measurement that showed where they really are."
+   "context": "This card tells how comets were understood in India, Greece and China, and the measurement that showed where they really are.",
+   "tier": "opt"
   },
   {
    "concept": "A spacecraft landed on a comet, and its water did not match the Earth's seas",
@@ -262,7 +274,8 @@
     }
    ],
    "art": "A dark, two-lobed comet with jets of gas, a small boxy lander resting against a cliff on it, and two droplets side by side labelled 'comet 67P' and 'Earth's sea' with different numbers.",
-   "context": "This card uses one measurement at a comet to test an old idea about where the Earth's water came from."
+   "context": "This card uses one measurement at a comet to test an old idea about where the Earth's water came from.",
+   "tier": "opt"
   },
   {
    "concept": "Small pieces strike the Earth all the time, and large ones very rarely",
@@ -277,7 +290,8 @@
    "perspectives": [],
    "one_view": "The rates come from counting craters, meteors and near misses. They are estimates, and all of them agree that bigger means rarer.",
    "art": "A chart like a staircase: a sand grain with 'every second', a football-sized rock with 'every few days', a house-sized rock with 'every few decades', and a mountain-sized rock with 'crores of years'.",
-   "context": "This card gives the sizes of things that fall to the Earth and how often each size arrives."
+   "context": "This card gives the sizes of things that fall to the Earth and how often each size arrives.",
+   "tier": "req"
   },
   {
    "concept": "A space rock does its damage by its speed, and its crater is far wider than the rock",
@@ -292,7 +306,8 @@
    "perspectives": [],
    "one_view": "How energy of motion depends on speed is measured, tested physics, and crater sizes have been checked with experiments and explosions.",
    "art": "A small rock arriving at a slant with a speed label of 20 kilometres each second, and a round crater many times wider than the rock, with a raised rim and rays of thrown-out material.",
-   "context": "This card explains why speed matters more than size in an impact, and why craters are round and wide."
+   "context": "This card explains why speed matters more than size in an impact, and why craters are round and wide.",
+   "tier": "rec"
   },
   {
    "concept": "A thin layer of clay, found all over the world, holds a metal that comes from space",
@@ -307,7 +322,8 @@
    "perspectives": [],
    "one_view": "The iridium layer and its age are measured at sites across the world, and no scientist disputes that it exists.",
    "art": "A cliff of pale layered rock with one thin dark band running across it, a geologist's hammer for scale, and an inset bar chart with one tall spike at the band.",
-   "context": "This card gives the first evidence for the impact: a worldwide layer holding a metal that is common in asteroids."
+   "context": "This card gives the first evidence for the impact: a worldwide layer holding a metal that is common in asteroids.",
+   "tier": "rec"
   },
   {
    "concept": "The crater was found buried in Mexico, about 180 kilometres wide",
@@ -322,7 +338,8 @@
    "perspectives": [],
    "one_view": "The crater's size, age and impact origin are confirmed by drilling and are not disputed. What is argued is how much of the extinction it caused.",
    "art": "A map of the Yucatán coast with a large faint ring half on land and half under the sea, a drilling ship above the ring, and a small village dot at the centre.",
-   "context": "This card tells how the predicted crater was found, by people who were looking for something else."
+   "context": "This card tells how the predicted crater was found, by people who were looking for something else.",
+   "tier": "opt"
   },
   {
    "concept": "The blast was not what ended the dinosaurs. The long dark that followed did",
@@ -337,7 +354,8 @@
    "perspectives": [],
    "one_view": "That darkness and cold followed the impact is supported by soot, sulphur and fossil evidence. Models differ on how long the dark lasted.",
    "art": "A dim grey landscape under a dark sky with bare tree trunks, a large dinosaur skeleton in the distance, and in the foreground a small furry mammal at a burrow mouth and a small bird on a branch.",
-   "context": "This card explains how one impact in one place harmed living beings across the whole Earth."
+   "context": "This card explains how one impact in one place harmed living beings across the whole Earth.",
+   "tier": "rec"
   },
   {
    "concept": "Huge volcanoes in India were erupting at the same time, and their share of the blame is argued over",
@@ -364,7 +382,8 @@
     }
    ],
    "art": "Stepped, flat-topped hills of dark rock in the Western Ghats with thin waterfalls, and an inset map of India with a large shaded patch over Maharashtra and its neighbours.",
-   "context": "This card brings in India's part of the story, and the open argument about what share volcanoes had in the extinction."
+   "context": "This card brings in India's part of the story, and the open argument about what share volcanoes had in the extinction.",
+   "tier": "opt"
   },
   {
    "concept": "People now watch for dangerous asteroids, and have changed the path of one on purpose",
@@ -379,7 +398,8 @@
    "perspectives": [],
    "one_view": "The survey counts and the DART result are measured. How best to deal with an asteroid found late, or with a loose pile of rubble, is still being studied.",
    "art": "A small boxy spacecraft about to strike a little grey moonlet that circles a larger asteroid, with the moonlet's old path and its new, smaller path drawn as two rings.",
-   "context": "This card shows what people can do about impacts that earlier living beings could not: find the rocks early and nudge one aside."
+   "context": "This card shows what people can do about impacts that earlier living beings could not: find the rocks early and nudge one aside.",
+   "tier": "rec"
   },
   {
    "concept": "The words moon, asteroid and comet have no sharp edges",
@@ -402,7 +422,8 @@
     }
    ],
    "art": "A line of bodies from a ring particle to a small moonlet, an asteroid with its own tiny moon, an asteroid with a faint tail, and Pluto with Charon, with dotted dividers between them that do not quite line up.",
-   "context": "This card says honestly that the lesson's main words are working labels with blurred edges."
+   "context": "This card says honestly that the lesson's main words are working labels with blurred edges.",
+   "tier": "opt"
   }
  ],
  "agreed": [

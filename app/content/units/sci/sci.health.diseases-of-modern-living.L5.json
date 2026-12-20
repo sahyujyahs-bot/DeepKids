@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "The two groups of illness and the figures for India are measured and agreed. The arguments are about causes and names, and they come in later cards.",
    "art": "On the left, small germs passing between two people with a dotted arrow. On the right, one person with a calendar of many years behind them and small symbols of food, a chair, a bed and smoke around.",
-   "context": "This card says what kind of illness this lesson is about, and how it differs from an illness you can catch."
+   "context": "This card says what kind of illness this lesson is about, and how it differs from an illness you can catch.",
+   "tier": "req"
   },
   {
    "concept": "Why these illnesses are rising in India: longer lives, changed food and less movement",
@@ -58,7 +59,8 @@
     }
    ],
    "art": "A bar chart with two bars for India, 1990 and 2016, each split into 'caught' and 'not caught' illness, the 'not caught' part growing from 38 to 62, beside a stone grinder and an electric mixer.",
-   "context": "This card gives the main reasons these illnesses are becoming more common in India, including the good reason."
+   "context": "This card gives the main reasons these illnesses are becoming more common in India, including the good reason.",
+   "tier": "req"
   },
   {
    "concept": "Blood sugar: the body keeps about one teaspoon of sugar in all its blood",
@@ -73,7 +75,8 @@
    "perspectives": [],
    "one_view": "How insulin controls blood glucose has been measured since the 1920s and is used to treat millions of people. There is one accepted account.",
    "art": "A blood vessel with a few glucose dots, a pancreas sending out small key-shaped insulin, and a muscle cell with a door opening to let the dots in, with a teaspoon of sugar drawn beside for scale.",
-   "context": "This card explains how a healthy body handles sugar after a meal, which you need in order to understand diabetes."
+   "context": "This card explains how a healthy body handles sugar after a meal, which you need in order to understand diabetes.",
+   "tier": "req"
   },
   {
    "concept": "Type 2 diabetes: cells answer insulin less, and sugar stays in the blood",
@@ -96,7 +99,8 @@
     }
    ],
    "art": "Two panels: in the first, insulin keys fit a cell's door and glucose enters. In the second, the door barely opens though many keys crowd it, and glucose piles up in the blood vessel.",
-   "context": "This card explains what goes wrong in type 2 diabetes, keeps it apart from type 1, and gives the old Indian account."
+   "context": "This card explains what goes wrong in type 2 diabetes, keeps it apart from type 1, and gives the old Indian account.",
+   "tier": "req"
   },
   {
    "concept": "India's numbers, and the finding that a person can be thin outside and carry fat inside",
@@ -111,7 +115,8 @@
    "perspectives": [],
    "one_view": "The survey figures and the body fat measurements are published and widely accepted. Why South Asian bodies differ in this way is debated, and that comes in the next card.",
    "art": "Two men of the same height and outline standing side by side, with a see-through view showing one with much more yellow fat deep in the belly, and the label 'same weight for height'.",
-   "context": "This card gives India's figures for diabetes and an Indian doctor's finding that weight alone does not show risk."
+   "context": "This card gives India's figures for diabetes and an Indian doctor's finding that weight alone does not show risk.",
+   "tier": "opt"
   },
   {
    "concept": "Why do South Asians get diabetes younger and thinner? Three ideas, none proved",
@@ -138,7 +143,8 @@
     }
    ],
    "art": "Three thought-bubbles above a small sleeping baby: a famine field with a gene symbol, a pregnant woman with a nearly empty plate, and a pair of dice.",
-   "context": "This card shows that scientists do not know why Indians are more prone to diabetes, and gives the three main ideas."
+   "context": "This card shows that scientists do not know why Indians are more prone to diabetes, and gives the three main ideas.",
+   "tier": "opt"
   },
   {
    "concept": "Blood pressure is the push of blood on the walls of the arteries",
@@ -153,7 +159,8 @@
    "perspectives": [],
    "one_view": "What blood pressure is and how it is measured is agreed. Where to draw the line for 'high' is set by expert groups and has been moved over the years as evidence came in.",
    "art": "An arm with a cuff and a dial reading 120 over 80, and beside it a zoom into an artery with arrows pressing outwards on its wall.",
-   "context": "This card says what the two numbers of blood pressure mean, and why high pressure does harm without being felt."
+   "context": "This card says what the two numbers of blood pressure mean, and why high pressure does harm without being felt.",
+   "tier": "req"
   },
   {
    "concept": "Salt holds water in the blood, and in India most salt is added in the kitchen",
@@ -168,7 +175,8 @@
    "perspectives": [],
    "one_view": "Many trials show that more salt tends to raise blood pressure. A grown-up who eats 10 grams a day eats twice the 5 grams that the World Health Organization advises. How low salt should go is argued, and that is the next card.",
    "art": "A blood vessel shown twice: with a few salt grains and normal width, and with many salt grains, extra water drops drawn in and arrows pressing harder on the wall, beside a salt dabba and a pickle jar.",
-   "context": "This card explains how salt raises blood pressure, and where the salt in an Indian day comes from."
+   "context": "This card explains how salt raises blood pressure, and where the salt in an Indian day comes from.",
+   "tier": "req"
   },
   {
    "concept": "How low should salt go? Two groups of scientists read the evidence differently",
@@ -191,7 +199,8 @@
     }
    ],
    "art": "A graph with salt eaten along the bottom and illness up the side: one line drawn straight and rising, another drawn as a shallow U-shape, with a scientist beside each.",
-   "context": "This card shows that even advice as familiar as 'eat less salt' has a real argument inside it about how much less."
+   "context": "This card shows that even advice as familiar as 'eat less salt' has a real argument inside it about how much less.",
+   "tier": "opt"
   },
   {
    "concept": "Body weight and the body mass index: what one number can and cannot tell",
@@ -214,7 +223,8 @@
     }
    ],
    "art": "A weighing scale and a height rod with the BMI sum written out, and beside them a wrestler and an office worker of the same height and weight with different body shapes.",
-   "context": "This card explains the number most often used for body weight, and why it must be read with care."
+   "context": "This card explains the number most often used for body weight, and why it must be read with care.",
+   "tier": "req"
   },
   {
    "concept": "Why bodies differ in size: genes, early life, sleep and the food around us",
@@ -229,7 +239,8 @@
    "perspectives": [],
    "one_view": "The adoption and twin findings, and the harm done by shaming, have been confirmed in many studies. There is broad agreement.",
    "art": "A row of five children of the same age with five different builds, all smiling and playing the same game, and above them faint symbols of a gene, a bed, a plate and a street.",
-   "context": "This card explains why people's bodies differ in size, so that nobody's body is taken as a sign of their effort or worth."
+   "context": "This card explains why people's bodies differ in size, so that nobody's body is taken as a sign of their effort or worth.",
+   "tier": "opt"
   },
   {
    "concept": "Sitting still for hours leaves sugar and fat in the blood: the London bus study",
@@ -244,7 +255,8 @@
    "perspectives": [],
    "one_view": "Many later studies in many countries have confirmed the link, and the action of muscle on blood glucose has been measured directly. There is one accepted account.",
    "art": "A red double-decker bus in cross-section: a driver seated at the wheel, and a conductor climbing the curved stairs with a ticket machine, with a small heart symbol beside each.",
-   "context": "This card tells how the harm of long sitting was first found, and why muscles matter to blood sugar."
+   "context": "This card tells how the harm of long sitting was first found, and why muscles matter to blood sugar.",
+   "tier": "rec"
   },
   {
    "concept": "Short breaks from sitting help, and children need about an hour of lively movement a day",
@@ -259,7 +271,8 @@
    "perspectives": [],
    "one_view": "The benefit of breaking up sitting has been repeated in many trials, and the 60 minute guide reflects wide agreement.",
    "art": "A timeline of an afternoon of homework with a small walking figure every twenty minutes, and below it two blood sugar curves, the one with breaks lower.",
-   "context": "This card says how much movement helps and how to fit it into a day of school and homework."
+   "context": "This card says how much movement helps and how to fit it into a day of school and homework.",
+   "tier": "rec"
   },
   {
    "concept": "Can you 'burn off' food with exercise? A surprising finding and an open argument",
@@ -282,7 +295,8 @@
     }
    ],
    "art": "A Hadza woman walking with a digging stick and an office worker at a desk, each with a battery symbol above showing nearly the same level.",
-   "context": "This card tests the common idea that exercise cancels food, and shows what scientists found and still dispute."
+   "context": "This card tests the common idea that exercise cancels food, and shows what scientists found and still dispute.",
+   "tier": "opt"
   },
   {
    "concept": "Screens: what matters most is what screen time pushes out",
@@ -305,7 +319,8 @@
     }
    ],
    "art": "A balance scale with a tablet on one side and, on the other side being lifted away, small pictures of a child running, a child asleep and a child under a tree in sunlight.",
-   "context": "This card looks at how screens affect the body, and separates what is proved from what is only feared."
+   "context": "This card looks at how screens affect the body, and separates what is proved from what is only feared.",
+   "tier": "opt"
   },
   {
    "concept": "Anaemia: too little haemoglobin to carry oxygen, most often for want of iron",
@@ -320,7 +335,8 @@
    "perspectives": [],
    "one_view": "What haemoglobin does and how iron shortage lowers it is fully agreed. How much of India's anaemia is due to iron is argued, and that comes two cards from now.",
    "art": "A red blood cell with a zoom-in to a haemoglobin molecule holding four small iron atoms, each carrying an oxygen, and a small iron nail drawn beside a human outline for scale.",
-   "context": "This card says what anaemia is, why iron matters and how common anaemia is in India."
+   "context": "This card says what anaemia is, why iron matters and how common anaemia is in India.",
+   "tier": "rec"
   },
   {
    "concept": "Getting iron in: two kinds of iron, and the foods that help or block it",
@@ -336,7 +352,8 @@
    "perspectives": [],
    "one_view": "The effects of vitamin C, tannins and phytate on iron absorption have been measured in people many times. There is one accepted account.",
    "art": "A plate of ragi dosa, greens and dal with a lemon wedge and an upward arrow, beside the same plate with a tumbler of tea and a downward arrow.",
-   "context": "This card explains why eating iron is not the same as getting iron, using what you saw in the Tea and Iron Test."
+   "context": "This card explains why eating iron is not the same as getting iron, using what you saw in the Tea and Iron Test.",
+   "tier": "rec"
   },
   {
    "concept": "Is India's anaemia mainly a shortage of iron? Indian scientists disagree",
@@ -359,7 +376,8 @@
     }
    ],
    "art": "A doctor holding a test tube of blood from a vein in one hand and a finger-prick strip in the other, with two different numbers above them, and a chart line labelled 'cut-off' drawn at two heights.",
-   "context": "This card shows a live argument among Indian scientists about the causes of anaemia and about how it is counted."
+   "context": "This card shows a live argument among Indian scientists about the causes of anaemia and about how it is counted.",
+   "tier": "rec"
   },
   {
    "concept": "Who gets enough iron: girls need more, and the order of eating matters",
@@ -382,7 +400,8 @@
     }
    ],
    "art": "A family sitting together on the floor around their meal, all served at once, with a girl squeezing lemon over her greens, and a faint second picture behind of a woman eating alone afterwards.",
-   "context": "This card explains why girls and women need more iron, and how custom at mealtimes can leave them with less."
+   "context": "This card explains why girls and women need more iron, and how custom at mealtimes can leave them with less.",
+   "tier": "opt"
   },
   {
    "concept": "These conditions can often be delayed or turned back: the Chennai trial",
@@ -397,7 +416,8 @@
    "perspectives": [],
    "one_view": "These are results of controlled trials that have been repeated in several countries. There is broad agreement that these conditions can often be prevented or eased.",
    "art": "Two groups of people over three calendar years, one group walking together in a Chennai park at sunrise, with a bar beneath each group showing fewer new cases of diabetes among the walkers.",
-   "context": "This card gives the hopeful evidence, from Chennai and elsewhere, that these conditions are not a fixed fate."
+   "context": "This card gives the hopeful evidence, from Chennai and elsewhere, that these conditions are not a fixed fate.",
+   "tier": "opt"
   },
   {
    "concept": "Are they really 'modern', and are they really 'lifestyle' diseases? The names are argued over",
@@ -424,7 +444,8 @@
     }
    ],
    "art": "An ancient mummy passing through a modern scanner with a small image of an artery on the screen, and beside it a city street scene with a bus driver, a vegetable seller and smoky air.",
-   "context": "This card questions the two usual names for these illnesses and shows what each name hides."
+   "context": "This card questions the two usual names for these illnesses and shows what each name hides.",
+   "tier": "opt"
   },
   {
    "concept": "What a family can do together, with no one blamed",
@@ -447,7 +468,8 @@
     }
    ],
    "art": "A family of several ages walking together along a lane after dinner under a street lamp, one child running ahead and one elder walking slowly with a stick, all in step.",
-   "context": "This card turns the science into things a household can do together, so that care never becomes blame."
+   "context": "This card turns the science into things a household can do together, so that care never becomes blame.",
+   "tier": "rec"
   }
  ],
  "agreed": [

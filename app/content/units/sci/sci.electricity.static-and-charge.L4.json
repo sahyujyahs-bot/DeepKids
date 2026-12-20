@@ -132,7 +132,8 @@
     "A comb that pulls paper has taken or given a tiny fraction of its electrons, not made new ones."
    ],
    "art": "A balloon and a hair strand side by side with the same number of small dots drawn moving from the hair to the balloon.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Only a push proves a thing is charged",
@@ -145,7 +146,8 @@
     "A bit of paper jumps to a comb because of polarisation, not because the paper is charged."
    ],
    "art": "A minus balloon with an arrow pulling a neutral hand towards it, and beside it the same balloon with an arrow pushing a minus ruler away.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The charge ladder",
@@ -158,7 +160,8 @@
     "Paper rubbed on cotton: they are neighbours, so the charge is weak and the answer unreliable."
    ],
    "art": "A ladder with twelve rungs from human hair at the top to PVC at the bottom, with an arrow along the side showing electrons moving down.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "A material in the middle both gives and takes",
@@ -171,7 +174,8 @@
     "Wool is plus against nearly everything, because it sits near the top."
    ],
    "art": "Three cloths in a column, wool at the top, cotton in the middle and polythene at the bottom, with arrows showing electrons going from wool to cotton and from cotton to polythene.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Plus and minus are names chosen before electrons were found",
@@ -184,7 +188,8 @@
     "Moving electrons are minus charges, even though the name was chosen by guessing."
    ],
    "art": "A portrait-style drawing of a man in 1700s clothes holding a glass rod and a silk cloth, with a small question mark over the rod.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Why does rubbing move charge? Scientists still argue",
@@ -210,7 +215,8 @@
      "who": "The material view",
      "explanation": "Tiny bits of one material may be torn off and stick to the other, carrying their charge with them. Some measurements show this happening. In other measurements it does not."
     }
-   ]
+   ],
+   "tier": "rec"
   },
   {
    "concept": "Conductors carry charge away, insulators keep it",
@@ -223,7 +229,8 @@
     "A wet finger removes a charge in an instant."
    ],
    "art": "A steel spoon and a plastic spoon, both with minus marks at the tip, and the steel spoon's marks flowing into a hand while the plastic spoon's stay put.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Earthing: the Earth as a giant store",
@@ -236,7 +243,8 @@
     "A person touching a metal almirah on a dry day may feel a small spark as charge drains away."
    ],
    "art": "A petrol tanker with a metal chain trailing to the road, and below the road a drawing of the large Earth with small dots flowing into it.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The push gets weaker quickly with distance",
@@ -249,7 +257,8 @@
     "A torch's light on a wall is a quarter as bright twice as far away."
    ],
    "art": "Three dots in a row at distances 1, 2 and 3 with arrows of decreasing size, and beside them a grid showing light spreading from a torch over 1, 4 and 9 squares.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "A sharp point lets charge escape",
@@ -262,7 +271,8 @@
     "A pin held near a charged balloon makes the balloon lose its charge quickly."
    ],
    "art": "A pointed metal rod with a cloud of faint small dots leaving its tip into the air, next to a round metal ball with only a few dots.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Sparks and lightning",
@@ -275,7 +285,8 @@
     "Thunder is the sound of air heated to about 30,000 degrees Celsius bursting outward."
    ],
    "art": "A storm cloud sending a faint branching feeler down to the ground, and a bright line rising back up the same path to the cloud.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Static at work and static as a danger",
@@ -288,7 +299,8 @@
     "A fuel tanker, a flour mill and a firework factory all earth their metal parts."
    ],
    "art": "A laser printer drum with a pattern of charge and black powder sticking to it, next to a power station chimney with plates catching dust.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Living things and electric fields",
@@ -310,7 +322,8 @@
      "who": "Careful sceptics",
      "explanation": "Some of the animal studies are small, and an animal reacting to a field does not prove she feels it as we feel touch. More careful tests are still being done."
     }
-   ]
+   ],
+   "tier": "opt"
   }
  ],
  "agreed": [

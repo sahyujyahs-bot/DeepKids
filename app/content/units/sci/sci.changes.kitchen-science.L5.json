@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "The temperatures of boiling water and frying oil are measured and agreed. The lessons on how heat moves show the three ways it travels.",
    "art": "Two pans side by side with thermometers: boiling water at 100 with a pale idli above it, and hot oil at 180 with a golden vada above it.",
-   "context": "This card sets out the physics that decides which chemical changes cooking can reach."
+   "context": "This card sets out the physics that decides which chemical changes cooking can reach.",
+   "tier": "req"
   },
   {
    "concept": "The Maillard reaction: sugars and pieces of protein join in the heat and make hundreds of flavours",
@@ -58,7 +59,8 @@
     }
    ],
    "art": "A dosa on a tawa with a zoom-in at the surface: a small sugar ring and a small amino acid joining, then breaking into many small coloured shapes rising as smell.",
-   "context": "This card gives the chemistry of browning with flavour, and credits the two chemists who explained it."
+   "context": "This card gives the chemistry of browning with flavour, and credits the two chemists who explained it.",
+   "tier": "req"
   },
   {
    "concept": "Caramelising is a second kind of browning that needs only sugar",
@@ -73,7 +75,8 @@
    "perspectives": [],
    "one_view": "Food chemists agree that sugar alone browns by a different route from sugar with amino acids.",
    "art": "Three spoons in a row holding sugar at three stages: white crystals, clear golden liquid and dark brown caramel, with a thermometer rising beside them.",
-   "context": "This card separates browning of sugar alone from the Maillard reaction."
+   "context": "This card separates browning of sugar alone from the Maillard reaction.",
+   "tier": "rec"
   },
   {
    "concept": "Browning also makes a little of a harmful substance, and scientists argue about how much it matters",
@@ -96,7 +99,8 @@
     }
    ],
    "art": "A row of five potato chips from pale yellow to dark brown, with a marker pointing at the golden one in the middle.",
-   "context": "This card shows honestly that browning has a cost, and that its size is still argued."
+   "context": "This card shows honestly that browning has a cost, and that its size is still argued.",
+   "tier": "opt"
   },
   {
    "concept": "Most of what we call taste is smell, arriving from the back of the mouth",
@@ -111,7 +115,8 @@
    "perspectives": [],
    "one_view": "That flavour depends mostly on smell is shown by simple tests and is agreed. How a smell is recognised is not fully known, as a later card says.",
    "art": "A side view of a head with food in the mouth and a curved arrow of small dots travelling from the mouth up behind the palate into the nose.",
-   "context": "This card explains the nose-pinch test from the start of the lesson."
+   "context": "This card explains the nose-pinch test from the start of the lesson.",
+   "tier": "req"
   },
   {
    "concept": "The tongue senses sweet, sour, salty, bitter and umami all over, and the list may be longer",
@@ -138,7 +143,8 @@
     }
    ],
    "art": "A tongue drawn with the old four-zone map crossed out, beside a tongue dotted evenly with taste buds, and five small pictures: sugar, lemon, salt, bitter gourd and a tomato.",
-   "context": "This card corrects the tongue map, names the agreed tastes and sets the Indian list of six beside the modern list."
+   "context": "This card corrects the tongue map, names the agreed tastes and sets the Indian list of six beside the modern list.",
+   "tier": "rec"
   },
   {
    "concept": "Chilli feels hot and mint feels cold because they switch on the mouth's heat and cold sensors",
@@ -157,7 +163,8 @@
     }
    ],
    "art": "A zoom-in on a nerve ending in the tongue with one gate, and two keys reaching it: a flame and a chilli, both opening the same gate, with a small bird eating a red chilli.",
-   "context": "This card explains chilli heat and mint cool as messages from heat and cold sensors, and adds the birds' side."
+   "context": "This card explains chilli heat and mint cool as messages from heat and cold sensors, and adds the birds' side.",
+   "tier": "rec"
   },
   {
    "concept": "Many flavour and colour molecules dissolve in oil and not in water, which is why tempering works",
@@ -172,7 +179,8 @@
    "perspectives": [],
    "one_view": "Which molecules dissolve in fat and which in water is measured and agreed.",
    "art": "Two small glass bowls, one of water with turmeric sitting as specks at the bottom and one of oil turned clear yellow, with a tempering ladle of popping mustard seeds above.",
-   "context": "This card explains why spices are fried in oil, a step found in kitchens all over India."
+   "context": "This card explains why spices are fried in oil, a step found in kitchens all over India.",
+   "tier": "opt"
   },
   {
    "concept": "Milk, butter and mayonnaise are oil and water held together in tiny droplets",
@@ -187,7 +195,8 @@
    "perspectives": [],
    "one_view": "Emulsions are seen under any microscope and are agreed.",
    "art": "A glass of milk with a zoom-in circle showing round fat droplets in water, each with a thin coat of tadpole-shaped molecules, and a churning stick in a pot of curd beside it.",
-   "context": "This card shows the physics of mixing oil and water, which is behind milk, butter and many sauces."
+   "context": "This card shows the physics of mixing oil and water, which is behind milk, butter and many sauces.",
+   "tier": "opt"
   },
   {
    "concept": "Food spoils because other living beings eat it, its own enzymes keep working, and oxygen attacks its fats",
@@ -202,7 +211,8 @@
    "perspectives": [],
    "one_view": "The causes of spoilage have been established since the 1860s and are agreed.",
    "art": "A bowl of rice with a clock above it and a zoom-in showing one rod-shaped bacterium becoming two, four, eight, with a fuzzy patch of mould on a chapati beside it.",
-   "context": "This card says who and what spoils food, which the main investigation tests."
+   "context": "This card says who and what spoils food, which the main investigation tests.",
+   "tier": "req"
   },
   {
    "concept": "Take away the water: drying, salting and sugaring",
@@ -217,7 +227,8 @@
    "perspectives": [],
    "one_view": "The need of microbes for available water is measured, and food makers use the measure every day.",
    "art": "A slice of raw mango covered in salt with drops of water beading on it, and a zoom-in of a round cell with water arrows leaving through its skin towards the salty outside.",
-   "context": "This card explains how dryness, salt and sugar keep food, by leaving microbes no water."
+   "context": "This card explains how dryness, salt and sugar keep food, by leaving microbes no water.",
+   "tier": "req"
   },
   {
    "concept": "Make it sour: acid stops most of the bacteria that cause harm",
@@ -232,7 +243,8 @@
    "perspectives": [],
    "one_view": "The effect of acid on harmful bacteria is measured and written into food safety rules worldwide. The lessons on acids and bases explain the pH scale.",
    "art": "A pickle jar cut open to show mango pieces, a line of oil on top and a tight lid, with four small labelled fences in front of a group of rod-shaped bacteria: salt, sour, oil, spice.",
-   "context": "This card explains how sourness keeps food, and how a pickle stacks several defences."
+   "context": "This card explains how sourness keeps food, and how a pickle stacks several defences.",
+   "tier": "req"
   },
   {
    "concept": "Fermenting keeps food by letting helpful microbes move in first",
@@ -247,7 +259,8 @@
    "perspectives": [],
    "one_view": "How fermentation preserves food is measured and agreed. Claims that fermented foods improve health are argued, and appear in the challenging views.",
    "art": "A steel bowl of milk becoming curd in three steps, with a zoom-in of chains of round bacteria among milk droplets and small arrows labelled acid.",
-   "context": "This card shows preserving by inviting microbes in, which is how curd and idli batter are made."
+   "context": "This card shows preserving by inviting microbes in, which is how curd and idli batter are made.",
+   "tier": "opt"
   },
   {
    "concept": "Cold slows microbes and heat kills them: the fridge, boiling, pasteurising and tinning",
@@ -262,7 +275,8 @@
    "perspectives": [],
    "one_view": "The effects of cold and heat on microbes are measured and agreed.",
    "art": "A thermometer from minus 18 to 120 with four marks: freezer, fridge, a red band from 5 to 60 labelled fast growth, and boiling, with small bacteria drawn many in the red band and few elsewhere.",
-   "context": "This card explains what a fridge does and does not do, and how heating and sealing keep food."
+   "context": "This card explains what a fridge does and does not do, and how heating and sealing keep food.",
+   "tier": "opt"
   },
   {
    "concept": "Added preservatives do one small job, and people argue about them",
@@ -289,7 +303,8 @@
     }
    ],
    "art": "A hand turning a squash bottle to read its label, with the line 'preservative' circled, and beside it a damp groundnut with a patch of green mould.",
-   "context": "This card explains what added preservatives are and gives the real arguments for and against them."
+   "context": "This card explains what added preservatives are and gives the real arguments for and against them.",
+   "tier": "rec"
   },
   {
    "concept": "Do spices keep food from spoiling? An idea that was tested and disputed",
@@ -311,7 +326,8 @@
     }
    ],
    "art": "A world map with small spice bowls of different sizes on different countries, and two scientists' notebooks beside it showing opposite conclusions.",
-   "context": "This card follows one attractive idea about spices through a test and a counter-test."
+   "context": "This card follows one attractive idea about spices through a test and a counter-test.",
+   "tier": "opt"
   },
   {
    "concept": "A microwave oven heats the water in food directly, and a grain of puffed rice is a small steam explosion",
@@ -326,7 +342,8 @@
    "perspectives": [],
    "one_view": "How microwaves heat water and how grains puff are measured and agreed. Hot sand and hot pans are for grown-ups only.",
    "art": "A microwave oven with wavy lines reaching a bowl, a zoom-in of water molecules turning back and forth, and beside it a rice grain bursting into a puffed shape.",
-   "context": "This card adds two pieces of cooking physics: heating by microwaves and puffing by steam."
+   "context": "This card adds two pieces of cooking physics: heating by microwaves and puffing by steam.",
+   "tier": "opt"
   },
   {
    "concept": "Cooks worked out real chemistry long before chemists, and maize shows what happens when a step is lost",
@@ -341,7 +358,8 @@
    "perspectives": [],
    "one_view": "The effect of lime on maize and the history of pellagra are well documented and agreed.",
    "art": "A woman grinding soaked maize on a stone slab with a pot of lime water beside her, and a small map with arrows showing maize travelling across the sea without the pot.",
-   "context": "This card credits the cooks who found chemistry by practice, and shows the cost of ignoring them."
+   "context": "This card credits the cooks who found chemistry by practice, and shows the cost of ignoring them.",
+   "tier": "opt"
   },
   {
    "concept": "Nobody can yet predict a flavour from its molecule, and two people may not taste the same thing",
@@ -363,7 +381,8 @@
     }
    ],
    "art": "Two nearly identical molecule drawings with different smell pictures above them, a rose and a rotten egg, and two children tasting the same green chutney with different faces.",
-   "context": "This card says where the science of flavour runs out, and raises the question of whether we all taste alike."
+   "context": "This card says where the science of flavour runs out, and raises the question of whether we all taste alike.",
+   "tier": "rec"
   }
  ],
  "agreed": [

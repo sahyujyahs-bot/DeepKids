@@ -169,7 +169,8 @@
    ],
    "perspectives": [],
    "art": "A forest floor loop: a falling leaf, an earthworm eating the leaf, dark soil, a seedling growing, and to one side a plastic wrapper lying outside the loop.",
-   "context": "This card explains the main idea of the unit: what waste is, and why a forest makes almost none."
+   "context": "This card explains the main idea of the unit: what waste is, and why a forest makes almost none.",
+   "tier": "req"
   },
   {
    "concept": "Reduce first, then reuse and repair, then recycle",
@@ -186,7 +187,8 @@
    ],
    "perspectives": [],
    "art": "A staircase of four steps labelled with pictures: a cloth bag at the top, then a glass jar, then a needle and thread, then a recycling factory at the bottom.",
-   "context": "People often say reduce, reuse, recycle. This card explains why the order matters."
+   "context": "People often say reduce, reuse, recycle. This card explains why the order matters.",
+   "tier": "req"
   },
   {
    "concept": "Why peels rot: microbes and their enzymes",
@@ -200,7 +202,8 @@
    ],
    "perspectives": [],
    "art": "A zoom in four steps: a banana peel in soil, threads of fungus on the peel, a single microbe releasing tiny scissor-shaped enzymes, and the enzymes snipping a long chain into small beads.",
-   "context": "In the rot jar test, the banana peel rots first. This card explains what is eating it."
+   "context": "In the rot jar test, the banana peel rots first. This card explains what is eating it.",
+   "tier": "req"
   },
   {
    "concept": "Why most plastic does not rot",
@@ -214,7 +217,8 @@
    ],
    "perspectives": [],
    "art": "Two chains side by side under a magnifier: a peel chain with keyhole-shaped gaps that enzyme keys fit into, and a smooth plastic chain with no keyholes and an enzyme key bouncing off.",
-   "context": "In the rot jar test, the strip of milk packet does not change at all. This card explains why, by looking at the molecules plastic is made of."
+   "context": "In the rot jar test, the strip of milk packet does not change at all. This card explains why, by looking at the molecules plastic is made of.",
+   "tier": "req"
   },
   {
    "concept": "Plastic breaks into microplastics, which travel everywhere",
@@ -228,7 +232,8 @@
    ],
    "perspectives": [],
    "art": "A world map with tiny glittering specks along rivers, in the sea, on a snowy Himalayan peak and inside a fish, a seabird and a turtle.",
-   "context": "If plastic does not rot, where does it end up? This card follows it into tiny pieces that travel the world."
+   "context": "If plastic does not rot, where does it end up? This card follows it into tiny pieces that travel the world.",
+   "tier": "rec"
   },
   {
    "concept": "Where waste really goes in an Indian city",
@@ -242,7 +247,8 @@
    ],
    "perspectives": [],
    "art": "A map of a city with two roads leading from a home: one road with a mixed bag going to a smoking grey dump hill beside a tower like the Qutub Minar, and one road with two sorted bins going to a compost yard and a kabadiwala's shop and a factory.",
-   "context": "We put waste out, and it disappears from our lane. This card follows it to the real places it goes."
+   "context": "We put waste out, and it disappears from our lane. This card follows it to the real places it goes.",
+   "tier": "rec"
   },
   {
    "concept": "How recycling works, material by material",
@@ -256,7 +262,8 @@
    ],
    "perspectives": [],
    "art": "Four little factory loops: a can circling back into a can, a bottle circling back into a bottle, paper circling a few times and getting thinner, and a plastic bottle going once into a T-shirt and stopping.",
-   "context": "What does a factory actually do with old cans, bottles, paper and plastic? This card explains, one material at a time."
+   "context": "What does a factory actually do with old cans, bottles, paper and plastic? This card explains, one material at a time.",
+   "tier": "req"
   },
   {
    "concept": "The people who really recycle: waste pickers and kabadiwalas",
@@ -270,7 +277,8 @@
    ],
    "perspectives": [],
    "art": "A group of women waste pickers in green aprons at a sorting shed, sorting a heap into sacks marked with drawings of a bottle, a can, a newspaper and a glass jar.",
-   "context": "When a bottle is recycled in India, who actually does the work? This card is about them."
+   "context": "When a bottle is recycled in India, who actually does the work? This card is about them.",
+   "tier": "rec"
   },
   {
    "concept": "India's old ways of reuse and repair",
@@ -284,7 +292,11 @@
    ],
    "perspectives": [],
    "art": "A row of repairs: a kantha quilt with running stitches, a rafoogar darning a shawl, a cobbler under an umbrella, and a cup with shining gold cracks.",
-   "context": "Long before the word recycling, many Indian homes reused and repaired almost everything. This card looks at how."
+   "context": "Long before the word recycling, many Indian homes reused and repaired almost everything. This card looks at how.",
+   "tier": "opt",
+   "quiz": [
+    11
+   ]
   },
   {
    "concept": "Plastic-eating microbes and worms",
@@ -309,7 +321,8 @@
     }
    ],
    "art": "A tiny rod-shaped bacterium on a sheet of clear plastic, nibbling a small hole, beside a wax worm poking through a plastic bag.",
-   "context": "Can any living thing eat plastic? This card is about a real discovery from 2016, and why scientists still argue about what it means."
+   "context": "Can any living thing eat plastic? This card is about a real discovery from 2016, and why scientists still argue about what it means.",
+   "tier": "rec"
   },
   {
    "concept": "When wood would not rot: an old puzzle",
@@ -334,7 +347,8 @@
     }
    ],
    "art": "An ancient swamp forest with giant fern-like trees, fallen trunks lying in dark water, and below them a cut-away of layers turning into black coal.",
-   "context": "Plastic is not the first material that life could not eat. This card is about wood, long ago, and an argument about coal."
+   "context": "Plastic is not the first material that life could not eat. This card is about wood, long ago, and an argument about coal.",
+   "tier": "opt"
   },
   {
    "concept": "Nothing is destroyed: atoms only move",
@@ -347,7 +361,8 @@
    ],
    "perspectives": [],
    "art": "A balance scale with a sealed jar of peels on each side, one fresh and one rotted, perfectly level. Beside it, a small portrait-style drawing of Marie-Anne and Antoine Lavoisier at a lab bench.",
-   "context": "When we throw something 'away', or burn it, does it really disappear? This card explains what happens to its atoms."
+   "context": "When we throw something 'away', or burn it, does it really disappear? This card explains what happens to its atoms.",
+   "tier": "opt"
   },
   {
    "concept": "Is waste a thing, or a label?",
@@ -372,7 +387,11 @@
     }
    ],
    "art": "One broken green bangle shown twice: in a dustbin, and set into the skirt of a mosaic dancer sculpture.",
-   "context": "This card asks a thinking question: is waste really a kind of thing, or just a word we use?"
+   "context": "This card asks a thinking question: is waste really a kind of thing, or just a word we use?",
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   }
  ],
  "agreed": [
@@ -3159,7 +3178,8 @@
    ],
    "a": 2,
    "why": "Rotting is microbes feeding. With no microbes, the peel stays almost whole for a long time. Picking 'just as fast' means thinking the soil itself does the rotting. This is how people keep food from rotting: heating and sealing it, as in a jar of pickle or a sealed tin.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 13
   },
   {
    "t": "mcq",
@@ -3183,7 +3203,8 @@
    ],
    "a": 0,
    "why": "Kabadiwalas buy, weigh and sort old paper, metal and bottles, then sell them on. That is how a lot of India's waste paper gets back to the mills.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 9
   },
   {
    "t": "mcq",

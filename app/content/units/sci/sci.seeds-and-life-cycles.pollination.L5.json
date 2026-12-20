@@ -180,7 +180,8 @@
     "A tuberose, which is called rajnigandha or sampangi, has 6 white parts that look like petals. It has 6 stamens and 3 carpels joined together."
    ],
    "perspectives": [],
-   "art": "A flower drawn from above as four rings, one inside the other, coloured green, red, yellow and pale green, and labelled sepals, petals, stamens and carpels."
+   "art": "A flower drawn from above as four rings, one inside the other, coloured green, red, yellow and pale green, and labelled sepals, petals, stamens and carpels.",
+   "tier": "req"
   },
   {
    "concept": "The stamen: where pollen is made",
@@ -193,7 +194,8 @@
     "Scientists read pollen grains in old lake mud to find out which plants grew there long ago."
    ],
    "perspectives": [],
-   "art": "A stamen drawn large with filament and anther labelled, and a circle showing three different pollen grains under a microscope: one smooth and round, one spiky, one with a net pattern."
+   "art": "A stamen drawn large with filament and anther labelled, and a circle showing three different pollen grains under a microscope: one smooth and round, one spiky, one with a net pattern.",
+   "tier": "req"
   },
   {
    "concept": "The carpel: stigma, style, ovary and ovules",
@@ -206,7 +208,8 @@
     "Each segment of an orange grew from one carpel of the orange flower."
    ],
    "perspectives": [],
-   "art": "A carpel drawn large with stigma, style and ovary labelled, and the ovary cut open to show ovules, beside a bhindi cut across to show five chambers."
+   "art": "A carpel drawn large with stigma, style and ovary labelled, and the ovary cut open to show ovules, beside a bhindi cut across to show five chambers.",
+   "tier": "req"
   },
   {
    "concept": "Pollination: how pollen reaches a stigma",
@@ -219,7 +222,8 @@
     "Pea, groundnut, paddy, wheat and tomato plants mostly pollinate themselves."
    ],
    "perspectives": [],
-   "art": "Three small scenes side by side: a bee carrying pollen between two flowers, wind blowing a cloud of pollen from a maize tassel, and a closed pea bud with an arrow from its own anther to its own stigma."
+   "art": "Three small scenes side by side: a bee carrying pollen between two flowers, wind blowing a cloud of pollen from a maize tassel, and a closed pea bud with an arrow from its own anther to its own stigma.",
+   "tier": "req"
   },
   {
    "concept": "Wind flowers and visitor flowers look different",
@@ -232,7 +236,8 @@
     "A tuberose is white, opens in the evening and has a strong scent at night. Moths pollinate it."
    ],
    "perspectives": [],
-   "art": "A split picture: on one side a bright flower with a bee, a sticky stigma and a few spiky pollen grains, on the other a green grass flower with dangling anthers, feathery stigmas and a cloud of smooth pollen."
+   "art": "A split picture: on one side a bright flower with a bee, a sticky stigma and a few spiky pollen grains, on the other a green grass flower with dangling anthers, feathery stigmas and a cloud of smooth pollen.",
+   "tier": "rec"
   },
   {
    "concept": "Fertilisation: the pollen tube and the joining of two cells",
@@ -245,7 +250,8 @@
     "In peas and beans, the young plant takes in that food store early. The food is then kept in two thick seed leaves."
    ],
    "perspectives": [],
-   "art": "A carpel cut open from top to bottom: three pollen grains on the stigma, three thin tubes growing down the style, and each tube ending at a different ovule in the ovary."
+   "art": "A carpel cut open from top to bottom: three pollen grains on the stigma, three thin tubes growing down the style, and each tube ending at a different ovule in the ovary.",
+   "tier": "req"
   },
   {
    "concept": "From flower to fruit: what each part becomes",
@@ -258,7 +264,8 @@
     "In a pea pod, the pod is the wall of the ovary. Each pea is one ovule that grew into a seed."
    ],
    "perspectives": [],
-   "art": "Four drawings of a pea flower in a row: the open flower, the flower with petals falling and a tiny green pod showing, a half-grown pod, and a full pod with the dry style at the tip and sepals at the stalk."
+   "art": "Four drawings of a pea flower in a row: the open flower, the flower with petals falling and a tiny green pod showing, a half-grown pod, and a full pod with the dry style at the tip and sepals at the stalk.",
+   "tier": "rec"
   },
   {
    "concept": "One pollen grain for each seed: why fruits have empty places",
@@ -271,7 +278,8 @@
     "A maize cob is often bare at the tip, because the silks from the tip come out last."
    ],
    "perspectives": [],
-   "art": "A maize cob with full rows at the bottom and bare patches near the tip, with silk threads drawn from several kernels and from several bare dots, and one silk shown with a pollen grain on its end."
+   "art": "A maize cob with full rows at the bottom and bare patches near the tip, with silk threads drawn from several kernels and from several bare dots, and one silk shown with a pollen grain on its end.",
+   "tier": "rec"
   },
   {
    "concept": "How flowers keep out their own pollen, and why some do not",
@@ -284,7 +292,8 @@
     "A groundnut flower pollinates itself. Then a stalk grows down and pushes the young ovary into the soil."
    ],
    "perspectives": [],
-   "art": "Four small drawings: a hibiscus with stigmas beyond the anthers, a pumpkin vine with a male and a female flower, a male and a female papaya tree, and a stigma with one pollen grain growing a tube and another grain not growing."
+   "art": "Four small drawings: a hibiscus with stigmas beyond the anthers, a pumpkin vine with a male and a female flower, a male and a female papaya tree, and a stigma with one pollen grain growing a tube and another grain not growing.",
+   "tier": "opt"
   },
   {
    "concept": "Flowers and fruits that are not what they seem",
@@ -297,7 +306,8 @@
     "Farmers grow seedless bananas from side shoots, because the fruits hold no seeds to sow."
    ],
    "perspectives": [],
-   "art": "A marigold pulled apart into many small strap-shaped flowers, each with a thin pale ovary at the base, beside a banana cut across to show three parts and tiny dark specks."
+   "art": "A marigold pulled apart into many small strap-shaped flowers, each with a thin pale ovary at the base, beside a banana cut across to show three parts and tiny dark specks.",
+   "tier": "opt"
   },
   {
    "concept": "How a pollen tube finds an ovule",
@@ -310,7 +320,8 @@
     "Pollen from another kind of plant usually grows no tube, or the tube stops in the style."
    ],
    "perspectives": [],
-   "art": "A microscope view of a pollen tube bending towards the opening of an ovule, with small dots spreading out from two cells beside the egg cell."
+   "art": "A microscope view of a pollen tube bending towards the opening of an ovule, with small dots spreading out from two cells beside the egg cell.",
+   "tier": "opt"
   },
   {
    "concept": "Pollination runs on sunlight",
@@ -323,7 +334,8 @@
     "A paddy flower opens for only a short time, sheds pollen into the air and closes."
    ],
    "perspectives": [],
-   "art": "The Sun shining on a leaf, an arrow from the leaf to a drop of nectar in a flower, and an arrow from the nectar to a bee in flight carrying pollen."
+   "art": "The Sun shining on a leaf, an arrow from the leaf to a drop of nectar in a flower, and an arrow from the nectar to a bee in flight carrying pollen.",
+   "tier": "opt"
   },
   {
    "concept": "Animals help plants, and plants help animals",
@@ -337,7 +349,8 @@
     "A dog comes home from a walk with hooked grass seeds in its fur. They fall off a long way from where they grew."
    ],
    "perspectives": [],
-   "art": "Three small pictures: a bee at a flower with pollen on her legs, a bird eating a red fig on a branch, and a goat walking away with a hooked seed stuck in its coat."
+   "art": "Three small pictures: a bee at a flower with pollen on her legs, a bird eating a red fig on a branch, and a goat walking away with a hooked seed stuck in its coat.",
+   "tier": "rec"
   },
   {
    "concept": "Does a plant choose which pollen fertilises the ovules?",
@@ -363,7 +376,8 @@
      "explanation": "Proteins on the pollen fit or do not fit proteins on the stigma. A tube grows where the chemistry allows. On this view, a tube that grows where the chemistry allows is like a key that fits a lock. The word 'choose' should be kept for animals with brains."
     }
    ],
-   "art": "A stigma covered in pollen grains of two colours, with many tubes racing down one style towards only four ovules."
+   "art": "A stigma covered in pollen grains of two colours, with many tubes racing down one style towards only four ovules.",
+   "tier": "opt"
   },
   {
    "concept": "Why are the ovules sealed inside a carpel?",
@@ -376,7 +390,8 @@
     "Magnolia flowers, which are of an old kind, are still pollinated by beetles."
    ],
    "perspectives": [],
-   "art": "A pine cone scale with two open ovules beside a flower carpel cut open to show ovules sealed inside, with a beetle walking on each."
+   "art": "A pine cone scale with two open ovules beside a flower carpel cut open to show ovules sealed inside, with a beetle walking on each.",
+   "tier": "opt"
   }
  ],
  "agreed": [

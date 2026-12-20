@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "That sound is a vibration carried by a material is measured and agreed. Older ways of picturing it come near the end of the lesson.",
    "art": "A plucked rubber band on the left, a row of dots bunching and spreading in bands across the middle, and an ear on the right.",
-   "context": "This card gives the idea every later card uses: a sound needs a vibrating source and a medium to carry it."
+   "context": "This card gives the idea every later card uses: a sound needs a vibrating source and a medium to carry it.",
+   "tier": "req"
   },
   {
    "concept": "Sound cannot cross empty space, because there is nothing there to hand it on",
@@ -56,7 +57,8 @@
     }
    ],
    "art": "A glass jar with a watch hanging by a thread inside, a hand pump beside it, and sound ripples drawn round the watch that fade to nothing before the glass.",
-   "context": "This card shows that the medium is necessary, by taking it away."
+   "context": "This card shows that the medium is necessary, by taking it away.",
+   "tier": "req"
   },
   {
    "concept": "Through a gas: sound crosses air at about 343 metres each second",
@@ -75,7 +77,8 @@
    ],
    "art": "A cricket ground seen from a far stand: a batter mid-swing with a small 'seen now' label, and a ripple halfway across the field labelled 'heard half a second later'.",
    "context": "This card gives the speed of sound in the medium we use most, with a way to notice it.",
-   "one_view": "The speed of sound in air is measured with great care and agrees with the sums from the springiness and weight of air. No rival value is argued today."
+   "one_view": "The speed of sound in air is measured with great care and agrees with the sums from the springiness and weight of air. No rival value is argued today.",
+   "tier": "req"
   },
   {
    "concept": "Through a liquid: water carries sound more than four times faster than air",
@@ -89,7 +92,8 @@
    "perspectives": [],
    "one_view": "The speed of sound in water is measured to great accuracy and used every day by ships. It changes a little with temperature, salt and depth.",
    "art": "Two small boats far apart on a lake: one with a bell under water and a flash above, the other with a person holding a long ear trumpet down into the water and a watch.",
-   "context": "This card moves from a gas to a liquid and gives the first big jump in speed."
+   "context": "This card moves from a gas to a liquid and gives the first big jump in speed.",
+   "tier": "req"
   },
   {
    "concept": "Through a solid: steel carries sound about fifteen times faster than air",
@@ -104,7 +108,8 @@
    "perspectives": [],
    "one_view": "Speeds of sound in solids are measured in laboratories and listed for every engineering material.",
    "art": "A long iron pipe with a hammer striking one end and a listener at the other, and two arrows of different lengths labelled 'through iron: first' and 'through air: second'.",
-   "context": "This card completes the three states and gives the fastest of the three speeds."
+   "context": "This card completes the three states and gives the fastest of the three speeds.",
+   "tier": "req"
   },
   {
    "concept": "Heavier does not mean faster: helium beats air, and steel beats lead",
@@ -118,7 +123,8 @@
    "perspectives": [],
    "one_view": "These speeds are measured values. They contradict the simple rule, which is why the next card looks for a better one.",
    "art": "Two bar charts side by side: gases (carbon dioxide 270, air 343, helium 1,000) and solids (lead, steel, diamond), each bar labelled with how heavy the material is.",
-   "context": "This card tests the tempting idea that denser means faster, and finds it false."
+   "context": "This card tests the tempting idea that denser means faster, and finds it false.",
+   "tier": "opt"
   },
   {
    "concept": "What sets the speed: how stiffly the particles are held, against how heavy they are",
@@ -140,7 +146,8 @@
     }
    ],
    "art": "Two rows of balls joined by springs: light balls on thick stiff springs with a fast arrow, and heavy balls on thin soft springs with a slow arrow.",
-   "context": "This card gives the rule that explains all the speeds so far: stiffness speeds sound, heaviness slows it."
+   "context": "This card gives the rule that explains all the speeds so far: stiffness speeds sound, heaviness slows it.",
+   "tier": "req"
   },
   {
    "concept": "Hotter air carries sound faster, and that bends sound over a cool lake at night",
@@ -154,7 +161,8 @@
    "perspectives": [],
    "one_view": "The change of speed with temperature is measured and follows from the particle picture. Wind and dampness also change how far sound carries.",
    "art": "A lake at night with a boat on one side and a listener on the far shore, and curved sound lines that rise a little and bend back down to the listener.",
-   "context": "This card shows that even one medium has more than one speed, and what that does to sound outdoors."
+   "context": "This card shows that even one medium has more than one speed, and what that does to sound outdoors.",
+   "tier": "opt"
   },
   {
    "concept": "A string telephone passes a voice through a chain of four mediums",
@@ -168,7 +176,8 @@
    "perspectives": [],
    "one_view": "The path of the vibration through a string telephone can be checked by touching each part lightly while someone speaks.",
    "art": "A string telephone drawn in one long strip with five numbered parts: mouth and air, cup bottom, string, second cup bottom, air and ear.",
-   "context": "This card sets out how the string telephone works, so the next two cards can ask what it needs."
+   "context": "This card sets out how the string telephone works, so the next two cards can ask what it needs.",
+   "tier": "opt"
   },
   {
    "concept": "The string must be tight and free, because a slack string cannot hand a tug along",
@@ -183,7 +192,8 @@
    "perspectives": [],
    "one_view": "This can be tested directly in a minute, and always gives the same result.",
    "art": "Three string telephones one above another: a tight string with ripples along it and a tick, a drooping string with ripples dying near the cup and a cross, and a tight string pinched by fingers with ripples stopping at the pinch.",
-   "context": "This card finds what the string telephone depends on, and ties it to stiffness from the speed cards."
+   "context": "This card finds what the string telephone depends on, and ties it to stiffness from the speed cards.",
+   "tier": "rec"
   },
   {
    "concept": "The string beats the air because it keeps the sound in one line",
@@ -198,7 +208,8 @@
    "perspectives": [],
    "one_view": "The fading of sound as it spreads is measured, and so is the guiding of sound by tubes and wires. Designers of halls and instruments use both.",
    "art": "On the left a mouth with widening circles growing fainter, and on the right a mouth, a cup and a string with the same small ripples staying the same size all the way along.",
-   "context": "This card explains the result in the lesson's opening lines: why a string carries a whisper further than air does."
+   "context": "This card explains the result in the lesson's opening lines: why a string carries a whisper further than air does.",
+   "tier": "opt"
   },
   {
    "concept": "Knock on wood, knock on metal: the same knock makes each material vibrate in its own way",
@@ -218,7 +229,8 @@
    ],
    "art": "A knuckle knocking a steel tumbler with many long ripples around it, and the same knuckle knocking a wooden rolling pin with two short ripples.",
    "context": "This card covers the knock on wood and metal, and brings in damping as the reason they differ.",
-   "one_view": "How quickly each wood damps a vibration can be measured. Makers choose by listening and long habit, and their choices agree with the measurements."
+   "one_view": "How quickly each wood damps a vibration can be measured. Makers choose by listening and long habit, and their choices agree with the measurements.",
+   "tier": "rec"
   },
   {
    "concept": "When a sound dies away, its energy has become a tiny amount of heat",
@@ -233,7 +245,8 @@
    "perspectives": [],
    "one_view": "The turning of sound into heat is measured and follows from the conservation of energy. Why energy is conserved is a deeper question, raised in the lessons on energy.",
    "art": "A sound wave of neat bands entering a thick curtain and coming out much fainter, with the curtain's fibres drawn slightly jiggling.",
-   "context": "This card answers where sound goes when it fades, which the knock on wood raised."
+   "context": "This card answers where sound goes when it fades, which the knock on wood raised.",
+   "tier": "opt"
   },
   {
    "concept": "At the border between two materials, most of a sound bounces back",
@@ -248,7 +261,8 @@
    "perspectives": [],
    "one_view": "How much sound crosses a boundary is calculated from the stiffness and heaviness of the two materials and matches measurement.",
    "art": "A sound wave in air arriving at a water surface: a thick arrow bouncing back up and a very thin arrow continuing down into the water.",
-   "context": "This card explains what happens each time a sound must change medium, as it does several times in a string telephone."
+   "context": "This card explains what happens each time a sound must change medium, as it does several times in a string telephone.",
+   "tier": "rec"
   },
   {
    "concept": "An echo is reflected sound, and timing an echo measures a distance",
@@ -263,7 +277,8 @@
    "perspectives": [],
    "one_view": "Echo timing is simple arithmetic with a measured speed, and it is how sea depths have been charted for about a century.",
    "art": "A ship on the sea with a line going down to the sea bed and back, the sum '1,500 metres each second × 2 seconds ÷ 2 = 1,500 metres', and a river dolphin sending clicks towards a fish.",
-   "context": "This card turns reflection into a tool for measuring what cannot be seen."
+   "context": "This card turns reflection into a tool for measuring what cannot be seen.",
+   "tier": "rec"
   },
   {
    "concept": "Knocking on a solid tells you what is inside it",
@@ -278,7 +293,8 @@
    "perspectives": [],
    "one_view": "Testing by tapping is used across crafts, medicine and engineering, and its physics is the vibration and reflection already described.",
    "art": "Four small scenes in a row: a hand tapping a clay pot, a fruit seller knocking a watermelon, a doctor tapping a chest with two fingers, and a worker tapping a train wheel with a hammer.",
-   "context": "This card shows the everyday uses of sound through solids, from the market to the hospital."
+   "context": "This card shows the everyday uses of sound through solids, from the market to the hospital.",
+   "tier": "rec"
   },
   {
    "concept": "Earthquake waves are sound through the whole Earth, and they showed what the centre is made of",
@@ -292,7 +308,8 @@
    "perspectives": [],
    "one_view": "The picture of the Earth's layers from earthquake waves has been confirmed by thousands of earthquakes recorded around the world.",
    "art": "A cut-away Earth with a solid inner core, a liquid outer core and a rocky mantle, with curved wave paths from an earthquake at the top, some stopped at the liquid layer and some bouncing off the inner core.",
-   "context": "This card takes 'knock and listen' to the largest scale, and credits the woman who found the Earth's inner core."
+   "context": "This card takes 'knock and listen' to the largest scale, and credits the woman who found the Earth's inner core.",
+   "tier": "opt"
   },
   {
    "concept": "The ocean has a layer that traps sound and carries it for thousands of kilometres",
@@ -314,7 +331,8 @@
     }
    ],
    "art": "A side view of the ocean with a band marked 'slowest sound' about one kilometre down, sound lines weaving up and down within it, and a whale at one side.",
-   "context": "This card shows the greatest distances sound travels on Earth, and the idea of bending from the temperature card at work in water."
+   "context": "This card shows the greatest distances sound travels on Earth, and the idea of bending from the temperature card at work in water.",
+   "tier": "opt"
   },
   {
    "concept": "Many living beings listen through the ground, through stems and through their own bones",
@@ -337,7 +355,8 @@
     }
    ],
    "art": "An elephant with ripples spreading through the ground to a second, distant elephant, a spider on a trembling web, and a child humming with fingers in both ears.",
-   "context": "This card shows that sound through solids is the main channel for many living beings, including part of your own hearing."
+   "context": "This card shows that sound through solids is the main channel for many living beings, including part of your own hearing.",
+   "tier": "opt"
   },
   {
    "concept": "Sound spreads like ripples: an idea found in India, Greece and Rome long before anyone measured it",
@@ -367,7 +386,8 @@
     }
    ],
    "art": "A pond with spreading rings from a dropped pebble, and beside it a half-circle stone theatre with matching rings spreading from a speaker on the stage.",
-   "context": "This card gives the old views of how sound travels, with their sources, and says where measurement agreed and where it did not."
+   "context": "This card gives the old views of how sound travels, with their sources, and says where measurement agreed and where it did not.",
+   "tier": "opt"
   },
   {
    "concept": "What is a sound: the vibration in the medium, or the hearing of it?",
@@ -393,7 +413,8 @@
     }
    ],
    "art": "A tree falling in a forest with ripples spreading through air and ground, a bird turning their head, a line of ants, and an empty outline of a person with a question mark.",
-   "context": "This card ends the ladder at the point where the science of sound stops and an open question begins."
+   "context": "This card ends the ladder at the point where the science of sound stops and an open question begins.",
+   "tier": "rec"
   }
  ],
  "agreed": [

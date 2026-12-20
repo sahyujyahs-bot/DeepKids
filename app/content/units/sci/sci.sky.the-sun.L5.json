@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "Never looking at the Sun is a safety rule, so there is only one honest view.",
    "art": "A child in a room beside a window with a pencil casting a shadow on a page, and a spacecraft picture of the Sun pinned on the wall.",
-   "context": "This card gives the one safety rule of the lesson, and names the safe ways of knowing that the other cards use."
+   "context": "This card gives the one safety rule of the lesson, and names the safe ways of knowing that the other cards use.",
+   "tier": "opt"
   },
   {
    "concept": "The Sun is a star: a ball of hot gas 109 Earths wide, and yet only a little denser than water",
@@ -58,7 +59,8 @@
     }
    ],
    "art": "The Sun drawn next to a row of 109 tiny Earths, with a scale marked, and a small tub with Saturn floating in it.",
-   "context": "This card gives the Sun's size, mass and density, and raises the question of what the inside must be like."
+   "context": "This card gives the Sun's size, mass and density, and raises the question of what the inside must be like.",
+   "tier": "req"
   },
   {
    "concept": "At the centre, the weight of all the layers above squeezes and heats the gas",
@@ -73,7 +75,8 @@
    "perspectives": [],
    "one_view": "The numbers come from computer models of the Sun, matched to its size, its light and the clues in later cards. They are best estimates and agree within a small margin. What gravity finally is, nobody can yet say. Newton said how it acts. Einstein described it as the bending of space and time.",
    "art": "A cut-away Sun with the core marked in white at the centre and numbers for squeeze and heat, with a tube light glowing beside it.",
-   "context": "This card explains why the centre of the Sun is so dense and so hot, which fusion will need."
+   "context": "This card explains why the centre of the Sun is so dense and so hot, which fusion will need.",
+   "tier": "opt"
   },
   {
    "concept": "In that heat, atoms come apart into a glowing gas called plasma",
@@ -88,7 +91,8 @@
    "perspectives": [],
    "one_view": "That the Sun is plasma is measured from its light and is agreed. Some people call plasma a fourth state of matter, after solid, liquid and gas.",
    "art": "A glowing tube light and a lightning bolt, with a split atom showing a bare middle and loose dots.",
-   "context": "This card explains atoms, nuclei and plasma, the words needed for fusion and for the Sun's magnetism."
+   "context": "This card explains atoms, nuclei and plasma, the words needed for fusion and for the Sun's magnetism.",
+   "tier": "opt"
   },
   {
    "concept": "The Sun is mostly hydrogen, and Cecilia Payne was the first to show it",
@@ -111,7 +115,8 @@
     }
    ],
    "art": "A band of rainbow colours crossed by thin dark lines, with some lines labelled hydrogen, and a pie chart with a large slice for hydrogen, a smaller slice for helium and a thin sliver for everything else.",
-   "context": "This card says what the Sun is made of and how anyone can know, before the card on fusion uses hydrogen as fuel."
+   "context": "This card says what the Sun is made of and how anyone can know, before the card on fusion uses hydrogen as fuel.",
+   "tier": "opt"
   },
   {
    "concept": "The Sun has layers: a core that makes the energy, a zone that light crosses slowly, and a zone that boils",
@@ -126,7 +131,8 @@
    "perspectives": [],
    "one_view": "The layers are agreed. Their depths were fixed by measuring waves inside the Sun, which a later card explains.",
    "art": "A cut-open Sun with four labelled parts: a bright core, a thick smooth zone with small zigzag arrows, an outer zone with looping arrows, and a thin surface, with a faint halo outside.",
-   "context": "This card is the map of the Sun's inside. Each later card visits one part of it."
+   "context": "This card is the map of the Sun's inside. Each later card visits one part of it.",
+   "tier": "req"
   },
   {
    "concept": "In the core, hydrogen nuclei join to make helium, and this is called fusion",
@@ -149,7 +155,8 @@
     }
    ],
    "art": "A cut-open Sun with a small bright core in the middle, and four small dots joining into one larger dot with rays of light.",
-   "context": "This card says what fusion is and why it happens only in the core."
+   "context": "This card says what fusion is and why it happens only in the core.",
+   "tier": "req"
   },
   {
    "concept": "Hydrogen nuclei push each other away, because they carry the same electric charge",
@@ -164,7 +171,8 @@
    "perspectives": [],
    "one_view": "The rule that like charges push apart is measured and agreed. What charge finally is, physics does not say. Charge is described by what it does.",
    "art": "Two small balls each marked with a plus sign, with arrows pushing them apart, and below them a comb lifting bits of paper.",
-   "context": "This card explains electric charge and why two protons resist coming together, so that the next card can say how they manage it."
+   "context": "This card explains electric charge and why two protons resist coming together, so that the next card can say how they manage it.",
+   "tier": "rec"
   },
   {
    "concept": "Protons join only by a rare chance called tunnelling, so the Sun uses its fuel slowly",
@@ -179,7 +187,8 @@
    "perspectives": [],
    "one_view": "Tunnelling is tested every day in laboratories and in electronic parts. Why nature works by chance at that small size is still argued about by physicists.",
    "art": "Two protons pushing apart with arrows, then one slipping through a thin wall and joining the other, beside a crowd at a narrow gate.",
-   "context": "This card explains how fusion can happen at all, and why it is slow."
+   "context": "This card explains how fusion can happen at all, and why it is slow.",
+   "tier": "opt"
   },
   {
    "concept": "When hydrogen becomes helium, a little mass goes missing and comes out as energy",
@@ -194,7 +203,8 @@
    "perspectives": [],
    "one_view": "The rule E = mc² has been tested in many ways and is settled. What energy itself is, nobody can say. The physicist Richard Feynman wrote that physics today has no knowledge of what energy is. We use the word for a count that stays the same when things change.",
    "art": "A balance scale with four small hydrogen balls on one side and a slightly lighter helium ball on the other, and a spark for the missing mass.",
-   "context": "This card shows where the energy of fusion comes from: a small part of the mass."
+   "context": "This card shows where the energy of fusion comes from: a small part of the mass.",
+   "tier": "req"
   },
   {
    "concept": "Every second the Sun fuses about 60 crore tonnes of hydrogen, and about 40 lakh tonnes of mass leave as light",
@@ -209,7 +219,8 @@
    "perspectives": [],
    "one_view": "The Sun's output is measured by satellites, and the sum follows from a settled rule. The hydrogen in the core is enough for about 5 billion more years.",
    "art": "A pair of scales with 1,000 grams of hydrogen on one side and 993 grams of helium on the other, and a ray of light carrying away the missing 7 grams.",
-   "context": "This card works out, with numbers, how much hydrogen the Sun fuses and how much mass leaves as light."
+   "context": "This card works out, with numbers, how much hydrogen the Sun fuses and how much mass leaves as light.",
+   "tier": "req"
   },
   {
    "concept": "Fusion also makes neutrinos, tiny particles that fly straight out of the Sun",
@@ -224,7 +235,8 @@
    "perspectives": [],
    "one_view": "Neutrinos from the Sun have been counted by many detectors in several countries, and the counts agree.",
    "art": "The Sun with straight thin lines leaving its core in all directions, one of them passing through the whole Earth and through a small tank deep underground.",
-   "context": "This card introduces neutrinos, the only messengers that come to us directly from the core."
+   "context": "This card introduces neutrinos, the only messengers that come to us directly from the core.",
+   "tier": "opt"
   },
   {
    "concept": "For thirty years, two thirds of the Sun's neutrinos seemed to be missing",
@@ -246,7 +258,8 @@
     }
    ],
    "art": "The Sun with a few wavy lines going straight out of its core to a detector in a deep underground tank, and a crowd of light dots shown wandering inside.",
-   "context": "This card tells how a wrong-looking count led to a discovery about neutrinos, and confirmed the model of the Sun's core."
+   "context": "This card tells how a wrong-looking count led to a discovery about neutrinos, and confirmed the model of the Sun's core.",
+   "tier": "opt"
   },
   {
    "concept": "Light needs about a lakh years to get out of the Sun, because its path keeps changing direction",
@@ -261,7 +274,8 @@
    "perspectives": [],
    "one_view": "The delay is a calculation and cannot be measured. Different models give between about 10,000 and 1.7 lakh years. All agree that it is many thousands of years.",
    "art": "A circle with a straight line from the middle to the edge, and a long tangled path from the middle that has only just reached halfway.",
-   "context": "This card answers the puzzle from the start of the lesson: how sunlight can be 8 minutes old and also about a lakh years old."
+   "context": "This card answers the puzzle from the start of the lesson: how sunlight can be 8 minutes old and also about a lakh years old.",
+   "tier": "rec"
   },
   {
    "concept": "Waves inside the Sun make its surface rise and fall, and this shows what is inside",
@@ -276,7 +290,8 @@
    "perspectives": [],
    "one_view": "The waves are measured every day, and scientists agree on most of what they show. One disagreement is told in the card on the Sun's heavier atoms.",
    "art": "The Sun with ripple lines on its surface and rays bouncing through it in curves, beside a hand tapping a watermelon.",
-   "context": "This card explains how the depths of the Sun's layers were measured. You try the idea in Tap and Listen."
+   "context": "This card explains how the depths of the Sun's layers were measured. You try the idea in Tap and Listen.",
+   "tier": "opt"
   },
   {
    "concept": "Moving plasma carries magnetic field lines along with it",
@@ -291,7 +306,8 @@
    "perspectives": [],
    "one_view": "That moving plasma carries magnetic field is measured in laboratories and in space. Hannes Alfvén of Sweden worked out the rule in 1942.",
    "art": "A ball with an elastic band running pole to pole, then wound several times round the middle, with arrows showing the middle turning faster than the poles.",
-   "context": "This card gives the one rule behind sunspots, flares and the cycle: plasma and magnetic field move together."
+   "context": "This card gives the one rule behind sunspots, flares and the cycle: plasma and magnetic field move together.",
+   "tier": "opt"
   },
   {
    "concept": "The Sun's middle belt turns faster than its poles, and this winds the field up",
@@ -306,7 +322,8 @@
    "perspectives": [],
    "one_view": "The uneven turning is measured from the surface and, by waves, deep inside. Exactly where most of the winding happens is still studied.",
    "art": "A ball with a straight line from top to bottom, then the same ball with the line dragged sideways at the middle, then with the line wound several times round the ball.",
-   "context": "This card shows how the Sun's uneven turning winds its magnetic field tight."
+   "context": "This card shows how the Sun's uneven turning winds its magnetic field tight.",
+   "tier": "req"
   },
   {
    "concept": "A sunspot is a cooler patch where a bundle of magnetic field breaks through the surface",
@@ -333,7 +350,8 @@
     }
    ],
    "art": "A magnetic loop rising from inside the Sun and two dark spots where its ends cross the surface, marked with north and south.",
-   "context": "This card explains what a sunspot is and why it is dark."
+   "context": "This card explains what a sunspot is and why it is dark.",
+   "tier": "req"
   },
   {
    "concept": "Sunspots come in pairs, like the two ends of a magnet",
@@ -355,7 +373,8 @@
     }
    ],
    "art": "A loop of field lines arching out of the Sun's surface with a dark spot at each foot, one marked N and one marked S, beside a horseshoe magnet.",
-   "context": "This card explains why spots come in pairs, and shows that they are magnetic."
+   "context": "This card explains why spots come in pairs, and shows that they are magnetic.",
+   "tier": "rec"
   },
   {
    "concept": "The number of sunspots rises and falls about every 11 years",
@@ -378,7 +397,8 @@
     }
    ],
    "art": "A wavy graph of sunspot numbers over about 300 years, with peaks and low points and the cycle numbers marked.",
-   "context": "This card describes the 11-year rhythm of the spots and how a patient count found it."
+   "context": "This card describes the 11-year rhythm of the spots and how a patient count found it.",
+   "tier": "req"
   },
   {
    "concept": "Every 11 years the Sun's magnetic poles swap, and why they do is not fully understood",
@@ -405,7 +425,8 @@
     }
    ],
    "art": "Two pictures of the Sun with arrows: field wound round the middle, and loops rising as spots, and a third picture with poles swapped.",
-   "context": "This card describes the swap of the Sun's poles and gives the main ideas about its cause, none of them proved."
+   "context": "This card describes the swap of the Sun's poles and gives the main ideas about its cause, none of them proved.",
+   "tier": "opt"
   },
   {
    "concept": "A Sun with more spots shines very slightly brighter, not dimmer",
@@ -420,7 +441,8 @@
    "perspectives": [],
    "one_view": "This is measured by several satellites that are checked against each other. There is no serious other view.",
    "art": "A graph of sunspot number and of total sunlight, rising together, beside a plain arrow for carbon dioxide rising far more.",
-   "context": "This card shows a measured result that goes against the first guess: more spots, slightly more light."
+   "context": "This card shows a measured result that goes against the first guess: more spots, slightly more light.",
+   "tier": "opt"
   },
   {
    "concept": "The Sun's small changes cannot explain the warming of the Earth",
@@ -442,7 +464,8 @@
     }
    ],
    "art": "A graph with two lines from 1880 to today: a wavy line for the Sun's output that stays level and dips slightly, and a line for the Earth's temperature that climbs.",
-   "context": "This card separates the Sun's real but small changes from the cause of today's warming."
+   "context": "This card separates the Sun's real but small changes from the cause of today's warming.",
+   "tier": "rec"
   },
   {
    "concept": "From about 1645 to 1715 CE, sunspots almost vanished",
@@ -469,7 +492,8 @@
     }
    ],
    "art": "A strip of 300 years with sunspot numbers going down to almost nothing between 1645 and 1715, and a cold winter scene beside it.",
-   "context": "This card shows that the cycle can nearly stop for decades, and that its effect on climate is disputed."
+   "context": "This card shows that the cycle can nearly stop for decades, and that its effect on climate is disputed.",
+   "tier": "opt"
   },
   {
    "concept": "A flare is energy stored in twisted magnetic loops, let go in minutes",
@@ -484,7 +508,8 @@
    "perspectives": [],
    "one_view": "Flares are observed every day, and reconnection has been measured in space near the Earth. How reconnection can be so fast, and what sets off a flare at one moment, are still being worked out.",
    "art": "Two opposite magnetic loops pressed together, snapping, and a bright flash with a jet of fast particles.",
-   "context": "This card explains what a flare is, where its energy comes from and how flares are ranked."
+   "context": "This card explains what a flare is, where its energy comes from and how flares are ranked.",
+   "tier": "req"
   },
   {
    "concept": "The Sun's thin outer atmosphere is far hotter than its surface, and nobody is sure why",
@@ -511,7 +536,8 @@
     }
    ],
    "art": "The Sun's edge with a thin glowing outer layer, a thermometer reading 5,500 at the surface and another reading over 10 lakh in the outer layer, and a small spacecraft with a shield.",
-   "context": "This card presents one of the main unsolved puzzles about the Sun."
+   "context": "This card presents one of the main unsolved puzzles about the Sun.",
+   "tier": "opt"
   },
   {
    "concept": "The Sun blows a thin wind of plasma past all the planets",
@@ -534,7 +560,8 @@
     }
    ],
    "art": "The Sun with thin lines streaming out in all directions, the Earth with curved field lines turning the stream aside, and a comet whose tail points away from the Sun.",
-   "context": "This card introduces the steady solar wind, so that the next card can describe a storm in it."
+   "context": "This card introduces the steady solar wind, so that the next card can describe a storm in it.",
+   "tier": "opt"
   },
   {
    "concept": "A storm from the Sun arrives in three parts, at three different speeds",
@@ -549,7 +576,8 @@
    "perspectives": [],
    "one_view": "The timetable is measured on many storms. How strong a storm will be at the Earth is still hard to forecast from what is seen at the Sun.",
    "art": "The Sun with three arrows to the Earth: a fast thin one marked 8 minutes, a dotted one marked hours, and a wide one marked 1 to 4 days.",
-   "context": "This card explains what a solar storm is made of and why its parts arrive at different times."
+   "context": "This card explains what a solar storm is made of and why its parts arrive at different times.",
+   "tier": "opt"
   },
   {
    "concept": "The storm of 1859 shows what the Sun can do to a world full of wires",
@@ -564,7 +592,8 @@
    "perspectives": [],
    "one_view": "How often a storm this big strikes is not known. Estimates differ several times over, because good records go back only about 170 years.",
    "art": "A telegraph office in 1859 with sparks leaping from a key, a green and red sky outside, and a drawing of a sunspot group with two bright patches.",
-   "context": "This card shows the largest known solar storm and why such storms matter more now."
+   "context": "This card shows the largest known solar storm and why such storms matter more now.",
+   "tier": "opt"
   },
   {
    "concept": "Stars like the Sun sometimes have far bigger flares, and tree rings hint that the Sun may have had them too",
@@ -591,7 +620,8 @@
     }
    ],
    "art": "A cut tree trunk with rings, one ring marked 774 CE with a bright spike beside it, and a star with a huge flare drawn above.",
-   "context": "This card asks how violent the Sun can be, using other stars and tree rings as evidence."
+   "context": "This card asks how violent the Sun can be, using other stars and tree rings as evidence.",
+   "tier": "opt"
   },
   {
    "concept": "How much of the Sun is heavier atoms? Two careful methods give different answers",
@@ -617,7 +647,8 @@
     }
    ],
    "art": "A pie chart of the Sun's make-up with a thin slice for heavy atoms and two different slice sizes marked old and new, and a wavy line for sound waves.",
-   "context": "This card shows a live disagreement about the Sun, between two methods that are each well tested."
+   "context": "This card shows a live disagreement about the Sun, between two methods that are each well tested.",
+   "tier": "opt"
   },
   {
    "concept": "Does the sunspot cycle change India's rain? More than a century of searching has given no clear answer",
@@ -640,7 +671,8 @@
     }
    ],
    "art": "A rain gauge in a field, a graph of yearly rain beside a graph of sunspots, with the two lines only roughly matching.",
-   "context": "This card follows an Indian question about the Sun that is still open, and shows how scientists treat a weak link."
+   "context": "This card follows an Indian question about the Sun that is still open, and shows how scientists treat a weak link.",
+   "tier": "opt"
   }
  ],
  "agreed": [

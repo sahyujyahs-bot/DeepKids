@@ -144,7 +144,8 @@
    ],
    "perspectives": [],
    "art": "Two balls dropped side by side from the same height, with a big tick, and next to them two balls dropped from different heights, with a cross.",
-   "context": "This card says what a fair test is, and why it must change only one thing."
+   "context": "This card says what a fair test is, and why it must change only one thing.",
+   "tier": "req"
   },
   {
    "concept": "Why changing two things at once spoils a test",
@@ -157,7 +158,8 @@
    ],
    "perspectives": [],
    "art": "Two tumblers of sugar water, one steaming with a spoon in it and one cold with no spoon, and a big question mark between them.",
-   "context": "This card explains what goes wrong when a test changes two things at the same time."
+   "context": "This card explains what goes wrong when a test changes two things at the same time.",
+   "tier": "req"
   },
   {
    "concept": "The control: what happens when you change nothing",
@@ -171,7 +173,8 @@
    ],
    "perspectives": [],
    "art": "A row of apple slices with the plain one circled and labelled 'control: nothing added'.",
-   "context": "This card is about the control, the part of a test where you change nothing, and why every fair test needs one."
+   "context": "This card is about the control, the part of a test where you change nothing, and why every fair test needs one.",
+   "tier": "req"
   },
   {
    "concept": "Checking for hazards",
@@ -185,7 +188,8 @@
    ],
    "perspectives": [],
    "art": "A child at a table with a plan on paper, a short list headed hazards, and a grown-up cutting an apple behind her.",
-   "context": "This card says to look for hazards before a test, and how to deal with them."
+   "context": "This card says to look for hazards before a test, and how to deal with them.",
+   "tier": "rec"
   },
   {
    "concept": "Writing results in a table",
@@ -199,7 +203,8 @@
    ],
    "perspectives": [],
    "art": "A results table drawn with a ruler, with headings 'What we put on it', 'After 10 minutes', 'After 30 minutes', and small coloured squares showing the browning.",
-   "context": "This card explains how to write results in a table, and why we draw the table before we start."
+   "context": "This card explains how to write results in a table, and why we draw the table before we start.",
+   "tier": "req"
   },
   {
    "concept": "Drawing what you see",
@@ -212,7 +217,8 @@
    ],
    "perspectives": [],
    "art": "A page with three apple slices drawn side by side, each with a label and shaded from pale to brown, beside a small table.",
-   "context": "This card says how a drawing can show what a table cannot."
+   "context": "This card says how a drawing can show what a table cannot.",
+   "tier": "rec"
   },
   {
    "concept": "Showing results as a block graph",
@@ -226,7 +232,8 @@
    ],
    "perspectives": [],
    "art": "Squared paper with two blocks, underarm up to 7 and overarm up to 4, a numbered scale up the side and labels under each block.",
-   "context": "This card says how to read a block graph and what it shows."
+   "context": "This card says how to read a block graph and what it shows.",
+   "tier": "rec"
   },
   {
    "concept": "Why we repeat a test",
@@ -240,7 +247,8 @@
    ],
    "perspectives": [],
    "art": "Ten tally marks next to a bucket, with one paper ball that missed off to the side.",
-   "context": "This card explains why scientists test more than once, and what to do with an odd result."
+   "context": "This card explains why scientists test more than once, and what to do with an odd result.",
+   "tier": "rec"
   },
   {
    "concept": "Averaging repeated results",
@@ -253,7 +261,8 @@
    ],
    "perspectives": [],
    "art": "Three bounce heights marked on a wall beside a ruler, with a dotted line at the middle height labelled average.",
-   "context": "This card says how to turn repeated results into one number to compare."
+   "context": "This card says how to turn repeated results into one number to compare.",
+   "tier": "rec"
   },
   {
    "concept": "Why a cut apple turns brown, and what lemon does",
@@ -267,7 +276,8 @@
    ],
    "perspectives": [],
    "art": "A close-up of the cut face of an apple, with tiny broken cells, oxygen from the air reaching in, and brown appearing at the surface.",
-   "context": "This card explains the science behind the apple test: why a cut apple turns brown, and why lemon slows it down."
+   "context": "This card explains the science behind the apple test: why a cut apple turns brown, and why lemon slows it down.",
+   "tier": "rec"
   },
   {
    "concept": "Can every question be answered with a fair test?",
@@ -289,7 +299,8 @@
     }
    ],
    "art": "An astronomer at a telescope on one side, and a girl doing an apple test at a kitchen table on the other.",
-   "context": "This card is about questions that a fair test cannot answer, and how scientists find things out then."
+   "context": "This card is about questions that a fair test cannot answer, and how scientists find things out then.",
+   "tier": "rec"
   }
  ],
  "agreed": [

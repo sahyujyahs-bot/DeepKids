@@ -46,7 +46,8 @@
     }
    ],
    "art": "Two baskets: one labelled 'a test can settle this' holding a thermometer and a ruler, one labelled 'a test is not enough' holding a pair of weighing pans with a mouse on one side and a child on the other.",
-   "context": "This card separates questions that a test can settle from questions that also need a judgement about what matters."
+   "context": "This card separates questions that a test can settle from questions that also need a judgement about what matters.",
+   "tier": "req"
   },
   {
    "concept": "A value is something a person or a group holds to be important",
@@ -61,7 +62,8 @@
    "perspectives": [],
    "one_view": "That people hold values and rank them differently is plain to see in any family. The debates about where values come from are in the cards that follow.",
    "art": "Five cards on a table reading health, kindness, fairness, freedom and truth, with two hands arranging them in two different orders.",
-   "context": "This card gives the word 'value', which every later card uses."
+   "context": "This card gives the word 'value', which every later card uses.",
+   "tier": "req"
   },
   {
    "concept": "A hard choice is one where something good is lost whichever way you choose",
@@ -76,7 +78,8 @@
    "perspectives": [],
    "one_view": "This card only defines the word. The different ways people work through a dilemma come later.",
    "art": "A fork in a path: on one path a child with a medicine bottle and a few mice behind bars, on the other path the mice free and the child in a sick bed.",
-   "context": "This card defines a dilemma, so that the two real debates that follow can be seen as hard choices and not as fights between good and bad people."
+   "context": "This card defines a dilemma, so that the two real debates that follow can be seen as hard choices and not as fights between good and bad people.",
+   "tier": "req"
   },
   {
    "concept": "Facts cannot make the choice, but they can shrink the argument",
@@ -90,7 +93,8 @@
    "perspectives": [],
    "one_view": "Sorting facts from values is a working method and not a claim about the world, so there is no rival view to give here.",
    "art": "A big tangled ball of thread labelled 'the argument' being sorted into a long straight pile labelled 'facts we can check' and a small knot labelled 'what matters most'.",
-   "context": "This card shows the first step in any hard choice: find which parts are facts that can be checked."
+   "context": "This card shows the first step in any hard choice: find which parts are facts that can be checked.",
+   "tier": "req"
   },
   {
    "concept": "A new medicine is tested in steps before it reaches a chemist's shelf",
@@ -105,7 +109,8 @@
    "perspectives": [],
    "one_view": "These steps are written in law and are not in dispute. Whether the animal step is right is the subject of the next cards.",
    "art": "A staircase of four steps: a dish of cells, a mouse, a small group of people, a large crowd, with a medicine bottle at the top.",
-   "context": "This card lays out the steps a new medicine goes through, so the animal step can be seen in its place."
+   "context": "This card lays out the steps a new medicine goes through, so the animal step can be seen in its place.",
+   "tier": "req"
   },
   {
    "concept": "Two disasters made the rules: a syrup in 1937 and a pill in 1957",
@@ -127,7 +132,8 @@
     }
    ],
    "art": "A 1930s medicine bottle and a 1950s pill packet on a shelf, with a woman scientist in a lab coat holding up a hand to stop a stamp marked 'approved'.",
-   "context": "This card tells the two real events that led to today's testing laws, and shows that each side of the debate reads them differently."
+   "context": "This card tells the two real events that led to today's testing laws, and shows that each side of the debate reads them differently.",
+   "tier": "opt"
   },
   {
    "concept": "The animals in a laboratory sense pain, and scientists can now read some of the signs",
@@ -150,7 +156,8 @@
     }
    ],
    "art": "Two drawings of a mouse's face side by side, one relaxed with round eyes and forward ears, one with narrowed eyes and ears pulled back, with small labels on eyes, nose, ears and whiskers.",
-   "context": "This card gives the evidence that laboratory animals sense pain, which is why the animal step is a hard choice at all."
+   "context": "This card gives the evidence that laboratory animals sense pain, which is why the animal step is a hard choice at all.",
+   "tier": "opt"
   },
   {
    "concept": "The case for testing on non-human animals: bodies alike enough to warn us",
@@ -172,7 +179,8 @@
     }
    ],
    "art": "A cut-away outline of a mouse and a person side by side with the same organs coloured the same: liver, heart, kidneys, and an arrow showing a pill's path through each.",
-   "context": "This card gives the strongest reason for animal testing, with the answer of a well-known critic."
+   "context": "This card gives the strongest reason for animal testing, with the answer of a well-known critic.",
+   "tier": "rec"
   },
   {
    "concept": "The case against: no consent, real pain, and a warning that often fails",
@@ -194,7 +202,8 @@
     }
    ],
    "art": "A funnel: ten medicine bottles enter at the top marked 'passed animal tests', and one bottle comes out at the bottom marked 'works safely in people'.",
-   "context": "This card gives the strongest reasons against animal testing, with the answer of researchers who still see no other way."
+   "context": "This card gives the strongest reasons against animal testing, with the answer of researchers who still see no other way.",
+   "tier": "rec"
   },
   {
    "concept": "The three Rs: replace, reduce, refine",
@@ -209,7 +218,8 @@
    "perspectives": [],
    "one_view": "The three Rs are a written rule. The disagreement about them, that they soften the practice without ending it, is stated in the card and in the debates below.",
    "art": "Three panels: a dish of cells in place of a rabbit, a group of ten mice with six faded out, and a hand offering a mouse a small tunnel to walk into.",
-   "context": "This card gives the working rule that most laboratories and laws now follow."
+   "context": "This card gives the working rule that most laboratories and laws now follow.",
+   "tier": "req"
   },
   {
    "concept": "India's law on animals in science began with Rukmini Devi Arundale, and new methods are changing it",
@@ -223,7 +233,8 @@
    "perspectives": [],
    "one_view": "These are laws and dates. How fast non-animal methods can take over is argued in the open questions.",
    "art": "A portrait-style drawing of a woman in a sari speaking in a hall, and beside her a small clear chip with thin channels held between two fingers.",
-   "context": "This card shows how India turned a value into law, and how new tools are changing what the law asks for."
+   "context": "This card shows how India turned a value into law, and how new tools are changing what the law asks for.",
+   "tier": "opt"
   },
   {
    "concept": "Consent: people in a test must agree, and those who cannot agree need someone to speak for them",
@@ -237,7 +248,8 @@
    "perspectives": [],
    "one_view": "Informed consent is an agreed rule of medicine. Who should speak for those who cannot is taken up in the last cards.",
    "art": "A doctor and a volunteer reading a form together at a table, and behind them a row of empty chairs each labelled: mouse, baby, river, a child not yet born.",
-   "context": "This card gives the idea of consent, and raises the problem of beings who cannot give it."
+   "context": "This card gives the idea of consent, and raises the problem of beings who cannot give it.",
+   "tier": "req"
   },
   {
    "concept": "People have changed crops for about 10,000 years by choosing which seeds to sow",
@@ -251,7 +263,8 @@
    "perspectives": [],
    "one_view": "The history of crop breeding is well supported by seeds found in old settlements and by DNA. The argument starts with the newer methods.",
    "art": "A wild cliff plant in the middle with arrows to a cabbage, a cauliflower, a broccoli and a knol-khol around it.",
-   "context": "This card explains genes and seed-choosing, so that the newer way of changing crops can be compared with the old one."
+   "context": "This card explains genes and seed-choosing, so that the newer way of changing crops can be compared with the old one.",
+   "tier": "opt"
   },
   {
    "concept": "Genetic modification moves one chosen gene directly, sometimes from a different kind of living being",
@@ -273,7 +286,8 @@
     }
    ],
    "art": "A soil bacterium drawn as a small rod with one bright bead on the bacterium's DNA thread, an arrow carrying the bead into the DNA thread of a cotton plant, and a caterpillar on a cotton boll.",
-   "context": "This card says what genetic modification is, using Bt cotton, the GM crop grown most widely in India."
+   "context": "This card says what genetic modification is, using Bt cotton, the GM crop grown most widely in India.",
+   "tier": "rec"
   },
   {
    "concept": "What happened with Bt cotton in India: the facts are still argued over",
@@ -295,7 +309,8 @@
     }
    ],
    "art": "A line graph with a rising line for cotton harvest and a U-shaped line for insecticide use over twenty years, and a pink caterpillar on a cotton boll beside the last years.",
-   "context": "This card shows that even the facts of a real case can stay disputed for decades, which makes the choice harder."
+   "context": "This card shows that even the facts of a real case can stay disputed for decades, which makes the choice harder.",
+   "tier": "opt"
   },
   {
    "concept": "The Bt brinjal hearings of 2010: a country talks before it decides",
@@ -317,7 +332,8 @@
     }
    ],
    "art": "A crowded hall with a banner, a farmer woman at a microphone holding up a round green brinjal, and scientists and students listening.",
-   "context": "This card tells how India handled a real 'should' question about a GM food, by hearing people before deciding."
+   "context": "This card tells how India handled a real 'should' question about a GM food, by hearing people before deciding.",
+   "tier": "opt"
   },
   {
    "concept": "For a GM crop, some questions belong to science and some do not",
@@ -331,7 +347,8 @@
    "perspectives": [],
    "one_view": "The sorting itself is not in dispute. The answers to each sorted question are argued in the cards around this one.",
    "art": "Two columns of question cards: one headed with a microscope, one headed with a pair of weighing pans, and a hand placing 'Who owns the seed?' under the pans.",
-   "context": "This card sorts the GM crop debate into what tests can answer and what they cannot."
+   "context": "This card sorts the GM crop debate into what tests can answer and what they cannot.",
+   "tier": "rec"
   },
   {
    "concept": "Gene editing changes a crop's own gene, and people disagree about whether that is something new",
@@ -353,7 +370,8 @@
     }
    ],
    "art": "A long DNA ladder with a tiny pair of scissors at one rung, and beside it two rice plants that look the same, one labelled 'edited' and one 'bred', with a question mark between them.",
-   "context": "This card introduces gene editing and the disagreement over whether to judge a crop by the result or by the method."
+   "context": "This card introduces gene editing and the disagreement over whether to judge a crop by the result or by the method.",
+   "tier": "opt"
   },
   {
    "concept": "When unsure, should we wait or act? Waiting also has a cost",
@@ -375,7 +393,8 @@
     }
    ],
    "art": "A pair of weighing pans: one pan holds a clock and a bowl of yellow rice, the other holds a field of wild plants with one glowing plant among them.",
-   "context": "This card names the rule of caution and its limit, using Golden Rice as the example."
+   "context": "This card names the rule of caution and its limit, using Golden Rice as the example.",
+   "tier": "rec"
   },
   {
    "concept": "Who decides? Experts, governments and ordinary people each hold a piece",
@@ -397,7 +416,8 @@
     }
    ],
    "art": "A circle of farmer women seated on the ground, one of them asking a question to a scientist seated on a chair at the same level.",
-   "context": "This card asks who should make the choice once facts and values are on the table."
+   "context": "This card asks who should make the choice once facts and values are on the table.",
+   "tier": "opt"
   },
   {
    "concept": "A way to talk about a hard choice: facts first, everyone touched, the other side's best reason",
@@ -411,7 +431,8 @@
    "perspectives": [],
    "one_view": "This is a method to try, not a claim about the world. Your family can change the steps after trying them.",
    "art": "Five stepping stones across a stream, each with a small picture: a magnifying glass, a ring of figures including a mouse and a plant, two people shaking hands, a light bulb, and a calendar.",
-   "context": "This card gives five steps for talking about any hard choice, drawn from the two debates in this lesson."
+   "context": "This card gives five steps for talking about any hard choice, drawn from the two debates in this lesson.",
+   "tier": "rec"
   }
  ],
  "agreed": [

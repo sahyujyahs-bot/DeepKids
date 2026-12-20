@@ -132,7 +132,8 @@
     "A mature human red blood cell has lost her nucleus. She carries oxygen for about four months with no nucleus at all."
    ],
    "art": "A cell drawn as a tiny kitchen: a wall with a small door as the membrane, the room inside as the cytoplasm, and a locked cupboard holding a recipe book as the nucleus.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The cell membrane: a skin that chooses what passes",
@@ -145,7 +146,8 @@
     "A starch grain is far too big to pass through, so your body first cuts starch into sugar."
    ],
    "art": "A zoomed-in slice of the membrane: two rows of fat molecules with round heads and wavy tails, a protein channel passing through, and small molecules crossing at different spots.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Osmosis: water moves towards the saltier side",
@@ -158,7 +160,8 @@
     "A paramecium living in pond water has water flowing into her all the time, and she pumps it out again."
    ],
    "art": "Two potato cells side by side: one in plain water, round and full with arrows pointing in, and one in salty water, shrunken with arrows pointing out.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Cytoplasm: where the cell's work happens",
@@ -171,7 +174,8 @@
     "When a red blood cell squeezes through a very narrow tube, her cytoplasm lets her bend and fold."
    ],
    "art": "A plant cell with small arrows showing the cytoplasm flowing round the edge and carrying green chloroplasts along with it.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The nucleus: the room that keeps the instructions",
@@ -184,7 +188,8 @@
     "Bacteria keep their DNA in a loop in the cytoplasm, with no nucleus."
    ],
    "art": "A nucleus drawn as a round room with a thick door, holding a library shelf, and a thin copied page being carried out through the door.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Plant cells and animal cells: alike in most ways, different in three",
@@ -197,7 +202,8 @@
     "A mushroom cell has a wall, but no chloroplasts, because mushrooms do not make food from sunlight."
    ],
    "art": "A box-shaped plant cell with a wall, chloroplasts and a big blue vacuole beside a roundish animal cell with a nucleus and tiny vacuoles, with the three plant-only parts circled.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Why a plant stands up: cells full of water",
@@ -210,7 +216,8 @@
     "Celery left in strong salt water goes bendy, and celery in plain water stays crisp."
    ],
    "art": "A balloon filling with water inside a shoebox and pushing the sides tight, beside a stem cross-section with full round cells and a wilted one with shrunken cells.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Why cells are small: surface and inside",
@@ -223,7 +230,8 @@
     "A nerve cell in your leg can be more than a metre long, but it is thinner than a hair."
    ],
    "art": "A 1 cm cube and a 2 cm cube side by side, with their surfaces coloured and the number of small cubes inside shown: 1 cube and 8 cubes.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Single cells that do everything",
@@ -236,7 +244,8 @@
     "A yeast cell in dough takes in sugar and makes carbon dioxide gas."
    ],
    "art": "Three single cells in a drop of water: an amoeba wrapping round a green cell, a slipper-shaped paramecium covered with hairs, and a green euglena with a tail.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Mitochondria and chloroplasts began as bacteria living inside larger cells",
@@ -249,7 +258,8 @@
     "Some sea slugs take chloroplasts from the algae they eat and keep them working inside their own cells for weeks."
    ],
    "art": "A large cell swallowing a small bacterium, then the same bacterium living inside as a bean-shaped mitochondrion with its own small loop of DNA.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "How the first cell began: skin, instructions or chemistry first?",
@@ -275,7 +285,8 @@
      "who": "Chemistry first",
      "explanation": "Reactions on rock near hot vents could have made the building blocks and the energy first. Skins and instructions might have grown out of that."
     }
-   ]
+   ],
+   "tier": "opt"
   }
  ],
  "agreed": [

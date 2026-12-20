@@ -89,7 +89,8 @@
    ],
    "perspectives": [],
    "context": "This card says what a habitat is and what it gives.",
-   "art": "A frog in a pond with labels pointing to the water, an insect, the mud and the shade of a lotus leaf."
+   "art": "A frog in a pond with labels pointing to the water, an insect, the mud and the shade of a lotus leaf.",
+   "tier": "req"
   },
   {
    "concept": "Different habitats, different living beings",
@@ -103,7 +104,8 @@
    ],
    "perspectives": [],
    "context": "This card says why different habitats have different plants and animals.",
-   "art": "Four panels: a pond with fish and a frog, a forest with a hornbill, a desert with a camel, and a seashore with a crab and a coconut palm."
+   "art": "Four panels: a pond with fish and a frog, a forest with a hornbill, a desert with a camel, and a seashore with a crab and a coconut palm.",
+   "tier": "req"
   },
   {
    "concept": "Plants in different habitats",
@@ -126,7 +128,8 @@
     }
    ],
    "context": "This card says how plants grow in different habitats.",
-   "art": "A lotus in a pond, a cactus in sand, moss on a wet wall, and a coconut palm on a beach, side by side."
+   "art": "A lotus in a pond, a cactus in sand, moss on a wet wall, and a coconut palm on a beach, side by side.",
+   "tier": "rec"
   },
   {
    "concept": "Animals in different habitats",
@@ -140,7 +143,8 @@
    ],
    "perspectives": [],
    "context": "This card says how animals live in different habitats.",
-   "art": "A crab by a hole in wet sand, a squirrel high in a tree, a fish in water, and a lizard on a warm rock."
+   "art": "A crab by a hole in wet sand, a squirrel high in a tree, a fish in water, and a lizard on a warm rock.",
+   "tier": "rec"
   },
   {
    "concept": "Rocks in a habitat",
@@ -154,7 +158,8 @@
    ],
    "perspectives": [],
    "context": "This card says how rocks are part of a habitat.",
-   "art": "A rock cut open to show a crack with a lizard, a damp surface with moss, and crumbled grains turning into soil at the bottom."
+   "art": "A rock cut open to show a crack with a lizard, a damp surface with moss, and crumbled grains turning into soil at the bottom.",
+   "tier": "rec"
   },
   {
    "concept": "Does a seed choose when to start growing?",
@@ -176,7 +181,8 @@
     }
    ],
    "context": "This card asks whether a seed decides when to grow, or simply reacts to water.",
-   "art": "A dry mustard seed in a jar on one side, and the same kind of seed on wet clay with a tiny white root coming out on the other."
+   "art": "A dry mustard seed in a jar on one side, and the same kind of seed on wet clay with a tiny white root coming out on the other.",
+   "tier": "rec"
   }
  ],
  "agreed": [

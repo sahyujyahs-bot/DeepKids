@@ -51,7 +51,8 @@
     }
    ],
    "art": "A staircase of five steps labelled from top to bottom Refuse, Reduce, Reuse, Repurpose, Recycle, with a bin at the very bottom and a child pointing to the top step.",
-   "context": "This card names the 5Rs, says why they are in order, and shows that other lists exist."
+   "context": "This card names the 5Rs, says why they are in order, and shows that other lists exist.",
+   "tier": "req"
   },
   {
    "concept": "Refuse: say no to what you do not need, so that it never becomes waste",
@@ -66,7 +67,8 @@
    "perspectives": [],
    "one_view": "This is the plain meaning of the first R in the board's list. Whether refusing by single buyers changes much is argued in the card on who is responsible.",
    "art": "A child at a juice stall holding up a palm politely to a straw, with a steel tumbler in the other hand.",
-   "context": "This card explains the first R, which stops waste before it exists."
+   "context": "This card explains the first R, which stops waste before it exists.",
+   "tier": "req"
   },
   {
    "concept": "Reduce: use less of the things you do need",
@@ -81,7 +83,8 @@
    "perspectives": [],
    "one_view": "This is the plain meaning of the second R. Honest limits of reducing are taken up in the cards on who makes waste.",
    "art": "Two piles of notebooks for the same schoolwork: a tall pile written on one side only, and a pile half as tall written on both sides.",
-   "context": "This card explains the second R with sums a child can check."
+   "context": "This card explains the second R with sums a child can check.",
+   "tier": "req"
   },
   {
    "concept": "Reuse: use the same thing again for the same job",
@@ -96,7 +99,8 @@
    "perspectives": [],
    "one_view": "This is the plain meaning of the third R. The next card tests it with numbers.",
    "art": "A cloth bag shown on a hook with tally marks beside it for each trip to the market, and a row of glass bottles being returned in a crate.",
-   "context": "This card explains the third R, in which a thing stays whole and keeps its job."
+   "context": "This card explains the third R, in which a thing stays whole and keeps its job.",
+   "tier": "req"
   },
   {
    "concept": "A reusable thing helps only if it really is reused again and again",
@@ -119,7 +123,8 @@
     }
    ],
    "art": "A balance with one cotton bag on one side and a heap of about 130 thin plastic bags on the other, level.",
-   "context": "This card checks reuse with real numbers, so the child learns that the habit matters more than the object."
+   "context": "This card checks reuse with real numbers, so the child learns that the habit matters more than the object.",
+   "tier": "rec"
   },
   {
    "concept": "Repurpose: give a thing a new job",
@@ -134,7 +139,8 @@
    "perspectives": [],
    "one_view": "This is the plain meaning of the fourth R. Lists that fold it into Reuse are given in the first card.",
    "art": "Three before-and-after pairs: a plain bottle and a painted vase with flowers, a pile of old saris and a stitched quilt, a cracked bucket and a tulsi plant growing in the bucket.",
-   "context": "This card explains the fourth R, in which a thing stays whole and changes its job."
+   "context": "This card explains the fourth R, in which a thing stays whole and changes its job.",
+   "tier": "req"
   },
   {
    "concept": "Recycle: break a thing down into material and make something new",
@@ -149,7 +155,8 @@
    "perspectives": [],
    "one_view": "This is the agreed meaning of recycling. How well it works for each material comes in later cards.",
    "art": "A flow picture: a stack of newspapers, a truck, a vat of grey pulp at a mill, a roll of new paper and a cardboard box.",
-   "context": "This card explains the fifth R and why it comes last."
+   "context": "This card explains the fifth R and why it comes last.",
+   "tier": "req"
   },
   {
    "concept": "To name the R, ask two questions: is the thing still whole, and is its job the same?",
@@ -165,7 +172,8 @@
    "perspectives": [],
    "one_view": "The sorting follows from the definitions. Where an action fits two Rs, both answers are right.",
    "art": "A simple branching chart with two questions in boxes, leading to the five Rs, with a cloth bag, a painted bottle, an envelope and a pulp sheet placed at their ends.",
-   "context": "This card gives a quick way to sort any everyday action into the 5Rs."
+   "context": "This card gives a quick way to sort any everyday action into the 5Rs.",
+   "tier": "req"
   },
   {
    "concept": "Paper is a mat of plant fibres, and the fibres get shorter with each round of recycling",
@@ -180,7 +188,8 @@
    "perspectives": [],
    "one_view": "Fibre length after each round of recycling has been measured in paper laboratories, and the limit is agreed to be a handful of rounds.",
    "art": "A magnified view of a torn paper edge with long tangled fibres, beside a second view of recycled paper with shorter fibres and tiny specks of ink.",
-   "context": "This card shows what paper is made of, which explains why recycling it has a limit."
+   "context": "This card shows what paper is made of, which explains why recycling it has a limit.",
+   "tier": "rec"
   },
   {
    "concept": "Used paper can become toys, masks, cards and decorations",
@@ -195,7 +204,11 @@
    "perspectives": [],
    "one_view": "These are things people make, and anyone can make them. There is no dispute to report.",
    "art": "A table with a paper boat, a jumping frog, a papier-mâché mask drying on a balloon, a greeting card made from an old wedding card and a paper chain.",
-   "context": "This card shows creative reuse of paper, with crafts from across India."
+   "context": "This card shows creative reuse of paper, with crafts from across India.",
+   "tier": "opt",
+   "quiz": [
+    6
+   ]
   },
   {
    "concept": "A 5R plan for paper has one step for each R",
@@ -210,7 +223,8 @@
    "perspectives": [],
    "one_view": "The plan follows from the definitions of the 5Rs. Each family and school will fill it in differently.",
    "art": "A hand-written chart on a wall with five rows, one for each R, a small drawing beside each row, and a column of weekly counts going down.",
-   "context": "This card turns the 5Rs into a written plan for paper at home and school, with a way to measure the result."
+   "context": "This card turns the 5Rs into a written plan for paper at home and school, with a way to measure the result.",
+   "tier": "rec"
   },
   {
    "concept": "Metal and glass can be recycled again and again, and that saves a great deal of energy",
@@ -225,7 +239,8 @@
    "perspectives": [],
    "one_view": "The energy figures for metals are measured by the industries that pay the electricity bills, and are agreed.",
    "art": "A loop showing a drinks can, a bale of crushed cans, glowing liquid metal and a new can, with a small energy meter showing a short bar beside a tall bar for making metal from ore.",
-   "context": "This card shows that recycling works very well for some materials."
+   "context": "This card shows that recycling works very well for some materials.",
+   "tier": "opt"
   },
   {
    "concept": "Most plastic is never recycled, and recycled plastic usually becomes something lesser",
@@ -240,7 +255,8 @@
    "perspectives": [],
    "one_view": "The world figures come from one careful published count that other scientists accept. Exact shares for India are less certain and are listed in the open questions.",
    "art": "A bar divided into 100 small squares: 9 coloured green for recycled, 12 orange for burned and 79 grey for dumped, with a bottle turning into a fleece jacket beside the green part.",
-   "context": "This card is honest about what recycling cannot do for plastic, with the numbers."
+   "context": "This card is honest about what recycling cannot do for plastic, with the numbers.",
+   "tier": "rec"
   },
   {
    "concept": "In India most recycling is done by waste pickers and scrap dealers, and their work is skilled",
@@ -268,7 +284,8 @@
     }
    ],
    "art": "A woman in gloves and a marked jacket at a dry waste centre, sorting bottles, paper and metal into separate sacks, with an identity card on a lanyard.",
-   "context": "This card introduces the people who do most of India's recycling and what respect for their work means in practice."
+   "context": "This card introduces the people who do most of India's recycling and what respect for their work means in practice.",
+   "tier": "rec"
   },
   {
    "concept": "Richer homes and richer countries make the most waste",
@@ -283,7 +300,8 @@
    "perspectives": [],
    "one_view": "Waste surveys in India and worldwide agree that waste per person rises with income.",
    "art": "Two bins side by side for one day: a small one labelled 'one person, an Indian city, about half a kilogram' and one four times as large labelled 'one person, United States, about 2 kilograms'.",
-   "context": "This card uses numbers to show who makes the most waste, so that poor families are not blamed for it."
+   "context": "This card uses numbers to show who makes the most waste, so that poor families are not blamed for it.",
+   "tier": "opt"
   },
   {
    "concept": "Who should deal with a packet after use: the buyer or the maker?",
@@ -310,7 +328,8 @@
     }
    ],
    "art": "A snack packet in the middle of a tug-of-war rope, with a family holding one end, a factory holding the other and a city collection lorry beside the rope.",
-   "context": "This card gives a live disagreement about who is responsible for waste."
+   "context": "This card gives a live disagreement about who is responsible for waste.",
+   "tier": "rec"
   },
   {
    "concept": "Can a recycling bin make people use more?",
@@ -332,7 +351,8 @@
     }
    ],
    "art": "Two desks with the same pile of paper and scissors, one with a dustbin and one with a dustbin and a recycling bin, and a taller heap of cut paper on the second desk.",
-   "context": "This card shows a surprising research result about recycling, and the disagreement over what it means."
+   "context": "This card shows a surprising research result about recycling, and the disagreement over what it means.",
+   "tier": "opt"
   },
   {
    "concept": "Engineers can design things so that the earlier Rs are easy",
@@ -355,7 +375,8 @@
     }
    ],
    "art": "Two torches side by side, one glued shut with a 'cannot open' cross and one with visible screws and a spare bulb, and behind them a road roller on a new road.",
-   "context": "This card shows how design decides waste, with an Indian invention and an honest doubt about it."
+   "context": "This card shows how design decides waste, with an Indian invention and an honest doubt about it.",
+   "tier": "opt"
   },
   {
    "concept": "Other living beings reuse and repurpose, and in a forest nothing stays waste",
@@ -378,7 +399,8 @@
     }
    ],
    "art": "A row of hermit crabs of different sizes lined up beside a large empty shell on a beach, and a forest floor with a fallen leaf, a mushroom and a dung beetle.",
-   "context": "This card looks at reuse from the side of crabs, birds and fungi."
+   "context": "This card looks at reuse from the side of crabs, birds and fungi.",
+   "tier": "opt"
   },
   {
    "concept": "Nothing is thrown 'away', because the atoms always go somewhere",
@@ -393,7 +415,8 @@
    "perspectives": [],
    "one_view": "That atoms are kept in every chemical change has been tested by weighing since Antoine Lavoisier and Marie-Anne Paulze Lavoisier in the 1780s, and is agreed.",
    "art": "A bin with dotted arrows leading out to five places: a dump, a river, the sea, a chimney's smoke and a sorting centre with a person at work.",
-   "context": "This card shows that waste is moved and changed, never removed."
+   "context": "This card shows that waste is moved and changed, never removed.",
+   "tier": "rec"
   },
   {
    "concept": "What counts as 'waste'? There is no final definition",
@@ -424,7 +447,8 @@
     }
    ],
    "art": "One banana peel in the middle with four arrows to four viewers: a child with a bin, a cow, an earthworm in compost and a question mark.",
-   "context": "This card asks what waste is, and shows that the answer depends on who is looking."
+   "context": "This card asks what waste is, and shows that the answer depends on who is looking.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -2610,7 +2634,8 @@
    ],
    "a": 1,
    "why": "Soaking and mashing break paper down into fibres, which is Recycle. A boat or an envelope keeps the sheet whole.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 10
   },
   {
    "t": "mcq",

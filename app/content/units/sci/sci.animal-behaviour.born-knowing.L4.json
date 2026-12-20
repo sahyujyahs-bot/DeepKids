@@ -115,7 +115,8 @@
     "The knee kick. After a tap below the kneecap, the lower leg swings forward."
    ],
    "perspectives": [],
-   "art": "A drawing of a child's arm touching a hot tumbler, with one arrow running from the fingertip up the arm to the spinal cord and a second arrow running back down to the arm muscle."
+   "art": "A drawing of a child's arm touching a hot tumbler, with one arrow running from the fingertip up the arm to the spinal cord and a second arrow running back down to the arm muscle.",
+   "tier": "req"
   },
   {
    "concept": "The diving reflex: a reflex you share with seals",
@@ -128,7 +129,8 @@
     "A duck's heart slows when she puts her head under water."
    ],
    "perspectives": [],
-   "art": "A split drawing: on the left a child with her face in a bowl of water, on the right a seal diving, each with a small heart and slow beat marks beside them."
+   "art": "A split drawing: on the left a child with her face in a bowl of water, on the right a seal diving, each with a small heart and slow beat marks beside them.",
+   "tier": "rec"
   },
   {
    "concept": "Fixed action patterns: movements that run to the end",
@@ -142,7 +144,8 @@
     "A squirrel making digging and covering movements over a nut."
    ],
    "perspectives": [],
-   "art": "A red squirrel on a bare wooden floor pressing a nut down with their nose, with scratch marks drawn on the floor beside the nut."
+   "art": "A red squirrel on a bare wooden floor pressing a nut down with their nose, with scratch marks drawn on the floor beside the nut.",
+   "tier": "req"
   },
   {
    "concept": "Instincts: whole behaviours that need no teacher",
@@ -156,7 +159,8 @@
     "A newborn calf standing up and searching for the udder."
    ],
    "perspectives": [],
-   "art": "A grey-brown koel fledgling sitting in a crow's nest of sticks with a house crow perched beside them, and a small 'ku-oo' written near the koel's open beak."
+   "art": "A grey-brown koel fledgling sitting in a crow's nest of sticks with a house crow perched beside them, and a small 'ku-oo' written near the koel's open beak.",
+   "tier": "req"
   },
   {
    "concept": "Sign stimuli: one small feature sets off the behaviour",
@@ -170,7 +174,8 @@
     "A goose rolls in any round thing that lies near her nest."
    ],
    "perspectives": [],
-   "art": "Three cardboard gull heads on sticks in a row: one plain yellow, one with a red spot, and one thin red stick with white bands, with a gull chick pecking at the stick."
+   "art": "Three cardboard gull heads on sticks in a row: one plain yellow, one with a red spot, and one thin red stick with white bands, with a gull chick pecking at the stick.",
+   "tier": "req"
   },
   {
    "concept": "Supernormal stimuli: stronger than the real thing",
@@ -184,7 +189,8 @@
     "A sweet that is sweeter than a ripe mango."
    ],
    "perspectives": [],
-   "art": "A small brown reed warbler standing on the back of a huge cuckoo chick to drop an insect into the chick's wide orange mouth."
+   "art": "A small brown reed warbler standing on the back of a huge cuckoo chick to drop an insect into the chick's wide orange mouth.",
+   "tier": "rec"
   },
   {
    "concept": "Why do big eyes look cute? A possible trigger in humans",
@@ -206,7 +212,8 @@
      "explanation": "People do respond to baby features. But children grow up surrounded by big-eyed toys and cartoons, so some of the response may be learned."
     }
    ],
-   "art": "A real kitten and a soft toy kitten side by side, the toy with a much bigger head and eyes."
+   "art": "A real kitten and a soft toy kitten side by side, the toy with a much bigger head and eyes.",
+   "tier": "opt"
   },
   {
    "concept": "Imprinting: a duckling learns whom to follow",
@@ -220,7 +227,8 @@
     "A salmon returning to the stream where they hatched."
    ],
    "perspectives": [],
-   "art": "A man squatting low in a meadow and quacking, with a line of mallard ducklings hurrying after him and two surprised walkers looking over a fence."
+   "art": "A man squatting low in a meadow and quacking, with a line of mallard ducklings hurrying after him and two surprised walkers looking over a fence.",
+   "tier": "rec"
   },
   {
    "concept": "Where is an instinct kept? Genes build the wiring",
@@ -233,7 +241,8 @@
     "A small region of a chick's brain changes during imprinting."
    ],
    "perspectives": [],
-   "art": "A cut-away view of sandy ground showing a long mouse burrow with a nest chamber and a second tunnel rising almost to the surface, and a small mouse at the entrance."
+   "art": "A cut-away view of sandy ground showing a long mouse burrow with a nest chamber and a second tunnel rising almost to the surface, and a small mouse at the entrance.",
+   "tier": "rec"
   },
   {
    "concept": "Is any behaviour purely inborn?",
@@ -262,7 +271,8 @@
      "explanation": "An animal acting by instinct is sensing, feeling and choosing the whole time. A goose who rolls an egg steers the egg, and she chose where to build her nest. Instinct is the starting point for her choices."
     }
    ],
-   "art": "A cut-away drawing of a duck egg with a duckling curled inside, their beak slightly open, and small sound marks inside the shell."
+   "art": "A cut-away drawing of a duck egg with a duckling curled inside, their beak slightly open, and small sound marks inside the shell.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "That a census both measures and shapes a country's picture of itself is accepted by those who study censuses. The numbers themselves are the best available.",
    "art": "A census worker with a clipboard at the door of a house, and above them a form with tick boxes, one of which is too small for the long answer being written into it.",
-   "context": "This card explains where the numbers in this lesson come from, and that counting people involves choices."
+   "context": "This card explains where the numbers in this lesson come from, and that counting people involves choices.",
+   "tier": "req"
   },
   {
    "concept": "India is home to every large religion of the world, and to many people who follow none",
@@ -48,7 +49,8 @@
    "perspectives": [],
    "one_view": "The figures are from the census. No religion is ranked above another here, and the Constitution gives every person the freedom to follow any faith or none.",
    "art": "A strip of 1,000 tiny squares coloured in six main blocks of different sizes, with a small mixed block at the end.",
-   "context": "This card gives the numbers for India's religions, and notes the variety inside each one."
+   "context": "This card gives the numbers for India's religions, and notes the variety inside each one.",
+   "tier": "req"
   },
   {
    "concept": "Some faiths began in India and others arrived more than a thousand years ago, mostly by sea",
@@ -62,7 +64,8 @@
    "perspectives": [],
    "one_view": "The copper plates are physical evidence studied by many scholars. Where tradition goes beyond the evidence, the text says so.",
    "art": "Three copper plates joined by a ring, with lines of old Malayalam script and a row of signatures in three different scripts along the bottom.",
-   "context": "This card shows with dated evidence how long several faiths have been part of India."
+   "context": "This card shows with dated evidence how long several faiths have been part of India.",
+   "tier": "opt"
   },
   {
    "concept": "More than 700 adivasi and tribal peoples live in India, each with a history of their own",
@@ -76,7 +79,8 @@
    "perspectives": [],
    "one_view": "These are census figures and recorded events. No people is described here as more or less advanced than another.",
    "art": "A map of India dotted with small drawings of different houses: a Toda barrel-shaped hut, a Santal painted mud house, a Naga long house, a Bhil hill hut.",
-   "context": "This card describes India's adivasi and tribal peoples with numbers and examples."
+   "context": "This card describes India's adivasi and tribal peoples with numbers and examples.",
+   "tier": "req"
   },
   {
    "concept": "Communities, and the hard fact of caste",
@@ -98,7 +102,8 @@
     }
    ],
    "art": "A village road in old Travancore with a man in white standing upright in a bullock cart, driving it past watching figures.",
-   "context": "This card describes communities and tells plainly what caste is, what the law says and what remains."
+   "context": "This card describes communities and tells plainly what caste is, what the law says and what remains.",
+   "tier": "rec"
   },
   {
    "concept": "India's languages belong to at least four separate families",
@@ -112,7 +117,8 @@
    "perspectives": [],
    "one_view": "The grouping of languages into families is agreed among linguists. The lesson on national identity explains why counts of languages differ.",
    "art": "Four trees of different shapes growing from one map of India, each with language names on its branches.",
-   "context": "This card sorts India's languages into families, using number words that a child can compare."
+   "context": "This card sorts India's languages into families, using number words that a child can compare.",
+   "tier": "req"
   },
   {
    "concept": "Languages that live side by side grow alike, and every Indian language is full of borrowed words",
@@ -126,7 +132,8 @@
    "perspectives": [],
    "one_view": "That India forms a linguistic area is widely accepted. Which family gave which feature to the others is still studied.",
    "art": "Speech bubbles in several scripts overlapping in the middle of a map of India, with a few words in bold shown hopping from one bubble to another.",
-   "context": "This card shows that India's languages have shaped one another, whatever family each belongs to."
+   "context": "This card shows that India's languages have shaped one another, whatever family each belongs to.",
+   "tier": "rec"
   },
   {
    "concept": "Why the culture is mixed, reason one: people have been arriving and mingling for thousands of years",
@@ -152,7 +159,8 @@
     }
    ],
    "art": "Three streams of different colours flowing into a wide river on a map of South Asia, with the river's water showing all three colours swirled together.",
-   "context": "This card gives the first reason for India's mixed culture, from DNA evidence, with the dispute around it."
+   "context": "This card gives the first reason for India's mixed culture, from DNA evidence, with the dispute around it.",
+   "tier": "req"
   },
   {
    "concept": "Reason two: trade by sea and land brought goods, crops, words and neighbours",
@@ -166,7 +174,8 @@
    "perspectives": [],
    "one_view": "The origins of these crops are established by botany and old records. A few cases are argued over, such as how far the idli owes its steaming and fermenting to contact with South-East Asia.",
    "art": "A wooden sailing ship at a Kerala harbour, with sacks of pepper being carried up the plank and baskets of chillies, potatoes and tomatoes being carried down.",
-   "context": "This card gives the second reason for India's mixed culture, trade, and is the background to the kitchen investigation."
+   "context": "This card gives the second reason for India's mixed culture, trade, and is the background to the kitchen investigation.",
+   "tier": "req"
   },
   {
    "concept": "Reason three: courts, conquest and colonial rule mixed cultures too, sometimes through violence",
@@ -188,7 +197,8 @@
     }
    ],
    "art": "A Carnatic violinist seated cross-legged with the violin's scroll resting on the ankle, beside a hand-pumped harmonium on the floor.",
-   "context": "This card gives the third reason for India's mixed culture, and is honest that some mixing came through force."
+   "context": "This card gives the third reason for India's mixed culture, and is honest that some mixing came through force.",
+   "tier": "rec"
   },
   {
    "concept": "Faiths in India have borrowed from each other and shared holy places, and have also clashed",
@@ -202,7 +212,8 @@
    "perspectives": [],
    "one_view": "The shared shrines and the poets are well recorded. How common such sharing was in ordinary life, compared with keeping apart, differs by place and period and is studied by historians.",
    "art": "A white dargah with tall minarets by the sea, and a line of visitors in many kinds of dress carrying flowers and baskets towards it.",
-   "context": "This card shows faiths in India sharing places and ideas, and does not pretend that this is the whole story."
+   "context": "This card shows faiths in India sharing places and ideas, and does not pretend that this is the whole story.",
+   "tier": "opt"
   },
   {
    "concept": "'Unity in diversity' is the idea that a people can be one without being the same",
@@ -224,7 +235,8 @@
     }
    ],
    "art": "A steel thali with many small bowls, each a different colour, on a single round plate.",
-   "context": "This card explains the phrase 'unity in diversity', where it comes from, and what the unity is said to rest on."
+   "context": "This card explains the phrase 'unity in diversity', where it comes from, and what the unity is said to rest on.",
+   "tier": "req"
   },
   {
    "concept": "Critics say the phrase is too comfortable, and they come from several directions",
@@ -250,7 +262,8 @@
     }
    ],
    "art": "A cheerful poster of figures in different costumes holding hands, with a corner peeled back to show a ladder with people standing on different rungs.",
-   "context": "This card gives the main criticisms of the phrase 'unity in diversity', each stated at its strongest."
+   "context": "This card gives the main criticisms of the phrase 'unity in diversity', each stated at its strongest.",
+   "tier": "opt"
   },
   {
    "concept": "Ashoka wrote his regret for a war on rock, in his own words, for everyone to read",
@@ -264,7 +277,8 @@
    "perspectives": [],
    "one_view": "The words of the edicts can be read on the rocks today and their translation is agreed in outline. What they tell us about Ashoka's motives is debated in the next card.",
    "art": "A great rounded rock on a hillside with lines of ancient letters carved into it, and a few travellers stopping to look.",
-   "context": "This card tells what Ashoka did after the Kalinga war, using his own inscriptions as evidence."
+   "context": "This card tells what Ashoka did after the Kalinga war, using his own inscriptions as evidence.",
+   "tier": "rec"
   },
   {
    "concept": "Ashoka asked all sects to honour one another and cared for animals, and historians weigh how far he kept to it",
@@ -286,7 +300,8 @@
     }
    ],
    "art": "A roadside scene from ancient India with a shady tree, a well, a rest house and a healer tending a bullock, and a stone pillar in the background.",
-   "context": "This card explains how Ashoka promoted respect among faiths, and gives two readings by historians."
+   "context": "This card explains how Ashoka promoted respect among faiths, and gives two readings by historians.",
+   "tier": "opt"
   },
   {
    "concept": "Akbar opened a house of debate to every faith and ruled by 'peace with all'",
@@ -300,7 +315,8 @@
    "perspectives": [],
    "one_view": "These actions are recorded by writers of his own court and by the visiting priests, who had no reason to flatter him alike. How to judge them is the subject of the next card.",
    "art": "A red sandstone hall with the emperor seated on a raised platform at the centre and teachers in many kinds of dress seated on walkways around him, each holding a book or scroll.",
-   "context": "This card explains how Akbar promoted peace and respect among faiths."
+   "context": "This card explains how Akbar promoted peace and respect among faiths.",
+   "tier": "opt"
   },
   {
    "concept": "Akbar is praised and criticised, in his own time and in ours",
@@ -326,7 +342,11 @@
     }
    ],
    "art": "Two writers at opposite ends of a court, one writing openly in a large book under a lamp, the other writing in a small book hidden behind a curtain.",
-   "context": "This card weighs Akbar's record, with voices from his own court and from historians."
+   "context": "This card weighs Akbar's record, with voices from his own court and from historians.",
+   "tier": "opt",
+   "quiz": [
+    11
+   ]
   },
   {
    "concept": "Peace and equal respect were also built from below, by poets, teachers and reformers",
@@ -340,7 +360,8 @@
    "perspectives": [],
    "one_view": "These people and their work are well recorded. They are placed here so that the story of harmony is not told only through kings.",
    "art": "A small schoolroom in old Pune with two women teachers and a row of girls seated on the floor with slates.",
-   "context": "This card credits people outside royal courts who worked for equal respect."
+   "context": "This card credits people outside royal courts who worked for equal respect.",
+   "tier": "opt"
   },
   {
    "concept": "What keeps neighbours at peace? Studies point to working together as equals",
@@ -362,7 +383,8 @@
     }
    ],
    "art": "A cricket team in a village field with players of visibly different backgrounds in one huddle, planning the next over.",
-   "context": "This card looks at research on what actually reduces conflict between communities."
+   "context": "This card looks at research on what actually reduces conflict between communities.",
+   "tier": "opt"
   },
   {
    "concept": "Unity has failed at times, and the failures must be named",
@@ -376,7 +398,8 @@
    "perspectives": [],
    "one_view": "These events are recorded history. Their causes are argued over by historians and in courts, and this lesson does not try to settle them.",
    "art": "A long line of families walking with bundles and bullock carts along a dusty road in 1947, seen from far away.",
-   "context": "This card says plainly that harmony in India has sometimes broken down, in the past and in the present."
+   "context": "This card says plainly that harmony in India has sometimes broken down, in the past and in the present.",
+   "tier": "opt"
   },
   {
    "concept": "Unity without sameness: the Constitution protects the right to stay different",
@@ -398,7 +421,8 @@
     }
    ],
    "art": "On the left, many different threads woven into one cloth with every colour still visible. On the right, a single-colour cloth.",
-   "context": "This card explains how unity can be built without making people the same, and where that idea is still argued."
+   "context": "This card explains how unity can be built without making people the same, and where that idea is still argued.",
+   "tier": "req"
   }
  ],
  "agreed": [
@@ -2539,7 +2563,8 @@
    ],
    "a": 0,
    "why": "Historians weigh both. A ruler can build peace in one place and cause harm in another.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 17
   },
   {
    "t": "mcq",

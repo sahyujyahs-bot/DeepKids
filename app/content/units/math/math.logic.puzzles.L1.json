@@ -131,7 +131,8 @@
       ]
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Odd one out: find what three share",
@@ -160,7 +161,8 @@
       ]
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "One set, more than one odd one",
@@ -197,7 +199,8 @@
       ]
      }
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "A maze: forks and dead ends",
@@ -258,7 +261,8 @@
       "🍌"
      ]
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Stuck? Go back to the last fork",
@@ -319,7 +323,8 @@
       "🍌"
      ]
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Start from the end",
@@ -380,7 +385,8 @@
       "⬛"
      ]
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Picture puzzles: look in order",
@@ -419,7 +425,8 @@
       ]
      }
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "A labyrinth: one path and no choices",
@@ -480,7 +487,8 @@
       "🍌"
      ]
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "The odd ones out in the night sky",
@@ -520,7 +528,8 @@
       ]
      }
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Other living beings solve puzzles too",
@@ -584,7 +593,8 @@
       "⬜"
      ]
     ]
-   }
+   },
+   "tier": "opt"
   }
  ],
  "agreed": [

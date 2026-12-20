@@ -86,7 +86,8 @@
      "explanation": "In 1612 he argued against this, and showed that what matters is how heavy a thing is for its size, not its shape. His view agreed with Archimedes."
     }
    ],
-   "art": "A bucket cut away to show a bottle cap floating high, an ice cube floating low, and a spoon on the bottom."
+   "art": "A bucket cut away to show a bottle cap floating high, an ice cube floating low, and a spoon on the bottom.",
+   "tier": "req"
   },
   {
    "concept": "Weight alone does not decide",
@@ -109,7 +110,8 @@
      "explanation": "Showed that what matters is how heavy a thing is compared with the water it pushes aside. A huge ship floats and a small pebble sinks."
     }
    ],
-   "art": "A balance with a rolling pin on the heavy, low side and a coin on the light, high side, and beside it a bucket with the rolling pin floating and the coin on the bottom."
+   "art": "A balance with a rolling pin on the heavy, low side and a coin on the light, high side, and beside it a bucket with the rolling pin floating and the coin on the bottom.",
+   "tier": "rec"
   },
   {
    "concept": "What it is made of decides",
@@ -132,7 +134,8 @@
      "explanation": "Said it depends on what the thing weighs compared with the water it pushes aside. Galileo defended this against scholars who followed Aristotle."
     }
    ],
-   "art": "Two rows in a bucket: a whole potato and a tiny potato piece on the bottom, and a rolling pin and a matchstick floating on top."
+   "art": "Two rows in a bucket: a whole potato and a tiny potato piece on the bottom, and a rolling pin and a matchstick floating on top.",
+   "tier": "req"
   },
   {
    "concept": "Water pushes up: upthrust",
@@ -155,7 +158,8 @@
      "explanation": "In the 1500s and 1600s showed that pressure in water grows with depth. The bottom of an object is pushed up harder than the top is pushed down, and the difference is the upthrust."
     }
    ],
-   "art": "A ball held under water in a bucket by two small hands, with a big arrow under the ball pointing up."
+   "art": "A ball held under water in a bucket by two small hands, with a big arrow under the ball pointing up.",
+   "tier": "req"
   },
   {
    "concept": "Air inside helps things float",
@@ -178,7 +182,8 @@
      "explanation": "Find that many fish have a swim bladder, a bag of gas. By adding or removing gas, a fish can float or sink without effort."
     }
    ],
-   "art": "An orange with its peel floating, and a peeled orange on the bottom of a glass bowl of water, with a zoom circle showing air pockets in the peel."
+   "art": "An orange with its peel floating, and a peeled orange on the bottom of a glass bowl of water, with a zoom circle showing air pockets in the peel.",
+   "tier": "rec"
   },
   {
    "concept": "Another way to stay on top: the skin of water",
@@ -201,7 +206,8 @@
      "explanation": "Found in 2003 that the insect's long legs are covered in tiny hairs that trap air and dent the surface, so the insect does not break through. It walks on water by using its legs as small oars."
     }
    ],
-   "art": "A steel pin resting on the surface of water in a steel bowl, with the water surface dipping a little under it."
+   "art": "A steel pin resting on the surface of water in a steel bowl, with the water surface dipping a little under it.",
+   "tier": "opt"
   }
  ],
  "agreed": [

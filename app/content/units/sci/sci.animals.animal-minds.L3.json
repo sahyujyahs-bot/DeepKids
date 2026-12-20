@@ -143,7 +143,8 @@
     }
    ],
    "art": "Three panels: a clockwork bird with gears, Darwin's branching family tree with a child and a crow on two branches, and a scientist with a notebook watching a dog.",
-   "context": "This card is about what a mind is, and how we can know that animals think and feel."
+   "context": "This card is about what a mind is, and how we can know that animals think and feel.",
+   "tier": "req"
   },
   {
    "concept": "Animals learn",
@@ -157,7 +158,8 @@
    ],
    "perspectives": [],
    "art": "Three panels: a dog at an open fridge, a pigeon pecking a button below a painting, a young crow watching an older crow on a wall.",
-   "context": "This card explains learning, one of the things this lesson shows animals can do."
+   "context": "This card explains learning, one of the things this lesson shows animals can do.",
+   "tier": "req"
   },
   {
    "concept": "Animals remember",
@@ -170,7 +172,8 @@
    ],
    "perspectives": [],
    "art": "A grey bird pushing a pine seed into soil, then the same bird in snow digging the seed up, with a dotted line joining the two pictures.",
-   "context": "This card explains memory in animals, with true examples from birds and elephants."
+   "context": "This card explains memory in animals, with true examples from birds and elephants.",
+   "tier": "req"
   },
   {
    "concept": "Animals play",
@@ -184,7 +187,8 @@
    ],
    "perspectives": [],
    "art": "A puppy in a play bow, a rat being gently tickled with a fingertip, and a fuzzy bumblebee pushing a tiny yellow ball.",
-   "context": "This card explains play, and the true animals scientists have seen playing."
+   "context": "This card explains play, and the true animals scientists have seen playing.",
+   "tier": "rec"
   },
   {
    "concept": "Why animals play",
@@ -213,7 +217,8 @@
     }
    ],
    "art": "Two lion cubs wrestling, one pouncing on the other's tail, with a mother lion watching.",
-   "context": "Scientists agree that many animals play. This card is about why they do it, which is still argued about."
+   "context": "Scientists agree that many animals play. This card is about why they do it, which is still argued about.",
+   "tier": "opt"
   },
   {
    "concept": "Animals use tools",
@@ -227,7 +232,8 @@
    ],
    "perspectives": [],
    "art": "A chimpanzee poking a stripped grass stem into a tall termite mound, termites clinging to the stem.",
-   "context": "This card explains tool use, one of the main things this lesson is about."
+   "context": "This card explains tool use, one of the main things this lesson is about.",
+   "tier": "req"
   },
   {
    "concept": "Animals solve problems",
@@ -239,7 +245,8 @@
    ],
    "perspectives": [],
    "art": "A chimpanzee fitting two short sticks together to reach bananas lying on the ground outside their cage.",
-   "context": "This card explains problem solving, and two famous tests of it with chimpanzees and rooks."
+   "context": "This card explains problem solving, and two famous tests of it with chimpanzees and rooks.",
+   "tier": "rec"
   },
   {
    "concept": "Dogs read our faces",
@@ -252,7 +259,8 @@
    ],
    "perspectives": [],
    "art": "A girl pointing at one of two upturned steel bowls, and a brown dog looking where she points.",
-   "context": "This card explains how dogs read human faces and pointing, which this lesson covers."
+   "context": "This card explains how dogs read human faces and pointing, which this lesson covers.",
+   "tier": "rec"
   },
   {
    "concept": "Why dogs are so good with people",
@@ -277,7 +285,8 @@
     }
    ],
    "art": "A wolf and a dog side by side, both looking up at a person's pointing hand.",
-   "context": "Dogs are very good at reading people. This card is about why, which scientists still argue about."
+   "context": "Dogs are very good at reading people. This card is about why, which scientists still argue about.",
+   "tier": "opt"
   },
   {
    "concept": "Clever Hans: the horse who read faces",
@@ -290,7 +299,8 @@
    ],
    "perspectives": [],
    "art": "A horse in a Berlin courtyard tapping his hoof on a board of numbers, with a man in a hat watching closely.",
-   "context": "This card tells the true story of a horse that seemed to do maths, and what he teaches about fair tests of animal minds."
+   "context": "This card tells the true story of a horse that seemed to do maths, and what he teaches about fair tests of animal minds.",
+   "tier": "rec"
   },
   {
    "concept": "Brains, neurons and tiny sparks",
@@ -304,7 +314,8 @@
    ],
    "perspectives": [],
    "art": "A walnut, a lemon and a small papaya on a kitchen counter labelled crow, dog and human by little drawings, with a zoom-in circle showing tiny neurons sparking.",
-   "context": "This card zooms in to what thinking is made of: neurons, atoms and electricity."
+   "context": "This card zooms in to what thinking is made of: neurons, atoms and electricity.",
+   "tier": "rec"
   },
   {
    "concept": "A mind with eight arms: the octopus",
@@ -316,7 +327,8 @@
    ],
    "perspectives": [],
    "art": "An octopus on the sea floor holding two halves of a coconut shell, one arm curling off to explore a rock on its own.",
-   "context": "This card is about the octopus, a very different kind of clever animal, and what they tell us about how minds came to be."
+   "context": "This card is about the octopus, a very different kind of clever animal, and what they tell us about how minds came to be.",
+   "tier": "opt"
   },
   {
    "concept": "Animals feel",
@@ -345,7 +357,8 @@
     }
    ],
    "art": "An elephant gently touching an old elephant bone with their trunk while two others stand close.",
-   "context": "This card is about animal feelings, and the different views scientists hold about them."
+   "context": "This card is about animal feelings, and the different views scientists hold about them.",
+   "tier": "req"
   }
  ],
  "agreed": [

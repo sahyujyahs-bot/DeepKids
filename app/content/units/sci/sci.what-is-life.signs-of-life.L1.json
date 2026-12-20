@@ -64,7 +64,8 @@
    ],
    "perspectives": [],
    "context": "This card says how we can tell if something is alive.",
-   "art": "Five small pictures in a row: a crow eating, a child growing taller, a dog running, a child breathing out, a hen with chicks."
+   "art": "Five small pictures in a row: a crow eating, a child growing taller, a dog running, a child breathing out, a hen with chicks.",
+   "tier": "req"
   },
   {
    "concept": "Once alive and never alive",
@@ -78,7 +79,8 @@
    ],
    "perspectives": [],
    "context": "This card is about the things that are not alive now. Some of them were alive once.",
-   "art": "Two baskets: one with a wooden spoon, a coconut shell and a dry leaf, the other with a steel tumbler, a stone and a spoon of salt."
+   "art": "Two baskets: one with a wooden spoon, a coconut shell and a dry leaf, the other with a steel tumbler, a stone and a spoon of salt.",
+   "tier": "req"
   },
   {
    "concept": "Plants are alive too",
@@ -92,7 +94,8 @@
    ],
    "perspectives": [],
    "context": "This card says why plants are alive, even though they seem to stay still.",
-   "art": "A money plant in a pot on a sunny window, all their leaves turned towards the glass."
+   "art": "A money plant in a pot on a sunny window, all their leaves turned towards the glass.",
+   "tier": "rec"
   },
   {
    "concept": "Is a picked leaf still alive?",
@@ -114,7 +117,8 @@
     }
    ],
    "context": "This card is about the Droopy Mint experiment, where a droopy picked mint sprig stood up again in water.",
-   "art": "Two glasses: one with a droopy mint sprig, one with the same sprig standing firm, and a clock between them showing one hour passing."
+   "art": "Two glasses: one with a droopy mint sprig, one with the same sprig standing firm, and a clock between them showing one hour passing.",
+   "tier": "rec"
   },
   {
    "concept": "Do plants feel?",
@@ -136,7 +140,8 @@
     }
    ],
    "context": "This card is about whether plants feel what is around them.",
-   "art": "A small plant on a windowsill, the leaves turned to the sunlight and the roots in a clear glass pot reaching down towards the water."
+   "art": "A small plant on a windowsill, the leaves turned to the sunlight and the roots in a clear glass pot reaching down towards the water.",
+   "tier": "opt"
   }
  ],
  "agreed": [

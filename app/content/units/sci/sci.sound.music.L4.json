@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "That pitch follows frequency is measured and agreed.",
    "art": "A plucked string drawn as a blur between two posts, with a counter beside it reading 240 in one second.",
-   "context": "This card gives the two words, note and frequency, that every later card uses."
+   "context": "This card gives the two words, note and frequency, that every later card uses.",
+   "tier": "req"
   },
   {
    "concept": "A string gives a higher note when it is shorter, tighter or thinner",
@@ -48,7 +49,8 @@
    "perspectives": [],
    "one_view": "Mersenne's rules for strings have been tested for nearly four hundred years.",
    "art": "A veena neck seen from above with a finger pressing one string at a fret, and the vibrating part of the string shown blurred.",
-   "context": "This card says how a string instrument makes its different notes."
+   "context": "This card says how a string instrument makes its different notes.",
+   "tier": "req"
   },
   {
    "concept": "In a flute or a nadaswaram the air inside vibrates, and a longer column gives a lower note",
@@ -62,7 +64,8 @@
    "perspectives": [],
    "one_view": "How air columns set pitch is well measured and is the basis of every wind instrument.",
    "art": "A bamboo flute cut open lengthways, with the vibrating air shown in colour from the blowing hole to the first open finger hole.",
-   "context": "This card says how a wind instrument makes its different notes."
+   "context": "This card says how a wind instrument makes its different notes.",
+   "tier": "req"
   },
   {
    "concept": "Most drums have no clear note, because their inner vibrations do not fit together",
@@ -76,7 +79,8 @@
    "perspectives": [],
    "one_view": "The vibration patterns of a round skin were worked out mathematically in the 1800s and are confirmed by experiment.",
    "art": "A round drum skin seen from above with three different patterns of vibration drawn on three copies, each marked with its awkward number.",
-   "context": "This card says why a thud is not a note, which prepares for what makes a note clear."
+   "context": "This card says why a thud is not a note, which prepares for what makes a note clear.",
+   "tier": "opt"
   },
   {
    "concept": "The octave: double the frequency, and the note sounds like the same note again, higher",
@@ -98,7 +102,8 @@
     }
    ],
    "art": "One string plucked whole and marked 240, and the same string stopped at its middle and marked 480.",
-   "context": "This card names the most basic step in music and the number behind it."
+   "context": "This card names the most basic step in music and the number behind it.",
+   "tier": "req"
   },
   {
    "concept": "Simple fractions of a string give sa, pa and ma, and three old cultures each found this",
@@ -124,7 +129,8 @@
     }
    ],
    "art": "One string shown three times, stopped at one half, two-thirds and three-quarters, labelled upper sa, pa and ma.",
-   "context": "This card gives the fractions that the main investigation finds, and credits three traditions."
+   "context": "This card gives the fractions that the main investigation finds, and credits three traditions.",
+   "tier": "rec"
   },
   {
    "concept": "One note holds many notes: a string vibrates as a whole and in parts at the same time",
@@ -138,7 +144,8 @@
    "perspectives": [],
    "one_view": "Overtones can be seen with slow-motion cameras and measured with any phone app that shows the frequencies in a sound.",
    "art": "A string drawn four times: swinging as one loop, as two loops, as three loops, and then all three laid over one another.",
-   "context": "This card holds the central idea of the lesson: a single note is a family of notes."
+   "context": "This card holds the central idea of the lesson: a single note is a family of notes.",
+   "tier": "req"
   },
   {
    "concept": "A veena and a flute playing the same note differ in their mix of overtones",
@@ -152,7 +159,8 @@
    "perspectives": [],
    "one_view": "That timbre comes from the overtone mix and the start of a sound has been measured since Helmholtz in the 1860s.",
    "art": "Two bar charts side by side, one for a flute with one tall bar and tiny others, and one for a veena with a staircase of tall bars.",
-   "context": "This card answers the question the lesson began with: why two instruments sound different on one note."
+   "context": "This card answers the question the lesson began with: why two instruments sound different on one note.",
+   "tier": "req"
   },
   {
    "concept": "Your mouth shapes one note into 'aa', 'oo' and 'mm' by choosing which overtones get through",
@@ -174,7 +182,8 @@
     }
    ],
    "art": "A side view of a head with the voice box marked as a small buzzing source and the mouth drawn in three shapes for aa, oo and mm.",
-   "context": "This card applies overtones to the voice, and explains the sound of A, U, M."
+   "context": "This card applies overtones to the voice, and explains the sound of A, U, M.",
+   "tier": "rec"
   },
   {
    "concept": "Resonance: a thing answers strongly when it meets its own frequency",
@@ -189,7 +198,8 @@
    "perspectives": [],
    "one_view": "Resonance is measured and used in the design of every instrument and hall.",
    "art": "A child singing towards a veena on a mat, with one of the veena's strings shown blurred and the others still.",
-   "context": "This card explains resonance with instruments, ready for resonance in the body."
+   "context": "This card explains resonance with instruments, ready for resonance in the body.",
+   "tier": "req"
   },
   {
    "concept": "Om and humming: what has been measured, and what is only claimed",
@@ -215,7 +225,8 @@
     }
    ],
    "art": "A child humming with one hand flat on the chest and one finger on the side of the nose, with small vibration lines at both places.",
-   "context": "This card looks at Om and resonance calmly, keeping what is measured apart from what is taught and what is merely claimed."
+   "context": "This card looks at Om and resonance calmly, keeping what is measured apart from what is taught and what is merely claimed.",
+   "tier": "rec"
   },
   {
    "concept": "Sruti: in Indian music, sa is wherever the singer places it",
@@ -229,7 +240,8 @@
    "perspectives": [],
    "one_view": "This is how the music is practised, and musicians agree on it.",
    "art": "Three singers of different ages each with a tambura, and three different numbers in hertz written above the word 'sa'.",
-   "context": "This card explains a real difference between Indian and Western music using frequency."
+   "context": "This card explains a real difference between Indian and Western music using frequency.",
+   "tier": "rec"
   },
   {
    "concept": "The tambura's buzz comes from a thread under the string, as C. V. Raman showed",
@@ -243,7 +255,8 @@
    "perspectives": [],
    "one_view": "Raman's finding has been confirmed by later measurements and computer models of the bridge.",
    "art": "A close view of a tambura bridge from the side, showing the curved top, the string lying along it and a tiny thread under the string.",
-   "context": "This card shows overtones being made on purpose, in an instrument most Indian children have heard."
+   "context": "This card shows overtones being made on purpose, in an instrument most Indian children have heard.",
+   "tier": "opt"
   },
   {
    "concept": "The black patch on a mridangam makes the drum sing a clear note",
@@ -257,7 +270,8 @@
    "perspectives": [],
    "one_view": "The measurements are agreed. How long ago makers first loaded a drum skin in this way is not known.",
    "art": "A mridangam's right-hand face seen from the front with its black central patch, and five small vibration patterns labelled 1, 2, 3, 4, 5.",
-   "context": "This card credits the drum makers who solved, by craft, the problem the earlier drum card described."
+   "context": "This card credits the drum makers who solved, by craft, the problem the earlier drum card described.",
+   "tier": "opt"
   },
   {
    "concept": "Two notes that are nearly the same make a slow wobble called beats",
@@ -271,7 +285,8 @@
    "perspectives": [],
    "one_view": "Beats are simple to measure and are agreed.",
    "art": "Two wavy lines of slightly different spacing, and below them their sum, which swells and shrinks in three bulges.",
-   "context": "This card explains how musicians hear a tiny difference in frequency, which the tuning cards need."
+   "context": "This card explains how musicians hear a tiny difference in frequency, which the tuning cards need.",
+   "tier": "opt"
   },
   {
    "concept": "The fractions do not fit together, so every way of tuning gives something up",
@@ -297,7 +312,8 @@
     }
    ],
    "art": "A spiral staircase of twelve steps that ends just beside, and not on, the landing marked 'sa'.",
-   "context": "This card shows a real mathematical gap inside music and the argument over how to live with it."
+   "context": "This card shows a real mathematical gap inside music and the argument over how to live with it.",
+   "tier": "rec"
   },
   {
    "concept": "The 22 srutis: exact fractions, or flexible regions of pitch?",
@@ -319,7 +335,8 @@
     }
    ],
    "art": "A line for one octave with 12 firm marks below it and 22 soft, slightly overlapping shaded zones above it.",
-   "context": "This card presents an open scholarly argument about India's own theory of pitch."
+   "context": "This card presents an open scholarly argument about India's own theory of pitch.",
+   "tier": "opt"
   },
   {
    "concept": "A raga is a way of moving through notes, and claims about its powers need care",
@@ -345,7 +362,8 @@
     }
    ],
    "art": "Two winding paths drawn over the same seven stepping stones, each path taking a different route and pausing on different stones.",
-   "context": "This card says what a raga is, and separates tradition, measured effects and unsupported claims."
+   "context": "This card says what a raga is, and separates tradition, measured effects and unsupported claims.",
+   "tier": "opt"
   },
   {
    "concept": "Do sweet-sounding note pairs come from nature or from habit?",
@@ -371,7 +389,8 @@
     }
    ],
    "art": "Two listeners with headphones, one in a city room and one in a forest clearing, each with a smiling-face scale beside two pairs of notes.",
-   "context": "This card gives the best evidence on each side of an argument that began with Pythagoras and is still open."
+   "context": "This card gives the best evidence on each side of an argument that began with Pythagoras and is still open.",
+   "tier": "rec"
   },
   {
    "concept": "Other animals sing in pitches too, and whether it is music is argued",
@@ -393,7 +412,8 @@
     }
    ],
    "art": "A hermit thrush singing on a branch with a short ladder of notes drawn beside him, and below, a humpback whale with a long looping song line.",
-   "context": "This card looks beyond people and asks who else makes music."
+   "context": "This card looks beyond people and asks who else makes music.",
+   "tier": "opt"
   },
   {
    "concept": "Stone pillars that ring and bone flutes: people have shaped resonance for a very long time",
@@ -407,7 +427,8 @@
    "perspectives": [],
    "one_view": "The instruments and their ages are well recorded. How the temple carvers tuned the columns was not written down.",
    "art": "A cluster of slim granite columns in a temple hall with a hand tapping one, and beside it a small bone flute with five holes.",
-   "context": "This card shows how old and how widespread the craft of tuning is."
+   "context": "This card shows how old and how widespread the craft of tuning is.",
+   "tier": "opt"
   }
  ],
  "agreed": [

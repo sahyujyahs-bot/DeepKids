@@ -36,7 +36,8 @@
    "perspectives": [],
    "one_view": "Galileo showed in 1638 CE that the forward and downward movements of a thrown ball do not disturb each other. This has been measured countless times and is agreed.",
    "art": "A table edge with two balls leaving it at the same moment, one dropping straight down and one curving forward, shown at four equal times with dotted level lines joining each pair.",
-   "context": "This card gives the idea behind every throw: two movements that do not disturb each other."
+   "context": "This card gives the idea behind every throw: two movements that do not disturb each other.",
+   "tier": "req"
   },
   {
    "concept": "With the two movements, you can work out how far a throw goes",
@@ -51,7 +52,8 @@
    "perspectives": [],
    "one_view": "This is a sum for a ball with no air, launched and landing at the same height. It is agreed mechanics, and the cards that follow say what changes in real throws.",
    "art": "A ball's path drawn as a curve with a forward arrow that stays the same length and an up-and-down arrow that shrinks, stops and grows, with 14 metres per second on each.",
-   "context": "This card works one throw through with numbers, so that the angle cards can be followed."
+   "context": "This card works one throw through with numbers, so that the angle cards can be followed.",
+   "tier": "req"
   },
   {
    "concept": "With no air, the best angle is 45 degrees, and two angles that add up to 90 go equally far",
@@ -67,7 +69,8 @@
    "perspectives": [],
    "one_view": "This is what the sums give for a ball with no air, thrown equally hard at every angle. Real throws differ, for reasons that are measured and agreed.",
    "art": "Five paths from the same spot, at 15, 30, 45, 60 and 75 degrees, with the 30 and 60 degree paths ending at the same mark.",
-   "context": "This card gives the best angle from the sums, and the trade-off that explains it."
+   "context": "This card gives the best angle from the sums, and the trade-off that explains it.",
+   "tier": "req"
   },
   {
    "concept": "Real throwers let go below 45 degrees, because of the height of the hand and the build of the body",
@@ -83,7 +86,8 @@
    "perspectives": [],
    "one_view": "That real best angles are below 45 degrees is measured and agreed. The exact angle depends on the thrower and the object.",
    "art": "A javelin thrower and a shot-putter, each with a protractor showing their release angle, and a dotted 45 degree line above them.",
-   "context": "This card says what the sum leaves out: the height of the hand and the build of a real body."
+   "context": "This card says what the sum leaves out: the height of the hand and the build of a real body.",
+   "tier": "rec"
   },
   {
    "concept": "Air slows a light ball a great deal, so a shuttlecock drops steeply while a cricket ball flies on",
@@ -99,7 +103,8 @@
    "perspectives": [],
    "one_view": "That air resistance shortens throws and flattens the best angle is measured. How much depends on the ball, and each sport's ball is designed with this in mind.",
    "art": "A shuttlecock leaving a racket as a long streak that falls steeply, and a cricket ball's path shown beside it with a flatter fall.",
-   "context": "This card adds air to the throw, and shows why light balls fly differently from heavy ones."
+   "context": "This card adds air to the throw, and shows why light balls fly differently from heavy ones.",
+   "tier": "opt"
   },
   {
    "concept": "Every object has a balance point, and in flight that point follows the smooth curve of a thrown ball",
@@ -115,7 +120,8 @@
    "perspectives": [],
    "one_view": "The balance point of any tumbling thing follows a smooth path when only gravity acts. The rule has no competing explanation.",
    "art": "A gilli drawn at six moments in a spinning flight with a smooth dotted arc through its middle, and a danda beside it.",
-   "context": "This card explains the balance point, which lets the rules of a thrown ball apply to sticks and to bodies."
+   "context": "This card explains the balance point, which lets the rules of a thrown ball apply to sticks and to bodies.",
+   "tier": "opt"
   },
   {
    "concept": "A long jumper is a thrown body, and she takes off at only about 20 degrees",
@@ -131,7 +137,8 @@
    "perspectives": [],
    "one_view": "The take-off angles of long jumpers have been measured many times and fall in a narrow range, so there is one account.",
    "art": "A long jumper in mid-air with a dotted curve from her balance point, a take-off angle of 20 degrees marked, and a sand pit below.",
-   "context": "This card applies the rules of a throw to a jumping body, and shows why a run-up lowers the best angle."
+   "context": "This card applies the rules of a throw to a jumping body, and shows why a run-up lowers the best angle.",
+   "tier": "rec"
   },
   {
    "concept": "A cricket ball can bend in three different ways: swing, drift and turn",
@@ -147,7 +154,8 @@
    "perspectives": [],
    "one_view": "The three bends are measured and named, and bowlers and scientists use the same three words.",
    "art": "A pitch from above with three paths from the bowler's end, one bending in the air from swing, one from drift and one changing direction at the bounce from turn.",
-   "context": "This card sorts the bends of a cricket ball by their causes."
+   "context": "This card sorts the bends of a cricket ball by their causes.",
+   "tier": "opt"
   },
   {
    "concept": "Swing: the seam makes the air cling longer to one side of the ball",
@@ -162,7 +170,8 @@
    "perspectives": [],
    "one_view": "The way a seam trips the layer of air and makes a ball swing was measured in wind tunnels and is agreed. The details of how it changes with speed are still studied.",
    "art": "A ball in flight with air streams over its two sides, a rough layer on the seam side clinging farther round and a smooth layer on the shiny side leaving early.",
-   "context": "This card explains swing, the bend of a fast bowler's ball, from its cause."
+   "context": "This card explains swing, the bend of a fast bowler's ball, from its cause.",
+   "tier": "rec"
   },
   {
    "concept": "Reverse swing: an old, rough ball bowled very fast swings the other way",
@@ -177,7 +186,8 @@
    "perspectives": [],
    "one_view": "Wind-tunnel tests have shown reverse swing and agree on its cause in outline. The exact speeds at which the swing changes direction depend on the ball and are still measured.",
    "art": "Two views of a ball from above with air streaming past: a new ball swinging towards its seam side, and an old ball with one rough side swinging the opposite way.",
-   "context": "This card explains reverse swing, which surprised batters and was explained by scientists only later."
+   "context": "This card explains reverse swing, which surprised batters and was explained by scientists only later.",
+   "tier": "opt"
   },
   {
    "concept": "Does a cloudy, humid day help the ball to swing? Bowlers say yes, and tests have not shown it",
@@ -200,7 +210,8 @@
     }
    ],
    "art": "A grey sky over a pitch with a bowler running in, and a small question mark beside a cloud, a ball and a thermometer.",
-   "context": "This card says honestly that a belief held by many players has not been shown by tests."
+   "context": "This card says honestly that a belief held by many players has not been shown by tests.",
+   "tier": "opt"
   },
   {
    "concept": "A spinning ball drifts in the air, and then turns where it lands",
@@ -216,7 +227,8 @@
    "perspectives": [],
    "one_view": "That a spinning ball drifts, and that it grips and turns at the pitch, is measured. The size of the drift for a given spin is still studied with high-speed cameras.",
    "art": "A spinner's hand flicking a ball with a curved arrow for spin, a path that drifts and a bounce that turns the other way, with a carrom striker beside it.",
-   "context": "This card explains drift and turn, the two bends that come from spin."
+   "context": "This card explains drift and turn, the two bends that come from spin.",
+   "tier": "rec"
   },
   {
    "concept": "Friction is the grip between two surfaces, and a grip number says how strong it is",
@@ -231,7 +243,8 @@
    "perspectives": [],
    "one_view": "The friction rule is a rule of thumb found by measuring. It was written down by Guillaume Amontons in 1699 CE and it works well for most dry surfaces. Why surfaces grip, down at the scale of atoms, is still studied.",
    "art": "A book on a table being pushed by a hand through a spring balance reading 4 newtons, with the book's weight marked as 10 newtons and the sum 4 divided by 10 written beside it.",
-   "context": "This card explains friction and the grip number, which the cards on running and turning use."
+   "context": "This card explains friction and the grip number, which the cards on running and turning use.",
+   "tier": "req"
   },
   {
    "concept": "The ground's grip is the only forward push on a runner, so grip limits how fast she can start",
@@ -247,7 +260,8 @@
    "perspectives": [],
    "one_view": "That friction limits how fast a runner can accelerate follows from the friction law. The real push is more complicated, since a runner pushes harder than her weight.",
    "art": "A sprinter at the start with a backward arrow on the shoe and a forward arrow on the runner, and a grip number marked on the track.",
-   "context": "This card shows that friction is the force that starts a runner, with numbers."
+   "context": "This card shows that friction is the force that starts a runner, with numbers.",
+   "tier": "req"
   },
   {
    "concept": "Turning needs sideways grip, so a faster runner needs a wider bend",
@@ -263,7 +277,8 @@
    "perspectives": [],
    "one_view": "The turning rule follows from friction and is measured on tracks and on fields. The way kho-kho uses the pole is part of its rules.",
    "art": "A runner on a curved path with a sideways arrow from the ground, and a kho-kho chaser swinging round a pole in the middle of a lane.",
-   "context": "This card shows that grip is needed to turn, and gives numbers for the tightest bend."
+   "context": "This card shows that grip is needed to turn, and gives numbers for the tightest bend.",
+   "tier": "rec"
   },
   {
    "concept": "Each sport sets its grip: spikes, bare feet and mats add grip, and carrom powder removes it",
@@ -279,7 +294,8 @@
    "perspectives": [],
    "one_view": "That sports tune grip to their needs is agreed, and the friction rule behind it is the same in every sport.",
    "art": "A row of surfaces and players: spiked shoes on a track, bare feet on a kabaddi mat, a yoga mat and a powdered carrom board, with a grip bar for each.",
-   "context": "This card shows that one sport wants high friction and another wants low friction."
+   "context": "This card shows that one sport wants high friction and another wants low friction.",
+   "tier": "rec"
   },
   {
    "concept": "Modern running shoes add spring as well as grip, and people argue about whether that is fair",
@@ -307,7 +323,8 @@
     }
    ],
    "art": "A thick-soled road shoe cut open to show foam and a plate, beside a bare foot and a spiked track shoe.",
-   "context": "This card shows that grip is only one job of a shoe, and that the question of fairness is open."
+   "context": "This card shows that grip is only one job of a shoe, and that the question of fairness is open.",
+   "tier": "opt"
   },
   {
    "concept": "A kite stays up when the forces on it balance",
@@ -323,7 +340,8 @@
    "perspectives": [],
    "one_view": "The balance of forces on a steady kite follows the same agreed rules as any balanced forces. The numbers here are round ones chosen for the example.",
    "art": "A kite with arrows for lift, wind push, weight and string, and a child at the end of a plain thread, with a bird flying clear.",
-   "context": "This card shows balanced forces in a game that many families in India play, and says how to play it safely."
+   "context": "This card shows balanced forces in a game that many families in India play, and says how to play it safely.",
+   "tier": "rec"
   },
   {
    "concept": "Steadiness comes from a low, wide stance in kabaddi, and from small, constant corrections in yoga",
@@ -339,7 +357,8 @@
    "perspectives": [],
    "one_view": "The base-and-balance-point rule is mechanics, with no competing view. The Yoga Sutra gives a way of living the same idea, not a physics claim.",
    "art": "A kabaddi defender in a low wide stance beside a person in tree pose, each with a plumb line from the balance point to the base.",
-   "context": "This card links balance to a contact sport and to yoga."
+   "context": "This card links balance to a contact sport and to yoga.",
+   "tier": "opt"
   },
   {
    "concept": "Different sports reward different bodies, so no one kind of body is the right one",
@@ -355,7 +374,8 @@
    "perspectives": [],
    "one_view": "That different sports reward different body shapes is measured. Training, coaching and chance also matter, and no one shape guarantees success.",
    "art": "Five athletes in different sports of different heights and shapes, a boxer, a gymnast, a kabaddi player, a javelin thrower and a seated thrower, side by side.",
-   "context": "This card says plainly that the physics of sport does not point to one right body."
+   "context": "This card says plainly that the physics of sport does not point to one right body.",
+   "tier": "rec"
   },
   {
    "concept": "Players found the best methods by trying, and the sums came later",
@@ -383,7 +403,8 @@
     }
    ],
    "art": "A coach and a physicist standing on either side of an athlete mid-jump, one holding a stopwatch and one a notebook with a curve.",
-   "context": "This card asks which comes first, the doing or the sum, and shows that each helps the other."
+   "context": "This card asks which comes first, the doing or the sum, and shows that each helps the other.",
+   "tier": "opt"
   }
  ],
  "agreed": [

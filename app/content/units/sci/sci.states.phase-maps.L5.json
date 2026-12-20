@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "The three states of water and the particle picture of each are measured and agreed. The lesson on solids, liquids and gases shows the evidence.",
    "art": "Three small boxes of dots: a neat grid labelled ice, a loose jumble labelled liquid water and a few far-apart flying dots labelled vapour, with a steamer whose white cloud is labelled tiny drops.",
-   "context": "This card makes sure of the three states and of the word vapour, which every later card uses."
+   "context": "This card makes sure of the three states and of the word vapour, which every later card uses.",
+   "tier": "opt"
   },
   {
    "concept": "The air pushes on everything, and it pushes less the higher you climb",
@@ -58,7 +59,8 @@
     }
    ],
    "art": "A tall column of air over a seashore and a shorter column over a mountain top, with 101 written at the shore, 66 at a town marked Leh and 32 at a peak.",
-   "context": "This card explains pressure and gives the air's push at four places. Pressure is one of the two directions of the map in this lesson."
+   "context": "This card explains pressure and gives the air's push at four places. Pressure is one of the two directions of the map in this lesson.",
+   "tier": "req"
   },
   {
    "concept": "Two numbers decide the state of water: how hot it is and how hard it is pushed. A phase map shows both at once",
@@ -73,7 +75,8 @@
    "perspectives": [],
    "one_view": "The idea of a phase map is agreed, and the maps are measured. How the map was built, and by whom, is told along the way and in the discovery story.",
    "art": "A blank square with temperature written along the bottom and pressure up the side, and a single red dot labelled water boils at 100 degrees at sea level.",
-   "context": "This card introduces the map, so that every later card can say where on it something happens."
+   "context": "This card introduces the map, so that every later card can say where on it something happens.",
+   "tier": "req"
   },
   {
    "concept": "The map of water has three regions, and on the lines between them two states sit side by side",
@@ -88,7 +91,8 @@
    "perspectives": [],
    "one_view": "The regions and lines of water's map have been measured many times and are agreed.",
    "art": "The map with three tinted regions labelled ice, liquid and vapour, three lines labelled melting, boiling and ice to vapour, and a finger tracing straight across at sea-level pressure.",
-   "context": "This card names the regions and lines of the map, so that later cards can say which one they are about."
+   "context": "This card names the regions and lines of the map, so that later cards can say which one they are about.",
+   "tier": "req"
   },
   {
    "concept": "Liquid water has a push of its own, and that push grows quickly as the water gets hotter",
@@ -111,7 +115,8 @@
     }
    ],
    "art": "A closed bottle half full of water drawn twice, cool and hot, with a few dots above the cool water and many above the hot, and a curve beside them rising steeply from 2.3 to 101.",
-   "context": "This card explains vapour pressure, the water's own push, before the lesson uses it to explain boiling."
+   "context": "This card explains vapour pressure, the water's own push, before the lesson uses it to explain boiling.",
+   "tier": "req"
   },
   {
    "concept": "Water boils when its own push becomes as strong as the push on it from outside",
@@ -126,7 +131,8 @@
    "perspectives": [],
    "one_view": "This account of boiling is measured and agreed. Engineers' steam tables list the matching temperature for every pressure.",
    "art": "A pot with one bubble drawn large: arrows pushing outward from inside the bubble and arrows pressing in from the water, with the air pressing down on the surface above.",
-   "context": "This card says what boiling is: a match between two pushes. The rest of the boiling line follows from it."
+   "context": "This card says what boiling is: a match between two pushes. The rest of the boiling line follows from it.",
+   "tier": "req"
   },
   {
    "concept": "On a mountain the air pushes less, so water boils at a lower temperature: 100 degrees in Chennai, about 88 in Leh",
@@ -149,7 +155,8 @@
     }
    ],
    "art": "A line of five mountains with a pot on each: Chennai, Bengaluru, Ooty, Leh and Everest, each labelled with its height and its boiling point.",
-   "context": "This card follows the boiling line down the map, from the seashore to the top of the world."
+   "context": "This card follows the boiling line down the map, from the seashore to the top of the world.",
+   "tier": "req"
   },
   {
    "concept": "There are two ways to reach boiling: heat the water, or lower the pressure. So cold water can boil",
@@ -172,7 +179,8 @@
     }
    ],
    "art": "The map with two arrows from one dot to the boiling line: one pointing right and labelled heat it, and one pointing down and labelled lower the pressure.",
-   "context": "This card shows that heat is only one of two ways to boil water, which is why the map needs two directions."
+   "context": "This card shows that heat is only one of two ways to boil water, which is why the map needs two directions.",
+   "tier": "rec"
   },
   {
    "concept": "Push harder on water and it stays liquid far above 100 degrees: the pressure cooker and the deep sea",
@@ -195,7 +203,8 @@
     }
    ],
    "art": "The boiling line climbing from 100 degrees at sea-level pressure, with a pressure cooker drawn at the 120 degree point and a sea-floor hot spring far up the line.",
-   "context": "This card follows the boiling line up the map, the opposite direction from the mountain."
+   "context": "This card follows the boiling line up the map, the opposite direction from the mountain.",
+   "tier": "req"
   },
   {
    "concept": "Ice melts at very nearly 0 degrees at every ordinary pressure, and squeezing lowers its melting point a little",
@@ -218,7 +227,8 @@
     }
    ],
    "art": "The melting line as a nearly upright line leaning slightly left for water, and a second dotted line leaning right labelled most other substances.",
-   "context": "This card follows the melting line, and shows how water's odd habit of growing as it freezes appears on the map."
+   "context": "This card follows the melting line, and shows how water's odd habit of growing as it freezes appears on the map.",
+   "tier": "rec"
   },
   {
    "concept": "The triple point is the one spot where ice, liquid water and vapour all stay together",
@@ -233,7 +243,8 @@
    "perspectives": [],
    "one_view": "The triple point of water is measured and agreed. Measurement laboratories in many countries keep such tubes and compare them, and they match to a tiny part of a thousandth of a degree.",
    "art": "A sealed glass tube on a stand with ice at the bottom, a little water on top of the ice and vapour above, and a tiny thermometer reading 0.01.",
-   "context": "This card names the one spot where all three states meet, and tells why it was once used to define the kelvin."
+   "context": "This card names the one spot where all three states meet, and tells why it was once used to define the kelvin.",
+   "tier": "rec"
   },
   {
    "concept": "Below the triple-point pressure there is no liquid water at all, and ice turns straight into vapour",
@@ -256,7 +267,8 @@
     }
    ],
    "art": "An ice cube drawn three times in a freezer, smaller each time, with arrows of vapour going to frost on the freezer wall.",
-   "context": "This card shows what happens on the lowest strip of the map, and why a freezer slowly dries what is in it."
+   "context": "This card shows what happens on the lowest strip of the map, and why a freezer slowly dries what is in it.",
+   "tier": "rec"
   },
   {
    "concept": "Every substance has its own map. Carbon dioxide's triple point is above the air's pressure, so dry ice never melts",
@@ -271,7 +283,8 @@
    "perspectives": [],
    "one_view": "The map of carbon dioxide is measured and agreed. This card adds only that each substance has a map of its own.",
    "art": "Two small maps side by side: water, with the triple point far below the line of the air's pressure, and carbon dioxide, with the triple point above that line.",
-   "context": "This card shows that the map belongs to the substance, so dry ice and water ice behave differently in the same room."
+   "context": "This card shows that the map belongs to the substance, so dry ice and water ice behave differently in the same room.",
+   "tier": "opt"
   },
   {
    "concept": "The air on Mars pushes about as weakly as water's triple point, so liquid water cannot last there",
@@ -294,7 +307,8 @@
     }
    ],
    "art": "The map with a band at the Earth's sea-level pressure high up and a band for Mars passing just above the triple point, and a cup of ice on a red plain.",
-   "context": "This card puts a planet on the map, and shows that air pressure decides whether a world can have liquid water on its surface."
+   "context": "This card puts a planet on the map, and shows that air pressure decides whether a world can have liquid water on its surface.",
+   "tier": "opt"
   },
   {
    "concept": "The boiling line has an end, called the critical point. Beyond it, liquid and gas are no longer two different things",
@@ -321,7 +335,8 @@
     }
    ],
    "art": "The map with the boiling line ending in a dot labelled critical point, and a looping arrow that starts in the liquid region, passes above the dot and ends in the vapour region without crossing the line.",
-   "context": "This card shows that the line between liquid and gas has an end, and that around the end the difference between them fades away."
+   "context": "This card shows that the line between liquid and gas has an end, and that around the end the difference between them fades away.",
+   "tier": "rec"
   },
   {
    "concept": "In a region you may change both numbers freely. On a line you may change only one. At the triple point, neither",
@@ -344,7 +359,8 @@
     }
    ],
    "art": "Three small panels: a coloured region with two sliders beside it, a line with one slider and a dot with none.",
-   "context": "This card explains why the map has regions, lines and one point, by counting the free choices at each."
+   "context": "This card explains why the map has regions, lines and one point, by counting the free choices at each.",
+   "tier": "rec"
   },
   {
    "concept": "The map says which form is steady. It does not say how fast a change will happen, and that is why diamonds last",
@@ -359,7 +375,8 @@
    "perspectives": [],
    "one_view": "Carbon's map and the slowness of diamond's change are measured and agreed. Glass and honey that has not yet turned grainy are other things that stay in a form the map does not favour.",
    "art": "A small map of carbon with a graphite region at low pressure and a diamond region at high pressure, and a diamond ring drawn in the graphite region with a dotted arrow towards graphite.",
-   "context": "This card shows that a phase map tells what is steady in the end and not how quickly a change happens."
+   "context": "This card shows that a phase map tells what is steady in the end and not how quickly a change happens.",
+   "tier": "opt"
   },
   {
    "concept": "Helium's map has no triple point: even at the coldest cold it stays liquid unless squeezed hard",
@@ -382,7 +399,8 @@
     }
    ],
    "art": "A map for helium with a gas region, a liquid region reaching all the way down the cold edge, and a solid region only at the top, with no spot where all three touch.",
-   "context": "This card gives a map with a missing piece, which shows that the triple point is not found for every substance."
+   "context": "This card gives a map with a missing piece, which shows that the triple point is not found for every substance.",
+   "tier": "opt"
   },
   {
    "concept": "A living body is mostly water that must stay liquid, so every body has to stay on the liquid part of the map",
@@ -397,7 +415,8 @@
    "perspectives": [],
    "one_view": "The vapour pressure of water at 37 degrees is measured and agreed. The limit is named after Harry Armstrong, a doctor who studied the safety of pilots in the 1930s and 1940s.",
    "art": "The liquid part of the map shaded blue with a dot at 37 degrees and sea-level pressure labelled you, and an arrow going down from it to the boiling line labelled 19 kilometres up.",
-   "context": "This card places the living body on the map, and gives the edge that a human body must not cross."
+   "context": "This card places the living body on the map, and gives the edge that a human body must not cross.",
+   "tier": "opt"
   },
   {
    "concept": "Some living beings live at the very edges of the liquid region: beside boiling-hot sea vents, under frozen lakes, even dried out completely",
@@ -420,7 +439,8 @@
     }
    ],
    "art": "The liquid region of the map with small pictures at its edges: microbes at a hot vent at the upper right, a fish under ice at the left edge and a curled tardigrade outside the region with a question mark.",
-   "context": "This card shows how far living beings reach across the map, and where our knowledge of their limits ends."
+   "context": "This card shows how far living beings reach across the map, and where our knowledge of their limits ends.",
+   "tier": "opt"
   },
   {
    "concept": "Engineers pick the part of the map they need: hot water under pressure, cold boiling, or ice turning to vapour",
@@ -435,7 +455,8 @@
    "perspectives": [],
    "one_view": "These uses are standard engineering. They differ only in which part of the map each one works in.",
    "art": "Four small pictures placed on a faint map: a hospital steriliser high up, a sugar pan low down, a freeze-dryer on the lowest strip and a power station beyond the end of the boiling line.",
-   "context": "This card connects each part of the map to a machine that works there every day."
+   "context": "This card connects each part of the map to a machine that works there every day.",
+   "tier": "opt"
   },
   {
    "concept": "Beyond the critical point, is there still a faint border between liquid-like and gas-like? Scientists disagree",
@@ -458,7 +479,8 @@
     }
    ],
    "art": "The top end of the map with the boiling line stopping at the critical point and a faint dotted line carrying on beyond it, with a question mark over it.",
-   "context": "This card gives a question about the map that is still open: whether liquid and gas are truly different or only named differently."
+   "context": "This card gives a question about the map that is still open: whether liquid and gas are truly different or only named differently.",
+   "tier": "opt"
   },
   {
    "concept": "Older accounts of how things change form: five elements in India, four in Greece and five phases in China",
@@ -485,7 +507,8 @@
     }
    ],
    "art": "Three panels in the style of old manuscripts: five elements in a ring for India, four elements on a square of qualities for Greece, and five phases on a circle for China.",
-   "context": "This card shows how people described changes of form before anyone measured them, so that their views can be set beside the map."
+   "context": "This card shows how people described changes of form before anyone measured them, so that their views can be set beside the map.",
+   "tier": "opt"
   }
  ],
  "agreed": [

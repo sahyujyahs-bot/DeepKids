@@ -42,7 +42,8 @@
     }
    ],
    "art": "A potter shaping a clay cupboard, with a family beside him describing their kitchen, and vegetables on a shelf inside the clay.",
-   "context": "This card says that designing begins before any drawing, with people and what they need."
+   "context": "This card says that designing begins before any drawing, with people and what they need.",
+   "tier": "req"
   },
   {
    "concept": "Engineers work in a loop called the design cycle: ask, imagine, plan, build, test, improve, and round again",
@@ -65,7 +66,8 @@
     }
    ],
    "art": "Six boxes in a circle joined by arrows: ask, imagine, plan, build, test, improve, with a dotted arrow from test back to ask.",
-   "context": "This card lays out the whole loop, so that each later card can be placed on it."
+   "context": "This card lays out the whole loop, so that each later card can be placed on it.",
+   "tier": "req"
   },
   {
    "concept": "Write down what the design must do and what limits it, using numbers",
@@ -80,7 +82,8 @@
    "perspectives": [],
    "one_view": "Writing criteria and constraints before building is standard practice in every branch of engineering. People differ on who should write them, which a later card takes up.",
    "art": "A checklist with three ticked boxes, 25 centimetres tall, holds 100 grams, survives a nudge, beside one sheet of paper and a strip of tape marked 40 centimetres.",
-   "context": "This card turns a need into a list that can be measured, so that a test can answer yes or no."
+   "context": "This card turns a need into a list that can be measured, so that a test can answer yes or no.",
+   "tier": "req"
   },
   {
    "concept": "Think of many ideas before building any, and score each one against the needs",
@@ -95,7 +98,8 @@
    "perspectives": [],
    "one_view": "Scoring tables are a common tool in design and are plain arithmetic. What the marks leave out is the subject of the card on what counts most.",
    "art": "A table with three sketches down the side, a thin tube, a tube with a base and a cone, three columns of marks and a total for each.",
-   "context": "This card gives a fair way to choose among ideas."
+   "context": "This card gives a fair way to choose among ideas.",
+   "tier": "req"
   },
   {
    "concept": "Change what counts most, and a different idea wins. So someone has to decide what counts",
@@ -118,7 +122,8 @@
     }
    ],
    "art": "The same scoring table drawn twice, once with plain totals and the tube with a base circled, and once with the upright column tripled and the cone circled.",
-   "context": "This card shows that choosing a design depends on what people decide is important."
+   "context": "This card shows that choosing a design depends on what people decide is important.",
+   "tier": "opt"
   },
   {
    "concept": "A prototype is a quick, cheap trial version made to answer one question",
@@ -133,7 +138,8 @@
    "perspectives": [],
    "one_view": "Making cheap trial versions is accepted across every kind of making, from cookery to spacecraft. Makers differ only in how rough they let a first trial be.",
    "art": "A tailor pinning a plain cotton trial blouse on a customer, with folded silk waiting on the table, and beside them a paper stand with a katori on top.",
-   "context": "This card says the first version is a question, and cheap versions let you ask many questions."
+   "context": "This card says the first version is a question, and cheap versions let you ask many questions.",
+   "tier": "req"
   },
   {
    "concept": "Test until the design fails, do it three times, and trust the weakest result",
@@ -148,7 +154,8 @@
    "perspectives": [],
    "one_view": "Testing to failure and working from the weakest result is standard in engineering. Real products add a further safety margin on top.",
    "art": "Three tubes loaded with 4, 5 and 3 katoris, the third crumpled near its base, and a note with an arrow pointing to the crumple.",
-   "context": "This card says how to read a test: go by the weakest result, and study where the failure began."
+   "context": "This card says how to read a test: go by the weakest result, and study where the failure began.",
+   "tier": "req"
   },
   {
    "concept": "A rolled tube is far stiffer than the same paper lying flat, because the paper is moved away from the middle",
@@ -163,7 +170,8 @@
    "perspectives": [],
    "one_view": "That a tube is stiff for its weight is measured and agreed. Galileo wrote about hollow bones and hollow stalks in his book Two New Sciences in 1638.",
    "art": "A flat strip of paper sagging under a katori, and the same paper rolled into a tube holding the katori up, with a dotted line down the tube's middle.",
-   "context": "This card explains why a tube is a strong shape for a stand, before the lesson asks what the tube still lacks."
+   "context": "This card explains why a tube is a strong shape for a stand, before the lesson asks what the tube still lacks.",
+   "tier": "req"
   },
   {
    "concept": "Every object has a balance point, and a heavy load on top lifts that point higher",
@@ -186,7 +194,8 @@
     }
    ],
    "art": "A ruler balanced level on a fingertip with a dot marked above the finger, and a tube drawn twice: alone with a dot halfway up, and with a katori on top and the dot near the top.",
-   "context": "This card explains the balance point, which the next card uses to work out when a stand falls."
+   "context": "This card explains the balance point, which the next card uses to work out when a stand falls.",
+   "tier": "req"
   },
   {
    "concept": "A stand falls when its balance point passes beyond the edge of its base. The tilt at which that happens is the tipping angle",
@@ -201,7 +210,8 @@
    "perspectives": [],
    "one_view": "The tipping angle follows from the shape and weight of a stand. It is geometry, and no other account of it is in use.",
    "art": "A tall tube shown upright and then tilted, with a dotted string and weight hanging from its balance point, the string just touching the edge of the base, and 13 degrees marked.",
-   "context": "This card gives a number for how easily a stand falls, so that changes to the design can be compared."
+   "context": "This card gives a number for how easily a stand falls, so that changes to the design can be compared.",
+   "tier": "req"
   },
   {
    "concept": "A wider base lets the stand lean much further before it falls: from about 13 degrees to about 27",
@@ -216,7 +226,8 @@
    "perspectives": [],
    "one_view": "That a wider base resists tipping is geometry and is agreed. A base on a real table can still slide, which the card on copies takes up.",
    "art": "A plain tube tipping at 13 degrees beside the same tube on a wide card base tipping at 27 degrees, and a third tube with four feet folded out tipping at 30 degrees.",
-   "context": "This card gives the main finding of the lesson in numbers: add a base and the tube stands."
+   "context": "This card gives the main finding of the lesson in numbers: add a base and the tube stands.",
+   "tier": "opt"
   },
   {
    "concept": "A lower balance point also makes a stand hard to topple: weight at the bottom works even without a wide base",
@@ -231,7 +242,8 @@
    "perspectives": [],
    "one_view": "This follows from the same geometry as the wide base and is agreed. Which tool to use depends on the space, the materials and what the stand must carry.",
    "art": "A narrow tube with a layer of rice at the bottom tilted far over at 53 degrees, with its balance point marked low, beside a round-bottomed Thanjavur doll rocking.",
-   "context": "This card gives the second tool for stability, a low balance point, for when the base cannot be wide."
+   "context": "This card gives the second tool for stability, a low balance point, for when the base cannot be wide.",
+   "tier": "rec"
   },
   {
    "concept": "A tree's roots widen the base and also grip the soil, and different trees do this in different ways",
@@ -254,7 +266,8 @@
     }
    ],
    "art": "Three trees side by side with their roots shown: a coconut palm with a mat of thin roots, a banyan with pillar roots and a mangrove on stilt roots, each with the width of the base marked.",
-   "context": "This card shows how living trees solve the same problem as the paper stand. Roots do one job more than a card base does."
+   "context": "This card shows how living trees solve the same problem as the paper stand. Roots do one job more than a card base does.",
+   "tier": "opt"
   },
   {
    "concept": "A thin tube fails by folding at one spot. Rings across the tube prevent this, as the nodes of bamboo do",
@@ -269,7 +282,8 @@
    "perspectives": [],
    "one_view": "That the nodes stiffen bamboo against buckling is well studied. How much each node adds depends on the kind of bamboo and the spacing of the nodes.",
    "art": "A paper tube crumpling at one spot under a stack of katoris, a second tube with three tape rings standing firm, and a bamboo stem cut open to show the solid walls at its nodes.",
-   "context": "This card adds a second idea taken from a plant: walls across a tube, which stop the tube from folding."
+   "context": "This card adds a second idea taken from a plant: walls across a tube, which stop the tube from folding.",
+   "tier": "rec"
   },
   {
    "concept": "Corrugated cardboard is a sheet built from rows of small arches, which is why a light box can carry a heavy load",
@@ -284,7 +298,8 @@
    "perspectives": [],
    "one_view": "How corrugated board gets its stiffness is measured and agreed. It was first patented as a packing material in the 1870s.",
    "art": "The cut edge of a carton, enlarged, with the wavy layer coloured between two flat layers and small arrows showing a load pressing down on the arches.",
-   "context": "This card shows one clever way engineers have used the tube idea: many small tubes joined into a sheet."
+   "context": "This card shows one clever way engineers have used the tube idea: many small tubes joined into a sheet.",
+   "tier": "opt"
   },
   {
    "concept": "Paper has a hidden direction, called the grain, and a tube rolled the right way is stiffer",
@@ -299,7 +314,8 @@
    "perspectives": [],
    "one_view": "The grain of machine-made paper is measured and agreed, and printers and bookbinders check it for every job.",
    "art": "A strip of newspaper torn two ways, one tear straight and one ragged, and two paper tubes with fine lines drawn along one and around the other.",
-   "context": "This card shows that a material has properties a designer has to find out, and how to find one of them."
+   "context": "This card shows that a material has properties a designer has to find out, and how to find one of them.",
+   "tier": "opt"
   },
   {
    "concept": "In Meghalaya, people grow bridges from the living roots of fig trees, and each bridge is finished by a later generation",
@@ -322,7 +338,8 @@
     }
    ],
    "art": "A bridge of thick, knotted roots arching over a stream in green forest, with a woman tying a young root along a bamboo frame.",
-   "context": "This card shows a design made together with a living tree, in which the lesson's roots and tubes meet."
+   "context": "This card shows a design made together with a living tree, in which the lesson's roots and tubes meet.",
+   "tier": "opt"
   },
   {
    "concept": "To borrow an idea from a living being, designers watch, ask why it works, name the plain idea, and test it in their own material",
@@ -345,7 +362,8 @@
     }
    ],
    "art": "Four boxes in a row: an eye looking at a banyan, a question mark, a speech bubble saying spread the base wide, and a hand testing a paper tube on a card base.",
-   "context": "This card gives a plain method for borrowing from living beings, using this lesson's own stand as the example."
+   "context": "This card gives a plain method for borrowing from living beings, using this lesson's own stand as the example.",
+   "tier": "opt"
   },
   {
    "concept": "A copy keeps one idea and may miss the other jobs the living part does, so each job needs its own test",
@@ -368,7 +386,8 @@
     }
    ],
    "art": "A paper tube on a card base sliding down a tilted board, beside a tree on a slope with roots reaching down into the ground.",
-   "context": "This card warns that borrowing one idea from a living being does not bring the being's other abilities with it."
+   "context": "This card warns that borrowing one idea from a living being does not bring the being's other abilities with it.",
+   "tier": "rec"
   },
   {
    "concept": "Every design is a trade: more of one good thing means less of another. Tight limits can lead to better ideas",
@@ -383,7 +402,8 @@
    "perspectives": [],
    "one_view": "That every design involves trade-offs is accepted by all designers. How to weigh one quality against another is a question of values, which the last card takes up.",
    "art": "A see-saw with the word strong on one end and light on the other, and a small spacecraft looping round the Earth several times before heading for Mars.",
-   "context": "This card says no design is best at everything, and gives an Indian example of a tight limit leading to a clever plan."
+   "context": "This card says no design is best at everything, and gives an Indian example of a tight limit leading to a clever plan.",
+   "tier": "opt"
   },
   {
    "concept": "A failure tells a designer exactly what to fix: a lost Moon lander led to one that landed",
@@ -406,7 +426,8 @@
     }
    ],
    "art": "Two Moon landers: one tilted in the dust with a question mark above it, one standing upright, and between them a notebook page listing legs, fuel and software.",
-   "context": "This card shows the whole loop of test, fail, learn and rebuild, at the scale of a national mission."
+   "context": "This card shows the whole loop of test, fail, learn and rebuild, at the scale of a national mission.",
+   "tier": "rec"
   },
   {
    "concept": "Bodies and lives differ, so a design for everyone has to be made with the people who will use it",
@@ -429,7 +450,8 @@
     }
    ],
    "art": "A pavement with a sloped kerb cut and four people using it: a wheelchair user, a person pushing a pram, a vendor with a handcart and a child with a trolley bag.",
-   "context": "This card says that every design has many kinds of users, and that the reliable way to learn their needs is to work with them."
+   "context": "This card says that every design has many kinds of users, and that the reliable way to learn their needs is to work with them.",
+   "tier": "opt"
   },
   {
    "concept": "People disagree about what makes a design good: local materials, quick clever fixes, or simple things that last",
@@ -460,7 +482,8 @@
     }
    ],
    "art": "Four small drawings in a row: a brick wall with patterned gaps, a cycle rickshaw with a wire repair, a steel tiffin carrier and a plain radio.",
-   "context": "This card shows that people disagree about what makes a design good, and that the disagreement is about values."
+   "context": "This card shows that people disagree about what makes a design good, and that the disagreement is about values.",
+   "tier": "opt"
   }
  ],
  "agreed": [

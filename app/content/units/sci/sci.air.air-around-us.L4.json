@@ -120,7 +120,8 @@
     "A closed bottle taken to a hill station swells or squashes because the air outside pushes differently there."
    ],
    "art": "A flat card in the air with arrows pushing on it from above, below and both sides, all the same length.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "How big the push is: about 1 kilogram on each square centimetre",
@@ -133,7 +134,8 @@
     "The push on a postcard is about 150 kilograms on each side."
    ],
    "art": "A child's flat hand with a label that says 70 square centimetres, and a big sack of rice beside it marked 70 kilograms.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Why we do not notice the push",
@@ -146,7 +148,8 @@
     "A fish in the deep sea does not notice the huge push of water on her, because her body pushes back."
    ],
    "art": "A child standing with arrows pointing inwards on the skin and arrows of the same size pointing outwards from inside the body.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Why a card holds the water in an upside-down glass",
@@ -159,7 +162,8 @@
     "A drinks tin with one hole in the top pours slowly and in jerks, and with two holes it pours smoothly."
    ],
    "art": "A glass upside down with a card, an upward arrow of air as long as a ruler and a tiny downward arrow of water.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Nothing sucks: suction is a push from the side that has more air",
@@ -172,7 +176,8 @@
     "A dropper fills when you squeeze it, put it in water, and let go."
    ],
    "art": "A straw in a glass of juice with a big arrow pushing down on the juice in the glass, and nothing pushing on the juice inside the straw.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Air pressure falls as you go up",
@@ -185,7 +190,8 @@
     "Cooking takes longer high in the hills, because water boils at a lower temperature there."
    ],
    "art": "A mountain with three labels, sea level, halfway up and the top, and air particles getting fewer on the way up.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "How far air can lift water: about ten metres",
@@ -198,7 +204,8 @@
     "An India Mark II pump has its cylinder deep down so it can work from much deeper."
    ],
    "art": "Two tubes side by side, one with water 10 metres high and one with silver mercury 76 centimetres high, both standing in open dishes.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Pressure at the level of particles",
@@ -211,7 +218,8 @@
     "A pressure cooker raises the push inside, so water boils at a higher temperature."
    ],
    "art": "Two boxes of flying particles, one with a few and one with many, with longer arrows on the walls of the box with many.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "How a siphon works",
@@ -233,7 +241,8 @@
      "who": "The chain explanation, supported by some physicists who tested siphons at low pressure",
      "explanation": "The water in the tube acts like a chain, because its particles stick to each other. The longer, heavier side of the chain falls down and pulls the rest after it. Some experiments report siphons running at much lower pressure, which suggests that air pressure is not what drives them. Others, such as Richert and Binder in 2011, tested this and found that pressure still matters."
     }
-   ]
+   ],
+   "tier": "opt"
   }
  ],
  "agreed": [

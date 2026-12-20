@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "The sizes, distances and temperatures are measured by spacecraft and are agreed.",
    "art": "Venus, Earth and Mars drawn to scale in a row with a thermometer beside each reading 465, 15 and minus 60 degrees Celsius.",
-   "context": "This card sets the puzzle of the lesson: three similar planets with three very different surfaces."
+   "context": "This card sets the puzzle of the lesson: three similar planets with three very different surfaces.",
+   "tier": "req"
   },
   {
    "concept": "Some gases let sunlight in and hold heat back, and this is called the greenhouse effect",
@@ -57,7 +58,8 @@
     }
    ],
    "art": "A cut-away of ground and sky: yellow arrows of sunlight coming down to the ground, red wavy arrows of infrared going up, and some of the red arrows turned back down by small molecules labelled carbon dioxide and water vapour.",
-   "context": "This card explains how a small amount of certain gases keeps a planet's surface hot, with the Earth's own numbers."
+   "context": "This card explains how a small amount of certain gases keeps a planet's surface hot, with the Earth's own numbers.",
+   "tier": "req"
   },
   {
    "concept": "Venus has so much carbon dioxide that its ground is hotter than a kitchen oven can reach",
@@ -72,7 +74,8 @@
    "perspectives": [],
    "one_view": "The temperature, pressure and make-up of Venus's air were measured by landers and are not disputed.",
    "art": "A squat metal lander on a dim orange rocky plain under a thick yellow sky, with a thermometer reading 465 degrees Celsius.",
-   "context": "This card describes Venus today and how people learned that its thick carbon dioxide air makes it so hot."
+   "context": "This card describes Venus today and how people learned that its thick carbon dioxide air makes it so hot.",
+   "tier": "req"
   },
   {
    "concept": "Heat that makes more of the gas that traps heat can run away",
@@ -87,7 +90,8 @@
    "perspectives": [],
    "one_view": "The physics of the runaway loop is accepted, and the heavy hydrogen shows that water was lost. How much water Venus had, and when, is argued in the next card.",
    "art": "A circle of three arrows: 'hotter sea' to 'more water vapour' to 'more heat trapped' and back, with small hydrogen atoms drifting off the top of the picture into space.",
-   "context": "This card explains the feedback loop that is thought to have turned Venus into a furnace."
+   "context": "This card explains the feedback loop that is thought to have turned Venus into a furnace.",
+   "tier": "rec"
   },
   {
    "concept": "Did Venus ever have oceans? Scientists disagree",
@@ -110,7 +114,11 @@
     }
    ],
    "art": "Two versions of young Venus side by side: one with a bright cloud shade on the sunlit side and blue seas below, one wrapped in steam over glowing rock, with a question mark between them.",
-   "context": "This card gives the open argument about Venus's past: lost oceans, or steam that never became oceans."
+   "context": "This card gives the open argument about Venus's past: lost oceans, or steam that never became oceans.",
+   "tier": "opt",
+   "quiz": [
+    12
+   ]
   },
   {
    "concept": "Mars is a frozen desert that once had rivers and lakes",
@@ -125,7 +133,8 @@
    "perspectives": [],
    "one_view": "That water once flowed on Mars is accepted from many kinds of evidence. How warm and wet young Mars was, and for how long, is still studied.",
    "art": "A rust-coloured crater seen from above with a dry branching valley entering it and a fan-shaped delta of layered mud at the valley's mouth, and a small rover on the fan.",
-   "context": "This card describes Mars today and the evidence that it once had rivers, lakes and thicker air."
+   "context": "This card describes Mars today and the evidence that it once had rivers, lakes and thicker air.",
+   "tier": "req"
   },
   {
    "concept": "Liquid water needs enough air pressing down on it, as well as the right temperature",
@@ -140,7 +149,8 @@
    "perspectives": [],
    "one_view": "How boiling depends on pressure is measured in every laboratory and kitchen, and nobody disputes it.",
    "art": "Three pots side by side: an open pot at the seaside boiling at 100, an open pot on a high mountain boiling at 88, and a closed pressure cooker at 120 degrees Celsius.",
-   "context": "This card adds the second condition for liquid water: enough air pressure, with examples from Indian kitchens."
+   "context": "This card adds the second condition for liquid water: enough air pressure, with examples from Indian kitchens.",
+   "tier": "req"
   },
   {
    "concept": "The Sun blows a wind of charged particles that strips air from Mars",
@@ -155,7 +165,8 @@
    "perspectives": [],
    "one_view": "The solar wind and the present loss of air from Mars are measured. How much was lost this way in the past, compared with other ways, is estimated from models.",
    "art": "Mars with a faint thin shell of air and streams of small dots flowing from the Sun's direction, bending round the planet and dragging a tail of air away, with two small spacecraft in orbit.",
-   "context": "This card names the solar wind and shows it removing Mars's air, as measured by two spacecraft that arrived in 2014."
+   "context": "This card names the solar wind and shows it removing Mars's air, as measured by two spacecraft that arrived in 2014.",
+   "tier": "opt"
   },
   {
    "concept": "The Earth is a giant magnet, powered by liquid iron moving deep inside",
@@ -170,7 +181,8 @@
    "perspectives": [],
    "one_view": "That the field comes from moving liquid iron is accepted by nearly all Earth scientists. The details of the churning are still being worked out.",
    "art": "The Earth cut open to show a solid inner core, a churning liquid outer core with spiral arrows, and curved field lines looping out from pole to pole, with dots of solar wind bending round them.",
-   "context": "This card explains what makes the Earth's magnetic field and how it turns the solar wind aside."
+   "context": "This card explains what makes the Earth's magnetic field and how it turns the solar wind aside.",
+   "tier": "req"
   },
   {
    "concept": "A small planet cools sooner, and Mars's magnet switched off",
@@ -185,7 +197,8 @@
    "perspectives": [],
    "one_view": "The old magnetism of Mars's crust is measured, and that small bodies cool faster is basic physics. Exactly when and why Mars's churning stopped is still modelled.",
    "art": "The Earth and Mars cut open side by side: the Earth with a large glowing churning core, Mars with a smaller dim core, and striped magnetic patches drawn on Mars's southern crust.",
-   "context": "This card links a planet's size to its inner heat, and explains why Mars lost its magnetic field."
+   "context": "This card links a planet's size to its inner heat, and explains why Mars lost its magnetic field.",
+   "tier": "rec"
   },
   {
    "concept": "Does a planet need a magnetic field to keep its air? This is argued over",
@@ -212,7 +225,8 @@
     }
    ],
    "art": "Three planets with arrows of escaping air: Earth with field lines and arrows leaving from its poles, Venus and Mars without field lines and arrows leaving from their tails, each labelled with its escape speed.",
-   "context": "This card questions a common textbook claim, using measurements from Venus, the Earth and Mars."
+   "context": "This card questions a common textbook claim, using measurements from Venus, the Earth and Mars.",
+   "tier": "opt"
   },
   {
    "concept": "Rain, rock and volcanoes together steady the Earth's temperature over lakhs of years",
@@ -227,7 +241,8 @@
    "perspectives": [],
    "one_view": "Most Earth scientists accept this cycle as the main long-term steadier of climate. How strongly it responds is still measured and argued in detail.",
    "art": "A loop drawn across a landscape: rain falling on mountains, a river carrying material to the sea, shells and limestone on the sea floor, the sea floor sliding down under the land, and a volcano puffing gas back into the air.",
-   "context": "This card explains the slow natural cycle that has kept the Earth's seas liquid for most of its history."
+   "context": "This card explains the slow natural cycle that has kept the Earth's seas liquid for most of its history.",
+   "tier": "rec"
   },
   {
    "concept": "Living beings changed the Earth's air, and whether life steadies its own planet is debated",
@@ -258,7 +273,8 @@
     }
    ],
    "art": "A view of the Earth from space with a thin blue line of air at its edge, and small drawings round it of cyanobacteria, a forest, a coral reef and a volcano joined by arrows.",
-   "context": "This card shows that living beings made the Earth's oxygen, and gives the argument over whether life keeps its own world livable."
+   "context": "This card shows that living beings made the Earth's oxygen, and gives the argument over whether life keeps its own world livable.",
+   "tier": "opt"
   },
   {
    "concept": "What Venus and Mars warn the Earth about, and what they do not",
@@ -281,7 +297,8 @@
     }
    ],
    "art": "A graph rising from 280 at the year 1750 to above 420 today, with small drawings of Venus and Mars in the corners and the Earth in the middle.",
-   "context": "This card says plainly what the two neighbouring planets teach about the Earth's changing air, without overstating it."
+   "context": "This card says plainly what the two neighbouring planets teach about the Earth's changing air, without overstating it.",
+   "tier": "rec"
   },
   {
    "concept": "A far planet's air leaves its marks on starlight that passes through it",
@@ -296,7 +313,8 @@
    "perspectives": [],
    "one_view": "The method is tested and its detections on giant planets have been repeated with different telescopes.",
    "art": "A star with a small dark planet crossing its face, a thin glowing ring round the planet, and a strip of spectrum below with a few dips marked with the names of gases.",
-   "context": "This card explains how the gases in an exoplanet's air are read from starlight during a crossing."
+   "context": "This card explains how the gases in an exoplanet's air are read from starlight during a crossing.",
+   "tier": "rec"
   },
   {
    "concept": "Some exoplanets are losing their air as we watch, and this has sorted small planets into two kinds",
@@ -311,7 +329,8 @@
    "perspectives": [],
    "one_view": "The escaping hydrogen and the gap in planet sizes are both measured. Which process removes most of the air is still argued.",
    "art": "A chart of planet sizes with two humps and a dip between them, and above it a puffy planet with a hydrogen tail beside a smaller bare rocky one.",
-   "context": "This card shows air loss happening on other worlds, and a pattern in planet sizes that it explains."
+   "context": "This card shows air loss happening on other worlds, and a pattern in planet sizes that it explains.",
+   "tier": "opt"
   },
   {
    "concept": "The first rocky exoplanets to be checked seem to have little or no air",
@@ -326,7 +345,8 @@
    "perspectives": [],
    "one_view": "These measurements are few and at the limit of the telescope. They are agreed as far as they go, and astronomers are careful not to judge all rocky planets from three.",
    "art": "A small red star with seven planets in a row, the two nearest drawn as bare cracked rock with glowing day sides, and the others left as grey outlines with question marks.",
-   "context": "This card gives the first, sobering results on the air of Earth-sized planets round red dwarf stars."
+   "context": "This card gives the first, sobering results on the air of Earth-sized planets round red dwarf stars.",
+   "tier": "opt"
   },
   {
    "concept": "One far planet may show a gas that on the Earth only living beings make, and the claim is disputed",
@@ -353,7 +373,8 @@
     }
    ],
    "art": "A large blue-grey planet beside a small red star, with a spectrum strip below in which one small dip is circled and labelled with a question mark.",
-   "context": "This card follows one disputed claim of a possible sign of life, to show how such claims are tested."
+   "context": "This card follows one disputed claim of a possible sign of life, to show how such claims are tested.",
+   "tier": "rec"
   },
   {
    "concept": "Nobody has yet measured the magnetic field of a rocky exoplanet",
@@ -368,7 +389,8 @@
    "perspectives": [],
    "one_view": "Scientists agree that this is unknown. They differ only on which method will give the first sure measurement.",
    "art": "A small red star and a close-in rocky planet joined by faint looping lines, with wavy radio signals travelling out to a field of dish telescopes on the Earth.",
-   "context": "This card marks a real gap: the magnetism of rocky planets round other stars has not been measured."
+   "context": "This card marks a real gap: the magnetism of rocky planets round other stars has not been measured.",
+   "tier": "opt"
   },
   {
    "concept": "Could a dead world be given air again? The science and the right to do it are both argued",
@@ -395,7 +417,8 @@
     }
    ],
    "art": "Mars shown twice: as the red planet it is, and beside it a faint imagined version with thin blue air and small seas, with a large question mark between them.",
-   "context": "This card applies the lesson's ideas to a real proposal, and gives both the numbers and the ethical argument."
+   "context": "This card applies the lesson's ideas to a real proposal, and gives both the numbers and the ethical argument.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -1250,7 +1273,8 @@
    ],
    "a": 1,
    "why": "The warning is smaller in scale than a runaway, but it is real. If you chose nothing at all, check the rise in carbon dioxide since 1750.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 5
   },
   {
    "t": "mcq",

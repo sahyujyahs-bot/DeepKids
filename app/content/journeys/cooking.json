@@ -1,0 +1,3259 @@
+{
+ "id": "cooking",
+ "name": "Cooking",
+ "for": [
+  "Cooking",
+  "Food & Nutrition"
+ ],
+ "match": [
+  "cooking",
+  "kitchen",
+  "food",
+  "recipe"
+ ],
+ "about": "Twelve sittings that take a child who loves cooking through everything inside a kitchen: steam and the puffing roti, measuring, dissolving and melting, how heat travels and what a pressure cooker does, the microbes who raise batter and set curd, sour and soapy, browning, ratios and the cost of a plate, the spice trade, the people who kept and shaped India's food, and what a plate gives a body. Each sitting has something real to do with a grown-up cooking partner, who handles every flame, knife, hot oil and pressure cooker, and adds pages to a book the child keeps.",
+ "sessions": [
+  {
+   "id": "steam",
+   "n": 1,
+   "title": "Why a roti puffs",
+   "question": "A flat roti goes on the flame and swells into a ball. What is pushing it up from the inside?",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Watch a phulka go from the tawa to the flame. For a second nothing happens. Then one small bubble lifts, spreads, and the whole roti stands up like a ball. Take it off and it sinks again. A puri does the same in oil, and a dosa is full of tiny holes. Something inside the dough is growing very fast. Today you find out what.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M10 66H110"
+       ],
+       [
+        "fill",
+        "M48 72L52 64L56 72ZM58 72L62 62L66 72ZM68 72L72 64L76 72Z"
+       ],
+       [
+        "paper",
+        "M26 56Q60 6 94 56Q60 62 26 56Z"
+       ],
+       [
+        "red",
+        "M48 50L46 38M45.0 40.8L46 38L47.9 40.4"
+       ],
+       [
+        "red",
+        "M60 50L60 30M58.6 32.6L60 30L61.4 32.6"
+       ],
+       [
+        "red",
+        "M72 50L74 38M72.1 40.4L74 38L75.0 40.8"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        12,
+        "top skin"
+       ],
+       [
+        60,
+        76,
+        "flame"
+       ],
+       [
+        100,
+        44,
+        "steam"
+       ],
+       [
+        20,
+        62,
+        "bottom skin"
+       ]
+      ],
+      "caption": "A roti over a flame, seen from the side. The roti has swollen into a dome. Arrows inside show steam pushing the top skin up and away from the bottom skin."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Catch the water that left",
+     "need": "A steel tumbler or a small mirror, a steel plate, a cup, a little atta dough, and a grown-up at the stove.",
+     "steps": [
+      {
+       "t": "Breathe slowly onto the cold steel tumbler or the mirror. A mist appears, then fades. That mist is water that was in your warm breath."
+      },
+      {
+       "t": "Wet one finger and draw two wet lines on the steel plate. Blow on one line. Leave the other alone. Which one disappears first? Where did the water go?"
+      },
+      {
+       "t": "Ask your grown-up to pour hot water into the cup. You place the steel plate on top like a lid, and count to 100. Then lift the plate and look at its underside.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M40 34H80L76 70H44Z"
+         ],
+         [
+          "soft",
+          "M42 48H78L76 70H44Z"
+         ],
+         [
+          "dark",
+          "M28 28H92V32H28Z"
+         ],
+         [
+          "fill",
+          "M46.4 35A1.6 1.6 0 1 0 49.6 35A1.6 1.6 0 1 0 46.4 35ZM56.2 36A1.8 1.8 0 1 0 59.8 36A1.8 1.8 0 1 0 56.2 36ZM66.4 35A1.6 1.6 0 1 0 69.6 35A1.6 1.6 0 1 0 66.4 35ZM74.6 36A1.4 1.4 0 1 0 77.4 36A1.4 1.4 0 1 0 74.6 36Z"
+         ],
+         [
+          "cut",
+          "M52 46L52 39M50.6 41.6L52 39L53.4 41.6"
+         ],
+         [
+          "cut",
+          "M66 46L66 39M64.6 41.6L66 39L67.4 41.6"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          22,
+          "steel plate"
+         ],
+         [
+          60,
+          62,
+          "hot water"
+         ],
+         [
+          98,
+          40,
+          "drops"
+         ]
+        ],
+        "caption": "A cup of hot water with a steel plate resting on top as a lid. Arrows rise from the water. Drops of water hang under the plate."
+       }
+      },
+      {
+       "t": "Now the roti. Your job is to roll the dough into a circle, as even as you can. Your grown-up cooks it on the tawa and then on the flame. Stand back one big step and count the seconds from the moment it touches the flame to the moment it is fully puffed."
+      },
+      {
+       "t": "Watch three rotis. Each time, point to where the very first bubble appears. Is it the same place every time?"
+      }
+     ],
+     "record": [
+      {
+       "k": "puffSecs",
+       "label": "Seconds on the flame before it was fully puffed",
+       "unit": "s"
+      },
+      {
+       "k": "puffed",
+       "label": "Out of 3 rotis, how many puffed all the way",
+       "unit": ""
+      },
+      {
+       "k": "wetLine",
+       "label": "Which wet line dried first (blown or left alone)",
+       "unit": ""
+      }
+     ],
+     "safety": "A grown-up pours the hot water and does everything at the stove. Steam burns worse than hot water, so nobody puts a face or a hand over a puffed roti or a boiling pot."
+    },
+    {
+     "type": "predict",
+     "q": "What is inside a puffed roti?",
+     "options": [
+      "Smoke from the flame",
+      "Water from the dough that has turned into steam",
+      "Air that somebody blew in"
+     ],
+     "answer": 1,
+     "why": "Steam. Atta dough is more than one third water, even though it does not feel wet. On the tawa, both faces of the roti dry into thin skins. On the flame, the water trapped between the skins turns to steam, and the steam needs far more room than the water did, so it pushes the skins apart. If you guessed air, you were partly right: there is a little air in the dough and it swells too when heated, but only by about a quarter. Steam does nearly all the lifting."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "morph",
+      "w": 120,
+      "h": 80,
+      "label": "Heat inside the roti",
+      "min": 90,
+      "max": 130,
+      "start": 90,
+      "unit": "°C",
+      "items": [
+       [
+        "thin",
+        "M10 62H110",
+        "M10 62H110"
+       ],
+       [
+        "cut",
+        "M14 42Q60 42 106 42",
+        "M14 42Q60 6 106 42"
+       ],
+       [
+        "cut",
+        "M14 46Q60 46 106 46",
+        "M14 46Q60 56 106 46"
+       ],
+       [
+        "paper",
+        "M28.6 44C28.6 43.2 29.2 42.6 30 42.6C30.8 42.6 31.4 43.2 31.4 44C31.4 44.8 30.8 45.4 30 45.4C29.2 45.4 28.6 44.8 28.6 44ZM43.6 44C43.6 43.2 44.2 42.6 45 42.6C45.8 42.6 46.4 43.2 46.4 44C46.4 44.8 45.8 45.4 45 45.4C44.2 45.4 43.6 44.8 43.6 44ZM58.6 44C58.6 43.2 59.2 42.6 60 42.6C60.8 42.6 61.4 43.2 61.4 44C61.4 44.8 60.8 45.4 60 45.4C59.2 45.4 58.6 44.8 58.6 44ZM73.6 44C73.6 43.2 74.2 42.6 75 42.6C75.8 42.6 76.4 43.2 76.4 44C76.4 44.8 75.8 45.4 75 45.4C74.2 45.4 73.6 44.8 73.6 44ZM88.6 44C88.6 43.2 89.2 42.6 90 42.6C90.8 42.6 91.4 43.2 91.4 44C91.4 44.8 90.8 45.4 90 45.4C89.2 45.4 88.6 44.8 88.6 44Z",
+        "M25 40.3C25 37.5 27.2 35.3 30 35.3C32.8 35.3 35 37.5 35 40.3C35 43 32.8 45.3 30 45.3C27.2 45.3 25 43 25 40.3ZM37 38.2C37 33.8 40.6 30.2 45 30.2C49.4 30.2 53 33.8 53 38.2C53 42.6 49.4 46.2 45 46.2C40.6 46.2 37 42.6 37 38.2ZM50 37.5C50 32 54.5 27.5 60 27.5C65.5 27.5 70 32 70 37.5C70 43 65.5 47.5 60 47.5C54.5 47.5 50 43 50 37.5ZM67 38.2C67 33.8 70.6 30.2 75 30.2C79.4 30.2 83 33.8 83 38.2C83 42.6 79.4 46.2 75 46.2C70.6 46.2 67 42.6 67 38.2ZM85 40.3C85 37.5 87.2 35.3 90 35.3C92.8 35.3 95 37.5 95 40.3C95 43 92.8 45.3 90 45.3C87.2 45.3 85 43 85 40.3Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        10,
+        "top skin"
+       ],
+       [
+        60,
+        76,
+        "hot pan"
+       ]
+      ],
+      "show": [
+       {
+        "at": [
+         90,
+         99
+        ],
+        "say": "The water in the dough is still water: small drops sit between the two skins, and the roti lies flat."
+       },
+       {
+        "at": [
+         100,
+         109
+        ],
+        "say": "Around 100 degrees the water starts to turn into steam, and the drops begin to grow."
+       },
+       {
+        "at": [
+         110,
+         124
+        ],
+        "say": "Steam is made faster than it can leak out through the skins. The bubbles swell and join, and push the top skin up."
+       },
+       {
+        "at": [
+         125,
+         130
+        ],
+        "say": "One big pocket of steam holds the two skins apart from the inside: the roti has puffed."
+       }
+      ],
+      "caption": "A roti cut through its middle, seen from the side, on a hot pan. Between the two skins, drops of water turn into bubbles of steam that grow and lift the top skin."
+     },
+     "do": "Slide the heat inside the roti from 90 up to 130 degrees. Watch the little drops between the two skins, and where the top skin goes.",
+     "see": "The roti swells while steam is being made inside faster than it can leak out. The puff is steam holding the skins apart from the inside. If a hole opens, or the roti comes off the heat, the steam escapes or turns back into water, and the roti sinks. In this picture the change is smooth, and no hole opens; in a real roti it happens quickly once enough steam is made."
+    },
+    {
+     "type": "know",
+     "title": "Water that turns into a gas",
+     "text": "Water is made of tiny molecules that are always moving. In liquid water they slide over each other but stay close. At the surface, the fastest ones keep breaking away into the air, one at a time. That is evaporation, and it happens at any temperature. It is how your wet line on the plate dried, and blowing sped it up by carrying the escaped molecules away.\n\nHeat makes the molecules move faster. At 100 degrees Celsius, at the air pressure near the sea, water boils: bubbles of water gas form inside the liquid itself. That gas is called steam, or water vapour. In steam the molecules fly about far apart from each other, so steam takes up about 1,600 times as much room as the water it came from.\n\nReal steam is invisible. The white cloud over a pot is not steam. It is steam that has met cooler air and turned back into tiny drops of liquid water, as it did under your plate. Turning back is called condensation.\n\nSo a roti puffs because about a tablespoon of water is hidden in the dough, and water turned to steam needs a huge amount of room. Idli and puttu are cooked by steam too. Here is what this account leaves out: the dough also has to be stretchy enough to hold the steam, and that comes from the proteins in wheat. A roti rolled unevenly, or pricked, lets the steam out and stays flat.",
+     "pic": {
+      "k": "draw",
+      "w": 112,
+      "h": 78,
+      "items": [
+       [
+        "dark",
+        "M10 60H15V65H10Z"
+       ],
+       [
+        "soft",
+        "M42 8H102V68H42Z"
+       ],
+       [
+        "cut",
+        "M18 62L39 50M36.0 50.1L39 50L37.4 52.6"
+       ]
+      ],
+      "text": [
+       [
+        13,
+        74,
+        "water"
+       ],
+       [
+        72,
+        40,
+        "the same water"
+       ],
+       [
+        72,
+        47,
+        "as steam"
+       ]
+      ],
+      "caption": "A tiny dark square marked water, and beside it a very large pale square marked the same water as steam. Steam takes about 1,600 times the room."
+     },
+     "unit": "sci.states.evaporation-and-condensation"
+    },
+    {
+     "type": "math",
+     "title": "How much room does the steam want?",
+     "text": "A millilitre (mL) is a small measure of room: a teaspoon holds 5 mL. One mL of water makes about 1,600 mL of steam. To find the steam, multiply the water by 1,600.",
+     "worked": [
+      {
+       "t": "One mL of water turns to steam.",
+       "eq": "1 × 1,600 = 1,600 mL"
+      },
+      {
+       "t": "1,000 mL make one litre. So that is more than a litre and a half of steam from 1 mL of water.",
+       "eq": "1,600 mL = 1.6 litres"
+      },
+      {
+       "t": "A teaspoon of water (5 mL) turns to steam.",
+       "eq": "5 × 1,600 = 8,000 mL = 8 litres"
+      },
+      {
+       "t": "Air in the dough, heated from a warm room to 100 degrees, grows only by about a quarter.",
+       "eq": "4 mL of air becomes about 5 mL"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A roti has about 3 teaspoons of water in the dough. If every drop turned to steam, how many litres of steam is that?",
+       "a": "3 teaspoons is 15 mL. 15 × 1,600 = 24,000 mL, which is 24 litres. Far more than a roti can hold, so most of it leaks out as the roti cooks.",
+       "hint": "First change teaspoons to mL."
+      },
+      {
+       "q": "Your roti took some seconds to puff. Kavya's took 6 seconds and her brother's took 9. How many seconds longer did his take?",
+       "a": "9 − 6 = 3 seconds longer. A thicker roti or a lower flame takes longer.",
+       "hint": "Subtract."
+      },
+      {
+       "q": "A puffed roti holds about 250 mL. How many mL of water must turn to steam to fill it?",
+       "a": "Much less than 1 mL: 250 ÷ 1,600 is about one sixth of a mL, only three or four drops.",
+       "hint": "1 mL already makes 1,600 mL of steam."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Maria of Alexandria (also called Mary the Jewess)",
+     "when": "Probably between the years 1 and 300",
+     "where": "Alexandria, Egypt",
+     "text": "Cooking with steam or with hot water, instead of straight on a fire, is a way of heating gently: the food can never get hotter than the water. One of the first people known to have built equipment for this was Maria, who worked on the changing of materials in Alexandria. None of her own writing survives. We know of her because a later writer, Zosimos of Panopolis, described her ovens, her stills and her bath of hot water for slow, even heating. The water bath that cooks and chemists still use is called a bain-marie, 'Maria's bath', in French, and the name is said to remember her.",
+     "credit": "The people who first steamed food are not known by name. Steamers of clay and bamboo are thousands of years old in China, and the cooks of South India who shaped the idli plate and the puttu maker left no signatures either."
+    },
+    {
+     "type": "open",
+     "q": "Did cooking make humans what we are?",
+     "views": [
+      {
+       "who": "Richard Wrangham, who studies humans and other apes ('Catching Fire', 2009)",
+       "view": "Cooked food gives a body more energy for less chewing. He argues our ancestors began cooking very early, perhaps close to two million years ago, and that this is what let brains grow large and guts and teeth grow small."
+      },
+      {
+       "who": "Many archaeologists",
+       "view": "The oldest widely accepted signs of fire tended by our ancestors are much younger, around one million years at Wonderwerk Cave in South Africa, and hearths become common only much later. Without older ash, the idea is not proved."
+      },
+      {
+       "who": "Leslie Aiello and Peter Wheeler (1995)",
+       "view": "A large brain costs a great deal of energy, and a smaller gut may have paid for it. Richer food of any kind, such as more meat and marrow, could have done that, with or without fire."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Page 1 of your kitchen book. Draw a roti cut through the middle, puffed, with the two skins and the steam inside. Write your three results. Then finish this sentence in your own words: 'The roti puffs because…'",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "measure",
+   "n": 2,
+   "title": "A cup, a spoon, a pinch",
+   "question": "How much is 'a spoon'? Would my spoon and your spoon make the same payasam?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Open the drawer where the spoons live. No two kinds are the same size. Yet a recipe says 'one spoon of salt' as if everyone had the same spoon. Cooks solved this long ago by agreeing on sizes: a teaspoon holds 5 millilitres and a tablespoon holds 15. Look at the cups and tumblers in your kitchen. Which of them would you trust to measure with?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M12 26H48L44 66H16Z"
+       ],
+       [
+        "thin",
+        "M14 40H46"
+       ],
+       [
+        "paper",
+        "M62 34A9 6 0 1 0 80 34A9 6 0 1 0 62 34Z"
+       ],
+       [
+        "cut",
+        "M80 34H108"
+       ],
+       [
+        "paper",
+        "M66 60A5 3.5 0 1 0 76 60A5 3.5 0 1 0 66 60Z"
+       ],
+       [
+        "cut",
+        "M76 60H100"
+       ]
+      ],
+      "text": [
+       [
+        30,
+        74,
+        "cup"
+       ],
+       [
+        86,
+        24,
+        "tablespoon 15 mL"
+       ],
+       [
+        86,
+        72,
+        "teaspoon 5 mL"
+       ],
+       [
+        30,
+        36,
+        "level"
+       ]
+      ],
+      "caption": "A measuring cup with a level line, a tablespoon marked 15 millilitres and a smaller teaspoon marked 5 millilitres."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Measure your own kitchen",
+     "need": "A teaspoon and a tablespoon (measuring spoons if you have them, or the spoons your family uses), a small tumbler, a katori, water, and a little rice flour or atta on a plate.",
+     "steps": [
+      {
+       "t": "Fill the teaspoon with water, level to the brim, and tip it into the tablespoon. How many teaspoons fill one tablespoon?"
+      },
+      {
+       "t": "Now fill the small tumbler using the tablespoon. Count every spoon out loud. Use the counter below if you like."
+      },
+      {
+       "t": "Dry the teaspoon. Scoop flour so it stands in a hill: that is a heaped spoon. Tip it into the katori. Count how many heaped spoons you need to fill the katori to a line you choose."
+      },
+      {
+       "t": "Empty the katori back. Do it again with level spoons: scoop, then slide a finger or the back of a knife across the top to sweep the hill off. How many level spoons reach the same line?",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M14 40A14 8 0 1 0 42 40A14 8 0 1 0 14 40Z"
+         ],
+         [
+          "soft",
+          "M16 38Q28 14 40 38Z"
+         ],
+         [
+          "cut",
+          "M42 40H58"
+         ],
+         [
+          "paper",
+          "M68 40A14 8 0 1 0 96 40A14 8 0 1 0 68 40Z"
+         ],
+         [
+          "soft",
+          "M69 39H95V41H69Z"
+         ],
+         [
+          "cut",
+          "M96 40H112"
+         ]
+        ],
+        "text": [
+         [
+          28,
+          62,
+          "heaped"
+         ],
+         [
+          82,
+          62,
+          "level"
+         ]
+        ],
+        "caption": "Two spoons of flour seen from the side. The heaped spoon has a hill of flour. The level spoon is flat across the top."
+       }
+      },
+      {
+       "t": "Last, measure a pinch. Take a pinch of salt between finger and thumb ten times, dropping each onto the dry teaspoon. Do ten pinches fill the teaspoon, half of it, or less?"
+      }
+     ],
+     "record": [
+      {
+       "k": "tspInTbsp",
+       "label": "Teaspoons in one tablespoon",
+       "unit": ""
+      },
+      {
+       "k": "tbspInTumbler",
+       "label": "Tablespoons that fill your tumbler",
+       "unit": ""
+      },
+      {
+       "k": "heaped",
+       "label": "Heaped spoons to the line",
+       "unit": ""
+      },
+      {
+       "k": "level",
+       "label": "Level spoons to the same line",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Two cooks each add 'one cup' of flour. One scoops and packs it down. The other spoons it in loosely and levels it. Who has more flour?",
+     "options": [
+      "They have the same: a cup is a cup",
+      "The one who packed it down",
+      "The one who spooned it loosely"
+     ],
+     "answer": 1,
+     "why": "The packed cup. A cup measures room, not the amount of stuff. Flour is grains with air between them, and pressing squeezes the air out, so more flour fits. Water cannot be packed, which is why a cup of water is always the same amount. If you said 'a cup is a cup', you were right about the room and that is exactly the catch."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "🥄",
+      "total": 20,
+      "pick": "Tap one spoon for each tablespoon you pour into your tumbler. Stop when it is full."
+     },
+     "do": "Pour and tap, pour and tap. When the tumbler is full, read the total.",
+     "see": "Each tablespoon is 15 mL. Your total, counted in fifteens, is how much your tumbler holds. You have just turned an ordinary tumbler into a measuring cup."
+    },
+    {
+     "type": "know",
+     "title": "Why cooks agreed on sizes",
+     "text": "To measure is to count how many of a fixed size fit into something. The fixed size only works if everyone means the same thing by it. In most of the world, including India, a measuring teaspoon is 5 mL and a tablespoon is 15 mL, so three teaspoons fill one tablespoon. In Australia a tablespoon is 20 mL. Neither is wrong: a measure is an agreement between people.\n\nMeasuring cups are an agreement too, and not one single agreement. Cups sold in India are often 200 mL or 250 mL, and an American cup is about 240 mL. Read what is printed on yours. Inside one recipe it does not matter which you use, as long as every ingredient is measured with the same cup.\n\nThere are two ways to measure food: by the room it fills (volume: spoons, cups, litres) and by how heavy it is (weight: grams, kilograms). For water and milk they agree nicely: 1 mL of water weighs 1 gram. For flour, sugar or chopped onion they do not, because of the air between the pieces. That is what your heaped and level spoons showed.\n\nMany of the best cooks measure with neither. A hand that has made sambar a thousand times knows the amount by feel. In Tamil this is called kai alavu, 'hand measure', and in Hindi andaaz, a judged guess. It is a trained skill, and it is also measuring.",
+     "unit": "math.weight-capacity.weight"
+    },
+    {
+     "type": "math",
+     "title": "Counting in fives and fifteens",
+     "text": "You found {tspInTbsp} teaspoons in a tablespoon and {tbspInTumbler} tablespoons in your tumbler. Use them here.",
+     "worked": [
+      {
+       "t": "One tablespoon is three teaspoons.",
+       "eq": "3 × 5 mL = 15 mL"
+      },
+      {
+       "t": "Nasreen's tumbler took 10 tablespoons.",
+       "eq": "10 × 15 mL = 150 mL"
+      },
+      {
+       "t": "How many teaspoons would fill a 250 mL cup?",
+       "eq": "250 ÷ 5 = 50"
+      },
+      {
+       "t": "How many tablespoons in a 250 mL cup? 16 tablespoons make 240 mL, with 10 mL left over. That is 16 tablespoons and 2 teaspoons.",
+       "eq": "16 × 15 = 240, and 250 − 240 = 10"
+      }
+     ],
+     "ask": [
+      {
+       "q": "How many mL does your tumbler hold?",
+       "a": "Your number of tablespoons × 15. For 8 tablespoons, 8 × 15 = 120 mL.",
+       "hint": "Count in fifteens: 15, 30, 45, 60…"
+      },
+      {
+       "q": "A recipe wants 2 tablespoons of oil. You only have a teaspoon. How many teaspoons?",
+       "a": "2 × 3 = 6 teaspoons.",
+       "hint": "Each tablespoon is 3 teaspoons."
+      },
+      {
+       "q": "You needed fewer heaped spoons than level spoons to reach the line. About how many level spoons is one heaped spoon worth?",
+       "a": "Divide your level count by your heaped count. If 12 level spoons did the work of 6 heaped ones, one heaped spoon is worth 2 level spoons.",
+       "hint": "Bigger number ÷ smaller number."
+      },
+      {
+       "q": "A 1 litre packet of milk is poured into 200 mL tumblers. How many tumblers?",
+       "a": "1 litre is 1,000 mL. 1,000 ÷ 200 = 5 tumblers.",
+       "hint": "How many 200s make 1,000?"
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "Stone cubes and doubling measures",
+     "text": "People agreed on measures long before recipes were written down. In the cities of the Indus civilisation, at places such as Harappa, Mohenjo-daro and Dholavira, archaeologists find small cubes of polished stone used as weights. The first seven go up by doubling: 1, 2, 4, 8, 16, 32, 64. The smallest common one weighs a little under a gram. Cubes from cities hundreds of kilometres apart match each other closely, which means people across a huge region had agreed on one system.\n\nGrain and oil were measured by the room they fill, with vessels of fixed size. One old Tamil set of measures, still remembered in many homes, also goes by doubling: two azhakku make one uzhakku, two uzhakku make one uri, and two uri make one padi. In the North, a ser and its quarter, the pav, did the same work. The exact sizes changed from region to region and from market to market.\n\nThat changing was a problem for anyone buying and selling across regions. In the years after 1956, India moved to the metric system of grams, litres and metres, and the old measures slowly left the shops. They are still alive in speech: people ask for 'a pav of ghee', and a quarter kilogram is what they get.",
+     "when": "About 2600 BCE to today"
+    },
+    {
+     "type": "open",
+     "q": "Is it better to measure by cups, by weight, or by hand?",
+     "views": [
+      {
+       "who": "Bakers and pastry cooks",
+       "view": "By weight. A cup of flour can change by a quarter depending on how it was scooped, and in baking a small change in flour or water changes the result. A scale does not care how the flour was packed."
+      },
+      {
+       "who": "Home cooks who use cups and spoons",
+       "view": "By volume. Cups and spoons are cheap, quick and in every kitchen, and for dal, rice and sabzi the small differences do not matter."
+      },
+      {
+       "who": "Cooks who measure by hand and eye (kai alavu, andaaz)",
+       "view": "By hand. Ingredients change: this year's rice is drier, today's lemons are less sour. A cook who tastes and adjusts will get it right when a fixed number would not."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a measures page. Write how many mL your tumbler, your katori and your family's everyday spoon hold. Then ask the person who cooks most in your home to show you their 'pinch' and their 'handful' of something, measure each with your spoons, and write those down too.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "undo",
+   "n": 3,
+   "title": "Vanish and come back",
+   "question": "Sugar disappears in water and ghee melts in the sun. Are they gone? Can I get them back?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Stir sugar into a glass of water for nimbu pani or panakam. The grains get smaller and then there are none. The water looks the same as before, but it tastes sweet in every sip, top and bottom. On a hot afternoon the ghee in the jar is a clear golden liquid, and on a cool morning it is pale and grainy. Is anything really lost? Is anything new made?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M12 16H44L40 68H16Z"
+       ],
+       [
+        "dark",
+        "M20.5 62A1.5 1.5 0 1 0 23.5 62A1.5 1.5 0 1 0 20.5 62ZM25.5 64A1.5 1.5 0 1 0 28.5 64A1.5 1.5 0 1 0 25.5 64ZM30.5 62A1.5 1.5 0 1 0 33.5 62A1.5 1.5 0 1 0 30.5 62ZM34.5 64A1.5 1.5 0 1 0 37.5 64A1.5 1.5 0 1 0 34.5 64ZM23.5 59A1.5 1.5 0 1 0 26.5 59A1.5 1.5 0 1 0 23.5 59ZM29.5 59A1.5 1.5 0 1 0 32.5 59A1.5 1.5 0 1 0 29.5 59Z"
+       ],
+       [
+        "cut",
+        "M50 42L68 42M65.4 40.6L68 42L65.4 43.4"
+       ],
+       [
+        "paper",
+        "M76 16H108L104 68H80Z"
+       ],
+       [
+        "fill",
+        "M83 26A1 1 0 1 0 85 26A1 1 0 1 0 83 26ZM95 30A1 1 0 1 0 97 30A1 1 0 1 0 95 30ZM89 38A1 1 0 1 0 91 38A1 1 0 1 0 89 38ZM99 44A1 1 0 1 0 101 44A1 1 0 1 0 99 44ZM85 48A1 1 0 1 0 87 48A1 1 0 1 0 85 48ZM93 54A1 1 0 1 0 95 54A1 1 0 1 0 93 54ZM87 62A1 1 0 1 0 89 62A1 1 0 1 0 87 62ZM99 60A1 1 0 1 0 101 60A1 1 0 1 0 99 60ZM101 24A1 1 0 1 0 103 24A1 1 0 1 0 101 24ZM81 36A1 1 0 1 0 83 36A1 1 0 1 0 81 36Z"
+       ]
+      ],
+      "text": [
+       [
+        28,
+        76,
+        "sugar at the bottom"
+       ],
+       [
+        92,
+        76,
+        "sugar everywhere"
+       ],
+       [
+        59,
+        36,
+        "stir"
+       ]
+      ],
+      "caption": "Two glasses of water. In the first, grains of sugar lie at the bottom. In the second, after stirring, tiny specks of sugar are spread all through the water."
+     }
+    },
+    {
+     "type": "try",
+     "title": "How much can water hold? And can you get it back?",
+     "need": "Two small katoris, a tablespoon and a teaspoon, salt, sugar, a steel plate, a sunny windowsill, and a spoon each of ghee, butter and coconut oil (use whichever your kitchen has).",
+     "steps": [
+      {
+       "t": "Put 2 tablespoons of water in each katori. Into the first, add one level teaspoon of salt and stir while you count to 60. All gone? Add another. Stop when grains stay at the bottom however long you stir. Count the spoons that dissolved."
+      },
+      {
+       "t": "Into the second katori do the same with sugar, but stop after 6 spoons even if the water is still taking it. Save this syrup for a drink later, so nothing is wasted."
+      },
+      {
+       "t": "Getting it back: put one teaspoon of your salt water on the steel plate and spread it thin. Leave the plate in the sun for the afternoon. Look closely at what is left, with a magnifying glass if you have one."
+      },
+      {
+       "t": "Melting: put small dabs of ghee, butter and coconut oil side by side on another plate in a warm, sunny spot. Watch which turns liquid first.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M14 50A46 12 0 1 0 106 50A46 12 0 1 0 14 50Z"
+         ],
+         [
+          "soft",
+          "M30 48A6 6 0 1 0 42 48A6 6 0 1 0 30 48Z"
+         ],
+         [
+          "soft",
+          "M54 48A6 6 0 1 0 66 48A6 6 0 1 0 54 48Z"
+         ],
+         [
+          "soft",
+          "M78 48A6 6 0 1 0 90 48A6 6 0 1 0 78 48Z"
+         ],
+         [
+          "fill",
+          "M91 14A7 7 0 1 0 105 14A7 7 0 1 0 91 14Z"
+         ],
+         [
+          "thin",
+          "M98 24V30M90 20L86 24M106 20L110 24"
+         ]
+        ],
+        "text": [
+         [
+          36,
+          66,
+          "ghee"
+         ],
+         [
+          60,
+          66,
+          "butter"
+         ],
+         [
+          84,
+          68,
+          "coconut oil"
+         ],
+         [
+          78,
+          12,
+          "warm sun"
+         ]
+        ],
+        "caption": "A plate in the sun with three small dabs on it: ghee, butter and coconut oil."
+       }
+      },
+      {
+       "t": "When all three are liquid, move the plate to the coolest place in the house, or ask a grown-up to put it in the fridge for ten minutes. What happens?"
+      }
+     ],
+     "record": [
+      {
+       "k": "saltSpoons",
+       "label": "Teaspoons of salt that dissolved in 2 tablespoons of water",
+       "unit": ""
+      },
+      {
+       "k": "meltFirst",
+       "label": "Which melted first",
+       "unit": ""
+      },
+      {
+       "k": "leftOnPlate",
+       "label": "What was left on the plate when the salt water dried",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A glass of water weighs 200 grams. You stir in 20 grams of sugar until you cannot see any. What does the glass of sweet water weigh now?",
+     "options": [
+      "200 grams: the sugar has gone",
+      "220 grams: the sugar is still all there",
+      "A little less than 200: sugar makes water lighter"
+     ],
+     "answer": 1,
+     "why": "220 grams. Not one grain of sugar has left the glass. Each grain has come apart into single sugar molecules, far too small to see, and they are spread out among the water molecules. If you thought the sugar was gone, your eyes were telling you so, and that is a fair thing to believe until you weigh the glass or taste the water."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Temperature of the water",
+      "min": 0,
+      "max": 100,
+      "start": 25,
+      "unit": "°C",
+      "show": [
+       {
+        "at": [
+         0,
+         19
+        ],
+        "say": "Cold water. 100 mL can hold about 180 to 200 grams of sugar, already much more than its own weight. It can hold about 36 grams of salt."
+       },
+       {
+        "at": [
+         20,
+         39
+        ],
+        "say": "Room-warm water. 100 mL holds about 200 to 235 grams of sugar. Salt: still about 36 grams."
+       },
+       {
+        "at": [
+         40,
+         59
+        ],
+        "say": "Warm water, like a bath. About 240 to 285 grams of sugar. Salt: about 37 grams."
+       },
+       {
+        "at": [
+         60,
+         79
+        ],
+        "say": "Hot water. About 290 to 360 grams of sugar. This is how thick syrups for sweets begin. Salt: about 37 to 38 grams."
+       },
+       {
+        "at": [
+         80,
+         100
+        ],
+        "say": "Near boiling. About 360 to 490 grams of sugar in 100 mL of water. Salt has hardly changed: about 38 to 39 grams."
+       }
+      ]
+     },
+     "do": "Slide the water from cold to boiling. Watch the sugar number, then the salt number.",
+     "see": "Hot water holds far more sugar than cold water. Salt barely notices the heat. Different substances dissolve by different rules, and nobody could have guessed these numbers: people had to measure them."
+    },
+    {
+     "type": "know",
+     "title": "Dissolving: hidden, not gone",
+     "text": "When sugar dissolves, water molecules pull single sugar molecules off the grain, one after another, until each sugar molecule is surrounded by water. The sugar is still sugar. The mixture is called a solution.\n\nSalt dissolves a little differently. A grain of salt is built from two kinds of tiny charged particles, sodium and chloride, stacked in a pattern. Water pulls them apart from each other and they float separately. When the water evaporates they stack up again, which is why you found salt on your plate, often in small squares.\n\nWater cannot hold any amount. Your 2 tablespoons took about 2 spoons of salt and then stopped. A solution that can take no more is called saturated. The same water would have taken about 15 spoons of sugar.\n\nA change you can undo is called a reversible change. Dissolving is one: take the water away and the salt comes back. Sea salt is made this way in the salt pans of Thoothukudi, Marakkanam and Kutch, with the sun doing the work your windowsill did.",
+     "unit": "sci.states.dissolving"
+    },
+    {
+     "type": "know",
+     "title": "Melting and setting",
+     "text": "Melting is another change you can undo. In a solid, the molecules hold each other in place. Warm the solid and they move more, until they slide past each other: a liquid. Cool the liquid and they lock together again. Ice melts at 0 degrees Celsius. Coconut oil melts at about 24 degrees, which is why the same bottle is solid in a Delhi winter and liquid in a Chennai summer.\n\nGhee does not have one melting temperature. Ghee is a mixture of many different fats, and each fat has its own melting point. As ghee cools, the fats that set at higher temperatures become solid first and form small grains, while the others are still liquid around them. That is the grainy ghee many families prize. Butter is fat with some water and milk solids in it, so it softens before it runs.\n\nNeither melting nor dissolving makes any new substance. Keep that in mind: in a later session you will meet changes that can never be undone.",
+     "unit": "sci.states.melting-and-solidifying"
+    },
+    {
+     "type": "history",
+     "title": "Salt, the sea and a long walk",
+     "text": "Salt from evaporated sea water has been made on India's coasts for thousands of years. Under British rule, Indians were forbidden to make or sell their own salt and had to buy taxed salt. On 12 March 1930, Mohandas Gandhi and a group of marchers set out from Sabarmati on a walk of about 385 kilometres to the sea at Dandi in Gujarat, where on 6 April he picked up natural salt and broke the law. In the same month, C. Rajagopalachari led a march from Tiruchirappalli to Vedaranyam on the Tamil coast. In May, the poet Sarojini Naidu led marchers to the Dharasana salt works, where the police beat them and they did not hit back.\n\nThe people who actually make most of India's salt are seldom named. In the Little Rann of Kutch, families of the Agariya community move onto the salt flats for about eight months each year, pump up salty water from underground, and rake the crystals by hand in fierce sun.",
+     "when": "1930, and every year since"
+    },
+    {
+     "type": "open",
+     "q": "Water dissolves more kinds of things than almost any other liquid. Do scientists fully understand water?",
+     "views": [
+      {
+       "who": "Most chemistry textbooks",
+       "view": "A water molecule has a slightly positive side and a slightly negative side, so it tugs on other molecules and on each other. This explains dissolving, and it explains most of what water does in a kitchen."
+      },
+      {
+       "who": "Anders Nilsson and his group at Stockholm University",
+       "view": "From X-ray measurements they argue that liquid water keeps shifting between two different arrangements of its molecules, one loose and one tight, and that this is why water behaves strangely when cold."
+      },
+      {
+       "who": "Other groups who study water with X-rays, neutrons and computers",
+       "view": "Many do not accept the two-arrangement picture and read the same measurements in another way. How the molecules in a glass of water are arranged from moment to moment is still argued about."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your salt plate after the sun dried it, as large as you can, showing the shapes of the crystals. Then make two lists from your kitchen: 'changes I can undo' and 'changes I am not sure about'. Keep the second list for later.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "heat",
+   "n": 4,
+   "title": "How heat gets into the dal",
+   "question": "How does the heat travel from the flame to the middle of the pot, and how does a pressure cooker get more of it in?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A steel ladle left standing in hot dal burns your fingers. A wooden spoon in the same pot does not. The pot is steel, but its handles are often wood or black plastic. And dal that takes most of an hour in an open pot is soft in a quarter of that time in a pressure cooker, on the same flame. Heat is moving in all of these. Today you follow it.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M24 40H84V68H24Z"
+       ],
+       [
+        "soft",
+        "M26 48H82V66H26Z"
+       ],
+       [
+        "dark",
+        "M14 42H24V46H14ZM84 42H94V46H84Z"
+       ],
+       [
+        "cut",
+        "M44 60L62 12"
+       ],
+       [
+        "thin",
+        "M70 60L92 14"
+       ],
+       [
+        "red",
+        "M47 50L53 34M50.7 36.0L53 34L53.4 37.0"
+       ],
+       [
+        "red",
+        "M54 32L60 16M57.7 18.0L60 16L60.4 19.0"
+       ],
+       [
+        "fill",
+        "M40 78L44 70L48 78ZM52 78L56 70L60 78ZM64 78L68 70L72 78Z"
+       ]
+      ],
+      "text": [
+       [
+        42,
+        10,
+        "steel ladle: hot"
+       ],
+       [
+        98,
+        10,
+        "wood: cool"
+       ],
+       [
+        10,
+        36,
+        "handle"
+       ]
+      ],
+      "caption": "A pot of dal on a flame with a steel ladle and a wooden spoon standing in it. Arrows show heat climbing the steel ladle. The pot has dark handles on its sides."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The spoon race, and the cooker clock",
+     "need": "A steel spoon, a wooden spoon or ice-cream stick, a plastic spoon, a tall tumbler, a little ghee or butter, three mustard seeds, a clock with a seconds hand, and a grown-up.",
+     "steps": [
+      {
+       "t": "Stick one mustard seed near the top of each spoon handle with a tiny dab of ghee or butter. Stand the three spoons in the empty tumbler, seeds at the top.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M40 34H80L76 72H44Z"
+         ],
+         [
+          "soft",
+          "M42 46H78L76 72H44Z"
+         ],
+         [
+          "cut",
+          "M50 66L44 10"
+         ],
+         [
+          "thin",
+          "M60 66V10"
+         ],
+         [
+          "fold",
+          "M70 66L78 10"
+         ],
+         [
+          "dark",
+          "M42.2 12A1.8 1.8 0 1 0 45.8 12A1.8 1.8 0 1 0 42.2 12ZM58.2 12A1.8 1.8 0 1 0 61.8 12A1.8 1.8 0 1 0 58.2 12ZM76.2 12A1.8 1.8 0 1 0 79.8 12A1.8 1.8 0 1 0 76.2 12Z"
+         ]
+        ],
+        "text": [
+         [
+          34,
+          6,
+          "steel"
+         ],
+         [
+          60,
+          6,
+          "wood"
+         ],
+         [
+          88,
+          6,
+          "plastic"
+         ],
+         [
+          100,
+          58,
+          "hot water"
+         ]
+        ],
+        "caption": "Three spoons standing in a tumbler of hot water: steel, wood and plastic. Each has a mustard seed stuck near the top of the handle with a dab of ghee."
+       }
+      },
+      {
+       "t": "Your grown-up pours in hot water (tea-hot, from a kettle or pan) until the tumbler is half full. Start timing. Do not touch the tumbler."
+      },
+      {
+       "t": "Watch the seeds. When the ghee under a seed melts, the seed slides or falls. Write the seconds for the first one to move. Wait five minutes for the others."
+      },
+      {
+       "t": "The cooker clock. Next time dal or rice is cooked in the pressure cooker, your job is timekeeper, from across the room. Write the time when the flame goes on, the time of the first whistle, and the time the flame goes off. Ask how long the same dal would take in an open pot."
+      }
+     ],
+     "record": [
+      {
+       "k": "firstSeed",
+       "label": "Which seed moved first (steel, wood or plastic)",
+       "unit": ""
+      },
+      {
+       "k": "seedSecs",
+       "label": "Seconds until that seed moved",
+       "unit": "s"
+      },
+      {
+       "k": "cookerMin",
+       "label": "Minutes from flame on to flame off for the cooker",
+       "unit": "min"
+      }
+     ],
+     "safety": "A grown-up pours the hot water and runs the pressure cooker from start to finish. A pressure cooker is never opened, moved or touched by a child, and nobody opens it until the pressure has dropped by itself."
+    },
+    {
+     "type": "predict",
+     "q": "Why do steel pots and cookers have wooden or black plastic handles?",
+     "options": [
+      "Wood and plastic look nicer",
+      "Heat travels very slowly through wood and plastic",
+      "Wood and plastic are colder than steel"
+     ],
+     "answer": 1,
+     "why": "Heat travels slowly through them. In the same room, the wooden spoon and the steel spoon are at exactly the same temperature. Steel only feels colder because it carries the heat of your fingers away quickly. On a hot pot it does the opposite and carries the pot's heat into your fingers quickly. Wood and the hard black plastic on cooker handles pass heat along so slowly that your hand is safe. Choosing 'colder' is a very common guess, because that is honestly how they feel."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How high your kitchen is above the sea",
+      "min": 0,
+      "max": 9000,
+      "start": 0,
+      "unit": "m",
+      "show": [
+       {
+        "at": [
+         0,
+         299
+        ],
+        "say": "By the sea: Chennai, Kochi, Mumbai, Kolkata. Water boils at 100 °C. Inside a pressure cooker it boils at about 120 °C."
+       },
+       {
+        "at": [
+         300,
+         1199
+        ],
+        "say": "Bengaluru, at about 900 metres. Less air is pressing down, so water boils at about 97 °C."
+       },
+       {
+        "at": [
+         1200,
+         2599
+        ],
+        "say": "Shillong, Kodaikanal, Ooty. At 2,200 metres water boils at about 93 °C. Rice takes noticeably longer in an open pot."
+       },
+       {
+        "at": [
+         2600,
+         4499
+        ],
+        "say": "Leh in Ladakh, at about 3,500 metres. Water boils at about 88 °C. Dal in an open pot may never go fully soft, so almost every kitchen uses a pressure cooker."
+       },
+       {
+        "at": [
+         4500,
+         7999
+        ],
+        "say": "High camps in the Himalaya. At 5,400 metres water boils at about 82 °C. Climbers carry pressure cookers."
+       },
+       {
+        "at": [
+         8000,
+         9000
+        ],
+        "say": "Near the top of Sagarmatha (Mount Everest), 8,849 metres. Water boils at about 70 °C: it bubbles hard and still cannot cook an egg firm."
+       }
+      ]
+     },
+     "do": "Slide your kitchen up from the seashore to the high Himalaya. Find the height nearest to where you live.",
+     "see": "Boiling is not fixed at 100 degrees. It depends on how hard the air presses down on the water. Less pressure, lower boiling point. A pressure cooker uses the same rule the other way round: more pressure, higher boiling point."
+    },
+    {
+     "type": "know",
+     "title": "Three ways heat travels",
+     "text": "Heat is the jiggling of the tiny particles that everything is made of. Hotter means faster jiggling. Heat always travels from hotter to cooler, and it has three ways to go.\n\nConduction: fast particles bump their neighbours and pass the jiggle along, through a solid, without the solid itself moving. This is how heat climbed your steel spoon. Metals are good at it because some of their electrons are free to roam and carry energy quickly. Wood, plastic, cloth and air are poor at it. Copper carries heat about 25 times as well as stainless steel, and aluminium about 15 times as well. That is why many steel pots have a layer of copper or aluminium in the base: to spread the heat so food does not burn in one spot.\n\nConvection: in a liquid or a gas, the heated part itself moves. Water at the bottom of the pot warms, becomes a little lighter for its size and rises; cooler water sinks to take its place. Drop a few rice grains into heating water and watch them ride round.\n\nRadiation: a flame or glowing charcoal sends out heat as invisible light, which warms whatever it lands on, with nothing in between. This is how a tandoor wall bakes a naan, and how the Sun warmed your salt plate.",
+     "unit": "sci.energy.heat-moves"
+    },
+    {
+     "type": "know",
+     "title": "Hotter than boiling: the pressure cooker",
+     "text": "Remember the roti: water turned to steam wants about 1,600 times the room. In an open pot the steam simply leaves, and the water cannot get hotter than its boiling point however high the flame. Extra heat only makes it boil away faster.\n\nA pressure cooker has a lid that seals with a rubber ring. The steam cannot leave, so it crowds in and presses hard on the water. Under that pressure, water molecules need more energy to break away, so the water stays liquid well past 100 degrees. Inside a working cooker the pressure is about twice that of the air outside, and the water and steam are at about 120 degrees. Those extra 20 degrees make dal and rice cook several times faster.\n\nThe weight on top is a valve. When the pressure passes the safe level, the steam lifts the weight and escapes with a whistle. A second safety valve in the lid melts or pops if the first is blocked. So the whistle is a pressure gauge you can hear, more than a timer.\n\nAll that pushed-in steam is the reason a pressure cooker is a grown-up's tool. Your part is the timing, the measuring of dal and water, and the washing of the dal before it goes in.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M28 34H92V70H28Z"
+       ],
+       [
+        "soft",
+        "M30 52H90V68H30Z"
+       ],
+       [
+        "dark",
+        "M24 28H96V34H24Z"
+       ],
+       [
+        "dark",
+        "M56 16H64V28H56Z"
+       ],
+       [
+        "dark",
+        "M96 30H114V34H96Z"
+       ],
+       [
+        "fill",
+        "M38.5 44A1.5 1.5 0 1 0 41.5 44A1.5 1.5 0 1 0 38.5 44ZM50.5 40A1.5 1.5 0 1 0 53.5 40A1.5 1.5 0 1 0 50.5 40ZM62.5 45A1.5 1.5 0 1 0 65.5 45A1.5 1.5 0 1 0 62.5 45ZM74.5 41A1.5 1.5 0 1 0 77.5 41A1.5 1.5 0 1 0 74.5 41ZM82.5 46A1.5 1.5 0 1 0 85.5 46A1.5 1.5 0 1 0 82.5 46ZM44.5 47A1.5 1.5 0 1 0 47.5 47A1.5 1.5 0 1 0 44.5 47ZM68.5 38A1.5 1.5 0 1 0 71.5 38A1.5 1.5 0 1 0 68.5 38Z"
+       ],
+       [
+        "red",
+        "M60 14L60 4M58.6 6.6L60 4L61.4 6.6"
+       ]
+      ],
+      "text": [
+       [
+        80,
+        12,
+        "weight"
+       ],
+       [
+        60,
+        61,
+        "about 120 °C"
+       ],
+       [
+        16,
+        44,
+        "steam"
+       ],
+       [
+        16,
+        50,
+        "shut in"
+       ]
+      ],
+      "caption": "A pressure cooker cut through the middle. Water at the bottom, steam crowded above it, a sealed lid with a weight on top, and a long handle. An arrow shows steam lifting the weight."
+     },
+     "unit": "sci.states.properties-of-water"
+    },
+    {
+     "type": "math",
+     "title": "A degree for every 300 metres",
+     "text": "A handy rule: for every 300 metres you climb, water boils about 1 degree lower. Your cooker took {cookerMin} minutes; use that in the last question.",
+     "worked": [
+      {
+       "t": "Ooty is about 2,240 metres up. How many 300s is that?",
+       "eq": "2,240 ÷ 300 ≈ 7.5"
+      },
+      {
+       "t": "So water boils about 7.5 degrees below 100.",
+       "eq": "100 − 7.5 = 92.5 °C"
+      },
+      {
+       "t": "Leh is about 3,500 metres up.",
+       "eq": "3,500 ÷ 300 ≈ 11.7, and 100 − 11.7 ≈ 88 °C"
+      },
+      {
+       "t": "Dal: 45 minutes in an open pot, 15 in the cooker. How many times as fast?",
+       "eq": "45 ÷ 15 = 3"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Shillong is about 1,500 metres above the sea. At about what temperature does water boil there?",
+       "a": "1,500 ÷ 300 = 5, so about 100 − 5 = 95 °C.",
+       "hint": "Count the 300s first."
+      },
+      {
+       "q": "A family cooks dal every day. The cooker saves 30 minutes of flame each time. How many hours of flame is that in a 30-day month?",
+       "a": "30 × 30 = 900 minutes, and 900 ÷ 60 = 15 hours of cooking gas saved.",
+       "hint": "Find the minutes, then divide by 60."
+      },
+      {
+       "q": "Ask how long your dal would take in an open pot. Divide that by your cooker time. How many times as fast is your cooker?",
+       "a": "Open-pot minutes ÷ cooker minutes. If the open pot takes 40 minutes and the cooker 10, the cooker is 4 times as fast.",
+       "hint": "Bigger ÷ smaller."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Denis Papin",
+     "when": "1647 to about 1713",
+     "where": "Born in France; worked in Paris, London and Germany",
+     "text": "In 1679 Denis Papin showed the Royal Society in London a thick, tightly sealed pot that he called a 'digester'. Under its trapped steam, tough meat and even bones went soft. His first pots sometimes burst, so he added a weighted valve that let steam out when the pressure rose too far. That safety valve, more than the pot, is his lasting invention: steam engines later depended on it. Papin died poor and little noticed, and the year of his death is not certain. Cookers for home kitchens came only in the 20th century, and they spread fast in India, where dal, rice and beans are daily food and cooking fuel has always been dear.",
+     "credit": "Papin worked for years as an assistant to two famous scientists, Christiaan Huygens and Robert Boyle, and is far less remembered than either. The metalworkers who have shaped India's cooking vessels are rarely named either: the Thathera coppersmiths of Jandiala Guru in Punjab, whose craft UNESCO listed in 2014, the bell-metal casters of Mannar in Kerala who make the wide uruli, and the makers of the soapstone kalchatti in Tamil Nadu."
+    },
+    {
+     "type": "open",
+     "q": "Which pot is best to cook in: clay, iron, steel, aluminium or non-stick?",
+     "views": [
+      {
+       "who": "Cooks who use clay pots and soapstone",
+       "view": "They heat slowly and evenly and hold heat long after the flame is off. Many cooks say fish curry and kuzhambu taste better from them. Taste is hard to measure, and this has not been tested well."
+      },
+      {
+       "who": "Nutrition researchers who have tested iron pots",
+       "view": "Food cooked in iron pots, especially sour food such as tamarind rasam, picks up a little iron, and several studies found this can help people who are short of iron. How much a body takes up differs from person to person."
+      },
+      {
+       "who": "Engineers",
+       "view": "No one metal wins. Copper and aluminium spread heat best but react with sour food. Stainless steel does not react but spreads heat poorly. So the best pots are sandwiches of more than one metal."
+      },
+      {
+       "who": "Health agencies in several countries",
+       "view": "Non-stick coatings are counted safe in ordinary use, but should not be overheated when empty or used once badly scratched. Some of the chemicals once used to make them stay in water and soil for a very long time, and rules about them are still changing."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the pressure cooker cut through the middle and label the water, the steam, the rubber ring and the weight. Write your spoon race result and your cooker times. Then walk round the kitchen and list five things that are there to stop heat reaching a hand.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "ferment",
+   "n": 5,
+   "title": "Who made the batter rise?",
+   "question": "Nobody blew air into the idli batter. Who filled it with bubbles overnight?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Idli batter goes into the vessel at night, flat and heavy. By morning it has climbed, sometimes right over the rim, and it is full of bubbles and smells a little sour. A spoon of yesterday's curd, stirred into warm milk, turns the whole pot to curd by morning. Nobody stirred, heated or added anything in the night. Somebody was working, though. They are too small to see, and there are millions upon millions of them.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M20 14H52V70H20Z"
+       ],
+       [
+        "soft",
+        "M22 46H50V68H22Z"
+       ],
+       [
+        "red",
+        "M18 46H54"
+       ],
+       [
+        "paper",
+        "M70 14H102V70H70Z"
+       ],
+       [
+        "soft",
+        "M72 26H100V68H72Z"
+       ],
+       [
+        "red",
+        "M68 46H104"
+       ],
+       [
+        "paper",
+        "M75.5 34A2.5 2.5 0 1 0 80.5 34A2.5 2.5 0 1 0 75.5 34ZM87 40A3 3 0 1 0 93 40A3 3 0 1 0 87 40ZM80 52A2 2 0 1 0 84 52A2 2 0 1 0 80 52ZM91.5 58A2.5 2.5 0 1 0 96.5 58A2.5 2.5 0 1 0 91.5 58ZM76 62A2 2 0 1 0 80 62A2 2 0 1 0 76 62ZM86.2 30A1.8 1.8 0 1 0 89.8 30A1.8 1.8 0 1 0 86.2 30Z"
+       ],
+       [
+        "cut",
+        "M56 40L66 40M63.4 38.6L66 40L63.4 41.4"
+       ]
+      ],
+      "text": [
+       [
+        36,
+        78,
+        "night"
+       ],
+       [
+        86,
+        78,
+        "morning"
+       ],
+       [
+        36,
+        42,
+        "band"
+       ],
+       [
+        61,
+        34,
+        "8 hours"
+       ]
+      ],
+      "caption": "The same jar of batter at night and in the morning. A band marks the level at night. By morning the batter has risen far above the band and is full of bubbles."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Mark the rise",
+     "need": "Fresh idli or dosa batter, just ground (or a dough made with yeast, or dhokla batter, if that is what your family makes), two straight-sided glasses, two rubber bands or a marker, a ruler, and a clock.",
+     "steps": [
+      {
+       "t": "If your family grinds batter at home, your jobs come first: measure the rice and the urad dal with a cup, wash them until the water runs nearly clear, and set them to soak. A grown-up runs the grinder."
+      },
+      {
+       "t": "Spoon fresh batter into both glasses until each is one third full. Put a rubber band round each glass exactly at the batter's level. Measure the height of the batter with the ruler and write it down with the time."
+      },
+      {
+       "t": "Put glass A in a warm place in the kitchen, with a plate under it and a loose lid on top. Ask a grown-up to put glass B in the fridge."
+      },
+      {
+       "t": "Measure the height of glass A every two hours while you are awake, and first thing in the morning. Each time, write the time and the height. Look through the side of the glass. Smell it. What has changed?"
+      },
+      {
+       "t": "In the morning, take out glass B and measure it. Compare."
+      }
+     ],
+     "record": [
+      {
+       "k": "h0",
+       "label": "Height of batter at the start",
+       "unit": "cm"
+      },
+      {
+       "k": "h4",
+       "label": "Height in the warm glass after about 4 hours",
+       "unit": "cm"
+      },
+      {
+       "k": "hEnd",
+       "label": "Height in the warm glass in the morning",
+       "unit": "cm"
+      },
+      {
+       "k": "hFridge",
+       "label": "Height in the fridge glass in the morning",
+       "unit": "cm"
+      }
+     ],
+     "safety": "Wash your hands with soap before touching food or the glasses. Keep these notes: you will draw a graph from them in the next session."
+    },
+    {
+     "type": "predict",
+     "q": "Which glass will rise more by morning?",
+     "options": [
+      "The one in the fridge: cold keeps food fresh",
+      "The warm one",
+      "Both the same: the batter is the same"
+     ],
+     "answer": 1,
+     "why": "The warm one. The beings who make the batter rise are alive, and like most living beings they work fastest when warm and slow right down when cold. The fridge glass has hardly moved. 'Cold keeps food fresh' is true, and for the same reason: cold slows microbes down, the welcome ones and the unwelcome ones alike."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Temperature of the food",
+      "min": 0,
+      "max": 100,
+      "start": 30,
+      "unit": "°C",
+      "show": [
+       {
+        "at": [
+         0,
+         5
+        ],
+        "say": "Fridge cold. Most microbes are alive but multiply very slowly. Batter stays flat, and cooked food keeps for a day or two."
+       },
+       {
+        "at": [
+         6,
+         19
+        ],
+        "say": "Cool. Things are starting to move. Batter rises, but it may take a whole day, as it does in a hill-station winter."
+       },
+       {
+        "at": [
+         20,
+         45
+        ],
+        "say": "Warm: the lively range. Batter rises overnight, milk sets into curd, dough doubles. Microbes that make people ill also multiply fastest here."
+       },
+       {
+        "at": [
+         46,
+         60
+        ],
+        "say": "Hot to touch. Too hot for most of the batter's microbes, though a few kinds still manage."
+       },
+       {
+        "at": [
+         61,
+         100
+        ],
+        "say": "Cooking heat. Most microbes die. This is why idlis are safe after steaming, and why leftovers are reheated until they steam."
+       }
+      ]
+     },
+     "do": "Slide from fridge cold to steaming hot. Find the range where batter rises overnight.",
+     "see": "The range where our favourite microbes do their best work, about 20 to 45 degrees, is the same range in which food left out goes off. Kitchens use this both ways: warmth to ferment, the fridge and the flame to keep food safe."
+    },
+    {
+     "type": "know",
+     "title": "The ones who live in the batter",
+     "text": "Batter rises because of microbes: living beings so small that a single drop holds millions. Two kinds matter most here. Bacteria of a group called lactic acid bacteria (one who has been studied most in idli batter is named Leuconostoc mesenteroides) and yeasts, who are tiny fungi. Nobody adds them. They arrive on the urad dal and the rice, on hands, on the grinder and from the air, and when the batter is ground they find themselves in a warm, wet home full of food.\n\nThey eat sugars from the rice and dal. As they do, they give off two things. One is a gas, carbon dioxide, the same gas you breathe out. The batter is sticky, especially from the urad dal, so the gas cannot escape, and thousands of small bubbles lift the whole batter. The other is lactic acid, which is sour. That is the sour smell in the morning. Making food this way is called fermentation.\n\nCurd is made by other lactic acid bacteria. The spoon of old curd carries them into the milk. They eat the milk's sugar, lactose, and make lactic acid. When the milk is sour enough, its proteins stick to each other in a soft net that holds the water, and the milk has set.\n\nAlmost every region of India ferments something: dhokla and handvo in Gujarat, pakhala bhata in Odisha and panta bhat in Bengal, kanji in the North, appam along the Kerala coast, gundruk and kinema in Sikkim and the Darjeeling hills, axone (akhuni) in Nagaland. Each has a different community of microbes, and each takes skill to get right.",
+     "unit": "sci.microorganisms.helpful-microbes"
+    },
+    {
+     "type": "know",
+     "title": "Welcome guests and unwelcome ones",
+     "text": "Microbes are on every surface, on all skin and in all food, and most do humans no harm. A few kinds make people ill when they multiply in food. They are living their lives as every being does. Our job is only to keep them from growing in what we eat. Sour batter and curd help with this by themselves: the acid that the lactic acid bacteria make keeps many other microbes from growing.\n\nFour habits do most of the work. One: wash hands with soap for 20 seconds before touching food, and after the toilet, after touching raw meat, fish or egg, and after sneezing into them. Two: keep raw meat, fish and eggs, and the boards and knives used for them, apart from food that will be eaten without cooking. Three: do not leave cooked food sitting warm for more than about two hours. Cool it and put it in the fridge, or keep it properly hot. Cooked rice needs this care in particular. Four: reheat leftovers until they are steaming all the way through.\n\nYour nose and eyes help, but they are not enough: food can hold enough microbes to make someone ill and still look and smell fine. When nobody is sure, a grown-up decides, and it is fair to throw food away.",
+     "unit": "sci.food.food-safety"
+    },
+    {
+     "type": "people",
+     "who": "Jyoti Prakash Tamang, and the fermenters whose work he recorded",
+     "when": "Working for more than thirty years, to today",
+     "where": "Sikkim and the eastern Himalaya",
+     "text": "Jyoti Prakash Tamang is a microbiologist from the Darjeeling hills who has spent his working life on the fermented foods of the Himalaya and Northeast India: gundruk and sinki made from leafy greens and radish, kinema and axone from soybeans, fermented bamboo shoots, and many more. He and his students visited the households that make them, wrote down each method, and found and named the microbes who do the work in each food. His books showed the rest of the world that these foods are careful biotechnology, developed over many generations.\n\nMuch earlier, in France in the 1850s, Louis Pasteur had shown by experiment that fermentation is the work of living microbes and not of lifeless chemistry alone. That was a real discovery. But people had been fermenting skilfully for thousands of years before anyone saw a microbe.",
+     "credit": "In most of the communities Tamang studied, the people who make and sell these foods, and who keep the knowledge of how, are women. They are seldom named in scientific papers. The same is true of the many people, mostly women, who worked out how to make idli batter rise in every season."
+    },
+    {
+     "type": "open",
+     "q": "Do the live microbes in curd and other fermented foods make people healthier?",
+     "views": [
+      {
+       "who": "Élie Metchnikoff (1845 to 1916), who won a Nobel Prize for work on the body's defences",
+       "view": "He argued in the early 1900s that the bacteria in soured milk help people live longer, and drank it daily. His idea started a century of research."
+      },
+      {
+       "who": "The European Food Safety Authority",
+       "view": "It has examined hundreds of health claims made for particular 'probiotic' microbes sold in foods and has turned nearly all of them down for lack of proof. One it accepted: the live bacteria in curd and yoghurt help people who find milk sugar hard to digest."
+      },
+      {
+       "who": "Eran Elinav, Eran Segal and their colleagues at the Weizmann Institute (studies published in 2018)",
+       "view": "In their volunteers, swallowed microbes settled in some people's guts and passed straight through others. The effect may depend on who already lives in each person's gut."
+      },
+      {
+       "who": "Many nutrition scientists",
+       "view": "Fermented foods are good food whatever the live microbes do: fermenting can make some nutrients easier to absorb. The stronger claims are still being tested."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your two glasses in the morning, side by side, with the bands. Write all your heights and times in a table of two columns: 'time' and 'height in cm'. Then write a thank-you line to the ones who did the work, and say who they are.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "graph",
+   "n": 6,
+   "title": "Draw the rise",
+   "question": "My batter rose slowly, then fast, then slowly again. How can I show that in one picture?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at the table of times and heights you wrote for your batter. The numbers are all there, but it is hard to see what happened from a list. A graph turns numbers into a shape. In one glance it shows when the batter was resting, when it was racing and when it ran out of push. Here is the shape many batters make. Will yours be the same?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M16 8V68H112"
+       ],
+       [
+        "red",
+        "M16 62C40 62 46 58 58 40S80 18 108 16"
+       ],
+       [
+        "dark",
+        "M14.4 62A1.6 1.6 0 1 0 17.6 62A1.6 1.6 0 1 0 14.4 62ZM34.4 60A1.6 1.6 0 1 0 37.6 60A1.6 1.6 0 1 0 34.4 60ZM56.4 40A1.6 1.6 0 1 0 59.6 40A1.6 1.6 0 1 0 56.4 40ZM78.4 21A1.6 1.6 0 1 0 81.6 21A1.6 1.6 0 1 0 78.4 21ZM106.4 16A1.6 1.6 0 1 0 109.6 16A1.6 1.6 0 1 0 106.4 16Z"
+       ]
+      ],
+      "text": [
+       [
+        64,
+        77,
+        "hours"
+       ],
+       [
+        8,
+        5,
+        "cm"
+       ],
+       [
+        30,
+        54,
+        "slow"
+       ],
+       [
+        50,
+        30,
+        "fast"
+       ],
+       [
+        96,
+        10,
+        "slowing"
+       ]
+      ],
+      "caption": "A graph with hours along the bottom and height in centimetres up the side. The line starts almost flat, then climbs steeply, then flattens again near the top."
+     }
+    },
+    {
+     "type": "try",
+     "title": "From a table to a picture",
+     "need": "Your batter notes from the last session, squared paper (or plain paper and a ruler), a pencil and one colour pencil.",
+     "steps": [
+      {
+       "t": "Draw a line along the bottom of the page for time. Mark it in hours from when you began: 0, 2, 4, 6 and so on, the same distance apart each time. Write 'hours' under it."
+      },
+      {
+       "t": "Draw a line up the left side for height. Mark it in centimetres from 0, each centimetre of batter as one big square. Write 'height (cm)' beside it."
+      },
+      {
+       "t": "Take your first measurement. Put a finger on its hour at the bottom and move straight up to its height. Make a small dot there. Do this for every measurement.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "thin",
+          "M20 8V64H110"
+         ],
+         [
+          "fold",
+          "M56 64V34H20"
+         ],
+         [
+          "dark",
+          "M54 34A2 2 0 1 0 58 34A2 2 0 1 0 54 34Z"
+         ],
+         [
+          "cut",
+          "M56 62L56 38M54.6 40.6L56 38L57.4 40.6"
+         ],
+         [
+          "cut",
+          "M22 34L52 34M49.4 32.6L52 34L49.4 35.4"
+         ]
+        ],
+        "text": [
+         [
+          56,
+          72,
+          "4 hours"
+         ],
+         [
+          9,
+          34,
+          "6 cm"
+         ],
+         [
+          76,
+          30,
+          "the dot"
+         ]
+        ],
+        "caption": "How to place one dot on a graph: go along to 4 hours at the bottom, straight up to the height of 6 centimetres, and mark the dot where the two meet."
+       }
+      },
+      {
+       "t": "Join the dots in order with straight lines. Then, in colour, add one dot for the fridge glass at its morning time."
+      },
+      {
+       "t": "Find the piece of your line that climbs most steeply. Between which two times did the batter rise fastest?"
+      }
+     ],
+     "record": [
+      {
+       "k": "gStart",
+       "label": "Height at the start",
+       "unit": "cm"
+      },
+      {
+       "k": "gMid",
+       "label": "Height about 4 hours later",
+       "unit": "cm"
+      },
+      {
+       "k": "gEnd",
+       "label": "Height in the morning",
+       "unit": "cm"
+      },
+      {
+       "k": "steep",
+       "label": "The two times between which it rose fastest",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "One bacterium splits into two. Twenty minutes later each of those splits again, and so on every twenty minutes. How many are there after two hours?",
+     "options": [
+      "12",
+      "64",
+      "About 600"
+     ],
+     "answer": 1,
+     "why": "64. Two hours hold six lots of twenty minutes, so the number doubles six times: 2, 4, 8, 16, 32, 64. Adding 2 each time would give 12, and that is the natural first guess, because most things we count grow by adding. Living beings who multiply grow by doubling, which starts slowly and then runs away."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "grow",
+      "what": "Doublings, one every 20 minutes",
+      "steps": [
+       0,
+       12,
+       0
+      ],
+      "start": 1,
+      "factor": 2,
+      "step": "doublings",
+      "unit": "bacteria"
+     },
+     "do": "Slide slowly from 0 to 12 doublings; each one is 20 minutes. Say each new number before you read it.",
+     "see": "For the first hour almost nothing seems to happen: 1, 2, 4, 8. Then the numbers leap. This is why food left out for one hour is usually fine and food left out all afternoon may not be: the last doublings add the most."
+    },
+    {
+     "type": "know",
+     "title": "Why the line bends twice",
+     "text": "Most batters, doughs and curds make a line shaped like a stretched letter S. Each bend has a reason.\n\nThe flat start: the microbes have just arrived in a new home. They are few, and they spend the first hours taking in food and getting ready to divide. Little gas is made, so the batter barely moves.\n\nThe steep middle: now they are doubling again and again, and every doubling means twice as many beings making gas. The batter climbs fastest here.\n\nThe flat top: the easy sugars are running low, the batter has become sour enough to slow its own makers, and big bubbles are bursting at the surface as fast as new ones form. Leave it much longer and the batter may even sink.\n\nBe careful about what your graph measures. It shows the height of the batter, which is the gas trapped inside. It does not count microbes directly. Scientists who want the real count have to spread a tiny measured drop on a dish of food and count the spots that grow. A graph shows exactly what was measured and nothing more.",
+     "unit": "math.data.sorting-and-tallies"
+    },
+    {
+     "type": "math",
+     "title": "Reading your own graph",
+     "text": "Your batter began at {gStart} cm, reached {gMid} cm about four hours later, and stood at {gEnd} cm in the morning. To find how fast something grew, take the rise and divide by the time it took.",
+     "worked": [
+      {
+       "t": "Yazhini's batter: 4 cm at the start, 5 cm after 4 hours, 9 cm after 8 hours, 10 cm after 12 hours."
+      },
+      {
+       "t": "Rise in the first 4 hours.",
+       "eq": "5 − 4 = 1 cm, so 1 ÷ 4 = ¼ cm each hour"
+      },
+      {
+       "t": "Rise in the next 4 hours.",
+       "eq": "9 − 5 = 4 cm, so 4 ÷ 4 = 1 cm each hour"
+      },
+      {
+       "t": "Rise in the last 4 hours.",
+       "eq": "10 − 9 = 1 cm, so ¼ cm each hour"
+      },
+      {
+       "t": "How many times as tall did it become?",
+       "eq": "10 ÷ 4 = 2½ times"
+      }
+     ],
+     "ask": [
+      {
+       "q": "How many centimetres did your batter rise altogether?",
+       "a": "Morning height − starting height. From 4 cm to 10 cm is a rise of 6 cm.",
+       "hint": "Subtract the first number from the last."
+      },
+      {
+       "q": "How many times as tall was it in the morning as at the start?",
+       "a": "Morning height ÷ starting height. Batter that goes from 4 cm to 8 cm has doubled: 2 times.",
+       "hint": "Divide the big number by the small one."
+      },
+      {
+       "q": "Doubling every 20 minutes, one bacterium becomes 64 in two hours. How many in three hours?",
+       "a": "Three more doublings: 128, 256, 512.",
+       "hint": "Three more lots of twenty minutes."
+      },
+      {
+       "q": "Your fridge dot sits far below the line. What does the gap between them tell you?",
+       "a": "How much of the rise was the work of warmth. The same batter, the same microbes, the same hours: only the temperature was different.",
+       "hint": "What was the one thing you changed?"
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Florence Nightingale, and William Playfair before her",
+     "when": "Nightingale 1820 to 1910; Playfair 1759 to 1823",
+     "where": "Britain",
+     "text": "William Playfair, a Scottish engineer and writer, published the first line graphs and bar charts in 1786, to show trade and money over time. Many readers then thought pictures of numbers were not serious.\n\nFlorence Nightingale showed how serious they could be. As a nurse in army hospitals during the Crimean War, she kept careful counts of why soldiers died. Back in Britain, in 1858, she drew those counts as a coloured diagram, which showed at a glance that far more soldiers had died of diseases caught in dirty, crowded hospitals than of wounds. People who would never have read her tables understood the picture, and it helped bring clean water, drains and hand-washing into hospitals.",
+     "credit": "Nightingale worked with the statistician William Farr, and was the first woman elected to Britain's Statistical Society. In India, Prasanta Chandra Mahalanobis founded the Indian Statistical Institute in Kolkata in 1931, and its surveys of what families grow, earn and eat became a model for other countries."
+    },
+    {
+     "type": "open",
+     "q": "Does every family's batter have its own community of microbes? Is that why one home's idlis taste different from another's?",
+     "views": [
+      {
+       "who": "Many cooks",
+       "view": "Yes. Batter 'takes after the hand' that mixes it. In Tamil homes people speak of kai manam, the fragrance of a person's hand, and some families insist the batter be mixed by hand and not with a spoon."
+      },
+      {
+       "who": "Elizabeth Landis, Benjamin Wolfe, Rob Dunn and colleagues, who studied 500 sourdough bread starters sent in from several countries (published 2021)",
+       "view": "Every starter had its own mix of microbes. But where in the world it came from explained surprisingly little, and in a smaller test by the same project, bakers' hands shared some microbes with their starters. That was bread dough, though, not idli batter."
+      },
+      {
+       "who": "What is not known",
+       "view": "As far as we could find, nobody has yet compared the batter of hundreds of Indian homes in the same way. A child with a graph for each of five households has begun that study."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Paste or copy your graph into your kitchen book. Under it write three sentences: when the batter rose slowest, when it rose fastest, and what you think would happen to the line on a much colder day.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "sour",
+   "n": 7,
+   "title": "Sour, soapy and a yellow that turns red",
+   "question": "Why does a turmeric stain turn red when soap touches it, and what does my tongue know about lemon that my eyes do not?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A drop of sambar falls on a white shirt and leaves a yellow turmeric stain. Rub soap on it and the stain turns dark red, as if the soap had made things worse. Rinse it well and it is yellow again. Meanwhile, at the table, your tongue can tell lemon, tamarind, curd and raw mango apart from everything else in one touch: sour. The stain and your tongue are detecting the same thing.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M20 14H50L62 26L52 34L50 30V68H20V30L18 34L8 26Z"
+       ],
+       [
+        "soft",
+        "M29 44A6 6 0 1 0 41 44A6 6 0 1 0 29 44Z"
+       ],
+       [
+        "cut",
+        "M64 44L78 44M75.4 42.6L78 44L75.4 45.4"
+       ],
+       [
+        "paper",
+        "M88 14H110L118 24L112 30L110 28V68H88V28L86 30L80 24Z"
+       ],
+       [
+        "dark",
+        "M93 44A6 6 0 1 0 105 44A6 6 0 1 0 93 44Z"
+       ]
+      ],
+      "text": [
+       [
+        35,
+        76,
+        "turmeric: yellow"
+       ],
+       [
+        99,
+        76,
+        "with soap: red"
+       ],
+       [
+        71,
+        38,
+        "soap"
+       ]
+      ],
+      "caption": "Two shirts. The first has a yellow turmeric stain. An arrow marked soap points to the second shirt, where the same stain has turned dark red."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The turmeric detective",
+     "need": "Turmeric powder, water, five small katoris or steel lids, a teaspoon, a lemon, a little tamarind soaked in water, baking soda (cooking soda), a sliver of bath soap, and a white plate.",
+     "steps": [
+      {
+       "t": "Stir half a teaspoon of turmeric into half a cup of water. Pour a little into each of the five katoris and set them in a row on the white plate. The first one stays as it is, so you can compare."
+      },
+      {
+       "t": "Into the second, squeeze some lemon juice. Into the third, add a spoon of tamarind water. Watch the colour of each.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M5 44A9 9 0 1 0 23 44A9 9 0 1 0 5 44Z"
+         ],
+         [
+          "paper",
+          "M28 44A9 9 0 1 0 46 44A9 9 0 1 0 28 44Z"
+         ],
+         [
+          "paper",
+          "M51 44A9 9 0 1 0 69 44A9 9 0 1 0 51 44Z"
+         ],
+         [
+          "paper",
+          "M74 44A9 9 0 1 0 92 44A9 9 0 1 0 74 44Z"
+         ],
+         [
+          "paper",
+          "M97 44A9 9 0 1 0 115 44A9 9 0 1 0 97 44Z"
+         ],
+         [
+          "soft",
+          "M8 44A6 6 0 1 0 20 44A6 6 0 1 0 8 44Z"
+         ],
+         [
+          "soft",
+          "M31 44A6 6 0 1 0 43 44A6 6 0 1 0 31 44Z"
+         ],
+         [
+          "soft",
+          "M54 44A6 6 0 1 0 66 44A6 6 0 1 0 54 44Z"
+         ],
+         [
+          "dark",
+          "M77 44A6 6 0 1 0 89 44A6 6 0 1 0 77 44Z"
+         ],
+         [
+          "dark",
+          "M100 44A6 6 0 1 0 112 44A6 6 0 1 0 100 44Z"
+         ]
+        ],
+        "text": [
+         [
+          14,
+          62,
+          "plain"
+         ],
+         [
+          37,
+          62,
+          "lemon"
+         ],
+         [
+          60,
+          66,
+          "tamarind"
+         ],
+         [
+          83,
+          62,
+          "soda"
+         ],
+         [
+          106,
+          62,
+          "soap"
+         ],
+         [
+          48,
+          26,
+          "stay yellow"
+         ],
+         [
+          95,
+          26,
+          "turn red"
+         ]
+        ],
+        "caption": "Five small bowls of turmeric water in a row: plain, with lemon, with tamarind, with baking soda and with soap. The first three stay yellow. The last two turn red."
+       }
+      },
+      {
+       "t": "Into the fourth, stir a quarter teaspoon of baking soda. Into the fifth, the sliver of soap. What happens?"
+      },
+      {
+       "t": "Now squeeze lemon, a little at a time, into the fourth katori, the one with baking soda. Watch for two things at once."
+      },
+      {
+       "t": "A tasting test, apart from the katoris: hold your nose shut and put a few grains of sugar on your tongue, then a tiny bit of jeera or cardamom. Chew with your nose still shut. Then let go of your nose. What changes?"
+      }
+     ],
+     "record": [
+      {
+       "k": "sodaColour",
+       "label": "Colour of turmeric water with baking soda",
+       "unit": ""
+      },
+      {
+       "k": "lemonColour",
+       "label": "Colour of turmeric water with lemon",
+       "unit": ""
+      },
+      {
+       "k": "fizz",
+       "label": "What happened when lemon met the baking soda",
+       "unit": ""
+      }
+     ],
+     "safety": "Nothing from the katoris is for tasting, and the soap one never. Turmeric stains cloth and stone, so work on a steel plate or newspaper."
+    },
+    {
+     "type": "predict",
+     "q": "The baking-soda katori has turned red. You add lemon juice. What will you see?",
+     "options": [
+      "It stays red: the change is done",
+      "It fizzes, and turns back to yellow",
+      "It turns green"
+     ],
+     "answer": 1,
+     "why": "Fizz, and yellow again. The lemon's acid and the soda react with each other and give off bubbles of carbon dioxide gas. As the soda is used up, the water stops being soapy, and the turmeric goes back to yellow. If you thought the red was permanent, that was reasonable: many kitchen colour changes are. This one swings back and forth as often as you like, which is what makes turmeric useful as a detector."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "From very sour (0) to very soapy (14)",
+      "min": 0,
+      "max": 14,
+      "start": 7,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         0,
+         1.99
+        ],
+        "say": "Very strongly acid. The juice inside your own stomach is about here. It helps break food down, and your stomach has a lining to protect itself."
+       },
+       {
+        "at": [
+         2,
+         3.49
+        ],
+        "say": "Lemon juice, tamarind, vinegar, raw mango. Sharp and sour. Turmeric stays yellow."
+       },
+       {
+        "at": [
+         3.5,
+         5.49
+        ],
+        "say": "Curd, tomato, orange juice, batter that has gone properly sour. Gently sour. Turmeric stays yellow."
+       },
+       {
+        "at": [
+         5.5,
+         6.89
+        ],
+        "say": "Milk, rain water. Only just on the acid side."
+       },
+       {
+        "at": [
+         6.9,
+         7.39
+        ],
+        "say": "Pure water: neutral, neither one nor the other. This number is called 7."
+       },
+       {
+        "at": [
+         7.4,
+         8.99
+        ],
+        "say": "Baking soda in water, sea water, egg white. Slightly soapy. Turmeric starts turning orange-red here."
+       },
+       {
+        "at": [
+         9,
+         11.49
+        ],
+        "say": "Soap. Slippery and bitter. Turmeric is deep red."
+       },
+       {
+        "at": [
+         11.5,
+         14
+        ],
+        "say": "Strong cleaners for drains and ovens. They damage skin and eyes. Never touched, never tasted."
+       }
+      ]
+     },
+     "do": "Slide from one end to the other and find where each thing from your katoris sits.",
+     "see": "Scientists measure sour and soapy on one scale, called pH, from 0 to 14. Acids are below 7, bases are above 7, pure water sits at 7. Each step on the scale is ten times stronger than the step beside it."
+    },
+    {
+     "type": "know",
+     "title": "Acids, bases and a spice that can tell them apart",
+     "text": "Sour things contain acids. Lemons and limes have citric acid, tamarind has tartaric acid, curd has lactic acid (made by the bacteria you met in the batter), vinegar has acetic acid, and amla is rich in ascorbic acid, which is vitamin C. Their opposite is a group of substances called bases. Bases dissolved in water feel slippery and taste bitter. Baking soda is a mild one. Soap is a stronger one.\n\nThe yellow of turmeric comes from a substance called curcumin. In acid or plain water the curcumin molecule has one shape, which looks yellow. In a base, the molecule loses a small piece (a hydrogen), and in that form curcumin looks red. Add acid and the piece goes back on. A substance that shows acid or base by its colour is called an indicator. Red cabbage water and the tea in your glass are indicators too: lemon makes black tea paler.\n\nWhen an acid meets a base they react and use each other up. With baking soda, the reaction makes carbon dioxide gas. Cooks use this. Dhokla and many quick batters are raised by soda meeting something sour, such as curd or lemon. Baking powder is baking soda with a dry acid already mixed in, waiting for water. It is the same gas the batter microbes made in session 5, made in seconds instead of hours.",
+     "unit": "sci.chemistry.acids-and-bases"
+    },
+    {
+     "type": "know",
+     "title": "What your tongue and nose are doing",
+     "text": "Your tongue is covered in taste buds, each a cluster of cells with detectors on them. One kind of detector responds to acids, and your brain reports that as sour. Others respond to sugars (sweet), to salt, to many different bitter substances, and to something found in dal, tomatoes, cheese, mushrooms and meat that gives a full, savoury taste, called umami.\n\nYou may have seen a 'tongue map' with sweet at the tip and bitter at the back. The map is wrong. Every part of the tongue that has taste buds can detect every taste. The map came from a misreading of a German study from 1901, and it was copied from book to book for decades.\n\nMost of what we call the taste of food is really smell. When you chewed jeera with your nose shut there was almost nothing, and when you let go the jeera arrived all at once. Smell molecules travel from the back of the mouth up into the nose.\n\nThe heat of chilli and pepper is not a taste at all. A substance in chilli, capsaicin, switches on the nerve endings that normally warn of real heat, so the brain is told 'hot!' though nothing is burning. David Julius and his team found this detector in 1997. Touch, temperature, crunch and even sound are part of eating too. A body has far more ways of sensing than the short list often taught.",
+     "unit": "sci.senses.more-senses"
+    },
+    {
+     "type": "people",
+     "who": "Kikunae Ikeda",
+     "when": "1864 to 1936; his discovery was in 1908",
+     "where": "Tokyo, Japan",
+     "text": "Kikunae Ikeda was a chemist who wondered why the seaweed broth his wife made tasted so good though it was not sweet, sour, salty or bitter. He boiled down a large amount of the seaweed kombu and, in 1908, isolated the substance responsible, glutamate. He named the taste umami, from a Japanese word for delicious. Scientists outside Japan doubted for most of a century that it was a real separate taste. Around the year 2000, researchers found the detectors for glutamate on the tongue, and Ikeda was shown to be right.",
+     "credit": "The broth was his wife's cooking, and Japanese cooks had built their cuisine on it for centuries. In India, physicians writing in Sanskrit some two thousand years ago had already listed six tastes, the shad rasa: sweet, sour, salty, pungent, bitter and astringent. That is a tradition's teaching, set out as a guide to eating and health, and it was not reached by the kind of experiment Ikeda did."
+    },
+    {
+     "type": "open",
+     "q": "How many tastes are there?",
+     "views": [
+      {
+       "who": "Most textbooks today",
+       "view": "Five that have known detectors on the tongue: sweet, sour, salty, bitter and umami."
+      },
+      {
+       "who": "Richard Mattes and colleagues at Purdue University (2015)",
+       "view": "Fat has a taste of its own, apart from its feel. They proposed the name oleogustus. Not everyone agrees it counts as a basic taste."
+      },
+      {
+       "who": "Juyun Lim and colleagues at Oregon State University (2016)",
+       "view": "People can taste starch itself, the 'rice-like' or 'bread-like' taste, even when sweetness is blocked. This is still being tested."
+      },
+      {
+       "who": "The Ayurvedic tradition",
+       "view": "Six rasas, including pungent (as in chilli and pepper) and astringent (the drying pucker of raw banana or strong tea). Science today classes those two as feelings carried by touch and pain nerves and not as tastes, but agrees they are real and matter to how food is experienced."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your row of five katoris with their colours. Then make a sour table: list every sour thing in your kitchen, and beside each write which region's cooking uses it most (kokum, tamarind, amchur, lemon, curd, raw mango, gongura, tomato, vinegar, bamboo shoot). Ask a grown-up where you are not sure.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "brown",
+   "n": 8,
+   "title": "Brown, golden and no way back",
+   "question": "Why does a fried onion smell so different from a raw one, and why can it never be made raw again?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Raw onion is white, sharp and makes eyes water. In hot oil it turns clear, then gold, then brown, and at each stage the smell is new: first sweet, then deep and almost meaty. A dosa goes from pale batter to a crisp brown sheet. Sugar heated alone melts and darkens into caramel. Nothing was added to make these colours and smells. So where did they come from?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M6 36A8 8 0 1 0 22 36A8 8 0 1 0 6 36Z"
+       ],
+       [
+        "soft",
+        "M29 36A8 8 0 1 0 45 36A8 8 0 1 0 29 36Z"
+       ],
+       [
+        "fill",
+        "M52 36A8 8 0 1 0 68 36A8 8 0 1 0 52 36Z"
+       ],
+       [
+        "dark",
+        "M75 36A8 8 0 1 0 91 36A8 8 0 1 0 75 36Z"
+       ],
+       [
+        "dark",
+        "M98 36A8 8 0 1 0 114 36A8 8 0 1 0 98 36Z"
+       ],
+       [
+        "red",
+        "M100 30L112 42M112 30L100 42"
+       ],
+       [
+        "cut",
+        "M10 62L110 62M107.4 60.6L110 62L107.4 63.4"
+       ]
+      ],
+      "text": [
+       [
+        14,
+        52,
+        "raw"
+       ],
+       [
+        37,
+        52,
+        "clear"
+       ],
+       [
+        60,
+        52,
+        "gold"
+       ],
+       [
+        83,
+        52,
+        "brown"
+       ],
+       [
+        106,
+        52,
+        "burnt"
+       ],
+       [
+        60,
+        72,
+        "more time on the heat"
+       ]
+      ],
+      "caption": "Five circles in a row showing onion as it fries: raw and white, clear, gold, brown, and burnt black. An arrow underneath shows more time on the heat."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The onion clock, and milk that splits",
+     "need": "One onion, a little oil, a pan, a white plate, six spoons, a clock, half a litre of milk, a lemon, a clean cloth or strainer, and a grown-up at the stove.",
+     "steps": [
+      {
+       "t": "Your grown-up slices the onion. Your jobs: lay six spoons in a row on the white plate, put a pinch of raw onion on the first, and be the timekeeper."
+      },
+      {
+       "t": "Your grown-up fries the onion on a low to medium flame. Every two minutes, call the time. They lift out a few strands onto the next spoon. Stand a step back from the stove: hot oil spits."
+      },
+      {
+       "t": "When all six spoons are filled and cool, look at the row. Smell each one in order. Taste a strand from each if you like. Write down the minute at which the onion first looked golden."
+      },
+      {
+       "t": "Now the milk. Squeeze the lemon into a cup. Your grown-up heats the milk until it rises, turns off the flame and stirs in your lemon juice. Watch from where you stand: in a few seconds the milk breaks into white lumps and thin greenish water."
+      },
+      {
+       "t": "When it has cooled, your job again: pour it through the cloth, gather the cloth and squeeze. The white lump is paneer (chhena). The greenish water is whey. Could you stir them back into milk?"
+      }
+     ],
+     "record": [
+      {
+       "k": "goldMin",
+       "label": "Minutes until the onion first looked golden",
+       "unit": "min"
+      },
+      {
+       "k": "brownMin",
+       "label": "Minutes until it was brown",
+       "unit": "min"
+      },
+      {
+       "k": "bestSmell",
+       "label": "The spoon that smelled best to you (1 to 6)",
+       "unit": ""
+      }
+     ],
+     "safety": "A grown-up does all the slicing, frying, heating and pouring of hot milk. You handle only what has cooled. Never lean over a pan of hot oil."
+    },
+    {
+     "type": "predict",
+     "q": "Onion boiled in water for an hour goes soft, but never turns brown. Why not?",
+     "options": [
+      "Water washes the colour away",
+      "Boiling water cannot get hot enough",
+      "Onions only brown in the dark"
+     ],
+     "answer": 1,
+     "why": "It is not hot enough. Remember the cooker session: water in an open pot stops at about 100 degrees. The changes that make brown colour and roasted smells go fast only above about 140 degrees. Oil, a dry tawa and an oven can reach that. Wet food cannot, which is why a dosa browns only after its surface has dried. If you chose 'washes the colour away', notice that the colour was never in the raw onion to begin with."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Temperature at the surface of the food",
+      "min": 20,
+      "max": 220,
+      "start": 20,
+      "unit": "°C",
+      "show": [
+       {
+        "at": [
+         20,
+         59
+        ],
+        "say": "Warm. Ghee melts, butter softens. Nothing new is being made."
+       },
+       {
+        "at": [
+         60,
+         99
+        ],
+        "say": "Hot. Egg white turns from clear to white at about 60 to 65 degrees, and stays that way. Water is leaving as vapour."
+       },
+       {
+        "at": [
+         100,
+         139
+        ],
+        "say": "While the surface is wet it is stuck near 100 degrees. As it dries, it can climb. Onions turn soft and clear."
+       },
+       {
+        "at": [
+         140,
+         165
+        ],
+        "say": "Browning takes off. Sugars and the building blocks of proteins react and make hundreds of new substances: golden colour and roasted smells. Dosa, toast, roti spots, fried onion."
+       },
+       {
+        "at": [
+         166,
+         190
+        ],
+        "say": "Sugar itself breaks down, from about 160 to 170 degrees: caramel. Deeper brown, a slightly bitter edge."
+       },
+       {
+        "at": [
+         191,
+         220
+        ],
+        "say": "Burning. The food is turning to black carbon and smoke. Bitter, and there is no way back."
+       }
+      ]
+     },
+     "do": "Slide the temperature up slowly, as if the pan were heating. Stop where you think the best dosa is made.",
+     "see": "Cooking is steering food through these stages and stopping at the right one. A cook who lowers the flame, adds a splash of water or lifts the pan is holding the surface in the range they want."
+    },
+    {
+     "type": "know",
+     "title": "Browning: new substances from old",
+     "text": "Food contains sugars, and proteins built from small parts called amino acids. When they are heated together and fairly dry, the sugars and amino acids react with each other. The first products react again, and those again, until there are hundreds of new substances that were not in the raw food. Some are brown. Many have strong smells. This chain of reactions is called the Maillard reaction, after the chemist who first described it. It gives the brown of a dosa, the spots on a roti, toast, roasted peanuts, roasted coffee, fried onion and the crust of anything grilled.\n\nCaramel is a different change. It needs no protein. Sugar heated alone, to about 160 degrees and beyond, breaks apart and its pieces join up in new ways, making brown colour, a nutty smell and a little bitterness. In most cooking both changes happen side by side, and jaggery, which is cooked sugarcane or palm juice, owes its colour to both.\n\nWhich amino acids and which sugars are present decides which smells are made, so roasted coffee does not smell like toast. Browning also goes on slowly at lower temperatures: it is why milk boiled down for hours into khoa or basundi turns the colour of cream. The numbers here are guides. Real food is a mixture and does not switch on at one exact degree.",
+     "unit": "sci.changes.kitchen-science"
+    },
+    {
+     "type": "know",
+     "title": "Changes that cannot be undone",
+     "text": "In session 3 you dissolved salt and got it back, and melted ghee and set it again. Those were reversible changes: no new substance was made.\n\nBrowning is different. The sugars and amino acids are gone, turned into other things. You cannot cool a fried onion back to raw, or unbake a dosa. A change that makes new substances and cannot be reversed by cooling or drying is called an irreversible change, and most of them are chemical changes.\n\nYour paneer is one. The acid of the lemon made the milk's proteins let go of the water and cling to each other. Stirring will never make it milk again. A boiled egg is another: heat makes the egg's folded proteins unfold and tangle into a solid net. Fermenting, too: the batter's microbes turned sugars into acid and gas.\n\nBurning is the far end of the road. Keep heating and nearly everything in food breaks down to black carbon, gases and smoke.\n\nLook back at the list of 'changes I am not sure about' in your book. Can you sort them now?",
+     "unit": "sci.changes.reversible-and-irreversible"
+    },
+    {
+     "type": "people",
+     "who": "Louis-Camille Maillard and John Edward Hodge",
+     "when": "Maillard 1878 to 1936; Hodge 1914 to 1996",
+     "where": "France; Peoria, Illinois, in the United States",
+     "text": "Louis-Camille Maillard was a French doctor and chemist who was not thinking about cooking at all. He was trying to understand how the body builds proteins. In 1912 he reported that when he warmed amino acids with sugars, the mixture turned brown and gave off gas. He did not work out what was happening in between.\n\nThat was done forty years later by John Edward Hodge, a chemist in a United States government laboratory. In 1953 he published a map of the whole chain of reactions, step by step, from sugar and amino acid to brown colour and smell. Food scientists still use his scheme, and his paper is one of the most cited in the whole of food chemistry.",
+     "credit": "The reaction carries Maillard's name alone. Hodge was an African American scientist working at a time when Black scientists in the United States were kept out of many universities and laboratories, and his name is rarely taught. And long before either of them, every cook who ever lowered a flame at the right moment knew the reaction by eye and nose."
+    },
+    {
+     "type": "open",
+     "q": "Is well-browned food a worry for health?",
+     "views": [
+      {
+       "who": "Margareta Törnqvist and colleagues at Stockholm University (2002)",
+       "view": "They discovered that a substance called acrylamide forms when starchy foods such as potatoes and bread are fried, baked or roasted to a dark brown. Nobody had known it was in food. It is a by-product of the same browning reactions."
+      },
+      {
+       "who": "The International Agency for Research on Cancer",
+       "view": "It lists acrylamide as 'probably' able to cause cancer in humans. That judgement rests mostly on animals given large amounts."
+      },
+      {
+       "who": "Researchers who have followed large groups of people for years",
+       "view": "So far, studies of what people actually eat have not shown a clear link between acrylamide in food and cancer. The question is not closed."
+      },
+      {
+       "who": "Food safety agencies in Europe and Britain",
+       "view": "A sensible middle: cook starchy foods to gold instead of dark brown when you can. Nobody asks cooks to give up browning, which people have done for as long as there has been fire."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your six spoons in a row and colour each as truly as you can. Under each write one smell word of your own. Then finish your two lists from session 3: 'changes I can undo' and 'changes I cannot', with at least four kitchen examples in each.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "ratio",
+   "n": 9,
+   "title": "Enough for everyone",
+   "question": "The recipe feeds four and nine people are coming. How do I change it without spoiling it?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Ask anyone who cooks rice how much water they use and you will get an answer like 'two for one': two cups of water for each cup of rice. They did not say how many cups. They gave a ratio, a rule that stays the same whether they cook for two people or for twenty. Recipes are built from ratios. Once you can see them, you can make any recipe bigger or smaller.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M10 28H34L31 62H13Z"
+       ],
+       [
+        "dark",
+        "M11.5 40H32.5L31 62H13Z"
+       ],
+       [
+        "paper",
+        "M52 28H76L73 62H55Z"
+       ],
+       [
+        "soft",
+        "M53.5 40H74.5L73 62H55Z"
+       ],
+       [
+        "paper",
+        "M86 28H110L107 62H89Z"
+       ],
+       [
+        "soft",
+        "M87.5 40H108.5L107 62H89Z"
+       ],
+       [
+        "thin",
+        "M40 42V52M35 47H45"
+       ]
+      ],
+      "text": [
+       [
+        22,
+        72,
+        "1 cup rice"
+       ],
+       [
+        81,
+        72,
+        "2 cups water"
+       ],
+       [
+        60,
+        16,
+        "1 : 2"
+       ]
+      ],
+      "caption": "One cup of rice and two cups of water, with the ratio written above them as 1 to 2."
+     }
+    },
+    {
+     "type": "try",
+     "title": "One glass, then the whole family",
+     "need": "For nimbu pani: lemons, sugar or jaggery, salt, water, a tablespoon, a teaspoon, a tumbler and a big jug. (Panakam, buttermilk or lassi work just as well: use your family's drink.)",
+     "steps": [
+      {
+       "t": "Make one glass, measuring everything and writing it down as you go. Start with 1 tumbler of water, 2 teaspoons of sugar, 1 tablespoon of lemon juice and a pinch of salt. Taste. Adjust until you like it, and write down what you really used. That is your recipe for one."
+      },
+      {
+       "t": "Count the people at home who want a glass. Multiply every line of your recipe by that number, on paper first."
+      },
+      {
+       "t": "Make the big batch in the jug from your paper, measuring each ingredient. Do not taste until it is all in."
+      },
+      {
+       "t": "Now taste. Is it the same as your one glass? If not, which ingredient is off, and what could have gone wrong in the measuring?"
+      },
+      {
+       "t": "A second job for the week: when rice is cooked, you measure the rice and the water. Ask your grown-up for the family's ratio, and count how many people one cup of raw rice feeds."
+      }
+     ],
+     "record": [
+      {
+       "k": "people",
+       "label": "Number of glasses you made",
+       "unit": ""
+      },
+      {
+       "k": "sugarOne",
+       "label": "Teaspoons of sugar in your recipe for one",
+       "unit": "tsp"
+      },
+      {
+       "k": "riceWater",
+       "label": "Your family's cups of water for 1 cup of rice",
+       "unit": "cups"
+      }
+     ],
+     "safety": "A grown-up cuts the lemons and cooks the rice. You squeeze, measure, multiply and stir."
+    },
+    {
+     "type": "predict",
+     "q": "You double a rice recipe: twice the rice, twice the water, in a bigger pot. Does it take twice as long to cook?",
+     "options": [
+      "Yes, exactly twice as long",
+      "No: a little longer, but nowhere near twice",
+      "No: it cooks faster"
+     ],
+     "answer": 1,
+     "why": "A little longer only. The bigger pot of water takes more time to come to the boil. But once it is boiling, each grain is sitting in boiling water just as before, and a grain does not know how many neighbours it has. Amounts scale with the number of people. Times mostly do not. 'Twice as long' is the natural guess, because everything else in the recipe doubled."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "People at the table",
+      "min": 1,
+      "max": 24,
+      "start": 4,
+      "unit": "people",
+      "show": [
+       {
+        "at": [
+         1,
+         2
+        ],
+        "say": "Half a cup of rice and 1 cup of water feed 2. For 1 person: a quarter cup of rice, half a cup of water."
+       },
+       {
+        "at": [
+         3,
+         4
+        ],
+        "say": "1 cup of rice and 2 cups of water feed 4. For 3: three quarters of a cup of rice and 1½ cups of water."
+       },
+       {
+        "at": [
+         5,
+         6
+        ],
+        "say": "For 6: 1½ cups of rice and 3 cups of water. For 5: 1¼ cups of rice and 2½ cups of water."
+       },
+       {
+        "at": [
+         7,
+         8
+        ],
+        "say": "For 8: 2 cups of rice and 4 cups of water. Twice the recipe for 4."
+       },
+       {
+        "at": [
+         9,
+         12
+        ],
+        "say": "For 12: 3 cups of rice and 6 cups of water. Three times the recipe for 4. For 10: 2½ and 5."
+       },
+       {
+        "at": [
+         13,
+         20
+        ],
+        "say": "For 16: 4 cups of rice and 8 of water. For 20: 5 cups of rice and 10 of water. You need a much bigger pot."
+       },
+       {
+        "at": [
+         21,
+         24
+        ],
+        "say": "For 24: 6 cups of rice and 12 cups of water, six times the recipe for 4. The ratio is still 1 to 2."
+       }
+      ]
+     },
+     "do": "Here one cup of raw rice feeds four people, with two cups of water. Slide to the number at your table and work out the cups before you read.",
+     "see": "The amounts change with every step, and the ratio never does: the water is always twice the rice. To go from the recipe for 4 to any other number, divide by 4 and multiply by the people."
+    },
+    {
+     "type": "know",
+     "title": "Ratios and fractions",
+     "text": "A ratio compares amounts by saying how many of one go with how many of another. Rice to water, 1 to 2, written 1 : 2. Many families make idli batter with 4 measures of rice to 1 of urad dal, 4 : 1, and others use 3 : 1 and get a softer idli. The measure can be a cup, a tumbler or a bucket. Only the comparison matters.\n\nA fraction is a number for a part of a whole. Cut one cup into 2 equal parts and each is a half, ½. Cut it into 4 equal parts and each is a quarter, ¼. Three of those quarters are ¾. The bottom number says how many equal parts the whole was cut into, and the top number says how many of them you have. Two quarters fill the cup exactly as far as one half: ²⁄₄ and ½ are the same amount.\n\nTo scale a recipe, multiply every ingredient by the same number. That number is the people you want divided by the people the recipe feeds. For 8 instead of 4 it is 2. For 2 instead of 4 it is ½. For 6 instead of 4 it is 1½.\n\nNot everything scales neatly. Salt and chilli are best scaled a little under and then tasted, and frying times, pan sizes and the pinch of hing follow rules of their own. Cooks who feed five hundred at a wedding know these by experience.",
+     "unit": "math.fractions.halves-and-quarters"
+    },
+    {
+     "type": "math",
+     "title": "Doubling, halving and one-and-a-half times",
+     "text": "Your recipe for one glass used {sugarOne} teaspoons of sugar, and you made {people} glasses. Check your own multiplying against these.",
+     "worked": [
+      {
+       "t": "Double ¾ cup: two lots of three quarters is six quarters. Four quarters make a whole, with two quarters left.",
+       "eq": "¾ × 2 = ⁶⁄₄ = 1½"
+      },
+      {
+       "t": "Halve ¾ cup: cut each quarter in two. Now the pieces are eighths, and you have three.",
+       "eq": "¾ ÷ 2 = ⅜"
+      },
+      {
+       "t": "⅜ of a cup is awkward to measure. A 240 mL cup holds 16 tablespoons, so one eighth of it is 2 tablespoons.",
+       "eq": "⅜ cup = 3 × 2 = 6 tablespoons"
+      },
+      {
+       "t": "Rice for 6, when 1 cup feeds 4. Multiply by 6 ÷ 4.",
+       "eq": "1 × 1½ = 1½ cups rice, and 2 × 1½ = 3 cups water"
+      },
+      {
+       "t": "Idli batter at 4 : 1 with 3 cups of rice.",
+       "eq": "3 ÷ 4 = ¾ cup urad dal"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A recipe for 4 uses 2 teaspoons of salt. How much for 2 people? For 6? For 10?",
+       "a": "1 teaspoon for 2. 3 teaspoons for 6 (one tablespoon). 5 teaspoons for 10. It is half a teaspoon for each person.",
+       "hint": "Find the amount for 1 person first."
+      },
+      {
+       "q": "Lalthanpuii's family cooks 2½ cups of rice at a ratio of 1 : 2. How much water?",
+       "a": "2½ × 2 = 5 cups.",
+       "hint": "Twice 2 is 4, twice a half is 1."
+      },
+      {
+       "q": "Imran's father makes kheer for 8 with 1 litre of milk and ½ cup of rice. Tonight he is cooking for 2. How much of each?",
+       "a": "Divide by 4: 250 mL of milk and ⅛ cup of rice, which is 2 tablespoons.",
+       "hint": "2 is a quarter of 8."
+      },
+      {
+       "q": "Which is more: ⅔ of a cup or ¾ of a cup?",
+       "a": "¾. Cut the cup into twelfths: ⅔ is 8 twelfths and ¾ is 9 twelfths.",
+       "hint": "Find a number of equal parts that both 3 and 4 divide into."
+      }
+     ]
+    },
+    {
+     "type": "math",
+     "title": "What does a plate cost?",
+     "text": "Shops sell the same food in packets of different sizes. To compare fairly, work out the price of the same amount from each, such as the price of 100 grams. The prices below are made up for the sums. Use a real bill from your own home for your book.",
+     "worked": [
+      {
+       "t": "Toor dal: 500 g for ₹90, or 1 kg for ₹160. The price of 100 g from the small packet.",
+       "eq": "90 ÷ 5 = ₹18"
+      },
+      {
+       "t": "The price of 100 g from the big packet.",
+       "eq": "160 ÷ 10 = ₹16"
+      },
+      {
+       "t": "The big packet is cheaper for each 100 g, as long as the family finishes it before it spoils.",
+       "eq": "18 − 16 = ₹2 saved on every 100 g"
+      },
+      {
+       "t": "A pot of dal for 4 uses 200 g of dal, and about ₹12 of tomato, spices, oil and gas.",
+       "eq": "2 × 16 + 12 = ₹44"
+      },
+      {
+       "t": "The cost for each person.",
+       "eq": "44 ÷ 4 = ₹11"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Rice costs ₹60 a kilogram. One cup of raw rice weighs about 200 g and feeds 4. What does the rice for one person cost?",
+       "a": "200 g is one fifth of a kilogram: 60 ÷ 5 = ₹12 for the cup, and 12 ÷ 4 = ₹3 for each person.",
+       "hint": "How many 200 g cups are in 1 kg?"
+      },
+      {
+       "q": "Ragi flour: 500 g for ₹45, or 2 kg for ₹160. Which is cheaper for each 100 g?",
+       "a": "Small: 45 ÷ 5 = ₹9. Big: 160 ÷ 20 = ₹8. The big packet, by ₹1 on each 100 g.",
+       "hint": "500 g is five 100s. 2 kg is twenty 100s."
+      },
+      {
+       "q": "Using the sums above, what do dal and rice together cost for a family of 6?",
+       "a": "Dal ₹11 and rice ₹3 is ₹14 a person. 14 × 6 = ₹84.",
+       "hint": "Add the two costs for one person first."
+      }
+     ],
+     "unit": "math.money.money-in-life"
+    },
+    {
+     "type": "history",
+     "title": "Who first wrote a fraction?",
+     "text": "People have shared food in equal parts for as long as there have been people, and many peoples found ways to write the parts down. Egyptian scribes about 3,600 years ago wrote almost every fraction as a sum of 'one-over' pieces: for three quarters they wrote a half and a quarter. A scroll called the Rhind papyrus is full of problems about sharing loaves this way.\n\nIn India, mathematicians wrote fractions the way we do, one number above the other, but with no line between. Brahmagupta, writing in 628 at Bhinmal in today's Rajasthan, set out rules for adding, multiplying and dividing them. Mathematicians writing in Arabic learned this way of writing from Indian books, and it was among them, by about the 12th century, that the line between the two numbers appears. From them it reached Europe.\n\nSo the little line in ¾ carries about four thousand years of people in Africa, India and West Asia working out how to share things fairly.",
+     "when": "About 1550 BCE to 1200 CE"
+    },
+    {
+     "type": "open",
+     "q": "Should rice be cooked in just enough water, or in plenty of water that is then drained off?",
+     "views": [
+      {
+       "who": "Cooks who use the absorption way (most pressure cookers and electric cookers)",
+       "view": "Measured water, all soaked up. It saves water and fuel, and nothing that dissolves out of the rice is thrown away."
+      },
+      {
+       "who": "Cooks who boil and drain",
+       "view": "Plenty of water, poured off at the end, gives separate grains. In many homes in Kerala, Tamil Nadu, Bengal and Odisha the drained water, kanji or peja, is drunk or used, so it is not wasted either."
+      },
+      {
+       "who": "Andrew Meharg and colleagues at Queen's University Belfast",
+       "view": "Rice plants take up arsenic from soil and water more readily than other grains do. Their experiments show that cooking rice in a lot of water and draining it removes a good part of the arsenic, though some vitamins leave with it. How much this matters depends on where the rice grew."
+      },
+      {
+       "who": "What depends on the rice",
+       "view": "No one ratio is right for all rice. Old rice takes more water than new rice, parboiled rice more than raw, and soaked rice less. That is why every family has its own number."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write your drink recipe twice on one page: for 1 glass and for your whole family, with every amount. Then write your family's rice ratio, and work out the rice and water for 2, 4, 6 and 10 people in a small table.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "trade",
+   "n": 10,
+   "title": "The spice box is a map",
+   "question": "Where did the things in our spice box come from, and were they always here?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Open the spice box: the anjarai petti, the masala dabba. Seven small bowls, and each holds a different part of a different plant. Some of these plants have grown in India for longer than anyone can trace. Others arrived by ship only about five hundred years ago, and it is hard to imagine the food without them. Ships once crossed whole oceans for what is in this box, and wars were fought over it.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M26 40A34 34 0 1 0 94 40A34 34 0 1 0 26 40Z"
+       ],
+       [
+        "soft",
+        "M51 40A9 9 0 1 0 69 40A9 9 0 1 0 51 40Z"
+       ],
+       [
+        "soft",
+        "M51 18A9 9 0 1 0 69 18A9 9 0 1 0 51 18Z"
+       ],
+       [
+        "fill",
+        "M70 29A9 9 0 1 0 88 29A9 9 0 1 0 70 29Z"
+       ],
+       [
+        "dark",
+        "M70 51A9 9 0 1 0 88 51A9 9 0 1 0 70 51Z"
+       ],
+       [
+        "soft",
+        "M51 62A9 9 0 1 0 69 62A9 9 0 1 0 51 62Z"
+       ],
+       [
+        "fill",
+        "M32 51A9 9 0 1 0 50 51A9 9 0 1 0 32 51Z"
+       ],
+       [
+        "dark",
+        "M32 29A9 9 0 1 0 50 29A9 9 0 1 0 32 29Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        78,
+        "seven bowls, seven plants"
+       ]
+      ],
+      "caption": "A round spice box seen from above, with seven small bowls inside: one in the middle and six around it."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Spice box detective",
+     "need": "Your family's spice box and whole spices, a white plate, a magnifying glass if you have one, paper and pencil.",
+     "steps": [
+      {
+       "t": "With clean dry hands, take one piece of each whole spice in the house and set them out on the white plate. Count them."
+      },
+      {
+       "t": "Look closely at each and decide which part of a plant each one is. Seeds: mustard, fenugreek. Tiny dry fruits that look like seeds: cumin, coriander, fennel. Fruits: black pepper, chilli, cardamom pods. Bark: cinnamon. An underground stem: turmeric, ginger. A flower bud: clove. Dried sap from a root: hing."
+      },
+      {
+       "t": "Crush one of each between two spoons, one at a time, and smell. Which smell fills the room, and which stays close?"
+      },
+      {
+       "t": "Ask the cook in your home: which of these could you not cook without? Which did your grandparents use that we no longer do?"
+      },
+      {
+       "t": "Sort your plate into two groups by guessing: 'here for thousands of years' and 'came from far away'. Check your guesses as you read on."
+      }
+     ],
+     "record": [
+      {
+       "k": "spices",
+       "label": "Number of different whole spices you found",
+       "unit": ""
+      },
+      {
+       "k": "strongest",
+       "label": "The strongest-smelling one",
+       "unit": ""
+      }
+     ],
+     "safety": "Do not touch your eyes after handling chilli, and wash your hands with soap afterwards."
+    },
+    {
+     "type": "predict",
+     "q": "Which of these was NOT in any Indian kitchen 600 years ago?",
+     "options": [
+      "Black pepper",
+      "Turmeric",
+      "Chilli"
+     ],
+     "answer": 2,
+     "why": "Chilli. Chilli plants come from the Americas, and no ship had yet crossed between the Americas and Asia. The heat in Indian food then came from black pepper, long pepper (pippali, thippili) and ginger. Almost everyone guesses pepper or turmeric, because chilli feels like the heart of Indian cooking today. That feeling is what makes the true story worth knowing."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Year (a minus sign means BCE)",
+      "min": -2500,
+      "max": 2000,
+      "start": -2500,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         -2500,
+         -1301
+        ],
+        "say": "The time of the Indus cities. At Farmana in Haryana, traces of turmeric and ginger have been found on cooking pots and on human teeth from between about 2500 and 2200 BCE. Spiced food is at least this old."
+       },
+       {
+        "at": [
+         -1300,
+         -1
+        ],
+        "say": "Black peppercorns were placed in the nose of the Egyptian king Ramesses II when he was buried in 1213 BCE. Pepper then grew only in South India. Nobody knows by what route the peppercorns travelled."
+       },
+       {
+        "at": [
+         0,
+         499
+        ],
+        "say": "Ships from Roman Egypt ride the monsoon winds to Muziris on the Malabar coast and sail home loaded with pepper. Tamil Sangam poems describe the ships of the Yavanas arriving with gold and leaving with pepper."
+       },
+       {
+        "at": [
+         500,
+         1497
+        ],
+        "say": "Arab, Persian, Gujarati, Jewish and Chinese merchants trade at Kollam and Kozhikode. The traveller Ibn Battuta visits Kozhikode in the 1340s, and the Chinese admiral Zheng He's great fleets call there in the early 1400s."
+       },
+       {
+        "at": [
+         1498,
+         1599
+        ],
+        "say": "In 1498 Vasco da Gama reaches Kozhikode by sailing round Africa. The Portuguese then use cannon to try to take the pepper trade for themselves. Their ships also carry chilli, and other plants from the Americas, to India."
+       },
+       {
+        "at": [
+         1600,
+         1946
+        ],
+        "say": "Dutch, English and French trading companies fight over the spice ports. Trade turns into conquest, and by the 1800s Britain rules most of India."
+       },
+       {
+        "at": [
+         1947,
+         2000
+        ],
+        "say": "India is independent. Kerala and Karnataka still grow pepper on the slopes of the Western Ghats, and India grows more dried chilli than any other country."
+       }
+      ]
+     },
+     "do": "Slide through four and a half thousand years. Stop at each change and find where your own spices come in.",
+     "see": "For most of this time the trade was run by many peoples sharing the same seas. The idea that one country could own it came late, and came with guns."
+    },
+    {
+     "type": "know",
+     "title": "A vine in the rain forest",
+     "text": "Black pepper is the dried fruit of a climbing vine. She grows wild in the wet forests of the Western Ghats, the mountains behind the coast of Kerala and Karnataka, winding up the trunks of trees. Cardamom is from the same forests. For thousands of years the people of these hills, many of them Adivasi communities, gathered and later grew pepper, and traders carried it down the rivers to the ports of the Malabar coast.\n\nWhy was a small dried fruit worth crossing oceans for? Pepper is light, keeps for years and makes plain food exciting, and for a long time she could be had from nowhere else. In Europe pepper was at times so costly that rents and debts were paid in peppercorns.\n\nThe ships depended on the monsoon. From about June the wind over the Arabian Sea blows steadily towards India, and from about November it blows steadily back. A ship could ride one wind out and the other home. Sailors of the Indian Ocean knew this long before it was written down in Greek.\n\nThe proof is in the ground at both ends. At Berenike, an old port on Egypt's Red Sea coast, archaeologists found a large Indian-made jar holding about 7.5 kilograms of black peppercorns, about two thousand years old.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "soft",
+        "M6 14L30 10L34 30L20 44L8 36Z"
+       ],
+       [
+        "soft",
+        "M86 8L112 12L104 40L96 70L88 44L78 20Z"
+       ],
+       [
+        "fold",
+        "M26 34Q56 60 90 52"
+       ],
+       [
+        "cut",
+        "M74 56L90 52M87.1 51.2L90 52L87.8 54.0"
+       ],
+       [
+        "dark",
+        "M24 34A2 2 0 1 0 28 34A2 2 0 1 0 24 34ZM89 52A2 2 0 1 0 93 52A2 2 0 1 0 89 52Z"
+       ]
+      ],
+      "text": [
+       [
+        20,
+        6,
+        "Egypt"
+       ],
+       [
+        38,
+        30,
+        "Berenike"
+       ],
+       [
+        100,
+        26,
+        "India"
+       ],
+       [
+        78,
+        46,
+        "Muziris"
+       ],
+       [
+        56,
+        66,
+        "monsoon wind"
+       ]
+      ],
+      "caption": "A rough sketch, not a true map. On the left, Egypt with the port of Berenike. On the right, India with the port of Muziris on the south-west coast. A dashed line across the sea between them is marked monsoon wind."
+     },
+     "unit": "sci.weather.monsoon-and-oceans"
+    },
+    {
+     "type": "history",
+     "title": "The chilli crosses two oceans",
+     "text": "Chillies were first grown in the Americas, in and around what is now Mexico, at least six thousand years ago. The farmers of the Americas also bred maize, potato, tomato, groundnut, cashew, papaya, guava, pineapple and sapota (chikoo) from wild plants.\n\nAfter 1492, ships began to cross the Atlantic, and plants, animals and diseases moved between the two halves of the world for the first time. Historians call this the Columbian exchange. Portuguese ships, which reached India from 1498, brought chilli to the west coast, probably through Goa, some time in the 1500s. Chilli was easy to grow in a backyard and far cheaper than pepper, and cooks across India took to it within a few generations.\n\nSo sambar with tomato, aloo paratha, a red Andhra pickle and roasted groundnuts are, in the long story of Indian food, new inventions. They were made by Indian cooks, mostly women, who took unfamiliar plants and worked out what to do with them.\n\nIndia gave as much as it got: pepper, cardamom, turmeric, mango and the craft of making crystal sugar from cane. The English words 'sugar' and 'candy' come, by way of Persian and Arabic, from the Sanskrit sharkara and khanda.",
+     "when": "About 4000 BCE to 1600 CE"
+    },
+    {
+     "type": "history",
+     "title": "Rice and millets: old, and older than we can be sure of",
+     "text": "Rice was being farmed along the Yangtze river in China about nine thousand years ago. When and how rice farming began in India is less certain, and people who study it disagree (see below). Grains of rice have been dug up at Lahuradewa in Uttar Pradesh, in the plain of the Ganga, from layers more than eight thousand years old. Rice has also been found at villages of the Indus civilisation in Haryana. By about four thousand years ago, rice was a farmed crop across the Ganga plain.\n\nMillets have a story of their own. Ragi, jowar and bajra were first grown by farmers in Africa, and had reached India, by sea or by land, by about 3,500 years ago. The small millets, such as samai (little millet) and varagu (kodo millet), were bred by farmers in India itself. For most of history, across the dry parts of the South and West, millets and not rice were the daily grain.\n\nEvery one of these plants was shaped over hundreds of generations by farmers who chose which seeds to keep. Seed selection after harvest has very often been women's work. None of their names were written down.",
+     "when": "About 7000 BCE to 1000 BCE"
+    },
+    {
+     "type": "people",
+     "who": "Arunima Kashyap and Steve Weber",
+     "when": "Their study was published in 2010",
+     "where": "Farmana, Haryana; Washington State University Vancouver",
+     "text": "How can anyone know what was cooked 4,500 years ago, when the food is long gone? Arunima Kashyap, an archaeologist who studies ancient plants, used starch grains. Each kind of plant makes starch grains with a shape of their own, too small to see without a microscope, and they can cling to a pot or a tooth for thousands of years. Working with Steve Weber, she scraped the insides of cooking pots, stone tools and the teeth of people buried at Farmana, a town of the Indus civilisation. Under the microscope she found starch from turmeric and ginger, cooked. It is the oldest direct evidence of spiced food in South Asia.",
+     "credit": "The dig at Farmana was led by Vasant Shinde of Deccan College, Pune, with a large team of excavators. And the cooks whose pots these were, about 4,500 years ago, were already choosing and combining spices."
+    },
+    {
+     "type": "open",
+     "q": "Did people in India begin farming rice by themselves, or did farmed rice arrive from China?",
+     "views": [
+      {
+       "who": "Rakesh Tewari and colleagues, who excavated Lahuradewa",
+       "view": "The rice at Lahuradewa is very old, and they argue it shows people in the Ganga plain were already growing rice long before any could have come from China."
+      },
+      {
+       "who": "Dorian Fuller of University College London",
+       "view": "The oldest Lahuradewa grains look more like wild rice that was gathered. He argues that people in India were managing a local kind of rice early on, and that it became a fully farmed crop only after farmed rice from East Asia arrived about four thousand years ago and the two crossed."
+      },
+      {
+       "who": "Jennifer Bates, Cameron Petrie and Ravindra Nath Singh, who studied Indus villages in Haryana (2017)",
+       "view": "Their finds suggest rice was being cultivated at Indus villages before the East Asian rice arrived, which would mean a separate beginning in India. They also point out that gathering, cultivating and fully domesticating are different steps."
+      },
+      {
+       "who": "What everyone agrees",
+       "view": "More digging and more study of ancient rice DNA are needed. The question is open."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your spice box from above and label each bowl with the spice, the part of the plant, and 'old here' or 'came by ship'. Then choose one dish your family loves and list which of its ingredients could not have been in it 600 years ago.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "people",
+   "n": 11,
+   "title": "Hands that kept the recipes",
+   "question": "Who invented the food my family eats, and why do so few of their names appear in books?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Think of one dish that tastes of home. Somebody taught the person who makes it, and somebody taught them. Follow that chain back and it runs through hundreds of people, most of them women, nearly all of them unnamed, each of whom changed the dish a little. A cuisine is one of the largest things humans make together, and one of the least written down. Today you meet a few people whose names we do know, and one kitchen where everyone eats side by side.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "dark",
+        "M12 22A4 4 0 1 0 20 22A4 4 0 1 0 12 22ZM34 22A4 4 0 1 0 42 22A4 4 0 1 0 34 22ZM56 22A4 4 0 1 0 64 22A4 4 0 1 0 56 22ZM78 22A4 4 0 1 0 86 22A4 4 0 1 0 78 22ZM100 22A4 4 0 1 0 108 22A4 4 0 1 0 100 22Z"
+       ],
+       [
+        "paper",
+        "M10 30H22V46H10ZM32 30H44V46H32ZM54 30H66V46H54ZM76 30H88V46H76ZM98 30H110V46H98Z"
+       ],
+       [
+        "soft",
+        "M8 56A8 3.5 0 1 0 24 56A8 3.5 0 1 0 8 56ZM30 56A8 3.5 0 1 0 46 56A8 3.5 0 1 0 30 56ZM52 56A8 3.5 0 1 0 68 56A8 3.5 0 1 0 52 56ZM74 56A8 3.5 0 1 0 90 56A8 3.5 0 1 0 74 56ZM96 56A8 3.5 0 1 0 112 56A8 3.5 0 1 0 96 56Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        10,
+        "one row"
+       ],
+       [
+        60,
+        72,
+        "the same food for all"
+       ]
+      ],
+      "caption": "Five people sitting side by side in one row, each with the same plate of food in front of them."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Catch a recipe before it is lost",
+     "need": "An elder who cooks (in your home, next door, or on the phone), your notebook, a pencil, and your measuring spoons and cup from session 2.",
+     "steps": [
+      {
+       "t": "Ask the elder for one dish they make that is written down nowhere. Ask five questions: Who taught you? Where did they live? What has changed in how you make it? What can go wrong? When is it made?"
+      },
+      {
+       "t": "Watch the dish being made, or have them tell it to you step by step. Write every ingredient and every step in order."
+      },
+      {
+       "t": "Each time they say 'a handful', 'a little' or 'till it looks right', ask them to show you, and measure it with your spoons or cup before it goes in. Write the number beside their word."
+      },
+      {
+       "t": "Count the links in the chain: you, the elder, the person who taught them, and as far back as anyone can remember."
+      },
+      {
+       "t": "Read your recipe back to them. Did you get it right? Fix what they correct."
+      }
+     ],
+     "record": [
+      {
+       "k": "dish",
+       "label": "The dish",
+       "unit": ""
+      },
+      {
+       "k": "links",
+       "label": "People in the chain that anyone can name",
+       "unit": ""
+      }
+     ],
+     "safety": "Watch the cooking from a step back from the stove. Measuring happens on the counter, away from the flame."
+    },
+    {
+     "type": "predict",
+     "q": "The oldest Indian books of recipes that still survive were mostly written for whom?",
+     "options": [
+      "Village families",
+      "Kings and their courts",
+      "Schoolchildren"
+     ],
+     "answer": 1,
+     "why": "Kings and courts. The Manasollasa, composed around 1130 for King Someshvara III in what is now Karnataka, describes dishes of the palace, among them early relatives of idli and dosa. The Ni'matnama, painted around 1500 for the Sultans of Mandu in central India, records their favourite recipes. Writing and keeping a book was costly, and few people were taught to read. The everyday cooking of ordinary homes, where most of the inventing happened, passed from hand to hand and mouth to mouth. So the written record tells us most about the people who cooked least."
+    },
+    {
+     "type": "people",
+     "who": "S. Meenakshi Ammal, Pragyasundari Devi and Tarla Dalal",
+     "when": "Books published from about 1900 to 2013",
+     "where": "Madras (Chennai), Bengal and Bombay (Mumbai)",
+     "text": "When families began moving to distant cities for work, the chain from elder to child could break. Three women, among many, caught the recipes on paper.\n\nPragyasundari Devi, of the Tagore family in Bengal, published a large Bengali cookbook around 1900, with recipes set out carefully enough for a beginner to follow, vegetarian dishes first.\n\nS. Meenakshi Ammal of Madras, who was widowed young and known in her family as a fine cook, published 'Samaithu Paar' ('Cook and See') in Tamil in 1951. It is said she began by writing recipes down for young relatives setting up homes far away. Her book gave exact measures for sambar, rasam, kootu and festival sweets, and generations of Tamil households learned from it.\n\nTarla Dalal (1936 to 2013) began giving cooking classes from her home in Bombay in 1966 and published her first book in 1974. She wrote more than a hundred, sold in the millions, and was awarded the Padma Shri in 2007.",
+     "credit": "Each of them wrote down the cooking of her own community, which was a well-off one. The cooking of Dalit, Adivasi and many working-class families was left out of cookbooks for far longer. Writers are now recording it: Shahu Patole's book on Dalit kitchens of Marathwada, first published in Marathi in 2015, is one."
+    },
+    {
+     "type": "people",
+     "who": "E. K. Janaki Ammal, Kamala Sohonie and the seed keepers",
+     "when": "Janaki Ammal 1897 to 1984; Sohonie 1911 to 1998",
+     "where": "Thalassery and Coimbatore; Indore, Bengaluru and Mumbai",
+     "text": "Science shaped what is on the plate as well. Janaki Ammal, born in Thalassery in Kerala, was a botanist who studied the chromosomes of plants. At the Sugarcane Breeding Institute in Coimbatore in the 1930s she helped cross Indian sugarcane with other grasses to breed canes that were sweeter and suited to Indian soils. Much of the sugar and jaggery in Indian kitchens comes from the descendants of such crosses.\n\nKamala Sohonie was a biochemist who studied what is in everyday foods: pulses, rice, and neera, the fresh sap of palm trees, which she showed to be rich in nutrients useful to undernourished children and mothers. In 1939 she became the first Indian woman to earn a PhD in a science.\n\nM. S. Swaminathan (1925 to 2023), born in Kumbakonam, led the breeding of high-yielding wheat and rice in the 1960s, known as the Green Revolution, building on seeds from Norman Borlaug in Mexico and on the work of thousands of Indian farmers.",
+     "credit": "When Kamala Sohonie applied to the Indian Institute of Science in 1933, its director, C. V. Raman, refused her because she was a woman. She protested and was let in on conditions set for her alone, and it is said that her work changed his mind about admitting women. Janaki Ammal, a woman from a caste then looked down on, was sidelined by colleagues in Coimbatore and did much of her best-known work abroad. And the oldest plant breeders of all are farmers. Rahibai Popere of Maharashtra has saved many old varieties of grain and vegetables on her own land, and Debal Deb in Odisha has kept more than a thousand old kinds of rice growing, year after year."
+    },
+    {
+     "type": "history",
+     "title": "The langar: one kitchen, one row",
+     "text": "Across much of India's history, rules of caste decided who could cook for whom, who could eat beside whom and who had to eat apart. Those rules caused great hurt, and in some places they still do.\n\nIn the early 1500s in Punjab, Guru Nanak, the first Sikh Guru, began a free kitchen where everyone sat together to eat. Mata Khivi (born 1506), the wife of the second Guru, Angad, ran and built up the kitchen at Khadur Sahib. She is named and praised for it in the Guru Granth Sahib, the Sikh scripture. The third Guru, Amar Das, made it a rule that anyone who wished to meet him must first sit and eat in the langar. Sikh tradition says the emperor Akbar did so.\n\nIn a langar everyone sits on the floor in one row, the pangat, whatever their caste, religion, wealth or sex, and eats the same simple vegetarian meal, cooked and served by volunteers of every kind. The kitchen of the Golden Temple in Amritsar feeds tens of thousands of people every day, at no charge.\n\nThree honest notes. The word 'langar' is Persian, and Sufi hospices in India ran free kitchens before and alongside the Sikh ones: the great cooking pots at the dargah in Ajmer are still in use. Many temples, churches and mosques feed people too. And Sikh writers themselves say that the ideal of one row has not been lived up to in every village: caste did not vanish.",
+     "when": "From the early 1500s to today"
+    },
+    {
+     "type": "history",
+     "title": "A meal at school",
+     "text": "Tamil Nadu led India in feeding children at school. A few city schools in Madras served free meals in the 1920s. In 1956 the Chief Minister K. Kamaraj, who had left school early himself, started a midday meal across the state, so that hunger would not keep any child from learning. In 1982 M. G. Ramachandran widened it into a full nutritious meal programme. Since 2001, following an order of the Supreme Court, every government primary school in India must serve a cooked lunch, and it is the largest school meal programme in the world.\n\nResearchers who studied the meals, among them Jean Drèze and Aparajita Goyal in 2003, found that more children, and especially more girls, came to school and stayed, and that children of different castes sitting to eat together was itself a lesson. They also found schools where Dalit cooks were refused or children were seated apart, which is against the law.\n\nThe meals are cooked each day by well over a million workers, nearly all of them women, who are paid very little.",
+     "when": "1920s to today"
+    },
+    {
+     "type": "open",
+     "q": "Was the Green Revolution good for India?",
+     "views": [
+      {
+       "who": "Many economists and historians of food",
+       "view": "In the 1960s India depended on shiploads of foreign wheat and feared famine. Within about ten years the new seeds, with fertiliser and irrigation, let India grow enough grain for itself. Hunger on that scale has not returned."
+      },
+      {
+       "who": "Vandana Shiva ('The Violence of the Green Revolution', 1991) and other critics",
+       "view": "The gains came at a heavy cost, above all in Punjab: groundwater pumped down, soils worn out, farmers in debt for seed and chemicals, and thousands of older varieties of rice and wheat abandoned."
+      },
+      {
+       "who": "M. S. Swaminathan himself",
+       "view": "He warned as early as 1968 that farming this way without care for soil and water would end in disaster, and spent his later years calling for an 'evergreen revolution' that raises harvests without harming the land."
+      },
+      {
+       "who": "Farmers and researchers who work with millets",
+       "view": "Support went to wheat and rice, and millets, pulses and oilseeds were pushed aside, though they need less water and suit dry land. Bringing them back is now government policy, and how to do it fairly is still being worked out."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write out the recipe you caught, in full, with the measures you took, under the name of the elder who gave it and the names of everyone in the chain. Add a small drawing of the finished dish. This is the first page of your family recipe book.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "feast",
+   "n": 12,
+   "title": "A plate for everyone at home",
+   "question": "Can I plan a day of meals that feeds my family well, and write one recipe so clearly that anyone could cook it?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at a full meal anywhere in India: a sadya on a banana leaf in Kerala, a Gujarati thali, rice with dal and fish in Bengal, jadoh in Meghalaya, ragi mudde with saaru in Karnataka, roti with sabzi, dal and curd in the North. The foods differ completely, and the pattern is nearly the same: a grain, a dal or other protein food, vegetables, something sour or fermented, a little fat. Cooks in every region arrived at that pattern over centuries. Today you find out why it works, and then you cook.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M26 40A34 34 0 1 0 94 40A34 34 0 1 0 26 40Z"
+       ],
+       [
+        "thin",
+        "M60 6V74M60 40H94"
+       ],
+       [
+        "soft",
+        "M14 14A8 8 0 1 0 30 14A8 8 0 1 0 14 14Z"
+       ]
+      ],
+      "text": [
+       [
+        42,
+        38,
+        "vegetables"
+       ],
+       [
+        42,
+        45,
+        "and fruit"
+       ],
+       [
+        78,
+        26,
+        "grains"
+       ],
+       [
+        78,
+        56,
+        "dal, egg"
+       ],
+       [
+        78,
+        62,
+        "or fish"
+       ],
+       [
+        22,
+        30,
+        "curd"
+       ]
+      ],
+      "caption": "A round plate divided in three. The left half is vegetables and fruit. The right half is split into grains and millets above, and dal, egg, fish or other protein foods below. A small bowl of curd sits beside the plate."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Plan it, write it, test it twice",
+     "need": "Your whole kitchen book, a sheet of card or thick paper for the recipe card, your measuring spoons and cup, and a grown-up cooking partner.",
+     "steps": [
+      {
+       "t": "Plan one full day of meals for your family: morning, midday, evening. For each meal check the pattern: a grain or millet, a protein food, vegetables or fruit, and something your family loves. Use what is in season and in the house, and ask what each person cannot or does not eat."
+      },
+      {
+       "t": "Choose one dish from your plan to make your own. Write a first recipe card: the name, how many it feeds, every ingredient with its measure, every step in order, the time, and which steps are for a grown-up."
+      },
+      {
+       "t": "Test one. Cook it with your grown-up, following your card exactly and nothing else. You wash, measure, mix, mash, shape and time. They do everything with the knife, the flame, hot oil and the cooker. Wherever the card was unclear or wrong, mark it."
+      },
+      {
+       "t": "Everyone who eats gives a score out of 10 and one suggestion. Rewrite the card with what you learned."
+      },
+      {
+       "t": "Test two, on another day: cook from the new card. Better still, give the card to someone who has never made the dish, and only watch. Score again. Then serve your day of meals."
+      }
+     ],
+     "record": [
+      {
+       "k": "serves",
+       "label": "People your recipe feeds",
+       "unit": ""
+      },
+      {
+       "k": "score1",
+       "label": "Average score for test one, out of 10",
+       "unit": ""
+      },
+      {
+       "k": "score2",
+       "label": "Average score for test two, out of 10",
+       "unit": ""
+      }
+     ],
+     "safety": "The knife, the flame, hot oil and the pressure cooker are always the grown-up's. Wash hands with soap before you start, and write 'grown-up step' on the card wherever one is needed."
+    },
+    {
+     "type": "predict",
+     "q": "Rice and dal are eaten together all over India. Is there a reason beyond taste?",
+     "options": [
+      "No, it is only habit",
+      "Yes: each supplies protein building blocks the other is short of",
+      "Yes: dal stops rice from being digested"
+     ],
+     "answer": 1,
+     "why": "Each fills the other's gap. A body builds its proteins from about twenty kinds of building blocks called amino acids, and must get nine of them from food. Grains such as rice and wheat are short of one of the nine, and pulses such as dal are short of a different one. Eaten in the same day, they supply the full set. Idli and dosa batter, khichdi, rajma chawal and pongal all use this pairing. Calling it habit is fair too: it is a habit that hundreds of generations tested with their own bodies."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "🥕",
+      "total": 12,
+      "pick": "Tap one for each different vegetable, fruit, green leaf, grain, pulse, nut or seed you ate yesterday. A different kind each time."
+     },
+     "do": "Think back through yesterday, meal by meal, and tap once for each different plant food. Then do it for your planned day.",
+     "see": "No single food has everything a body needs, so the count of different foods tells you a lot. If your planned day scores higher than yesterday did, your plan has done its job.",
+     "wish": "A plate the child fills by dragging foods onto it (rice, ragi, roti, dal, egg, fish, curd, greens, vegetables, fruit, nuts, oil). As it fills, bars show energy, protein, vitamins and minerals, and fibre, and the plate shows which part is still empty."
+    },
+    {
+     "type": "know",
+     "title": "What food does inside you",
+     "text": "Food does several different jobs, and different foods are good at different ones.\n\nCarbohydrates are the body's main fuel: rice, wheat, millets, potato, banana, sugar. Proteins are the building material for muscle, skin, blood and every cell: dal and beans, groundnuts, soya, milk and curd, eggs, fish and meat. Fats store energy, build the walls of cells and carry certain vitamins: oils, ghee, nuts, coconut. Vitamins and minerals are needed only in tiny amounts but nothing else can replace them: iron for blood, calcium for bones, vitamin A for eyes, vitamin C for healing. Vegetables, fruits and greens are the richest sources. Fibre, the part of plants we cannot digest, feeds the microbes of the gut, who in turn help keep the gut well. And water, which is over half of you.\n\nIndia's National Institute of Nutrition in Hyderabad sets this out as 'My Plate for the Day'. About half of what a person eats in a day should be vegetables, fruits, greens and roots. The rest is mostly grains and millets, then pulses, eggs or flesh foods, with some nuts, some milk or curd and a little oil.\n\nFoods help each other. The vitamin C in a squeeze of lemon helps the body take up the iron in greens and poha. Fat helps it take up vitamin A from carrots and drumstick leaves. Many traditional plates were doing this long before vitamins had names.\n\nNo food is good or bad taken alone. What matters is the whole pattern across days and weeks: enough, and many kinds.",
+     "unit": "sci.food.balanced-diet"
+    },
+    {
+     "type": "know",
+     "title": "Millets: the grains that waited",
+     "text": "Millets are grasses with small seeds, grown in India for thousands of years: ragi (finger millet), jowar (sorghum), bajra (pearl millet), thinai (foxtail millet), samai (little millet), varagu (kodo millet) and kuthiraivali (barnyard millet).\n\nThey have real strengths. Most need far less water than rice and grow in poor, dry soil where rice and wheat fail. They are usually eaten whole, with the outer layers that hold fibre and minerals. Ragi has many times as much calcium as rice or wheat.\n\nEvery region has its own way with them: ragi mudde in Karnataka, kezhvaragu koozh and thinai with honey in Tamil Nadu, jowar bhakri in Maharashtra and north Karnataka, bajra rotla in Gujarat and bajra khichdi in Rajasthan, mandua roti in Uttarakhand. In the Northeast, where rice is the grain, there are many rices instead: sticky rice, and chak-hao, the black rice of Manipur.\n\nAs you read in the last session, millets lost ground when support went to rice and wheat, and for a time they were looked down on as poor people's food. That has turned around: the United Nations, at India's proposal, named 2023 the International Year of Millets. Millets are not magic and white rice is not harmful. A plate that includes both, on different days, gains from each.",
+     "unit": "sci.food.nutrients"
+    },
+    {
+     "type": "math",
+     "title": "The numbers on your recipe card",
+     "text": "Your recipe feeds {serves}. Test one scored {score1} and test two scored {score2}. A good card can be scaled to any number of people and tells the cook what it will cost.",
+     "worked": [
+      {
+       "t": "Ananya's lemon rice feeds 4 and uses 1 cup of rice. For her family of 6 she multiplies everything by 6 ÷ 4.",
+       "eq": "1 × 1½ = 1½ cups of rice"
+      },
+      {
+       "t": "Her three tasters gave test one scores of 6, 7 and 8. The average is the total shared equally.",
+       "eq": "(6 + 7 + 8) ÷ 3 = 7"
+      },
+      {
+       "t": "Test two scored 8, 9 and 10.",
+       "eq": "(8 + 9 + 10) ÷ 3 = 9"
+      },
+      {
+       "t": "The improvement.",
+       "eq": "9 − 7 = 2 points"
+      },
+      {
+       "t": "Her ingredients cost ₹54 for 6 plates.",
+       "eq": "54 ÷ 6 = ₹9 a plate"
+      }
+     ],
+     "ask": [
+      {
+       "q": "By how many points did your score change from test one to test two?",
+       "a": "Test two − test one. If it went down, that is useful too: something in the rewrite made it worse, and the first card tells you what to put back.",
+       "hint": "Subtract."
+      },
+      {
+       "q": "Rewrite your ingredient list for twice as many people, and for half as many.",
+       "a": "Multiply every amount by 2, then every amount by ½. Check one line with a grown-up: ¾ cup doubled is 1½ cups, and halved is ⅜ cup, which is 6 tablespoons.",
+       "hint": "You did this with your drink in session 9."
+      },
+      {
+       "q": "Add up what the ingredients for your dish cost, from a real bill. What is the cost of one plate?",
+       "a": "Total cost ÷ the number of people it feeds.",
+       "hint": "For part of a packet, work out the price of 100 g first."
+      }
+     ]
+    },
+    {
+     "type": "open",
+     "q": "Is there one best way for everyone to eat?",
+     "views": [
+      {
+       "who": "India's National Institute of Nutrition (Dietary Guidelines for Indians)",
+       "view": "There is a pattern that suits most people: variety, plenty of vegetables and pulses, whole grains and millets, and little added sugar, salt and fat. The amounts are adjusted for age and how active a person is."
+      },
+      {
+       "who": "Eran Segal, Eran Elinav and colleagues at the Weizmann Institute (a study of 800 people, 2015)",
+       "view": "They measured blood sugar after meals and found that the same food affected different people very differently, partly depending on the microbes in each person's gut. The best plate may differ from one person to the next."
+      },
+      {
+       "who": "The EAT-Lancet Commission, an international group of scientists (2019)",
+       "view": "The question is also about the planet. A plate that is mostly plants, with small amounts of animal foods, could feed everyone without wrecking soil, water and climate. Others argue their plan costs more than many families can afford."
+      },
+      {
+       "who": "The Ayurvedic tradition",
+       "view": "The right food depends on the person, the season and the place. This is a tradition's teaching, handed down and refined over about two thousand years, and it has not been tested in the way the studies above were."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Copy your final recipe card into your book in your best writing: name, feeds how many, ingredients with measures, steps, time, grown-up steps, cost of a plate, and both test scores. Under it write the science you can now see in the dish: what dissolves, what browns, what the steam does, who ferments, what the plate gives the body.",
+     "kind": "write"
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write out your day of meals for the family, with the date you served it and what people said. Then write three questions about food that you still cannot answer. Keep the book in the kitchen and add a recipe whenever someone teaches you one.",
+     "kind": "write"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Kitchen Book",
+  "closing": "By the end your child has a kitchen book in their own hand: a roti drawn in cross-section, a page of their own kitchen's measures, salt crystals grown on a plate, a spoon race and a pressure cooker cut open, a table and a graph of their own rising batter, a row of turmeric colours, six spoons of onion from raw to brown, a drink recipe scaled for the whole family with its sums, a spice box drawn as a map, a recipe caught from an elder with the names of everyone who passed it down, and one real thing they made at the end: a day of meals planned and served, and a recipe card they wrote, tested twice and costed. Keep the book in the kitchen. With every recipe the family adds, it becomes the family recipe book. It also holds a list of questions that nobody has answered yet."
+ }
+}

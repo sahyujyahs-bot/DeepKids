@@ -58,7 +58,8 @@
    ],
    "perspectives": [],
    "context": "This card names the five best-known senses and the body part for each.",
-   "art": "A girl eating a crispy dosa on a banana leaf, with five small labels pointing to her eyes, ears, nose, tongue and fingers."
+   "art": "A girl eating a crispy dosa on a banana leaf, with five small labels pointing to her eyes, ears, nose, tongue and fingers.",
+   "tier": "req"
   },
   {
    "concept": "Some senses reach far, some need touching",
@@ -72,7 +73,8 @@
    ],
    "perspectives": [],
    "context": "This card says which senses work from far away, and which need touching. In the Smell Steps test, you smelled the orange from a few steps away, but you could taste it only when it touched your tongue.",
-   "art": "A child on a balcony: wavy lines of light and sound coming from a crow far away, and a small cloud of smell coming from a kitchen window, while the child's other hand holds a mango to their mouth."
+   "art": "A child on a balcony: wavy lines of light and sound coming from a crow far away, and a small cloud of smell coming from a kitchen window, while the child's other hand holds a mango to their mouth.",
+   "tier": "req"
   },
   {
    "concept": "When you smell a thing, a little of it is in your nose",
@@ -86,7 +88,8 @@
    ],
    "perspectives": [],
    "context": "This card says what a smell really is.",
-   "art": "A peeled orange on a plate with tiny dots floating up from the peel and drifting towards a child's nose, with a big circle showing the dots going inside the nose."
+   "art": "A peeled orange on a plate with tiny dots floating up from the peel and drifting towards a child's nose, with a big circle showing the dots going inside the nose.",
+   "tier": "rec"
   },
   {
    "concept": "Every living being senses the world in their own way",
@@ -108,7 +111,13 @@
     }
    ],
    "context": "This card is about how other living beings sense. Scientists still argue about what each one feels.",
-   "art": "Four small scenes in a row: a dog sniffing a path, an ant touching a sugar grain with her feelers, a fly standing on a sweet, and a touch-me-not plant folding their leaves at a child's finger."
+   "art": "Four small scenes in a row: a dog sniffing a path, an ant touching a sugar grain with her feelers, a fly standing on a sweet, and a touch-me-not plant folding their leaves at a child's finger.",
+   "tier": "opt",
+   "quiz": [
+    8,
+    9,
+    11
+   ]
   }
  ],
  "agreed": [
@@ -1821,7 +1830,8 @@
    ],
    "a": 1,
    "why": "An ant smells with the two feelers on her head. That is how ants follow a smell trail to food.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 4
   },
   {
    "t": "mcq",
@@ -1833,7 +1843,8 @@
    ],
    "a": 2,
    "why": "The leaves fold right after a touch, so the plant sensed the touch and answered.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 4
   },
   {
    "t": "mcq",
@@ -1857,7 +1868,8 @@
    ],
    "a": 0,
    "why": "If every round starts at the same line, a different number of steps means a different distance. That makes the test fair.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 4
   }
  ],
  "applications": [

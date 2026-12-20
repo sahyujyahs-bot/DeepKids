@@ -1,0 +1,30 @@
+{
+  "sci.sky.solar-system": [
+    {
+      "id": "orrery",
+      "title": "The planets go round the Sun",
+      "why": "Watch all eight planets go round at their true relative speeds, tap one to meet it, and switch to real distances to see how empty space is."
+    }
+  ],
+  "sci.day-night-seasons.day-and-night": [
+    {
+      "id": "earth-spin",
+      "title": "Spin the Earth under the Sun",
+      "why": "Turn the Earth under a fixed Sun and see which of six cities, from Delhi to New York, is in day or night, and what the clock says there."
+    }
+  ],
+  "sci.planet-earth.structure-of-earth": [
+    {
+      "id": "earth-layers",
+      "title": "Inside the Earth",
+      "why": "Dig down through a cut-open Earth to see each layer at its true thickness, and why nobody has been past the thin crust."
+    }
+  ],
+  "sci.planet-earth.volcanoes-and-earthquakes": [
+    {
+      "id": "plate-boundaries",
+      "title": "Plates that squeeze, part and slide",
+      "why": "Push, pull and slide the ground to see mountains, volcanoes, rifts and earthquakes appear, including how India made the Himalaya."
+    }
+  ]
+}

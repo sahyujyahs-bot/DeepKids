@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "The four pigment families are identified by their chemistry and are agreed.",
    "art": "A vegetable cart seen from above, divided by soft lines into four groups labelled chlorophylls, carotenoids, anthocyanins and betalains.",
-   "context": "This card names the four pigment families that the following cards explain one at a time."
+   "context": "This card names the four pigment families that the following cards explain one at a time.",
+   "tier": "req"
   },
   {
    "concept": "Chlorophyll is green, catches light for making food, and hides the other pigments",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "What chlorophyll is and what light it soaks up is measured and agreed.",
    "art": "A zoom into a leaf cell full of green chloroplasts, with a second picture of the same cell after the green has gone, showing yellow-orange parcels.",
-   "context": "This card explains the green pigment, because every fruit colour begins with chlorophyll being taken away."
+   "context": "This card explains the green pigment, because every fruit colour begins with chlorophyll being taken away.",
+   "tier": "req"
   },
   {
    "concept": "Carotenoids are yellow, orange and red, and they dissolve in oil",
@@ -66,7 +68,8 @@
    "perspectives": [],
    "one_view": "What carotenoids are and that animals get them from food is agreed. One surprising exception among insects is given under what scientists agree on.",
    "art": "A pan of oil turned orange by tomato and chilli beside a bowl of clear water holding tomato pieces, with a mango, a carrot and a marigold above.",
-   "context": "This card explains the yellow-to-red oily pigments and why we need to eat them."
+   "context": "This card explains the yellow-to-red oily pigments and why we need to eat them.",
+   "tier": "req"
   },
   {
    "concept": "Anthocyanins are red, purple and blue, and they dissolve in water",
@@ -82,7 +85,8 @@
    "perspectives": [],
    "one_view": "What anthocyanins are and where they sit in the cell is agreed.",
    "art": "A zoom into a petal cell with a large central bag of purple sap, beside a tumbler of water turning purple around a few jamun fruit.",
-   "context": "This card explains the watery red-to-blue pigments, the ones you test in the main investigation."
+   "context": "This card explains the watery red-to-blue pigments, the ones you test in the main investigation.",
+   "tier": "req"
   },
   {
    "concept": "Betalains colour beetroot and bougainvillea, and never share a plant with anthocyanins",
@@ -105,7 +109,8 @@
     }
    ],
    "art": "A family tree of plants with one branch coloured magenta holding beetroot, amaranth, bougainvillea and a cactus fruit, and all other branches coloured purple.",
-   "context": "This card introduces the fourth pigment family and an unsolved puzzle about it."
+   "context": "This card introduces the fourth pigment family and an unsolved puzzle about it.",
+   "tier": "rec"
   },
   {
    "concept": "Anthocyanin changes colour with acid and base",
@@ -129,7 +134,8 @@
     }
    ],
    "art": "Three clear tumblers of cabbage water in a row: pink with a lemon beside it, purple with nothing beside it, blue-green with a spoon of white powder beside it.",
-   "context": "This card explains the colour change at the centre of the main investigation."
+   "context": "This card explains the colour change at the centre of the main investigation.",
+   "tier": "req"
   },
   {
    "concept": "A plant sets a petal's colour by changing the pigment's surroundings, and for about ninety years scientists argued about how",
@@ -156,7 +162,11 @@
     }
    ],
    "art": "A red rose and a blue cornflower with a line from each to the same small pigment shape, the cornflower's shown clustered with others around four metal dots.",
-   "context": "This card shows how one pigment gives many flower colours, and tells a debate that took ninety years to settle."
+   "context": "This card shows how one pigment gives many flower colours, and tells a debate that took ninety years to settle.",
+   "tier": "opt",
+   "quiz": [
+    14
+   ]
   },
   {
    "concept": "One kind of plant can be white, pink or deep red, because a pigment is made in steps",
@@ -172,7 +182,8 @@
    "perspectives": [],
    "one_view": "That pigments are made in gene-controlled steps is agreed. It was first shown in flowers by Muriel Wheldale and Rose Scott-Moncrieff, whose work is told in how we found out.",
    "art": "A chain of several small workers passing a ball that deepens in colour, drawn three times: all present giving a red pomegranate, the chain slowed giving a pink one, one worker missing giving a white one.",
-   "context": "This card explains why one kind of fruit or flower can come in white and in deep red."
+   "context": "This card explains why one kind of fruit or flower can come in white and in deep red.",
+   "tier": "rec"
   },
   {
    "concept": "A flower's colour is an advertisement to the animals who carry pollen",
@@ -199,7 +210,8 @@
     }
    ],
    "art": "A bee dusted with yellow pollen flying from one pumpkin flower to another, with a dotted line showing the path of the pollen.",
-   "context": "This card explains what flower colour is for: a message to pollinators."
+   "context": "This card explains what flower colour is for: a message to pollinators.",
+   "tier": "req"
   },
   {
    "concept": "A bee sees ultraviolet and does not see red, so a bee's flower is not our flower",
@@ -226,7 +238,8 @@
     }
    ],
    "art": "The same yellow flower drawn twice: plain yellow under a child's eye, and with a dark bull's-eye centre under a bee's eye.",
-   "context": "This card shows that the main reader of flower colour, the bee, sees colours we cannot, and credits who found out."
+   "context": "This card shows that the main reader of flower colour, the bee, sees colours we cannot, and credits who found out.",
+   "tier": "rec"
   },
   {
    "concept": "Red for birds, pale and scented for moths and bats: flower colours hint at who visits",
@@ -253,7 +266,8 @@
     }
    ],
    "art": "A red silk cotton flower with a sunbird by day on the left, and a white night-blooming flower with a moth under a Moon on the right.",
-   "context": "This card links flower colour to birds, moths and bats, and gives the debate about how far the link can be trusted."
+   "context": "This card links flower colour to birds, moths and bats, and gives the debate about how far the link can be trusted.",
+   "tier": "rec"
   },
   {
    "concept": "Some flowers change colour after a visit, to tell pollinators the nectar is finished",
@@ -268,7 +282,8 @@
    "perspectives": [],
    "one_view": "Weiss's butterfly tests have been repeated with other plants and pollinators, and the finding is agreed.",
    "art": "A close view of one lantana bunch, yellow flowers at the centre and pink at the rim, with a butterfly's tongue in a yellow one.",
-   "context": "This card shows a plant changing colour to pass a message, flower by flower, day by day."
+   "context": "This card shows a plant changing colour to pass a message, flower by flower, day by day.",
+   "tier": "opt"
   },
   {
    "concept": "What happens inside a fruit as it ripens",
@@ -283,7 +298,8 @@
    "perspectives": [],
    "one_view": "The changes in a ripening fruit have been measured step by step and are agreed. Whom the message is for is taken up in a later card.",
    "art": "One mango drawn four times from green to yellow, with a strip below each showing chlorophyll falling, carotenoid rising, starch grains shrinking and sugar rising.",
-   "context": "This card explains ripening as work done by the fruit's cells when the seeds are ready."
+   "context": "This card explains ripening as work done by the fruit's cells when the seeds are ready.",
+   "tier": "req"
   },
   {
    "concept": "Ethylene, a gas that fruit gives off, tells the fruit and its neighbours to ripen",
@@ -298,7 +314,8 @@
    "perspectives": [],
    "one_view": "That ethylene starts ripening in these fruits has been tested for ninety years and is agreed.",
    "art": "A paper bag cut open to show one yellow banana and three mangoes, with small wavy lines of gas drifting from the banana to the mangoes.",
-   "context": "This card explains the gas that carries the message to ripen, and how families already use it."
+   "context": "This card explains the gas that carries the message to ripen, and how families already use it.",
+   "tier": "rec"
   },
   {
    "concept": "A ripe fruit's colour is aimed at the animals who will carry the seeds",
@@ -321,7 +338,8 @@
     }
    ],
    "art": "A split scene: by day a bulbul taking a small red berry from a green bush, by night a fruit bat hanging at a dull green, strongly scented fruit drawn with wavy scent lines.",
-   "context": "This card asks whom a fruit's ripe colour is for, and gives the evidence."
+   "context": "This card asks whom a fruit's ripe colour is for, and gives the evidence.",
+   "tier": "opt"
   },
   {
    "concept": "Colour is not always a sign of ripeness, and not always a sign of sickness",
@@ -336,7 +354,8 @@
    "perspectives": [],
    "one_view": "These examples are everyday observations that anyone can check. Why young leaves are red is debated, and has its own card next.",
    "art": "A basket holding a green Langra mango, a green orange and a guava, each with a small tick and the word 'ripe', beside a mango twig with coppery red new leaves.",
-   "context": "This card warns against reading colour as a simple sign of ripe or unripe, healthy or sick."
+   "context": "This card warns against reading colour as a simple sign of ripe or unripe, healthy or sick.",
+   "tier": "rec"
   },
   {
    "concept": "Why are young leaves and autumn leaves red? Scientists disagree",
@@ -363,7 +382,8 @@
     }
    ],
    "art": "A mango tree in March with a flush of coppery red new leaves at the branch tips, and three thought bubbles: a sunshade umbrella, a warning sign, and an insect looking confused.",
-   "context": "This card gives a live debate about a plant colour that has nothing to do with flowers or fruit."
+   "context": "This card gives a live debate about a plant colour that has nothing to do with flowers or fruit.",
+   "tier": "rec"
   },
   {
    "concept": "Why do people see red and green as different? Perhaps because of fruit, perhaps because of leaves",
@@ -389,7 +409,8 @@
     }
    ],
    "art": "A forest branch drawn twice: with red fruit and red young leaves standing out from green, and the same scene in dull yellows and blues as a two-sensor animal sees the scene.",
-   "context": "This card asks why human eyes see fruit colours at all, and gives three views from scientists."
+   "context": "This card asks why human eyes see fruit colours at all, and gives three views from scientists.",
+   "tier": "opt"
   },
   {
    "concept": "What colour is a flower: the colour a bee sees, or the one a child sees?",
@@ -415,7 +436,8 @@
     }
    ],
    "art": "A sunflower in the centre with three bubbles around it: a child's plain yellow flower, a bee's two-toned flower, and a graph line of light labelled 'what the meter reads'.",
-   "context": "This card asks the lesson's big question and says plainly where the science runs out."
+   "context": "This card asks the lesson's big question and says plainly where the science runs out.",
+   "tier": "opt"
   },
   {
    "concept": "People in India have bred, cooked and dyed with plant colours for thousands of years",
@@ -431,7 +453,8 @@
    "perspectives": [],
    "one_view": "These uses are recorded history and living practice. What old Indian texts say about changing a plant's colour is given under the challenging views.",
    "art": "A dyer's courtyard with pots of blue, red and yellow dye, cloth drying on lines, and baskets of indigo leaves, madder roots and turmeric.",
-   "context": "This card shows how people in India have used and shaped plant colours for a very long time."
+   "context": "This card shows how people in India have used and shaped plant colours for a very long time.",
+   "tier": "rec"
   },
   {
    "concept": "Engineers and plant scientists now build with plant pigments",
@@ -454,7 +477,8 @@
     }
    ],
    "art": "A laboratory bench with a blue chrysanthemum, a purple tomato cut open, a bowl of golden rice and a milk packet with a small colour-changing label.",
-   "context": "This card shows how knowledge of pigments is used in engineering today, and the questions it raises."
+   "context": "This card shows how knowledge of pigments is used in engineering today, and the questions it raises.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -3562,7 +3586,8 @@
    ],
    "a": 1,
    "why": "Some patterns hold, such as red for birds, but most flowers have many visitors. A clue is not a rule.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 7
   },
   {
    "t": "mcq",

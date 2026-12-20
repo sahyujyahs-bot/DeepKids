@@ -84,7 +84,8 @@
      "explanation": "Family means the people who live with you and look after you. A neighbour aunty who cares for you every day can feel like family."
     }
    ],
-   "art": "Three small family pictures side by side: a grandmother, a mother and a girl in a Kochi flat; a mother, a grandmother and a girl in Hyderabad; a woman holding a baby in Chennai."
+   "art": "Three small family pictures side by side: a grandmother, a mother and a girl in a Kochi flat; a mother, a grandmother and a girl in Hyderabad; a woman holding a baby in Chennai.",
+   "tier": "req"
   },
   {
    "concept": "Families come in many kinds",
@@ -97,7 +98,8 @@
     "The ants on your kitchen floor are all girls. They are daughters of a queen who lives in the nest."
    ],
    "perspectives": [],
-   "art": "A row of family pictures: a big joint family on a veranda, a father and daughter cooking fish curry, an elephant family walking with an old female in front, and a line of ant sisters carrying a crumb."
+   "art": "A row of family pictures: a big joint family on a veranda, a father and daughter cooking fish curry, an elephant family walking with an old female in front, and a line of ant sisters carrying a crumb.",
+   "tier": "req"
   },
   {
    "concept": "Knowing my own details",
@@ -115,7 +117,8 @@
      "explanation": "Many children have a pet name at home and another name at school. Both are yours. Your name is the way your family says it, and you can say both to a helper."
     }
    ],
-   "art": "A girl holding a card with her name, her parents' names, a house number and a small birthday cake drawn on it."
+   "art": "A girl holding a card with her name, her parents' names, a house number and a small birthday cake drawn on it.",
+   "tier": "rec"
   },
   {
    "concept": "A family tree",
@@ -133,7 +136,8 @@
      "explanation": "Every tree looks different. Some have two parents, some have one. A child who was adopted can draw the people who raised her. People do not all agree on who should be in a tree, so you decide with your family."
     }
    ],
-   "art": "A tree with three rows of round faces: two grandparents at the top, two parents in the middle, and two children at the bottom, joined by branches."
+   "art": "A tree with three rows of round faces: two grandparents at the top, two parents in the middle, and two children at the bottom, joined by branches.",
+   "tier": "rec"
   },
   {
    "concept": "How we know our family by smell",
@@ -146,7 +150,8 @@
     "Two ants meet on the wall and touch feelers for a moment. They are smelling if they are from the same nest. Then they walk on."
    ],
    "perspectives": [],
-   "art": "A small girl asleep, hugging a folded old cotton saree printed with small flowers, with a night lamp glowing beside her."
+   "art": "A small girl asleep, hugging a folded old cotton saree printed with small flowers, with a night lamp glowing beside her.",
+   "tier": "rec"
   },
   {
    "concept": "The tiny living beings we share",
@@ -168,7 +173,8 @@
      "explanation": "Some shared microbes may only be passed on for a short time after a touch, and then go away. We need more tests to know which ones stay."
     }
    ],
-   "art": "A grandmother and a boy hugging, with a soft glowing cloud of tiny friendly microbes passing between their cheeks and hands."
+   "art": "A grandmother and a boy hugging, with a soft glowing cloud of tiny friendly microbes passing between their cheeks and hands.",
+   "tier": "rec"
   }
  ],
  "agreed": [

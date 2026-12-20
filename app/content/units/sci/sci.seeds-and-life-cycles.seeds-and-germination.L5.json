@@ -150,7 +150,8 @@
     "The two thick halves of a moong sprout shrivel after a week, because the food has been used."
    ],
    "perspectives": [],
-   "art": "Five small drawings in a row: a dry bean, a swollen bean, a bean with a split coat and a root, a bean with a root and a shoot, and a seedling with two green leaves."
+   "art": "Five small drawings in a row: a dry bean, a swollen bean, a bean with a split coat and a root, a bean with a root and a shoot, and a seedling with two green leaves.",
+   "tier": "req"
   },
   {
    "concept": "What a seed needs to germinate, and how a fair test shows it",
@@ -163,7 +164,8 @@
     "Moong in a dark cupboard germinate as well as moong by a window."
    ],
    "perspectives": [],
-   "art": "Five labelled jars of seeds: dry, wet, wet in a fridge, wet in a dark box, and under water with a layer of oil."
+   "art": "Five labelled jars of seeds: dry, wet, wet in a fridge, wet in a dark box, and under water with a layer of oil.",
+   "tier": "req"
   },
   {
    "concept": "Why a test needs many seeds, many days and a percentage",
@@ -176,7 +178,8 @@
     "Seed packets in India print the germination percentage and the date of the test."
    ],
    "perspectives": [],
-   "art": "A cloth with 20 seeds in four neat rows of 5, most with roots, and a notebook showing 18 out of 20 equals 90 percent."
+   "art": "A cloth with 20 seeds in four neat rows of 5, most with roots, and a notebook showing 18 out of 20 equals 90 percent.",
+   "tier": "rec"
   },
   {
    "concept": "A dry seed: alive, with almost no water",
@@ -189,7 +192,8 @@
     "A dried tardigrade can start moving again after years, once water returns."
    ],
    "perspectives": [],
-   "art": "A zoom-in on a dry seed cell drawn as a solid, clear block with parts held still inside, beside a wet cell with parts moving about."
+   "art": "A zoom-in on a dry seed cell drawn as a solid, clear block with parts held still inside, beside a wet cell with parts moving about.",
+   "tier": "req"
   },
   {
    "concept": "Why freezing kills a soaked seed and spares a dry seed",
@@ -202,7 +206,8 @@
     "A wet leaf of palak left in the freezer turns limp and dark when it thaws."
    ],
    "perspectives": [],
-   "art": "Two zoom-in circles: a wet cell pierced by sharp ice crystals, and a dry cell with no crystals, both under a snowflake sign."
+   "art": "Two zoom-in circles: a wet cell pierced by sharp ice crystals, and a dry cell with no crystals, both under a snowflake sign.",
+   "tier": "req"
   },
   {
    "concept": "The point of no return: when a waking seed can no longer be dried",
@@ -215,7 +220,8 @@
     "Seedlings that come up after one light shower often die if no more rain follows."
    ],
    "perspectives": [],
-   "art": "A timeline arrow: a dry seed, a swollen seed marked 'can still be dried', then a seed with a root and a red line marked 'no way back'."
+   "art": "A timeline arrow: a dry seed, a swollen seed marked 'can still be dried', then a seed with a root and a red line marked 'no way back'.",
+   "tier": "rec"
   },
   {
    "concept": "Dormancy: seeds that wait even when they have water",
@@ -228,7 +234,8 @@
     "Dig up a patch of bare soil, and weeds soon appear from seeds that were buried there."
    ],
    "perspectives": [],
-   "art": "A cut-away of pond mud with a hard lotus seed lying still, and a second lotus seed with a cracked coat sending up a shoot."
+   "art": "A cut-away of pond mud with a hard lotus seed lying still, and a second lotus seed with a cracked coat sending up a shoot.",
+   "tier": "rec"
   },
   {
    "concept": "How long can a seed wait?",
@@ -240,7 +247,8 @@
     "Mango and jackfruit seeds die quickly, because they cannot survive drying at all."
    ],
    "perspectives": [],
-   "art": "A long timeline with three seeds on it: a small mullein seed at about 140 years, a lotus seed at 1,300 years and a date seed at 2,000 years."
+   "art": "A long timeline with three seeds on it: a small mullein seed at about 140 years, a lotus seed at 1,300 years and a date seed at 2,000 years.",
+   "tier": "opt"
   },
   {
    "concept": "How a seed bank keeps seeds alive",
@@ -253,7 +261,8 @@
     "In 2015, scientists who had to leave Aleppo in Syria took back their copies from Svalbard and regrew them."
    ],
    "perspectives": [],
-   "art": "Six small pictures in a row: collecting seed heads, cleaning, a drying room, sealing a silver packet, a freezer room, and a germination test on paper."
+   "art": "Six small pictures in a row: collecting seed heads, cleaning, a drying room, sealing a silver packet, a freezer room, and a germination test on paper.",
+   "tier": "rec"
   },
   {
    "concept": "Frozen banks or living fields: two ways to save seeds",
@@ -280,7 +289,8 @@
      "explanation": "The two ways cover each other's risks. Fields keep seeds adapting, and frozen banks are the back-up when a field is lost."
     }
    ],
-   "art": "A split picture: a cold room with sealed packets on one side, and women farmers sorting seeds on a mat beside a millet field on the other."
+   "art": "A split picture: a cold room with sealed packets on one side, and women farmers sorting seeds on a mat beside a millet field on the other.",
+   "tier": "rec"
   },
   {
    "concept": "Is a dry seed alive while nothing is happening inside?",
@@ -301,7 +311,8 @@
      "explanation": "The seed keeps all the parts and all the order needed for life, and guards them. Keeping that order through 1,000 years is itself what the living seed is doing. So the seed is alive all the time."
     }
    ],
-   "art": "A dry seed in the centre of a page with a question mark above, and a faint outline of a full-grown plant drawn around the seed."
+   "art": "A dry seed in the centre of a page with a question mark above, and a faint outline of a full-grown plant drawn around the seed.",
+   "tier": "opt"
   },
   {
    "concept": "Seeds beyond the Earth",
@@ -312,7 +323,8 @@
     "Dry seeds have been flown to the Moon's orbit and grown afterwards on Earth."
    ],
    "perspectives": [],
-   "art": "A small tray of seeds fixed to the outside of a space station, with the Earth far below."
+   "art": "A small tray of seeds fixed to the outside of a space station, with the Earth far below.",
+   "tier": "opt"
   }
  ],
  "agreed": [

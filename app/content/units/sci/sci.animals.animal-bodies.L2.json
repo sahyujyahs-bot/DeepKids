@@ -113,7 +113,8 @@
     "A cat crouches low before jumping onto a wall, so her legs can push for longer."
    ],
    "perspectives": [],
-   "art": "A girl walking, with a small arrow from her foot pushing back on the floor and a bigger arrow showing her body moving forward."
+   "art": "A girl walking, with a small arrow from her foot pushing back on the floor and a bigger arrow showing her body moving forward.",
+   "tier": "req"
   },
   {
    "concept": "Animals built to jump",
@@ -127,7 +128,8 @@
     "A cat, a goat and you bend your knees before every jump."
    ],
    "perspectives": [],
-   "art": "A frog shown twice: folded small in a Z shape, then stretched out in mid-jump."
+   "art": "A frog shown twice: folded small in a Z shape, then stretched out in mid-jump.",
+   "tier": "rec"
   },
   {
    "concept": "How wings fly",
@@ -141,7 +143,8 @@
     "A fruit bat flies at dusk on wings made of skin."
    ],
    "perspectives": [],
-   "art": "A crow from the side shown twice: wing spread wide and pushing down, then wing bent in and lifting up."
+   "art": "A crow from the side shown twice: wing spread wide and pushing down, then wing bent in and lifting up.",
+   "tier": "req"
   },
   {
    "concept": "Gliding: flying without flapping",
@@ -155,7 +158,8 @@
     "A flying fish leaps out of the sea and glides on fins spread like wings."
    ],
    "perspectives": [],
-   "art": "A flying snake gliding between two trees, with her body flattened into a wavy ribbon."
+   "art": "A flying snake gliding between two trees, with her body flattened into a wavy ribbon.",
+   "tier": "opt"
   },
   {
    "concept": "Swimming with fins and webbed feet",
@@ -169,7 +173,8 @@
     "A frog in a pond kicks both back legs at once."
    ],
    "perspectives": [],
-   "art": "A duck under the water seen from below, one foot spread open pushing back and the other foot folded, coming forward."
+   "art": "A duck under the water seen from below, one foot spread open pushing back and the other foot folded, coming forward.",
+   "tier": "req"
   },
   {
    "concept": "Moving without legs",
@@ -183,7 +188,8 @@
     "A snail leaves a shiny trail of slime on a wall after rain."
    ],
    "perspectives": [],
-   "art": "A snake from above in an S-shape, with small arrows where the curves push against stones."
+   "art": "A snake from above in an S-shape, with small arrows where the curves push against stones.",
+   "tier": "rec"
   },
   {
    "concept": "Teeth fit the food",
@@ -197,7 +203,8 @@
     "A snake swallows a frog whole, and her jaws stretch very wide."
    ],
    "perspectives": [],
-   "art": "Three open mouths side by side: a cow's with flat back teeth and no top front teeth, a tiger's with long canines, and a child's with all three kinds."
+   "art": "Three open mouths side by side: a cow's with flat back teeth and no top front teeth, a tiger's with long canines, and a child's with all three kinds.",
+   "tier": "rec"
   },
   {
    "concept": "Beaks fit the food",
@@ -211,7 +218,8 @@
     "A house sparrow cracks rice grains with her short, thick beak."
    ],
    "perspectives": [],
-   "art": "Six bird heads in a row: sparrow, parrot, kingfisher, black kite, duck and crow, each with a small picture of their food."
+   "art": "Six bird heads in a row: sparrow, parrot, kingfisher, black kite, duck and crow, each with a small picture of their food.",
+   "tier": "rec"
   },
   {
    "concept": "One bone plan in many limbs",
@@ -225,7 +233,8 @@
     "A frog's front leg has the same bones as your arm, only shorter."
    ],
    "perspectives": [],
-   "art": "Four limbs side by side, with the same bones coloured the same: a human arm, a bat wing, a frog's front leg and a whale's flipper."
+   "art": "Four limbs side by side, with the same bones coloured the same: a human arm, a bat wing, a frog's front leg and a whale's flipper.",
+   "tier": "opt"
   },
   {
    "concept": "How did flying begin?",
@@ -250,7 +259,8 @@
      "explanation": "Maybe both happened, in different animals. The evidence is a few rare fossils, so the question is still open."
     }
    ],
-   "art": "Two small feathered dinosaurs: one gliding down from a tree, one running and flapping up a slope."
+   "art": "Two small feathered dinosaurs: one gliding down from a tree, one running and flapping up a slope.",
+   "tier": "opt"
   }
  ],
  "agreed": [

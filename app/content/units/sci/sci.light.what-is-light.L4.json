@@ -174,7 +174,8 @@
     "A solar calculator keeps working with no battery as long as light falls on its small panel."
    ],
    "art": "Sunlight arriving at three places, a steel tumbler, a leaf and a solar panel, each with an arrow to heat, sugar and electricity.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Light spreads out and gets thinner",
@@ -187,7 +188,8 @@
     "A street light at the end of a long road looks dim, because its light has spread over a huge area by the time it reaches you."
    ],
    "art": "A torch with a cone of light hitting squared paper at one, two and three torch-lengths away, with the lit patch covering 1, 4 and 9 squares.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Dim does not mean used up",
@@ -200,7 +202,8 @@
     "A street light looks dimmer in fog than on a clear night, because fog scatters some of its light away."
    ],
    "art": "A lamp in the middle of two nested spheres, with the same four rays going through a small patch of the inner sphere and a bigger patch of the outer sphere.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "What a surface does with light: reflect, absorb or let it through",
@@ -213,7 +216,8 @@
     "A window pane lets most of the light through, and reflects and absorbs a little."
    ],
    "art": "Three surfaces, a mirror, a black cloth and a window, each with a beam arriving and arrows showing the share reflected, absorbed and let through.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "When light is absorbed, it becomes heat",
@@ -226,7 +230,8 @@
     "A black umbrella warms the air under it more than a white one does."
    ],
    "art": "A black tank and a white tank on a roof in strong sunshine, with arrows of sunlight going in on the black tank and bouncing off the white one.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Where the Sun's light goes when it reaches the Earth",
@@ -240,7 +245,8 @@
     "A window on the bright side of a room lights it in the day, so the bulb can stay off."
    ],
    "art": "The Sun at the top, with arrows going down to the sea and clouds, a windmill, a rice field and a plate of idli.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Light in, heat out: why the Earth stays at one temperature",
@@ -253,7 +259,8 @@
     "The Moon has no air to act as a blanket, so its sunlit ground gets very hot and its night side gets very cold."
    ],
    "art": "The Earth with yellow arrows of sunlight arriving and red wavy arrows of infrared leaving, with a thin layer of air catching some of them.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "One family of waves: the electromagnetic spectrum",
@@ -266,7 +273,8 @@
     "X-rays can be as short as the width of an atom."
    ],
    "art": "A long ribbon from radio waves at the left to gamma rays at the right, with wave drawings getting shorter and a tiny rainbow window in the middle.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Radio waves and microwaves: the long waves that carry messages",
@@ -279,7 +287,8 @@
     "Wi-Fi at home can get weaker as it passes through thick walls, because the walls absorb some of the waves."
    ],
    "art": "A mobile phone tower with waves going to a house, and a row of big radio dishes under a night sky.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Infrared: the warmth you can feel but not see",
@@ -292,7 +301,8 @@
     "A pit viper senses a warm mouse in total darkness."
    ],
    "art": "A thermal camera picture of a hand and a hot tumbler in orange and purple, beside a snake's face with pits glowing.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Ultraviolet, X-rays and gamma rays: short waves with big energy",
@@ -305,7 +315,8 @@
     "A dentist moves behind a shield while taking an X-ray picture, since the rays can harm cells in large amounts."
    ],
    "art": "A flower photographed twice, once in ordinary light and once in ultraviolet with a dark bullseye pattern, and an X-ray of a hand.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Why our eyes see only a thin slice of the family",
@@ -318,7 +329,8 @@
     "Fish in the deep sea see only blue light, because almost nothing else reaches that deep."
    ],
    "art": "A strip of the whole light family with a small window marked humans, a wider window marked bees stretching into ultraviolet and another marked pit vipers reaching into infrared.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Light gives a tiny push",
@@ -331,7 +343,8 @@
     "A powerful laser can move a tiny, light mirror in a lab, just by shining on it."
    ],
    "art": "A comet curving round the Sun with its tail always pointing away from the Sun, shown at three places on its path.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Sailing on sunlight",
@@ -344,7 +357,8 @@
     "Breakthrough Starshot is a plan to push tiny craft toward another star with lasers."
    ],
    "art": "A thin square silver sail in space with sunlight arrows pushing on it, and a faint dotted line going toward a distant star.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "The oldest light and what it says about the start of everything",
@@ -370,7 +384,8 @@
      "who": "Everyone honest about it",
      "explanation": "Nobody knows yet what happened before the glow was set free, or whether asking what came 'before' even makes sense."
     }
-   ]
+   ],
+   "tier": "opt"
   }
  ],
  "agreed": [

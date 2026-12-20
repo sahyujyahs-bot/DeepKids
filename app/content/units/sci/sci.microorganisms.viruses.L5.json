@@ -181,7 +181,8 @@
    ],
    "perspectives": [],
    "art": "A ribosome in the middle with two message strands approaching it, one plain and one marked with a small V, and the same chain of beads starting to grow from either.",
-   "context": "This card explains what it means for a virus to take over a cell, and why a cell builds the virus at all."
+   "context": "This card explains what it means for a virus to take over a cell, and why a cell builds the virus at all.",
+   "tier": "req"
   },
   {
    "concept": "The quiet gap: why nothing seems to happen at first",
@@ -195,7 +196,8 @@
    ],
    "perspectives": [],
    "art": "A line graph that lies flat along the bottom for a long stretch and then jumps straight up in one step, with a small bacterium drawn under the flat part and a burst bacterium under the jump.",
-   "context": "This card explains why nothing seems to happen for a while after a virus gets into a cell, or into a person."
+   "context": "This card explains why nothing seems to happen for a while after a virus gets into a cell, or into a person.",
+   "tier": "req"
   },
   {
    "concept": "How some viruses make sure their own messages are read first",
@@ -209,7 +211,8 @@
    ],
    "perspectives": [],
    "art": "Two message strands side by side, the plain one with its front tip snipped off by tiny scissors and the tip being fixed onto the strand marked V.",
-   "context": "This card explains the extra tricks that viruses such as polio and flu use, so that a cell reads the virus's messages before the cell's own."
+   "context": "This card explains the extra tricks that viruses such as polio and flu use, so that a cell reads the virus's messages before the cell's own.",
+   "tier": "req"
   },
   {
    "concept": "Three ways to carry on: burst, bud or hide",
@@ -223,7 +226,8 @@
    ],
    "perspectives": [],
    "art": "Three cells in a row: the first split open with particles flying out, the second with small bubbles pinching off the surface, and the third whole and calm with a short marked stretch inside the DNA.",
-   "context": "This card explains the three things a virus can do after entering a cell: burst out, bud out, or stay hidden for a long time."
+   "context": "This card explains the three things a virus can do after entering a cell: burst out, bud out, or stay hidden for a long time.",
+   "tier": "req"
   },
   {
    "concept": "The cell fights back: interferon, the first alarm",
@@ -237,7 +241,8 @@
    ],
    "perspectives": [],
    "art": "One cell with a virus inside sending out a ring of small dots, and the neighbouring cells drawn with half their ribosomes resting.",
-   "context": "This card explains how a cell that has been infected warns the cells nearby, hours before the body makes any antibodies."
+   "context": "This card explains how a cell that has been infected warns the cells nearby, hours before the body makes any antibodies.",
+   "tier": "req"
   },
   {
    "concept": "Bacteria remember viruses too: CRISPR",
@@ -251,7 +256,8 @@
    ],
    "perspectives": [],
    "art": "A bacterium with a small scissor-shaped protein holding a short guide strand up against an incoming phage DNA thread, and behind it a row of short striped pieces in the bacterium's chromosome.",
-   "context": "This card explains how bacteria keep a record of the viruses who attacked them, and how that record became a tool for editing genes."
+   "context": "This card explains how bacteria keep a record of the viruses who attacked them, and how that record became a tool for editing genes.",
+   "tier": "rec"
   },
   {
    "concept": "What a vaccine shows the body",
@@ -265,7 +271,8 @@
    ],
    "perspectives": [],
    "art": "Two timelines one above the other: on the top one a virus curve rises high before an antibody curve begins, and on the bottom one the antibody curve begins early and the virus curve stays low.",
-   "context": "This card explains what a vaccine does: it lets the body meet the shape of a germ early, so that the real germ is met in time."
+   "context": "This card explains what a vaccine does: it lets the body meet the shape of a germ early, so that the real germ is met in time.",
+   "tier": "rec"
   },
   {
    "concept": "Four kinds of vaccine",
@@ -279,7 +286,8 @@
    ],
    "perspectives": [],
    "art": "Four small panels in a row: a whole virus with a smiling weak look, a whole virus with a broken thread inside, a single spike on its own, and a short message strand inside a fat bubble.",
-   "context": "This card explains the four main kinds of vaccine and gives Indian examples of each."
+   "context": "This card explains the four main kinds of vaccine and gives Indian examples of each.",
+   "tier": "rec"
   },
   {
    "concept": "A message as a vaccine: the work of Katalin Karikó",
@@ -293,7 +301,8 @@
    ],
    "perspectives": [],
    "art": "A woman scientist at a laboratory bench holding up a small tube, with a drawing beside her of a message strand in which one letter is circled and swapped.",
-   "context": "This card tells how Katalin Karikó and Drew Weissman made it possible to use a message of mRNA as a vaccine."
+   "context": "This card tells how Katalin Karikó and Drew Weissman made it possible to use a message of mRNA as a vaccine.",
+   "tier": "rec"
   },
   {
    "concept": "Why some vaccines last and some must change",
@@ -307,7 +316,8 @@
    ],
    "perspectives": [],
    "art": "Three rows of virus particles: the first row all identical, the second row each slightly different from the last, and the third row a crowd of many clearly different types.",
-   "context": "This card explains why the measles vaccine lasts for years, why the flu vaccine changes every year, and why the common cold has no vaccine."
+   "context": "This card explains why the measles vaccine lasts for years, why the flu vaccine changes every year, and why the common cold has no vaccine.",
+   "tier": "rec"
   },
   {
    "concept": "Ending a virus for good",
@@ -321,7 +331,8 @@
    ],
    "perspectives": [],
    "art": "A health worker at a railway platform in India putting two drops into the mouth of a small child held by her mother, with a marker pen ready to mark the child's little finger.",
-   "context": "This card explains why smallpox could be ended for good, how India ended wild polio, and why some viruses cannot be ended that way."
+   "context": "This card explains why smallpox could be ended for good, how India ended wild polio, and why some viruses cannot be ended that way.",
+   "tier": "rec"
   },
   {
    "concept": "Hidden viruses that stayed: virus DNA in our own genome",
@@ -335,7 +346,8 @@
    ],
    "perspectives": [],
    "art": "A long strand of DNA drawn as a ribbon with a few short sections shaded and labelled 'once a virus', and a small drawing of a baby joined to a placenta beside one of them.",
-   "context": "This card explains how the genomes of ancient viruses came to be part of human DNA, and what one of their genes does in us today."
+   "context": "This card explains how the genomes of ancient viruses came to be part of human DNA, and what one of their genes does in us today.",
+   "tier": "opt"
   },
   {
    "concept": "Prions: a shape that gets copied",
@@ -349,7 +361,8 @@
    ],
    "perspectives": [],
    "art": "A row of neat coiled proteins on a cell surface, with a flat folded one at the left end touching its neighbour, which is half unwound and flattening.",
-   "context": "This card explains what a prion is, and how a shape can be passed from one protein to the next without any genes."
+   "context": "This card explains what a prion is, and how a shape can be passed from one protein to the next without any genes.",
+   "tier": "rec"
   },
   {
    "concept": "Are prions always harmful?",
@@ -375,7 +388,8 @@
     }
    ],
    "art": "Two dishes of yeast colonies side by side, one white and one pink, with a small folded protein drawn above each.",
-   "context": "This card is about a question scientists still argue over: whether a prion is always a harmful accident, or sometimes something a cell uses."
+   "context": "This card is about a question scientists still argue over: whether a prion is always a harmful accident, or sometimes something a cell uses.",
+   "tier": "opt"
   },
   {
    "concept": "Viroids: a bare loop of RNA",
@@ -389,7 +403,8 @@
    ],
    "perspectives": [],
    "art": "A coconut grove in which several palms have lost their crowns and stand as bare trunks, with a harvesting blade leaning against the nearest one.",
-   "context": "This card explains what a viroid is, how a plant's own enzyme copies them, and how they killed millions of coconut palms."
+   "context": "This card explains what a viroid is, how a plant's own enzyme copies them, and how they killed millions of coconut palms.",
+   "tier": "rec"
   },
   {
    "concept": "Where did viroids come from?",
@@ -415,7 +430,8 @@
     }
    ],
    "art": "A timeline of life from four billion years ago to today with a small RNA loop drawn at the far left with a question mark, and another at the far right inside a potato plant.",
-   "context": "This card is about an open question: whether viroids are left over from the time before cells, or escaped from plant cells later."
+   "context": "This card is about an open question: whether viroids are left over from the time before cells, or escaped from plant cells later.",
+   "tier": "opt"
   }
  ],
  "agreed": [

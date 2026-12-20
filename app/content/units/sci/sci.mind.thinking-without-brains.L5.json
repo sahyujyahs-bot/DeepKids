@@ -41,7 +41,8 @@
     }
    ],
    "art": "Five small picture-boxes in a row joined by arrows: an ear for sense, a balance scale for weigh, a fork in a path for decide, a foot for act and a knot in a string for remember.",
-   "context": "This card gives the working list that the whole lesson uses to test who thinks, and says plainly that 'thinking' has no final definition."
+   "context": "This card gives the working list that the whole lesson uses to test who thinks, and says plainly that 'thinking' has no final definition.",
+   "tier": "req"
   },
   {
    "concept": "A bacterium senses: thousands of sensor molecules sit in the skin of one cell",
@@ -56,7 +57,8 @@
    "perspectives": [],
    "one_view": "That bacteria carry sensor molecules and swim towards some chemicals is measured and agreed. The disagreement is about what to call it, and that has its own card.",
    "art": "A zoomed-in rod-shaped bacterium with a cluster of small cup-shaped sensors at one end and sugar molecules landing in the cups.",
-   "context": "This card shows that one single cell senses the world, with real sensor molecules, before we ask how the cell decides."
+   "context": "This card shows that one single cell senses the world, with real sensor molecules, before we ask how the cell decides.",
+   "tier": "req"
   },
   {
    "concept": "A bacterium decides by comparing now with a few seconds ago",
@@ -79,7 +81,8 @@
     }
    ],
    "art": "A wobbly path of straight runs and sudden turns leading up a gradient of sugar dots, with a small clock above the bacterium showing 'now' and 'three seconds ago'.",
-   "context": "This card shows the smallest known case of comparing, remembering and choosing: a bacterium's run and tumble."
+   "context": "This card shows the smallest known case of comparing, remembering and choosing: a bacterium's run and tumble.",
+   "tier": "req"
   },
   {
    "concept": "Bacteria count each other with chemical signals and then act together",
@@ -94,7 +97,8 @@
    "perspectives": [],
    "one_view": "Quorum sensing has been measured in many kinds of bacteria and is agreed. It is here as evidence that single cells also decide as a group.",
    "art": "On the left a few bacteria with thin wisps of signal and no glow, on the right a crowd in a squid's pouch with thick signal and every cell glowing.",
-   "context": "This card moves from one cell choosing alone to many cells choosing together, which prepares the idea of a network."
+   "context": "This card moves from one cell choosing alone to many cells choosing together, which prepares the idea of a network.",
+   "tier": "opt"
   },
   {
    "concept": "A single cell can try one answer, then a stronger one, then another: Stentor works through a ladder of responses",
@@ -117,7 +121,8 @@
     }
    ],
    "art": "Four small drawings of a trumpet-shaped cell on a stalk: bending aside, blowing with hairs reversed, shrunk into a ball, and swimming free.",
-   "context": "This card shows that one cell can hold several possible actions and move between them, and that a true finding was doubted for a century."
+   "context": "This card shows that one cell can hold several possible actions and move between them, and that a true finding was doubted for a century.",
+   "tier": "opt"
   },
   {
    "concept": "The cells of your own body sense, chase and remember",
@@ -132,7 +137,8 @@
    "perspectives": [],
    "one_view": "That defence cells follow chemical trails and keep long records of germs is measured and agreed.",
    "art": "A large soft-edged white blood cell stretching after a small rod-shaped bacterium, weaving between round red blood cells.",
-   "context": "This card brings single-cell sensing and memory home: the child's own body is full of cells doing it."
+   "context": "This card brings single-cell sensing and memory home: the child's own body is full of cells doing it.",
+   "tier": "opt"
   },
   {
    "concept": "A slime mould is one giant cell who crawls and senses through a network of tubes, instead of a brain and nerves",
@@ -147,7 +153,8 @@
    "perspectives": [],
    "one_view": "The body plan of this slime mould is well studied and agreed. What they can do with it comes in the next three cards.",
    "art": "A flat yellow web of branching tubes spreading over a piece of damp bark, with a ruler beside it showing 10 centimetres and small arrows for the to-and-fro flow.",
-   "context": "This card introduces the slime mould's body, because the maze and network results only make sense once you know they are one cell made of tubes."
+   "context": "This card introduces the slime mould's body, because the maze and network results only make sense once you know they are one cell made of tubes.",
+   "tier": "req"
   },
   {
    "concept": "A slime mould finds the shortest way through a maze",
@@ -170,7 +177,8 @@
     }
    ],
    "art": "A top view of a small maze with a yellow slime mould as one thick line along the shortest path, faint ghost-lines in the dead ends, and an oat flake at each end.",
-   "context": "This card tells the famous maze result and gives the plain mechanism behind it: tubes that carry more flow grow."
+   "context": "This card tells the famous maze result and gives the plain mechanism behind it: tubes that carry more flow grow.",
+   "tier": "req"
   },
   {
    "concept": "With nobody in charge, a slime mould designs a network as good as a railway map",
@@ -185,7 +193,8 @@
    "perspectives": [],
    "one_view": "The measurements comparing the two networks were published in the journal Science in 2010 and are not disputed. What to call the slime mould's part in this work is taken up in the debate card.",
    "art": "Two maps side by side with the same dots for towns: on the left yellow tubes joining oat flakes, on the right railway lines, with nearly the same pattern.",
-   "context": "This card shows a decision made by a whole body with no control centre, and how engineers now borrow the method."
+   "context": "This card shows a decision made by a whole body with no control centre, and how engineers now borrow the method.",
+   "tier": "opt"
   },
   {
    "concept": "A slime mould remembers: where they have been, when trouble comes, and what turned out harmless",
@@ -208,7 +217,8 @@
     }
    ],
    "art": "Three panels: a slime mould turning away from their own shiny trail, a clock with three cold puffs and a fourth slowing with no puff, and a slime mould crossing a striped bitter bridge to an oat flake.",
-   "context": "This card gives the three main lines of evidence that a single cell keeps records over hours and days."
+   "context": "This card gives the three main lines of evidence that a single cell keeps records over hours and days.",
+   "tier": "rec"
   },
   {
    "concept": "Plants sense many things and send fast signals through their whole body",
@@ -231,7 +241,8 @@
     }
    ],
    "art": "A plant with a caterpillar on one leaf and a bright glow spreading along the veins towards the other leaves, with a small label '1 millimetre each second'.",
-   "context": "This card shows that a plant body carries news from one part to another, with Bose's early instruments and a modern glowing-signal test."
+   "context": "This card shows that a plant body carries news from one part to another, with Bose's early instruments and a modern glowing-signal test.",
+   "tier": "opt"
   },
   {
    "concept": "Do plants learn? The dropped touch-me-nots, and why scientists argue about them",
@@ -254,7 +265,8 @@
     }
    ],
    "art": "A potted touch-me-not sliding down a short rail onto a foam pad, shown twice: leaves folded after the first drop and leaves open after the sixtieth.",
-   "context": "This card gives the best-known test of learning in a plant, and shows fairly why this is still argued over."
+   "context": "This card gives the best-known test of learning in a plant, and shows fairly why this is still argued over.",
+   "tier": "rec"
   },
   {
    "concept": "A root tip senses in one place and the root bends in another, so a signal must travel",
@@ -277,7 +289,8 @@
     }
    ],
    "art": "A cut-away root tip turned on one side: small grains settled on the lower side of the cap cells, a dotted arrow for auxin running back along the lower side, and the bend a few millimetres behind.",
-   "context": "This card explains what happened in the sprout test: sensing at the tip, a travelling signal, and bending somewhere else."
+   "context": "This card explains what happened in the sprout test: sensing at the tip, a travelling signal, and bending somewhere else.",
+   "tier": "rec"
   },
   {
    "concept": "A fungus is a network of threads who explores, chooses and keeps a record of where food was",
@@ -300,7 +313,8 @@
     }
    ],
    "art": "A top view of white threads spreading from one wood block to another, with thick cords along the link between the blocks and thin fading threads elsewhere.",
-   "context": "This card introduces the fungus as a living network and gives one careful test of a fungus keeping a record."
+   "context": "This card introduces the fungus as a living network and gives one careful test of a fungus keeping a record.",
+   "tier": "req"
   },
   {
    "concept": "Fungi and trees are joined underground, and scientists disagree about how much passes between trees",
@@ -327,7 +341,8 @@
     }
    ],
    "art": "A cross-section of forest soil with two trees of different kinds, their roots wrapped in fine white threads that join in the middle, and a question mark over the arrows drawn between the trees.",
-   "context": "This card shows the plant and fungus partnership and gives the current disagreement about the 'wood wide web' with evidence on each side."
+   "context": "This card shows the plant and fungus partnership and gives the current disagreement about the 'wood wide web' with evidence on each side.",
+   "tier": "rec"
   },
   {
    "concept": "How a record can be kept without neurons: four known ways",
@@ -342,7 +357,8 @@
    "perspectives": [],
    "one_view": "These four mechanisms are each measured in the laboratory. Whether all of them deserve the one word 'memory' is part of the debate in the following card.",
    "art": "Four small panels: a sensor with little tags on it, a strand of DNA with a switch marked on and off, a thick tube beside a thin one, and a shiny trail on the ground.",
-   "context": "This card answers the question the earlier cards raise: where can a being with no neurons keep a record?"
+   "context": "This card answers the question the earlier cards raise: where can a being with no neurons keep a record?",
+   "tier": "opt"
   },
   {
    "concept": "The debate over basal cognition: is this thinking, or only something that looks like it?",
@@ -369,7 +385,8 @@
     }
    ],
    "art": "A long ladder lying on its side from a bacterium to a slime mould, a plant, an octopus and a child, with two people each holding a marker pen at a different place along it.",
-   "context": "This card sets out the central scientific disagreement of the lesson, with the strongest case for each side."
+   "context": "This card sets out the central scientific disagreement of the lesson, with the strongest case for each side.",
+   "tier": "req"
   },
   {
    "concept": "Does a cell feel anything? What it is like inside is a question science cannot yet test",
@@ -392,7 +409,8 @@
     }
    ],
    "art": "A child and a slime mould on a log, each with an empty thought-bubble: the child's has a small mango in it, the slime mould's has only a question mark.",
-   "context": "This card separates what a being does, which can be tested, from what a being experiences, which science cannot yet reach."
+   "context": "This card separates what a being does, which can be tested, from what a being experiences, which science cannot yet reach.",
+   "tier": "rec"
   },
   {
    "concept": "Old Indian and Greek thinkers also sorted living beings by what they sense",
@@ -415,7 +433,8 @@
     }
    ],
    "art": "A palm-leaf manuscript beside a row of six beings: a blade of grass, a snail, an ant, a bee, a cow and a child, with one to six small dots above them.",
-   "context": "This card shows that Tamil, Jain and Greek thinkers argued over the same question, and that the Greek answer became the usual one in school books."
+   "context": "This card shows that Tamil, Jain and Greek thinkers argued over the same question, and that the Greek answer became the usual one in school books.",
+   "tier": "opt"
   },
   {
    "concept": "What engineers and doctors now do with brainless thinking",
@@ -430,7 +449,8 @@
    "perspectives": [],
    "one_view": "These uses are in practice or in published trials. They are here to show the science at work, and they do not depend on which side of the debate is right.",
    "art": "A sapling being planted with a pinch of pale powder at the roots, beside a phone screen showing a delivery route drawn as branching yellow tubes.",
-   "context": "This card shows where the science of bacteria, slime moulds, fungi and cell signals is put to practical use."
+   "context": "This card shows where the science of bacteria, slime moulds, fungi and cell signals is put to practical use.",
+   "tier": "opt"
   }
  ],
  "agreed": [

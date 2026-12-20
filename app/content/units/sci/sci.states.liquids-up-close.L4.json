@@ -139,7 +139,8 @@
    ],
    "perspectives": [],
    "art": "A zoomed-in circle of liquid, with touching particles in a jumble and short arrows showing them sliding.",
-   "context": "This card says what a liquid is like at the level of particles, because the rest of the unit builds on it."
+   "context": "This card says what a liquid is like at the level of particles, because the rest of the unit builds on it.",
+   "tier": "req"
   },
   {
    "concept": "Pressure: the push on each small bit of a surface",
@@ -153,7 +154,8 @@
    ],
    "perspectives": [],
    "art": "A girl standing on one foot and on two feet on soft sand, with deeper footprints for one foot.",
-   "context": "This card explains what pressure means."
+   "context": "This card explains what pressure means.",
+   "tier": "req"
   },
   {
    "concept": "Water pushes on everything it touches, in every direction",
@@ -167,7 +169,8 @@
    ],
    "perspectives": [],
    "art": "A bottle with four holes in a ring, and water jets leaving straight out in four directions.",
-   "context": "This card explains that a liquid pushes in every direction, not only downwards."
+   "context": "This card explains that a liquid pushes in every direction, not only downwards.",
+   "tier": "req"
   },
   {
    "concept": "Pressure grows with depth",
@@ -181,7 +184,8 @@
    ],
    "perspectives": [],
    "art": "A tall tank with arrows of push on its side, short arrows near the top and long arrows near the bottom.",
-   "context": "This card explains why pressure goes up with depth."
+   "context": "This card explains why pressure goes up with depth.",
+   "tier": "req"
   },
   {
    "concept": "Depth matters, not the amount or the shape",
@@ -195,7 +199,8 @@
    ],
    "perspectives": [],
    "art": "A thin tall tube and a wide tank of the same water depth, both showing the same arrow on the bottom.",
-   "context": "This card explains the surprising rule that depth, and not the amount, sets the push."
+   "context": "This card explains the surprising rule that depth, and not the amount, sets the push.",
+   "tier": "rec"
   },
   {
    "concept": "Water finds its own level",
@@ -209,7 +214,8 @@
    ],
    "perspectives": [],
    "art": "A U-shaped clear hose with a wide funnel on one end and a thin end on the other and the water at the same height in both.",
-   "context": "This card explains why water settles at the same level."
+   "context": "This card explains why water settles at the same level.",
+   "tier": "rec"
   },
   {
    "concept": "Why the top-floor tap runs slowly",
@@ -223,7 +229,8 @@
    ],
    "perspectives": [],
    "art": "A tall building with a roof tank, and thick arrows of water push at the ground-floor tap and thin ones at the top-floor tap.",
-   "context": "This card explains why taps in tall buildings run at different strengths."
+   "context": "This card explains why taps in tall buildings run at different strengths.",
+   "tier": "rec"
   },
   {
    "concept": "Dams and pipes: stronger at the bottom",
@@ -237,7 +244,8 @@
    ],
    "perspectives": [],
    "art": "A dam with a thick base and a thin top, and arrows of water pressure that get longer towards the bottom.",
-   "context": "This card explains why the walls of dams are wide at the bottom."
+   "context": "This card explains why the walls of dams are wide at the bottom.",
+   "tier": "rec"
   },
   {
    "concept": "A push on trapped liquid goes everywhere",
@@ -251,7 +259,8 @@
    ],
    "perspectives": [],
    "art": "Two syringes joined by a tube of coloured water, a small piston on the left and a wide piston on the right.",
-   "context": "This card explains how a push passes through a closed liquid, and how machines use it."
+   "context": "This card explains how a push passes through a closed liquid, and how machines use it.",
+   "tier": "rec"
   },
   {
    "concept": "Why a liquid passes on a push but a bubble does not",
@@ -265,7 +274,8 @@
    ],
    "perspectives": [],
    "art": "A pipe of liquid with a squashed air bubble in the middle, and a push arrow weaker on the far side of the bubble.",
-   "context": "This card explains why air bubbles spoil a hydraulic machine."
+   "context": "This card explains why air bubbles spoil a hydraulic machine.",
+   "tier": "rec"
   },
   {
    "concept": "Pressure in the body and the deep sea",
@@ -279,7 +289,8 @@
    ],
    "perspectives": [],
    "art": "A diver sinking through the sea with arrows of push getting bigger, and a deep-sea fish at the bottom.",
-   "context": "This card explains how pressure affects living bodies."
+   "context": "This card explains how pressure affects living bodies.",
+   "tier": "rec"
   },
   {
    "concept": "How does a siphon work?",
@@ -302,7 +313,8 @@
     }
    ],
    "art": "A drum with a tube going over its rim and down into a bucket, and a question mark over the top of the tube.",
-   "context": "This card is about a real argument among scientists: is a siphon driven by air pressure, or by the water pulling itself along?"
+   "context": "This card is about a real argument among scientists: is a siphon driven by air pressure, or by the water pulling itself along?",
+   "tier": "opt"
   }
  ],
  "agreed": [

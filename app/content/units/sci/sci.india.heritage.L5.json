@@ -42,7 +42,8 @@
     }
    ],
    "art": "A baby on a mat surrounded by faint drawings of things to be learnt: letters of several scripts, a hand shaping a rice ball, a folded-hands greeting, a drum.",
-   "context": "This card gives the working meaning of culture and admits that scholars have no single definition."
+   "context": "This card gives the working meaning of culture and admits that scholars have no single definition.",
+   "tier": "req"
   },
   {
    "concept": "Culture has parts we can see and touch, and larger parts we cannot",
@@ -56,7 +57,8 @@
    "perspectives": [],
    "one_view": "The division into material and non-material culture is a sorting tool that scholars agree on. Its edges are fuzzy, and the next cards show the two always come together.",
    "art": "An iceberg drawing with a temple tower, a pot and a veena on the small part above water, and songs, recipes, skills and stories written on the large part below.",
-   "context": "This card teaches the seen and unseen parts of culture through one kitchen example."
+   "context": "This card teaches the seen and unseen parts of culture through one kitchen example.",
+   "tier": "req"
   },
   {
    "concept": "First characteristic: culture is learnt, and other animals learn ways of living too",
@@ -78,7 +80,8 @@
     }
    ],
    "art": "A young macaque dipping a sweet potato in a stream while two others watch closely from the bank.",
-   "context": "This card gives the first of the four characteristics and widens it beyond people."
+   "context": "This card gives the first of the four characteristics and widens it beyond people.",
+   "tier": "opt"
   },
   {
    "concept": "Second characteristic: culture is accumulated, built up over many generations",
@@ -100,7 +103,8 @@
     }
    ],
    "art": "A staircase where each step is a person adding one thing: a cotton plant, a spindle, a loom, a dye pot, a finished sari at the top.",
-   "context": "This card gives the second characteristic: nobody starts from zero."
+   "context": "This card gives the second characteristic: nobody starts from zero.",
+   "tier": "rec"
   },
   {
    "concept": "Third characteristic: culture is always changing, even when people try to keep it the same",
@@ -122,7 +126,8 @@
     }
    ],
    "art": "A Carnatic violinist seated cross-legged on a stage with the violin resting against the chest and ankle, beside a mridangam player.",
-   "context": "This card gives the third characteristic and links it to the copy chain you run yourself."
+   "context": "This card gives the third characteristic and links it to the copy chain you run yourself.",
+   "tier": "rec"
   },
   {
    "concept": "Fourth characteristic: culture is diverse, because people answer the same needs in many ways",
@@ -144,7 +149,8 @@
     }
    ],
    "art": "Three houses side by side: a bamboo house on stilts, a round mud house with thick thatch, and a laterite house with a tiled sloping roof.",
-   "context": "This card gives the fourth characteristic and the caution that goes with it."
+   "context": "This card gives the fourth characteristic and the caution that goes with it.",
+   "tier": "opt"
   },
   {
    "concept": "Heritage is the part of culture and nature that people choose to guard and pass on",
@@ -166,7 +172,8 @@
     }
    ],
    "art": "A deep stepwell with carved walls, half in shadow, with a small figure on the steps for scale.",
-   "context": "This card separates heritage from culture and shows that heritage is chosen."
+   "context": "This card separates heritage from culture and shows that heritage is chosen.",
+   "tier": "req"
   },
   {
    "concept": "Monuments on the map: a tour through the states",
@@ -181,7 +188,8 @@
    "perspectives": [],
    "one_view": "Where each monument stands is a matter of record. Whose monuments get counted is argued in the next card.",
    "art": "An outline map of India with small drawings of a dozen monuments placed in their states and joined to name labels.",
-   "context": "This card names monuments state by state for map work."
+   "context": "This card names monuments state by state for map work.",
+   "tier": "rec"
   },
   {
    "concept": "Whose monument is it? Rulers gave the orders, unnamed workers did the building, and ordinary people's past is the hardest to find",
@@ -207,7 +215,8 @@
     }
    ],
    "art": "A square archaeological trench with brick walls and a ring well exposed, and two diggers brushing soil from a pot.",
-   "context": "This card asks who is remembered and shows a live dispute about dating a site."
+   "context": "This card asks who is remembered and shows a live dispute about dating a site.",
+   "tier": "opt"
   },
   {
    "concept": "How nature damages monuments: water, salt, roots, heat and earthquakes",
@@ -221,7 +230,8 @@
    "perspectives": [],
    "one_view": "How weathering breaks stone is measured and agreed. What to do about it is argued in a later card.",
    "art": "A close view of a sea-facing carved wall, its figures worn smooth, with salt crust and a small fig seedling growing from a crack.",
-   "context": "This card lists the natural causes of damage, with Indian examples."
+   "context": "This card lists the natural causes of damage, with Indian examples.",
+   "tier": "req"
   },
   {
    "concept": "How people damage monuments: dirty air, crowds, scratching, theft, neglect and war",
@@ -243,7 +253,8 @@
     }
    ],
    "art": "A marble wall with one half clean and white and the other half yellowed, and a factory chimney far in the background.",
-   "context": "This card lists the damage people do, from a scratched name to war."
+   "context": "This card lists the damage people do, from a scratched name to war.",
+   "tier": "req"
   },
   {
    "concept": "Who protects monuments: the Archaeological Survey, the states, trusts, UNESCO and the people next door",
@@ -265,7 +276,8 @@
     }
    ],
    "art": "A blue metal 'Protected Monument' board in front of an old gateway, with a caretaker sweeping the steps beside it.",
-   "context": "This card names the protectors, from a national office to a neighbour."
+   "context": "This card names the protectors, from a national office to a neighbour.",
+   "tier": "opt"
   },
   {
    "concept": "Repair, rebuild or leave alone? Guardians disagree about what 'the real thing' is",
@@ -291,7 +303,8 @@
     }
    ],
    "art": "Two pictures side by side: a conservator filling a crack in an old stone pillar with a fine brush, and carpenters raising fresh pale timbers of a shrine beside its weathered twin.",
-   "context": "This card sets out a real disagreement among people who all want to protect heritage."
+   "context": "This card sets out a real disagreement among people who all want to protect heritage.",
+   "tier": "rec"
   },
   {
    "concept": "Intangible heritage lives in people: theatre, chanting, dance, craft and festivals",
@@ -313,7 +326,8 @@
     }
    ],
    "art": "A Kutiyattam actor in a tall headdress and painted green face, eyes wide, lit by a large bronze oil lamp, with a drummer at a big copper drum behind.",
-   "context": "This card introduces living heritage, with Kerala and Tamil examples first."
+   "context": "This card introduces living heritage, with Kerala and Tamil examples first.",
+   "tier": "rec"
   },
   {
    "concept": "Bearers: an art lives only in the people who carry it, and who may learn has been fought over",
@@ -339,7 +353,8 @@
     }
    ],
    "art": "A teacher seated on the floor showing a hand gesture to a mixed group of young students in a plain practice hall.",
-   "context": "This card shows that living heritage depends on its carriers, and tells a credit dispute plainly."
+   "context": "This card shows that living heritage depends on its carriers, and tells a credit dispute plainly.",
+   "tier": "rec"
   },
   {
    "concept": "Keeping something exactly: reciters and scribes invented checking rules",
@@ -361,7 +376,11 @@
     }
    ],
    "art": "Two boys and an elder reciting with their right hands marking the rhythm, and beside them a scribe scratching letters on a palm leaf with a metal stylus.",
-   "context": "This card explains how exact handing-down is possible, and what it cost."
+   "context": "This card explains how exact handing-down is possible, and what it cost.",
+   "tier": "opt",
+   "quiz": [
+    11
+   ]
   },
   {
    "concept": "Living heritage or museum piece? The same bronze means different things in a temple and in a glass case",
@@ -387,7 +406,8 @@
     }
    ],
    "art": "A bronze figure shown twice: garlanded and carried on a decorated platform by villagers, and alone on a stand behind glass under a spotlight.",
-   "context": "This card compares heritage in use with heritage on display, with one fair look at returned idols."
+   "context": "This card compares heritage in use with heritage on display, with one fair look at returned idols.",
+   "tier": "rec"
   },
   {
    "concept": "Natural heritage: trees, other animals, rivers and minerals that nobody made",
@@ -401,7 +421,8 @@
    "perspectives": [],
    "one_view": "What India's natural heritage holds is recorded by surveys and agreed. How to protect it is argued in the next cards and in the conservation lesson.",
    "art": "Four panels: an old banyan with hanging roots, an elephant mother and calf, a wide river with a dolphin's back showing, and a cut rock face with a seam of ore.",
-   "context": "This card describes natural heritage under the four heads of trees, animals, rivers and minerals."
+   "context": "This card describes natural heritage under the four heads of trees, animals, rivers and minerals.",
+   "tier": "opt"
   },
   {
    "concept": "Natural and cultural heritage are tied together",
@@ -423,7 +444,8 @@
     }
    ],
    "art": "A snow peak rising above forest, with prayer flags on a ridge in the foreground and terraced fields below.",
-   "context": "This card shows that the two kinds of heritage cannot really be separated."
+   "context": "This card shows that the two kinds of heritage cannot really be separated.",
+   "tier": "opt"
   },
   {
    "concept": "Why conserve heritage? Four reasons that do not always agree",
@@ -449,7 +471,8 @@
     }
    ],
    "art": "A balance scale with a camera and a cash box on one pan and a small shrine, a tree and a child on the other.",
-   "context": "This card gives the reasons for conserving and shows where they clash."
+   "context": "This card gives the reasons for conserving and shows where they clash.",
+   "tier": "rec"
   },
   {
    "concept": "Should everything old be kept? Some inherited ways hurt people",
@@ -471,7 +494,8 @@
     }
    ],
    "art": "An old brass trunk open on a floor, with a child and an elder woman sorting its contents into two piles and holding one object between them, undecided.",
-   "context": "This card says plainly that heritage has to be chosen, and gives questions for choosing."
+   "context": "This card says plainly that heritage has to be chosen, and gives questions for choosing.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -2571,7 +2595,8 @@
    ],
    "a": 3,
    "why": "A fair test changes one thing and keeps the rest the same. The look time and the row counts both changed.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 16
   },
   {
    "t": "mcq",

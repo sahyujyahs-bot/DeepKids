@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "That heat travels in these three ways is agreed and measured. How scientists came to tell them apart, and where they still disagree, comes in later cards.",
    "art": "A steel tumbler of hot tea on a table with three kinds of arrow: short arrows down into the table, curling arrows rising from the top, and straight wavy arrows going out all round.",
-   "context": "This card sets the scene: three ways of heat travel, usually all working at once."
+   "context": "This card sets the scene: three ways of heat travel, usually all working at once.",
+   "tier": "req"
   },
   {
    "concept": "The bigger the temperature difference, the faster heat moves",
@@ -58,7 +59,8 @@
     }
    ],
    "art": "A graph of tea temperature against time: a curve falling steeply at first and then flattening towards a dotted line marked 'room temperature'.",
-   "context": "This card gives the first thing that sets the pace of heat: the size of the temperature difference."
+   "context": "This card gives the first thing that sets the pace of heat: the size of the temperature difference.",
+   "tier": "req"
   },
   {
    "concept": "Conduction with particles: jiggling is passed from neighbour to neighbour",
@@ -73,7 +75,8 @@
    "perspectives": [],
    "one_view": "The particle account of conduction is agreed. Its exceptions in very small things are in the card on heat in tiny wires and sheets.",
    "art": "A row of particles joined by springs, the left ones shaking hard and the shaking fading towards the right, with an arrow marked 'heat' along the row.",
-   "context": "This card explains conduction as a hand-to-hand passing of movement, and why it needs matter."
+   "context": "This card explains conduction as a hand-to-hand passing of movement, and why it needs matter.",
+   "tier": "req"
   },
   {
    "concept": "Convection: a moving liquid or gas carries heat along with it",
@@ -88,7 +91,8 @@
    "perspectives": [],
    "one_view": "How convection works is agreed. Why hot fluid rises is tested in the Class 4 lesson on heat on the move.",
    "art": "Two pots of hot liquid: one with slow looping arrows marked 'natural', one with a spoon and fast swirling arrows marked 'forced'.",
-   "context": "This card separates heat carried by a travelling fluid from heat passed through a still material, and shows that we can speed convection up."
+   "context": "This card separates heat carried by a travelling fluid from heat passed through a still material, and shows that we can speed convection up.",
+   "tier": "req"
   },
   {
    "concept": "Every surface in air or water wears a thin layer of nearly still fluid, and that layer is an insulator",
@@ -103,7 +107,8 @@
    "perspectives": [],
    "one_view": "The still layer at a surface is measured in wind tunnels and water tanks, and engineers use it in every design that heats or cools.",
    "art": "A close-up of skin with three bands of air above it: a thin band with no arrows, a band with short arrows, a band with long arrows, and a fan making the first band thinner.",
-   "context": "This card explains why moving air or water takes heat faster: it thins the still layer that heat must cross by conduction."
+   "context": "This card explains why moving air or water takes heat faster: it thins the still layer that heat must cross by conduction.",
+   "tier": "rec"
   },
   {
    "concept": "Same temperature, different pace: water takes heat from you far faster than air does",
@@ -119,7 +124,8 @@
    "perspectives": [],
    "one_view": "These are measured properties of water and air. No other scientific account is in use.",
    "art": "Two thermometers both reading 28 degrees, one in a bowl of air and one in a bowl of water, with a large ice cube in the air bowl and a small, nearly gone ice cube in the water bowl.",
-   "context": "This card gives the result of the Ice Cube Race: the path sets the pace of heat."
+   "context": "This card gives the result of the Ice Cube Race: the path sets the pace of heat.",
+   "tier": "rec"
   },
   {
    "concept": "Radiation: heat that travels as invisible light called infrared",
@@ -142,7 +148,8 @@
     }
    ],
    "art": "A prism throwing a rainbow onto a table with a row of thermometers, one in each colour and one beyond the red in the dark, the last one reading highest.",
-   "context": "This card names the third way of heat travel and tells how invisible heat rays were found."
+   "context": "This card names the third way of heat travel and tells how invisible heat rays were found.",
+   "tier": "req"
   },
   {
    "concept": "Every object sends out heat rays all the time, and a hotter object sends far more",
@@ -157,7 +164,8 @@
    "perspectives": [],
    "one_view": "That all bodies radiate, and how the amount grows with temperature, has been measured since the 1870s and is agreed.",
    "art": "A dark room in thermal-camera colours: a bright child, a fairly bright tumbler of tea, a dim wall and a darker ice cube, each with small wavy arrows going out.",
-   "context": "This card shows that radiation is not special to the Sun or a fire: everything radiates, always."
+   "context": "This card shows that radiation is not special to the Sun or a fire: everything radiates, always.",
+   "tier": "req"
   },
   {
    "concept": "The colour of a glow tells the temperature, from a blacksmith's iron to a star",
@@ -172,7 +180,8 @@
    "perspectives": [],
    "one_view": "The link between colour and temperature is measured in laboratories and used across astronomy. It is not disputed.",
    "art": "A bar of iron drawn four times, grey, dull red, orange and white, with temperatures under each, and above them three stars coloured red, yellow-white and blue-white.",
-   "context": "This card shows that the kind of ray changes with temperature, which lets us read the temperature of things we can never touch."
+   "context": "This card shows that the kind of ray changes with temperature, which lets us read the temperature of things we can never touch.",
+   "tier": "opt"
   },
   {
    "concept": "Why the Sun's heat can cross empty space",
@@ -195,7 +204,8 @@
     }
    ],
    "art": "The Sun on the left, the Earth on the right, a long dark gap between with wavy arrows crossing it, labelled '15 crore kilometres, about 8 minutes', and a dark pot on Earth where the arrows end.",
-   "context": "This card answers the question in the lesson's title: only radiation can cross a vacuum, and the rays turn into heat where they land."
+   "context": "This card answers the question in the lesson's title: only radiation can cross a vacuum, and the rays turn into heat where they land.",
+   "tier": "rec"
   },
   {
    "concept": "In space, radiation is the only way to lose heat, so the sunlit side is very hot and the shade is very cold",
@@ -210,7 +220,8 @@
    "perspectives": [],
    "one_view": "These are direct measurements from spacecraft and the working practice of space engineers.",
    "art": "A Moon lander with a thin probe pushed into grey soil, a scale beside it marked '+50 at the top' and '-10 at 8 cm', and a satellite above wrapped in gold foil with flat radiator panels.",
-   "context": "This card shows what heat does where conduction and convection are missing, with India's own measurement on the Moon."
+   "context": "This card shows what heat does where conduction and convection are missing, with India's own measurement on the Moon.",
+   "tier": "opt"
   },
   {
    "concept": "Heat in equals heat out: the Earth's temperature is a balance, and some gases shift it",
@@ -237,7 +248,8 @@
     }
    ],
    "art": "The Earth with yellow arrows of sunlight coming in through a thin layer of air, red wavy arrows of infrared going up, and some of the red arrows turned back down by small gas molecules.",
-   "context": "This card applies 'only radiation crosses space' to the whole planet, and shows how a gas can change the balance."
+   "context": "This card applies 'only radiation crosses space' to the whole planet, and shows how a gas can change the balance.",
+   "tier": "rec"
   },
   {
    "concept": "A clear night is colder than a cloudy night, because the ground radiates to the open sky",
@@ -253,7 +265,8 @@
    "perspectives": [],
    "one_view": "Night cooling by radiation to the sky is measured by weather offices and is not disputed.",
    "art": "Two night scenes side by side: a clear starry sky with long red wavy arrows leaving a frosted field, and a cloudy sky with the arrows turned back and no frost.",
-   "context": "This card brings radiation home: the open sky is a cold place that the ground loses heat to."
+   "context": "This card brings radiation home: the open sky is a cold place that the ground loses heat to.",
+   "tier": "rec"
   },
   {
    "concept": "Insulation means slowing the right way of travel, so name the way before you choose the material",
@@ -268,7 +281,8 @@
    "perspectives": [],
    "one_view": "Which barrier slows which way of heat travel is settled engineering. The arguments are about cost and about which houses suit which climate, and those are in the lesson on conductors and insulators.",
    "art": "A table with three rows: a quilt with tiny trapped air pockets, a sheet of foil bouncing wavy arrows back, and a double wall with nothing between, each row labelled with the way it slows.",
-   "context": "This card turns the three ways into a rule for choosing insulation."
+   "context": "This card turns the three ways into a rule for choosing insulation.",
+   "tier": "req"
   },
   {
    "concept": "Evaporation carries heat too, so 'three ways' is not the whole list",
@@ -291,7 +305,8 @@
     }
    ],
    "art": "A split picture: a sweating runner with water molecules leaving the skin carrying small energy stars, and a tall monsoon cloud over the sea with the same stars released inside it.",
-   "context": "This card questions the tidy list of three by adding the heat that water carries when it changes state."
+   "context": "This card questions the tidy list of three by adding the heat that water carries when it changes state.",
+   "tier": "opt"
   },
   {
    "concept": "Do termite mounds work as air conditioners? Scientists have changed their answer more than once",
@@ -317,7 +332,8 @@
     }
    ],
    "art": "A cut-away termite mound with a thick centre and thin outer flutes, arrows going up the flutes on a sunny side panel and down the flutes on a night side panel.",
-   "context": "This card shows a living example of heat-driven flow that scientists are still measuring and arguing about."
+   "context": "This card shows a living example of heat-driven flow that scientists are still measuring and arguing about.",
+   "tier": "rec"
   },
   {
    "concept": "Lord Kelvin worked out the Earth's age from cooling by conduction, and his own assistant spotted what he had missed",
@@ -343,7 +359,8 @@
     }
    ],
    "art": "A cut-away Earth drawn twice: once solid with short arrows of conduction near the surface, once with slow looping convection arrows deep inside, and a small figure at a desk doing sums beside each.",
-   "context": "This card shows that choosing the wrong way of heat travel can put a calculation wrong by a factor of a hundred."
+   "context": "This card shows that choosing the wrong way of heat travel can put a calculation wrong by a factor of a hundred.",
+   "tier": "opt"
   },
   {
    "concept": "The glow of hot things could not be explained until energy was counted in packets",
@@ -365,7 +382,8 @@
     }
    ],
    "art": "A glowing oven door with a small hole, a hill-shaped graph of 'how much light' against 'colour' above it, and a hand writing sums on a page addressed with the words 'Dhaka, 1924'.",
-   "context": "This card shows that the everyday glow of a hot thing led to quantum physics, with a decisive step taken by an Indian physicist."
+   "context": "This card shows that the everyday glow of a hot thing led to quantum physics, with a decisive step taken by an Indian physicist.",
+   "tier": "opt"
   },
   {
    "concept": "In very small and very pure things, heat does not follow the usual rule of conduction",
@@ -387,7 +405,8 @@
     }
    ],
    "art": "A thick metal bar with heat seeping along it as a smooth fading colour, beside a hair-thin wire with heat shooting along it as a single bright pulse.",
-   "context": "This card says honestly where the simple picture of conduction stops working, and that the science there is unfinished."
+   "context": "This card says honestly where the simple picture of conduction stops working, and that the science there is unfinished.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -59,7 +59,8 @@
    ],
    "perspectives": [],
    "context": "This card says that every kind of animal has young, humans included.",
-   "art": "A circle of animal families: a cow with a calf, a hen with chicks, a frog with tadpoles, and a human mother holding a baby."
+   "art": "A circle of animal families: a cow with a calf, a hen with chicks, a frog with tadpoles, and a human mother holding a baby.",
+   "tier": "req"
   },
   {
    "concept": "Some young look like their parents, and some do not",
@@ -73,7 +74,8 @@
    ],
    "perspectives": [],
    "context": "This card says that some babies look like their parents and some do not.",
-   "art": "Two rows: a kitten next to a cat and a calf next to a cow on top, and a tadpole next to a frog and a caterpillar next to a butterfly below."
+   "art": "Two rows: a kitten next to a cat and a calf next to a cow on top, and a tadpole next to a frog and a caterpillar next to a butterfly below.",
+   "tier": "req"
   },
   {
    "concept": "A baby is shaped differently from a grown-up",
@@ -87,7 +89,8 @@
    ],
    "perspectives": [],
    "context": "This card says how a baby's shape changes as they grow up.",
-   "art": "A baby, a child of 6 and a grown-up woman standing in a row, each with paper head strips stacked beside them to show how many heads tall they are."
+   "art": "A baby, a child of 6 and a grown-up woman standing in a row, each with paper head strips stacked beside them to show how many heads tall they are.",
+   "tier": "rec"
   },
   {
    "concept": "How animal parents care for their young",
@@ -109,7 +112,8 @@
     }
    ],
    "context": "This card says how animal parents look after their young.",
-   "art": "An elephant herd walking together, with a small calf in the middle, close to the legs of the mother and the aunts."
+   "art": "An elephant herd walking together, with a small calf in the middle, close to the legs of the mother and the aunts.",
+   "tier": "rec"
   }
  ],
  "agreed": [

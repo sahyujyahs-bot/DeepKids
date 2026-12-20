@@ -71,7 +71,8 @@
    ],
    "perspectives": [],
    "context": "This card is about features that come from your parents, through genes.",
-   "art": "A girl looking into a mirror, with small pictures of her mother's dimple and her father's eyes beside her reflection."
+   "art": "A girl looking into a mirror, with small pictures of her mother's dimple and her father's eyes beside her reflection.",
+   "tier": "req"
   },
   {
    "concept": "Skills we learn",
@@ -85,7 +86,8 @@
    ],
    "perspectives": [],
    "context": "This card is about skills: things you can do because you practised them.",
-   "art": "Three small scenes: a girl on a cycle with her sister holding the seat, a boy swimming with a teacher, a girl singing with her aunt."
+   "art": "Three small scenes: a girl on a cycle with her sister holding the seat, a boy swimming with a teacher, a girl singing with her aunt.",
+   "tier": "req"
   },
   {
    "concept": "Many things are a bit of both",
@@ -99,7 +101,8 @@
    ],
    "perspectives": [],
    "context": "This card is about features that come partly from genes and partly from how a being lives.",
-   "art": "A wall chart of a child's height, with pencil marks at different ages, beside a plate of idli, sambar and a banana."
+   "art": "A wall chart of a child's height, with pencil marks at different ages, beside a plate of idli, sambar and a banana.",
+   "tier": "rec"
   },
   {
    "concept": "A skill is not passed on at birth",
@@ -113,7 +116,8 @@
    ],
    "perspectives": [],
    "context": "This card says why a parent's skills do not come to a baby at birth, and how skills travel instead.",
-   "art": "A grandmother teaching two girls to draw a kolam on a doorstep, one girl her granddaughter and one a neighbour in a school uniform."
+   "art": "A grandmother teaching two girls to draw a kolam on a doorstep, one girl her granddaughter and one a neighbour in a school uniform.",
+   "tier": "rec"
   },
   {
    "concept": "Other animals, and plants, learn too",
@@ -135,7 +139,8 @@
     }
    ],
    "context": "This card is about learning in other animals and in plants.",
-   "art": "A zebra finch father singing on a perch with a young finch listening beside him, and a touch-me-not plant with open leaves in a pot below."
+   "art": "A zebra finch father singing on a perch with a young finch listening beside him, and a touch-me-not plant with open leaves in a pot below.",
+   "tier": "rec"
   }
  ],
  "agreed": [

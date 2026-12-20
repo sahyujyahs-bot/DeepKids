@@ -120,7 +120,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away of a finger muscle with a small fuel tank inside the muscle cells emptying, and a red blood vessel beside it bringing oxygen dots in.",
-   "context": "This card says what a muscle uses when it works, and what blood does while the muscle rests."
+   "context": "This card says what a muscle uses when it works, and what blood does while the muscle rests.",
+   "tier": "req"
   },
   {
    "concept": "Why muscles get tired: two answers",
@@ -141,7 +142,8 @@
     }
    ],
    "art": "Two pictures side by side: on the left, a muscle with an almost empty fuel tank, and on the right, a brain with a small hand on a brake lever.",
-   "context": "This card is about a question scientists still argue about: what exactly makes a muscle tired."
+   "context": "This card is about a question scientists still argue about: what exactly makes a muscle tired.",
+   "tier": "req"
   },
   {
    "concept": "How exercise makes a body stronger",
@@ -155,7 +157,8 @@
    ],
    "perspectives": [],
    "art": "Three panels: a girl skipping (stamina), a boy carrying a bucket up stairs (strength), and a girl stretching on a mat (flexibility).",
-   "context": "This card is about what exercise does to your body when you do it often, over weeks and months."
+   "context": "This card is about what exercise does to your body when you do it often, over weeks and months.",
+   "tier": "req"
   },
   {
    "concept": "Staying active, in body and mind",
@@ -168,7 +171,8 @@
    ],
    "perspectives": [],
    "art": "A park at sunrise: an elder walking slowly, two old friends playing chess on a bench, and a child skipping nearby.",
-   "context": "This card says that being active is good for the mind too, and that every body can stay active in its own way."
+   "context": "This card says that being active is good for the mind too, and that every body can stay active in its own way.",
+   "tier": "rec"
   },
   {
    "concept": "Yoga",
@@ -182,7 +186,8 @@
    ],
    "perspectives": [],
    "art": "A family doing yoga on mats on a small balcony in the morning, a grandmother in tree pose, a child in cobra pose.",
-   "context": "This card says what yoga is, where it comes from, and what it does for the body."
+   "context": "This card says what yoga is, where it comes from, and what it does for the body.",
+   "tier": "rec"
   },
   {
    "concept": "Yoga and posture",
@@ -195,7 +200,8 @@
    ],
    "perspectives": [],
    "art": "Two children at desks: one slouching, one sitting tall with a straight back.",
-   "context": "This card says how yoga helps the way you hold your body."
+   "context": "This card says how yoga helps the way you hold your body.",
+   "tier": "rec"
   },
   {
    "concept": "Deep breathing",
@@ -209,7 +215,8 @@
    ],
    "perspectives": [],
    "art": "A child sitting cross-legged with a hand on the belly, a small arrow showing the belly rising as the air goes in.",
-   "context": "This card says how to do deep breathing and what it helps with."
+   "context": "This card says how to do deep breathing and what it helps with.",
+   "tier": "rec"
   },
   {
    "concept": "What happens while you sleep",
@@ -223,7 +230,8 @@
    ],
    "perspectives": [],
    "art": "A sleeping child with a simple wave line above her, slow and big for deep sleep, then quick and small for dreaming sleep.",
-   "context": "This card says what the body and brain do during a night's sleep."
+   "context": "This card says what the body and brain do during a night's sleep.",
+   "tier": "rec"
   },
   {
    "concept": "Why do we sleep at all?",
@@ -248,7 +256,8 @@
     }
    ],
    "art": "A sleeping fruit fly, a dolphin with one eye open, and a frigatebird gliding over the sea, each with a small moon above.",
-   "context": "This card is about a question nobody has fully answered: why animals need to sleep at all."
+   "context": "This card is about a question nobody has fully answered: why animals need to sleep at all.",
+   "tier": "opt"
   },
   {
    "concept": "Why you are taller in the morning",
@@ -261,7 +270,8 @@
    ],
    "perspectives": [],
    "art": "Two pencil marks on a wall beside a child, one labelled night and one a little higher labelled morning.",
-   "context": "This card explains a surprising fact about rest: lying down at night makes you a little taller."
+   "context": "This card explains a surprising fact about rest: lying down at night makes you a little taller.",
+   "tier": "rec"
   }
  ],
  "agreed": [

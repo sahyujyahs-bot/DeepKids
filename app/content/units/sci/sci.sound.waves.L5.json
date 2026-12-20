@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "That every sound starts with something vibrating is measured and agreed. Nobody has found a sound without a vibration behind it.",
    "art": "A rubber band stretched between two fingers, drawn three times: at rest, pulled to one side, and as a blur moving between two dotted outlines.",
-   "context": "This card starts the lesson with the simplest thing: the shake that every sound begins with."
+   "context": "This card starts the lesson with the simplest thing: the shake that every sound begins with.",
+   "tier": "req"
   },
   {
    "concept": "A wave is a shake handed along, and the medium is what hands it along",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "That sound is a wave handed on by a medium is measured and agreed. Waves that need no medium at all, such as light, come later in this lesson.",
    "art": "A queue of children passing a nudge from the back to the front, and below it a row of dots for air passing a push from a rubber band to an ear.",
-   "context": "This card says what a wave is and what a medium is, so that both words can be used in every later card."
+   "context": "This card says what a wave is and what a medium is, so that both words can be used in every later card.",
+   "tier": "req"
   },
   {
    "concept": "Amplitude is how big the shake is",
@@ -65,7 +67,8 @@
    "perspectives": [],
    "one_view": "Amplitude is a measured size and is agreed. How loud a sound seems also depends on the ear that hears it, which the lesson on volume and pitch takes up.",
    "art": "Two wavy lines of the same spacing, one low and marked 'soft', one tall and marked 'loud', with a double arrow showing the height from the middle line to the top.",
-   "context": "This card gives the first measure of a wave: the size of its shake."
+   "context": "This card gives the first measure of a wave: the size of its shake.",
+   "tier": "req"
   },
   {
    "concept": "Frequency is how many shakes happen each second, and pitch follows it",
@@ -80,7 +83,8 @@
    "perspectives": [],
    "one_view": "Frequency is counted and agreed. Pitch is what a listener hears, so the two are close and are not the same thing.",
    "art": "Two rubber bands side by side: a short tight one with many small wiggles marked 'high pitch', a long loose one with few wide wiggles marked 'low pitch', and a one-second stopwatch above.",
-   "context": "This card gives the second measure of a wave, how often it shakes, and ties it to what we hear as high and low."
+   "context": "This card gives the second measure of a wave, how often it shakes, and ties it to what we hear as high and low.",
+   "tier": "req"
   },
   {
    "concept": "Wavelength: how long one wave is, crest to crest",
@@ -95,7 +99,8 @@
    "perspectives": [],
    "one_view": "Wavelength is a measured distance and is agreed. For sound, nobody can see the squeezed places with the eye. Special instruments and cameras can show them.",
    "art": "A side view of ripples with a ruler laid from one crest to the next, and below it a row of dots for air, bunched and thinned in turn, with the same ruler from one bunch to the next.",
-   "context": "This card gives the third measure of a wave, its length, for water that we can see and for sound that we cannot."
+   "context": "This card gives the third measure of a wave, its length, for water that we can see and for sound that we cannot.",
+   "tier": "req"
   },
   {
    "concept": "Speed is how far a crest travels each second, and one sum joins speed, frequency and wavelength",
@@ -110,7 +115,8 @@
    "perspectives": [],
    "one_view": "That speed equals frequency times wavelength follows from counting crests, and it is measured for every steady wave. What sets each of the three numbers differs from wave to wave, and the later cards take that up.",
    "art": "A gate post with evenly spaced crests moving past it, a counter above the post reading '440 each second', a ruler between two crests reading '0.78 m', and an arrow reading '343 m each second'.",
-   "context": "This card joins frequency, wavelength and speed in the one sum the lesson is built on."
+   "context": "This card joins frequency, wavelength and speed in the one sum the lesson is built on.",
+   "tier": "req"
   },
   {
    "concept": "Know any two of the three numbers, and you can find the third",
@@ -125,7 +131,8 @@
    "perspectives": [],
    "one_view": "These are three ways of writing one measured rule. No scientist disputes them.",
    "art": "A triangle with 'speed' at the top and 'frequency' and 'wavelength' at the bottom, with a mridangam on one side and a boat on a swell on the other.",
-   "context": "This card shows how to use the sum in all three directions, with a drum note and a sea wave."
+   "context": "This card shows how to use the sum in all three directions, with a drum note and a sea wave.",
+   "tier": "req"
   },
   {
    "concept": "A tube open at both ends rings with a wave about twice as long as the tube",
@@ -140,7 +147,8 @@
    "perspectives": [],
    "one_view": "That an open tube rings at about twice its length is measured and agreed. The small extra at the ends is a known correction, studied by physicists such as Lord Rayleigh in the 1800s CE. Its exact size depends on the tube.",
    "art": "A kitchen-roll tube with one long gentle wave drawn inside it and reaching a little past each end, a ruler along the tube, and a phone beside it showing '520 Hz'.",
-   "context": "This card gives the way to catch a wavelength at home, which the main test of the lesson uses."
+   "context": "This card gives the way to catch a wavelength at home, which the main test of the lesson uses.",
+   "tier": "rec"
   },
   {
    "concept": "In air every pitch travels at the same speed, so a higher note must have a shorter wave",
@@ -155,7 +163,8 @@
    "perspectives": [],
    "one_view": "That all pitches share one speed in air is measured to high accuracy. The tiny exceptions, at very high pitch or in damp air, are too small to notice at home.",
    "art": "A bus with one long wave above it marked '20 Hz', and a fingertip with one tiny wave above it marked '20,000 Hz', both with arrows of the same length marked '343 m each second'.",
-   "context": "This card shows what the air decides (the speed) and what follows for the lengths of low and high notes."
+   "context": "This card shows what the air decides (the speed) and what follows for the lengths of low and high notes.",
+   "tier": "req"
   },
   {
    "concept": "Light and radio are waves that need no medium, and the same sum works for them",
@@ -178,7 +187,8 @@
     }
    ],
    "art": "A magnet pulling a pin and a comb pulling paper scraps on the left, and on the right a wavy line leaving the Sun and crossing dark space to the Earth, marked '300 million metres each second'.",
-   "context": "This card introduces waves that need no medium, and checks that the sum still holds for them."
+   "context": "This card introduces waves that need no medium, and checks that the sum still holds for them.",
+   "tier": "opt"
   },
   {
    "concept": "Ears and eyes each catch only a small window of the waves around us",
@@ -193,7 +203,8 @@
    "perspectives": [],
    "one_view": "The ranges of human hearing and sight are measured and agreed. What it is like for a bee to see ultraviolet, or for an elephant to hear a rumble, is not known.",
    "art": "A long band marked with wave lengths from very long to very short, with one small bracket marked 'people hear', another marked 'people see', and brackets for a bee, an elephant and a pit viper placed outside them.",
-   "context": "This card compares the range of waves that ears and eyes can catch, and shows that other animals catch different ranges."
+   "context": "This card compares the range of waves that ears and eyes can catch, and shows that other animals catch different ranges.",
+   "tier": "opt"
   },
   {
    "concept": "When a wave enters a new material, its frequency stays and its wavelength changes",
@@ -208,7 +219,8 @@
    "perspectives": [],
    "one_view": "That frequency is kept across a border follows from counting crests, and it is measured. No scientist disputes it.",
    "art": "A speaker beside a pool sending short waves through the air to the water surface, and the same waves stretched much longer under the water, with '440 each second' written on both sides.",
-   "context": "This card shows which of the three numbers belongs to the source and which belongs to the material."
+   "context": "This card shows which of the three numbers belongs to the source and which belongs to the material.",
+   "tier": "rec"
   },
   {
    "concept": "Light does the same: in glass it slows, its wavelength shrinks, and its colour stays",
@@ -223,7 +235,8 @@
    "perspectives": [],
    "one_view": "That light slows in glass and keeps its frequency is measured. People once argued about whether light speeds up or slows down in glass, and that argument is told in how we found out.",
    "art": "A red beam entering a glass block at a slant and bending, with the crests drawn closer together inside the glass and the beam the same red on both sides.",
-   "context": "This card repeats the crossing with light, and shows that colour goes with frequency."
+   "context": "This card repeats the crossing with light, and shows that colour goes with frequency.",
+   "tier": "rec"
   },
   {
    "concept": "A wave spreads round a corner when the gap is about as wide as the wave",
@@ -246,7 +259,8 @@
     }
    ],
    "art": "A top view of a doorway: long sound waves fanning out widely into the next room, and thin straight light rays passing through to make a sharp-edged patch on the floor.",
-   "context": "This card explains hearing round a corner by comparing the size of a wave with the size of a gap."
+   "context": "This card explains hearing round a corner by comparing the size of a wave with the size of a gap.",
+   "tier": "rec"
   },
   {
    "concept": "A hole much smaller than a wave stops the wave",
@@ -261,7 +275,8 @@
    "perspectives": [],
    "one_view": "That a metal mesh stops waves longer than its holes and passes shorter ones is measured, and engineers use it every day.",
    "art": "A close-up of a microwave oven door mesh, with one fat wave much bigger than a hole bouncing back, and thin light rays passing straight through the holes to an eye.",
-   "context": "This card shows the other side of the gap rule: a hole far smaller than the wave blocks it."
+   "context": "This card shows the other side of the gap rule: a hole far smaller than the wave blocks it.",
+   "tier": "opt"
   },
   {
    "concept": "A wave cannot show a thing much smaller than its own wavelength",
@@ -276,7 +291,8 @@
    "perspectives": [],
    "one_view": "That detail is limited by wavelength is measured and agreed. In 2014 CE Eric Betzig, Stefan Hell and William Moerner shared a Nobel Prize. They had found ways round the limit, using dyes that glow.",
    "art": "A bat with small waves bouncing off a moth and returning, beside a hand in a thick glove failing to feel the letters on a coin.",
-   "context": "This card explains why bats, scans and microscopes need short waves to show small things."
+   "context": "This card explains why bats, scans and microscopes need short waves to show small things.",
+   "tier": "rec"
   },
   {
    "concept": "In shallow water, the depth sets the speed of a water wave",
@@ -299,7 +315,8 @@
     }
    ],
    "art": "A cross-section of the sea from deep ocean to beach, with a long low wave marked '700 km an hour' over the deep part and a short tall wave marked 'slow' near the shore.",
-   "context": "This card turns to water waves, and gives the rule for long waves in shallow water."
+   "context": "This card turns to water waves, and gives the rule for long waves in shallow water.",
+   "tier": "rec"
   },
   {
    "concept": "In deep water, long waves travel faster than short ones, so a far storm's waves arrive sorted",
@@ -322,7 +339,8 @@
     }
    ],
    "art": "A map of the Indian Ocean with a storm in the far south and bands of swell travelling north to Kerala, the widely spaced bands in front and the closely spaced bands behind.",
-   "context": "This card gives the rule for waves in deep water and uses it to explain flooding on a calm day."
+   "context": "This card gives the rule for waves in deep water and uses it to explain flooding on a calm day.",
+   "tier": "opt"
   },
   {
    "concept": "Light waves shake sideways and can be filtered. Sound waves in air shake forward and back and cannot",
@@ -345,7 +363,8 @@
     }
    ],
    "art": "A rope passing through the upright bars of a gate: an up-and-down wave getting through, a side-to-side wave stopped. Beside it a spring toy with a squeeze running along its length.",
-   "context": "This card sorts waves by the direction of their shake, and shows a test that light passes and sound in air cannot."
+   "context": "This card sorts waves by the direction of their shake, and shows a test that light passes and sound in air cannot.",
+   "tier": "opt"
   },
   {
    "concept": "Light behaves as a wave in some tests and as a stream of packets in others",
@@ -376,7 +395,8 @@
     }
    ],
    "art": "On the left a wave passing two slits and making bands. On the right single dots landing on a screen and slowly building the same bands.",
-   "context": "This card brings in the one behaviour of light that a wave alone cannot explain, and the argument that followed."
+   "context": "This card brings in the one behaviour of light that a wave alone cannot explain, and the argument that followed.",
+   "tier": "rec"
   },
   {
    "concept": "Matter has a wavelength too: clear for an electron, far too small to notice for a cricket ball",
@@ -399,7 +419,8 @@
     }
    ],
    "art": "An electron drawn as a dot with a short wave around it beside a tiny crystal, and a cricket ball with a magnifying glass showing a wave far too small to draw.",
-   "context": "This card asks the opposite question to the one before: whether matter behaves as a wave."
+   "context": "This card asks the opposite question to the one before: whether matter behaves as a wave.",
+   "tier": "opt"
   },
   {
    "concept": "Is a traffic jam a wave? The word 'wave' has no agreed edge",
@@ -422,7 +443,8 @@
     }
    ],
    "art": "A top view of a ring road with cars spaced evenly except for one bunched patch, a red arrow showing the patch moving backwards and small arrows showing every car moving forwards.",
-   "context": "This card ends the ladder by asking where the word 'wave' stops, which nobody has settled."
+   "context": "This card ends the ladder by asking where the word 'wave' stops, which nobody has settled.",
+   "tier": "opt"
   }
  ],
  "agreed": [

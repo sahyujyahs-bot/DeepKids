@@ -126,7 +126,8 @@
     "Fat from groundnut oil is cut into smaller units called fatty acids."
    ],
    "perspectives": [],
-   "art": "A long chain of beads on the left being cut by scissors into single beads, and the single beads passing through a wall on the right."
+   "art": "A long chain of beads on the left being cut by scissors into single beads, and the single beads passing through a wall on the right.",
+   "tier": "req"
   },
   {
    "concept": "Water in digestion, and in removing wastes",
@@ -138,7 +139,8 @@
     "A dry biscuit must be wetted with saliva before the juices of the gut can work on it."
    ],
    "perspectives": [],
-   "art": "A glass of water beside a row of sugar cubes in a gut, with the sugar melting into the water and flowing into a blood vessel."
+   "art": "A glass of water beside a row of sugar cubes in a gut, with the sugar melting into the water and flowing into a blood vessel.",
+   "tier": "rec"
   },
   {
    "concept": "The mouth: teeth, saliva and the bolus",
@@ -151,7 +153,8 @@
     "Your mouth waters when you smell lemon pickle, before you eat any."
    ],
    "perspectives": [],
-   "art": "A side view of a mouth with the front teeth cutting a piece of food and drops of saliva falling on it."
+   "art": "A side view of a mouth with the front teeth cutting a piece of food and drops of saliva falling on it.",
+   "tier": "req"
   },
   {
    "concept": "Swallowing and peristalsis",
@@ -164,7 +167,8 @@
     "A snake moves a whole egg along the body by squeezing behind it."
    ],
    "perspectives": [],
-   "art": "A tube drawn three times, with a lump of food further along each time and the tube pinched narrow just behind the lump."
+   "art": "A tube drawn three times, with a lump of food further along each time and the tube pinched narrow just behind the lump.",
+   "tier": "rec"
   },
   {
    "concept": "The stomach: store, churn, add acid, let out slowly",
@@ -177,7 +181,8 @@
     "A stomach growls when its muscles squeeze gas and liquid along."
    ],
    "perspectives": [],
-   "art": "A stomach cut open to show folds in its wall, a thick liquid inside, a closed ring at the top and a small opening at the bottom."
+   "art": "A stomach cut open to show folds in its wall, a thick liquid inside, a closed ring at the top and a small opening at the bottom.",
+   "tier": "req"
   },
   {
    "concept": "The small intestine: where most digestion happens",
@@ -190,7 +195,8 @@
     "A person whose stomach has been removed by surgeons can still digest food."
    ],
    "perspectives": [],
-   "art": "A stomach leading into a looped tube, with a liver and a small green bag above and a pancreas behind, joined to the tube by one small pipe."
+   "art": "A stomach leading into a looped tube, with a liver and a small green bag above and a pancreas behind, joined to the tube by one small pipe.",
+   "tier": "req"
   },
   {
    "concept": "Absorption: how digested food enters the blood",
@@ -203,7 +209,8 @@
     "A terry towel soaks up more water than a flat cloth, because its loops give it more surface."
    ],
    "perspectives": [],
-   "art": "A close view of three finger-shaped villi with red and blue blood vessels inside them and small dots moving from the gut into the vessels."
+   "art": "A close view of three finger-shaped villi with red and blue blood vessels inside them and small dots moving from the gut into the vessels.",
+   "tier": "rec"
   },
   {
    "concept": "The large intestine: water, bacteria and faeces",
@@ -216,7 +223,8 @@
     "Gas passed from the bottom is made mostly by gut bacteria."
    ],
    "perspectives": [],
-   "art": "A wide tube framing a belly on three sides, and a magnified circle beside the tube showing tiny rod-shaped bacteria."
+   "art": "A wide tube framing a belly on three sides, and a magnified circle beside the tube showing tiny rod-shaped bacteria.",
+   "tier": "rec"
   },
   {
    "concept": "The whole journey: how far and how long",
@@ -229,7 +237,8 @@
     "The small intestine makes up about three quarters of the length of the tube."
    ],
    "perspectives": [],
-   "art": "A long strip divided into four parts of different lengths, labelled oesophagus, stomach, small intestine and large intestine, with a clock above each part."
+   "art": "A long strip divided into four parts of different lengths, labelled oesophagus, stomach, small intestine and large intestine, with a clock above each part.",
+   "tier": "rec"
   },
   {
    "concept": "Who runs the food tube?",
@@ -242,7 +251,8 @@
     "You feel 'butterflies' in your belly before going on stage."
    ],
    "perspectives": [],
-   "art": "A piece of intestine with a fine net of nerve cells drawn in its wall, and one long nerve running up from it to a brain."
+   "art": "A piece of intestine with a fine net of nerve cells drawn in its wall, and one long nerve running up from it to a brain.",
+   "tier": "opt"
   },
   {
    "concept": "Do the microbes in your gut affect how you feel?",
@@ -263,7 +273,8 @@
      "explanation": "A mouse with no microbes at all is very unlike any human. Studies in people are small and often disagree. We do not yet know whether changing gut bacteria changes a person's mood."
     }
    ],
-   "art": "A mouse on one side and a child on the other, each with a small circle showing gut bacteria and a dotted line from the belly to the brain."
+   "art": "A mouse on one side and a child on the other, each with a small circle showing gut bacteria and a dotted line from the belly to the brain.",
+   "tier": "opt"
   }
  ],
  "agreed": [

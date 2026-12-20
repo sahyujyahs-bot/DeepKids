@@ -168,7 +168,8 @@
    ],
    "perspectives": [],
    "art": "A kitchen scene full of arrows: a hand pulling the fridge door, a thumb pushing a switch, fingers twisting a tap.",
-   "context": "This card explains the main idea of the whole unit: what a force is."
+   "context": "This card explains the main idea of the whole unit: what a force is.",
+   "tier": "req"
   },
   {
    "concept": "What forces do to moving things",
@@ -184,7 +185,8 @@
    ],
    "perspectives": [],
    "art": "A cricket ball's journey in four small panels, each with an arrow: bowled, hit, slowing on the grass, caught.",
-   "context": "This card follows one cricket ball to show the five jobs a force can do to a moving thing."
+   "context": "This card follows one cricket ball to show the five jobs a force can do to a moving thing.",
+   "tier": "req"
   },
   {
    "concept": "Every force points somewhere",
@@ -198,7 +200,8 @@
    ],
    "perspectives": [],
    "art": "A swing seen from the side twice: a hand pushing from behind with a forward arrow, then a hand pushing from the front with a backward arrow.",
-   "context": "This card shows that a force is not just strong or weak. It always points one way, and the way matters."
+   "context": "This card shows that a force is not just strong or weak. It always points one way, and the way matters.",
+   "tier": "req"
   },
   {
    "concept": "Drawing forces as arrows",
@@ -212,7 +215,8 @@
    ],
    "perspectives": [],
    "art": "A box with three arrows of different lengths pushing it, each labelled, and a small key: longer arrow, bigger force.",
-   "context": "This card teaches the three rules for drawing a force as an arrow. Arrows appear all through this lesson."
+   "context": "This card teaches the three rules for drawing a force as an arrow. Arrows appear all through this lesson.",
+   "tier": "rec"
   },
   {
    "concept": "Adding forces: when do they balance?",
@@ -226,7 +230,8 @@
    ],
    "perspectives": [],
    "art": "Two tug of war pictures: arrows of equal length and a still rope, then one long and one short arrow and the rope sliding.",
-   "context": "In a tug of war, two teams pull a rope in opposite directions. This card shows how to add up pulls with arrows to say which way the rope will go."
+   "context": "In a tug of war, two teams pull a rope in opposite directions. This card shows how to add up pulls with arrows to say which way the rope will go.",
+   "tier": "req"
   },
   {
    "concept": "Every push gets a push back",
@@ -240,7 +245,8 @@
    ],
    "perspectives": [],
    "art": "A child on a skateboard pushing a wall, two equal arrows: one on the wall pointing at it, one on the child pointing back.",
-   "context": "When you push something, does it push you? This card explains one of the most important rules in physics: forces come in pairs."
+   "context": "When you push something, does it push you? This card explains one of the most important rules in physics: forces come in pairs.",
+   "tier": "req"
   },
   {
    "concept": "Pushes and pulls from far away",
@@ -254,7 +260,8 @@
    ],
    "perspectives": [],
    "art": "Three panels: a magnet pulling a clip through paper, a balloon lifting bits of paper, and the Earth pulling the Moon with a faint dotted arrow.",
-   "context": "Can you push or pull something without touching it? This card is about forces that work across a gap."
+   "context": "Can you push or pull something without touching it? This card is about forces that work across a gap.",
+   "tier": "rec"
   },
   {
    "concept": "Some things can only pull: ropes and muscles",
@@ -268,7 +275,8 @@
    ],
    "perspectives": [],
    "art": "An arm in two positions, front muscle bunched and pulling when bent, back muscle bunched and pulling when straight.",
-   "context": "Can a rope push? Can your muscles? This card is about things that can only pull, and how the body works around that."
+   "context": "Can a rope push? Can your muscles? This card is about things that can only pull, and how the body works around that.",
+   "tier": "rec"
   },
   {
    "concept": "Plants and nature push and pull too",
@@ -282,7 +290,8 @@
    ],
    "perspectives": [],
    "art": "A peepal sapling splitting an old brick wall, with arrows showing the roots pushing outwards.",
-   "context": "Do only people and animals push and pull? This card shows that plants, water, wind and even whole continents do too."
+   "context": "Do only people and animals push and pull? This card shows that plants, water, wind and even whole continents do too.",
+   "tier": "opt"
   },
   {
    "concept": "Do things ever really touch?",
@@ -307,7 +316,8 @@
     }
    ],
    "art": "A four-step zoom: a palm on a wall, skin meeting plaster, two atoms, two electron clouds pushing apart labelled 'electric push'.",
-   "context": "This card zooms right down to atoms to ask a strange question: when you press on a wall, are you really touching it?"
+   "context": "This card zooms right down to atoms to ask a strange question: when you press on a wall, are you really touching it?",
+   "tier": "opt"
   },
   {
    "concept": "You pull the Earth too",
@@ -320,7 +330,8 @@
    ],
    "perspectives": [],
    "art": "A child mid-jump above a giant Earth, a long arrow from the Earth pulling the child down and an equal arrow from the child pulling the Earth up.",
-   "context": "Gravity pulls you down to the Earth. This card is about the surprising other half of that pull."
+   "context": "Gravity pulls you down to the Earth. This card is about the surprising other half of that pull.",
+   "tier": "rec"
   },
   {
    "concept": "Light can push",
@@ -333,7 +344,8 @@
    ],
    "perspectives": [],
    "art": "A comet passing the Sun, its tail always pointing away from the Sun, with small arrows of sunlight pushing it.",
-   "context": "Can light push things? This card is about the gentlest push there is. It pushes comet tails away from the Sun, and it can move a spacecraft that has a sail."
+   "context": "Can light push things? This card is about the gentlest push there is. It pushes comet tails away from the Sun, and it can move a spacecraft that has a sail.",
+   "tier": "opt"
   },
   {
    "concept": "Why does a thrown ball keep going?",
@@ -363,7 +375,8 @@
     }
    ],
    "art": "A timeline of four thinkers watching the same arrow fly from a bow, each with a speech bubble.",
-   "context": "When you throw a ball, nothing pushes it after it leaves your hand. This card tells how thinkers across the world tried to explain why it keeps going."
+   "context": "When you throw a ball, nothing pushes it after it leaves your hand. This card tells how thinkers across the world tried to explain why it keeps going.",
+   "tier": "opt"
   },
   {
    "concept": "What is a force, really?",
@@ -392,7 +405,8 @@
     }
    ],
    "art": "Two magnets pushing apart, with four thought bubbles above them showing an arrow, a question mark, a bent sheet of space, and tiny particles flying between.",
-   "context": "This card is about a question that science has not settled. Scientists can measure every push and pull, but they still argue about what a force really is."
+   "context": "This card is about a question that science has not settled. Scientists can measure every push and pull, but they still argue about what a force really is.",
+   "tier": "rec"
   }
  ],
  "agreed": [

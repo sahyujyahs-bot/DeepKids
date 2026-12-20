@@ -111,7 +111,8 @@
     }
    ],
    "art": "A zoomed-in water surface with particles drawn as dots, a few fast ones flying up out of it into the air.",
-   "context": "This card says what evaporation is and why it happens even when water is not boiling."
+   "context": "This card says what evaporation is and why it happens even when water is not boiling.",
+   "tier": "req"
   },
   {
    "concept": "Where the water goes",
@@ -133,7 +134,8 @@
     }
    ],
    "art": "A puddle with arrows rising into the air, the air drawn full of tiny dots, and a cold steel plate above it with drops forming.",
-   "context": "This card answers a puzzle: when a puddle dries, where does its water go?"
+   "context": "This card answers a puzzle: when a puddle dries, where does its water go?",
+   "tier": "req"
   },
   {
    "concept": "What condensation is",
@@ -156,7 +158,8 @@
     }
    ],
    "art": "A cold steel tumbler of ice water with drops on its outside, and dots in the air slowing down and joining into drops on its surface.",
-   "context": "This card says what condensation is, and why drops appear on cold things."
+   "context": "This card says what condensation is, and why drops appear on cold things.",
+   "tier": "req"
   },
   {
    "concept": "Leaving and landing back, at the same time",
@@ -178,7 +181,8 @@
     }
    ],
    "art": "Two boxes side by side, each with a wet cloth: the open one with many arrows going up and away and few coming back, the closed one with equal arrows up and down.",
-   "context": "This card explains the Closed Box Test: why the cloth in the closed box stayed wet."
+   "context": "This card explains the Closed Box Test: why the cloth in the closed box stayed wet.",
+   "tier": "rec"
   },
   {
    "concept": "What makes things dry faster",
@@ -201,7 +205,8 @@
     }
    ],
    "art": "Four drawings in a row: a sun, a fan blowing, a towel spread wide, and a dry desert wind, each with a cloth drying fast.",
-   "context": "This card lists what speeds up drying, and why each one works."
+   "context": "This card lists what speeds up drying, and why each one works.",
+   "tier": "rec"
   },
   {
    "concept": "Boiling, and the white cloud above a pan",
@@ -223,7 +228,8 @@
     }
    ],
    "art": "A kettle spout with a clear gap just in front of it, then a white cloud of drops, then clear air again, each part labelled.",
-   "context": "This card explains boiling, and what the white cloud above a boiling pan really is."
+   "context": "This card explains boiling, and what the white cloud above a boiling pan really is.",
+   "tier": "rec"
   },
   {
    "concept": "Dew and fog",
@@ -245,7 +251,8 @@
     }
    ],
    "art": "A clear starry night over a garden and a parked car, then the same scene at dawn with drops shining on the grass and the car roof.",
-   "context": "This card explains where dew and fog come from."
+   "context": "This card explains where dew and fog come from.",
+   "tier": "rec"
   },
   {
    "concept": "Living things that drink the fog",
@@ -267,7 +274,8 @@
     }
    ],
    "art": "A black beetle standing head-down on the top of an orange sand dune in morning fog, with water drops running down their back to their mouth.",
-   "context": "This card is about a beetle who lives where it almost never rains, and drinks the fog."
+   "context": "This card is about a beetle who lives where it almost never rains, and drinks the fog.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -65,7 +65,8 @@
    ],
    "perspectives": [],
    "context": "This card says what an animal is, and why you are one.",
-   "art": "A child and a cat sitting side by side on a doormat, both eating from a small steel bowl."
+   "art": "A child and a cat sitting side by side on a doormat, both eating from a small steel bowl.",
+   "tier": "req"
   },
   {
    "concept": "Every mouth fits a food",
@@ -79,7 +80,8 @@
    ],
    "perspectives": [],
    "context": "This card says what animals eat, and how a mouth fits the food.",
-   "art": "Four mouths side by side: a cow's flat grinding teeth, a gecko's tiny teeth, a pigeon's short beak and a child's teeth."
+   "art": "Four mouths side by side: a cow's flat grinding teeth, a gecko's tiny teeth, a pigeon's short beak and a child's teeth.",
+   "tier": "req"
   },
   {
    "concept": "Every animal has a home place",
@@ -93,7 +95,8 @@
    ],
    "perspectives": [],
    "context": "This card says where the animals in your home live, and why.",
-   "art": "A flat drawn like a doll's house: ants in a kitchen crack, a gecko behind a photo frame, a spider web in a corner, a pigeon on the ledge outside."
+   "art": "A flat drawn like a doll's house: ants in a kitchen crack, a gecko behind a photo frame, a spider web in a corner, a pigeon on the ledge outside.",
+   "tier": "rec"
   },
   {
    "concept": "Animals move in many ways",
@@ -107,7 +110,8 @@
    ],
    "perspectives": [],
    "context": "This card says how the animals around us move.",
-   "art": "A pigeon walking, a sparrow hopping, a gecko climbing a wall and an earthworm stretching, with little arrows showing how each one moves."
+   "art": "A pigeon walking, a sparrow hopping, a gecko climbing a wall and an earthworm stretching, with little arrows showing how each one moves.",
+   "tier": "rec"
   },
   {
    "concept": "Do the animals around us choose?",
@@ -129,7 +133,8 @@
     }
    ],
    "context": "This card asks if the animals in your home make choices.",
-   "art": "A gecko on a wall beside a glowing tube light, looking at a moth, with a small question mark above."
+   "art": "A gecko on a wall beside a glowing tube light, looking at a moth, with a small question mark above.",
+   "tier": "opt"
   }
  ],
  "agreed": [

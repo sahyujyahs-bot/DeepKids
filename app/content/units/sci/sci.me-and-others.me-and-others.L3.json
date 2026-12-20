@@ -101,7 +101,8 @@
    ],
    "perspectives": [],
    "art": "An auto-rickshaw from the side, with the view from the front seat and the view from the back seat shown in two small boxes.",
-   "context": "This card is about what a point of view means, for seeing and for thinking."
+   "context": "This card is about what a point of view means, for seeing and for thinking.",
+   "tier": "req"
   },
   {
    "concept": "Picturing what someone else sees",
@@ -115,7 +116,8 @@
    ],
    "perspectives": [],
    "art": "Two children facing each other across a table, each raising their right hand, with arrows showing the hands are on opposite sides of the table.",
-   "context": "This card is about the two steps in picturing another person's view. It goes with the Other Chair Test."
+   "context": "This card is about the two steps in picturing another person's view. It goes with the Other Chair Test.",
+   "tier": "req"
   },
   {
    "concept": "Knowing that others think different things",
@@ -129,7 +131,8 @@
    ],
    "perspectives": [],
    "art": "Two dolls on a table, one with a basket and one with a box, and a marble being moved from the basket to the box while the first doll is turned away.",
-   "context": "This card is about how children learn that other people can believe things that are not true. It goes with the Biscuit Box Surprise."
+   "context": "This card is about how children learn that other people can believe things that are not true. It goes with the Biscuit Box Surprise.",
+   "tier": "req"
   },
   {
    "concept": "Bodies differ in hidden ways",
@@ -149,7 +152,8 @@
     }
    ],
    "art": "A row of five children from one class: one writing left-handed, one squinting through a paper hole with the left eye, one looking at a red and green map with a puzzled face.",
-   "context": "This card is about the hidden ways bodies differ. It goes with the Dominant Eye Test."
+   "context": "This card is about the hidden ways bodies differ. It goes with the Dominant Eye Test.",
+   "tier": "rec"
   },
   {
    "concept": "What friends do",
@@ -163,7 +167,8 @@
    ],
    "perspectives": [],
    "art": "Two girls in school uniform sharing one umbrella in the rain on the way home.",
-   "context": "This card is about what scientists find friends do for each other."
+   "context": "This card is about what scientists find friends do for each other.",
+   "tier": "rec"
   },
   {
    "concept": "Living and working with differences",
@@ -186,7 +191,8 @@
     }
    ],
    "art": "Four children round a table, each holding one piece of a jigsaw map, fitting them together in the middle.",
-   "context": "This card is about what helps different people get on, and where scientists disagree."
+   "context": "This card is about what helps different people get on, and where scientists disagree.",
+   "tier": "rec"
   },
   {
    "concept": "Do animals know what others see?",
@@ -209,7 +215,8 @@
     }
    ],
    "art": "Two chimpanzees in a room with two bananas, one banana hidden from the bigger chimp by a screen, and the smaller chimp reaching for that one.",
-   "context": "This card is about whether animals can tell what others see."
+   "context": "This card is about whether animals can tell what others see.",
+   "tier": "opt"
   }
  ],
  "agreed": [

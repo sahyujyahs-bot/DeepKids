@@ -118,7 +118,8 @@
      }
     ],
     "title": "4 dosas, and 2 more coming"
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Four steps: tell it, show it, draw it, write it",
@@ -146,7 +147,8 @@
      }
     ],
     "title": "Show it with beans: 6, then slide 2 away"
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "When more come, you add",
@@ -171,7 +173,8 @@
      }
     ],
     "title": "5 idlis, and 3 more coming"
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "When two groups are counted together, you add",
@@ -198,7 +201,8 @@
       "n": 3
      }
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "When some go away, you take away",
@@ -225,7 +229,8 @@
       "n": 3
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Many stories, one sum",
@@ -260,7 +265,8 @@
      }
     ],
     "title": "Three stories. Each row is 5 and 3."
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "One word can fool you",
@@ -287,7 +293,8 @@
       "n": 3
      }
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Say the answer with its name, and check it",
@@ -315,7 +322,8 @@
      }
     ],
     "title": "Can 9 be left? Check."
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "A number the story does not need",
@@ -340,7 +348,11 @@
      }
     ],
     "title": "The sum needs only the mangoes"
-   }
+   },
+   "tier": "opt",
+   "quiz": [
+    14
+   ]
   },
   {
    "concept": "Story sums at home and in the sky",
@@ -367,7 +379,8 @@
       "n": 3
      }
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "A robin keeps track of worms",
@@ -402,7 +415,8 @@
       "n": 1
      }
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Stretch: the missing number is at the start",
@@ -425,7 +439,8 @@
     ],
     "answer": "8",
     "title": "Something, and 3 more, makes 8"
-   }
+   },
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -3228,7 +3243,8 @@
    ],
    "a": 1,
    "why": "5 laddus. The sum is 3 + 2 = 5. Her age, 6, is an extra number. It is about years, not laddus.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 9
   },
   {
    "t": "fill",

@@ -98,7 +98,8 @@
      "explanation": "Find that pure crystals such as ice melt at one temperature, but glass, wax and chocolate soften over a range. Chocolate goes soft in your hand because it is a mix of many fats."
     }
    ],
-   "art": "Three pictures in a row: an ice cube, a smaller ice cube in a puddle, and only a puddle."
+   "art": "Three pictures in a row: an ice cube, a smaller ice cube in a puddle, and only a puddle.",
+   "tier": "req"
   },
   {
    "concept": "Solidifying and freezing: a liquid turns into a solid",
@@ -121,7 +122,8 @@
      "explanation": "Find that very clean water can stay liquid far below zero, called supercooling, and then freeze suddenly. Wood frogs freeze solid in winter and thaw alive, and Antarctic fish carry antifreeze proteins in their blood."
     }
    ],
-   "art": "A steel katori of runny chocolate going into a fridge, and the same katori coming out with hard, set chocolate."
+   "art": "A steel katori of runny chocolate going into a fridge, and the same katori coming out with hard, set chocolate.",
+   "tier": "req"
   },
   {
    "concept": "Every solid melts at its own warmth",
@@ -146,7 +148,8 @@
      "explanation": "Ice, salt and metals melt at a sharp temperature. Glass, wax and chocolate have no single melting point, and soften slowly as they warm."
     }
    ],
-   "art": "A tall thermometer with small pictures beside it at different heights: an ice cube at the bottom, a coconut oil bottle, a chocolate square, a candle higher up, and an iron nail in a glowing furnace at the very top."
+   "art": "A tall thermometer with small pictures beside it at different heights: an ice cube at the bottom, a coconut oil bottle, a chocolate square, a candle higher up, and an iron nail in a glowing furnace at the very top.",
+   "tier": "rec"
   },
   {
    "concept": "Melting and solidifying can be undone",
@@ -169,7 +172,8 @@
      "explanation": "Know that melted chocolate that sets again can turn dull and crumbly, called bloom, because the fat crystals form in a different pattern. They temper chocolate to control it. The change is nearly, not fully, undone."
     }
    ],
-   "art": "A circle of two arrows: an ice cube melting into water, and water freezing back into an ice cube."
+   "art": "A circle of two arrows: an ice cube melting into water, and water freezing back into an ice cube.",
+   "tier": "rec"
   },
   {
    "concept": "Warmth goes in to melt a solid, and comes out when it solidifies",
@@ -192,7 +196,8 @@
      "explanation": "Explain that the heat goes into loosening the grip between particles, not into making them move faster. The energy is not hidden, only stored in the bonds."
     }
    ],
-   "art": "A child's hand holding an ice cube, with small red arrows going from the hand into the ice."
+   "art": "A child's hand holding an ice cube, with small red arrows going from the hand into the ice.",
+   "tier": "rec"
   },
   {
    "concept": "What happens inside a solid when it melts",
@@ -214,7 +219,8 @@
      "explanation": "In 1905 Einstein explained that the jiggle of tiny grains in water is caused by molecules hitting them. In 1908 Perrin's measurements settled the matter, and made the particle picture solid evidence."
     }
    ],
-   "art": "A zoom-in circle: on the left, tiny balls in neat rows; on the right, the same balls jumbled and sliding."
+   "art": "A zoom-in circle: on the left, tiny balls in neat rows; on the right, the same balls jumbled and sliding.",
+   "tier": "opt"
   }
  ],
  "agreed": [

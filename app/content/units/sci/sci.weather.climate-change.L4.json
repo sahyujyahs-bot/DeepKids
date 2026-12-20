@@ -42,7 +42,8 @@
     }
    ],
    "art": "A single day's weather symbol on one calendar page, beside a tall stack of thirty calendars with a simple bar chart of monthly rain above the stack.",
-   "context": "This card gives the two main words of the lesson, weather and climate, and says how they differ."
+   "context": "This card gives the two main words of the lesson, weather and climate, and says how they differ.",
+   "tier": "req"
   },
   {
    "concept": "One odd day or one odd year does not change a climate: how an average is worked out",
@@ -56,7 +57,8 @@
    "perspectives": [],
    "one_view": "Working out an average is agreed mathematics, so there is one view. What counts as a real shift in the record is taken up in later cards.",
    "art": "Five rain-gauge tubes filled to 60, 20, 45, 80 and 45 with a dotted line across them at 50 labelled 'average'.",
-   "context": "This card shows how a climate is worked out from many years, and why one unusual day proves nothing."
+   "context": "This card shows how a climate is worked out from many years, and why one unusual day proves nothing.",
+   "tier": "req"
   },
   {
    "concept": "Latitude: the Sun's light is spread thinner the further a place is from the Equator",
@@ -79,7 +81,8 @@
     }
    ],
    "art": "A globe with three equal beams of sunlight: one striking the Equator as a small bright patch, one at India's latitude slightly spread, one near the pole spread into a long pale patch.",
-   "context": "This card gives the first of the five things that shape a climate: how far a place is from the Equator."
+   "context": "This card gives the first of the five things that shape a climate: how far a place is from the Equator.",
+   "tier": "req"
   },
   {
    "concept": "Distance from the sea: water heats and cools slowly, so coasts stay even",
@@ -93,7 +96,8 @@
    "perspectives": [],
    "one_view": "The slow heating and cooling of water is measured, and the effect on coasts is seen all over the world.",
    "art": "Two thermometers through a year drawn as wavy lines: a nearly flat line labelled Mumbai beside the sea, and a line with tall peaks and deep dips labelled Nagpur far inland.",
-   "context": "This card gives the second thing that shapes a climate: how near a place is to the sea."
+   "context": "This card gives the second thing that shapes a climate: how near a place is to the sea.",
+   "tier": "req"
   },
   {
    "concept": "Height: the higher a place, the colder its air",
@@ -107,7 +111,8 @@
    "perspectives": [],
    "one_view": "The fall of temperature with height is measured every day by weather balloons.",
    "art": "A side view of the Nilgiri hills with Coimbatore at the foot marked 400 metres and Ooty at the top marked 2,200 metres, each with a thermometer.",
-   "context": "This card gives the third thing that shapes a climate: how high a place is above the sea."
+   "context": "This card gives the third thing that shapes a climate: how high a place is above the sea.",
+   "tier": "rec"
   },
   {
    "concept": "Mountains: they block winds and take the rain out of them",
@@ -121,7 +126,8 @@
    "perspectives": [],
    "one_view": "Rain on the windward side and dryness beyond is measured wherever mountains face a wet wind.",
    "art": "A side view of a mountain range with wet wind from the sea rising and raining on one slope, and dry air sinking over brown land on the other slope labelled 'rain shadow'.",
-   "context": "This card gives the fourth thing that shapes a climate: mountains that stand in the way of the wind."
+   "context": "This card gives the fourth thing that shapes a climate: mountains that stand in the way of the wind.",
+   "tier": "rec"
   },
   {
    "concept": "Wind direction: a wind brings the weather of the place it came from, and the monsoon is India's great example",
@@ -135,7 +141,8 @@
    "perspectives": [],
    "one_view": "The dates, directions and rain of the monsoon winds are measured each year. What drives them is argued over, and the next card gives the views.",
    "art": "Two maps of India side by side: one with blue arrows sweeping in from the south-west marked June to September, one with arrows from the north-east crossing the Bay of Bengal to Tamil Nadu marked October to December.",
-   "context": "This card gives the fifth thing that shapes a climate, wind direction, and introduces the monsoon."
+   "context": "This card gives the fifth thing that shapes a climate, wind direction, and introduces the monsoon.",
+   "tier": "req"
   },
   {
    "concept": "What drives the monsoon? Scientists have more than one answer",
@@ -161,7 +168,8 @@
     }
    ],
    "art": "A map of the Indian Ocean with a wide band of cloud drawn near the Equator in January and the same band drawn over India in July, with an arrow showing the move north.",
-   "context": "This card shows that even the monsoon, which India depends on, is still being worked out by scientists."
+   "context": "This card shows that even the monsoon, which India depends on, is still being worked out by scientists.",
+   "tier": "opt"
   },
   {
    "concept": "The five causes work together: why Leh is a cold desert",
@@ -176,7 +184,8 @@
    "perspectives": [],
    "one_view": "Each cause is measured and agreed. Working out the exact share of each for one place is harder, and scientists use computer models for it.",
    "art": "A drawing of Leh in a high valley with five labels pointing to it: far north, far from the sea, 3,500 metres high, behind the Himalayas, dry winds.",
-   "context": "This card puts the five causes together to explain the climate of one real place."
+   "context": "This card puts the five causes together to explain the climate of one real place.",
+   "tier": "opt"
   },
   {
    "concept": "India's climate regions, and three ways of naming them",
@@ -202,7 +211,11 @@
     }
    ],
    "art": "A map of India shaded in seven soft colours for its climate regions, with small drawings of a coconut palm, a camel, a snow peak and a paddy field in the matching places.",
-   "context": "This card describes India's climate regions and shows that naming regions is something people do in more than one way."
+   "context": "This card describes India's climate regions and shows that naming regions is something people do in more than one way.",
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "The world's climate zones are useful lines that people draw on a smooth change",
@@ -216,7 +229,8 @@
    "perspectives": [],
    "one_view": "That climate changes gradually and that zone boundaries are chosen is accepted by geographers. Which rule is best depends on the purpose.",
    "art": "A globe with soft colour bands that blend into each other from the Equator to the poles, with a dotted line and a pencil where one boundary has been drawn.",
-   "context": "This card gives the world's main climate zones and explains that their edges are chosen by people."
+   "context": "This card gives the world's main climate zones and explains that their edges are chosen by people.",
+   "tier": "rec"
   },
   {
    "concept": "Living beings fit their climate, and they also help to make it",
@@ -239,7 +253,8 @@
     }
    ],
    "art": "A forest with blue arrows of water rising from the leaves into a cloud that rains further along, and beside it a stilt house, a khejri tree and a yak in their own small scenes.",
-   "context": "This card shows that living beings are shaped by climate and shape it in return."
+   "context": "This card shows that living beings are shaped by climate and shape it in return.",
+   "tier": "opt"
   },
   {
    "concept": "The Earth's climate has changed many times, and the Earth keeps records of it",
@@ -262,7 +277,8 @@
     }
    ],
    "art": "A long cylinder of ice with thin layers and tiny bubbles, a slice of a tree trunk with rings, and a tube of sea-floor mud, each labelled 'a record of old climate'.",
-   "context": "This card shows that climate changed long before people measured it, and how scientists read the old records."
+   "context": "This card shows that climate changed long before people measured it, and how scientists read the old records.",
+   "tier": "opt"
   },
   {
    "concept": "Some gases in the air hold back part of the Earth's heat",
@@ -285,7 +301,8 @@
     }
    ],
    "art": "A slice of ground and air with yellow sunlight arrows coming down, red heat arrows going up, and a few of the red arrows turned back down by small gas particles.",
-   "context": "This card explains how certain gases keep the Earth hotter than bare rock in space would be."
+   "context": "This card explains how certain gases keep the Earth hotter than bare rock in space would be.",
+   "tier": "req"
   },
   {
    "concept": "What has been measured: more carbon dioxide in the air, and a hotter Earth",
@@ -299,7 +316,8 @@
    "perspectives": [],
    "one_view": "These are direct measurements, made by many separate teams in many countries, and they agree. What causes the rise is the subject of the next card.",
    "art": "A rising zigzag line of carbon dioxide from 315 in 1958 to above 420 today, with a small mountain observatory drawn at its start.",
-   "context": "This card gives the two main measurements behind the words 'climate change'."
+   "context": "This card gives the two main measurements behind the words 'climate change'.",
+   "tier": "req"
   },
   {
    "concept": "Why most climate scientists say that human burning is the main cause, and what others have argued",
@@ -325,7 +343,8 @@
     }
    ],
    "art": "A balance with three small weights on one pan labelled 'old-carbon marks', 'steady Sun' and 'cooling high air', and a factory chimney and a felled tree drawn behind.",
-   "context": "This card gives the evidence for the human cause of the heating, and the main arguments raised against it."
+   "context": "This card gives the evidence for the human cause of the heating, and the main arguments raised against it.",
+   "tier": "req"
   },
   {
    "concept": "Sea, ice, hot days and heavy rain: what is changing, said carefully",
@@ -340,7 +359,8 @@
    "perspectives": [],
    "one_view": "The listed changes are measured. Where the evidence is weaker, the card says so.",
    "art": "Four small panels: a tide gauge with a higher water mark, a glacier drawn at two dates with the newer one shorter, a thermometer on a hot day, and a rain gauge overflowing.",
-   "context": "This card lists what is known to be changing, and separates the sure from the less sure."
+   "context": "This card lists what is known to be changing, and separates the sure from the less sure.",
+   "tier": "opt"
   },
   {
    "concept": "Tomorrow's weather is hard to foretell, yet a climate can be worked out decades ahead",
@@ -363,7 +383,8 @@
     }
    ],
    "art": "A single coin in the air labelled 'one day: cannot tell' beside a jar of a thousand coins sorted into two nearly equal heaps labelled 'many days: can tell'.",
-   "context": "This card answers a fair doubt: how climate can be worked out when weather cannot be foretold far ahead."
+   "context": "This card answers a fair doubt: how climate can be worked out when weather cannot be foretold far ahead.",
+   "tier": "opt"
   },
   {
    "concept": "Who added the gases, and what is fair? People disagree",
@@ -389,7 +410,8 @@
     }
    ],
    "art": "Three bar charts of the same three countries drawn three ways, by person, by country total and by total over history, with the tallest bar different in each.",
-   "context": "This card is about fairness. It shows that the same facts can be counted in ways that point to different duties."
+   "context": "This card is about fairness. It shows that the same facts can be counted in ways that point to different duties.",
+   "tier": "rec"
   },
   {
    "concept": "What people are doing, in two directions: adding less gas and living with the change",
@@ -412,7 +434,8 @@
     }
    ],
    "art": "A split picture: on one side a wide solar park and wind turbines, on the other a mangrove shore sheltering a village, a shaded bus stop with drinking water and a full village tank.",
-   "context": "This card shows what people are doing about climate change, and two views on what should come first."
+   "context": "This card shows what people are doing about climate change, and two views on what should come first.",
+   "tier": "opt"
   },
   {
    "concept": "Is the Earth one self-steadying whole? The Gaia idea",
@@ -438,7 +461,8 @@
     }
    ],
    "art": "The Earth drawn with thin arrows linking forest, sea, cloud, rock and tiny sea beings in a ring, and a question mark at the centre.",
-   "context": "This card gives a debated idea about the Earth as a whole, and says where the word 'life' has no settled meaning."
+   "context": "This card gives a debated idea about the Earth as a whole, and says where the word 'life' has no settled meaning.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -1493,7 +1517,8 @@
    ],
    "a": 2,
    "why": "Latitude, nearness to the sea, height, mountains and wind direction vary across India, so the pattern of heat and rain varies too.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 10
   },
   {
    "t": "mcq",

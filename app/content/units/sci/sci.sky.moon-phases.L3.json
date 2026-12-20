@@ -174,7 +174,8 @@
    ],
    "perspectives": [],
    "art": "The Moon in space with the Sun far to the left: its left half bright, its right half dark, and a child's eye on Earth seeing only part of the bright half.",
-   "context": "This card explains the one idea behind all the Moon's shapes: the Sun always lights half of it."
+   "context": "This card explains the one idea behind all the Moon's shapes: the Sun always lights half of it.",
+   "tier": "req"
   },
   {
    "concept": "The phases in order, and why the month is 29 and a half days",
@@ -187,7 +188,8 @@
    ],
    "perspectives": [],
    "art": "A circle of eight Moon positions around the Earth, each with a small picture of how that Moon looks from Earth, and the Sun's rays coming from the left.",
-   "context": "This card puts the Moon's shapes in order, and explains why one full round takes about 29 and a half days."
+   "context": "This card puts the Moon's shapes in order, and explains why one full round takes about 29 and a half days.",
+   "tier": "req"
   },
   {
    "concept": "Each phase rises at its own time",
@@ -236,7 +238,8 @@
       "Noon"
      ]
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Why we always see the same face: tidal locking",
@@ -250,7 +253,8 @@
    ],
    "perspectives": [],
    "art": "The Moon going round the Earth in four positions, drawn with a slightly stretched egg shape, its long end always pointing at the Earth.",
-   "context": "Why do we only ever see one side of the Moon? This card explains how the Earth's pull slowed the Moon's spin until it matched the Moon's trip round the Earth."
+   "context": "Why do we only ever see one side of the Moon? This card explains how the Earth's pull slowed the Moon's spin until it matched the Moon's trip round the Earth.",
+   "tier": "req"
   },
   {
    "concept": "The far side is not dark, and the Moon has two different faces",
@@ -271,7 +275,8 @@
     }
    ],
    "art": "The two faces of the Moon side by side: the near side with its dark lava seas, the far side pale and full of craters, a small lander with a rover on it.",
-   "context": "We only ever see one side of the Moon. This card is about the other side, and why it looks so different."
+   "context": "We only ever see one side of the Moon. This card is about the other side, and why it looks so different.",
+   "tier": "opt"
   },
   {
    "concept": "Earthshine: the Earth lights up the Moon's night",
@@ -284,7 +289,8 @@
    ],
    "perspectives": [],
    "art": "A thin bright crescent Moon with the rest of its circle faintly glowing, and a dotted line showing sunlight bouncing from the Sun to the Earth to the Moon and back.",
-   "context": "Sometimes you can see the whole Moon even when only a thin crescent is lit. This card explains the faint glow."
+   "context": "Sometimes you can see the whole Moon even when only a thin crescent is lit. This card explains the faint glow.",
+   "tier": "opt"
   },
   {
    "concept": "How was the Moon made? The detective story",
@@ -313,7 +319,8 @@
     }
    ],
    "art": "Detective style: a girl scientist with a magnifying glass looking at a Moon rock and an Earth rock side by side, a computer screen behind her showing two planets colliding.",
-   "context": "Nobody saw the Moon being born. This card is about the clues scientists use to work out how it happened, and the ideas they still argue about."
+   "context": "Nobody saw the Moon being born. This card is about the clues scientists use to work out how it happened, and the ideas they still argue about.",
+   "tier": "rec"
   },
   {
    "concept": "Eclipses are shadows in space",
@@ -326,7 +333,8 @@
    ],
    "perspectives": [],
    "art": "Two panels: the Moon between the Sun and the Earth with a tiny shadow spot on the Earth, then the Earth between the Sun and a red Moon sitting inside the Earth's long shadow.",
-   "context": "This card explains what an eclipse really is: the Sun, the Earth and the Moon lining up, so a shadow falls on one of them."
+   "context": "This card explains what an eclipse really is: the Sun, the Earth and the Moon lining up, so a shadow falls on one of them.",
+   "tier": "req"
   },
   {
    "concept": "Why there is not an eclipse every month: Rahu and Ketu",
@@ -339,7 +347,8 @@
    ],
    "perspectives": [],
    "art": "A hula hoop tilted inside another hoop, the two crossing at two points labelled Rahu and Ketu, with a small Moon passing above the line.",
-   "context": "If eclipses come from lining up, why don't we get one every full Moon? This card explains the tilt, and where the names Rahu and Ketu come from."
+   "context": "If eclipses come from lining up, why don't we get one every full Moon? This card explains the tilt, and where the names Rahu and Ketu come from.",
+   "tier": "rec"
   },
   {
    "concept": "Aryabhata explains the Moon, 499 CE",
@@ -352,7 +361,8 @@
    ],
    "perspectives": [],
    "art": "Aryabhata writing on palm-leaf pages by lamplight, with a drawing beside him of the Sun, the Earth's shadow and a darkened Moon.",
-   "context": "About 1,500 years ago, an Indian astronomer explained eclipses with shadows. This card is about what he wrote, and who argued with him."
+   "context": "About 1,500 years ago, an Indian astronomer explained eclipses with shadows. This card is about what he wrote, and who argued with him.",
+   "tier": "opt"
   },
   {
    "concept": "Wang Zhenyi's garden eclipse",
@@ -365,7 +375,8 @@
    ],
    "perspectives": [],
    "art": "A young woman in a Chinese garden pavilion at night, a lamp hanging from the roof, adjusting a round mirror so that the shadow of a round table falls on it.",
-   "context": "About 240 years ago, a young woman in China built a model of an eclipse from things in her house. This card is her story."
+   "context": "About 240 years ago, a young woman in China built a model of an eclipse from things in her house. This card is her story.",
+   "tier": "opt"
   },
   {
    "concept": "What eclipses taught science",
@@ -378,7 +389,8 @@
    ],
    "perspectives": [],
    "art": "An astronomer at a telescope in Guntur in 1868, under a darkened Sun with a glowing ring, a strip of rainbow colours with one bright yellow line in front of him.",
-   "context": "Eclipses let scientists make discoveries. This card is about two big discoveries made during eclipses, one of them from India."
+   "context": "Eclipses let scientists make discoveries. This card is about two big discoveries made during eclipses, one of them from India.",
+   "tier": "opt"
   },
   {
    "concept": "The Indian Moon calendar",
@@ -391,7 +403,8 @@
    ],
    "perspectives": [],
    "art": "A wall calendar with small Moon shapes printed on some dates, diyas on the Amavasya square, clay lamps on the Karthigai Deepam full Moon square and a thin crescent on the Eid square.",
-   "context": "Why does Diwali fall on a different date each year? This card explains how Indian calendars count by the Moon."
+   "context": "Why does Diwali fall on a different date each year? This card explains how Indian calendars count by the Moon.",
+   "tier": "rec"
   },
   {
    "concept": "Living things that keep Moon time",
@@ -412,7 +425,8 @@
     }
    ],
    "art": "A full Moon over a coral reef with clouds of tiny pink eggs rising, a dung beetle rolling a ball under the Moon, and an owl on a branch.",
-   "context": "People are not the only ones who watch the Moon. This card is about animals that keep time by it, and whether we do too."
+   "context": "People are not the only ones who watch the Moon. This card is about animals that keep time by it, and whether we do too.",
+   "tier": "rec"
   },
   {
    "concept": "The Earth and the Moon go round each other",
@@ -426,7 +440,12 @@
    ],
    "perspectives": [],
    "art": "A grown-up and a child holding hands and spinning, beside a drawing of the Earth and the Moon both circling a small dot just inside the Earth.",
-   "context": "We say the Moon goes round the Earth. This card shows that the Earth and the Moon both move, round a point they share."
+   "context": "We say the Moon goes round the Earth. This card shows that the Earth and the Moon both move, round a point they share.",
+   "tier": "opt",
+   "quiz": [
+    6,
+    7
+   ]
   },
   {
    "concept": "The perfect eclipse will not last for ever",
@@ -439,7 +458,8 @@
    ],
    "perspectives": [],
    "art": "Three solar eclipses in a row: long ago a big Moon covering the Sun with room to spare, today an exact fit with the glowing corona, far future a small Moon with a ring of Sun showing.",
-   "context": "This card is about a lucky coincidence that gives us total solar eclipses, and why it will not last."
+   "context": "This card is about a lucky coincidence that gives us total solar eclipses, and why it will not last.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -2855,7 +2875,8 @@
    ],
    "a": 1,
    "why": "The Earth spins once a day, so the whole sky seems to move across us. The Moon also goes round the Earth, which is why it rises about 50 minutes later each day. Flying round the Sun or being pulled by it does not make the Moon rise and set.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 15
   },
   {
    "t": "mcq",
@@ -2867,7 +2888,8 @@
    ],
    "a": 1,
    "outcome": 2,
-   "why": "We see one face only because the Moon spins exactly once for each trip round us. Spinning twice, it would turn all its sides towards us in a month. Picking 'the same face' forgets that the match between spin and trip is what keeps one face towards us."
+   "why": "We see one face only because the Moon spins exactly once for each trip round us. Spinning twice, it would turn all its sides towards us in a month. Picking 'the same face' forgets that the match between spin and trip is what keeps one face towards us.",
+   "card": 15
   },
   {
    "t": "mcq",

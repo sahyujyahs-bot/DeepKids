@@ -43,7 +43,8 @@
     }
    ],
    "art": "Two panels with the same spiral storm: on the left over empty sea, on the right nearing a coast with houses, a warning flag and a shelter.",
-   "context": "This card separates the event in nature from the harm, which is the idea every later card builds on."
+   "context": "This card separates the event in nature from the harm, which is the idea every later card builds on.",
+   "tier": "req"
   },
   {
    "concept": "Rain is measured as a depth, and a small depth is a great deal of water",
@@ -58,7 +59,8 @@
    "perspectives": [],
    "one_view": "This is measurement and arithmetic, the same at every rain gauge.",
    "art": "A one-metre square of ground with a layer of water as deep as a hand's width, and beside it 100 one-litre bottles.",
-   "context": "This card gives the numbers behind 'heavy rain', so the child can see how much water a flood involves."
+   "context": "This card gives the numbers behind 'heavy rain', so the child can see how much water a flood involves.",
+   "tier": "req"
   },
   {
    "concept": "A river in flood spreads onto its floodplain, which the river itself built",
@@ -81,7 +83,8 @@
     }
    ],
    "art": "A cross-section of a river in its channel, then the same river spread wide over flat land with a stilt house standing above the water and a layer of silt marked.",
-   "context": "This card explains how a river overflows, and shows that a flood both harms and gives."
+   "context": "This card explains how a river overflows, and shows that a flood both harms and gives.",
+   "tier": "req"
   },
   {
    "concept": "Soil and trees slow rain down, up to a limit",
@@ -104,7 +107,8 @@
     }
    ],
    "art": "Two slopes in the same rain: one with trees, leaf litter and water soaking down to a clear stream, one bare with muddy water rushing off.",
-   "context": "This card explains how trees and soil slow runoff, and is honest about where that help ends."
+   "context": "This card explains how trees and soil slow runoff, and is honest about where that help ends.",
+   "tier": "req"
   },
   {
    "concept": "A city floods quickly because roofs and roads cannot soak up water",
@@ -119,7 +123,8 @@
    "perspectives": [],
    "one_view": "Measurements in many cities agree that hard ground raises runoff and that lost wetlands remove storage. People differ on what to do about it, and that argument has its own card.",
    "art": "A cut-away of a city street with rain running off roofs into a full drain, and a faded outline of a lake under a row of buildings.",
-   "context": "This card explains why cities flood in rain that the countryside absorbs."
+   "context": "This card explains why cities flood in rain that the countryside absorbs.",
+   "tier": "rec"
   },
   {
    "concept": "A cyclone is a giant spinning storm that gets its energy from warm sea water",
@@ -134,7 +139,8 @@
    "perspectives": [],
    "one_view": "The way tropical cyclones form and are fed is measured by satellites, aircraft and ocean buoys, and is agreed.",
    "art": "A cyclone seen from above as a spiral of cloud with a clear round eye, and a cut-away side view showing warm moist air rising from the sea.",
-   "context": "This card says what a cyclone is and where its energy comes from."
+   "context": "This card says what a cyclone is and where its energy comes from.",
+   "tier": "req"
   },
   {
    "concept": "A cyclone harms in three ways: wind, rain and a rise of the sea called a storm surge",
@@ -149,7 +155,8 @@
    "perspectives": [],
    "one_view": "Wind, rain and surge are measured in every cyclone. How much a mangrove belt helps in the very strongest surges is still being studied, and this is listed in the open questions.",
    "art": "A coastline in a cyclone with three labelled arrows: wind bending palms, rain falling on a river, and the sea rising over a low shore, with a mangrove belt in front of one village.",
-   "context": "This card names the three dangers of a cyclone, who is harmed, and how mangroves help."
+   "context": "This card names the three dangers of a cyclone, who is harmed, and how mangroves help.",
+   "tier": "req"
   },
   {
    "concept": "Early warning and preparation save lives",
@@ -164,7 +171,8 @@
    "perspectives": [],
    "one_view": "The fall in cyclone deaths where warnings and shelters exist is recorded in India and Bangladesh, and is agreed.",
    "art": "A chain of small pictures: a satellite, a weather office, a phone showing an orange alert, a volunteer with a loudspeaker, and families entering a shelter on pillars.",
-   "context": "This card shows how a warning travels from a satellite to a doorstep, and why Odisha's two cyclones ended so differently."
+   "context": "This card shows how a warning travels from a satellite to a doorstep, and why Odisha's two cyclones ended so differently.",
+   "tier": "req"
   },
   {
    "concept": "A wet slope can slip, because water adds weight and loosens the grip between grains",
@@ -179,7 +187,8 @@
    "perspectives": [],
    "one_view": "The physics of wet slopes is tested in laboratories and agreed. How much building to allow in hill areas is a public argument, given later.",
    "art": "A cut-away of a hillside in rain, with water filling the gaps between soil grains and a curved line where the upper layer is beginning to slide, and a tilted tree and a cracked wall marked as signs.",
-   "context": "This card explains why slopes slip in rain and lists the signs that come before."
+   "context": "This card explains why slopes slip in rain and lists the signs that come before.",
+   "tier": "rec"
   },
   {
    "concept": "A drought is a slow event: many months with much less rain than usual",
@@ -194,7 +203,8 @@
    "perspectives": [],
    "one_view": "Rainfall records define a drought by measurement. What to do about water shortage has several views, in the next card and in the debates.",
    "art": "A timeline of one field across twelve months: cracked soil, a shrinking tank, a deeper and deeper well, with a rain gauge showing low readings.",
-   "context": "This card explains drought as a slow shortage that moves from soil to tanks to wells."
+   "context": "This card explains drought as a slow shortage that moves from soil to tanks to wells.",
+   "tier": "req"
   },
   {
    "concept": "The same place can have a flood and a drought, because both are about where water is kept",
@@ -217,7 +227,8 @@
     }
    ],
    "art": "The same city street drawn twice, flooded on the left and with a queue of pots at a water tanker on the right, and between them a tank and a wetland holding water.",
-   "context": "This card joins floods and droughts as two results of having too few places for water to wait."
+   "context": "This card joins floods and droughts as two results of having too few places for water to wait.",
+   "tier": "rec"
   },
   {
    "concept": "India's monsoon is tied to the temperature of an ocean on the other side of the world",
@@ -231,7 +242,8 @@
    "perspectives": [],
    "one_view": "The link between El Niño and the monsoon is found in more than a century of records. Why it fails in some years is still being worked out, and is listed in the open questions.",
    "art": "A simple globe showing a warm red patch in the Pacific, arrows of shifted air, and thinner rain clouds over India.",
-   "context": "This card shows that a drought in India can begin with warm water thousands of kilometres away."
+   "context": "This card shows that a drought in India can begin with warm water thousands of kilometres away.",
+   "tier": "opt"
   },
   {
    "concept": "Flood safety has three parts: before, during and after",
@@ -246,7 +258,8 @@
    "perspectives": [],
    "one_view": "These steps are the agreed advice of India's National Disaster Management Authority and of disaster agencies worldwide.",
    "art": "Three panels labelled Before, During and After: a packed bag by a door, a family on an upper floor listening to a radio, and a grown-up boiling water while a child washes hands.",
-   "context": "This card gives the practical flood steps in the order a family would use them."
+   "context": "This card gives the practical flood steps in the order a family would use them.",
+   "tier": "rec"
   },
   {
    "concept": "In a cyclone you stay in until told it is over, and from a landslide you move out of its path",
@@ -261,7 +274,8 @@
    "perspectives": [],
    "one_view": "These are agreed safety steps from the India Meteorological Department and the National Disaster Management Authority.",
    "art": "A strong house in a cyclone with a family sitting in an inner room away from windows, and a small inset showing the calm eye overhead with a 'stay inside' sign.",
-   "context": "This card gives the cyclone and landslide steps, the trick of the calm eye, and the number to call first."
+   "context": "This card gives the cyclone and landslide steps, the trick of the calm eye, and the number to call first.",
+   "tier": "rec"
   },
   {
    "concept": "A good plan counts everyone, and nobody harmed by a disaster is to blame for it",
@@ -276,7 +290,8 @@
    "perspectives": [],
    "one_view": "That harm follows vulnerability, and that plans must include every person and animal, is agreed by disaster agencies in India and worldwide.",
    "art": "A hand-drawn lane map with each house marked with small symbols for an elder, a wheelchair, a baby and a cow, and arrows showing who helps whom to the shelter.",
-   "context": "This card teaches planning for elders, people with disability and animals, and says plainly that people harmed are not to blame."
+   "context": "This card teaches planning for elders, people with disability and animals, and says plainly that people harmed are not to blame.",
+   "tier": "rec"
   },
   {
    "concept": "Neighbours are the first helpers, and communities rebuild together",
@@ -291,7 +306,8 @@
    "perspectives": [],
    "one_view": "The part played by neighbours and local groups is recorded after every large event, and disaster agencies now plan for it.",
    "art": "Villagers passing bamboo poles and stones hand to hand to build a footbridge over a stream, with a school visible on the far bank.",
-   "context": "This card shows how communities and local helpers respond, with the bamboo bridge and three real examples."
+   "context": "This card shows how communities and local helpers respond, with the bamboo bridge and three real examples.",
+   "tier": "rec"
   },
   {
    "concept": "A '100-year flood' can come two years in a row",
@@ -306,7 +322,11 @@
    "perspectives": [],
    "one_view": "This is the agreed meaning of the term in engineering. The uncertainty lies in the records, which are often short.",
    "art": "A cloth bag with 99 white beads and 1 red bead beside a river map with a shaded band labelled '1 chance in a hundred each year'.",
-   "context": "This card explains how the size of a rare flood is described on paper, and corrects a common mistake about it."
+   "context": "This card explains how the size of a rare flood is described on paper, and corrects a common mistake about it.",
+   "tier": "opt",
+   "quiz": [
+    16
+   ]
   },
   {
    "concept": "Should a river be walled in, or given room? Engineers disagree",
@@ -332,7 +352,11 @@
     }
    ],
    "art": "Two cross-sections of a river: one squeezed between high walls with its bed raised above the fields, one with walls set far back and a wide green strip that is allowed to flood.",
-   "context": "This card gives a real disagreement among engineers about how to live beside rivers."
+   "context": "This card gives a real disagreement among engineers about how to live beside rivers.",
+   "tier": "opt",
+   "quiz": [
+    15
+   ]
   },
   {
    "concept": "Is a warmer world making these events stronger? Partly yes, and scientists are still measuring",
@@ -358,7 +382,8 @@
     }
    ],
    "art": "Two glass jars of air above water at different temperatures, the warmer one holding visibly more vapour, beside a graph line of sea temperature rising.",
-   "context": "This card separates what is settled about warming and extreme events from what scientists still argue about."
+   "context": "This card separates what is settled about warming and extreme events from what scientists still argue about.",
+   "tier": "opt"
   },
   {
    "concept": "Can other animals sense a storm before people do?",
@@ -384,7 +409,8 @@
     }
    ],
    "art": "A small golden-winged warbler in flight away from a distant storm front, with faint low waves drawn spreading from the storm.",
-   "context": "This card looks at storms from the side of other animals, and shows how one small study tried to test an old belief."
+   "context": "This card looks at storms from the side of other animals, and shows how one small study tried to test an old belief.",
+   "tier": "opt"
   },
   {
    "concept": "Old Indian texts saw both faces of rain, and told rulers to prepare",
@@ -410,7 +436,8 @@
     }
    ],
    "art": "A palm-leaf manuscript beside a village tank with people repairing its earth wall before dark clouds arrive.",
-   "context": "This card gives the views of old Indian texts on storms and floods, from praise of the rain to practical rules for rulers."
+   "context": "This card gives the views of old Indian texts on storms and floods, from praise of the rain to practical rules for rulers.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -2674,14 +2701,16 @@
    ],
    "a": 2,
    "why": "Walls keep floods out of homes but can raise the river bed and fail suddenly. Room for the river is cheaper in land but needs space. Neither is best everywhere.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 18
   },
   {
    "t": "truefalse",
    "p": "A '100-year flood' cannot come two years in a row.",
    "a": false,
    "why": "It means a 1 in a hundred chance in any year. The chance is the same each year, like drawing the one red bead from a bag of 100 again.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 17
   }
  ],
  "applications": [

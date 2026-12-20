@@ -168,7 +168,8 @@
     "On a harmonium, each key gives one pitch. Pumping the bellows harder changes only the volume."
    ],
    "perspectives": [],
-   "art": "A square divided into four boxes with a mosquito, a pressure cooker, a purring cat and a chenda drum, one in each box, with 'quiet to loud' along the bottom and 'low to high' up the side."
+   "art": "A square divided into four boxes with a mosquito, a pressure cooker, a purring cat and a chenda drum, one in each box, with 'quiet to loud' along the bottom and 'low to high' up the side.",
+   "tier": "req"
   },
   {
    "concept": "Volume comes from the amplitude of the vibration",
@@ -181,7 +182,8 @@
     "Each time the amplitude doubles, the meter reads about 6 decibels more."
    ],
    "perspectives": [],
-   "art": "The same string drawn three times with a narrow, a medium and a wide blur, and a sound meter beside each showing a higher number for the wider blur."
+   "art": "The same string drawn three times with a narrow, a medium and a wide blur, and a sound meter beside each showing a higher number for the wider blur.",
+   "tier": "req"
   },
   {
    "concept": "The decibel scale",
@@ -194,7 +196,8 @@
     "Earplugs or earmuffs lower the sound that reaches the ear by about 15 to 30 decibels."
    ],
    "perspectives": [],
-   "art": "A vertical decibel scale from 0 to 120 with a leaf, a whisper, two people talking, a mixie and a motorcycle horn at their places, and a red band above 85."
+   "art": "A vertical decibel scale from 0 to 120 with a leaf, a whisper, two people talking, a mixie and a motorcycle horn at their places, and a red band above 85.",
+   "tier": "rec"
   },
   {
    "concept": "Pitch comes from the frequency of the vibration",
@@ -207,7 +210,8 @@
     "A field cricket's chirp is about 5,000 hertz, which is why it sounds so thin and high."
    ],
    "perspectives": [],
-   "art": "A line of frequency from 20 to 20,000 hertz with an elephant at the low end, a man and a woman talking in the low middle, a cricket in the high middle and a bat past the high end."
+   "art": "A line of frequency from 20 to 20,000 hertz with an elephant at the low end, a man and a woman talking in the low middle, a cricket in the high middle and a bat past the high end.",
+   "tier": "req"
   },
   {
    "concept": "Three ways to change the pitch of a string",
@@ -220,7 +224,8 @@
     "When you sing higher, small muscles stretch the vocal folds in your throat tighter and thinner."
    ],
    "perspectives": [],
-   "art": "One string shown three ways: with a small and a large hanging bottle, with two pencils far apart and close together, and as one strand and a strand with a second wound round it, each pair marked 'lower' and 'higher'."
+   "art": "One string shown three ways: with a small and a large hanging bottle, with two pencils far apart and close together, and as one strand and a strand with a second wound round it, each pair marked 'lower' and 'higher'.",
+   "tier": "req"
   },
   {
    "concept": "How air columns and skins change pitch",
@@ -233,7 +238,8 @@
     "In hot, dry air a drum skin tightens and its pitch creeps up during a concert."
    ],
    "perspectives": [],
-   "art": "A bansuri with three holes open and three covered, the air column shaded up to the first open hole, beside a tabla with a small hammer tapping a wooden block under its straps."
+   "art": "A bansuri with three holes open and three covered, the air column shaded up to the first open hole, beside a tabla with a small hammer tapping a wooden block under its straps.",
+   "tier": "rec"
   },
   {
    "concept": "How to make a sound louder",
@@ -246,7 +252,8 @@
     "A phone lying in an empty steel tumbler sounds louder, because the tumbler sends the sound one way."
    ],
    "perspectives": [],
-   "art": "Four small pictures: a hand plucking hard, a string resting on a hollow box, a child calling through a paper cone, and a microphone joined to an amplifier and a loudspeaker."
+   "art": "Four small pictures: a hand plucking hard, a string resting on a hollow box, a child calling through a paper cone, and a microphone joined to an amplifier and a loudspeaker.",
+   "tier": "rec"
   },
   {
    "concept": "How to make a sound quieter, and what stays the same",
@@ -259,7 +266,8 @@
     "Earmuffs for airport workers have a hard shell to block sound and soft foam to absorb it."
    ],
    "perspectives": [],
-   "art": "A phone playing a tune under four folded layers of towel, with large sound lines inside and small ones outside, and the same row of musical notes drawn above both."
+   "art": "A phone playing a tune under four folded layers of towel, with large sound lines inside and small ones outside, and the same row of musical notes drawn above both.",
+   "tier": "rec"
   },
   {
    "concept": "How instruments use both measures",
@@ -272,7 +280,8 @@
     "Before the concert, a mridangam player tightens the straps to set the pitch. During the concert, a harder stroke gives a louder sound."
    ],
    "perspectives": [],
-   "art": "A table with three rows, for a veena, a bansuri and a mridangam, and two columns of small drawings showing how each one changes pitch and how each one changes volume."
+   "art": "A table with three rows, for a veena, a bansuri and a mridangam, and two columns of small drawings showing how each one changes pitch and how each one changes volume.",
+   "tier": "rec"
   },
   {
    "concept": "Is loudness in the air or in the listener?",
@@ -298,7 +307,8 @@
      "explanation": "A strong low sound can be felt through the floor and in the chest with no hearing at all. So the strength of a sound reaches a body in more than one way. Hearing is only one of them."
     }
    ],
-   "art": "A sound meter showing the same number for a low drum and a high whistle, and beside it a child's ear with a small wave for the drum and a large wave for the whistle."
+   "art": "A sound meter showing the same number for a low drum and a high whistle, and beside it a child's ear with a small wave for the drum and a large wave for the whistle.",
+   "tier": "opt"
   }
  ],
  "agreed": [

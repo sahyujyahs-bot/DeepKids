@@ -50,7 +50,8 @@
     }
    ],
    "art": "A map of India made of thousands of tiny faces, with thin lines joining a few of them and most not joined at all.",
-   "context": "This card asks what a nation is, and gives four views, two of them from India."
+   "context": "This card asks what a nation is, and gives four views, two of them from India.",
+   "tier": "req"
   },
   {
    "concept": "A national symbol stands for the whole group, and its meaning is given by people and can change",
@@ -64,7 +65,8 @@
    "perspectives": [],
    "one_view": "That a symbol's meaning is given by people is agreed by those who study symbols. The disputes are about particular symbols, and they come in the cards below.",
    "art": "A plain strip of saffron cloth on the left with a question mark, and on the right the same cloth as part of a flag, with small figures looking up at it.",
-   "context": "This card says what a national symbol is and why people argue over symbols."
+   "context": "This card says what a national symbol is and why people argue over symbols.",
+   "tier": "req"
   },
   {
    "concept": "Republic Day marks the day India stopped having a king, two and a half years after independence",
@@ -78,7 +80,8 @@
    "perspectives": [],
    "one_view": "These dates and offices are matters of record.",
    "art": "A calendar strip showing 15 August 1947 and 26 January 1950, with a crown above the gap between them and a ballot box after it.",
-   "context": "This card explains what a republic is and why Republic Day is a different day from Independence Day."
+   "context": "This card explains what a republic is and why Republic Day is a different day from Independence Day.",
+   "tier": "req"
   },
   {
    "concept": "The Constitution was written by 299 people over nearly three years, and fifteen of them were women",
@@ -92,7 +95,8 @@
    "perspectives": [],
    "one_view": "The membership and timings are on record. How well the Assembly stood for all Indians is a fair question. Its members were chosen by provincial legislatures elected on a limited vote, not by all adults.",
    "art": "A large hall with rows of seated members, and in the front a few faces picked out in colour: a man with spectacles holding a thick book, a young woman in a white sari, and a man in a hockey blazer.",
-   "context": "This card names the people who wrote the Constitution, including some who are often left out."
+   "context": "This card names the people who wrote the Constitution, including some who are often left out.",
+   "tier": "req"
   },
   {
    "concept": "The Preamble and the Fundamental Duties are short texts that a family can read aloud, and one duty is about science",
@@ -114,7 +118,8 @@
     }
    ],
    "art": "A family sitting on a floor mat reading from a single printed page headed with the words 'We, the people of India'.",
-   "context": "This card introduces two short texts worth reading together, and a dispute about two words."
+   "context": "This card introduces two short texts worth reading together, and a dispute about two words.",
+   "tier": "req"
   },
   {
    "concept": "The flag took about forty years and many hands to reach its present form",
@@ -140,7 +145,8 @@
     }
    ],
    "art": "Five small flags in a row labelled 1906, 1907, 1921, 1931 and 1947, showing the colours and the central sign changing step by step.",
-   "context": "This card traces the flag from 1906 to 1947 and shows why the credit for it is shared and disputed."
+   "context": "This card traces the flag from 1906 to 1947 and shows why the credit for it is shared and disputed.",
+   "tier": "req"
   },
   {
    "concept": "Who may fly the flag, and what it may be made of, have both changed within living memory",
@@ -162,7 +168,11 @@
     }
    ],
    "art": "A house balcony with a flag on a short pole, and below it two flags laid side by side, one of rough handspun cloth and one smooth and shiny.",
-   "context": "This card shows that the rules around the flag are recent and still argued over."
+   "context": "This card shows that the rules around the flag are recent and still argued over.",
+   "tier": "opt",
+   "quiz": [
+    3
+   ]
   },
   {
    "concept": "The national emblem was carved about 2,250 years ago for an emperor, and redrawn in 1949 by a young art student",
@@ -184,7 +194,8 @@
     }
    ],
    "art": "The Lion Capital of Sarnath drawn in full with the four lions, animal band and lotus base, beside the flat emblem with three lions and the motto beneath.",
-   "context": "This card tells where the emblem comes from, what was kept and what was left out, and who drew it."
+   "context": "This card tells where the emblem comes from, what was kept and what was left out, and who drew it.",
+   "tier": "req"
   },
   {
    "concept": "The anthem is the first verse of a Bengali song of 1911, and an old argument about it has an answer in the poet's own words",
@@ -206,7 +217,8 @@
     }
    ],
    "art": "A hall in Kolkata in 1911 with a choir singing from sheets, and outside the window two newspapers with different headlines about the same song.",
-   "context": "This card gives the history of the anthem and the evidence on a doubt that is often repeated."
+   "context": "This card gives the history of the anthem and the evidence on a doubt that is often repeated.",
+   "tier": "req"
   },
   {
    "concept": "The national song has equal honour, and only two of its verses were adopted, for a reason",
@@ -232,7 +244,8 @@
     }
    ],
    "art": "A street procession of 1905 in Kolkata with marchers carrying a banner, and a sheet of the song with its first two verses bracketed.",
-   "context": "This card explains why India has both an anthem and a national song, and how a dispute over the song was settled by compromise."
+   "context": "This card explains why India has both an anthem and a national song, and how a dispute over the song was settled by compromise.",
+   "tier": "opt"
   },
   {
    "concept": "The law protects the anthem from insult, and it does not force anyone to sing",
@@ -254,7 +267,8 @@
     }
    ],
    "art": "A school assembly with rows of children singing and three children standing straight and silent among them, with a teacher watching thoughtfully.",
-   "context": "This card tells what the law does and does not require, through a real case from Kerala."
+   "context": "This card tells what the law does and does not require, through a real case from Kerala.",
+   "tier": "rec"
   },
   {
    "concept": "Reading a banknote: the value, a promise and a signature",
@@ -268,7 +282,8 @@
    "perspectives": [],
    "one_view": "These features can be checked on any note. Why people trust such a promise is taken up in the lesson on community and money.",
    "art": "The front of a ten-rupee note with arrows to the numeral, the promise sentence, the signature, the emblem and the year.",
-   "context": "This card starts the close reading of a banknote with its value and its promise."
+   "context": "This card starts the close reading of a banknote with its value and its promise.",
+   "tier": "rec"
   },
   {
    "concept": "A note carries seventeen languages written in eleven scripts, and six official languages are not on it",
@@ -282,7 +297,11 @@
    "perspectives": [],
    "one_view": "The languages on the panel can be counted on any note. Which languages should be on it is a matter of opinion, and a panel of twenty-two would be hard to read at that size.",
    "art": "The language panel of a banknote enlarged, with coloured brackets grouping the lines that share a script.",
-   "context": "This card reads the languages on a banknote and separates the idea of a language from the idea of a script."
+   "context": "This card reads the languages on a banknote and separates the idea of a language from the idea of a script.",
+   "tier": "opt",
+   "quiz": [
+    2
+   ]
   },
   {
    "concept": "The pictures on notes are choices: one face, many monuments, and so far no portrait of a woman",
@@ -308,7 +327,11 @@
     }
    ],
    "art": "The backs of six banknotes fanned out, each with its monument, and beside them an empty note outline with a question mark where a picture would go.",
-   "context": "This card reads the pictures on banknotes as choices, and gives views on who and what should be shown."
+   "context": "This card reads the pictures on banknotes as choices, and gives views on who and what should be shown.",
+   "tier": "opt",
+   "quiz": [
+    1
+   ]
   },
   {
    "concept": "A note proves that it is genuine through marks that are hard to copy, and some are made to be read by touch",
@@ -322,7 +345,8 @@
    "perspectives": [],
    "one_view": "These features are published by the Reserve Bank so that everyone can check a note. Groups of blind people have said that the touch marks wear down quickly and that the smaller notes need better ones.",
    "art": "A hand holding a note against a window so that a pale watermark portrait and a dark thread show through, and another hand with closed eyes feeling the edge of a note.",
-   "context": "This card finishes the close reading of a note with the marks that guard it and the marks for reading by touch."
+   "context": "This card finishes the close reading of a note with the marks that guard it and the marks for reading by touch.",
+   "tier": "opt"
   },
   {
    "concept": "India has no national language, and the number of languages depends on who is counting",
@@ -336,7 +360,8 @@
    "perspectives": [],
    "one_view": "The legal position is on record. The different counts are all honest. They differ because there is no sharp test of where one language ends and the next begins.",
    "art": "Three tally boards side by side reading 22, 121 and 780, each with a small label saying who counted.",
-   "context": "This card explains the place of Hindi and English in law, and why counts of India's languages differ so widely."
+   "context": "This card explains the place of Hindi and English in law, and why counts of India's languages differ so widely.",
+   "tier": "opt"
   },
   {
    "concept": "Eleven languages are called classical, about two hundred are in danger, and both lists are made by people",
@@ -358,7 +383,8 @@
     }
    ],
    "art": "A shelf of old palm-leaf manuscripts under a bright lamp on one side, and on the other an elderly woman speaking to a single child with a fading speech bubble.",
-   "context": "This card looks at two official lists of languages, the honoured and the endangered, and asks who is served by each."
+   "context": "This card looks at two official lists of languages, the honoured and the endangered, and asks who is served by each.",
+   "tier": "rec"
   },
   {
    "concept": "India has no national dress, and cloth has been a tool of protest and of unfair rules",
@@ -372,7 +398,8 @@
    "perspectives": [],
    "one_view": "That India has no official dress is a matter of record. The histories here are well studied.",
    "art": "A clothes line strung across a map of India with a veshti, a mekhela chador, a pheran, a sari and a lungi pegged at the places they come from.",
-   "context": "This card shows the variety of dress in India and two moments when clothing was at the centre of a struggle."
+   "context": "This card shows the variety of dress in India and two moments when clothing was at the centre of a struggle.",
+   "tier": "rec"
   },
   {
    "concept": "'Classical' dance and music are official lists too, and the people who kept the arts alive were often pushed aside",
@@ -394,7 +421,8 @@
     }
    ],
    "art": "A dancer in mid-pose on a stage with bright lights, and in the wings an older woman in a plain sari watching, her hands making the same gesture.",
-   "context": "This card looks at who decides which arts are 'classical', using the history of one dance."
+   "context": "This card looks at who decides which arts are 'classical', using the history of one dance.",
+   "tier": "opt"
   },
   {
    "concept": "The national calendar was designed by an astrophysicist, and the school pledge by a government officer from Andhra",
@@ -408,7 +436,8 @@
    "perspectives": [],
    "one_view": "These facts are on record. They show that a national symbol can be the careful work of a scientist or of an unknown officer, and can succeed or be ignored.",
    "art": "A desk with a wall calendar showing two dates for the same day, one in each system, and a small portrait of a bespectacled scientist beside a sketch of the Sun and Earth.",
-   "context": "This card adds two quieter symbols, the national calendar and the school pledge, and credits their makers."
+   "context": "This card adds two quieter symbols, the national calendar and the school pledge, and credits their makers.",
+   "tier": "rec"
   },
   {
    "concept": "Belonging comes in layers and cannot be ordered, and in some places people disagree about the arrangement",
@@ -434,7 +463,8 @@
     }
    ],
    "art": "A child drawn at the centre of rings labelled home, town, state, country, Earth, with small symbols on each ring.",
-   "context": "This card looks at belonging as a set of layers, and at honest disagreements about it inside India."
+   "context": "This card looks at belonging as a set of layers, and at honest disagreements about it inside India.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -2432,7 +2462,8 @@
    ],
    "a": 1,
    "why": "A note is a promise, and its worth rests on trust in those who made it. They can withdraw the promise.",
-   "outcome": 0
+   "outcome": 0,
+   "card": 14
   },
   {
    "t": "mcq",
@@ -2445,7 +2476,8 @@
    ],
    "a": 3,
    "why": "The value in numerals and in words in many languages lets many readers know the sum.",
-   "outcome": 0
+   "outcome": 0,
+   "card": 13
   },
   {
    "t": "mcq",
@@ -2457,7 +2489,8 @@
    ],
    "a": 0,
    "why": "Both sides have a real point, so a reader looks at who gains and who loses from each choice.",
-   "outcome": 0
+   "outcome": 0,
+   "card": 7
   },
   {
    "t": "mcq",

@@ -144,7 +144,8 @@
    ],
    "perspectives": [],
    "art": "A zigzag path of Mars among stars over several months, with arrows to show forward, backward and forward again.",
-   "context": "This card is about the puzzle that started the long argument: why do planets sometimes move backwards?"
+   "context": "This card is about the puzzle that started the long argument: why do planets sometimes move backwards?",
+   "tier": "req"
   },
   {
    "concept": "Who moves? Aryabhata and the boat",
@@ -158,7 +159,8 @@
    ],
    "perspectives": [],
    "art": "A person sitting in a boat on a river looking at trees on the bank that seem to slide backwards, with an arrow showing the boat's own movement.",
-   "context": "This card is about the first clear Indian statement that the Earth spins, and about the objection to it."
+   "context": "This card is about the first clear Indian statement that the Earth spins, and about the objection to it.",
+   "tier": "req"
   },
   {
    "concept": "Why a steady turn cannot be felt",
@@ -172,7 +174,8 @@
    ],
    "perspectives": [],
    "art": "A girl calmly drinking tea on an aeroplane with a speed arrow outside, and a cabin with no window.",
-   "context": "This card explains why nobody could feel the Earth turn, and why that did not prove that it stood still."
+   "context": "This card explains why nobody could feel the Earth turn, and why that did not prove that it stood still.",
+   "tier": "rec"
   },
   {
    "concept": "A Sun at the centre: Nilakantha and Copernicus",
@@ -186,7 +189,8 @@
    ],
    "perspectives": [],
    "art": "The Sun in the middle with the planets on circles, and the Earth passing Mars on the inside, with a dotted line to the stars showing Mars's loop.",
-   "context": "This card is about the first models with a Sun at the centre, from India and from Poland."
+   "context": "This card is about the first models with a Sun at the centre, from India and from Poland.",
+   "tier": "req"
   },
   {
    "concept": "Tycho, Kepler and the end of perfect circles",
@@ -200,7 +204,8 @@
    ],
    "perspectives": [],
    "art": "A circle and an ellipse drawn over each other, nearly the same, with a tiny gap marked '8 arcminutes' and the Sun slightly off-centre.",
-   "context": "This card is about how a very small gap in careful readings ended 2,000 years of belief in circles."
+   "context": "This card is about how a very small gap in careful readings ended 2,000 years of belief in circles.",
+   "tier": "req"
   },
   {
    "concept": "Galileo's telescope",
@@ -214,7 +219,8 @@
    ],
    "perspectives": [],
    "art": "A row of Venus shapes from a small full disc to a large crescent, and four tiny dots beside Jupiter on three different nights.",
-   "context": "This card is about the first telescope discoveries and why Venus mattered."
+   "context": "This card is about the first telescope discoveries and why Venus mattered.",
+   "tier": "rec"
   },
   {
    "concept": "Proofs that the Earth moves",
@@ -228,7 +234,8 @@
    ],
    "perspectives": [],
    "art": "A heavy pendulum on a long wire swinging over a floor marked with a circle of pegs, with the swing slowly changing direction.",
-   "context": "This card is about the first direct evidence that the Earth moves, found long after Aryabhata and Copernicus."
+   "context": "This card is about the first direct evidence that the Earth moves, found long after Aryabhata and Copernicus.",
+   "tier": "rec"
   },
   {
    "concept": "Why bigger instruments were built",
@@ -242,7 +249,8 @@
    ],
    "perspectives": [],
    "art": "A tiny brass quadrant held in a hand beside a giant stone stairway sundial with a person climbing it.",
-   "context": "This card is about why astronomers built huge instruments, from Tycho's brass to Jai Singh's stone."
+   "context": "This card is about why astronomers built huge instruments, from Tycho's brass to Jai Singh's stone.",
+   "tier": "rec"
   },
   {
    "concept": "Astrolabes and observatories across the Islamic world and India",
@@ -256,7 +264,8 @@
    ],
    "perspectives": [],
    "art": "A brass astrolabe held by a woman at a workbench in Aleppo, with a window showing a night sky.",
-   "context": "This card is about the astronomers and instrument makers of the lands between India and Europe."
+   "context": "This card is about the astronomers and instrument makers of the lands between India and Europe.",
+   "tier": "rec"
   },
   {
    "concept": "What the stars are made of",
@@ -270,7 +279,8 @@
    ],
    "perspectives": [],
    "art": "A rainbow strip of starlight with dark lines, a young woman at a desk with a notebook and a drawing of the Sun made of hydrogen.",
-   "context": "This card is about how scientists learned what stars are made of, and about Cecilia Payne, who found it out."
+   "context": "This card is about how scientists learned what stars are made of, and about Cecilia Payne, who found it out.",
+   "tier": "rec"
   },
   {
    "concept": "Did old stone circles watch the sky?",
@@ -296,7 +306,8 @@
     }
    ],
    "art": "A ring of tall stones at dawn with the Sun rising between two of them.",
-   "context": "This card is about an open argument: did people who left no writing watch the sky with their stones?"
+   "context": "This card is about an open argument: did people who left no writing watch the sky with their stones?",
+   "tier": "opt"
   },
   {
    "concept": "Did ideas from the Islamic world reach Copernicus?",
@@ -318,7 +329,8 @@
     }
    ],
    "art": "A map with arrows from Maragha and Damascus to Krakow, and a question mark on the road between them.",
-   "context": "This card is about a question that historians are still working out: how astronomy travelled between lands."
+   "context": "This card is about a question that historians are still working out: how astronomy travelled between lands.",
+   "tier": "opt"
   }
  ],
  "agreed": [

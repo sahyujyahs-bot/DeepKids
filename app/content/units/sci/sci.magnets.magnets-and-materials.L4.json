@@ -150,7 +150,8 @@
     "A falling apple pulls the Earth upwards by exactly as much as the Earth pulls the apple down. The Earth is so heavy that it moves by a tiny amount that we can never see."
    ],
    "perspectives": [],
-   "art": "A magnet on a raft and a nail on another raft, with one equal arrow on each pointing towards the other."
+   "art": "A magnet on a raft and a nail on another raft, with one equal arrow on each pointing towards the other.",
+   "tier": "req"
   },
   {
    "concept": "Equal pulls do not mean equal moves",
@@ -163,7 +164,8 @@
     "If you hold a magnet in your hand and a pin hangs from a thread, the pin swings to the magnet. The magnet pulls your hand too, but your hand is far too heavy to feel it."
    ],
    "perspectives": [],
-   "art": "Two rafts, one tiny and one big, joined by equal arrows, with the tiny raft far from its start and the big raft hardly moved."
+   "art": "Two rafts, one tiny and one big, joined by equal arrows, with the tiny raft far from its start and the big raft hardly moved.",
+   "tier": "rec"
   },
   {
    "concept": "A nail near a magnet becomes a magnet itself",
@@ -176,7 +178,8 @@
     "A chain of paper clips hangs from one magnet, with every clip magnetised by the one above."
    ],
    "perspectives": [],
-   "art": "A magnet, a nail and a clip in a column, with small arrows inside the nail and the clip all pointing the same way."
+   "art": "A magnet, a nail and a clip in a column, with small arrows inside the nail and the clip all pointing the same way.",
+   "tier": "req"
   },
   {
    "concept": "Why two hanging nails spread apart like a V",
@@ -189,7 +192,8 @@
     "Clips hanging one below the other in a chain hang in a straight line. Each clip has only one clip below it, and no clip beside it to push away."
    ],
    "perspectives": [],
-   "art": "A magnet at the top with two nails hanging from it in a V shape, and the same pole letter marked on each tip."
+   "art": "A magnet at the top with two nails hanging from it in a V shape, and the same pole letter marked on each tip.",
+   "tier": "req"
   },
   {
    "concept": "Only a magnet can repel: the repel test",
@@ -202,7 +206,8 @@
     "A fridge door pulls a fridge magnet, but it never pushes the magnet away, so the door is not a magnet."
    ],
    "perspectives": [],
-   "art": "A floating magnet with one end of a needle pushing it away, and a plain nail pulling it from both ends."
+   "art": "A floating magnet with one end of a needle pushing it away, and a plain nail pulling it from both ends.",
+   "tier": "req"
   },
   {
    "concept": "Soft and hard magnetic materials",
@@ -215,7 +220,8 @@
     "A screwdriver can become a little magnetic after it is stroked with a magnet, because its steel is fairly hard."
    ],
    "perspectives": [],
-   "art": "A needle holding pins after the magnet has gone, next to a plain nail with its pins fallen on the table."
+   "art": "A needle holding pins after the magnet has gone, next to a plain nail with its pins fallen on the table.",
+   "tier": "req"
   },
   {
    "concept": "Why hard steel keeps its magnetism",
@@ -228,7 +234,8 @@
     "A magnet that is hammered hard many times gets weaker."
    ],
    "perspectives": [],
-   "art": "A zoomed-in view of a domain edge catching on small dots inside steel, and sliding freely inside plain iron."
+   "art": "A zoomed-in view of a domain edge catching on small dots inside steel, and sliding freely inside plain iron.",
+   "tier": "rec"
   },
   {
    "concept": "Hearing the domains click",
@@ -241,7 +248,8 @@
     "The crackle is like rain on a tin roof. Each click is one drop, and there are thousands."
    ],
    "perspectives": [],
-   "art": "A magnet moving towards an iron rod wound with wire, connected to a loudspeaker with small crackle marks."
+   "art": "A magnet moving towards an iron rod wound with wire, connected to a loudspeaker with small crackle marks.",
+   "tier": "opt"
   },
   {
    "concept": "A piece of iron can only be magnetised so far",
@@ -254,7 +262,8 @@
     "A cup holds only so much water. After it is full, a stronger tap adds nothing."
    ],
    "perspectives": [],
-   "art": "A thin nail and a fat bolt, each with small arrows inside, with the fat bolt holding more clips."
+   "art": "A thin nail and a fat bolt, each with small arrows inside, with the fat bolt holding more clips.",
+   "tier": "opt"
   },
   {
    "concept": "Keepers: why magnets are stored in pairs",
@@ -267,7 +276,8 @@
     "Store fridge magnets stacked with their sticking faces together, not loose in a drawer with metal tools."
    ],
    "perspectives": [],
-   "art": "A box with two bar magnets lying side by side with opposite poles together and a small iron bar across each end."
+   "art": "A box with two bar magnets lying side by side with opposite poles together and a small iron bar across each end.",
+   "tier": "rec"
   },
   {
    "concept": "A fridge magnet that grips on one side only",
@@ -280,7 +290,8 @@
     "Cut a bendy fridge magnet in two with scissors, and each piece is still a magnet, with its own strong side."
    ],
    "perspectives": [],
-   "art": "A bendy fridge magnet seen from the side, with alternating north and south stripes and curved loops reaching out of the front face only."
+   "art": "A bendy fridge magnet seen from the side, with alternating north and south stripes and curved loops reaching out of the front face only.",
+   "tier": "rec"
   },
   {
    "concept": "Magnet against the whole Earth",
@@ -293,7 +304,8 @@
     "Drop a nail and gravity pulls it to the floor. Hold a small magnet just above it and the magnet lifts it back up."
    ],
    "perspectives": [],
-   "art": "A small magnet holding up a nail, and a large Earth below with a thin arrow pulling the nail down."
+   "art": "A small magnet holding up a nail, and a large Earth below with a thin arrow pulling the nail down.",
+   "tier": "opt"
   },
   {
    "concept": "Magnetic pull and static pull are not the same",
@@ -306,7 +318,8 @@
     "A balloon rubbed on hair sticks to a wall, and a magnet does not stick to a plastered wall."
    ],
    "perspectives": [],
-   "art": "A comb picking up paper scraps on the left and a magnet picking up pins on the right."
+   "art": "A comb picking up paper scraps on the left and a magnet picking up pins on the right.",
+   "tier": "rec"
   },
   {
    "concept": "Magnetic memory: how a hard disk and a card hold information",
@@ -319,7 +332,8 @@
     "A hard disk inside a computer stores a whole library on spinning magnetic plates."
    ],
    "perspectives": [],
-   "art": "A spinning disk with tiny arrows pointing up and down along a track, and a small head above it."
+   "art": "A spinning disk with tiny arrows pointing up and down along a track, and a small head above it.",
+   "tier": "rec"
   },
   {
    "concept": "Is a magnetic field a real thing?",
@@ -349,7 +363,8 @@
      "explanation": "The field is a very good description, but we only ever measure the pulls. Asking whether the field is a thing is a question science cannot settle by measuring."
     }
    ],
-   "art": "Iron filings in curved lines around a magnet, with four small speech bubbles from four different thinkers."
+   "art": "Iron filings in curved lines around a magnet, with four small speech bubbles from four different thinkers.",
+   "tier": "rec"
   }
  ],
  "agreed": [

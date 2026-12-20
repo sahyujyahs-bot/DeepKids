@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "The three layers are agreed. How anyone can know them without going there is the subject of the next two cards.",
    "art": "A mango cut in half beside the Earth cut in half, with skin, flesh and stone matched to crust, mantle and core.",
-   "context": "This card names the layers first, so that every later card has somewhere to stand."
+   "context": "This card names the layers first, so that every later card has somewhere to stand.",
+   "tier": "req"
   },
   {
    "concept": "Earthquake waves travel through the whole Earth, and they are how we see inside",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "Reading the layers from earthquake waves is a tested method. Thousands of earthquakes give the same answer.",
    "art": "A cut-away Earth with an earthquake marked at the top and curved wave paths bending through the layers to seismographs on the far side.",
-   "context": "This card explains the main way scientists know what lies inside the Earth."
+   "context": "This card explains the main way scientists know what lies inside the Earth.",
+   "tier": "req"
   },
   {
    "concept": "One kind of wave cannot cross liquid, and that is how the liquid outer core and the solid inner core were found",
@@ -65,7 +67,8 @@
    "perspectives": [],
    "one_view": "The liquid outer core and solid inner core are agreed, and every large earthquake confirms them.",
    "art": "A cut-away Earth with side-to-side waves stopping at the edge of the liquid outer core, and a faint wave bouncing off a solid inner ball to a seismograph.",
-   "context": "This card shows how the core was found to be liquid outside and solid inside, and credits Inge Lehmann."
+   "context": "This card shows how the core was found to be liquid outside and solid inside, and credits Inge Lehmann.",
+   "tier": "req"
   },
   {
    "concept": "The stiff outer shell of the Earth is broken into plates, which ride on mantle rock that slowly flows",
@@ -88,7 +91,8 @@
     }
    ],
    "art": "A boiled egg with a cracked shell beside a globe cracked into plates, and a small side view of a stiff slab resting on a soft glowing layer.",
-   "context": "This card says what a plate is, before the cards that say what plates do."
+   "context": "This card says what a plate is, before the cards that say what plates do.",
+   "tier": "req"
   },
   {
    "concept": "Plates move about as fast as a fingernail grows, and over millions of years that is very far",
@@ -103,7 +107,8 @@
    "perspectives": [],
    "one_view": "Plate speeds are measured directly by satellites, and are agreed.",
    "art": "A child's fingernail beside a ruler marked 5 cm, and a row of arrows showing the distance after 1,000, a million and 50 million years.",
-   "context": "This card shows how a very slow movement adds up to a very large one."
+   "context": "This card shows how a very slow movement adds up to a very large one.",
+   "tier": "rec"
   },
   {
    "concept": "Almost everything happens at the edges of plates, where they meet in three ways",
@@ -118,7 +123,8 @@
    "perspectives": [],
    "one_view": "The three kinds of plate edge are mapped from earthquakes and satellite measurements, and are agreed.",
    "art": "Three pairs of hands over a map, pulling apart, pushing together and sliding, each labelled with its edge name and example.",
-   "context": "This card sets out the three ways plates meet, before each is taken in turn."
+   "context": "This card sets out the three ways plates meet, before each is taken in turn.",
+   "tier": "req"
   },
   {
    "concept": "Where plates pull apart, hot rock rises and makes new sea floor",
@@ -133,7 +139,8 @@
    "perspectives": [],
    "one_view": "The growth of the sea floor at ridges is measured by satellites and agreed.",
    "art": "A cross-section of an ocean with a ridge in the middle, hot rock rising, and two plates moving away to left and right.",
-   "context": "This card describes the first kind of plate edge, where new sea floor is made."
+   "context": "This card describes the first kind of plate edge, where new sea floor is made.",
+   "tier": "req"
   },
   {
    "concept": "The sea floor is young everywhere, so it must be made and destroyed",
@@ -148,7 +155,8 @@
    "perspectives": [],
    "one_view": "The ages of sea-floor rock come from measurement of many samples and are agreed.",
    "art": "A world map with the sea floor coloured from red near the ridges through yellow and green to blue far away, labelled with millions of years.",
-   "context": "This card gives the first proof that the sea floor spreads: the age of its rock."
+   "context": "This card gives the first proof that the sea floor spreads: the age of its rock.",
+   "tier": "rec"
   },
   {
    "concept": "Magnetic stripes on the sea floor are a recording of its spreading",
@@ -163,7 +171,8 @@
    "perspectives": [],
    "one_view": "The magnetic stripes and their meaning are agreed, and tested at many ridges.",
    "art": "The sea floor on both sides of a ridge shown as mirrored black and white stripes, with a hot ridge in the middle making new stripes.",
-   "context": "This card gives the second proof that the sea floor spreads."
+   "context": "This card gives the second proof that the sea floor spreads.",
+   "tier": "rec"
   },
   {
    "concept": "Where plates push together, old sea floor bends down and sinks into the mantle",
@@ -178,7 +187,8 @@
    "perspectives": [],
    "one_view": "Subduction is measured by earthquake records and agreed.",
    "art": "A cross-section showing a plate bending down into a trench, a slanted line of earthquakes, and a row of volcanoes on the upper plate.",
-   "context": "This card shows where old sea floor goes, which solves the puzzle of the young sea floor."
+   "context": "This card shows where old sea floor goes, which solves the puzzle of the young sea floor.",
+   "tier": "req"
   },
   {
    "concept": "Earthquake waves can make a picture of a sunken plate, far down in the mantle",
@@ -193,7 +203,8 @@
    "perspectives": [],
    "one_view": "Seismic pictures of sunken plates are accepted, though details differ between studies.",
    "art": "A slice of the Earth with a cold blue slab sinking from the surface towards the core, and hot red regions near the bottom.",
-   "context": "This card shows how a sunken plate is seen without any drill."
+   "context": "This card shows how a sunken plate is seen without any drill.",
+   "tier": "opt"
   },
   {
    "concept": "Where two continents meet, neither sinks, and the land crumples into mountains",
@@ -208,7 +219,8 @@
    "perspectives": [],
    "one_view": "That the Himalaya were made by India meeting Asia is agreed. The date of first contact is argued, with answers from about 55 to about 35 million years ago.",
    "art": "Two thick blocks pushed together with layers folding up in the middle into a ridge, labelled Himalaya.",
-   "context": "This card explains the highest mountains on Earth as two continents pushed together."
+   "context": "This card explains the highest mountains on Earth as two continents pushed together.",
+   "tier": "req"
   },
   {
    "concept": "Where plates slide past each other, the ground sticks for years and then jumps",
@@ -223,7 +235,8 @@
    "perspectives": [],
    "one_view": "The motion along transform faults is measured by satellites and agreed.",
    "art": "Two blocks sliding past each other with a fence across the line showing a sideways shift of a few metres.",
-   "context": "This card describes the third way plates meet."
+   "context": "This card describes the third way plates meet.",
+   "tier": "rec"
   },
   {
    "concept": "What moves the plates? Heat from inside the Earth, and scientists argue about how",
@@ -250,7 +263,8 @@
     }
    ],
    "art": "A cut-away of the mantle with slow circling arrows, a plate being pulled down at a trench by its own heavy edge, and a ridge on the other side.",
-   "context": "This card asks what drives the plates, and gives the answers geologists argue over."
+   "context": "This card asks what drives the plates, and gives the answers geologists argue over.",
+   "tier": "opt"
   },
   {
    "concept": "Matching fossils, coal and ice scratches show that the southern lands were once joined",
@@ -273,7 +287,8 @@
     }
    ],
    "art": "A map of the southern lands fitted together as Gondwana, with Glossopteris leaves, a Mesosaurus and glacier scratches marked in the right places.",
-   "context": "This card gives the evidence from fossils and rocks that the continents were once joined."
+   "context": "This card gives the evidence from fossils and rocks that the continents were once joined.",
+   "tier": "rec"
   },
   {
    "concept": "Old lava records how far from the Equator it was when it cooled",
@@ -288,7 +303,8 @@
    "perspectives": [],
    "one_view": "Palaeomagnetism is a tested method, though each result has an error that scientists try to measure.",
    "art": "A map with a strip of old rock samples in India, each with a small needle at a different angle, and a line of arrows going from the far south to India.",
-   "context": "This card shows how old rock tells where a continent used to be."
+   "context": "This card shows how old rock tells where a continent used to be.",
+   "tier": "opt"
   },
   {
    "concept": "A plate moving over a hot spot leaves a trail of volcanoes",
@@ -303,7 +319,8 @@
    "perspectives": [],
    "one_view": "That a moving plate leaves a trail over a hot source is agreed. What the source is, is argued, and has its own card.",
    "art": "A map of the Indian Ocean with a chain of dots from Réunion through Chagos, the Maldives and Lakshadweep to the Deccan lava, labelled with ages.",
-   "context": "This card shows a trail that a moving plate leaves, and ties the Deccan to the Indian Ocean."
+   "context": "This card shows a trail that a moving plate leaves, and ties the Deccan to the Indian Ocean.",
+   "tier": "opt"
   },
   {
    "concept": "Do hotspots rise from near the core, or from just under the plate? Geologists disagree",
@@ -330,7 +347,8 @@
     }
    ],
    "art": "Two cross-sections of the Earth side by side: one with a thin column of hot rock from the core, and one with a shallow crack under a stretched plate.",
-   "context": "This card gives a debate about hotspots that is open today."
+   "context": "This card gives a debate about hotspots that is open today.",
+   "tier": "opt"
   },
   {
    "concept": "Pieces of the deep Earth come up to the surface, and India has famous ones",
@@ -345,7 +363,8 @@
    "perspectives": [],
    "one_view": "The origin of diamonds and ophiolites is agreed from their chemistry and structure.",
    "art": "A cross-section of a volcanic pipe carrying a diamond up from deep, and beside it a slice of layered sea-floor rock standing on a mountain.",
-   "context": "This card shows a second way to know the deep Earth: pieces of it reach the surface."
+   "context": "This card shows a second way to know the deep Earth: pieces of it reach the surface.",
+   "tier": "opt"
   },
   {
    "concept": "Scientists copy the deep Earth by squeezing a speck of rock between two diamonds",
@@ -360,7 +379,8 @@
    "perspectives": [],
    "one_view": "The method is accepted. The results for the very hottest conditions have an uncertainty that scientists still work to reduce.",
    "art": "Two diamond tips facing each other with a tiny speck between them and a thin laser beam passing through.",
-   "context": "This card shows how the deep Earth is tested in a laboratory."
+   "context": "This card shows how the deep Earth is tested in a laboratory.",
+   "tier": "opt"
   },
   {
    "concept": "Oceans open and close, and the continents gather and scatter again and again",
@@ -387,7 +407,8 @@
     }
    ],
    "art": "Three globes showing Pangaea, today's continents and a guess of the next supercontinent, with question marks.",
-   "context": "This card shows that the map of the world has changed many times and will change again."
+   "context": "This card shows that the map of the world has changed many times and will change again.",
+   "tier": "opt"
   },
   {
    "concept": "When did the plates start moving? Geologists give three answers",
@@ -414,7 +435,8 @@
     }
    ],
    "art": "A long timeline of the Earth's history with three arrows pointing to different starting points for plate motion.",
-   "context": "This card gives a basic question about the Earth's history that is wide open."
+   "context": "This card gives a basic question about the Earth's history that is wide open.",
+   "tier": "rec"
   },
   {
    "concept": "Did India carry living beings across the ocean, as a ferry does?",
@@ -437,7 +459,8 @@
     }
    ],
    "art": "A map of a drifting India with a purple frog drawn on the plate, and thin arrows to Seychelles and Asia.",
-   "context": "This card shows that the movement of plates shapes the history of living beings."
+   "context": "This card shows that the movement of plates shapes the history of living beings.",
+   "tier": "opt"
   },
   {
    "concept": "Do other worlds have moving plates? So far the Earth is the only one known",
@@ -452,7 +475,8 @@
    "perspectives": [],
    "one_view": "That the Earth alone has plates today is the general view. What this means for life elsewhere is not known.",
    "art": "The Earth, Venus and Mars side by side, with the Earth cracked into plates and the other two shown with a single shell.",
-   "context": "This card ends the ladder by asking whether the Earth's moving ground is unusual."
+   "context": "This card ends the ladder by asking whether the Earth's moving ground is unusual.",
+   "tier": "opt"
   }
  ],
  "agreed": [

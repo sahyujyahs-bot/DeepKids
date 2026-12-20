@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "Both kinds of mixing have been measured with instruments that count the light at each colour, and both follow this rule.",
    "art": "Two panels: three torches overlapping into white on a wall, and three blobs of paint overlapping into dark brown, with an eye receiving arrows of light in each.",
-   "context": "This card joins two earlier rules about colour mixing into one rule that the rest of the lesson uses."
+   "context": "This card joins two earlier rules about colour mixing into one rule that the rest of the lesson uses.",
+   "tier": "req"
   },
   {
    "concept": "The three ink colours are the opposites of the three light colours",
@@ -62,7 +63,8 @@
     }
    ],
    "art": "Three overlapping ink circles, cyan, magenta and yellow, with red, green and blue showing in the overlaps and near-black in the centre.",
-   "context": "This card explains the colours inside every printer and why blue and yellow paints make green."
+   "context": "This card explains the colours inside every printer and why blue and yellow paints make green.",
+   "tier": "req"
   },
   {
    "concept": "How does the eye turn three signals into colours? Two rival ideas were both partly right",
@@ -84,7 +86,8 @@
     }
    ],
    "art": "Three cone shapes labelled long, middle and short feeding into two see-saws, one labelled red and green, the other blue and yellow.",
-   "context": "This card tells how a long argument among scientists about colour ended with both sides being right."
+   "context": "This card tells how a long argument among scientists about colour ended with both sides being right.",
+   "tier": "opt"
   },
   {
    "concept": "Scattering: very small things send light off in all directions",
@@ -99,7 +102,8 @@
    "perspectives": [],
    "one_view": "Scattering by small particles is seen and measured directly, and this card only says what it is.",
    "art": "A torch beam crossing a bottle of milky water, with small arrows leaving the beam sideways in every direction.",
-   "context": "This card names the process that takes light out of a beam and sends it sideways, which is what the bottle test shows."
+   "context": "This card names the process that takes light out of a beam and sends it sideways, which is what the bottle test shows.",
+   "tier": "req"
   },
   {
    "concept": "Air scatters violet and blue light many times more strongly than red light",
@@ -122,7 +126,8 @@
     }
    ],
    "art": "White sunlight entering a layer of air, with many short blue arrows flying off sideways and a few long red arrows continuing straight.",
-   "context": "This card gives the rule and the numbers behind the blue of the sky."
+   "context": "This card gives the rule and the numbers behind the blue of the sky.",
+   "tier": "req"
   },
   {
    "concept": "The blue sky is evidence that air is made of separate molecules",
@@ -144,7 +149,8 @@
     }
    ],
    "art": "A zoom-in circle on clear air showing scattered dots, bunched in some places and sparse in others, with light bending off the bunches.",
-   "context": "This card shows that the sky's colour told scientists something about what air is made of."
+   "context": "This card shows that the sky's colour told scientists something about what air is made of.",
+   "tier": "opt"
   },
   {
    "concept": "Why the sky is blue and not violet",
@@ -158,7 +164,8 @@
    "perspectives": [],
    "one_view": "The amounts of each colour in sunlight and in skylight are measured, and so is the response of human cones. The three reasons together account for the blue.",
    "art": "A bar chart of skylight with a tall violet and blue end, overlaid with a curve showing how strongly human eyes respond, peaking in blue and falling at violet.",
-   "context": "This card answers a question the scattering rule raises: if violet scatters most, why is the sky blue?"
+   "context": "This card answers a question the scattering rule raises: if violet scatters most, why is the sky blue?",
+   "tier": "req"
   },
   {
    "concept": "At sunset the light crosses far more air, so its blue has been scattered away",
@@ -172,7 +179,8 @@
    "perspectives": [],
    "one_view": "The path length through the air and the colour left in the beam have both been measured, and they match the scattering rule.",
    "art": "A curved Earth with a thin layer of air, one short ray coming straight down to a noon town and one long ray skimming through the air to an evening town.",
-   "context": "This card explains the red of sunset with the same rule that explains the blue of noon."
+   "context": "This card explains the red of sunset with the same rule that explains the blue of noon.",
+   "tier": "req"
   },
   {
    "concept": "Bigger scatterers send all colours sideways alike, which is why clouds are white",
@@ -186,7 +194,8 @@
    "perspectives": [],
    "one_view": "How scattering depends on particle size was worked out by Gustav Mie in 1908 and has been confirmed many times.",
    "art": "Three panels: tiny dots scattering mostly blue arrows, large drops scattering arrows of all colours, and a white cloud above.",
-   "context": "This card shows that the size of the scatterer decides the colour, and explains white clouds and Mars's sky."
+   "context": "This card shows that the size of the scatterer decides the colour, and explains white clouds and Mars's sky.",
+   "tier": "rec"
   },
   {
    "concept": "Why the sea is blue: C. V. Raman disagreed with Rayleigh",
@@ -213,7 +222,8 @@
     }
    ],
    "art": "A ship's deck with a figure looking at the sea through a small prism, and a cutaway of the water showing red arrows fading with depth and blue arrows turning back up.",
-   "context": "This card tells how an Indian scientist questioned a famous answer by checking it at sea."
+   "context": "This card tells how an Indian scientist questioned a famous answer by checking it at sea.",
+   "tier": "opt"
   },
   {
    "concept": "Some blues have no blue pigment in them at all",
@@ -228,7 +238,8 @@
    "perspectives": [],
    "one_view": "Electron microscopes show these structures directly, and their sizes match the colours they send back.",
    "art": "A kingfisher feather with a zoom-in circle showing a spongy network of tiny holes, and blue arrows bouncing out of it.",
-   "context": "This card connects the blue sky to blue feathers: both are colour made by structure and not by pigment."
+   "context": "This card connects the blue sky to blue feathers: both are colour made by structure and not by pigment.",
+   "tier": "rec"
   },
   {
    "concept": "One kind of sensor cannot see colour, which is why moonlit nights look grey to us",
@@ -242,7 +253,8 @@
    "perspectives": [],
    "one_view": "That colour vision needs a comparison between sensor kinds follows from how a sensor works, and tests on people and other animals confirm it.",
    "art": "A garden shown twice, once in daylight in full colour and once by moonlight in greys, with three cones lit in the first and one rod lit in the second.",
-   "context": "This card explains what an eye needs in order to see colour at all, before we compare different animals."
+   "context": "This card explains what an eye needs in order to see colour at all, before we compare different animals.",
+   "tier": "rec"
   },
   {
    "concept": "Different animals have different numbers of sensor kinds: two, three, four or more",
@@ -257,7 +269,8 @@
    "perspectives": [],
    "one_view": "The kinds of cone in these animals have been counted by measuring the light each one absorbs, and by training tests.",
    "art": "A row of five animals, a dolphin, a dog, a child, a parrot and a bee, each with small coloured bars showing their kinds of sensor.",
-   "context": "This card counts colour sensors across animals, to show that human colour vision is one kind among many."
+   "context": "This card counts colour sensors across animals, to show that human colour vision is one kind among many.",
+   "tier": "req"
   },
   {
    "concept": "Birds see mixtures of colour that no human language has a name for",
@@ -271,7 +284,8 @@
    "perspectives": [],
    "one_view": "The birds' choices in the tests show they can tell the lamps apart. What the mixture looks like to a hummingbird is a separate question, taken up later in this lesson.",
    "art": "A hummingbird hovering between two feeders, each lit by a lamp that looks the same green, with a faint violet halo drawn round one lamp.",
-   "context": "This card gives a test showing that birds separate colours our eyes cannot."
+   "context": "This card gives a test showing that birds separate colours our eyes cannot.",
+   "tier": "opt"
   },
   {
    "concept": "More kinds of sensor does not simply mean more colours: the mantis shrimp",
@@ -292,7 +306,8 @@
     }
    ],
    "art": "A mantis shrimp with large stalked eyes facing two coloured tubes in a tank, with a row of twelve small coloured squares above the eyes.",
-   "context": "This card shows a surprise that stops us from ranking animals by how many colour sensors they have."
+   "context": "This card shows a surprise that stops us from ranking animals by how many colour sensors they have.",
+   "tier": "opt"
   },
   {
    "concept": "Some animals see colour by moonlight, when we cannot",
@@ -306,7 +321,8 @@
    "perspectives": [],
    "one_view": "The training tests gave clear results, and the animals' eye structures explain them.",
    "art": "A hawkmoth hovering in front of a blue card and a yellow card under a starry sky, with the cards drawn in colour for the moth and in grey for a watching person.",
-   "context": "This card shows that the grey night is a fact about our eyes, and that a moth or a gecko at the same hour has colour."
+   "context": "This card shows that the grey night is a fact about our eyes, and that a moth or a gecko at the same hour has colour.",
+   "tier": "opt"
   },
   {
    "concept": "A few people may have four working kinds of cone",
@@ -328,7 +344,8 @@
     }
    ],
    "art": "Four overlapping curves of cone response, three solid and one dotted lying between two of the others, with a question mark over the dotted one.",
-   "context": "This card shows that even among people the number of colour sensors is not the same for everyone."
+   "context": "This card shows that even among people the number of colour sensors is not the same for everyone.",
+   "tier": "opt"
   },
   {
    "concept": "What colours are like for another being is something science cannot yet tell us",
@@ -354,7 +371,8 @@
     }
    ],
    "art": "A mango in the centre with a child, a bee and a parrot looking at it, each with an empty thought-bubble holding only a question mark.",
-   "context": "This card says plainly where the science of colour ends: at the experience of colour itself."
+   "context": "This card says plainly where the science of colour ends: at the experience of colour itself.",
+   "tier": "rec"
   },
   {
    "concept": "Do the colour words of your language change the colours you see?",
@@ -376,7 +394,8 @@
     }
    ],
    "art": "One smooth band of colour from green to blue, cut by dotted lines in three different places for three languages, each with its words written above.",
-   "context": "This card gives a live debate about how much our language shapes the colours we notice."
+   "context": "This card gives a live debate about how much our language shapes the colours we notice.",
+   "tier": "opt"
   },
   {
    "concept": "Satellites read the colour of the sea to find where fish are feeding",
@@ -390,7 +409,8 @@
    "perspectives": [],
    "one_view": "These are working systems, checked against water samples collected from ships.",
    "art": "A satellite over the Arabian Sea with a patch of greener water marked, a fishing boat heading towards it, and a thin blue haze of air drawn between sea and satellite.",
-   "context": "This card shows the science of scattering and colour at work for India's fishing communities."
+   "context": "This card shows the science of scattering and colour at work for India's fishing communities.",
+   "tier": "opt"
   }
  ],
  "agreed": [

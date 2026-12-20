@@ -36,7 +36,8 @@
    "perspectives": [],
    "one_view": "The minerals in a rock can be seen with a lens and named by tests, so there is one honest view here. What counts as a mineral at the edges has its own card.",
    "art": "A piece of speckled granite with three arrows to enlarged grains labelled quartz, feldspar and mica.",
-   "context": "This card says what a rock is made of, before we ask how rocks are made."
+   "context": "This card says what a rock is made of, before we ask how rocks are made.",
+   "tier": "req"
   },
   {
    "concept": "Geologists sort rocks by how they were made, and there are three ways",
@@ -52,7 +53,8 @@
    "perspectives": [],
    "one_view": "Geologists everywhere use these three groups. How they came to accept that some rocks were once melted is told in the history part of this lesson.",
    "art": "Three panels: a glowing melt cooling into a speckled rock, grains settling in water into layers, and a layered rock being squeezed and heated into a banded rock.",
-   "context": "This card gives the three groups that the next cards explain one by one."
+   "context": "This card gives the three groups that the next cards explain one by one.",
+   "tier": "req"
   },
   {
    "concept": "Igneous rock: melted rock that cooled and turned solid",
@@ -68,7 +70,8 @@
    "perspectives": [],
    "one_view": "People have watched lava cool into rock at many volcanoes, so there is one honest view of how this group forms.",
    "art": "A cut-away volcano with red magma rising, some stopping underground in a large pocket and some flowing out of the top as lava.",
-   "context": "This card explains the first of the three groups: rocks that were once liquid."
+   "context": "This card explains the first of the three groups: rocks that were once liquid.",
+   "tier": "req"
   },
   {
    "concept": "Crystal size tells how fast a melt cooled: granite and basalt",
@@ -83,7 +86,8 @@
    "perspectives": [],
    "one_view": "Around 1800 the Scottish scientist James Hall melted basalt in a furnace and cooled it at different speeds. The result has been repeated many times since.",
    "art": "Two rock pieces side by side: speckled granite with large clear grains labelled cooled slowly, deep down, and plain dark basalt labelled cooled quickly, at the surface.",
-   "context": "This card shows how to read the cooling history of an igneous rock from its grains."
+   "context": "This card shows how to read the cooling history of an igneous rock from its grains.",
+   "tier": "opt"
   },
   {
    "concept": "The Deccan: lava that covered much of western and central India",
@@ -98,7 +102,8 @@
    "perspectives": [],
    "one_view": "The extent, thickness and age of the Deccan lava have been measured by many teams, so there is one honest view of these facts. What the eruptions did to life on Earth is debated, and that has its own card.",
    "art": "Flat-topped hills of the Western Ghats in stepped layers of dark rock, with a small map of India showing the Deccan lava area shaded.",
-   "context": "This card shows igneous rock on a huge scale in India."
+   "context": "This card shows igneous rock on a huge scale in India.",
+   "tier": "opt"
   },
   {
    "concept": "The old granite and gneiss of South India",
@@ -114,7 +119,8 @@
    "perspectives": [],
    "one_view": "The ages of these rocks have been measured in several laboratories with atoms that keep time, as a later card explains.",
    "art": "Rounded grey granite boulders with a carved stone temple among them, and a child's hand resting on the rock.",
-   "context": "This card shows that the ground under much of South India is some of the oldest rock on Earth."
+   "context": "This card shows that the ground under much of South India is some of the oldest rock on Earth.",
+   "tier": "opt"
   },
   {
    "concept": "Sedimentary rock: grains that settled, were buried and stuck together",
@@ -130,7 +136,8 @@
    "perspectives": [],
    "one_view": "Sediment can be watched settling in rivers and lakes today, and drilling into the sea floor shows it hardening with depth.",
    "art": "A river carrying sand into a sea, with a cut-away of the sea floor showing loose sand at the top grading down into solid layered sandstone.",
-   "context": "This card explains the second of the three groups: rocks made of settled grains."
+   "context": "This card explains the second of the three groups: rocks made of settled grains.",
+   "tier": "req"
   },
   {
    "concept": "Layers are pages, with the oldest at the bottom",
@@ -157,7 +164,8 @@
     }
    ],
    "art": "A cliff with five coloured layers numbered 1 at the bottom to 5 at the top, with ripple marks in one layer and shells in another.",
-   "context": "This card gives the rule for reading a stack of rock layers, and credits three people who reasoned it out in three countries."
+   "context": "This card gives the rule for reading a stack of rock layers, and credits three people who reasoned it out in three countries.",
+   "tier": "req"
   },
   {
    "concept": "Limestone and coal: rock made by living beings",
@@ -173,7 +181,8 @@
    "perspectives": [],
    "one_view": "Shell pieces can be seen in limestone under a lens, and plant remains in coal under a microscope, so there is one honest view here.",
    "art": "A sea floor with clams, snails and corals above a cut-away that shows shell mud grading down into solid limestone full of shell shapes.",
-   "context": "This card shows that living beings make rock, which blurs the line between the living world and the rock world."
+   "context": "This card shows that living beings make rock, which blurs the line between the living world and the rock world.",
+   "tier": "opt"
   },
   {
    "concept": "Fossils: the shapes of past life kept in rock",
@@ -201,7 +210,8 @@
     }
    ],
    "art": "Four steps in a row: a shelled sea animal on the sea floor, the shell half buried in mud, the shell deep under many layers, and a cliff with the fossil shell showing.",
-   "context": "This card explains how the shape of a living being comes to be kept in stone."
+   "context": "This card explains how the shape of a living being comes to be kept in stone.",
+   "tier": "rec"
   },
   {
    "concept": "Fossils are rare: quick burial is needed, and most beings leave none",
@@ -216,7 +226,8 @@
    "perspectives": [],
    "one_view": "Scientists who study how bodies break down have watched this on beaches, in forests and in laboratories, so there is one honest view here.",
    "art": "A split picture: on the left a leaf on open ground breaking up in rain, on the right the same leaf under a fresh layer of mud with its outline kept.",
-   "context": "This card explains why so few living beings become fossils, and links to the test you do at home."
+   "context": "This card explains why so few living beings become fossils, and links to the test you do at home.",
+   "tier": "rec"
   },
   {
    "concept": "Sea shells on mountain tops: rock is lifted",
@@ -231,7 +242,8 @@
    "perspectives": [],
    "one_view": "Satellites now measure the movement of the plates and the rise of the Himalaya directly, so there is one honest view of this today.",
    "art": "A mountain peak with a zoom-in circle showing shell fossils in the summit rock, and a small diagram of two slabs of land pushing together with folded layers between them.",
-   "context": "This card answers the puzzle the lesson opened with: how a sea shell comes to be on a mountain."
+   "context": "This card answers the puzzle the lesson opened with: how a sea shell comes to be on a mountain.",
+   "tier": "opt"
   },
   {
    "concept": "Metamorphic rock: changed by heat and squeezing, without melting",
@@ -246,7 +258,8 @@
    "perspectives": [],
    "one_view": "Laboratories have heated and squeezed rock samples and watched these changes happen, so there is one honest view here.",
    "art": "Four pairs joined by arrows: limestone to marble, sandstone to quartzite, mudstone to slate, granite to banded gneiss.",
-   "context": "This card explains the third of the three groups: rocks that were changed while still solid."
+   "context": "This card explains the third of the three groups: rocks that were changed while still solid.",
+   "tier": "req"
   },
   {
    "concept": "The rock cycle: any rock can become any other",
@@ -273,7 +286,8 @@
     }
    ],
    "art": "A circle of arrows joining three rocks labelled igneous, sedimentary and metamorphic, with small pictures on the arrows: rain and a river, burial and squeezing, melting and cooling.",
-   "context": "This card joins the three groups into one slow cycle."
+   "context": "This card joins the three groups into one slow cycle.",
+   "tier": "req"
   },
   {
    "concept": "Reading a loose stone, and collecting without harm",
@@ -289,7 +303,8 @@
    "perspectives": [],
    "one_view": "The scratch test gives the same order for everyone, and the safety rules come from real injuries, so there is one honest view here.",
    "art": "A child's hands scratching a white stone with a steel spoon on a newspaper, with a small row of stones in an egg tray, each with a paper label.",
-   "context": "This card shows how to study a stone yourself, and how to collect safely and lawfully."
+   "context": "This card shows how to study a stone yourself, and how to collect safely and lawfully.",
+   "tier": "rec"
   },
   {
    "concept": "How old is a rock? Atoms that keep time",
@@ -319,7 +334,8 @@
     }
    ],
    "art": "A zircon crystal drawn three times, at formation, at half time and now, with green dots for uranium slowly replaced by grey dots for lead.",
-   "context": "This card explains how the huge ages in this lesson are measured, and how the answer changed over time."
+   "context": "This card explains how the huge ages in this lesson are measured, and how the answer changed over time.",
+   "tier": "rec"
   },
   {
    "concept": "What killed the dinosaurs: the Deccan lava, a rock from space, or both?",
@@ -345,7 +361,8 @@
     }
    ],
    "art": "A split scene: on the left, lava pouring across a plain under a smoky sky, on the right a bright streak falling towards a sea, with a thin dark layer drawn in a cliff between them.",
-   "context": "This card gives a live debate among scientists, in which India's own rocks are part of the evidence."
+   "context": "This card gives a live debate among scientists, in which India's own rocks are part of the evidence.",
+   "tier": "rec"
   },
   {
    "concept": "The Earth is the source of our materials: stone, sand, salt and metals",
@@ -369,7 +386,8 @@
     }
    ],
    "art": "A kitchen shelf with a steel spoon, an aluminium pressure cooker, a copper wire, a glass tumbler, a clay pot and a phone, each joined by a thin line to a small picture of the rock it came from.",
-   "context": "This card teaches that the Earth is the source of many useful materials, including metals."
+   "context": "This card teaches that the Earth is the source of many useful materials, including metals.",
+   "tier": "rec"
   },
   {
    "concept": "Oil, natural gas and coal: old life, buried and heated",
@@ -385,7 +403,11 @@
    "perspectives": [],
    "one_view": "How fossil fuels form, and that burning them heats the Earth, are both agreed by scientists. What to do about it is a matter of many views.",
    "art": "A cut-away of sea and rock in three time steps: tiny beings sinking to the sea floor, mud burying them, and a drill reaching dark oil held in the pores of a sandstone layer.",
-   "context": "This card teaches that oil and natural gas come from the Earth, how they formed, and why they can run out."
+   "context": "This card teaches that oil and natural gas come from the Earth, how they formed, and why they can run out.",
+   "tier": "opt",
+   "quiz": [
+    6
+   ]
   },
   {
    "concept": "Mining: who digs, who pays the cost, and who decides",
@@ -416,7 +438,8 @@
     }
    ],
    "art": "A stone quarry with workers in masks and helmets cutting stone under a spray of water, and a forested hill with a village behind.",
-   "context": "This card looks honestly at what it costs to take materials from the Earth, with several views and no blame on the family."
+   "context": "This card looks honestly at what it costs to take materials from the Earth, with several views and no blame on the family.",
+   "tier": "opt"
   },
   {
    "concept": "What counts as a rock or a mineral? Ice, coal, glass and the edges of the words",
@@ -443,7 +466,8 @@
     }
    ],
    "art": "A row of five things with question marks above them: an ice cube, a lump of coal, a piece of black volcanic glass, a pearl and a tooth.",
-   "context": "This card shows where the definitions of rock and mineral run out, and invites the child to question them."
+   "context": "This card shows where the definitions of rock and mineral run out, and invites the child to question them.",
+   "tier": "opt"
   },
   {
    "concept": "Did life begin on rock?",
@@ -469,7 +493,8 @@
     }
    ],
    "art": "A split picture: on the left a tall mineral chimney on a dark sea floor with shimmering water rising, on the right a steaming pool on volcanic rock under an early sky.",
-   "context": "This card follows rocks out to one of the biggest open questions in science."
+   "context": "This card follows rocks out to one of the biggest open questions in science.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -2609,7 +2634,8 @@
    ],
    "a": 0,
    "why": "Oil and natural gas formed from tiny sea beings buried over millions of years. People burn them in a few hundred, so the Earth cannot refill them in time.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 19
   },
   {
    "t": "mcq",

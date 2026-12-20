@@ -43,7 +43,8 @@
     }
    ],
    "art": "A girl speaking into a phone, with wavy lines of sound going in. A row of dots and dashes travels across a map of India, and wavy lines come out of a second phone.",
-   "context": "This card says what a phone does: it turns your voice and words into a pattern that can travel."
+   "context": "This card says what a phone does: it turns your voice and words into a pattern that can travel.",
+   "tier": "req"
   },
   {
    "concept": "A mobile phone talks to a tower with radio waves that we cannot see",
@@ -70,7 +71,11 @@
     }
    ],
    "art": "A phone in a child's hand, with curved wave lines going out through a window to a tall tower. A cable runs from the foot of the tower into the ground.",
-   "context": "This card explains how a phone with no wire still sends a signal: with radio waves, which are light we cannot see."
+   "context": "This card explains how a phone with no wire still sends a signal: with radio waves, which are light we cannot see.",
+   "tier": "opt",
+   "quiz": [
+    2
+   ]
   },
   {
    "concept": "The internet is millions of computers joined together, and many of the cables lie under the sea",
@@ -93,7 +98,8 @@
     }
    ],
    "art": "A cutaway of the sea with a cable lying on the sea floor between India and another coast. Small flashes of light run inside the cable, and a fish swims above.",
-   "context": "This card says what the internet is made of, so the child knows it is a real thing and not magic."
+   "context": "This card says what the internet is made of, so the child knows it is a real thing and not magic.",
+   "tier": "req"
   },
   {
    "concept": "A message travels in small pieces and is put together again",
@@ -107,7 +113,11 @@
    "perspectives": [],
    "one_view": "How packets work is a design that engineers chose and wrote down, so there is one account of it. Radia Perlman, an engineer, wrote a set of rules in 1985 that helps networks find a road with no loops, and it is still in use.",
    "art": "A photo of a mango cut into eight numbered squares. The squares fly along three different winding roads, and the whole mango photo is rebuilt on a second phone.",
-   "context": "This card shows that a message is cut into pieces and rebuilt, which is why the internet keeps working when one road is blocked."
+   "context": "This card shows that a message is cut into pieces and rebuilt, which is why the internet keeps working when one road is blocked.",
+   "tier": "opt",
+   "quiz": [
+    4
+   ]
   },
   {
    "concept": "A phone is made from sand, rock and metals taken out of the Earth",
@@ -130,7 +140,8 @@
     }
    ],
    "art": "A phone opened like a book. Thin lines lead from its parts to a pile of sand, a copper rock, and a miner's hands holding a grey stone.",
-   "context": "This card shows where a phone comes from, so that caring for a device and keeping it long makes sense."
+   "context": "This card shows where a phone comes from, so that caring for a device and keeping it long makes sense.",
+   "tier": "opt"
   },
   {
    "concept": "A sent message can be copied, so it cannot be fully taken back",
@@ -145,7 +156,8 @@
    "perspectives": [],
    "one_view": "That a sent message can be copied is simply how devices work, and nobody disputes it.",
    "art": "One phone sending a photo, and the same photo appearing on more and more small phones spreading out like the branches of a tree.",
-   "context": "This card explains why a message is different from spoken words: it stays, and it can multiply."
+   "context": "This card explains why a message is different from spoken words: it stays, and it can multiply.",
+   "tier": "req"
   },
   {
    "concept": "A typed message leaves the face and the voice behind",
@@ -168,7 +180,12 @@
     }
    ],
    "art": "The word 'Okay.' in the middle, with three different faces around it: a smiling one, a sad one and a busy one.",
-   "context": "This card explains why kind people still hurt each other by message: the reader cannot see the face or hear the voice."
+   "context": "This card explains why kind people still hurt each other by message: the reader cannot see the face or hear the voice.",
+   "tier": "opt",
+   "quiz": [
+    5,
+    6
+   ]
   },
   {
    "concept": "Unkind messages hurt a real person, and doing it again and again is bullying",
@@ -191,7 +208,8 @@
     }
    ],
    "art": "A child sitting on a bed at night looking at a glowing phone, with a small dark cloud over their stomach.",
-   "context": "This card names one kind of misuse, bullying by message, and says why it hurts as much as bullying face to face."
+   "context": "This card names one kind of misuse, bullying by message, and says why it hurts as much as bullying face to face.",
+   "tier": "req"
   },
   {
    "concept": "On a screen you cannot see who is really there",
@@ -206,7 +224,8 @@
    "perspectives": [],
    "one_view": "That names and pictures on a screen can be false is a plain fact about how accounts work. People disagree only about how to guard against it.",
    "art": "A friendly cartoon child's picture on a phone screen, and behind the phone a shadow of a much taller figure holding it.",
-   "context": "This card teaches the most important fact for safety: a name on a screen proves nothing about who is typing."
+   "context": "This card teaches the most important fact for safety: a name on a screen proves nothing about who is typing.",
+   "tier": "opt"
   },
   {
    "concept": "Some facts about you are private, and passwords are never shared with friends",
@@ -229,7 +248,8 @@
     }
    ],
    "art": "A house key drawn large, with small pictures hanging from its ring: a school badge, a door number, a phone number and a padlock.",
-   "context": "This card says which facts to guard and why a password is different from an ordinary secret."
+   "context": "This card says which facts to guard and why a password is different from an ordinary secret.",
+   "tier": "req"
   },
   {
    "concept": "Ask before you take or share someone's picture",
@@ -251,7 +271,8 @@
     }
    ],
    "art": "A girl holding up a phone camera and asking with a raised hand, and her friend answering with a thumbs up.",
-   "context": "This card gives the rule for cameras: every person decides about their own picture."
+   "context": "This card gives the rule for cameras: every person decides about their own picture.",
+   "tier": "opt"
   },
   {
    "concept": "Not everything on a screen is true",
@@ -274,7 +295,8 @@
     }
    ],
    "art": "A phone showing a message with many forward arrows, and a child holding a magnifying glass over it with two question marks.",
-   "context": "This card gives two questions to ask before believing or passing on anything seen on a screen."
+   "context": "This card gives two questions to ask before believing or passing on anything seen on a screen.",
+   "tier": "req"
   },
   {
    "concept": "Many apps and games are built to keep you looking",
@@ -301,7 +323,8 @@
     }
    ],
    "art": "A child's thumb on a phone, with a long strip of video pictures running off the bottom of the screen and curling away with no end.",
-   "context": "This card explains why stopping is hard, so that the child does not blame themselves and can plan ahead."
+   "context": "This card explains why stopping is hard, so that the child does not blame themselves and can plan ahead.",
+   "tier": "opt"
   },
   {
    "concept": "A screen held close for a long time tires the eyes and can push sleep later",
@@ -324,7 +347,8 @@
     }
    ],
    "art": "A child looking up from a tablet to a far-off coconut tree through a window, with a small clock showing 20 minutes.",
-   "context": "This card says what long screen use does to the body, and gives one simple habit to rest the eyes."
+   "context": "This card says what long screen use does to the body, and gives one simple habit to rest the eyes.",
+   "tier": "opt"
   },
   {
    "concept": "Is screen time bad for children? Scientists disagree",
@@ -350,7 +374,8 @@
     }
    ],
    "art": "A balance scale with a phone on one side and a ball, a pillow and a group of friends on the other. A question mark hangs above.",
-   "context": "This card is honest that scientists have not settled how much screens harm children, and gives the best case on each side."
+   "context": "This card is honest that scientists have not settled how much screens harm children, and gives the best case on each side.",
+   "tier": "opt"
   },
   {
    "concept": "When something feels wrong: stop, do not answer, keep it, and tell a trusted adult",
@@ -373,7 +398,8 @@
     }
    ],
    "art": "Four small pictures in a row. A raised hand means stop, and a closed mouth means do not answer. A phone with a small lock on the message means keep it. The last shows a child giving the phone to a grown-up, who kneels down to listen.",
-   "context": "This card gives the four steps to take when anything on a device feels wrong, and says who a trusted adult is."
+   "context": "This card gives the four steps to take when anything on a device feels wrong, and says who a trusted adult is.",
+   "tier": "rec"
   },
   {
    "concept": "Guard the device: a lock, an ask-first rule, and the same care for tablets, computers, televisions and speakers",
@@ -389,7 +415,11 @@
    "perspectives": [],
    "one_view": "These are agreed safety habits. The disagreements about how much freedom a child should have with devices are given in the card on screen time.",
    "art": "A phone, a tablet, a laptop, a television and a round speaker in a row, each with a small padlock and a small 'ask first' hand.",
-   "context": "This card lists the habits that guard a device from misuse, and shows they apply to every device that joins the internet."
+   "context": "This card lists the habits that guard a device from misuse, and shows they apply to every device that joins the internet.",
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "A phone used well saves lives and joins people, and not everyone has one",
@@ -412,7 +442,8 @@
     }
    ],
    "art": "A small fishing boat on the sea off Kerala, and a woman on the shore at a fish market. Each holds a phone, and a dotted line joins them.",
-   "context": "This card balances the warnings: the same device does great good, and being left without one is also a harm."
+   "context": "This card balances the warnings: the same device does great good, and being left without one is also a harm.",
+   "tier": "opt"
   },
   {
    "concept": "People are not the only beings who send messages far",
@@ -434,7 +465,8 @@
     }
    ],
    "art": "An elephant herd on one side of a forest and another herd far away, joined by long low wavy lines along the ground. In a corner a honey bee dances on a comb.",
-   "context": "This card places the phone among the many ways living beings send messages, so the child sees that messaging did not begin with people."
+   "context": "This card places the phone among the many ways living beings send messages, so the child sees that messaging did not begin with people.",
+   "tier": "opt"
   },
   {
    "concept": "Some voices on a phone are computer programs. Do they understand?",
@@ -460,7 +492,8 @@
     }
    ],
    "art": "A phone with a speech bubble coming out of it and no face behind the bubble, and a child tilting her head, wondering.",
-   "context": "This card says that some answers on a device come from programs, that they can be wrong, and that nobody yet knows if a program understands."
+   "context": "This card says that some answers on a device come from programs, that they can be wrong, and that nobody yet knows if a program understands.",
+   "tier": "opt"
   },
   {
    "concept": "Old tests for words: is it true, is it kind, is it useful, is this the right time?",
@@ -486,7 +519,8 @@
     }
    ],
    "art": "A message bubble passing through four small gates in a row, labelled true, kind, useful and right time, before reaching a send button.",
-   "context": "This card brings old Indian teachings about speech to the new question of what to send."
+   "context": "This card brings old Indian teachings about speech to the new question of what to send.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -2571,7 +2605,8 @@
    ],
    "a": 1,
    "why": "Radio waves are light that our eyes cannot see, and they carry the signal to a tower. If you chose the wire, think about where the wire would be when you walk.",
-   "outcome": 0
+   "outcome": 0,
+   "card": 2
   },
   {
    "t": "mcq",
@@ -2595,7 +2630,8 @@
    ],
    "a": 1,
    "why": "Pieces may travel by different roads and arrive in a mixed order. The numbers let the phone build the photo again.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 4
   },
   {
    "t": "mcq",
@@ -2607,7 +2643,8 @@
    ],
    "a": 1,
    "why": "A typed word carries no tone. The reader has to guess the feeling, and guesses often miss. Blaming the friend skips the main point.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 7
   },
   {
    "t": "mcq",
@@ -2619,7 +2656,8 @@
    ],
    "a": 0,
    "why": "A voice note carries the voice, so the reader hears the feeling. A typed word has none, and capital letters can sound angry.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 7
   },
   {
    "t": "mcq",
@@ -2667,7 +2705,8 @@
    ],
    "a": 1,
    "why": "Misuse means using a device to harm, to trick, to spy or without leave. A lock and a call with a parent are safe.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 17
   },
   {
    "t": "mcq",

@@ -143,7 +143,8 @@
     "A mosquito's wings beat several hundred times a second, which is why the whine is so high."
    ],
    "perspectives": [],
-   "art": "A string shown as a blur, with one arrow marking the amplitude from the middle line to the edge, and a stopwatch counting the trips in one second."
+   "art": "A string shown as a blur, with one arrow marking the amplitude from the middle line to the edge, and a stopwatch counting the trips in one second.",
+   "tier": "req"
   },
   {
    "concept": "Why a thing keeps vibrating",
@@ -156,7 +157,8 @@
     "The low strings of a guitar or a violin are wound with fine wire. The wire adds weight, so a tight string can still vibrate slowly."
    ],
    "perspectives": [],
-   "art": "Four small pictures of a string in a row: pulled up and still, passing the middle with a long speed arrow, pulled down and still, passing the middle again."
+   "art": "Four small pictures of a string in a row: pulled up and still, passing the middle with a long speed arrow, pulled down and still, passing the middle again.",
+   "tier": "req"
   },
   {
    "concept": "How separate pushes become a note",
@@ -169,7 +171,8 @@
     "A cat's purr is about 25 pushes a second. That is slow enough to feel each one with your hand."
    ],
    "perspectives": [],
-   "art": "A comb and a card at the top, and below it three rows of dots: far apart labelled 'ticks', closer labelled 'rattle', and crowded labelled 'note'."
+   "art": "A comb and a card at the top, and below it three rows of dots: far apart labelled 'ticks', closer labelled 'rattle', and crowded labelled 'note'.",
+   "tier": "req"
   },
   {
    "concept": "Strings, skins and air columns",
@@ -182,7 +185,8 @@
     "Instruments with an air column include the bansuri, the nadaswaram, the shehnai, the conch and the trumpet. In the Palm Pipe, the air in a cardboard tube gave a note when you slapped the end."
    ],
    "perspectives": [],
-   "art": "Three instruments side by side, a veena, a mridangam and a bansuri, each with the vibrating part coloured: the string, the skin and the air inside."
+   "art": "Three instruments side by side, a veena, a mridangam and a bansuri, each with the vibrating part coloured: the string, the skin and the air inside.",
+   "tier": "rec"
   },
   {
    "concept": "Your voice, and the voices of other animals",
@@ -196,7 +200,8 @@
     "With your eyes shut, you can often tell the source. A cricket's chirp comes from rubbing wings. A dog's bark comes from vocal folds. A bird's song comes from the syrinx, deep in the chest."
    ],
    "perspectives": [],
-   "art": "A view down a throat showing two pale folds, drawn once open and once closed, with small puffs of air rising between them."
+   "art": "A view down a throat showing two pale folds, drawn once open and once closed, with small puffs of air rising between them.",
+   "tier": "rec"
   },
   {
    "concept": "How the vibration reaches your ear",
@@ -209,7 +214,8 @@
     "A whale's song travels through sea water for many kilometres."
    ],
    "perspectives": [],
-   "art": "A drum on the left, a row of air particles with one crowded band moving to the right, and an ear on the right with the eardrum and three small bones."
+   "art": "A drum on the left, a row of air particles with one crowded band moving to the right, and an ear on the right with the eardrum and three small bones.",
+   "tier": "rec"
   },
   {
    "concept": "Where the vibration goes",
@@ -222,7 +228,8 @@
     "A mixer-grinder stands on rubber feet, so that less of its vibration passes into the kitchen counter."
    ],
    "perspectives": [],
-   "art": "A plucked string whose blur gets thinner from left to right, with small arrows carrying energy away into the air and into a wooden board."
+   "art": "A plucked string whose blur gets thinner from left to right, with small arrows carrying energy away into the air and into a wooden board.",
+   "tier": "rec"
   },
   {
    "concept": "Is everything vibration?",
@@ -253,7 +260,8 @@
      "explanation": "A ripple in a field, the jiggling of particles and the swing of a string are different things. Calling them all 'vibration' uses one word for many ideas. The word should not be stretched until it explains nothing."
     }
    ],
-   "art": "A veena string, a wristwatch with a small crystal drawn inside, the Earth with faint ripples round it, and the Sun, in a row from small to large."
+   "art": "A veena string, a wristwatch with a small crystal drawn inside, the Earth with faint ripples round it, and the Sun, in a row from small to large.",
+   "tier": "opt"
   }
  ],
  "agreed": [

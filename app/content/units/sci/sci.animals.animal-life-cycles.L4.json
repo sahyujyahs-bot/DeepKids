@@ -132,7 +132,8 @@
     "A housefly lays eggs on rotting food, where the maggots will have something to eat."
    ],
    "perspectives": [],
-   "art": "Four panels: jelly eggs in a pond, an insect laying eggs on a leaf, a bird on a nest of hard eggs, and a cow with her calf."
+   "art": "Four panels: jelly eggs in a pond, an insect laying eggs on a leaf, a bird on a nest of hard eggs, and a cow with her calf.",
+   "tier": "req"
   },
   {
    "concept": "Mammals: growing inside, then milk",
@@ -146,7 +147,8 @@
     "A bat mother hangs upside down and her single pup clings to her for the first days."
    ],
    "perspectives": [],
-   "art": "A row of four mothers (mouse, dog, woman, elephant) each with a calendar showing longer and longer pregnancy times."
+   "art": "A row of four mothers (mouse, dog, woman, elephant) each with a calendar showing longer and longer pregnancy times.",
+   "tier": "req"
   },
   {
    "concept": "Birds: a hard shell, kept warm",
@@ -160,7 +162,8 @@
     "A peahen sits on her eggs for about four weeks."
    ],
    "perspectives": [],
-   "art": "A hen sitting on eggs with chicks following her, next to a sparrow nest with bare chicks with open beaks."
+   "art": "A hen sitting on eggs with chicks following her, next to a sparrow nest with bare chicks with open beaks.",
+   "tier": "req"
   },
   {
    "concept": "Insects: two ways to grow up",
@@ -183,7 +186,8 @@
      "explanation": "Each stage does one job well. The larva grows fast. The adult flies to find a mate and a new place to lay eggs."
     }
    ],
-   "art": "Two timelines: complete (egg, caterpillar, pupa, butterfly) and incomplete (egg, small wingless grasshopper, bigger wingless one, winged adult)."
+   "art": "Two timelines: complete (egg, caterpillar, pupa, butterfly) and incomplete (egg, small wingless grasshopper, bigger wingless one, winged adult).",
+   "tier": "req"
   },
   {
    "concept": "Amphibians: a life in two places",
@@ -197,7 +201,8 @@
     "A newt lays eggs one by one on water plants."
    ],
    "perspectives": [],
-   "art": "A frog's life in two places: jelly eggs in a stream, a tadpole clinging to a rock, a young frog on a bank and an adult frog on a leaf."
+   "art": "A frog's life in two places: jelly eggs in a stream, a tadpole clinging to a rock, a young frog on a bank and an adult frog on a leaf.",
+   "tier": "opt"
   },
   {
    "concept": "Born ready or born helpless",
@@ -211,7 +216,8 @@
     "A sparrow chick is naked and blind and needs about two weeks of feeding before she can leave the nest."
    ],
    "perspectives": [],
-   "art": "Left: a calf standing beside her mother. Right: a blind newborn kitten curled up, with a mother cat licking her."
+   "art": "Left: a calf standing beside her mother. Right: a blind newborn kitten curled up, with a mother cat licking her.",
+   "tier": "rec"
   },
   {
    "concept": "Many young or few: two different strategies",
@@ -234,7 +240,8 @@
      "explanation": "Many traits move together. Animals with short lives mature early and have many young. Animals with long lives mature late and have few. But real animals are mixed, and the surroundings matter too."
     }
    ],
-   "art": "A scale: on one side a frog with a pile of jelly eggs, on the other an elephant with a single calf, both holding up the same weight."
+   "art": "A scale: on one side a frog with a pile of jelly eggs, on the other an elephant with a single calf, both holding up the same weight.",
+   "tier": "rec"
   },
   {
    "concept": "How long do animals live?",
@@ -248,7 +255,8 @@
     "A Greenland shark is estimated to live about 270 to 500 years."
    ],
    "perspectives": [],
-   "art": "A row of animal pictures from a mayfly to a Greenland shark, with a ruler showing years."
+   "art": "A row of animal pictures from a mayfly to a Greenland shark, with a ruler showing years.",
+   "tier": "rec"
   },
   {
    "concept": "Why do lifespans differ so much?",
@@ -275,7 +283,8 @@
      "explanation": "Bodies that repair their cells and DNA well live longer. Whales and naked mole-rats seem to have special ways to keep their cells safe."
     }
    ],
-   "art": "A mouse, a parakeet, a bat and a naked mole-rat in a line, with a lifespan bar beside each one."
+   "art": "A mouse, a parakeet, a bat and a naked mole-rat in a line, with a lifespan bar beside each one.",
+   "tier": "rec"
   },
   {
    "concept": "The heartbeat pattern",
@@ -298,7 +307,8 @@
      "explanation": "The match is partly a coincidence. Humans, bats and birds do not fit it, and modern medicine has made human lives longer without changing the heart."
     }
    ],
-   "art": "A mouse and an elephant each with a heart and a counter, showing a similar total after a different number of years."
+   "art": "A mouse and an elephant each with a heart and a counter, showing a similar total after a different number of years.",
+   "tier": "rec"
   },
   {
    "concept": "Warm sand, cool sand: when temperature decides",
@@ -312,7 +322,8 @@
     "Mugger crocodile mothers guard the nest and help the hatchlings reach the water."
    ],
    "perspectives": [],
-   "art": "A turtle nest cut open in sand with eggs inside, and a thermometer showing the sand temperature."
+   "art": "A turtle nest cut open in sand with eggs inside, and a thermometer showing the sand temperature.",
+   "tier": "opt"
   },
   {
    "concept": "Can an animal avoid growing old?",
@@ -335,7 +346,8 @@
      "explanation": "Every animal ages, and the ones that seem not to are those we have not watched long enough. Ageing slowly is not the same as not ageing."
     }
    ],
-   "art": "A hydra with new buds, a naked mole-rat in a tunnel and a tortoise with a ring of years around it."
+   "art": "A hydra with new buds, a naked mole-rat in a tunnel and a tortoise with a ring of years around it.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -46,7 +46,8 @@
     }
    ],
    "art": "A tumbler of water on a table with three zoom circles: shaking dots in the steel, sliding dots in the water, flying dots in the air above.",
-   "context": "This card sets the starting point: matter is made of moving particles, and people have argued about that for a very long time."
+   "context": "This card sets the starting point: matter is made of moving particles, and people have argued about that for a very long time.",
+   "tier": "req"
   },
   {
    "concept": "Brownian motion: a jiggle we can see, caused by particles we cannot",
@@ -61,7 +62,8 @@
    "perspectives": [],
    "one_view": "Brownian motion has been watched and measured for nearly 200 years, and its cause is agreed. How scientists came to agree is told in the cards on Einstein and Perrin's evidence and in 'How we found out'.",
    "art": "A microscope view of a few round specks in water, each with a zigzag trail behind it, and a zoom showing many small molecules hitting one speck unevenly.",
-   "context": "This card gives the evidence that can be seen: specks in still water are kept jiggling by the particles around them."
+   "context": "This card gives the evidence that can be seen: specks in still water are kept jiggling by the particles around them.",
+   "tier": "req"
   },
   {
    "concept": "Heating makes particles move faster, and temperature tells us about their average energy of movement",
@@ -84,7 +86,8 @@
     }
    ],
    "art": "Two boxes of gas particles side by side, one labelled 5 degrees with short speed arrows, one labelled 30 degrees with longer arrows.",
-   "context": "This card gives the main rule of the lesson: hotter means faster particles."
+   "context": "This card gives the main rule of the lesson: hotter means faster particles.",
+   "tier": "req"
   },
   {
    "concept": "At one temperature, the particles have many different speeds",
@@ -98,7 +101,8 @@
    "perspectives": [],
    "one_view": "The spread of particle speeds has been measured directly in gases since the 1920s and matches Maxwell's sums. No other scientific view of it is in use.",
    "art": "A hill-shaped graph of 'how many particles' against 'speed' drawn twice, a tall narrow hill for cold and a lower, wider hill shifted right for hot.",
-   "context": "This card explains the word 'average': one temperature holds slow, middling and fast particles together."
+   "context": "This card explains the word 'average': one temperature holds slow, middling and fast particles together.",
+   "tier": "rec"
   },
   {
    "concept": "Diffusion: moving particles mix things without any stirring, and sooner when warm",
@@ -121,7 +125,8 @@
     }
    ],
    "art": "Three time-lapse panels of one tumbler: a tight blob of colour, a ragged cloud, then evenly tinted water, with tiny arrows on a few colour particles pointing in random directions.",
-   "context": "This card explains the colour race: particle movement mixes things, and heating speeds the mixing."
+   "context": "This card explains the colour race: particle movement mixes things, and heating speeds the mixing.",
+   "tier": "req"
   },
   {
    "concept": "Diffusion is quick across tiny distances and very slow across big ones",
@@ -137,7 +142,8 @@
    "perspectives": [],
    "one_view": "The slow, zigzag sum for diffusion was worked out by Albert Einstein in 1905 and has been confirmed by measurement many times. It is not in dispute.",
    "art": "A zigzag random path of one particle that ends only a short straight-line distance from its start, with a ruler showing the short distance against the long path.",
-   "context": "This card shows the limit of diffusion, and why living bodies larger than a speck need pumps and tubes."
+   "context": "This card shows the limit of diffusion, and why living bodies larger than a speck need pumps and tubes.",
+   "tier": "rec"
   },
   {
    "concept": "Melting with particles: the shaking grows until particles break out of their places",
@@ -153,7 +159,8 @@
    "perspectives": [],
    "one_view": "This picture of melting in pure solids is agreed and measured. Solids that do not follow it, such as glass and ghee, come in the card on softening.",
    "art": "Three panels of the same rows of particles: gently shaking in a grid, shaking hard in a grid, then sliding out of the grid as liquid.",
-   "context": "This card uses faster particles to explain melting, and why each substance melts at its own temperature."
+   "context": "This card uses faster particles to explain melting, and why each substance melts at its own temperature.",
+   "tier": "req"
   },
   {
    "concept": "Some solids have no single melting point: ghee, butter and glass soften over a range",
@@ -176,7 +183,8 @@
     }
    ],
    "art": "Two zoom circles side by side: salt with particles in a neat grid, glass with particles jumbled but touching, and below them a bangle maker's rod of soft glowing glass.",
-   "context": "This card shows where the simple picture of melting needs care: mixtures and glasses soften over a range."
+   "context": "This card shows where the simple picture of melting needs care: mixtures and glasses soften over a range.",
+   "tier": "opt"
   },
   {
    "concept": "Evaporating with particles: only the fast ones at the surface escape, and heating makes more of them",
@@ -191,7 +199,8 @@
    "perspectives": [],
    "one_view": "The particle account of evaporation is agreed and measured. One open finding, that light may also free water molecules, is in the Class 5 lesson on evaporation.",
    "art": "A zoom of a water surface with many slow particles and a few fast ones, two of the fast ones leaving the surface into the air.",
-   "context": "This card uses the spread of particle speeds to explain evaporation, and why a small rise in temperature dries things much faster."
+   "context": "This card uses the spread of particle speeds to explain evaporation, and why a small rise in temperature dries things much faster.",
+   "tier": "req"
   },
   {
    "concept": "Sublimation: some solids lose particles straight into the air without melting first",
@@ -206,7 +215,8 @@
    "perspectives": [],
    "one_view": "Sublimation is measured and agreed. It follows from the same particle picture as evaporation.",
    "art": "A white camphor tablet on a saucer drawn at week 1, week 3 and week 6, smaller each time, with faint dots drifting up from it and no puddle.",
-   "context": "This card shows that solids also lose their fastest surface particles to the air."
+   "context": "This card shows that solids also lose their fastest surface particles to the air.",
+   "tier": "opt"
   },
   {
    "concept": "Dissolving with particles: the particles of the liquid pull the solid apart and carry its particles away",
@@ -221,7 +231,8 @@
    "perspectives": [],
    "one_view": "The particle account of dissolving is agreed. What dissolves in what, and how to separate a solution again, are worked through in the three lessons on dissolving.",
    "art": "A zoom of a sugar crystal's corner in water: water molecules surrounding single sugar molecules and carrying them off.",
-   "context": "This card uses moving particles to explain dissolving, and why warm water dissolves most solids sooner."
+   "context": "This card uses moving particles to explain dissolving, and why warm water dissolves most solids sooner.",
+   "tier": "rec"
   },
   {
    "concept": "Dissolving is not melting",
@@ -236,7 +247,8 @@
    "perspectives": [],
    "one_view": "The difference between melting and dissolving is a matter of definition that all chemists share.",
    "art": "Two panels: an ice cube turning into a puddle labelled 'one substance', and a sugar cube in water labelled 'two substances mixing'.",
-   "context": "This card separates two changes that everyday speech mixes up."
+   "context": "This card separates two changes that everyday speech mixes up.",
+   "tier": "opt"
   },
   {
    "concept": "Solids mix into each other too, very slowly, and smiths have used this for a very long time",
@@ -251,7 +263,8 @@
    "perspectives": [],
    "one_view": "Diffusion in solids is measured and used in industry every day. Historians still study exactly where and when wootz steel was first made.",
    "art": "A cut-away clay crucible in a charcoal furnace with a lump of iron and leaves inside, and a zoom showing small carbon atoms moving in between large iron atoms.",
-   "context": "This card shows particle movement in the place we least expect it, inside solid metal."
+   "context": "This card shows particle movement in the place we least expect it, inside solid metal.",
+   "tier": "opt"
   },
   {
    "concept": "Living beings work by particles meeting, so heat sets the pace of life",
@@ -275,7 +288,8 @@
     }
    ],
    "art": "Two steel vessels of idli batter after one night, one flat with a snowflake sign, one risen to the brim with a sun sign, and a zoom of round yeasts and rod-shaped bacteria giving off bubbles.",
-   "context": "This card carries the main rule into living cells: heat sets the pace of the meetings that life depends on."
+   "context": "This card carries the main rule into living cells: heat sets the pace of the meetings that life depends on.",
+   "tier": "rec"
   },
   {
    "concept": "An old Indian debate: when a clay pot is baked, does heat change each atom or the whole pot?",
@@ -297,7 +311,8 @@
     }
    ],
    "art": "A dark raw clay pot and a red baked pot side by side, with one arrow from the fire pointing to a zoom of single atoms and another arrow pointing to the whole pot.",
-   "context": "This card shows that the question 'what does heat do to the smallest parts?' was argued carefully in India long before the microscope."
+   "context": "This card shows that the question 'what does heat do to the smallest parts?' was argued carefully in India long before the microscope.",
+   "tier": "opt"
   },
   {
    "concept": "For about a hundred years, many leading scientists doubted that particles were real",
@@ -323,7 +338,8 @@
     }
    ],
    "art": "A split picture: on one side a man holding up an empty palm as if asking to be shown an atom, on the other a microscope view of a speck with its measured zigzag path on squared paper.",
-   "context": "This card tells how a real scientific disagreement about unseen particles was settled by a measurement."
+   "context": "This card tells how a real scientific disagreement about unseen particles was settled by a measurement.",
+   "tier": "rec"
   },
   {
    "concept": "Today single atoms can be imaged and moved, one at a time",
@@ -345,7 +361,8 @@
     }
    ],
    "art": "A sharp needle tip hovering over a flat surface of atoms drawn as rows of bumps, with a few atoms arranged into a simple letter.",
-   "context": "This card shows that atoms, once doubted, are now handled singly, and that cold was needed to hold them still."
+   "context": "This card shows that atoms, once doubted, are now handled singly, and that cold was needed to hold them still.",
+   "tier": "opt"
   },
   {
    "concept": "What is a particle? Science uses the word well and cannot yet say finally what a particle is",
@@ -372,7 +389,8 @@
     }
    ],
    "art": "A ladder of zooms from a drop of water to a molecule, to an atom drawn mostly empty, to a ripple on a sheet, with a question mark at the last step.",
-   "context": "This card says honestly where the particle picture stops being the whole truth."
+   "context": "This card says honestly where the particle picture stops being the whole truth.",
+   "tier": "rec"
   }
  ],
  "agreed": [

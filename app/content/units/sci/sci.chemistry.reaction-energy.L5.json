@@ -35,7 +35,211 @@
    "perspectives": [],
    "one_view": "That energy moves in every reaction has been measured in many thousands of reactions and no chemist disputes it. What energy is comes in a later card.",
    "art": "Two pairs of dancers swapping partners in the middle of a circle, with small heat arrows leaving the circle on one side and entering on the other.",
-   "context": "This card says what a chemical reaction is and adds the fact the rest of the lesson stands on: energy always moves when atoms change partners."
+   "context": "This card says what a chemical reaction is and adds the fact the rest of the lesson stands on: energy always moves when atoms change partners.",
+   "tier": "req",
+   "more": [
+    "To see what changes partners, look inside an atom. Its middle holds protons, and electrons circle in shells around it. A plain atom has as many electrons as protons.",
+    "The first shell holds 2 electrons. The next two shells hold 8 each. Electrons fill the inner shells first. The ones in the last shell are the outer electrons, and they do the joining.",
+    {
+     "type": "atom",
+     "title": "Hydrogen, carbon and oxygen, with every electron counted",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 electron, alone in its shell. Room for 1 more."
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "note": "6 electrons: 2 in the first shell and 4 in the second. Room for 4 more."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 electrons: 2 in the first shell and 6 in the second. Room for 2 more."
+      }
+     ]
+    },
+    "In the cooking gas flame, the atoms of methane let go of each other and join oxygen atoms. Each line below shows who is joined to whom. Count: 1 carbon, 4 hydrogen and 4 oxygen on each side.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CH4 + 2 O2 → CO2 + 2 H2O",
+       "say": "Methane and oxygen swap partners. The 4 hydrogens leave the carbon and join oxygen to make water. The carbon joins two oxygens to make carbon dioxide. A number before a picture says how many of that molecule there are.",
+       "pic": [
+        {
+         "formula": "CH4",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ]
+         ]
+        },
+        "+",
+        "2",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        "2",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "Vinegar and baking soda make bigger molecules, so they have no pictures. Each side has 1 sodium, 5 hydrogen, 3 carbon and 5 oxygen.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "NaHCO3 + CH3COOH → CH3COONa + H2O + CO2",
+       "say": "Baking soda and vinegar swap partners to make a salt, water and carbon dioxide gas. Each side has the same atoms."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Exothermic reactions give out heat",
@@ -51,7 +255,43 @@
    "perspectives": [],
    "one_view": "Whether a reaction gives out heat can be measured with a thermometer, and the measurements agree.",
    "art": "A row of four pictures with red arrows pointing outward: a gas flame under a dosa tawa, a rusting gate, a compost heap with steam, and a child with rosy cheeks.",
-   "context": "This card names the reactions that give out heat and shows that most of them have no flame."
+   "context": "This card names the reactions that give out heat and shows that most of them have no flame.",
+   "tier": "req",
+   "more": [
+    "Chuna, or quicklime, is calcium joined to oxygen. Calcium has 20 electrons: 2, then 8, then 8, then 2 alone in the outer shell. Oxygen has room for 2 more.",
+    {
+     "type": "transfer",
+     "title": "Calcium gives two electrons to oxygen",
+     "from": {
+      "el": "Ca",
+      "z": 20
+     },
+     "to": {
+      "el": "O",
+      "z": 8
+     },
+     "n": 2
+    },
+    "The calcium atom gives away two electrons and becomes a plus-two ion. The oxygen atom takes them and becomes a minus-two ion. The two ions pull together, and that gives out heat.",
+    "Here are the other three heat-giving reactions of this card, with the atoms counted on each side. Iron and the beetle's liquids are too big to draw, so the rows use words.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CaO + H2O → Ca(OH)2",
+       "say": "Chuna and water join to make slaked lime. There is 1 calcium, 2 oxygen and 2 hydrogen on each side."
+      },
+      {
+       "eq": "4 Fe + 3 O2 → 2 Fe2O3",
+       "say": "Iron joins oxygen to make rust. There are 4 iron and 6 oxygen on each side. Iron has more than 20 electrons, so it is not drawn."
+      },
+      {
+       "eq": "C6H4(OH)2 + H2O2 → C6H4O2 + 2 H2O",
+       "say": "In the beetle, two liquids make a new one and water. There are 6 carbon, 8 hydrogen and 4 oxygen on each side."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Endothermic reactions take heat in",
@@ -66,7 +306,234 @@
    "perspectives": [],
    "one_view": "Whether a reaction takes heat in can be measured with a thermometer, and the measurements agree.",
    "art": "A fizzing steel tumbler with blue arrows pointing inward from a hand, beside a cake rising in an oven with heat arrows going into the batter.",
-   "context": "This card names the reactions that take heat in, which most people have never noticed because nothing looks cold."
+   "context": "This card names the reactions that take heat in, which most people have never noticed because nothing looks cold.",
+   "tier": "req",
+   "more": [
+    "Splitting water takes energy in. The bonds that hold hydrogen to oxygen must be pulled apart, and the atoms join again as two gases.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 H2O → 2 H2 + O2",
+       "say": "Two water molecules come apart. The hydrogens pair with each other, and the oxygens pair with each other. There are 4 hydrogen and 2 oxygen on each side. A number before a picture says how many of that molecule there are.",
+       "pic": [
+        "2",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        "2",
+        {
+         "formula": "H2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "The other endothermic changes are written out here. Each has the same atoms on both sides.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 NaHCO3 → Na2CO3 + H2O + CO2",
+       "say": "Heat splits baking soda into washing soda, water and carbon dioxide. There are 2 sodium, 2 hydrogen, 2 carbon and 6 oxygen on each side."
+      },
+      {
+       "eq": "CaCO3 → CaO + CO2",
+       "say": "Heat splits limestone into chuna and carbon dioxide. There is 1 calcium, 1 carbon and 3 oxygen on each side."
+      },
+      {
+       "eq": "3 NaHCO3 + C6H8O7 → Na3C6H5O7 + 3 H2O + 3 CO2",
+       "say": "Baking soda and citric acid make a salt, water and carbon dioxide. Each side has 3 sodium, 11 hydrogen, 9 carbon and 16 oxygen."
+      },
+      {
+       "eq": "6 CO2 + 6 H2O → C6H12O6 + 6 O2",
+       "say": "Leaves use sunlight to join carbon dioxide and water into sugar. Each side has 6 carbon, 12 hydrogen and 18 oxygen.",
+       "pic": [
+        "6",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        "6",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        "sugar",
+        "+",
+        "6",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Cold is heat leaving",
@@ -89,7 +556,178 @@
     }
    ],
    "art": "A dotted box labelled 'system' around the fizzing liquid, with everything outside labelled 'surroundings', and equal arrows showing heat leaving a hand and entering the box.",
-   "context": "This card shows that the heat of a reaction always comes from somewhere or goes somewhere, and introduces the words system and surroundings."
+   "context": "This card shows that the heat of a reaction always comes from somewhere or goes somewhere, and introduces the words system and surroundings.",
+   "tier": "rec",
+   "more": [
+    "Here is the idli steamer flame again. The same atoms go in and come out. The heat leaves the gas and goes into the water, steel and air.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CH4 + 2 O2 → CO2 + 2 H2O",
+       "say": "Each methane gives its hydrogens to oxygen. The bonds made give out more energy than the bonds broken took in. A number before a picture says how many of that molecule there are.",
+       "pic": [
+        {
+         "formula": "CH4",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ]
+         ]
+        },
+        "+",
+        "2",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        "2",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Hot and cold changes that are not reactions",
@@ -112,7 +750,161 @@
     }
    ],
    "art": "Three small scenes with blue arrows going in: an ice cube on a palm, a clay water pot with tiny drops on the outside, and a sealed cold pack being squeezed.",
-   "context": "This card shows that not every hot or cold change is a reaction. It also shows where chemists argue about the line."
+   "context": "This card shows that not every hot or cold change is a reaction. It also shows where chemists argue about the line.",
+   "tier": "opt",
+   "quiz": [
+    8
+   ],
+   "more": [
+    "Ice melting is a physical change. The molecules stay whole and only move to new places, so no atoms change partners.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "H2O + heat → H2O",
+       "say": "The same water molecule goes in and comes out. Heat from your palm lets the molecules slide past each other. Nothing is rejoined.",
+       "pic": [
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        "heat",
+        "→",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "Salt dissolving is also physical. Salt is made of ions. A sodium ion has lost an electron, and a chloride ion has gained one. The water pulls them apart.",
+    {
+     "type": "atom",
+     "title": "The two ions of common salt",
+     "atoms": [
+      {
+       "el": "Na",
+       "z": 11,
+       "note": "Sodium ion: 11 protons and 10 electrons, 2 and 8. The charge is plus 1.",
+       "charge": 1
+      },
+      {
+       "el": "Cl",
+       "z": 17,
+       "note": "Chloride ion: 17 protons and 18 electrons, 2, 8 and 8. The charge is minus 1.",
+       "charge": -1
+      }
+     ]
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "NaCl → Na^+ + Cl^−",
+       "say": "Water pulls the sodium ion and the chloride ion apart. There is 1 sodium and 1 chlorine on each side, and the charges add to zero.",
+       "pic": [
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "and",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        },
+        "→",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        }
+       ]
+      }
+     ]
+    },
+    "For ammonium nitrate the ions are NH4+ and NO3−. Each has several atoms sharing electrons, so it is written in words only.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "NH4NO3 → NH4+ + NO3−",
+       "say": "Water pulls the two ions apart. There are 2 nitrogen, 4 hydrogen and 3 oxygen on each side."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "What is energy?",
@@ -134,7 +926,8 @@
     }
    ],
    "art": "A child holding a balance scale with a flame on one pan and a lump of sugar on the other, and a large question mark drawn in the space between them.",
-   "context": "This card stops to say plainly that energy is a number science counts very well and cannot yet define."
+   "context": "This card stops to say plainly that energy is a number science counts very well and cannot yet define.",
+   "tier": "rec"
   },
   {
    "concept": "Breaking and making bonds",
@@ -148,7 +941,127 @@
    "perspectives": [],
    "one_view": "Bond energies have been measured for thousands of bonds, and every one costs energy to break. Chemistry teachers list the opposite belief among the most common mistakes students make.",
    "art": "Two magnets being pulled apart by straining hands with an arrow 'energy in', and beside them two magnets snapping together with a small spark and an arrow 'energy out'.",
-   "context": "This card gives the one rule about bonds and energy, and corrects the very common saying that breaking bonds releases energy."
+   "context": "This card gives the one rule about bonds and energy, and corrects the very common saying that breaking bonds releases energy.",
+   "tier": "req",
+   "more": [
+    "A bond is a shared pair of electrons. In a hydrogen molecule, two atoms each give one electron to a pair that belongs to both. Pulling the pair apart takes energy.",
+    {
+     "type": "molecule",
+     "title": "A hydrogen molecule: one shared pair",
+     "formula": "H2",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.15,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ]
+     ],
+     "say": "The dot is one atom's electron and the cross is the other's. The pair holds the two atoms together."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "H2 + energy → H + H",
+       "say": "Energy goes in. The shared pair is split, and each atom is left alone with its own electron.",
+       "pic": [
+        {
+         "formula": "H2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        "energy",
+        "→",
+        {
+         "el": "H",
+         "z": 1
+        },
+        "+",
+        {
+         "el": "H",
+         "z": 1
+        }
+       ]
+      },
+      {
+       "eq": "H + H → H2 + energy",
+       "say": "Two single atoms share a pair again. The same energy comes out.",
+       "pic": [
+        {
+         "el": "H",
+         "z": 1
+        },
+        "+",
+        {
+         "el": "H",
+         "z": 1
+        },
+        "→",
+        {
+         "formula": "H2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        "energy"
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Adding up the bond energies",
@@ -162,7 +1075,267 @@
    "perspectives": [],
    "one_view": "These amounts are measured, and the sum of bonds broken and bonds made matches the heat that comes out to within a few percent.",
    "art": "A simple account book with two columns, 'paid to break bonds: 1,370' and 'got back from new bonds: 1,850', and a flame labelled 'left over as heat: 480'.",
-   "context": "This card does the sum for one real reaction, so the child sees heat as the difference between two amounts."
+   "context": "This card does the sum for one real reaction, so the child sees heat as the difference between two amounts.",
+   "tier": "rec",
+   "more": [
+    "Oxygen has 6 outer electrons, so it shares two pairs with its partner. That is a double bond. Water has two single bonds, one between oxygen and each hydrogen.",
+    {
+     "type": "molecule",
+     "title": "Oxygen gas: a double bond",
+     "formula": "O2",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "say": "Each oxygen shares two pairs and so has 8 electrons around it."
+    },
+    {
+     "type": "molecule",
+     "title": "A water molecule: two single bonds",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Oxygen shares one pair with each hydrogen. The two pairs of dots on top stay with the oxygen."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 H2 + O2 → 2 H2O",
+       "say": "The 2 hydrogen bonds and the oxygen double bond break. Then 4 new oxygen-hydrogen bonds form. There are 4 hydrogen and 2 oxygen on each side. A number before a picture says how many of that molecule there are.",
+       "pic": [
+        "2",
+        {
+         "formula": "H2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        "2",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "2 H2O → 2 H2 + O2",
+       "say": "The same picture run backwards. The 4 oxygen-hydrogen bonds break, and you must put the 480 kilojoules back in.",
+       "pic": [
+        "2",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        "2",
+        {
+         "formula": "H2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "A fuel and oxygen together",
@@ -185,7 +1358,24 @@
     }
    ],
    "art": "A candle under an upturned steel tumbler, flame gone, most of the candle still standing, with a small label 'oxygen used up' inside the tumbler.",
-   "context": "This card corrects the picture of fuel and food as tanks of energy, and gives oxygen its share of the credit."
+   "context": "This card corrects the picture of fuel and food as tanks of energy, and gives oxygen its share of the credit.",
+   "tier": "opt",
+   "more": [
+    "Here are two fuel burns, counted on each side. The molecules are too big to draw atom by atom.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 C8H18 + 25 O2 → 16 CO2 + 18 H2O",
+       "say": "Petrol joins oxygen to make carbon dioxide and water. There are 16 carbon, 36 hydrogen and 50 oxygen on each side."
+      },
+      {
+       "eq": "C12H22O11 + 12 O2 → 12 CO2 + 11 H2O",
+       "say": "Sugar joins oxygen to make carbon dioxide and water. There are 12 carbon, 22 hydrogen and 35 oxygen on each side."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "The energy hill",
@@ -199,7 +1389,216 @@
    "perspectives": [],
    "one_view": "This is a way of drawing measured numbers, and chemists everywhere draw it the same way.",
    "art": "Two side-by-side hill drawings: on the left a high ledge 'reactants' and a low ledge 'products' with a downward arrow 'heat out', on the right the ledges reversed with an upward arrow 'heat in'.",
-   "context": "This card teaches the picture chemists use for reaction energy, which the next cards need."
+   "context": "This card teaches the picture chemists use for reaction energy, which the next cards need.",
+   "tier": "req",
+   "more": [
+    "The high ledge and the low ledge are the same atoms with different partners. Here is the downhill path for water, as pictures.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 H2 + O2 → 2 H2O",
+       "say": "The path goes down 480 kilojoules. Heat comes out. A number before a picture says how many of that molecule there are.",
+       "pic": [
+        "2",
+        {
+         "formula": "H2",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        "2",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "6 CO2 + 6 H2O → C6H12O6 + 6 O2",
+       "say": "This path climbs. A leaf pays for the climb with sunlight. There are 6 carbon, 12 hydrogen and 18 oxygen on each side. Sugar is too big to draw.",
+       "pic": [
+        "6",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        "6",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        "sugar",
+        "+",
+        "6",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Activation energy",
@@ -214,7 +1613,178 @@
    "perspectives": [],
    "one_view": "Activation energies are measured from how reactions speed up with heating, and the idea is accepted across chemistry.",
    "art": "An energy hill drawing with a hump between a high ledge and a low ledge, a ball waiting in a dip before the hump, and a small spark giving the ball a push.",
-   "context": "This card explains why reactions that give out a lot of heat can still sit and wait until something starts them."
+   "context": "This card explains why reactions that give out a lot of heat can still sit and wait until something starts them.",
+   "tier": "req",
+   "more": [
+    "Here is the gas and air that wait for a spark. The molecules sit side by side until something gives them the push.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CH4 + 2 O2 → CO2 + 2 H2O",
+       "say": "The reaction gives out heat once it begins. Until then the bonds stay as they are. A number before a picture says how many of that molecule there are.",
+       "pic": [
+        {
+         "formula": "CH4",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ]
+         ]
+        },
+        "+",
+        "2",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        "2",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "A fire keeps itself going",
@@ -229,7 +1799,254 @@
    "perspectives": [],
    "one_view": "This follows directly from the measured heat and the measured activation energy of burning reactions.",
    "art": "A row of dominoes on an energy hill, the first one tipped by a small spark and each falling domino giving a red heat arrow to the next.",
-   "context": "This card answers why some reactions need only one push and then run alone."
+   "context": "This card answers why some reactions need only one push and then run alone.",
+   "tier": "opt",
+   "more": [
+    "The gas in a cylinder is mostly propane. Each propane molecule joins five oxygen molecules. The heat of the first ones lights the next.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "C3H8 + 5 O2 → 3 CO2 + 4 H2O",
+       "say": "Propane burns to make carbon dioxide and water. There are 3 carbon, 8 hydrogen and 10 oxygen on each side. A number before a picture says how many of that molecule there are.",
+       "pic": [
+        {
+         "formula": "C3H8",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 1.2,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.2,
+           "y": -1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.2,
+           "y": 1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -2.4,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.2,
+           "y": -1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.2,
+           "y": 1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.4,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           1,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ],
+          [
+           0,
+           5,
+           1
+          ],
+          [
+           1,
+           6,
+           1
+          ],
+          [
+           1,
+           7,
+           1
+          ],
+          [
+           2,
+           8,
+           1
+          ],
+          [
+           2,
+           9,
+           1
+          ],
+          [
+           2,
+           10,
+           1
+          ]
+         ]
+        },
+        "+",
+        "5",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        "3",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        "4",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 NaHCO3 → Na2CO3 + H2O + CO2",
+       "say": "The cake's baking soda needs heat all the time. There are 2 sodium, 2 hydrogen, 2 carbon and 6 oxygen on each side."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Low humps and enzymes",
@@ -243,7 +2060,24 @@
    "perspectives": [],
    "one_view": "How catalysts and enzymes lower activation energy has been measured for many reactions and is accepted.",
    "art": "One energy hill drawn twice over the same two ledges: a tall dotted hump labelled 'without enzyme' and a low solid hump labelled 'with enzyme', with a folded protein standing beside the low path.",
-   "context": "This card explains why rusting and fizzing start alone, and how living cells run reactions that would otherwise need a flame."
+   "context": "This card explains why rusting and fizzing start alone, and how living cells run reactions that would otherwise need a flame.",
+   "tier": "req",
+   "more": [
+    "A catalyst changes the path and not the atoms. The same atoms are on each side of both rows.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "4 Fe + 3 O2 → 2 Fe2O3",
+       "say": "A damp nail rusts. There are 4 iron and 6 oxygen on each side. Iron is not drawn."
+      },
+      {
+       "eq": "2 CO + 2 NO → 2 CO2 + N2",
+       "say": "On the metal layer, poisonous gases become less harmful gases. There are 2 carbon, 2 nitrogen and 4 oxygen on each side."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Respiration",
@@ -266,7 +2100,132 @@
     }
    ],
    "art": "On the left a lump of sugar falling down one tall cliff into a flame, on the right the same lump walking down a staircase of small steps inside a cell, with small ATP tokens collected on the way.",
-   "context": "This card shows that body heat comes from an exothermic reaction, the same one as burning, run slowly by enzymes."
+   "context": "This card shows that body heat comes from an exothermic reaction, the same one as burning, run slowly by enzymes.",
+   "tier": "opt",
+   "more": [
+    "Respiration shows the same atoms in a long row of small steps. Glucose has 24 atoms, so only the small molecules are drawn.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "C6H12O6 + 6 O2 → 6 CO2 + 6 H2O",
+       "say": "A cell joins sugar with oxygen. There are 6 carbon, 12 hydrogen and 18 oxygen on each side. A number before a picture says how many of that molecule there are.",
+       "pic": [
+        "sugar",
+        "+",
+        "6",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        "6",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        "6",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "ADP + phosphate + energy → ATP",
+       "say": "The cell stores some of the energy by joining a phosphate to ADP. These molecules are too big to draw."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Photosynthesis",
@@ -281,7 +2240,125 @@
    "perspectives": [],
    "one_view": "The energy taken in by photosynthesis and given out by respiration has been measured and the two match.",
    "art": "A loop drawing: a leaf under the Sun lifting a ball up a slope to a ledge marked 'sugar and oxygen', and a child and a cow on the other side letting the ball roll back down to 'carbon dioxide and water'.",
-   "context": "This card sets photosynthesis beside respiration as the same reaction run uphill, and traces body heat back to sunlight."
+   "context": "This card sets photosynthesis beside respiration as the same reaction run uphill, and traces body heat back to sunlight.",
+   "tier": "opt",
+   "more": [
+    "Photosynthesis is respiration run backwards. The leaf gets the energy from light.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "6 CO2 + 6 H2O + light → C6H12O6 + 6 O2",
+       "say": "The leaf gives each carbon dioxide molecule its oxygen back as oxygen gas. There are 6 carbon, 12 hydrogen and 18 oxygen on each side. A number before a picture says how many of that molecule there are.",
+       "pic": [
+        "6",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        "6",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        "light",
+        "→",
+        "sugar",
+        "+",
+        "6",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "The puzzle of cold reactions",
@@ -295,7 +2372,99 @@
    "perspectives": [],
    "one_view": "Thomsen and Berthelot's rule was tested and found to have many exceptions, and chemists gave it up. The next cards give what replaced it.",
    "art": "A ball rolling up a gentle slope by itself with a puzzled child watching, and a fizzing tumbler with frost on the outside in the corner.",
-   "context": "This card sets out the puzzle that the fizzing tumbler raises: why would anything go uphill in energy with no help?"
+   "context": "This card sets out the puzzle that the fizzing tumbler raises: why would anything go uphill in energy with no help?",
+   "tier": "rec",
+   "more": [
+    "Both changes go by themselves and take heat in. One is a reaction, and one only moves molecules.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "NaHCO3 + CH3COOH → CH3COONa + H2O + CO2",
+       "say": "Baking soda and vinegar. There are 1 sodium, 5 hydrogen, 3 carbon and 5 oxygen on each side."
+      },
+      {
+       "eq": "H2O + heat → H2O",
+       "say": "Melting ice. The water molecule is the same before and after. Only its place changes.",
+       "pic": [
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        "heat",
+        "→",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Entropy: the spreading",
@@ -318,7 +2487,23 @@
     }
    ],
    "art": "A bottle of perfume in the corner of a room with dots spreading to fill the whole room, beside a fizzing tumbler with bubbles of gas rising and spreading the same way.",
-   "context": "This card gives the second thing that drives changes, the spreading out of matter and energy, and names it entropy."
+   "context": "This card gives the second thing that drives changes, the spreading out of matter and energy, and names it entropy.",
+   "tier": "opt",
+   "quiz": [
+    7
+   ],
+   "more": [
+    "Solid and liquid turn partly into a gas. The gas molecules spread into the room, and that is the spreading of entropy.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "NaHCO3 + CH3COOH → CH3COONa + H2O + CO2",
+       "say": "Carbon dioxide leaves as a gas. Each side has the same atoms. 1 sodium, 5 hydrogen, 3 carbon and 5 oxygen."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Free energy",
@@ -333,7 +2518,58 @@
    "perspectives": [],
    "one_view": "Free energy predicts correctly which way reactions go, and is used every day in chemistry, biology and engineering.",
    "art": "A see-saw with a flame labelled 'heat given out' on one end and a cloud of spreading dots labelled 'spreading' on the other, and a thermometer as the pivot that can slide left or right.",
-   "context": "This card joins heat and spreading into one score, free energy, and shows that temperature decides which side wins."
+   "context": "This card joins heat and spreading into one score, free energy, and shows that temperature decides which side wins.",
+   "tier": "opt",
+   "more": [
+    "Limestone gives off a gas when heated. The CO2 molecule drawn below is the gas that leaves.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CaCO3 → CaO + CO2",
+       "say": "Heat splits limestone into chuna and carbon dioxide. There is 1 calcium, 1 carbon and 3 oxygen on each side."
+      }
+     ]
+    },
+    {
+     "type": "molecule",
+     "title": "Carbon dioxide: two double bonds",
+     "formula": "CO2",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.25,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.25,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       2
+      ]
+     ],
+     "say": "Carbon shares two pairs with each oxygen. Every atom ends with 8 electrons around it."
+    }
+   ]
   },
   {
    "concept": "'Can go by itself' does not mean 'goes fast'",
@@ -347,7 +2583,35 @@
    "perspectives": [],
    "one_view": "The difference between whether a reaction can go and how fast it goes is basic to chemistry and is not disputed.",
    "art": "A book and a diamond ring each sitting calmly on a high ledge behind a very tall hump, with a lower ledge on the far side labelled 'ash and gases' and 'graphite'.",
-   "context": "This card separates two questions that are easy to mix up: can this reaction happen, and how soon?"
+   "context": "This card separates two questions that are easy to mix up: can this reaction happen, and how soon?",
+   "tier": "rec",
+   "more": [
+    "A diamond and graphite are both pure carbon. Carbon has 6 electrons, and only the pattern of the atoms differs.",
+    {
+     "type": "atom",
+     "title": "Carbon, the same atom in diamond and graphite",
+     "atoms": [
+      {
+       "el": "C",
+       "z": 6,
+       "note": "6 electrons: 2 in the first shell and 4 in the second. Each atom joins others by sharing these 4."
+      }
+     ]
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "C(diamond) → C(graphite)",
+       "say": "The same carbon atoms are rearranged. There is 1 carbon on each side."
+      },
+      {
+       "eq": "C12H22O11 + 12 O2 → 12 CO2 + 11 H2O",
+       "say": "Sugar and air could react. There are 12 carbon, 22 hydrogen and 35 oxygen on each side."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Joining uphill to downhill",
@@ -370,7 +2634,20 @@
     }
    ],
    "art": "A water wheel in a stream: a wide flow falling on one side labelled 'ATP and water' and a small bucket being lifted on the other side labelled 'building a protein'.",
-   "context": "This card shows how life gets uphill reactions done, and fixes the common wrong saying about ATP's bond."
+   "context": "This card shows how life gets uphill reactions done, and fixes the common wrong saying about ATP's bond.",
+   "tier": "opt",
+   "more": [
+    "ATP joins with water in a downhill reaction. This pays for the uphill ones. All three molecules are too big to draw.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "ATP + H2O → ADP + phosphate",
+       "say": "ATP is split with water into ADP and a phosphate. The atoms are the same on each side."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Choosing reactions for heat",
@@ -385,7 +2662,164 @@
    "perspectives": [],
    "one_view": "These are working uses whose chemistry is well measured.",
    "art": "Three panels: a child holding a hand warmer pouch on a cold hill morning, two rail ends with a glowing mould between them and a shielded worker standing back, and a cold pack on a cricket player's ankle.",
-   "context": "This card shows where people use heat-giving and heat-taking changes on purpose."
+   "context": "This card shows where people use heat-giving and heat-taking changes on purpose.",
+   "tier": "opt",
+   "more": [
+    "Here are the heat-making reactions counted on each side. Metals beyond calcium are not drawn.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "4 Fe + 3 O2 → 2 Fe2O3",
+       "say": "The hand warmer: iron rusts fast. There are 4 iron and 6 oxygen on each side."
+      },
+      {
+       "eq": "2 Al + Fe2O3 → Al2O3 + 2 Fe",
+       "say": "Aluminium takes oxygen from iron oxide and gives out a lot of heat. There are 2 aluminium, 2 iron and 3 oxygen on each side."
+      },
+      {
+       "eq": "Mg + 2 H2O → Mg(OH)2 + H2",
+       "say": "Magnesium and water make heat and hydrogen gas. There is 1 magnesium, 4 hydrogen and 2 oxygen on each side."
+      }
+     ]
+    },
+    "Too little air leaves carbon unburnt. This is the soot:",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CH4 + O2 → C + 2 H2O",
+       "say": "Not enough oxygen. The carbon is left alone as soot. There is 1 carbon and 4 hydrogen and 2 oxygen on each side. A number before a picture says how many of that molecule there are.",
+       "pic": [
+        {
+         "formula": "CH4",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "O2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "C",
+         "z": 6
+        },
+        "+",
+        "2",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "A clay pot turning red",
@@ -411,7 +2845,20 @@
     }
    ],
    "art": "A potter's kiln with a row of grey pots going in on one side and red pots coming out on the other, and a zoom circle on one pot showing tiny particles changing from grey to red.",
-   "context": "This card brings in an old Indian debate about heat and change, and sets it honestly beside today's chemistry."
+   "context": "This card brings in an old Indian debate about heat and change, and sets it honestly beside today's chemistry.",
+   "tier": "opt",
+   "more": [
+    "The red colour is iron joined to more oxygen. Iron is not drawn.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "4 FeO + O2 → 2 Fe2O3",
+       "say": "A dark iron oxide takes more oxygen and becomes red. There are 4 iron and 6 oxygen on each side."
+      }
+     ]
+    }
+   ]
   }
  ],
  "agreed": [
@@ -932,6 +3379,42 @@
    "meaning": "The old Indian word for the smallest piece of matter, used by thinkers such as the Vaisheshika school.",
    "example": "Vaisheshika thinkers said that a clay pot is made of paramanu that change when heat reaches them.",
    "art": "A tiny dot in the centre of a clay pot drawn in outline."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A tiny piece with a minus charge that moves around the middle of an atom. Electrons are what atoms share, give or take when they join.",
+   "example": "A hydrogen atom has one electron. A carbon atom has six.",
+   "art": "A small dot circling a bigger ball."
+  },
+  {
+   "term": "Shell",
+   "meaning": "A ring around the middle of an atom where its electrons move. The first shell holds 2 electrons. The next two hold 8 each.",
+   "example": "Sodium has 11 electrons: 2 in the first shell, 8 in the second and 1 in the third.",
+   "art": "Three rings around a ball with dots on each ring."
+  },
+  {
+   "term": "Outer electron",
+   "meaning": "An electron in the last shell of an atom. Outer electrons are the ones that join, give or take when atoms make bonds.",
+   "example": "Oxygen has 6 outer electrons and room for 2 more, so it shares or takes 2.",
+   "art": "An atom with only its outer ring of dots coloured in."
+  },
+  {
+   "term": "Ion",
+   "meaning": "An atom that has gained or lost electrons, so that it has a plus or minus charge.",
+   "example": "A sodium atom that gives away one electron becomes a sodium ion with a plus charge.",
+   "art": "An atom with a plus sign beside it and one dot missing."
+  },
+  {
+   "term": "Shared pair",
+   "meaning": "Two electrons that belong to two atoms at once and hold them together. One shared pair is one bond.",
+   "example": "In a water molecule, the oxygen shares one pair with each hydrogen.",
+   "art": "Two circles touching, with a dot and a cross between them."
+  },
+  {
+   "term": "Proton",
+   "meaning": "A tiny piece with a plus charge in the middle of an atom. A plain atom has as many protons as electrons.",
+   "example": "Carbon has 6 protons in the middle and 6 electrons around them.",
+   "art": "A ball with six plus signs inside it."
   }
  ],
  "games": [
@@ -2879,7 +5362,8 @@
    ],
    "a": 1,
    "why": "Melted water has far more ways to arrange its particles than ice, and that spreading can outweigh the heat cost. If you chose the first, remember that melting takes heat from your hand.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 17
   },
   {
    "t": "mcq",
@@ -2891,7 +5375,8 @@
    ],
    "a": 2,
    "why": "The claim is wrong if a change goes by itself while taking heat in, and melting ice does that. The first two are changes that give out heat, which fit the claim but do not test it.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 5
   },
   {
    "t": "mcq",

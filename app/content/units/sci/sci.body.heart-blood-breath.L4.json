@@ -132,7 +132,8 @@
     "A sleeping person has one of the slowest pulses of the day."
    ],
    "art": "A child's wrist with two fingers on it, and a chest with a hand on it, each with a stopwatch and the number of counts written beside it.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Why cells need oxygen: getting energy out of food",
@@ -145,7 +146,8 @@
     "The carbon dioxide in your breath is made from the carbon in the food you ate."
    ],
    "art": "A single cell with a sugar cube going in on one side, oxygen going in on the other, and arrows for carbon dioxide and water going out, with a lightning bolt of energy in the middle.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Gas exchange: why lungs are so thin and so wide",
@@ -158,7 +160,8 @@
     "A crushed sugar lump dissolves faster than a whole one, because more of its surface touches the water."
    ],
    "art": "A lung drawn as an upside-down tree, with a zoomed circle showing a bunch of air bags wrapped in red capillaries, and blue and grey arrows crossing the thin wall.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Blood: a liquid full of living cells",
@@ -171,7 +174,8 @@
     "Your bone marrow is making new blood cells right now."
    ],
    "art": "A tall test tube of settled blood showing a yellow plasma layer on top, a thin pale layer, and a thick red layer at the bottom, with labels.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "The heart's two sides: a double loop",
@@ -184,7 +188,8 @@
     "The thick wall of the left side is why a heartbeat is felt most on the left of the chest."
    ],
    "art": "A heart cut open showing four rooms, with blue arrows going to the lungs from the right side and red arrows going out to the body from the left side.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Arteries, capillaries and veins: three kinds of road",
@@ -197,7 +202,8 @@
     "Standing still for a long time can make some people feel dizzy, because the blood pools in the legs."
    ],
    "art": "A tree-like drawing of a vessel splitting from a thick artery into very thin capillaries and joining into a vein, with red cells in single file inside the capillary.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "How your body sets the pace: carbon dioxide is the signal",
@@ -210,7 +216,8 @@
     "Fear makes your heart race, because adrenaline reaches it even when you are not moving."
    ],
    "art": "A runner with arrows from muscles to a small sensor in the neck and brain, then to a heart and lungs, each drawn with a speed dial turned up.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Blood goes where it is needed: cold, warmth and posture",
@@ -223,7 +230,8 @@
     "A person who stands up too fast may see spots, because for a moment not enough blood reaches the brain."
    ],
    "art": "Two hands side by side, a warm pink one with wide vessels drawn beneath the skin, and a cold pale one with narrow vessels, and the heart in the middle with arrows.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Living high up: thin air and more red blood cells",
@@ -236,7 +244,8 @@
     "People with anaemia feel breathless sooner, because they have fewer red blood cells to carry oxygen."
    ],
    "art": "A mountain with three levels of air drawn as dots getting thinner higher up, and a small child at the bottom and top, with a breathing arrow bigger at the top.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Other bodies, other ways of moving oxygen",
@@ -258,7 +267,8 @@
      "who": "Other biologists",
      "explanation": "Humans live far longer than the pattern predicts, with about 2 to 3 billion beats in a life, and many animals break the pattern. So the number of beats is probably a result of body size and energy use, not a fixed count."
     }
-   ]
+   ],
+   "tier": "opt"
   }
  ],
  "agreed": [

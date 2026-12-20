@@ -163,7 +163,8 @@
    ],
    "perspectives": [],
    "art": "A white beam drawn as a rope, unravelling into six coloured threads.",
-   "context": "This card explains the main idea of the whole unit: sunlight is many colours mixed together."
+   "context": "This card explains the main idea of the whole unit: sunlight is many colours mixed together.",
+   "tier": "req"
   },
   {
    "concept": "What a prism does",
@@ -177,7 +178,8 @@
    ],
    "perspectives": [],
    "art": "A triangle prism with one white beam going in and six coloured beams fanning out, violet bent most and red least.",
-   "context": "A prism is a clear block of glass with flat sides. This card explains how it splits white light into colours."
+   "context": "A prism is a clear block of glass with flat sides. This card explains how it splits white light into colours.",
+   "tier": "req"
   },
   {
    "concept": "How a rainbow is made",
@@ -191,7 +193,8 @@
    ],
    "perspectives": [],
    "art": "A big cut-open raindrop showing a sunbeam going in, bouncing off the back, and coming out as red and violet rays going to a child's eye.",
-   "context": "A rainbow is a curve of colours in the sky. This card explains how raindrops make it."
+   "context": "A rainbow is a curve of colours in the sky. This card explains how raindrops make it.",
+   "tier": "req"
   },
   {
    "concept": "Where to stand to see a rainbow",
@@ -205,7 +208,8 @@
    ],
    "perspectives": [],
    "art": "A child with the low Sun behind them, their shadow on the grass, and a rainbow arching around the shadow of their head.",
-   "context": "This card explains why you see rainbows only in some places and at some times of day."
+   "context": "This card explains why you see rainbows only in some places and at some times of day.",
+   "tier": "rec"
   },
   {
    "concept": "Everyone sees their own rainbow",
@@ -219,7 +223,11 @@
    ],
    "perspectives": [],
    "art": "Two children standing a few steps apart, each with their own faint rainbow drawn from a different set of drops.",
-   "context": "This card is about a surprising fact: no two people ever see the same rainbow."
+   "context": "This card is about a surprising fact: no two people ever see the same rainbow.",
+   "tier": "opt",
+   "quiz": [
+    12
+   ]
   },
   {
    "concept": "Double rainbows",
@@ -233,7 +241,8 @@
    ],
    "perspectives": [],
    "art": "Two rainbows, one bright and one faint outside it, with the darker band of sky between them.",
-   "context": "Sometimes there are two rainbows at once. This card explains the second one."
+   "context": "Sometimes there are two rainbows at once. This card explains the second one.",
+   "tier": "opt"
   },
   {
    "concept": "How many colours are in a rainbow?",
@@ -259,7 +268,8 @@
     }
    ],
    "art": "A rainbow strip with no borders, and three children each drawing their own lines on it in different places.",
-   "context": "Books say a rainbow has seven colours. This card is about whether that is really true."
+   "context": "Books say a rainbow has seven colours. This card is about whether that is really true.",
+   "tier": "opt"
   },
   {
    "concept": "What makes red different from violet",
@@ -273,7 +283,8 @@
    ],
    "perspectives": [],
    "art": "A ruler-like strip with long lazy red waves at one end and short tight violet waves at the other, a tiny packet glowing above each.",
-   "context": "This card is about what is really different between one colour of light and another."
+   "context": "This card is about what is really different between one colour of light and another.",
+   "tier": "req"
   },
   {
    "concept": "Colours past the ends of the rainbow",
@@ -287,7 +298,8 @@
    ],
    "perspectives": [],
    "art": "A spectrum on a table with three thermometers, one in the dark just beyond the red end showing the highest reading.",
-   "context": "The rainbow seems to stop at red and violet. This card is about light that lies past both ends."
+   "context": "The rainbow seems to stop at red and violet. This card is about light that lies past both ends.",
+   "tier": "rec"
   },
   {
    "concept": "Why things have colours",
@@ -301,7 +313,8 @@
    ],
    "perspectives": [],
    "art": "Sunlight with all its colours hitting a leaf: green arrows are reflected to an eye, and red and blue arrows are absorbed into the leaf.",
-   "context": "This card explains why a leaf is green and a tomato is red, using what we know about sunlight."
+   "context": "This card explains why a leaf is green and a tomato is red, using what we know about sunlight.",
+   "tier": "req"
   },
   {
    "concept": "Putting the colours back together",
@@ -316,7 +329,8 @@
    ],
    "perspectives": [],
    "art": "Two prisms, the first fanning sunlight into colours, the second turned the other way and squeezing them back into one white beam.",
-   "context": "Sunlight can be split into colours. This card is about joining the colours back into white."
+   "context": "Sunlight can be split into colours. This card is about joining the colours back into white.",
+   "tier": "rec"
   },
   {
    "concept": "Is colour in the light or in us?",
@@ -342,7 +356,11 @@
     }
    ],
    "art": "An eye with three little coloured cups inside it and a brain lit up, making a rainbow inside a thought bubble.",
-   "context": "This card asks a big question: are colours out there in the world, or made inside us?"
+   "context": "This card asks a big question: are colours out there in the world, or made inside us?",
+   "tier": "opt",
+   "quiz": [
+    11
+   ]
   },
   {
    "concept": "The rainbows of stars",
@@ -356,7 +374,8 @@
    ],
    "perspectives": [],
    "art": "A rainbow strip crossed by thin black lines like a barcode, with the Sun beside it and a magnifying glass over one line.",
-   "context": "This card goes from your prism out to the stars. Their split light tells us what they are made of."
+   "context": "This card goes from your prism out to the stars. Their split light tells us what they are made of.",
+   "tier": "rec"
   },
   {
    "concept": "Why the sky is blue and sunsets are red",
@@ -370,7 +389,8 @@
    ],
    "perspectives": [],
    "art": "A curved Earth with the Sun's light passing through a thin layer of air at noon and a thick layer at sunset, blue arrows scattering away.",
-   "context": "This card uses what we know about the colours in sunlight to explain the blue sky and red sunsets."
+   "context": "This card uses what we know about the colours in sunlight to explain the blue sky and red sunsets.",
+   "tier": "opt"
   },
   {
    "concept": "Mixing light is not like mixing paint",
@@ -384,7 +404,8 @@
    ],
    "art": "Left: three torch beams, red, green and blue, overlapping on a wall into white. Right: blobs of paint on a palette stirred together into a muddy brown.",
    "context": "Sunlight's colours mix into white. This card explains why mixing paints does the opposite and makes a dark colour.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -2873,7 +2894,8 @@
    ],
    "a": 0,
    "why": "Each kind of atom makes its own lines in a spectrum. Cecilia Payne used this in 1925 to show stars are mostly hydrogen and helium. Nobody can visit a star. Stars are much too far away and too hot.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 12
   },
   {
    "t": "mcq",
@@ -2886,7 +2908,8 @@
    ],
    "a": 3,
    "why": "Each drop sends each colour to one place. When you move, different drops make your rainbow, so the bow moves with you. Even a rainbow in a spray moves when you move.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 5
   },
   {
    "t": "mcq",

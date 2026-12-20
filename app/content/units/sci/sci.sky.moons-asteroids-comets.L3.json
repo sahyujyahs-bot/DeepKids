@@ -114,7 +114,8 @@
    ],
    "perspectives": [],
    "art": "A row of moons drawn to the same scale: big Ganymede and Titan, then Callisto, Io, our Moon and Europa, and two tiny lumpy moons of Mars at the end.",
-   "context": "This card is about the moons of other planets. The Earth is not the only planet with a moon."
+   "context": "This card is about the moons of other planets. The Earth is not the only planet with a moon.",
+   "tier": "req"
   },
   {
    "concept": "Jupiter's four big moons",
@@ -128,7 +129,8 @@
    ],
    "perspectives": [],
    "art": "Jupiter as a striped disc with four tiny dots in a line beside it, as they look through binoculars.",
-   "context": "This card is about how the moons of Jupiter were found, and why that changed what people thought."
+   "context": "This card is about how the moons of Jupiter were found, and why that changed what people thought.",
+   "tier": "rec"
   },
   {
    "concept": "Asteroids",
@@ -142,7 +144,8 @@
    ],
    "perspectives": [],
    "art": "Three asteroids of different sizes side by side: a big round-ish Ceres, a long potato-shaped one, and a small metal-grey one.",
-   "context": "This card is about asteroids: the rocky leftovers that go round the Sun, mostly between Mars and Jupiter."
+   "context": "This card is about asteroids: the rocky leftovers that go round the Sun, mostly between Mars and Jupiter.",
+   "tier": "req"
   },
   {
    "concept": "Comets",
@@ -156,7 +159,8 @@
    ],
    "perspectives": [],
    "art": "A comet's journey drawn as a long stretched oval round the Sun: a small dark dot far out, and a bright comet with a long tail where the path passes close to the Sun.",
-   "context": "This card is about comets: what they are made of, and why they only grow tails near the Sun. In the Ice Comet experiment, the ice comet in the sun changes in the same way."
+   "context": "This card is about comets: what they are made of, and why they only grow tails near the Sun. In the Ice Comet experiment, the ice comet in the sun changes in the same way.",
+   "tier": "req"
   },
   {
    "concept": "Why a comet's tail points away from the Sun",
@@ -170,7 +174,8 @@
    ],
    "perspectives": [],
    "art": "The Sun in the middle and a comet drawn at four places round its path, with its tail always pointing straight away from the Sun.",
-   "context": "This card explains which way a comet's tail points, and why. It is not like hair blowing behind a runner."
+   "context": "This card explains which way a comet's tail points, and why. It is not like hair blowing behind a runner.",
+   "tier": "rec"
   },
   {
    "concept": "Meteoroid, meteor and meteorite",
@@ -184,7 +189,8 @@
    ],
    "perspectives": [],
    "art": "Three pictures in a row: a grain in space labelled meteoroid, a streak of light in the sky labelled meteor, and a dark stone on the ground labelled meteorite.",
-   "context": "This card sorts out three words that people often mix up."
+   "context": "This card sorts out three words that people often mix up.",
+   "tier": "rec"
   },
   {
    "concept": "Why a shooting star glows",
@@ -198,7 +204,8 @@
    ],
    "perspectives": [],
    "art": "A tiny grain with a glowing ball of hot air in front of it and a long bright trail behind, high above the clouds.",
-   "context": "This card explains how a grain as small as a grain of rava makes a light you can see from far away."
+   "context": "This card explains how a grain as small as a grain of rava makes a light you can see from far away.",
+   "tier": "rec"
   },
   {
    "concept": "Meteor showers come from comet dust",
@@ -212,7 +219,8 @@
    ],
    "perspectives": [],
    "art": "The Earth's round path and a comet's long stretched path crossing, with a trail of dust along the comet's path and the Earth just reaching the crossing.",
-   "context": "This card explains why some nights have many shooting stars, and why they come back on the same dates each year."
+   "context": "This card explains why some nights have many shooting stars, and why they come back on the same dates each year.",
+   "tier": "rec"
   },
   {
    "concept": "How did our Moon form?",
@@ -239,7 +247,8 @@
     }
    ],
    "art": "A young, glowing Earth being hit by a smaller world, with a spray of hot rock flying out into space.",
-   "context": "This card is about an open question: how our own Moon came to be. Scientists have more than one idea."
+   "context": "This card is about an open question: how our own Moon came to be. Scientists have more than one idea.",
+   "tier": "opt"
   },
   {
    "concept": "Could a space rock hit the Earth?",
@@ -253,7 +262,8 @@
    ],
    "perspectives": [],
    "art": "A large telescope dome on a hill at night, with a faint dotted path of an asteroid drawn across the stars above it.",
-   "context": "This card is about whether a big space rock could hit the Earth, and what people do to watch for one."
+   "context": "This card is about whether a big space rock could hit the Earth, and what people do to watch for one.",
+   "tier": "opt"
   }
  ],
  "agreed": [

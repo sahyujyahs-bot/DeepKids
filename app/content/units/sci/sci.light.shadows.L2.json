@@ -95,7 +95,8 @@
     "The cool shade under a tree or an umbrella on a sunny day."
    ],
    "perspectives": [],
-   "art": "A torch, a hand and a wall, with yellow light reaching the wall everywhere except behind the hand."
+   "art": "A torch, a hand and a wall, with yellow light reaching the wall everywhere except behind the hand.",
+   "tier": "req"
   },
   {
    "concept": "A shadow needs three things",
@@ -109,7 +110,8 @@
     "With no surface, you see no shadow. Shine the torch out of a window into the night sky and see."
    ],
    "perspectives": [],
-   "art": "Three small pictures: a torch switched off with no shadow, a torch with no hand and a lit wall, and a torch with a hand and a dark shadow."
+   "art": "Three small pictures: a torch switched off with no shadow, a torch with no hand and a lit wall, and a torch with a hand and a dark shadow.",
+   "tier": "req"
   },
   {
    "concept": "Light travels in straight lines",
@@ -124,7 +126,8 @@
     "A shadow of your closed fist is a round lump, with no gaps. Open your hand and the gaps between the fingers appear."
    ],
    "perspectives": [],
-   "art": "Straight lines drawn with a ruler from a torch past the edges of a toy, meeting the edges of the toy's shadow on the wall."
+   "art": "Straight lines drawn with a ruler from a torch past the edges of a toy, meeting the edges of the toy's shadow on the wall.",
+   "tier": "req"
   },
   {
    "concept": "Nearer the light, bigger shadow",
@@ -137,7 +140,8 @@
     "In a shadow play, a puppeteer pulls a puppet back towards the lamp to make the shadow grow huge."
    ],
    "perspectives": [],
-   "art": "Three pictures of the same toy between a torch and a wall: next to the wall with a small shadow, halfway with a bigger one, and next to the torch with a huge one."
+   "art": "Three pictures of the same toy between a torch and a wall: next to the wall with a small shadow, halfway with a bigger one, and next to the torch with a huge one.",
+   "tier": "req"
   },
   {
    "concept": "Sharp shadows and fuzzy shadows",
@@ -151,7 +155,8 @@
     "On a cloudy day, the whole sky is the light, so shadows are soft or hard to see."
    ],
    "perspectives": [],
-   "art": "Two hand shadows side by side: one small and crisp, one big with a soft grey edge."
+   "art": "Two hand shadows side by side: one small and crisp, one big with a soft grey edge.",
+   "tier": "rec"
   },
   {
    "concept": "Which side a shadow falls on",
@@ -165,7 +170,8 @@
     "In the morning the Sun is in the east, so shadows point to the west."
    ],
    "perspectives": [],
-   "art": "A toy on a plate seen from above, with a torch on four sides in turn and the shadow pointing the opposite way each time."
+   "art": "A toy on a plate seen from above, with a torch on four sides in turn and the shadow pointing the opposite way each time.",
+   "tier": "rec"
   },
   {
    "concept": "Two lights, two shadows",
@@ -179,7 +185,11 @@
     "In a corridor with many ceiling lights, you can see a shadow of yourself under each light."
    ],
    "perspectives": [],
-   "art": "A toy lit by two torches from different sides, with two pale grey shadows on the wall and a darker patch where they overlap."
+   "art": "A toy lit by two torches from different sides, with two pale grey shadows on the wall and a darker patch where they overlap.",
+   "tier": "opt",
+   "quiz": [
+    6
+   ]
   },
   {
    "concept": "Is a shadow a thing?",
@@ -200,7 +210,8 @@
      "explanation": "A shadow is a place that gets less light than the places round it. It is not a thing made of something, but its edge and size follow exact rules, so it can be measured."
     }
    ],
-   "art": "A girl looking at her shadow on a wall, with three thought bubbles: a dark twin, a patch with no light, and a ruler measuring the shadow."
+   "art": "A girl looking at her shadow on a wall, with three thought bubbles: a dark twin, a patch with no light, and a ruler measuring the shadow.",
+   "tier": "opt"
   },
   {
    "concept": "Living beings that sense shadows",
@@ -223,7 +234,8 @@
      "explanation": "They call the plant's growth an automatic response, set off by light-sensing parts called phytochromes."
     }
    ],
-   "art": "Two potted tulsi plants: one on their own in the sun, short and bushy, and one crowded by bigger plants, tall and thin."
+   "art": "Two potted tulsi plants: one on their own in the sun, short and bushy, and one crowded by bigger plants, tall and thin.",
+   "tier": "opt"
   },
   {
    "concept": "Shadow puppets in India and the world",
@@ -238,7 +250,8 @@
     "Wayang kulit in Indonesia."
    ],
    "perspectives": [],
-   "art": "A shadow-play stage at night: a white cloth glowing from oil lamps behind it, leather puppet shadows of an elephant and a king, and people sitting on mats in front."
+   "art": "A shadow-play stage at night: a white cloth glowing from oil lamps behind it, leather puppet shadows of an elephant and a king, and people sitting on mats in front.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -1668,7 +1681,8 @@
    "a": 1,
    "why": "Each shadow is lit by the other torch. Only where the two shadows overlap does no light get in, so that part is dark.",
    "outcome": 4,
-   "how": "e2"
+   "how": "e2",
+   "card": 7
   },
   {
    "t": "mcq",

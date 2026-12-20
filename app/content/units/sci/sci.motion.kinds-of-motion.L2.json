@@ -77,7 +77,8 @@
    ],
    "perspectives": [],
    "context": "This card is about the three paths you hunted for at home: straight, round, and back and forth.",
-   "art": "Three small drawings in a row: a drawer with a straight arrow, a clock face with a curved arrow round it, and a cradle with an arrow pointing both ways."
+   "art": "Three small drawings in a row: a drawer with a straight arrow, a clock face with a curved arrow round it, and a cradle with an arrow pointing both ways.",
+   "tier": "req"
   },
   {
    "concept": "One thing, two paths at once",
@@ -91,7 +92,8 @@
    ],
    "perspectives": [],
    "context": "This card is about things that move in two paths at once, like a cycle.",
-   "art": "A girl riding a cycle along a straight road, with a straight arrow above the cycle and curved arrows round the wheels and pedals."
+   "art": "A girl riding a cycle along a straight road, with a straight arrow above the cycle and curved arrows round the wheels and pedals.",
+   "tier": "req"
   },
   {
    "concept": "Round motion seen from the side",
@@ -105,7 +107,8 @@
    ],
    "perspectives": [],
    "context": "This card is about the keys test, where you watched keys going round on a string from above and from the side.",
-   "art": "Two pictures side by side: keys going round on a string seen from above as a circle, and the same keys seen from the side as a straight line with arrows at both ends."
+   "art": "Two pictures side by side: keys going round on a string seen from above as a circle, and the same keys seen from the side as a straight line with arrows at both ends.",
+   "tier": "rec"
   },
   {
    "concept": "Moving by themselves, or being moved",
@@ -132,7 +135,8 @@
     }
    ],
    "context": "This card is about the Who Starts It? watch, where you sorted moving things by what started them.",
-   "art": "A window with a crow flying off the grille, a curtain blowing in the wind, and a ceiling fan turning inside the room."
+   "art": "A window with a crow flying off the grille, a curtain blowing in the wind, and a ceiling fan turning inside the room.",
+   "tier": "rec"
   }
  ],
  "agreed": [

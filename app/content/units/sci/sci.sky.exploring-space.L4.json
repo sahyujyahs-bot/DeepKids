@@ -156,7 +156,8 @@
    ],
    "perspectives": [],
    "art": "A cannon on a high mountain firing three shots: one landing near, one landing far, and one going right round the round Earth.",
-   "context": "This card explains the big idea of the unit: that staying up in orbit is really falling and missing."
+   "context": "This card explains the big idea of the unit: that staying up in orbit is really falling and missing.",
+   "tier": "req"
   },
   {
    "concept": "How fast, and how long a lap",
@@ -170,7 +171,8 @@
    ],
    "perspectives": [],
    "art": "A tall rocket path that first goes straight up and then bends over into a long flat curve above the sea.",
-   "context": "This card is about how fast a satellite must go, and why a rocket mostly builds sideways speed."
+   "context": "This card is about how fast a satellite must go, and why a rocket mostly builds sideways speed.",
+   "tier": "req"
   },
   {
    "concept": "Higher orbits are slower",
@@ -185,7 +187,8 @@
    ],
    "perspectives": [],
    "art": "Three circles round the Earth for the space station, a navigation satellite and a geostationary satellite, with lap times of 90 minutes, 12 hours and 24 hours.",
-   "context": "This card is about how the height of an orbit decides the speed and the time of a lap."
+   "context": "This card is about how the height of an orbit decides the speed and the time of a lap.",
+   "tier": "rec"
   },
   {
    "concept": "A rocket carries fuel to lift its fuel",
@@ -199,7 +202,8 @@
    ],
    "perspectives": [],
    "art": "A rocket drawn in slices: a very thick slice for propellant, a thin slice for the rocket body and a tiny slice at the top for the payload.",
-   "context": "This card explains why rockets are so big and why they are built in stages."
+   "context": "This card explains why rockets are so big and why they are built in stages.",
+   "tier": "req"
   },
   {
    "concept": "Climbing to the Moon in small steps",
@@ -213,7 +217,8 @@
    ],
    "perspectives": [],
    "art": "The Earth with an oval orbit that grows wider in steps, then a curved line to the Moon with smaller circles round the Moon.",
-   "context": "This card is about how a spacecraft really travels to the Moon: in many steps and not in one throw."
+   "context": "This card is about how a spacecraft really travels to the Moon: in many steps and not in one throw.",
+   "tier": "rec"
   },
   {
    "concept": "Telescopes: light, detail and magnifying",
@@ -227,7 +232,8 @@
    ],
    "perspectives": [],
    "art": "Two telescopes side by side, a narrow one showing two blurred stars as one and a wide one showing them clearly as two.",
-   "context": "This card adds sharpness and magnifying to what you learned about telescopes collecting light."
+   "context": "This card adds sharpness and magnifying to what you learned about telescopes collecting light.",
+   "tier": "req"
   },
   {
    "concept": "Seeing light our eyes cannot see",
@@ -242,7 +248,8 @@
    ],
    "perspectives": [],
    "art": "A rainbow strip with radio waves, infrared, visible light, ultraviolet and X-rays labelled, and a small telescope for each kind.",
-   "context": "This card is about telescopes that catch kinds of light that we cannot see."
+   "context": "This card is about telescopes that catch kinds of light that we cannot see.",
+   "tier": "rec"
   },
   {
    "concept": "Light takes time: looking far is looking back",
@@ -256,7 +263,8 @@
    ],
    "perspectives": [],
    "art": "A line from the Earth with marks for the Moon at 1.3 seconds, the Sun at 8 minutes, Mars at up to 22 minutes and Voyager 1 at about a day.",
-   "context": "This card is about how long light and radio signals take to cross space."
+   "context": "This card is about how long light and radio signals take to cross space.",
+   "tier": "rec"
   },
   {
    "concept": "What space does to a body",
@@ -270,7 +278,8 @@
    ],
    "perspectives": [],
    "art": "An astronaut running on a treadmill fixed to the wall of the space station, with elastic cords holding her down.",
-   "context": "This card is about how a body changes in space and how astronauts protect themselves."
+   "context": "This card is about how a body changes in space and how astronauts protect themselves.",
+   "tier": "rec"
   },
   {
    "concept": "Space junk",
@@ -284,7 +293,8 @@
    ],
    "perspectives": [],
    "art": "A swarm of tiny dots round the Earth, a satellite with a cracked panel, and an arrow showing a dead satellite being pushed into a higher graveyard orbit.",
-   "context": "This card is about the broken things left in orbit and why they are a danger."
+   "context": "This card is about the broken things left in orbit and why they are a danger.",
+   "tier": "rec"
   },
   {
    "concept": "Could people ever reach another star?",
@@ -306,7 +316,8 @@
     }
    ],
    "art": "A tiny chip with a huge shiny sail leaving the solar system, with a faraway star ahead.",
-   "context": "This card is about whether people could ever visit another star. It is still an idea, with no answer yet."
+   "context": "This card is about whether people could ever visit another star. It is still an idea, with no answer yet.",
+   "tier": "opt"
   },
   {
    "concept": "Who owns the Moon and the planets?",
@@ -332,7 +343,8 @@
     }
    ],
    "art": "The Moon with a flag of every colour on it, and a lawyer and an engineer on either side pointing at it.",
-   "context": "This card is about a real argument: who, if anyone, may own things in space."
+   "context": "This card is about a real argument: who, if anyone, may own things in space.",
+   "tier": "opt"
   },
   {
    "concept": "India's way: small steps and learning from mistakes",
@@ -346,7 +358,8 @@
    ],
    "perspectives": [],
    "art": "A team in a control room with a screen showing a lander near the Moon and a hand writing 'What went wrong?' on a board.",
-   "context": "This card is about how ISRO tries again after a failed landing and reaches the Moon's south pole."
+   "context": "This card is about how ISRO tries again after a failed landing and reaches the Moon's south pole.",
+   "tier": "rec"
   }
  ],
  "agreed": [

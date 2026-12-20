@@ -110,7 +110,8 @@
      }
     ],
     "title": "7 and 3 make 10"
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "All the ways to make 10",
@@ -190,7 +191,8 @@
       "10"
      ]
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Turn-around facts: 3 and 7 is the same as 7 and 3",
@@ -218,7 +220,8 @@
      }
     ],
     "title": "Count red first, or white first"
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "The ten-frame shows the missing part",
@@ -243,7 +246,8 @@
      }
     ],
     "title": "A ten-frame"
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Doubles",
@@ -271,7 +275,8 @@
      }
     ],
     "title": "Double 4"
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Ten and zero",
@@ -299,7 +304,11 @@
      }
     ],
     "title": "10 and 0"
-   }
+   },
+   "tier": "opt",
+   "quiz": [
+    8
+   ]
   },
   {
    "concept": "Why do we practise making ten?",
@@ -335,7 +344,8 @@
      }
     ],
     "title": "Ten fingers"
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Other living beings add and take away too",
@@ -371,7 +381,8 @@
      }
     ],
     "title": "What the chick saw go in, before 2 balls moved"
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Stretch: doubles past ten, and making ten to add",
@@ -400,7 +411,8 @@
      }
     ],
     "title": "8 + 5: fill the ten first"
-   }
+   },
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -2795,7 +2807,8 @@
    ],
    "a": 1,
    "why": "Double 5 is 5 and 5, which is 10. Picking 55 means the 5 was written twice, not added.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 6
   },
   {
    "t": "mcq",

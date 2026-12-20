@@ -67,7 +67,8 @@
     }
    ],
    "context": "This card explains why the Moon seems to follow you.",
-   "art": "A child walking past a window with three paper strips on the glass, the strips sliding past while the Moon stays in the same place."
+   "art": "A child walking past a window with three paper strips on the glass, the strips sliding past while the Moon stays in the same place.",
+   "tier": "req"
   },
   {
    "concept": "The Moon and the planets shine with sunlight",
@@ -90,7 +91,8 @@
     }
    ],
    "context": "This card says where the Moon's light comes from.",
-   "art": "The Sun on the left, the Earth in the middle with a child on the night side, and the Moon above, its sunny side glowing, with arrows from the Sun to the Moon and from the Moon to the child."
+   "art": "The Sun on the left, the Earth in the middle with a child on the night side, and the Moon above, its sunny side glowing, with arrows from the Sun to the Moon and from the Moon to the child.",
+   "tier": "req"
   },
   {
    "concept": "The stars are faraway suns, in different colours",
@@ -113,7 +115,8 @@
     }
    ],
    "context": "This card says what stars are, and why they have colours.",
-   "art": "A dark sky with one reddish orange star and one bluish white star, and a small Sun drawn beside them as one more star."
+   "art": "A dark sky with one reddish orange star and one bluish white star, and a small Sun drawn beside them as one more star.",
+   "tier": "rec"
   },
   {
    "concept": "Stars twinkle, and planets usually shine steadily",
@@ -136,7 +139,8 @@
     }
    ],
    "context": "This card explains why stars twinkle.",
-   "art": "A star with flicker marks and a steady planet dot in the sky, and wavy lines of moving air between them and a child below."
+   "art": "A star with flicker marks and a steady planet dot in the sky, and wavy lines of moving air between them and a child below.",
+   "tier": "rec"
   }
  ],
  "agreed": [

@@ -101,7 +101,8 @@
    ],
    "perspectives": [],
    "art": "A fan, a door and a cycle wheel, each with a dotted line showing its axis and a curved arrow showing the turn.",
-   "context": "This card says what spinning is, and what the axis of a spinning thing is."
+   "context": "This card says what spinning is, and what the axis of a spinning thing is.",
+   "tier": "req"
   },
   {
    "concept": "Why a still top falls over",
@@ -114,7 +115,8 @@
    ],
    "perspectives": [],
    "art": "A still top tilting over on a floor, with a downward arrow from its middle labelled 'gravity'.",
-   "context": "This card explains why a top that is not spinning cannot stand on its point."
+   "context": "This card explains why a top that is not spinning cannot stand on its point.",
+   "tier": "req"
   },
   {
    "concept": "Why a spinning top stays up",
@@ -128,7 +130,8 @@
    ],
    "perspectives": [],
    "art": "A spinning top leaning a little, with a fast curved arrow round its body and a slow dotted circle above its handle.",
-   "context": "This card answers the question at the start of the unit: why does spinning keep a top up?"
+   "context": "This card answers the question at the start of the unit: why does spinning keep a top up?",
+   "tier": "req"
   },
   {
    "concept": "Why every top falls in the end",
@@ -141,7 +144,8 @@
    ],
    "perspectives": [],
    "art": "Three moments of one top: spinning straight, then leaning with a wide circle, then lying on its side.",
-   "context": "This card explains why a top cannot spin for ever."
+   "context": "This card explains why a top cannot spin for ever.",
+   "tier": "rec"
   },
   {
    "concept": "Weight near the edge keeps a spin going",
@@ -155,7 +159,8 @@
    ],
    "perspectives": [],
    "art": "Two cardboard tops side by side: one with four coins near its edge and long curved arrows, one with four coins near its pencil and short curved arrows.",
-   "context": "This card explains the result of the coin top experiment, where you taped coins near the edge or near the middle of a top."
+   "context": "This card explains the result of the coin top experiment, where you taped coins near the edge or near the middle of a top.",
+   "tier": "rec"
   },
   {
    "concept": "Why wheels are round",
@@ -169,7 +174,8 @@
    ],
    "perspectives": [],
    "art": "A round wheel rolling with its middle drawn as a straight line, next to a square wheel whose middle goes up and down in bumps.",
-   "context": "This card explains why wheels are round, and how an axle helps."
+   "context": "This card explains why wheels are round, and how an axle helps.",
+   "tier": "rec"
   },
   {
    "concept": "The outside of a merry-go-round goes fastest",
@@ -182,7 +188,8 @@
    ],
    "perspectives": [],
    "art": "A merry-go-round seen from above, with a small circle round the pole and a big circle round the outside, and a girl on the outside horse.",
-   "context": "This card explains why the outside of a turning thing moves faster than the middle."
+   "context": "This card explains why the outside of a turning thing moves faster than the middle.",
+   "tier": "rec"
   },
   {
    "concept": "Does a bicycle stay up because its wheels spin?",
@@ -208,7 +215,8 @@
     }
    ],
    "art": "A cycle leaning slightly, with its front wheel turned towards the lean and an arrow showing the cycle coming back upright.",
-   "context": "This card is about a real question that scientists tested: is a cycle like a spinning top?"
+   "context": "This card is about a real question that scientists tested: is a cycle like a spinning top?",
+   "tier": "opt"
   }
  ],
  "agreed": [

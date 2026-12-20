@@ -162,7 +162,8 @@
    ],
    "perspectives": [],
    "art": "A hollow heart shown half-open like a cut fruit, thick muscle walls squeezing, with red arrows of blood shooting out of the top.",
-   "context": "This card explains the main idea of the heart: it is a muscle pump."
+   "context": "This card explains the main idea of the heart: it is a muscle pump.",
+   "tier": "req"
   },
   {
    "concept": "Blood goes round in two loops",
@@ -176,7 +177,8 @@
    ],
    "perspectives": [],
    "art": "A figure-of-eight loop: a heart with four chambers in the middle, the top loop going to two pink lungs and turning bright red, the bottom loop going to a child's body and turning darker red.",
-   "context": "This card explains circulation: how blood goes out from the heart and always comes back, round two loops."
+   "context": "This card explains circulation: how blood goes out from the heart and always comes back, round two loops.",
+   "tier": "req"
   },
   {
    "concept": "What blood is, and what it carries",
@@ -190,7 +192,8 @@
    ],
    "perspectives": [],
    "art": "A zoomed-in drop of blood: many red discs, a few larger white blobs, tiny flat platelets, all floating in pale yellow liquid.",
-   "context": "This card explains what blood is made of, and the jobs each part does."
+   "context": "This card explains what blood is made of, and the jobs each part does.",
+   "tier": "req"
   },
   {
    "concept": "How we breathe in and out",
@@ -204,7 +207,8 @@
    ],
    "perspectives": [],
    "art": "Two side-by-side drawings of a chest: breathing in, the diaphragm flat and air arrows rushing in through the nose, and breathing out, the diaphragm domed and arrows going out.",
-   "context": "This card explains how breathing works, using the muscle under the lungs called the diaphragm."
+   "context": "This card explains how breathing works, using the muscle under the lungs called the diaphragm.",
+   "tier": "rec"
   },
   {
    "concept": "The great swap in the lungs",
@@ -218,7 +222,8 @@
    ],
    "perspectives": [],
    "art": "A tree of tubes turning into bunches of tiny bubble-grapes, one bubble enlarged with red capillaries around it, blue dots of oxygen going in and grey dots of carbon dioxide coming out.",
-   "context": "This card explains what happens inside the lungs: oxygen goes into the blood, and carbon dioxide comes out."
+   "context": "This card explains what happens inside the lungs: oxygen goes into the blood, and carbon dioxide comes out.",
+   "tier": "req"
   },
   {
    "concept": "Why every part of you needs oxygen",
@@ -232,7 +237,8 @@
    ],
    "perspectives": [],
    "art": "A tiny cell drawn as a little kitchen: a banana-sugar shape and an oxygen bubble going in, a spark of energy and a warm glow and a grey carbon dioxide bubble coming out.",
-   "context": "This card explains why we need oxygen at all: every cell uses it to get energy from food."
+   "context": "This card explains why we need oxygen at all: every cell uses it to get energy from food.",
+   "tier": "rec"
   },
   {
    "concept": "The pulse and the lub-dub",
@@ -246,7 +252,8 @@
    ],
    "perspectives": [],
    "art": "Two fingers on a wrist with a magnified artery underneath bulging as a red push passes, beside a heart with two flap doors closing.",
-   "context": "This card explains what your pulse is, and what makes the 'lub-dub' sound of a heartbeat."
+   "context": "This card explains what your pulse is, and what makes the 'lub-dub' sound of a heartbeat.",
+   "tier": "rec"
   },
   {
    "concept": "Why your heart and breath speed up when you run",
@@ -260,7 +267,8 @@
    ],
    "perspectives": [],
    "art": "A child running in a park, with a small heart icon beating fast, lungs puffing and arrows of oxygen rushing to the leg muscles.",
-   "context": "This card explains why your heart and breathing get faster when you exercise, or feel scared."
+   "context": "This card explains why your heart and breathing get faster when you exercise, or feel scared.",
+   "tier": "rec"
   },
   {
    "concept": "The heart starts its own beat",
@@ -274,7 +282,8 @@
    ],
    "perspectives": [],
    "art": "A heart with a small glowing spot at its top right sending a ripple of yellow electric light across the muscle, and beside it a wavy line on a screen.",
-   "context": "This card explains what makes the heart beat: its own tiny electric spark, not a message from the brain each time."
+   "context": "This card explains what makes the heart beat: its own tiny electric spark, not a message from the brain each time.",
+   "tier": "opt"
   },
   {
    "concept": "Why veins look blue when blood is red",
@@ -288,7 +297,8 @@
    ],
    "perspectives": [],
    "art": "A wrist with blue-looking veins beside a small glass tube of dark red blood, and an arrow showing red light sinking into the skin and blue light bouncing out.",
-   "context": "This card explains a common puzzle: why veins look blue when blood is always red."
+   "context": "This card explains a common puzzle: why veins look blue when blood is always red.",
+   "tier": "opt"
   },
   {
    "concept": "Breathing in, breathing out, and how they calm us",
@@ -302,7 +312,12 @@
    ],
    "perspectives": [],
    "art": "A child sitting cross-legged with eyes closed, one hand on the belly, a soft wave line showing a long slow breath out and a calm heart beside it.",
-   "context": "This card explains how breathing runs by itself, and how slow breathing can calm the heart."
+   "context": "This card explains how breathing runs by itself, and how slow breathing can calm the heart.",
+   "tier": "opt",
+   "quiz": [
+    4,
+    10
+   ]
   },
   {
    "concept": "Why hearts beat at different speeds",
@@ -328,7 +343,8 @@
     }
    ],
    "art": "A row of animals from tiny to huge, a hummingbird, a mouse, a child, an elephant, a blue whale, each with a heart icon and a number of beats.",
-   "context": "This card is about why different animals have different heart speeds, and an idea scientists still argue about."
+   "context": "This card is about why different animals have different heart speeds, and an idea scientists still argue about.",
+   "tier": "opt"
   },
   {
    "concept": "Is the heart where feelings live?",
@@ -354,7 +370,8 @@
     }
    ],
    "art": "A child's outline with a heart and a brain linked by glowing lines going both ways, with small feeling faces floating between them.",
-   "context": "This card is about an old question with new answers: does the heart have anything to do with our feelings?"
+   "context": "This card is about an old question with new answers: does the heart have anything to do with our feelings?",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -2808,7 +2825,8 @@
    ],
    "a": 1,
    "why": "Anyone can lose count once. Two counts that agree make us more sure. Picking 'two wrists' is a funny guess, but we count on the same wrist both times.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 11
   },
   {
    "t": "mcq",
@@ -2886,7 +2904,8 @@
    ],
    "a": 0,
    "why": "A long, slow breath out sends a calming message to the heart. Holding your breath as long as you can is not a good idea. It can make you feel worse.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 11
   },
   {
    "t": "mcq",

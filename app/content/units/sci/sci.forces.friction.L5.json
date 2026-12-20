@@ -138,7 +138,8 @@
     "In a force diagram of a sliding book, the friction arrow lies along the table top and points backward."
    ],
    "perspectives": [],
-   "art": "A carrom coin on a board with an arrow along the board, beside a falling mango with an arrow pointing down through empty air."
+   "art": "A carrom coin on a board with an arrow along the board, beside a falling mango with an arrow pointing down through empty air.",
+   "tier": "req"
   },
   {
    "concept": "Which way friction acts",
@@ -151,7 +152,8 @@
     "In Finger Walk, your fingers pushed the loose paper backward, and the paper slid backward. The paper's friction on your fingers pointed forward."
    ],
    "perspectives": [],
-   "art": "Three small drawings with friction arrows: a book sliding on a table, a book resting on a tilted board, and a book pressed against a wall."
+   "art": "Three small drawings with friction arrows: a book sliding on a table, a book resting on a tilted board, and a book pressed against a wall.",
+   "tier": "req"
   },
   {
    "concept": "Friction can start a movement",
@@ -165,7 +167,8 @@
     "A box on the back of a lorry speeds up with the lorry. Friction from the lorry's floor pushes the box forward."
    ],
    "perspectives": [],
-   "art": "A walker's back foot with one arrow from the foot pushing back on the floor and one arrow from the floor pushing the foot forward."
+   "art": "A walker's back foot with one arrow from the foot pushing back on the floor and one arrow from the floor pushing the foot forward.",
+   "tier": "rec"
   },
   {
    "concept": "Static friction: friction when nothing slides",
@@ -178,7 +181,8 @@
     "A driver on a wet road brakes gently, so the tyres keep gripping and do not skid."
    ],
    "perspectives": [],
-   "art": "A child pushing an almirah with a small push arrow and an equal friction arrow, then a bigger push with a bigger friction arrow."
+   "art": "A child pushing an almirah with a small push arrow and an equal friction arrow, then a bigger push with a bigger friction arrow.",
+   "tier": "req"
   },
   {
    "concept": "Useful friction and unwanted friction",
@@ -192,7 +196,8 @@
     "On a cycle, the brake pads need friction and the axle next to them needs oil."
    ],
    "perspectives": [],
-   "art": "A bicycle with green marks on the tyres, brake pads, pedals and handle grips, and red marks on the axles and the chain."
+   "art": "A bicycle with green marks on the tyres, brake pads, pedals and handle grips, and red marks on the axles and the chain.",
+   "tier": "req"
   },
   {
    "concept": "Friction turns movement into heat",
@@ -206,7 +211,8 @@
     "A lorry coming down a long ghat road uses a low gear, so that the brakes do not overheat."
    ],
    "perspectives": [],
-   "art": "A cycle braking, with a large kinetic energy bar shrinking and a thermal energy bar growing at the brake pads."
+   "art": "A cycle braking, with a large kinetic energy bar shrinking and a thermal energy bar growing at the brake pads.",
+   "tier": "rec"
   },
   {
    "concept": "Why rubbing makes things hot",
@@ -219,7 +225,8 @@
     "A drill bit is too hot to touch after it has made a hole in a wall."
    ],
    "perspectives": [],
-   "art": "A zoomed-in view of two rough surfaces touching at a few peaks, with the atoms at the peaks drawn shaking."
+   "art": "A zoomed-in view of two rough surfaces touching at a few peaks, with the atoms at the peaks drawn shaking.",
+   "tier": "rec"
   },
   {
    "concept": "Friction wears surfaces away",
@@ -232,7 +239,8 @@
     "The dust from worn tyres is washed off roads by the rain and ends up in rivers and the sea."
    ],
    "perspectives": [],
-   "art": "Old stone steps worn into a dip in the middle, with a new square step drawn beside them for comparison."
+   "art": "Old stone steps worn into a dip in the middle, with a new square step drawn beside them for comparison.",
+   "tier": "opt"
   },
   {
    "concept": "Air resistance and water resistance",
@@ -245,7 +253,8 @@
     "An empty bottle pushed under water pushes back up on your hand even when you hold it still. That is upthrust, not water resistance."
    ],
    "perspectives": [],
-   "art": "A swimmer gliding with a drag arrow pointing backward, and a floating boat with an upthrust arrow pointing up and a gravity arrow pointing down."
+   "art": "A swimmer gliding with a drag arrow pointing backward, and a floating boat with an upthrust arrow pointing up and a gravity arrow pointing down.",
+   "tier": "rec"
   },
   {
    "concept": "Is rolling resistance really friction?",
@@ -267,7 +276,8 @@
      "explanation": "They call it rolling resistance and keep it apart from friction. It comes mostly from squashing and springing back, not from surfaces sliding."
     }
    ],
-   "art": "A marble on a towel with the towel squashed into a dip under the marble, and the same marble on a hard tile with no dip."
+   "art": "A marble on a towel with the towel squashed into a dip under the marble, and the same marble on a hard tile with no dip.",
+   "tier": "rec"
   }
  ],
  "agreed": [

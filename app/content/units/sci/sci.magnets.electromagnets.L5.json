@@ -35,7 +35,8 @@
    ],
    "perspectives": [],
    "one_view": "Ørsted's result has been repeated countless times and is agreed. How he came to find it is told in the card on how we found out.",
-   "art": "A wire above a compass with the needle turned across the wire, and a second compass below the wire with its needle turned the opposite way."
+   "art": "A wire above a compass with the needle turned across the wire, and a second compass below the wire with its needle turned the opposite way.",
+   "tier": "req"
   },
   {
    "concept": "The field goes round the wire in circles, and the right-hand grip rule tells which way",
@@ -50,7 +51,8 @@
    ],
    "perspectives": [],
    "one_view": "The rule is a memory aid for a measured fact. The use of the right hand follows from how north, south, plus and minus were named.",
-   "art": "A right hand gripping a wire with the thumb along an arrow marked 'current' and the fingers curling along circular arrows marked 'field'."
+   "art": "A right hand gripping a wire with the thumb along an arrow marked 'current' and the fingers curling along circular arrows marked 'field'.",
+   "tier": "req"
   },
   {
    "concept": "The field of a wire is weak: it grows with the current and fades with distance from the wire",
@@ -65,7 +67,8 @@
    ],
    "perspectives": [],
    "one_view": "These values come from a rule found by Jean-Baptiste Biot and Félix Savart in 1820 and confirmed ever since.",
-   "art": "A wire with rings round it drawn dark close to the wire and paler farther out, labelled 30, 6 and 0.6 microteslas at 2 millimetres, 1 centimetre and 10 centimetres."
+   "art": "A wire with rings round it drawn dark close to the wire and paler farther out, labelled 30, 6 and 0.6 microteslas at 2 millimetres, 1 centimetre and 10 centimetres.",
+   "tier": "opt"
   },
   {
    "concept": "If a current pushes a magnet, the magnet must push the current: the motor effect",
@@ -80,7 +83,8 @@
    ],
    "perspectives": [],
    "one_view": "The motor effect is the partner of Ørsted's effect and has been measured precisely for two centuries.",
-   "art": "Two pictures side by side: a wire making a compass needle turn, and a magnet making a light foil strip swing, with a matching pair of arrows in each."
+   "art": "Two pictures side by side: a wire making a compass needle turn, and a magnet making a light foil strip swing, with a matching pair of arrows in each.",
+   "tier": "req"
   },
   {
    "concept": "The push is sideways: at right angles to the current and at right angles to the field",
@@ -95,7 +99,8 @@
    ],
    "perspectives": [],
    "one_view": "The direction of the force is measured and agreed. The hand rule is a memory aid and not a separate law.",
-   "art": "A left hand with the first finger pointing up labelled 'field', the second finger pointing right labelled 'current' and the thumb pointing out of the page labelled 'push'."
+   "art": "A left hand with the first finger pointing up labelled 'field', the second finger pointing right labelled 'current' and the thumb pointing out of the page labelled 'push'.",
+   "tier": "req"
   },
   {
    "concept": "The size of the push grows with the current, with the strength of the field and with the length of wire in the field",
@@ -110,7 +115,8 @@
    ],
    "perspectives": [],
    "one_view": "This relation is measured and is the basis of all motor design.",
-   "art": "Three small pictures of the same foil strip: with more cells, with two stacked magnets, and with a longer part over the magnet, each with a longer push arrow."
+   "art": "Three small pictures of the same foil strip: with more cells, with two stacked magnets, and with a longer part over the magnet, each with a longer push arrow.",
+   "tier": "req"
   },
   {
    "concept": "A wire that runs along the field feels no push at all, so the angle matters",
@@ -125,7 +131,8 @@
    ],
    "perspectives": [],
    "one_view": "The dependence on angle follows from the same measured law as the size and direction of the force.",
-   "art": "A foil strip shown twice over a magnet: once crossing the field arrows squarely with a big push arrow, and once lying along the field arrows with no push arrow."
+   "art": "A foil strip shown twice over a magnet: once crossing the field arrows squarely with a big push arrow, and once lying along the field arrows with no push arrow.",
+   "tier": "rec"
   },
   {
    "concept": "The Lorentz force: the push is really on each moving charge, and a charge that is still feels nothing from a magnet",
@@ -148,7 +155,8 @@
      "explanation": "Lorentz made the force on a moving charge the starting point of a whole theory, in which all electric and magnetic effects in matter come from tiny charged particles. The electron was found two years later."
     }
    ],
-   "art": "A cut-away foil strip with small dots moving to the right, a field arrow pointing up and a small sideways arrow on each dot, all pointing the same way."
+   "art": "A cut-away foil strip with small dots moving to the right, a field arrow pointing up and a small sideways arrow on each dot, all pointing the same way.",
+   "tier": "req"
   },
   {
    "concept": "A sideways push bends a moving charge's path into a circle, and it never speeds the charge up",
@@ -163,7 +171,8 @@
    ],
    "perspectives": [],
    "one_view": "Circular motion of charges in magnetic fields is measured daily in laboratories and hospitals.",
-   "art": "A dot moving in a circle with a small arrow always pointing to the centre, beside a top view of a huge ring with small magnets round it."
+   "art": "A dot moving in a circle with a small arrow always pointing to the centre, beside a top view of a huge ring with small magnets round it.",
+   "tier": "rec"
   },
   {
    "concept": "The Earth's field steers charged particles from the Sun towards the poles, where they make the aurora",
@@ -186,7 +195,8 @@
      "explanation": "Birkeland proposed that particles from the Sun, guided by the Earth's field, cause the aurora. He showed it with a magnetised ball in a glass tank. Most scientists doubted him for fifty years, until satellites measured the currents."
     }
    ],
-   "art": "The Earth with curved field lines, small dots spiralling along the lines down to a ring of green and red light near the north pole, and a small observatory on a mountain in Ladakh under a faint red glow."
+   "art": "The Earth with curved field lines, small dots spiralling along the lines down to a ring of green and red light near the north pole, and a small observatory on a mountain in Ladakh under a faint red glow.",
+   "tier": "opt"
   },
   {
    "concept": "Ampère's finding: two wires with currents attract or repel each other, with no magnet anywhere",
@@ -201,7 +211,8 @@
    ],
    "perspectives": [],
    "one_view": "The force between currents has been measured with great accuracy and is agreed.",
-   "art": "Two pairs of hanging wires: one pair with arrows pointing the same way, bowing towards each other, and one pair with opposite arrows, bowing apart."
+   "art": "Two pairs of hanging wires: one pair with arrows pointing the same way, bowing towards each other, and one pair with opposite arrows, bowing apart.",
+   "tier": "rec"
   },
   {
    "concept": "For about seventy years the ampere was defined by the force between two wires",
@@ -216,7 +227,8 @@
    ],
    "perspectives": [],
    "one_view": "These are the agreed international definitions, before and after 2019.",
-   "art": "Two long straight wires one metre apart with equal arrows, a tiny balance weighing the pull between them, and a calendar showing 1948 and 2019."
+   "art": "Two long straight wires one metre apart with equal arrows, a tiny balance weighing the pull between them, and a calendar showing 1948 and 2019.",
+   "tier": "opt"
   },
   {
    "concept": "Ampère's bold guess: every magnet is made of tiny loops of current. He was partly right",
@@ -243,7 +255,8 @@
      "explanation": "Moving charge does make magnetism, as Ampère said. But the electron's own magnetism is built into the particle, and Dirac showed in 1928 that it follows from joining quantum physics with relativity."
     }
    ],
-   "art": "A bar magnet cut open to show many tiny circling arrows all turning the same way, with a question mark over one small dot labelled 'electron'."
+   "art": "A bar magnet cut open to show many tiny circling arrows all turning the same way, with a question mark over one small dot labelled 'electron'.",
+   "tier": "opt"
   },
   {
    "concept": "A loop of wire in a magnetic field turns, because its two sides are pushed in opposite directions",
@@ -258,7 +271,8 @@
    ],
    "perspectives": [],
    "one_view": "The turning of a current loop in a field follows directly from the force on each side and is measured in every motor.",
-   "art": "A rectangular loop between a north and a south pole with an up arrow on one side and a down arrow on the other, and a second picture of the loop upright with arrows pointing outwards."
+   "art": "A rectangular loop between a north and a south pole with an up arrow on one side and a down arrow on the other, and a second picture of the loop upright with arrows pointing outwards.",
+   "tier": "req"
   },
   {
    "concept": "A motor keeps turning because a split ring swaps the direction of the current every half turn",
@@ -273,7 +287,8 @@
    ],
    "perspectives": [],
    "one_view": "How a commutator works is standard engineering.",
-   "art": "A coil between two magnet poles with a split ring at one end, two brushes touching it and wires to a cell, with a curved arrow showing steady rotation."
+   "art": "A coil between two magnet poles with a split ring at one end, two brushes touching it and wires to a cell, with a curved arrow showing steady rotation.",
+   "tier": "req"
   },
   {
    "concept": "Many modern motors have no rubbing contacts: electronics swap the current, in fans, trains and floating trains",
@@ -288,7 +303,8 @@
    ],
    "perspectives": [],
    "one_view": "These are working machines built on agreed physics.",
-   "art": "A ceiling fan cut open to show a ring of magnets on the spinning part and fixed coils in the middle, beside an electric locomotive and a floating train with a flat row of coils in the track."
+   "art": "A ceiling fan cut open to show a ring of magnets on the spinning part and fixed coils in the middle, beside an electric locomotive and a floating train with a flat row of coils in the track.",
+   "tier": "opt"
   },
   {
    "concept": "The same force makes sound: a loudspeaker is a coil pushed back and forth beside a magnet",
@@ -303,7 +319,8 @@
    ],
    "perspectives": [],
    "one_view": "How a moving-coil loudspeaker works is standard engineering.",
-   "art": "A cut-away loudspeaker with a ring magnet at the back, a small coil in its gap fixed to a cone, and curved lines of sound leaving the cone."
+   "art": "A cut-away loudspeaker with a ring magnet at the back, a small coil in its gap fixed to a cone, and curved lines of sound leaving the cone.",
+   "tier": "opt"
   },
   {
    "concept": "The rule needs a left hand only because of how we chose our names. This force has no favourite hand, though another force does",
@@ -326,7 +343,8 @@
      "explanation": "The question had never been tested for this force. It must be decided by experiment and not by what seems reasonable. The experiment showed a clear preference."
     }
    ],
-   "art": "A foil-strip test and its mirror image side by side with a mirror between them, both working, and beside them a small portrait of a woman scientist at a cold flask."
+   "art": "A foil-strip test and its mirror image side by side with a mirror between them, both working, and beside them a small portrait of a woman scientist at a cold flask.",
+   "tier": "opt"
   },
   {
    "concept": "Do sharks use this force to find their way? A fish swimming through the Earth's field could sense the push on the charges in their own body",
@@ -349,7 +367,8 @@
      "explanation": "Fish may instead carry tiny crystals of a magnetic mineral in the head, which turn in the field like compass needles. Evidence for such crystals has been reported in trout. Both methods may exist, and neither has been proved in sharks."
     }
    ],
-   "art": "A shark swimming across curved field lines with small plus and minus signs on opposite sides of the body and dots marking sensing pores on the snout."
+   "art": "A shark swimming across curved field lines with small plus and minus signs on opposite sides of the body and dots marking sensing pores on the snout.",
+   "tier": "opt"
   },
   {
    "concept": "The magnetism of a single particle is the most exactly measured thing in science, and one such measurement has been argued over for twenty years",
@@ -372,7 +391,11 @@
      "explanation": "A different and more direct way of doing the calculation gives a prediction that nearly matches the measurement. On this view there was never a gap, only a hard sum."
     }
    ],
-   "art": "A large ring magnet with small dots circling inside it, each dot carrying a tiny arrow that slowly turns, and two number lines above it that almost meet."
+   "art": "A large ring magnet with small dots circling inside it, each dot carrying a tiny arrow that slowly turns, and two number lines above it that almost meet.",
+   "tier": "opt",
+   "quiz": [
+    13
+   ]
   }
  ],
  "agreed": [
@@ -2573,7 +2596,8 @@
    ],
    "a": 1,
    "why": "We can calculate an electron's magnetism very exactly, but we cannot say in everyday words what makes it a magnet. That is an open question.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 20
   },
   {
    "t": "mcq",

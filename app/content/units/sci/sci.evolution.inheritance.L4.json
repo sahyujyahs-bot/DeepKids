@@ -50,7 +50,8 @@
     }
    ],
    "art": "A tall Rajapalayam hound and a small Pomeranian with a puppy between them, and beside them a horse, a donkey and a mule with a small cross mark after the mule.",
-   "context": "This card says what a species is, because the whole lesson is about differences inside one species."
+   "context": "This card says what a species is, because the whole lesson is about differences inside one species.",
+   "tier": "req"
   },
   {
    "concept": "Variation: no two members of a species are exactly alike",
@@ -65,7 +66,8 @@
    "perspectives": [],
    "one_view": "That members of a species differ is measured wherever anyone looks. The different ways of thinking about what the differences mean come in the next cards.",
    "art": "Three tigers seen from the side, with a magnifying circle on each flank showing that the stripe patterns do not match.",
-   "context": "This card gives the word variation and shows that variation is found in every feature of every species."
+   "context": "This card gives the word variation and shows that variation is found in every feature of every species.",
+   "tier": "req"
   },
   {
    "concept": "Measured variation makes a hump: most members are near the middle and few are at the ends",
@@ -92,7 +94,8 @@
     }
    ],
    "art": "A tally chart of bean lengths from 12 to 18 millimetres drawn as stacked beans, forming a hill that is tallest at 15.",
-   "context": "This card shows the pattern that variation makes when you measure it, which you find for yourself in the Thirty Beans Test."
+   "context": "This card shows the pattern that variation makes when you measure it, which you find for yourself in the Thirty Beans Test.",
+   "tier": "rec"
   },
   {
    "concept": "Some variation comes in separate kinds with nothing in between",
@@ -107,7 +110,8 @@
    "perspectives": [],
    "one_view": "That blood groups and pea shapes fall into separate kinds is a plain observation. What causes the two styles of variation is explained in later cards.",
    "art": "On the left a smooth row of beans from short to long. On the right four separate boxes labelled A, B, AB and O with a drop of blood in each.",
-   "context": "This card shows that some differences come as a smooth range and others as separate kinds, a clue that matters when we reach genes."
+   "context": "This card shows that some differences come as a smooth range and others as separate kinds, a clue that matters when we reach genes.",
+   "tier": "opt"
   },
   {
    "concept": "Inheritance: young are like their birth parents, and people have explained this in many ways",
@@ -138,7 +142,8 @@
     }
    ],
    "art": "A round egg cell and a small sperm cell meeting, with an arrow to a single new cell, and faint outlines of a kitten, a calf and a bean seedling beyond.",
-   "context": "This card gives the word inheritance and the main explanations people gave for it before genes were known."
+   "context": "This card gives the word inheritance and the main explanations people gave for it before genes were known.",
+   "tier": "req"
   },
   {
    "concept": "Gregor Mendel's pea count showed that features do not blend: a hidden feature can come back whole",
@@ -161,7 +166,8 @@
     }
    ],
    "art": "Three rows of peas: a round pea and a wrinkled pea, then four round peas, then three round peas and one wrinkled pea with the numbers 5,474 and 1,850 beneath.",
-   "context": "This card tells the experiment that ended the blending idea and first showed that inheritance comes in whole units."
+   "context": "This card tells the experiment that ended the blending idea and first showed that inheritance comes in whole units.",
+   "tier": "req"
   },
   {
    "concept": "A gene is an instruction passed on from birth parents, and you carry two copies of most genes",
@@ -176,7 +182,8 @@
    "perspectives": [],
    "one_view": "This is the working meaning of the word gene that all biologists share. A later card shows that the exact edges of the word are still argued over.",
    "art": "A cell drawn large with two long threads inside, one tinted for the birth mother and one for the birth father, each with a matching marked stretch labelled 'gene'.",
-   "context": "This card says what a gene is and that each of us holds two copies, which the next card needs."
+   "context": "This card says what a gene is and that each of us holds two copies, which the next card needs.",
+   "tier": "req"
   },
   {
    "concept": "A gene comes in versions, and one version can hide another",
@@ -191,7 +198,8 @@
    "perspectives": [],
    "one_view": "How the A, B and O versions combine was worked out by Felix Bernstein in 1924 and has been confirmed in millions of families. There is one accepted account.",
    "art": "Two parent figures each holding one red card marked A and one grey card marked O, and four possible children below holding AA, AO, AO and OO.",
-   "context": "This card explains how a feature can be carried without showing, using the ABO blood groups."
+   "context": "This card explains how a feature can be carried without showing, using the ABO blood groups.",
+   "tier": "req"
   },
   {
    "concept": "What a gene's instruction says: how to build a protein",
@@ -206,7 +214,8 @@
    "perspectives": [],
    "one_view": "That DNA letters set the order of building blocks in a protein was worked out in the 1960s and is used every day in laboratories. The agreed part is given here, and the open parts come later.",
    "art": "A strip of letters A, T, C, G feeding into a small cell machine, with a chain of beads coming out and folding into a blob labelled 'protein'.",
-   "context": "This card says what kind of instruction a gene holds, so that 'a gene for' a feature is not misunderstood."
+   "context": "This card says what kind of instruction a gene holds, so that 'a gene for' a feature is not misunderstood.",
+   "tier": "rec"
   },
   {
    "concept": "Most features come from many genes together, and many small effects make the hump",
@@ -233,7 +242,8 @@
     }
    ],
    "art": "Six coins in a row above a tally of 'number of heads' from 0 to 6 forming a hill, and beside it the same hill made of children of different heights.",
-   "context": "This card joins the two styles of variation: separate gene versions, added up, give the smooth hill you measured."
+   "context": "This card joins the two styles of variation: separate gene versions, added up, give the smooth hill you measured.",
+   "tier": "req"
   },
   {
    "concept": "Tongue rolling is not a one-gene feature, though many school books said so",
@@ -248,7 +258,8 @@
    "perspectives": [],
    "one_view": "The twin results are measured and the first proposer withdrew the claim. No scientist now defends the one-gene account of tongue rolling.",
    "art": "Two identical twin girls face to face, one with her tongue rolled into a tube and the other with her tongue flat, and an old textbook page with a question mark over it.",
-   "context": "This card corrects a popular classroom example and shows how a claim about genes can be tested."
+   "context": "This card corrects a popular classroom example and shows how a claim about genes can be tested.",
+   "tier": "rec"
   },
   {
    "concept": "The same genes can build different bodies in different surroundings",
@@ -271,7 +282,8 @@
     }
    ],
    "art": "Two money plant cuttings in identical bottles, one by a sunny window with large bright leaves and one in a dim corner with small dark leaves, joined by a label 'same genes'.",
-   "context": "This card shows that genes alone do not fix a feature, with a test using two cuttings of one plant."
+   "context": "This card shows that genes alone do not fix a feature, with a test using two cuttings of one plant.",
+   "tier": "rec"
   },
   {
    "concept": "New gene versions begin as copying changes, called mutations",
@@ -294,7 +306,8 @@
     }
    ],
    "art": "Two long strips of DNA letters, one above the other, identical except for one letter circled in red on the lower strip.",
-   "context": "This card says where new gene versions come from, so that the source of variation is not left as a mystery."
+   "context": "This card says where new gene versions come from, so that the source of variation is not left as a mystery.",
+   "tier": "req"
   },
   {
    "concept": "One gene version can protect in one place and harm in another: sickle cell and malaria",
@@ -309,7 +322,8 @@
    "perspectives": [],
    "one_view": "The link between one copy of this gene version and protection from malaria has been confirmed many times since 1954. There is one accepted account.",
    "art": "A map of India with central India and the Nilgiris shaded, a round red blood cell and a curved one beside it, and a small mosquito.",
-   "context": "This card shows why no gene version can simply be called good or bad, using a real condition found in India."
+   "context": "This card shows why no gene version can simply be called good or bad, using a real condition found in India.",
+   "tier": "opt"
   },
   {
    "concept": "Variation keeps a species safe, and a crop of look-alikes is in danger",
@@ -332,7 +346,8 @@
     }
    ],
    "art": "A banana plantation of identical plants with one wilting and the wilt spreading down the row, beside a small mixed plot where only one plant in five has wilted.",
-   "context": "This card says why variation matters for survival, with bananas, potatoes and rice as evidence."
+   "context": "This card says why variation matters for survival, with bananas, potatoes and rice as evidence.",
+   "tier": "rec"
   },
   {
    "concept": "Both birth parents give half the genes, and the egg cell gives something more",
@@ -359,7 +374,8 @@
     }
    ],
    "art": "A large egg cell dotted with small bean-shaped mitochondria and a tiny sperm cell touching it, with two equal coloured threads of DNA meeting in the middle.",
-   "context": "This card says what each birth parent passes on and sets right an old picture that gave the mother a smaller part."
+   "context": "This card says what each birth parent passes on and sets right an old picture that gave the mother a smaller part.",
+   "tier": "opt"
   },
   {
    "concept": "Genes also move sideways: bacteria share them, and viruses have left genes in us",
@@ -382,7 +398,8 @@
     }
    ],
    "art": "Two rod-shaped bacteria joined by a thin tube with a small ring of DNA passing through, and below them a long human DNA strip with short stretches coloured to show virus remains.",
-   "context": "This card adds a path of inheritance that most people never hear of, and explains why some medicines stop working."
+   "context": "This card adds a path of inheritance that most people never hear of, and explains why some medicines stop working.",
+   "tier": "opt"
   },
   {
    "concept": "Can what happens to a parent be inherited? An old idea that has partly come back",
@@ -409,7 +426,8 @@
     }
    ],
    "art": "Two mouse pups side by side, one yellow and round and one brown and slim, each with the same DNA strip above, but with small flags on one stretch of the brown pup's strip.",
-   "context": "This card tells an open argument: whether a parent's life can change what the young inherit, beyond the genes themselves."
+   "context": "This card tells an open argument: whether a parent's life can change what the young inherit, beyond the genes themselves.",
+   "tier": "opt"
   },
   {
    "concept": "What exactly is a gene? Science has a working meaning and no final definition",
@@ -436,7 +454,8 @@
     }
    ],
    "art": "A long DNA strip with coloured stretches that overlap, some marked 'protein', some 'RNA', some 'switch', and a puzzled scientist holding a counter.",
-   "context": "This card says honestly that the central word of this lesson has no final definition, and shows the argument."
+   "context": "This card says honestly that the central word of this lesson has no final definition, and shows the argument.",
+   "tier": "rec"
   },
   {
    "concept": "People use variation and genes: breeding, DNA matching and gene editing",
@@ -459,7 +478,8 @@
     }
    ],
    "art": "Three panels: a farmer choosing the fullest ear of paddy, a woman botanist beside tall sugarcane, and a scientist at a screen showing DNA letters with one letter highlighted.",
-   "context": "This card shows how people put variation and genes to use, from the first farmers to gene editing, and what is argued about."
+   "context": "This card shows how people put variation and genes to use, from the first farmers to gene editing, and what is argued about.",
+   "tier": "opt"
   }
  ],
  "agreed": [

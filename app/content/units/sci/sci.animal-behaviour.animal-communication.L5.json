@@ -200,7 +200,8 @@
    "perspectives": [],
    "one_view": "Scientists agree on these working meanings of signal, sender and receiver. What the sender intends, if anything, is a separate question that later cards return to.",
    "art": "A mynah calling from a wire, three mynahs flying up from the ground, and a cat stepping out from under a parked car.",
-   "context": "This card gives the words signal, sender and receiver, which every later card uses."
+   "context": "This card gives the words signal, sender and receiver, which every later card uses.",
+   "tier": "req"
   },
   {
    "concept": "To find out what a call means, play the call back and watch the listeners",
@@ -215,7 +216,8 @@
    "perspectives": [],
    "one_view": "Playback is the agreed method. Scientists argue about how many listeners make a result strong, and about how to read a listener who does nothing.",
    "art": "A hidden speaker in a bush, birds feeding nearby, one person far away with a recorder and a list, and another with binoculars who cannot see the list.",
-   "context": "This card explains the playback experiment, the method behind every finding in this lesson and behind your own test."
+   "context": "This card explains the playback experiment, the method behind every finding in this lesson and behind your own test.",
+   "tier": "req"
   },
   {
    "concept": "Some calls stand for one kind of thing in the world",
@@ -238,7 +240,8 @@
     }
    ],
    "art": "A cockerel looking up at a hawk shape on a screen and calling, and in a separate pen a hen running under cover on hearing the call from a speaker.",
-   "context": "This card shows that a single call can stand for one kind of thing, which must be true before joining calls can mean anything."
+   "context": "This card shows that a single call can stand for one kind of thing, which must be true before joining calls can mean anything.",
+   "tier": "req"
   },
   {
    "concept": "One call can carry two things at once: what the danger is, and how urgent",
@@ -253,7 +256,8 @@
    "perspectives": [],
    "one_view": "Manser's measurements and playbacks have been repeated with meerkats and are agreed. Mixed messages of 'what' and 'how urgent' have since been found in other mammals and birds.",
    "art": "A meerkat standing guard on a mound while others dig, with a far eagle and a near eagle drawn above two different sound shapes.",
-   "context": "This card shows that one call can carry both what a danger is and how urgent, the next step after a simple label."
+   "context": "This card shows that one call can carry both what a danger is and how urgent, the next step after a simple label.",
+   "tier": "rec"
   },
   {
    "concept": "Listening is learned: forest macaques know the alarm calls of their neighbours",
@@ -268,7 +272,8 @@
    "perspectives": [],
    "one_view": "The playback results are measured and agreed. They also show the difference between giving a call, which may be largely inborn, and understanding one, which is largely learned.",
    "art": "A bonnet macaque climbing a tree in a forest with a sambar deer calling in the background, beside a bonnet macaque on a city wall ignoring a speaker.",
-   "context": "This card shows that understanding a call is learned, using a study done in South India."
+   "context": "This card shows that understanding a call is learned, using a study done in South India.",
+   "tier": "rec"
   },
   {
    "concept": "Two calls joined: 'look out' and 'come here' together, and the order matters",
@@ -291,7 +296,8 @@
     }
    ],
    "art": "Four small panels, each with a tit on a branch and a speaker below: one tit scanning, one flying in, one doing both, and one ignoring the sound.",
-   "context": "This card shows two meaningful calls joined into a new message, and the first test of whether order matters."
+   "context": "This card shows two meaningful calls joined into a new message, and the first test of whether order matters.",
+   "tier": "req"
   },
   {
    "concept": "A combination the birds had never heard before",
@@ -314,7 +320,8 @@
     }
    ],
    "art": "A Japanese tit with a black cap and a plainer willow tit on one branch, each with a different sound shape, the two shapes joined in the middle.",
-   "context": "This card gives the strongest test so far that a bird uses the parts of a combination and their order."
+   "context": "This card gives the strongest test so far that a bird uses the parts of a combination and their order.",
+   "tier": "rec"
   },
   {
    "concept": "Babblers and monkeys join calls too",
@@ -337,7 +344,8 @@
     }
    ],
    "art": "A pied babbler and a Campbell's monkey side by side, each with two small call shapes joined by a plus sign.",
-   "context": "This card shows that joining calls is found in several animals, in two different ways."
+   "context": "This card shows that joining calls is found in several animals, in two different ways.",
+   "tier": "opt"
   },
   {
    "concept": "Wild bonobos: can one call change the meaning of another?",
@@ -360,7 +368,8 @@
     }
    ],
    "art": "Two bonobos in forest undergrowth, one calling, with two call shapes above joined by an arrow that bends from one to the other.",
-   "context": "This card presents a new and disputed claim that an ape's calls can change each other's meaning."
+   "context": "This card presents a new and disputed claim that an ape's calls can change each other's meaning.",
+   "tier": "opt"
   },
   {
    "concept": "Calls that work like names",
@@ -383,7 +392,8 @@
     }
    ],
    "art": "Two marmosets with white ear tufts on facing branches, one calling, with a small tag shape floating between them.",
-   "context": "This card shows calls that stand for one individual, a feature once thought to belong only to human language."
+   "context": "This card shows calls that stand for one individual, a feature once thought to belong only to human language.",
+   "tier": "rec"
   },
   {
    "concept": "A honeybee's dance tells her sisters the direction and distance of far-away flowers",
@@ -406,7 +416,8 @@
     }
    ],
    "art": "A honeybee on a hanging comb running a straight line at an angle to 'straight up', with sisters following, and outside the hive the same angle drawn between the Sun and a patch of flowers.",
-   "context": "This card explains the waggle dance, a signal about a place that is far away."
+   "context": "This card explains the waggle dance, a signal about a place that is far away.",
+   "tier": "req"
   },
   {
    "concept": "Do the watching bees really use the dance? An argument settled by radar",
@@ -429,7 +440,8 @@
     }
    ],
    "art": "A field seen from above with a hive, a radar dish, and two straight dotted flight lines: one reaching a feeder, and one starting from a shifted spot and ending beside the feeder.",
-   "context": "This card shows how a doubt about the dance was tested and answered, and what the doubt taught."
+   "context": "This card shows how a doubt about the dance was tested and answered, and what the doubt taught.",
+   "tier": "opt"
   },
   {
    "concept": "Sperm whales build click patterns from a small set of parts",
@@ -452,7 +464,8 @@
     }
    ],
    "art": "A sperm whale near the surface with four rows of dots above: one showing a rhythm, one a faster copy, one slightly stretched, one with an extra dot at the end.",
-   "context": "This card shows building from parts in an animal of the deep sea, and says that the meaning is still unknown."
+   "context": "This card shows building from parts in an animal of the deep sea, and says that the meaning is still unknown.",
+   "tier": "rec"
   },
   {
    "concept": "Whale families learn their clan's codas, as people learn a dialect",
@@ -475,7 +488,8 @@
     }
    ],
    "art": "A map of the Pacific with patches in seven colours, and a small whale with a row of clicks in each colour.",
-   "context": "This card shows that whale calls are learned within families and mark which group a whale belongs to."
+   "context": "This card shows that whale calls are learned within families and mark which group a whale belongs to.",
+   "tier": "opt"
   },
   {
    "concept": "Chimpanzees taught human signs: many signs, but were there sentences?",
@@ -498,7 +512,8 @@
     }
    ],
    "art": "A young chimpanzee facing a woman, both making a hand sign, with a video camera on a tripod behind them.",
-   "context": "This card gives the first route to the language question: teach an ape our signs, and look hard at what was really learned."
+   "context": "This card gives the first route to the language question: teach an ape our signs, and look hard at what was really learned.",
+   "tier": "rec"
   },
   {
    "concept": "Kanzi the bonobo understood new spoken requests",
@@ -521,7 +536,8 @@
     }
    ],
    "art": "A bonobo holding pine needles beside an open refrigerator, with a person sitting behind a one-way mirror.",
-   "context": "This card gives the best-known case of an ape understanding human speech, and the doubts about what it shows."
+   "context": "This card gives the best-known case of an ape understanding human speech, and the doubts about what it shows.",
+   "tier": "opt"
   },
   {
    "concept": "What counts as language? Three features to check",
@@ -536,7 +552,8 @@
    "perspectives": [],
    "one_view": "Hockett's list is a tool and scientists agree it is useful. They disagree on which features are essential, and that disagreement is the subject of the next card.",
    "art": "A table with three columns headed 'far away', 'new from parts' and 'learned', and rows for a bee, a tit, a whale, a dolphin and a child, with ticks, half-ticks and blanks.",
-   "context": "This card gives a checklist for the word language, so that the big question can be argued with evidence."
+   "context": "This card gives a checklist for the word language, so that the big question can be argued with evidence.",
+   "tier": "rec"
   },
   {
    "concept": "Do other animals have language? A difference of kind, or of degree?",
@@ -563,7 +580,8 @@
     }
    ],
    "art": "A long line with small posts along it, each labelled with one feature of language, and different animals standing beside the posts they share, with a child at the far end.",
-   "context": "This card sets out the main views on the lesson's big question and leaves the question open."
+   "context": "This card sets out the main views on the lesson's big question and leaves the question open.",
+   "tier": "opt"
   },
   {
    "concept": "What a call is like for the caller, science cannot yet say",
@@ -590,7 +608,8 @@
     }
    ],
    "art": "A Japanese tit on a branch with a ring of open space around the bird, and a researcher far away with binoculars and a notebook.",
-   "context": "This card closes the lesson by saying plainly where measurement stops."
+   "context": "This card closes the lesson by saying plainly where measurement stops.",
+   "tier": "opt"
   }
  ],
  "agreed": [

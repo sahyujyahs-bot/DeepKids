@@ -125,7 +125,8 @@
      "explanation": "Series means one path. If one part breaks, everything in the path stops. So electricians use series only where that is wanted, such as a switch with the light it controls."
     }
    ],
-   "art": "A single loop with a cell and two bulbs, with a thick arrow running all the way round through both bulbs."
+   "art": "A single loop with a cell and two bulbs, with a thick arrow running all the way round through both bulbs.",
+   "tier": "req"
   },
   {
    "concept": "Parallel circuit: more paths, a full push for each",
@@ -143,7 +144,8 @@
      "explanation": "Parallel gives every part the full push, and a fault in one branch does not stop the others. The price is that the cell or supply must give out more current in total."
     }
    ],
-   "art": "A cell with two bulbs on two separate branches, each branch glowing brightly, and arrows splitting and joining at the two ends."
+   "art": "A cell with two bulbs on two separate branches, each branch glowing brightly, and arrows splitting and joining at the two ends.",
+   "tier": "req"
   },
   {
    "concept": "Why a thin filament glows and a thick wire stays cool",
@@ -161,7 +163,8 @@
      "explanation": "The bulb is filled with a gas that does not burn, or has air taken out, so the very hot filament does not burn up. Most of the energy still leaves as heat, and only a small part as light."
     }
    ],
-   "art": "A drawing of a thick copper wire joined to a thin glowing filament, with the same row of dots moving through both."
+   "art": "A drawing of a thick copper wire joined to a thin glowing filament, with the same row of dots moving through both.",
+   "tier": "rec"
   },
   {
    "concept": "Resistance and dimmers",
@@ -179,7 +182,8 @@
      "explanation": "Water in a pipe is only a picture. It helps with the idea of flow. A real wire works through the pushes between charged particles, and in some circuits the water picture gives the wrong answer."
     }
    ],
-   "art": "A bulb in a loop with a long pencil lead, and a clip sliding along the lead with the bulb glowing dim when the clip is far and bright when it is near."
+   "art": "A bulb in a loop with a long pencil lead, and a clip sliding along the lead with the bulb glowing dim when the clip is far and bright when it is near.",
+   "tier": "req"
   },
   {
    "concept": "Circuit diagrams",
@@ -192,7 +196,8 @@
     "A switch is drawn as a gap with a lever, open or closed."
    ],
    "perspectives": [],
-   "art": "A circuit diagram of a cell, a switch and a bulb, with each symbol labelled and a small photo of the real part beside it."
+   "art": "A circuit diagram of a cell, a switch and a bulb, with each symbol labelled and a small photo of the real part beside it.",
+   "tier": "rec"
   },
   {
    "concept": "Which way does electricity flow?",
@@ -210,7 +215,8 @@
      "explanation": "Learn the diagram rule first, because that is what you will see in books and exams. Then remember that the electrons really go the other way."
     }
    ],
-   "art": "A circuit diagram with a large arrow going from the plus end of the cell, and a smaller row of dots going the opposite way."
+   "art": "A circuit diagram with a large arrow going from the plus end of the cell, and a smaller row of dots going the opposite way.",
+   "tier": "rec"
   },
   {
    "concept": "Electrons crawl, but the bulb lights at once",
@@ -228,7 +234,8 @@
      "explanation": "A better picture is that the cell sets up an electric field along the whole wire, and the field pushes all the electrons at once."
     }
    ],
-   "art": "A long glass tube full of marbles with a hand pushing in the first marble at one end and the last marble moving out at the other end."
+   "art": "A long glass tube full of marbles with a hand pushing in the first marble at one end and the last marble moving out at the other end.",
+   "tier": "opt"
   },
   {
    "concept": "Short circuits and fuses",
@@ -246,7 +253,8 @@
      "explanation": "A fuse or an MCB is chosen to match the wire. A thin wire must have a small fuse. Putting in a bigger fuse, or a bit of wire in its place, is dangerous because the house wiring will then overheat first."
     }
    ],
-   "art": "A house wiring box with an MCB switch flipped down, and beside it a melted fuse wire inside a small glass tube."
+   "art": "A house wiring box with an MCB switch flipped down, and beside it a melted fuse wire inside a small glass tube.",
+   "tier": "rec"
   },
   {
    "concept": "Why homes are wired in parallel, and switches in series",
@@ -259,7 +267,8 @@
     "Two switches side by side, either closed, will light a bulb."
    ],
    "perspectives": [],
-   "art": "A simple plan of a room with two supply wires running along the wall, and a light with its switch, a fan and a socket, each on its own branch."
+   "art": "A simple plan of a room with two supply wires running along the wall, and a light with its switch, a fan and a socket, each on its own branch.",
+   "tier": "rec"
   },
   {
    "concept": "Where does the energy of a circuit travel?",
@@ -281,7 +290,8 @@
      "explanation": "The energy travels in the fields around the wire, and the wire guides it to the bulb."
     }
    ],
-   "art": "A wire with two pictures beside it: one with glowing dots moving along inside the wire, and one with soft arrows flowing in from the space around the wire."
+   "art": "A wire with two pictures beside it: one with glowing dots moving along inside the wire, and one with soft arrows flowing in from the space around the wire.",
+   "tier": "opt"
   }
  ],
  "agreed": [

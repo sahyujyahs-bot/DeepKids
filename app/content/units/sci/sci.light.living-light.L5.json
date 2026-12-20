@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "These are measured facts about light. Why light behaves both as a wave and as separate bits is a deeper question, which physicists describe well and still discuss.",
    "art": "Three waves drawn to the same scale, a short blue one, a middle green one and a long red one, with a small 'energy' bar beside each that is tallest for blue.",
-   "context": "This card gives the three ideas about light that every kind of glow in the lesson depends on."
+   "context": "This card gives the three ideas about light that every kind of glow in the lesson depends on.",
+   "tier": "req"
   },
   {
    "concept": "Fluorescence: some substances take in light of one colour and at once give out light of another colour",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "Fluorescence is measured and explained by physics and chemistry, and no other account is in use.",
    "art": "A tomato and a highlighter line side by side under a blue light: the tomato nearly black, the highlighter line glowing green.",
-   "context": "This card says what fluorescence is by comparing it with ordinary reflected colour."
+   "context": "This card says what fluorescence is by comparing it with ordinary reflected colour.",
+   "tier": "req"
   },
   {
    "concept": "A fluorescent glow always has a longer wavelength than the light that feeds it, because a little energy is lost as heat on the way",
@@ -73,7 +75,8 @@
     }
    ],
    "art": "A molecule drawn as a ladder with a blue arrow lifting it up, a small wiggle for heat lost, and a green arrow coming down.",
-   "context": "This card explains why the colour of a fluorescent glow always shifts towards the red end."
+   "context": "This card explains why the colour of a fluorescent glow always shifts towards the red end.",
+   "tier": "req"
   },
   {
    "concept": "Phosphorescence: some materials store the energy of light and let it out slowly, for minutes or hours",
@@ -88,7 +91,8 @@
    "perspectives": [],
    "one_view": "Phosphorescence is well understood. Its history, including a paint that harmed the women who used it, is told in a later card.",
    "art": "A glow star under a lamp, then the same star glowing in a dark room, with a clock beside it showing an hour passing and the glow growing fainter.",
-   "context": "This card explains the second kind of glow, which stores light and gives it back slowly."
+   "context": "This card explains the second kind of glow, which stores light and gives it back slowly.",
+   "tier": "req"
   },
   {
    "concept": "Bioluminescence: living beings make light inside their bodies by chemistry, with almost no heat",
@@ -111,7 +115,8 @@
     }
    ],
    "art": "A firefly on a leaf with a close-up of the light organ: a luciferin molecule, an oxygen molecule and a larger luciferase joining them, with a ray of light leaving.",
-   "context": "This card explains the third kind of glow, the only one that makes light without being fed by light."
+   "context": "This card explains the third kind of glow, the only one that makes light without being fed by light.",
+   "tier": "req"
   },
   {
    "concept": "Three kinds of glow can look the same, and one test tells them apart: take the lamp away",
@@ -126,7 +131,8 @@
    "perspectives": [],
    "one_view": "This is the standard way to tell the three kinds of glow apart.",
    "art": "Three columns showing a lit object and then the same object after the lamp goes off: the highlighter dark at once, the glow star fading, and a firefly still glowing.",
-   "context": "This card gives the result of the Three Kinds of Glow test: what a glow is shows when its supply is cut."
+   "context": "This card gives the result of the Three Kinds of Glow test: what a glow is shows when its supply is cut.",
+   "tier": "req"
   },
   {
    "concept": "Fluorescence is hidden in every wash day: washing powders make white cloth glow faintly blue",
@@ -140,7 +146,8 @@
    "perspectives": [],
    "one_view": "Makers add brighteners on purpose and measure their effect, so there is one account.",
    "art": "A white shirt beside a cream cloth in sunlight, with arrows showing invisible ultraviolet going into the shirt and blue light coming out.",
-   "context": "This card shows fluorescence in ordinary homes, before the lesson turns to living beings."
+   "context": "This card shows fluorescence in ordinary homes, before the lesson turns to living beings.",
+   "tier": "opt"
   },
   {
    "concept": "On land only a few kinds of living beings make light, and in the deep sea most do",
@@ -155,7 +162,8 @@
    "perspectives": [],
    "one_view": "That bioluminescence is widespread in the sea and arose many times is agreed. The exact count of separate beginnings changes as more beings are studied.",
    "art": "A cut-away of land and sea: a few glowing dots on land (a firefly, a fungus) and a dark deep sea crowded with glowing jellyfish, squid, shrimp and fish.",
-   "context": "This card shows how common living light is and where it is found, before the lesson asks what it is for."
+   "context": "This card shows how common living light is and where it is found, before the lesson asks what it is for.",
+   "tier": "opt"
   },
   {
    "concept": "Why glow? One tested reason is to find a mate: each kind of firefly flashes a pattern of their own",
@@ -178,7 +186,8 @@
     }
    ],
    "art": "A night meadow with three flash patterns drawn as dotted trails in the air, and a female firefly on a grass blade answering one of them.",
-   "context": "This card gives the first tested use of living light: a signal between mates."
+   "context": "This card gives the first tested use of living light: a signal between mates.",
+   "tier": "req"
   },
   {
    "concept": "A second reason is to hide: many sea animals light their bellies so that they cast no shadow",
@@ -193,7 +202,8 @@
    "perspectives": [],
    "one_view": "Counter-illumination has been measured in tanks and in the sea in several kinds of fish and squid, and is accepted. It was first proposed in the early 1900s and tested later in that century.",
    "art": "Two fish seen from below against a dim blue glow from the surface: one a dark outline, the other with belly lights switched on and almost invisible.",
-   "context": "This card gives a second tested use of living light: hiding a shadow."
+   "context": "This card gives a second tested use of living light: hiding a shadow.",
+   "tier": "req"
   },
   {
    "concept": "Some animals do not make their own light: they keep glowing bacteria, and the bacteria glow only when crowded",
@@ -216,7 +226,8 @@
     }
    ],
    "art": "A small squid seen from the side with a pouch on the underside, a close-up of the pouch packed with bacteria all glowing, and one lone bacterium outside shown dark.",
-   "context": "This card explains how bacteria decide to glow, which is needed later for the card on glowing seas."
+   "context": "This card explains how bacteria decide to glow, which is needed later for the card on glowing seas.",
+   "tier": "rec"
   },
   {
    "concept": "Living light is also used as an alarm, a decoy and a smoke screen",
@@ -231,7 +242,8 @@
    "perspectives": [],
    "one_view": "These uses are supported by experiments and by film from deep-sea vehicles. Each has been tested in only a few kinds of animal.",
    "art": "A copepod lit up by flashing plankton with a larger fish approaching, a squid swimming away from a glowing arm tip, and a vampire squid inside a cloud of glowing slime.",
-   "context": "This card gives uses of living light in defence, each tested by experiment."
+   "context": "This card gives uses of living light in defence, each tested by experiment.",
+   "tier": "opt"
   },
   {
    "concept": "A jellyfish makes blue light by chemistry, and a second protein in the same jellyfish turns that blue into green",
@@ -254,7 +266,8 @@
     }
    ],
    "art": "A clear jellyfish with a glowing ring on the rim of the bell, and a close-up showing a blue spark from one protein passing to a second protein that glows green.",
-   "context": "This card shows chemistry-made light and fluorescence working together in one animal, and where the green protein came from."
+   "context": "This card shows chemistry-made light and fluorescence working together in one animal, and where the green protein came from.",
+   "tier": "opt"
   },
   {
    "concept": "The green protein became a lamp for seeing inside living cells, and one person who made that possible was left out of the prize",
@@ -277,7 +290,8 @@
     }
    ],
    "art": "A tiny clear worm under a microscope with a few nerve cells glowing green, and a row of cells glowing cyan, green, yellow and red.",
-   "context": "This card shows how a jellyfish's protein became a tool for seeing inside living cells, and who was left out of the credit."
+   "context": "This card shows how a jellyfish's protein became a tool for seeing inside living cells, and who was left out of the credit.",
+   "tier": "rec"
   },
   {
    "concept": "People have made fish and plants that glow, and whether that is a good use of the knowledge is argued",
@@ -304,7 +318,11 @@
     }
    ],
    "art": "A fish tank under a blue lamp with fluorescent zebrafish, and a plant pot in a dark room with a faintly glowing petunia, with a question mark between them.",
-   "context": "This card shows that using glowing proteins in whole living beings is a question of values as well as of science."
+   "context": "This card shows that using glowing proteins in whole living beings is a question of values as well as of science.",
+   "tier": "opt",
+   "quiz": [
+    8
+   ]
   },
   {
    "concept": "Every green leaf gives back a little of its sunlight as a faint red glow, and satellites high above the Earth read that glow",
@@ -319,7 +337,8 @@
    "perspectives": [],
    "one_view": "That leaves fluoresce and that satellites detect it are measured facts. How to turn the glow into an exact figure for plant growth is still studied.",
    "art": "A green leaf in sunlight with a faint red halo, and a satellite above a patchwork of fields with a map coloured from pale to deep red.",
-   "context": "This card shows that plants fluoresce, and that this glow has become a way to watch the health of forests and crops."
+   "context": "This card shows that plants fluoresce, and that this glow has become a way to watch the health of forests and crops.",
+   "tier": "rec"
   },
   {
    "concept": "Scorpions, flying squirrels, corals and some sharks fluoresce, and people noticed only when they shone the right light",
@@ -334,7 +353,8 @@
    "perspectives": [],
    "one_view": "That these animals fluoresce is measured and photographed. What, if anything, the glow does for them is argued, and a separate card takes up that question.",
    "art": "A scorpion, a flying squirrel, a coral and a small shark, each shown twice, once in daylight and once glowing in a different colour under blue or ultraviolet light.",
-   "context": "This card lists living beings whose bodies fluoresce, so that the question of why can be asked."
+   "context": "This card lists living beings whose bodies fluoresce, so that the question of why can be asked.",
+   "tier": "rec"
   },
   {
    "concept": "Is an animal's fluorescence a signal, or only something that happens? For most animals nobody has tested it",
@@ -360,7 +380,8 @@
     }
    ],
    "art": "A budgerigar's crown feathers glowing yellow, a small green-glowing shark in blue water, and a question mark between them.",
-   "context": "This card separates the glows that have been shown to be signals from those that are still guesses."
+   "context": "This card separates the glows that have been shown to be signals from those that are still guesses.",
+   "tier": "opt"
   },
   {
    "concept": "A deep-sea dragonfish makes red light that almost no other deep-sea animal can see",
@@ -383,7 +404,8 @@
     }
    ],
    "art": "A dragonfish in dark blue water with a red beam from under the eye lighting a small red shrimp, and a faint dotted trail of food sinking from a green sunlit surface far above.",
-   "context": "This card gives a case in which a fish may see by a private colour, with help that began in a sunlit alga."
+   "context": "This card gives a case in which a fish may see by a private colour, with help that began in a sunlit alga.",
+   "tier": "opt"
   },
   {
    "concept": "Some fungi glow green on the forest floor, and one experiment suggests that the glow draws insects who carry their spores",
@@ -406,7 +428,8 @@
     }
    ],
    "art": "A dark forest floor with a cluster of green-glowing mushrooms at the foot of a palm, small insects flying towards them, and a plastic copy with a lamp beside a dark copy.",
-   "context": "This card gives one tested reason for living light on land, and says how far the test reaches."
+   "context": "This card gives one tested reason for living light on land, and says how far the test reaches.",
+   "tier": "opt"
   },
   {
    "concept": "Milky seas: now and then the ocean glows evenly for weeks over an area larger than a state, and nobody has fully explained it",
@@ -430,7 +453,8 @@
     }
    ],
    "art": "A night view from a satellite of a pale glowing patch of ocean south of Java beside the outline of Kerala for scale, and a ship's deck on a sea that glows evenly to the horizon.",
-   "context": "This card shows living light at its largest size, and how little of it has been studied directly."
+   "context": "This card shows living light at its largest size, and how little of it has been studied directly.",
+   "tier": "opt"
   },
   {
    "concept": "Where did living light come from? One idea is that the light began as a side effect of chemistry that protects cells from oxygen",
@@ -453,7 +477,8 @@
     }
    ],
    "art": "A luciferin molecule meeting a spiky reactive oxygen, with a tiny spark of light leaving as the oxygen is made safe, and a faint jellyfish in the background.",
-   "context": "This card gives an idea about how living light began, and marks it clearly as an idea."
+   "context": "This card gives an idea about how living light began, and marks it clearly as an idea.",
+   "tier": "opt"
   },
   {
    "concept": "Older accounts of living light: herbs that shine like lamps, a student who read by fireflies, and flashes that point to land",
@@ -479,7 +504,8 @@
     }
    ],
    "art": "Four small drawings: a glowing log in a forest at night, mountain herbs shining beside a path, a student reading beside small points of light, and a navigator watching streaks of light in dark water.",
-   "context": "This card gathers what people in several cultures observed about living light before modern chemistry."
+   "context": "This card gathers what people in several cultures observed about living light before modern chemistry.",
+   "tier": "opt"
   },
   {
    "concept": "Stored glow has a history too: a glowing stone from Bologna, and the dial painters who were harmed by glowing paint",
@@ -502,7 +528,8 @@
     }
    ],
    "art": "A heavy stone glowing faintly on a shelf, a row of women painting watch dials at a long bench, and a modern glow star.",
-   "context": "This card gives the history of phosphorescent materials, including a case in which workers' health was ignored."
+   "context": "This card gives the history of phosphorescent materials, including a case in which workers' health was ignored.",
+   "tier": "opt"
   },
   {
    "concept": "To watch living light without harming anyone: lights off, hands and nets away, and stay on the path",
@@ -517,7 +544,8 @@
    "perspectives": [],
    "one_view": "Researchers in many countries have recorded that bright light and collecting harm glowing beings, and these ways of watching are agreed.",
    "art": "A family group on a dark path watching a tree full of flashing fireflies from a distance, with torches switched off and a phone face-down.",
-   "context": "This card gives practical rules for enjoying living light while leaving it undisturbed."
+   "context": "This card gives practical rules for enjoying living light while leaving it undisturbed.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -2584,7 +2612,8 @@
    ],
    "a": 0,
    "why": "Many animals fluoresce, and most were found only when someone shone the right light on them.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 15
   },
   {
    "t": "mcq",

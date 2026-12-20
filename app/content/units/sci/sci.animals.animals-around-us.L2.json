@@ -108,7 +108,8 @@
     "A frog has bare, damp skin."
    ],
    "perspectives": [],
-   "art": "Five boxes in a row: fur, a feather, scales, a snail shell and smooth frog skin, each with a small drawing of an animal next to the box."
+   "art": "Five boxes in a row: fur, a feather, scales, a snail shell and smooth frog skin, each with a small drawing of an animal next to the box.",
+   "tier": "req"
   },
   {
    "concept": "Counting legs",
@@ -123,7 +124,8 @@
     "A spider has 8 legs."
    ],
    "perspectives": [],
-   "art": "A row of animals from fewest to most legs: an earthworm, a sparrow, a cow, an ant, a spider and a millipede."
+   "art": "A row of animals from fewest to most legs: an earthworm, a sparrow, a cow, an ant, a spider and a millipede.",
+   "tier": "req"
   },
   {
    "concept": "Wings and fins",
@@ -138,7 +140,8 @@
     "A dolphin has fins and is a mammal."
    ],
    "perspectives": [],
-   "art": "A fish with arrows: the tail fin pushing, the fin on the back keeping the fish upright, and a side fin steering."
+   "art": "A fish with arrows: the tail fin pushing, the fin on the back keeping the fish upright, and a side fin steering.",
+   "tier": "rec"
   },
   {
    "concept": "Standing and balance",
@@ -152,7 +155,8 @@
     "A crow standing on one leg keeps adjusting their foot on the wire."
    ],
    "perspectives": [],
-   "art": "Three dough animals on a board: one on two legs falling over, one on three legs standing, one on four legs standing, with a triangle drawn between the three feet."
+   "art": "Three dough animals on a board: one on two legs falling over, one on three legs standing, one on four legs standing, with a triangle drawn between the three feet.",
+   "tier": "rec"
   },
   {
    "concept": "Pets, farm animals and wild animals",
@@ -167,7 +171,8 @@
     "A street dog fed by the whole lane is a community dog."
    ],
    "perspectives": [],
-   "art": "Three circles: a girl with her pet cat, a woman with a goat, and a crow on a water tank on a building."
+   "art": "Three circles: a girl with her pet cat, a woman with a goat, and a crow on a water tank on a building.",
+   "tier": "rec"
   },
   {
    "concept": "Sorting by more than one part",
@@ -181,7 +186,8 @@
     "A penguin has wings and feathers but cannot fly, and a penguin is a bird."
    ],
    "perspectives": [],
-   "art": "An Indian pangolin curled half into a ball, with her baby holding on to her tail."
+   "art": "An Indian pangolin curled half into a ball, with her baby holding on to her tail.",
+   "tier": "opt"
   },
   {
    "concept": "Why did feathers first grow?",
@@ -206,7 +212,8 @@
      "explanation": "Both were true, and feathers were used for flying only much later."
     }
    ],
-   "art": "A small dinosaur covered in fluffy feathers, standing beside a hen."
+   "art": "A small dinosaur covered in fluffy feathers, standing beside a hen.",
+   "tier": "opt"
   }
  ],
  "agreed": [

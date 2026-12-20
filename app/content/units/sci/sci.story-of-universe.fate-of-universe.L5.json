@@ -218,7 +218,8 @@
    "perspectives": [],
    "one_view": "The age comes from several kinds of measurement that agree closely. How large the whole universe is, nobody knows.",
    "art": "A child on a terrace under a sky full of stars, with a long ribbon marked in steps of a thousand million years and a tiny mark for one human life.",
-   "context": "This card says what the universe is and gives a way to hold the huge spans of time used in every later card."
+   "context": "This card says what the universe is and gives a way to hold the huge spans of time used in every later card.",
+   "tier": "req"
   },
   {
    "concept": "Some stars brighten and dim in a steady beat, and the beat tells how far away they are",
@@ -233,7 +234,8 @@
    "perspectives": [],
    "one_view": "Leavitt's rule has been checked and sharpened for a century and is still in daily use.",
    "art": "A star drawn at four moments, bright, dim, bright, dim, above a wavy line of its brightness, and a woman measuring a glass photograph with a magnifier.",
-   "context": "This card gives the first distance marker, without which nothing about the universe's size or future could be measured."
+   "context": "This card gives the first distance marker, without which nothing about the universe's size or future could be measured.",
+   "tier": "req"
   },
   {
    "concept": "The light of far galaxies arrives stretched, and the farther the galaxy, the greater the stretch",
@@ -256,7 +258,8 @@
     }
    ],
    "art": "Three galaxies drawn on a stretching strip, with the gaps measured at two moments.",
-   "context": "This card gives the basic fact about the universe that every ending starts from: it is expanding."
+   "context": "This card gives the basic fact about the universe that every ending starts from: it is expanding.",
+   "tier": "req"
   },
   {
    "concept": "The expansion has no centre: every galaxy sees the others moving away",
@@ -279,7 +282,8 @@
     }
    ],
    "art": "A grid of dots drawn twice, the second larger, with one dot circled in both.",
-   "context": "This card removes a common wrong picture, an explosion with us in the middle."
+   "context": "This card removes a common wrong picture, an explosion with us in the middle.",
+   "tier": "opt"
   },
   {
    "concept": "Things held together by gravity do not expand",
@@ -294,7 +298,8 @@
    "perspectives": [],
    "one_view": "This is measured: the galaxies of our own group are not moving apart. What gravity finally is, science cannot yet say. Newton gave the rule for how it acts, and Einstein described it as a bending of space and time.",
    "art": "A paper strip with pairs of dots taped together, the folds between pairs opening wide, and beside it two tight clusters of galaxies with a growing gap between them.",
-   "context": "This card says what does and does not take part in the expansion, which matters for one of the endings."
+   "context": "This card says what does and does not take part in the expansion, which matters for one of the endings.",
+   "tier": "rec"
   },
   {
    "concept": "Everyone expected gravity to be slowing the expansion down",
@@ -309,7 +314,8 @@
    "perspectives": [],
    "one_view": "This was the shared expectation of the time, and it followed correctly from what was then known. Card by card, the lesson shows what changed it.",
    "art": "A ball thrown up, slowing at the top, beside a row of galaxies with arrows pointing apart that get shorter from left to right.",
-   "context": "This card gives the belief that everyone held before 1998, so that the surprise in a later card is clear."
+   "context": "This card gives the belief that everyone held before 1998, so that the surprise in a later card is clear.",
+   "tier": "req"
   },
   {
    "concept": "A star shines by joining small atoms into bigger ones, and when the fuel runs low the star changes",
@@ -332,7 +338,8 @@
     }
    ],
    "art": "A Sun-like star swelling, shedding a ring of gas, and leaving a tiny bright dot, beside a heavy star ending in a flash.",
-   "context": "This card explains what a star is and what a white dwarf is, which the distance marker in a later card depends on."
+   "context": "This card explains what a star is and what a white dwarf is, which the distance marker in a later card depends on.",
+   "tier": "opt"
   },
   {
    "concept": "The Sun will swell in about 5 thousand million years, long before any ending of the universe",
@@ -355,7 +362,8 @@
     }
    ],
    "art": "A small sun and a huge orange sun side by side, with the inner planets inside the larger one.",
-   "context": "This card gives the nearest of all the deadlines and shows that even this one is unimaginably far away."
+   "context": "This card gives the nearest of all the deadlines and shows that even this one is unimaginably far away.",
+   "tier": "opt"
   },
   {
    "concept": "A white dwarf that gains too much mass explodes, always with nearly the same brightness",
@@ -370,7 +378,8 @@
    "perspectives": [],
    "one_view": "That these explosions are nearly alike is tested on nearby ones whose distances are known in other ways. Small differences remain and are corrected for. Exactly how the white dwarf is set off is still studied.",
    "art": "Two stars circling, a stream of gas flowing from the larger to a tiny white one, then a bright burst, and a row of identical street lamps fading into the distance.",
-   "context": "This card gives the second, far brighter distance marker, the one used to measure the universe's past growth."
+   "context": "This card gives the second, far brighter distance marker, the one used to measure the universe's past growth.",
+   "tier": "rec"
   },
   {
    "concept": "In 1998 two teams found that the expansion is speeding up",
@@ -385,7 +394,8 @@
    "perspectives": [],
    "one_view": "Two rival teams found the same thing, and other kinds of measurement have since agreed. Whether the expansion is speeding up is not in dispute. Why it does so is the argument.",
    "art": "Two telescopes pointed at the same faint flash, with a graph between them.",
-   "context": "This card reports the measurement that changed the question of how the universe will end."
+   "context": "This card reports the measurement that changed the question of how the universe will end.",
+   "tier": "req"
   },
   {
    "concept": "Everything we can see is only about 5 parts in 100 of the universe",
@@ -408,7 +418,8 @@
     }
    ],
    "art": "A pie chart with a thin slice marked 5 holding tiny stars and planets, a larger slice marked 27 and the largest marked 68, both shaded dark.",
-   "context": "This card says how much of the universe is unseen, and separates dark matter from dark energy."
+   "context": "This card says how much of the universe is unseen, and separates dark matter from dark energy.",
+   "tier": "req"
   },
   {
    "concept": "Nobody knows what dark energy is, and there are two main ideas",
@@ -435,7 +446,8 @@
     }
    ],
    "art": "A question mark drawn over a dark sheet, with galaxies drifting apart on it.",
-   "context": "This card states plainly that the cause of the speeding up is unknown, and gives the main ideas."
+   "context": "This card states plainly that the cause of the speeding up is unknown, and gives the main ideas.",
+   "tier": "rec"
   },
   {
    "concept": "Heat spreads out and does not gather back by itself",
@@ -458,7 +470,8 @@
     }
    ],
    "art": "A cup of tea and a room, with arrows showing heat leaving the cup and never returning.",
-   "context": "This card gives the rule about heat that lies behind the first and best-known ending."
+   "context": "This card gives the rule about heat that lies behind the first and best-known ending.",
+   "tier": "opt"
   },
   {
    "concept": "One question decides the ending: how does the push of dark energy change as the universe grows?",
@@ -473,7 +486,8 @@
    "perspectives": [],
    "one_view": "Everyone who works on this agrees that the behaviour of dark energy decides the future. They disagree about what that behaviour is.",
    "art": "Three curves rising from one point on a graph, labelled steady, growing and fading.",
-   "context": "This card shows that the three endings are three answers to a single question that can be measured."
+   "context": "This card shows that the three endings are three answers to a single question that can be measured.",
+   "tier": "req"
   },
   {
    "concept": "Scientists say how sure they are with a number called sigma",
@@ -488,7 +502,8 @@
    "perspectives": [],
    "one_view": "The five sigma rule is a shared custom among physicists, not a law of nature. Other sciences use other marks.",
    "art": "A row of coins with seven heads and three tails, and a ladder with rungs marked 1 to 5, the third rung labelled hint and the fifth labelled found.",
-   "context": "This card gives the tool for judging every claim about the future of the universe."
+   "context": "This card gives the tool for judging every claim about the future of the universe.",
+   "tier": "opt"
   },
   {
    "concept": "Ending one: if the push stays the same, everything thins out and goes cold",
@@ -511,7 +526,8 @@
     }
    ],
    "art": "A wide black sheet with a few dim red dots far apart and nothing between them.",
-   "context": "This card describes the ending that most cosmologists expect at present."
+   "context": "This card describes the ending that most cosmologists expect at present.",
+   "tier": "rec"
   },
   {
    "concept": "Ending two: if the push keeps growing, it pulls apart everything that is held together",
@@ -534,7 +550,8 @@
     }
    ],
    "art": "A galaxy drawn three times, stretching into threads, with a timeline under it.",
-   "context": "This card describes the most violent ending and says clearly how little evidence points to it."
+   "context": "This card describes the most violent ending and says clearly how little evidence points to it.",
+   "tier": "rec"
   },
   {
    "concept": "Ending three: if the push fades, gravity can bring everything back together",
@@ -557,7 +574,8 @@
     }
    ],
    "art": "Galaxies spiralling inwards to a bright point, with an arrow curving out of it again.",
-   "context": "This card describes the ending in which the expansion reverses, and the new hint that has revived interest in it."
+   "context": "This card describes the ending in which the expansion reverses, and the new hint that has revived interest in it.",
+   "tier": "rec"
   },
   {
    "concept": "A crunch might turn into a new expansion, which is called a bounce",
@@ -583,7 +601,8 @@
     }
    ],
    "art": "A curve like a row of hills, each hill wider and taller than the one before, with the present marked on the rising side of the last hill.",
-   "context": "This card presents the bounce, an idea that joins the question of the end to the question of the beginning."
+   "context": "This card presents the bounce, an idea that joins the question of the end to the question of the beginning.",
+   "tier": "opt"
   },
   {
    "concept": "Long before telescopes, many traditions pictured a universe that ends and begins again",
@@ -610,7 +629,8 @@
     }
    ],
    "art": "A large wheel with four quarters showing a world forming, lasting, breaking up and lying empty, and small figures from different lands looking up at it.",
-   "context": "This card sets beside the scientific endings the older accounts of a universe that returns."
+   "context": "This card sets beside the scientific endings the older accounts of a universe that returns.",
+   "tier": "opt"
   },
   {
    "concept": "Some scientists argued that the universe has no beginning and no end",
@@ -637,7 +657,8 @@
     }
    ],
    "art": "A sheet with dots drawn at three moments, new dots appearing in the gaps so the picture looks the same each time.",
-   "context": "This card presents a serious scientific theory with no beginning or end, and the evidence that led most scientists to leave it."
+   "context": "This card presents a serious scientific theory with no beginning or end, and the evidence that led most scientists to leave it.",
+   "tier": "opt"
   },
   {
    "concept": "Other universes are an idea that follows from some theories, and nobody has measured one",
@@ -660,7 +681,8 @@
     }
    ],
    "art": "Several bubbles of different sizes, one labelled ours, with a question mark between them.",
-   "context": "This card treats other universes as speculation and shows why scientists disagree about discussing them."
+   "context": "This card treats other universes as speculation and shows why scientists disagree about discussing them.",
+   "tier": "opt"
   },
   {
    "concept": "We can see only the part of the universe whose light has had time to reach us",
@@ -675,7 +697,8 @@
    "perspectives": [],
    "one_view": "The limit follows from the measured speed of light and the measured age of the universe. What lies beyond it is unknown.",
    "art": "A circle labelled what we can see, drawn inside a much larger faint circle with no edge drawn.",
-   "context": "This card gives the first reason why questions about the whole universe are hard to settle: we see only a part."
+   "context": "This card gives the first reason why questions about the whole universe are hard to settle: we see only a part.",
+   "tier": "opt"
   },
   {
    "concept": "Some questions about the universe may never be answered from inside it",
@@ -702,7 +725,8 @@
     }
    ],
    "art": "A child inside a large glass ball full of stars, pressing a hand to the inside of the glass, with question marks outside.",
-   "context": "This card asks where the limits of science lie, which is the last part of what this lesson must cover."
+   "context": "This card asks where the limits of science lie, which is the last part of what this lesson must cover.",
+   "tier": "opt"
   },
   {
    "concept": "Scientists and telescopes in India are part of this search",
@@ -717,7 +741,8 @@
    "perspectives": [],
    "one_view": "This card records people and places. It contains no disputed claim.",
    "art": "A map of India with five small marks: Kodaikanal, Ooty, Pune, Bengaluru and Kolkata.",
-   "context": "This card names people and instruments in India that are part of the story told in this lesson."
+   "context": "This card names people and instruments in India that are part of the story told in this lesson.",
+   "tier": "opt"
   }
  ],
  "agreed": [

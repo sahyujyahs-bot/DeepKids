@@ -1860,7 +1860,7 @@ function prepView() {
 // on the website AI is paid for with credits; elsewhere it can be switched on by hand for testing
 const fxAIRow = () =>
   window.DK_PLATFORM
-    ? `<div class="field"><label>AI features (chat, checking a photo of a worksheet)</label><p class="sm">${fxAIOn() ? `<b>${window.DK_PLATFORM.plus().credits}</b> AI credits left. Each AI answer uses one.` : "No AI credits yet. Lessons, plans and worksheets work without them."}</p><button class="btn soft sm self-start" data-act="plus" data-r="chat">Top up AI credits</button></div>`
+    ? `<div class="field"><label>AI features (chat, checking a photo of a worksheet)</label><p class="sm">${fxAIOn() ? `<b>${window.DK_PLATFORM.plus().credits}</b> AI credits left. Each AI answer uses one.` : "No AI credits yet. Lessons, plans and worksheets work without them."}</p><div class="row"><button class="btn soft sm" data-act="plus" data-r="chat">Top up AI credits</button><button class="btn line sm" data-act="billing">AI Tutor and where credits went</button></div></div>`
     : `<div class="field"><label>AI features (chat, checking a photo of a worksheet)</label><button class="chip" data-fxai="1">${fxAIOn() ? "🔓 Unlocked" : "🔒 Locked"}</button><p class="xs muted">For testing.</p></div>`;
 
 /* What this file's buttons do, by their data-act name; the click handler in 21-actions.js calls ACT[name](button, event, name, b.dataset.k) */

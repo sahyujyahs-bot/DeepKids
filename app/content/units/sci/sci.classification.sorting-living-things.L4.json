@@ -144,7 +144,8 @@
     "'Mammals have hair and feed milk' fits a platypus, a bat and a dolphin, so it holds up."
    ],
    "perspectives": [],
-   "art": "A rule written on a card, with a bat and a penguin standing on either side of it and arrows showing who is let in and who is left out."
+   "art": "A rule written on a card, with a bat and a penguin standing on either side of it and arrows showing who is let in and who is left out.",
+   "tier": "req"
   },
   {
    "concept": "Backbone or no backbone",
@@ -158,7 +159,8 @@
     "Beetles alone have about five times as many kinds as all the animals with a backbone."
    ],
    "perspectives": [],
-   "art": "A big heap of small animals such as beetles, ants and snails beside a tiny heap of a fish, a frog, a lizard, a crow and a cow."
+   "art": "A big heap of small animals such as beetles, ants and snails beside a tiny heap of a fish, a frog, a lizard, a crow and a cow.",
+   "tier": "req"
   },
   {
    "concept": "The five groups of animals with a backbone",
@@ -172,7 +174,8 @@
     "A rohu has gills and fins, so she is a fish."
    ],
    "perspectives": [],
-   "art": "Five panels in a row, each showing one animal and two clue words: gills and fins, moist skin, dry scales, feathers, hair and milk."
+   "art": "Five panels in a row, each showing one animal and two clue words: gills and fins, moist skin, dry scales, feathers, hair and milk.",
+   "tier": "req"
   },
   {
    "concept": "Hard cases: animals that break the simple rules",
@@ -186,7 +189,8 @@
     "An ostrich cannot fly, but she has feathers and lays hard-shelled eggs, so she is a bird."
    ],
    "perspectives": [],
-   "art": "Eight animals in a ring around a question mark: a platypus, a dolphin, a penguin, a snake, a caecilian, a seahorse, a climbing perch and a viper."
+   "art": "Eight animals in a ring around a question mark: a platypus, a dolphin, a penguin, a snake, a caecilian, a seahorse, a climbing perch and a viper.",
+   "tier": "req"
   },
   {
    "concept": "One animal, two shapes",
@@ -200,7 +204,8 @@
     "A bush frog's egg hatches straight into a tiny frog."
    ],
    "perspectives": [],
-   "art": "A row of five pictures: a frog's egg jelly, a tadpole, a froglet with a tail, a young frog and a frog on a leaf."
+   "art": "A row of five pictures: a frog's egg jelly, a tadpole, a froglet with a tail, a young frog and a frog on a leaf.",
+   "tier": "rec"
   },
   {
    "concept": "Same job, same shape: why a dolphin looks like a shark",
@@ -214,7 +219,8 @@
     "A snake, a caecilian and an earthworm are long and legless, yet sit in three different groups."
    ],
    "perspectives": [],
-   "art": "A shark, a dolphin and a penguin drawn with the same pointed outline, each labelled with a different group."
+   "art": "A shark, a dolphin and a penguin drawn with the same pointed outline, each labelled with a different group.",
+   "tier": "rec"
   },
   {
    "concept": "Same bones, different jobs",
@@ -228,7 +234,8 @@
     "A crow's wing has fewer finger bones, but the same plan."
    ],
    "perspectives": [],
-   "art": "Four skeleton drawings of a human arm, a bat wing, a dolphin flipper and a crow wing, with matching bones in the same colours."
+   "art": "Four skeleton drawings of a human arm, a bat wing, a dolphin flipper and a crow wing, with matching bones in the same colours.",
+   "tier": "rec"
   },
   {
    "concept": "Groups inside groups: the backbone family tree",
@@ -242,7 +249,8 @@
     "A dolphin is in the hair-and-milk room because she is a mammal. Her ancestors walked on land, so she also fits the rooms around it."
    ],
    "perspectives": [],
-   "art": "A floor plan of four rooms inside each other, labelled backbone, four limbs, sealed egg, and hair and milk, with animals standing in the rooms."
+   "art": "A floor plan of four rooms inside each other, labelled backbone, four limbs, sealed egg, and hair and milk, with animals standing in the rooms.",
+   "tier": "opt"
   },
   {
    "concept": "Birds are living dinosaurs",
@@ -268,7 +276,8 @@
      "explanation": "On a morning walk, the five groups are what you need to know. The family-tree question is a different one, and both are useful."
     }
    ],
-   "art": "A small feathered dinosaur on a rock beside a crow on a branch, with a family-tree line joining them."
+   "art": "A small feathered dinosaur on a rock beside a crow on a branch, with a family-tree line joining them.",
+   "tier": "rec"
   },
   {
    "concept": "Is fish a real group?",
@@ -294,7 +303,8 @@
      "explanation": "Fish is a good first group for children, as long as they learn that the group has hard cases and a surprising history."
     }
    ],
-   "art": "A family tree with a rohu, a shark, a lungfish, a frog, a crow and a cow on its branches, and a loop drawn around the lungfish and the cow."
+   "art": "A family tree with a rohu, a shark, a lungfish, a frog, a crow and a cow on its branches, and a loop drawn around the lungfish and the cow.",
+   "tier": "rec"
   },
   {
    "concept": "Animals with no backbone: six big groups",
@@ -308,7 +318,8 @@
     "Ask 'Is her soft body in rings with no legs?' and an earthworm answers yes."
    ],
    "perspectives": [],
-   "art": "Six small animals in a row, each with one question mark: an ant, a snail, an earthworm, a jellyfish, a starfish and a sponge."
+   "art": "Six small animals in a row, each with one question mark: an ant, a snail, an earthworm, a jellyfish, a starfish and a sponge.",
+   "tier": "rec"
   },
   {
    "concept": "How scientists check the groups today",
@@ -322,7 +333,8 @@
     "DNA shows that a hippo is a closer relative of a dolphin than a cow is."
    ],
    "perspectives": [],
-   "art": "A scientist at a bench with a bone, a fossil and a DNA printout, and three arrows pointing to one family tree."
+   "art": "A scientist at a bench with a bone, a fossil and a DNA printout, and three arrows pointing to one family tree.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -144,7 +144,8 @@
     "The people who live and work around one market in Guwahati."
    ],
    "perspectives": [],
-   "art": "A street seen from above, with houses, a shop, a school and a tank, joined by dotted lines between the people."
+   "art": "A street seen from above, with houses, a shop, a school and a tank, joined by dotted lines between the people.",
+   "tier": "req"
   },
   {
    "concept": "Why we depend on each other's work",
@@ -159,7 +160,8 @@
     "A school runs because of many people. Teachers teach, the caretaker keeps the building clean and safe, and the bus driver brings children to class. If one is missing, the whole school feels it."
    ],
    "perspectives": [],
-   "art": "A plate of idlis in the middle, with lines out to a farmer, a truck driver, a shopkeeper, a gas delivery man and a tap."
+   "art": "A plate of idlis in the middle, with lines out to a farmer, a truck driver, a shopkeeper, a gas delivery man and a tap.",
+   "tier": "req"
   },
   {
    "concept": "How and why jobs change",
@@ -172,7 +174,8 @@
    ],
    "perspectives": [],
    "art": "A time-line: a lamplighter, a tonga, a handloom weaver, an auto driver, a delivery rider with a phone.",
-   "context": "This card tells why some jobs go and new ones come."
+   "context": "This card tells why some jobs go and new ones come.",
+   "tier": "rec"
   },
   {
    "concept": "Every job needs skill, and every worker deserves respect",
@@ -186,7 +189,8 @@
     "Ambedkar's father worked in the army, and Ambedkar became a lawyer, an economist and a writer of the Constitution."
    ],
    "perspectives": [],
-   "art": "A row of workers' hands: a hand stringing jasmine, a hand holding an iron, a hand writing, a hand holding a broom."
+   "art": "A row of workers' hands: a hand stringing jasmine, a hand holding an iron, a hand writing, a hand holding a broom.",
+   "tier": "rec"
   },
   {
    "concept": "How people use science at work",
@@ -199,7 +203,11 @@
    ],
    "perspectives": [],
    "art": "A doctor with a thermometer, a farmer with soil in her hand, an engineer with a plan and a scientist with a flask.",
-   "context": "This card names people who use science in their work."
+   "context": "This card names people who use science in their work.",
+   "tier": "opt",
+   "quiz": [
+    13
+   ]
   },
   {
    "concept": "Public services",
@@ -213,7 +221,8 @@
     "The government health centre gives babies their vaccines free."
    ],
    "perspectives": [],
-   "art": "Small pictures of a school, a health centre, a post office, a fire engine, a garbage van and a water pipe, arranged in a circle around a coin marked 'tax'."
+   "art": "Small pictures of a school, a health centre, a post office, a fire engine, a garbage van and a water pipe, arranged in a circle around a coin marked 'tax'.",
+   "tier": "req"
   },
   {
    "concept": "Public places: use them with care",
@@ -226,7 +235,8 @@
    ],
    "perspectives": [],
    "art": "A park with a bin, a bench, children in a queue for a slide, and families making a flower carpet.",
-   "context": "This card tells about the places everyone shares, and how to keep them clean and safe."
+   "context": "This card tells about the places everyone shares, and how to keep them clean and safe.",
+   "tier": "rec"
   },
   {
    "concept": "The work of the police and courts",
@@ -239,7 +249,11 @@
    ],
    "perspectives": [],
    "art": "A police officer helping a child, and a judge at a desk listening to two people.",
-   "context": "This card explains what the police and the courts do for a community."
+   "context": "This card explains what the police and the courts do for a community.",
+   "tier": "opt",
+   "quiz": [
+    17
+   ]
   },
   {
    "concept": "Who to call in an emergency",
@@ -253,7 +267,8 @@
     "A child is being hurt by a grown-up: call 1098."
    ],
    "perspectives": [],
-   "art": "A card stuck by a door with 112, 108, 101 and 1098 written on it, and a space for the home address."
+   "art": "A card stuck by a door with 112, 108, 101 and 1098 written on it, and a space for the home address.",
+   "tier": "rec"
   },
   {
    "concept": "Services at a mela and in hard times",
@@ -266,7 +281,12 @@
    ],
    "perspectives": [],
    "art": "A mela with a Ferris wheel, an ambulance, a police jeep, a fire engine and a booth with a 'Lost and Found' board.",
-   "context": "This card shows which services work at a crowd and in hard times."
+   "context": "This card shows which services work at a crowd and in hard times.",
+   "tier": "opt",
+   "quiz": [
+    16,
+    20
+   ]
   },
   {
    "concept": "Shared resources",
@@ -280,7 +300,8 @@
     "The fish off the coast of Kerala, caught by many boats."
    ],
    "perspectives": [],
-   "art": "A village tank in Tamil Nadu with a stone sluice, fields around it and several farmers standing at its edge."
+   "art": "A village tank in Tamil Nadu with a stone sluice, fields around it and several farmers standing at its edge.",
+   "tier": "req"
   },
   {
    "concept": "Why some shared things run out and others last",
@@ -306,7 +327,8 @@
      "explanation": "Both can happen. Small groups who know each other, and can talk, often look after a shared thing well. Very big shared things, like the sea or the air, with millions of strangers, are much harder."
     }
    ],
-   "art": "Two ponds side by side: one dried and cracked with people arguing, one full with people sitting together around a written rule."
+   "art": "Two ponds side by side: one dried and cracked with people arguing, one full with people sitting together around a written rule.",
+   "tier": "rec"
   },
   {
    "concept": "What helps a shared thing last",
@@ -320,7 +342,8 @@
     "Children at a park who agree on turns for the one swing."
    ],
    "perspectives": [],
-   "art": "An old water keeper opening a wooden sluice gate on a village tank while farmers wait their turn."
+   "art": "An old water keeper opening a wooden sluice gate on a village tank while farmers wait their turn.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -1921,7 +1944,8 @@
    ],
    "a": 0,
    "why": "A farmer who tests the soil uses science to choose seeds and care for the crop.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 5
   },
   {
    "t": "mcq",
@@ -1960,7 +1984,8 @@
    ],
    "a": 1,
    "why": "A mela has a lost-and-found booth where a lost child is looked after until the family comes.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 10
   },
   {
    "t": "mcq",
@@ -1973,7 +1998,8 @@
    ],
    "a": 3,
    "why": "The police bring a matter, and the court decides. The judge listens to both sides.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 8
   },
   {
    "t": "mcq",
@@ -2012,7 +2038,8 @@
    ],
    "a": 1,
    "why": "Health workers treated the sick, and sanitation workers kept the streets clean.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 10
   }
  ],
  "worksheets": [

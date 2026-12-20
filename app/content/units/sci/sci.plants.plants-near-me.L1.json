@@ -41,7 +41,8 @@
     }
    ],
    "art": "A city wall with a small peepal growing from a crack, moss at the base and grass between paving stones, each circled.",
-   "context": "This card asks you to notice every plant near your home, including the ones that nobody planted."
+   "context": "This card asks you to notice every plant near your home, including the ones that nobody planted.",
+   "tier": "req"
   },
   {
    "concept": "Land plants stand in soil: tulsi and neem",
@@ -56,7 +57,8 @@
    "perspectives": [],
    "one_view": "That land plants root in soil is plain to see. How each part works is taught in other lessons on plant parts.",
    "art": "A small tulsi in a clay pot beside a tall neem tree, with their roots shown under the soil.",
-   "context": "This card introduces two land plants that many Indian children can find near home."
+   "context": "This card introduces two land plants that many Indian children can find near home.",
+   "tier": "req"
   },
   {
    "concept": "A banyan grows roots from the branches and becomes many trunks",
@@ -71,7 +73,8 @@
    "perspectives": [],
    "one_view": "How a banyan spreads by roots from the branches has been watched and measured, and is agreed.",
    "art": "A wide banyan with many hanging roots, some thin and loose and some thick as pillars reaching the ground.",
-   "context": "This card shows a land plant who breaks the rule that roots grow only under the ground."
+   "context": "This card shows a land plant who breaks the rule that roots grow only under the ground.",
+   "tier": "req"
   },
   {
    "concept": "A coconut palm grows near the sea, and the seed can travel by water",
@@ -85,7 +88,8 @@
    "perspectives": [],
    "one_view": "That coconuts float and can sprout after a sea journey has been tested, and is agreed.",
    "art": "A coconut palm leaning over a beach, with one coconut floating on a wave and another sprouting on the sand.",
-   "context": "This card shows a land plant whose seed is built to travel across water."
+   "context": "This card shows a land plant whose seed is built to travel across water.",
+   "tier": "rec"
   },
   {
    "concept": "Grass grows from the bottom, so being eaten does not stop it",
@@ -99,7 +103,8 @@
    "perspectives": [],
    "one_view": "Where a grass leaf grows from, and which food plants are grasses, has been studied and is agreed.",
    "art": "A cow grazing on grass, with a zoomed-in picture of one grass leaf showing an arrow of growth at its base.",
-   "context": "This card shows why the most stepped-on plant near you is one of the most important."
+   "context": "This card shows why the most stepped-on plant near you is one of the most important.",
+   "tier": "opt"
   },
   {
    "concept": "Water plants are built for water: the lotus",
@@ -113,7 +118,8 @@
    "perspectives": [],
    "one_view": "The air tubes of the lotus can be seen in any cut stalk, and how they work is agreed.",
    "art": "A pond cut open from the side: lotus roots in mud, long stalks with hollow tubes, and leaves and a pink flower at the surface, with arrows of air going down.",
-   "context": "This card shows how a plant rooted under water gets air to the roots."
+   "context": "This card shows how a plant rooted under water gets air to the roots.",
+   "tier": "req"
   },
   {
    "concept": "A lotus leaf pushes water off and stays clean",
@@ -132,7 +138,8 @@
    ],
    "art": "A large lotus leaf with round silver drops of water rolling towards its centre, one drop carrying specks of dust.",
    "context": "This card explains what you saw in the Rolling Drop Test: some leaves are built to push water away.",
-   "one_view": "Scientists have seen the wax and the tiny bumps under a microscope. They agree that drops roll off the leaf."
+   "one_view": "Scientists have seen the wax and the tiny bumps under a microscope. They agree that drops roll off the leaf.",
+   "tier": "rec"
   },
   {
    "concept": "Water hyacinth floats, spreads fast and changes a pond",
@@ -158,7 +165,11 @@
     }
    ],
    "art": "A pond half covered by a green mat of water hyacinth with purple flowers, a boat stuck at its edge, and a woman on the bank weaving a basket from dried stalks.",
-   "context": "This card shows a floating water plant, and how one plant can be a trouble and a help in the same pond."
+   "context": "This card shows a floating water plant, and how one plant can be a trouble and a help in the same pond.",
+   "tier": "opt",
+   "quiz": [
+    7
+   ]
   },
   {
    "concept": "Families have used healing plants for thousands of years",
@@ -178,7 +189,8 @@
    ],
    "art": "A kitchen shelf with a tulsi sprig, a piece of turmeric root, a cut aloe leaf with gel showing and a neem twig, each labelled.",
    "context": "This card names the healing plants many families use and says who kept that knowledge.",
-   "one_view": "Families have used tulsi, turmeric, aloe and neem for healing for a very long time. Nobody disputes this."
+   "one_view": "Families have used tulsi, turmeric, aloe and neem for healing for a very long time. Nobody disputes this.",
+   "tier": "opt"
   },
   {
    "concept": "Which plant cures really work, and what is safe?",
@@ -205,7 +217,8 @@
     }
    ],
    "art": "A child pointing at a pink oleander flower and looking up at a grown-up, who is gently shaking her head.",
-   "context": "This card gives the safety rule for healing plants and the honest debate about which cures are proven."
+   "context": "This card gives the safety rule for healing plants and the honest debate about which cures are proven.",
+   "tier": "rec"
   },
   {
    "concept": "Who owns what people know about plants?",
@@ -226,7 +239,8 @@
     }
    ],
    "art": "A piece of turmeric root on a table between an old palm-leaf book and a modern printed certificate.",
-   "context": "This card tells how India defended turmeric and neem, and asks who owns old knowledge."
+   "context": "This card tells how India defended turmeric and neem, and asks who owns old knowledge.",
+   "tier": "opt"
   },
   {
    "concept": "Looking after a plant means checking light, soil and water",
@@ -240,7 +254,8 @@
    "perspectives": [],
    "one_view": "What a potted plant needs has been tested by gardeners and scientists and is agreed. Other lessons test light and water more closely.",
    "art": "A child pushing one finger into the soil of a potted plant near a sunny window, with a small watering mug waiting.",
-   "context": "This card gives the daily steps for looking after a plant, and the finger test for watering."
+   "context": "This card gives the daily steps for looking after a plant, and the finger test for watering.",
+   "tier": "rec"
   },
   {
    "concept": "Plants are beings who sense and respond",
@@ -266,7 +281,8 @@
     }
    ],
    "art": "A touch-me-not plant with one branch of leaves folded where a child's finger has touched, and the other leaves open.",
-   "context": "This card says why we treat a plant as a living being, and gives the views of those who agree and those who doubt."
+   "context": "This card says why we treat a plant as a living being, and gives the views of those who agree and those who doubt.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -898,7 +914,8 @@
    ],
    "a": 0,
    "why": "A thick mat shuts out light and air from the water. The fish and other water plants below suffer.",
-   "outcome": 0
+   "outcome": 0,
+   "card": 8
   },
   {
    "t": "mcq",

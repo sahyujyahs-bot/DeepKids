@@ -96,7 +96,8 @@
     "Fast dancing makes you breathe harder than slow stretching."
    ],
    "perspectives": [],
-   "art": "Two pictures side by side: a child sitting with small breath clouds, and the same child dancing with big, fast breath clouds."
+   "art": "Two pictures side by side: a child sitting with small breath clouds, and the same child dancing with big, fast breath clouds.",
+   "tier": "req"
   },
   {
    "concept": "Getting back to normal after exercise",
@@ -110,7 +111,8 @@
     "After a long race, a runner keeps breathing hard for several minutes."
    ],
    "perspectives": [],
-   "art": "A row of four breath clouds getting smaller, under the words 1 minute, 2 minutes, 3 minutes, 4 minutes."
+   "art": "A row of four breath clouds getting smaller, under the words 1 minute, 2 minutes, 3 minutes, 4 minutes.",
+   "tier": "req"
   },
   {
    "concept": "What exercise does to your body",
@@ -126,7 +128,8 @@
     "Playing kho-kho or kabaddi with friends on the school ground, or gilli-danda in the lane."
    ],
    "perspectives": [],
-   "art": "A child hopping across a chalk hopscotch grid, with small drawings around them of a strong heart, a bone and a smiling face."
+   "art": "A child hopping across a chalk hopscotch grid, with small drawings around them of a strong heart, a bone and a smiling face.",
+   "tier": "req"
   },
   {
    "concept": "Asanas, and play as a healthy habit",
@@ -139,7 +142,8 @@
     "Playing gilli-danda or kho-kho in the lane with friends until the street lights come on."
    ],
    "perspectives": [],
-   "art": "A child in tree pose on a mat on one side, and a group of children playing kho-kho in a lane on the other side."
+   "art": "A child in tree pose on a mat on one side, and a group of children playing kho-kho in a lane on the other side.",
+   "tier": "rec"
   },
   {
    "concept": "Where muscles get their energy",
@@ -153,7 +157,8 @@
     "Your body also turns some of the food's energy into heat, which is why you get warm when you run."
    ],
    "perspectives": [],
-   "art": "A plate of idli and sambar, with an arrow to a running child's leg muscle, and another arrow from the air to the same muscle."
+   "art": "A plate of idli and sambar, with an arrow to a running child's leg muscle, and another arrow from the air to the same muscle.",
+   "tier": "rec"
   },
   {
    "concept": "What your body does while you sleep",
@@ -167,7 +172,8 @@
     "Many grown-ups need about 7 to 9 hours."
    ],
    "perspectives": [],
-   "art": "A child asleep, with a dream bubble showing the day's games, and small stars around the bed."
+   "art": "A child asleep, with a dream bubble showing the day's games, and small stars around the bed.",
+   "tier": "rec"
   },
   {
    "concept": "Do all animals sleep?",
@@ -193,7 +199,11 @@
      "explanation": "Plants like the rajma bean have a daily rhythm of moving their leaves. Some call these 'sleep movements'. Whether plants sleep the way we do is still an open question."
     }
    ],
-   "art": "A circle of sleepers: an elephant standing with eyes closed, a bat hanging upside down, a dolphin with one eye open, a jellyfish, a cat curled up, and a child in bed."
+   "art": "A circle of sleepers: an elephant standing with eyes closed, a bat hanging upside down, a dolphin with one eye open, a jellyfish, a cat curled up, and a child in bed.",
+   "tier": "opt",
+   "quiz": [
+    8
+   ]
   }
  ],
  "agreed": [
@@ -1568,7 +1578,8 @@
    ],
    "a": 2,
    "why": "The four ways are exercise, rest and sleep, good food, and keeping clean. Staying up late takes away sleep.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 7
   },
   {
    "t": "mcq",

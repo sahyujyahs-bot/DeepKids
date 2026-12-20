@@ -42,7 +42,8 @@
     }
    ],
    "art": "A ruler with one millimetre marked, and a zoom-in circle showing a long row of tiny rod-shaped bacteria lying across that one millimetre.",
-   "context": "This card says what microbes and germs are, and how small they are."
+   "context": "This card says what microbes and germs are, and how small they are.",
+   "tier": "req"
   },
   {
    "concept": "Most microbes do us no harm, and many help us",
@@ -57,7 +58,8 @@
    "perspectives": [],
    "one_view": "That most microbes are harmless to people, and that many are needed, has been measured many times and is agreed.",
    "art": "A child's outline filled with tiny friendly dots on the skin and in the gut, beside a bowl of curd, a plate of idlis and a compost pot.",
-   "context": "This card shows that harmful microbes are the few, and names the work that helpful ones do."
+   "context": "This card shows that harmful microbes are the few, and names the work that helpful ones do.",
+   "tier": "rec"
   },
   {
    "concept": "Feeling ill is partly your own body at work",
@@ -84,7 +86,8 @@
     }
    ],
    "art": "A child resting under a sheet, with small labels: mucus traps germs, a sneeze throws them out, body heat slows them, rest saves energy.",
-   "context": "This card explains what a runny nose, a cough, a fever and tiredness are for."
+   "context": "This card explains what a runny nose, a cough, a fever and tiredness are for.",
+   "tier": "opt"
   },
   {
    "concept": "To spread, a germ must make a journey in three parts",
@@ -107,7 +110,8 @@
     }
    ],
    "art": "Two children with three arrows between them labelled way out, way across, way in, and a pair of scissors cutting the middle arrow.",
-   "context": "This card gives the idea behind the whole lesson: a germ's journey has three parts, and any part can be blocked."
+   "context": "This card gives the idea behind the whole lesson: a germ's journey has three parts, and any part can be blocked.",
+   "tier": "req"
   },
   {
    "concept": "Path one: coughs, sneezes and breath",
@@ -122,7 +126,8 @@
    "perspectives": [],
    "one_view": "That coughs and sneezes carry germs in droplets is agreed. How much is spread by big droplets is still argued. How much is spread by the smallest floating ones is argued too. Both are given in the challenging views.",
    "art": "A child sneezing in side view, with large drops falling in a short curve to the floor and a cloud of tiny dots drifting further across the room.",
-   "context": "This card explains how germs cross from person to person through the air."
+   "context": "This card explains how germs cross from person to person through the air.",
+   "tier": "req"
   },
   {
    "concept": "Path two: hands and things",
@@ -137,7 +142,8 @@
    "perspectives": [],
    "one_view": "That germs cross on hands and shared things has been shown in many studies, and is agreed.",
    "art": "A chain of four pictures joined by arrows: a cough into a palm, the palm on a door handle, a second hand on the handle, and that hand rubbing an eye.",
-   "context": "This card explains how germs cross by touch, and why towels and combs are not shared."
+   "context": "This card explains how germs cross by touch, and why towels and combs are not shared.",
+   "tier": "req"
   },
   {
    "concept": "Path three: water and food",
@@ -160,7 +166,12 @@
     }
    ],
    "art": "A covered clay pot with a tap and a long-handled ladle hanging beside it, and next to it a pot of water at a full boil with a small clock showing one minute.",
-   "context": "This card explains how tummy germs travel in water and food, and how clean water stops them."
+   "context": "This card explains how tummy germs travel in water and food, and how clean water stops them.",
+   "tier": "opt",
+   "quiz": [
+    5,
+    10
+   ]
   },
   {
    "concept": "Path four: flies and mosquitoes",
@@ -183,7 +194,11 @@
     }
    ],
    "art": "A fly with hairy feet standing on uncovered food with tiny dots left behind. Next to the picture, the same food under a mesh cover with the fly outside.",
-   "context": "This card explains how flies and mosquitoes can carry germs, and what keeps them from doing so."
+   "context": "This card explains how flies and mosquitoes can carry germs, and what keeps them from doing so.",
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "Washing hands with soap breaks the hand path",
@@ -198,7 +213,8 @@
    "perspectives": [],
    "one_view": "That handwashing with soap lowers the spread of illness has been measured in many trials, and one of them is given under what scientists agree on.",
    "art": "Six small pictures of hands showing the steps: wet, soap on palms, backs, between fingers, thumbs and nails, rinse.",
-   "context": "This card says when and how to wash hands so that germs cannot cross on them."
+   "context": "This card says when and how to wash hands so that germs cannot cross on them.",
+   "tier": "req"
   },
   {
    "concept": "Covering coughs, and fresh air, break the air path",
@@ -221,7 +237,12 @@
     }
    ],
    "art": "A child sneezing into a bent elbow beside an open window, with small arrows showing air moving through the room and out.",
-   "context": "This card shows how to cover a cough or sneeze, and why open windows help."
+   "context": "This card shows how to cover a cough or sneeze, and why open windows help.",
+   "tier": "opt",
+   "quiz": [
+    9,
+    12
+   ]
   },
   {
    "concept": "Nobody is to blame for being ill, and resting at home helps everyone",
@@ -244,7 +265,12 @@
     }
    ],
    "art": "A child resting at home by a window, waving to a friend at the gate who holds up a drawing.",
-   "context": "This card explains why no one is at fault for catching an illness, and why staying home is a kindness."
+   "context": "This card explains why no one is at fault for catching an illness, and why staying home is a kindness.",
+   "tier": "opt",
+   "quiz": [
+    6,
+    13
+   ]
   },
   {
    "concept": "The body remembers a germ, and a vaccine teaches the body safely",
@@ -271,7 +297,8 @@
     }
    ],
    "art": "A defender cell holding a small 'wanted' picture of a germ. Next to the cell, a health worker giving a baby vaccine drops.",
-   "context": "This card explains how the body remembers germs, and how a vaccine uses that memory."
+   "context": "This card explains how the body remembers germs, and how a vaccine uses that memory.",
+   "tier": "opt"
   },
   {
    "concept": "Who helps when we are ill",
@@ -294,7 +321,12 @@
     }
    ],
    "art": "An ASHA worker in a pink sari at a doorway talking with a family, a packet of ORS and a tumbler of water on a stool, and a phone showing 1-1-2.",
-   "context": "This card names the people who help when we are ill, explains ORS, and says when to call 112."
+   "context": "This card names the people who help when we are ill, explains ORS, and says when to call 112.",
+   "tier": "opt",
+   "quiz": [
+    7,
+    14
+   ]
   },
   {
    "concept": "Are viruses alive? Scientists do not agree",
@@ -321,7 +353,8 @@
     }
    ],
    "art": "A bacterium drawn as a small busy cell beside a much smaller virus drawn as a coat with a coil inside, and a large question mark between the labels 'alive' and 'not alive'.",
-   "context": "This card says honestly that science has no final definition of life, using viruses as the example."
+   "context": "This card says honestly that science has no final definition of life, using viruses as the example.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -2066,7 +2099,8 @@
    ],
    "a": 2,
    "why": "A cover keeps out flies and a long ladle or a tap keeps hands out of the water. A dipped hand can leave germs behind.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 7
   },
   {
    "t": "mcq",
@@ -2078,7 +2112,8 @@
    ],
    "a": 1,
    "why": "Nobody chooses to catch a germ, so blame is unfair. A card or a wave shows care and spreads nothing.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 11
   },
   {
    "t": "mcq",
@@ -2090,7 +2125,8 @@
    ],
    "a": 0,
    "why": "A grown-up can decide whether to rest at home or see a doctor. Telling a grown-up early is the safest thing.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 13
   },
   {
    "t": "mcq",
@@ -2114,7 +2150,8 @@
    ],
    "a": 1,
    "why": "The elbow catches the droplets as they leave the mouth, at the start of the journey.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 10
   },
   {
    "t": "mcq",
@@ -2126,7 +2163,8 @@
    ],
    "a": 2,
    "why": "Open food can gather germs from flies and from hands. A cover or a fresh cook keeps the food safer.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 8
   },
   {
    "t": "mcq",
@@ -2150,7 +2188,8 @@
    ],
    "a": 1,
    "why": "Moving air takes the smallest floating droplets out and spreads the rest thin. It does not stop every cold.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 10
   },
   {
    "t": "mcq",
@@ -2162,7 +2201,8 @@
    ],
    "a": 0,
    "why": "A cough comes from a germ that the child did not choose. Teasing hurts and does not stop germs. Kind help does.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 11
   },
   {
    "t": "mcq",
@@ -2174,7 +2214,8 @@
    ],
    "a": 2,
    "why": "A person who cannot be woken needs help at once. A grown-up is told first, and 112 is free from any phone.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 13
   }
  ],
  "worksheets": [

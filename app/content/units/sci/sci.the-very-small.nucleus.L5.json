@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "The electric force between charges is measured and agreed. The puzzle it sets is answered in the next card.",
    "art": "Two red balls marked with plus signs almost touching, with thick arrows pushing them apart and a bag of rice drawn beside them for scale.",
-   "context": "This card sets the puzzle of the nucleus: its protons repel each other strongly, so something else must be holding it."
+   "context": "This card sets the puzzle of the nucleus: its protons repel each other strongly, so something else must be holding it.",
+   "tier": "req"
   },
   {
    "concept": "The strong nuclear force: far stronger than the electric push, and with a very short reach",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "The strength and short reach of the nuclear force are measured in countless collisions and are agreed.",
    "art": "A cluster of red and grey balls with short hooks joining only touching neighbours, and long thin arrows running from one red ball to every other red ball.",
-   "context": "This card answers the puzzle with a second force, and gives the one fact about it that matters most: its short reach."
+   "context": "This card answers the puzzle with a second force, and gives the one fact about it that matters most: its short reach.",
+   "tier": "req"
   },
   {
    "concept": "Neighbours against pairs: why a nucleus cannot grow for ever",
@@ -65,7 +67,8 @@
    "perspectives": [],
    "one_view": "The counting argument is agreed and is the basis of a formula that predicts the masses of nuclei well. It leaves out some effects, which the card on magic numbers adds.",
    "art": "A small cluster and a large cluster of balls side by side, with one newly added red ball in each showing three hooks to neighbours and a fan of arrows to every other red ball.",
-   "context": "This card shows, by counting, why the hold and the push cannot stay in balance as a nucleus gets bigger."
+   "context": "This card shows, by counting, why the hold and the push cannot stay in balance as a nucleus gets bigger.",
+   "tier": "req"
   },
   {
    "concept": "Neutrons add hold without adding push, so big nuclei need extra neutrons",
@@ -80,7 +83,8 @@
    "perspectives": [],
    "one_view": "The band of stable nuclei is mapped by measurement and agreed.",
    "art": "A chart with protons along the bottom and neutrons up the side, a narrow dark band of stable nuclei curving above the diagonal and ending at lead.",
-   "context": "This card explains what neutrons are for, and why the list of stable nuclei has an end."
+   "context": "This card explains what neutrons are for, and why the list of stable nuclei has an end.",
+   "tier": "req"
   },
   {
    "concept": "Binding energy: how tightly each particle in a nucleus is held",
@@ -95,7 +99,8 @@
    "perspectives": [],
    "one_view": "Binding energies are measured by weighing nuclei very exactly, and the values are agreed.",
    "art": "A balance with a helium nucleus on one pan and two protons and two neutrons on the other, the separate particles slightly heavier.",
-   "context": "This card gives the measure physicists use to compare how stable different nuclei are."
+   "context": "This card gives the measure physicists use to compare how stable different nuclei are.",
+   "tier": "req"
   },
   {
    "concept": "The curve of binding energy has its top near iron and nickel",
@@ -110,7 +115,8 @@
    "perspectives": [],
    "one_view": "The curve is drawn from measured masses and is agreed. Which nucleus sits at the very top depends on exactly what is being compared.",
    "art": "A graph shaped like a hill with a steep left side and a long gentle right side, hydrogen at the bottom left, iron and nickel at the top, uranium at the right, and arrows from both ends pointing to the top.",
-   "context": "This card shows the one curve that explains why both fusion and fission release energy."
+   "context": "This card shows the one curve that explains why both fusion and fission release energy.",
+   "tier": "opt"
   },
   {
    "concept": "Magic numbers: Maria Goeppert Mayer found that a nucleus has shells",
@@ -133,7 +139,8 @@
     }
    ],
    "art": "A woman at a blackboard on which a column of numbers 2, 8, 20, 28, 50, 82, 126 is ringed, with a drawing of nested shells inside a nucleus beside it.",
-   "context": "This card adds what the drop picture leaves out, and credits the physicist who found that the nucleus has shells."
+   "context": "This card adds what the drop picture leaves out, and credits the physicist who found that the nucleus has shells.",
+   "tier": "rec"
   },
   {
    "concept": "Which decay a nucleus makes depends on which side of the stable band it lies",
@@ -148,7 +155,8 @@
    "perspectives": [],
    "one_view": "The kinds of decay and their causes are measured and agreed.",
    "art": "The chart of stable nuclei as a dark band, with three unstable nuclei off the band and arrows showing each one stepping back towards it: a long diagonal step labelled alpha and two short steps labelled beta.",
-   "context": "This card explains alpha, beta and gamma decay as three ways for a nucleus to move towards stability."
+   "context": "This card explains alpha, beta and gamma decay as three ways for a nucleus to move towards stability.",
+   "tier": "req"
   },
   {
    "concept": "An alpha particle gets out through a wall it does not have the energy to climb",
@@ -163,7 +171,8 @@
    "perspectives": [],
    "one_view": "Tunnelling is confirmed in many kinds of experiment and device. What it means for our picture of a particle is discussed in the lesson on the quantum world.",
    "art": "A small ball inside a pit with tall walls, a faint wavy copy of the ball leaking through one wall, and the ball shown again outside.",
-   "context": "This card explains how alpha decay can happen at all, which older physics said was impossible."
+   "context": "This card explains how alpha decay can happen at all, which older physics said was impossible.",
+   "tier": "rec"
   },
   {
    "concept": "Half-lives run from millionths of a second to longer than the age of the universe",
@@ -178,7 +187,8 @@
    "perspectives": [],
    "one_view": "Half-lives are measured and the link to tunnelling is agreed. Whether each single decay has any cause at all is a debate given in the section on challenging views.",
    "art": "A long bar from 'a millionth of a second' to 'longer than the universe' with polonium-214 marked near one end and uranium-238 and thorium-232 near the other.",
-   "context": "This card teaches half-life and explains why half-lives differ so wildly between nuclei that decay in the same way."
+   "context": "This card teaches half-life and explains why half-lives differ so wildly between nuclei that decay in the same way.",
+   "tier": "rec"
   },
   {
    "concept": "Beta decay is the weak force at work, and even a lone neutron does it",
@@ -201,7 +211,8 @@
     }
    ],
    "art": "A neutron drawn as three small quarks with one changing colour, a proton, an electron and a tiny neutrino leaving, and two stopwatches at the side showing slightly different times.",
-   "context": "This card says what causes beta decay and gives a small disagreement between experiments that is still unexplained."
+   "context": "This card says what causes beta decay and gives a small disagreement between experiments that is still unexplained.",
+   "tier": "opt"
   },
   {
    "concept": "Gamma rays show that a nucleus has energy levels, a million times farther apart than an atom's",
@@ -216,7 +227,8 @@
    "perspectives": [],
    "one_view": "The energy levels of nuclei are measured and agreed, and they are the main evidence for the shell picture.",
    "art": "Two ladders side by side: a short one labelled 'atom' with a small coloured wave leaving it, and one a million times taller labelled 'nucleus' with a very tight wave leaving it.",
-   "context": "This card explains where gamma rays come from and links them to the shells inside the nucleus."
+   "context": "This card explains where gamma rays come from and links them to the shells inside the nucleus.",
+   "tier": "opt"
   },
   {
    "concept": "Fission in a power station needs slow neutrons, so the reactor has a moderator",
@@ -231,7 +243,8 @@
    "perspectives": [],
    "one_view": "The need for slow neutrons and the working of moderators are measured and agreed.",
    "art": "A cutaway of a reactor core with fuel rods standing in water, fast neutrons shown as long streaks and slowed neutrons as short ones bouncing between water molecules.",
-   "context": "This card explains a part of every power reactor that the simple picture of a chain reaction leaves out."
+   "context": "This card explains a part of every power reactor that the simple picture of a chain reaction leaves out.",
+   "tier": "rec"
   },
   {
    "concept": "A reactor is held steady by the few neutrons that arrive late",
@@ -246,7 +259,8 @@
    "perspectives": [],
    "one_view": "Delayed neutrons are measured, and every power reactor in the world depends on them.",
    "art": "A row of 1,000 small dots with 7 of them coloured differently and marked with tiny clocks, and a control rod half lowered into a reactor core.",
-   "context": "This card explains how a chain reaction that moves in ten-thousandths of a second can be steered by people and machines."
+   "context": "This card explains how a chain reaction that moves in ten-thousandths of a second can be steered by people and machines.",
+   "tier": "rec"
   },
   {
    "concept": "Homi Bhabha's three-stage plan, and India's thorium",
@@ -273,7 +287,8 @@
     }
    ],
    "art": "Three reactors in a row joined by arrows, labelled uranium, plutonium with thorium, and thorium with uranium-233, with a strip of dark beach sand running below them.",
-   "context": "This card explains India's own long-term plan for nuclear power, and gives the case for it and against it."
+   "context": "This card explains India's own long-term plan for nuclear power, and gives the case for it and against it.",
+   "tier": "opt"
   },
   {
    "concept": "The same physics makes a bomb, and scientists have disagreed about building one",
@@ -296,7 +311,8 @@
     }
    ],
    "art": "A single paper crane on a table beside two open books, one showing a reactor and one showing a ruined city.",
-   "context": "This card says plainly that the physics of the reactor is also the physics of the bomb, and gives both sides of a debate that is not finished."
+   "context": "This card says plainly that the physics of the reactor is also the physics of the bomb, and gives both sides of a debate that is not finished.",
+   "tier": "opt"
   },
   {
    "concept": "The Sun is too cool for fusion by the old physics, and that is why it lasts",
@@ -311,7 +327,8 @@
    "perspectives": [],
    "one_view": "The tunnelling account of fusion in stars is confirmed by counting the neutrinos that the Sun's fusion sends out.",
    "art": "Two protons facing each other across a tall hill, a faint wavy copy of one leaking through the hill, and an hourglass beside them labelled 'hundreds of crores of years'.",
-   "context": "This card explains why fusion in the Sun is so slow, using the same tunnelling that explains alpha decay."
+   "context": "This card explains why fusion in the Sun is so slow, using the same tunnelling that explains alpha decay.",
+   "tier": "rec"
   },
   {
    "concept": "Stars stop at the top of the curve, and heavier nuclei are built by catching neutrons",
@@ -326,7 +343,8 @@
    "perspectives": [],
    "one_view": "That neutron capture builds the heavy elements is agreed. How much comes from colliding dead stars and how much from exploding stars is still being worked out.",
    "art": "A staircase of nuclei climbing past iron, each step showing a small neutron being caught, with two small stars colliding in the background.",
-   "context": "This card links the curve of binding energy to the stars, and explains how nature makes nuclei heavier than iron."
+   "context": "This card links the curve of binding energy to the stars, and explains how nature makes nuclei heavier than iron.",
+   "tier": "opt"
   },
   {
    "concept": "Nuclear medicine depends on an element that does not exist naturally",
@@ -341,7 +359,8 @@
    "perspectives": [],
    "one_view": "These uses are established medical practice. Doctors weigh the small dose from a scan against what the scan can find.",
    "art": "A patient lying in a ring-shaped scanner with two thin lines leaving one point in the body in opposite directions and meeting the ring.",
-   "context": "This card shows unstable nuclei at work in hospitals, and how their half-lives shape the way they are supplied."
+   "context": "This card shows unstable nuclei at work in hospitals, and how their half-lives shape the way they are supplied.",
+   "tier": "rec"
   },
   {
    "concept": "Nuclear waste: the nuclei that last longest are the least fierce, and the hard ones lie in between",
@@ -364,7 +383,8 @@
     }
    ],
    "art": "A cross-section of the ground showing tunnels deep in rock holding rows of canisters, and at the surface a blank signboard with a person wondering what to write on it.",
-   "context": "This card corrects a common mix-up about half-life and danger, and gives both sides of the argument about burying waste."
+   "context": "This card corrects a common mix-up about half-life and danger, and gives both sides of the argument about burying waste.",
+   "tier": "opt"
   },
   {
    "concept": "Where does the table of elements end? Superheavy nuclei and the island of stability",
@@ -387,7 +407,8 @@
     }
    ],
    "art": "A sea chart with a long peninsula labelled 'known nuclei', open water beyond it, and a small island in the distance with a question mark.",
-   "context": "This card takes the counting argument and the magic numbers to the edge of what is known, where the answer is still a prediction."
+   "context": "This card takes the counting argument and the magic numbers to the edge of what is known, where the answer is still a prediction.",
+   "tier": "opt"
   }
  ],
  "agreed": [

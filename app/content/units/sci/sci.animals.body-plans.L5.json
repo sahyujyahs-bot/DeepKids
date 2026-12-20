@@ -150,7 +150,8 @@
     "A builder can repaint a house easily. Moving the foundation means pulling the house down."
    ],
    "perspectives": [],
-   "art": "A row of three tiny embryos of a fish, a chick and a mouse that look much alike, with an arrow from each to a very different adult."
+   "art": "A row of three tiny embryos of a fish, a chick and a mouse that look much alike, with an arrow from each to a very different adult.",
+   "tier": "req"
   },
   {
    "concept": "Two layers of cells or three",
@@ -163,7 +164,8 @@
     "A jellyfish is mostly the jelly that lies between her two thin layers."
    ],
    "perspectives": [],
-   "art": "Two cut-open embryos side by side, one with two coloured layers and jelly between, labelled jellyfish, and one with three coloured layers, labelled frog."
+   "art": "Two cut-open embryos side by side, one with two coloured layers and jelly between, labelled jellyfish, and one with three coloured layers, labelled frog.",
+   "tier": "req"
   },
   {
    "concept": "One gut opening or two: the sac and the tube",
@@ -176,7 +178,8 @@
     "An earthworm eats soil at the front end while leaving worm casts from the back end."
    ],
    "perspectives": [],
-   "art": "A sea anemone cut open to show a bag-shaped gut with one opening, beside an earthworm cut open to show a straight tube with an opening at each end."
+   "art": "A sea anemone cut open to show a bag-shaped gut with one opening, beside an earthworm cut open to show a straight tube with an opening at each end.",
+   "tier": "req"
   },
   {
    "concept": "The body cavity: a tube inside a tube",
@@ -189,7 +192,8 @@
     "A flatworm is solid all the way through, like a folded dosa with no air inside."
    ],
    "perspectives": [],
-   "art": "A cross-section of an earthworm as two rings with liquid between, beside a cross-section of a flatworm drawn solid with a small branched gut."
+   "art": "A cross-section of an earthworm as two rings with liquid between, beside a cross-section of a flatworm drawn solid with a small branched gut.",
+   "tier": "req"
   },
   {
    "concept": "Which opening forms first: the mouth or the anus",
@@ -202,7 +206,8 @@
     "An ant, a snail and an earthworm all belong to the other big group."
    ],
    "perspectives": [],
-   "art": "A hollow ball of cells with one side pushed in to form a pocket, shown in three steps, with the first opening labelled and a second opening breaking through at the far end."
+   "art": "A hollow ball of cells with one side pushed in to form a pocket, shown in three steps, with the first opening labelled and a second opening breaking through at the far end.",
+   "tier": "opt"
   },
   {
    "concept": "The nine biggest groups of animals",
@@ -215,7 +220,8 @@
     "Coral reefs in the Gulf of Mannar and in Lakshadweep are built by cnidarians."
    ],
    "perspectives": [],
-   "art": "Nine boxes in a row, each holding one animal: a sponge, a jellyfish, a flatworm, a roundworm, an earthworm, a snail, an ant, a starfish and a crow."
+   "art": "Nine boxes in a row, each holding one animal: a sponge, a jellyfish, a flatworm, a roundworm, an earthworm, a snail, an ant, a starfish and a crow.",
+   "tier": "req"
   },
   {
    "concept": "The chordate body plan: four features you had before you were born",
@@ -228,7 +234,8 @@
     "The bones that carry sound through your ear grew from the same folds that hold up a fish's gills."
    ],
    "perspectives": [],
-   "art": "A small human embryo seen from the side, with four labels: the rod along the back, the nerve cord above it, the folds in the throat and the tail."
+   "art": "A small human embryo seen from the side, with four labels: the rod along the back, the nerve cord above it, the folds in the throat and the tail.",
+   "tier": "req"
   },
   {
    "concept": "Comparative anatomy: comparing bodies to find relatives",
@@ -241,7 +248,8 @@
     "A barnacle looks like a small shell on a rock, but the young swim on jointed legs. Barnacles are relatives of crabs."
    ],
    "perspectives": [],
-   "art": "An old-style drawing of a bird skeleton standing beside a human skeleton, with letters marking the matching bones."
+   "art": "An old-style drawing of a bird skeleton standing beside a human skeleton, with letters marking the matching bones.",
+   "tier": "rec"
   },
   {
    "concept": "The same part, or the same job? Three checks",
@@ -254,7 +262,8 @@
     "The spines of a cactus and the thorns of a rose both protect, but spines are changed leaves and rose thorns grow from the skin of the stem."
    ],
    "perspectives": [],
-   "art": "A human arm, a bat wing, a whale flipper and a mole's hand in a row with matching bones in matching colours, and a butterfly wing set apart with a cross-out of the word 'bones'."
+   "art": "A human arm, a bat wing, a whale flipper and a mole's hand in a row with matching bones in matching colours, and a butterfly wing set apart with a cross-out of the word 'bones'.",
+   "tier": "rec"
   },
   {
    "concept": "One pattern, used twice in you: your arm and your leg",
@@ -267,7 +276,8 @@
     "A prawn's feelers, jaws, walking legs and swimming legs are one repeated limb, changed for each job."
    ],
    "perspectives": [],
-   "art": "A child's arm skeleton beside a leg skeleton, turned to line up, with the one bone, the two bones, the cluster and the five rays coloured to match."
+   "art": "A child's arm skeleton beside a leg skeleton, turned to line up, with the one bone, the two bones, the cluster and the five rays coloured to match.",
+   "tier": "opt"
   },
   {
    "concept": "Leftover parts: vestigial structures",
@@ -280,7 +290,8 @@
     "An ostrich cannot fly, but uses her wings in displays and to keep cool."
    ],
    "perspectives": [],
-   "art": "A child looking closely into a hand mirror at the inner corner of one eye, with a small inset drawing of a crow's third eyelid half closed."
+   "art": "A child looking closely into a hand mirror at the inner corner of one eye, with a small inset drawing of a crow's third eyelid half closed.",
+   "tier": "rec"
   },
   {
    "concept": "Embryos show what adults hide",
@@ -293,7 +304,8 @@
     "The tail of a human embryo shows most clearly at about five weeks, and then shrinks."
    ],
    "perspectives": [],
-   "art": "Three early embryos of a fish, a chick and a human drawn side by side and looking much alike, with the throat folds and the tail labelled on each."
+   "art": "Three early embryos of a fish, a chick and a human drawn side by side and looking much alike, with the throat folds and the tail labelled on each.",
+   "tier": "rec"
   },
   {
    "concept": "The same genes build very different bodies",
@@ -306,7 +318,8 @@
     "An octopus eye and a human eye arose separately, yet both use the Pax6 switch."
    ],
    "perspectives": [],
-   "art": "A fruit fly with a small extra red eye growing on one leg and another on a wing, beside a drawing of a mouse with an arrow from the mouse to the fly."
+   "art": "A fruit fly with a small extra red eye growing on one leg and another on a wing, beside a drawing of a mouse with an arrow from the mouse to the fly.",
+   "tier": "opt"
   },
   {
    "concept": "When bones and DNA disagree",
@@ -319,7 +332,8 @@
     "A swift looks like a swallow, but shares a very short, thick upper wing bone with hummingbirds."
    ],
    "perspectives": [],
-   "art": "A whale's small ankle bone with two rounded ends, like two pulleys, drawn beside the matching ankle bone of a deer, with a hippo and a whale behind."
+   "art": "A whale's small ankle bone with two rounded ends, like two pulleys, drawn beside the matching ankle bone of a deer, with a hippo and a whale behind.",
+   "tier": "rec"
   },
   {
    "concept": "Is an insect built like us, but upside down?",
@@ -341,7 +355,8 @@
      "explanation": "The shared ancestor may have had only a loose net of nerves all over the body. Each group then gathered the net into a cord on a different side. On this view nothing turned over, and the two nerve cords arose separately from shared genes."
     }
    ],
-   "art": "A side view of a prawn with heart on top, gut in the middle and nerve cord below, beside a side view of a fish with nerve cord on top, gut in the middle and heart below, and a curved arrow showing a half turn."
+   "art": "A side view of a prawn with heart on top, gut in the middle and nerve cord below, beside a side view of a fish with nerve cord on top, gut in the middle and heart below, and a curved arrow showing a half turn.",
+   "tier": "opt"
   },
   {
    "concept": "A body is an altered older body, not a new design",
@@ -354,7 +369,8 @@
     "A panda strips bamboo with a 'thumb' that is a wrist bone grown long, because her real thumb was already lined up with the other fingers."
    ],
    "perspectives": [],
-   "art": "A giraffe drawn see-through, with one nerve shown as a coloured line running from the head down the whole neck, round a blood vessel near the heart and back up to the throat."
+   "art": "A giraffe drawn see-through, with one nerve shown as a coloured line running from the head down the whole neck, round a blood vessel near the heart and back up to the throat.",
+   "tier": "rec"
   },
   {
    "concept": "What counts as 'the same part'? Nobody has a complete answer",
@@ -366,7 +382,8 @@
     "The three little bones in your ear match jaw and gill-arch parts in a fish. Are they still 'the same' bones?"
    ],
    "perspectives": [],
-   "art": "A question mark made of three small drawings: a bone, a twisted DNA ladder and a tiny embryo."
+   "art": "A question mark made of three small drawings: a bone, a twisted DNA ladder and a tiny embryo.",
+   "tier": "opt"
   }
  ],
  "agreed": [

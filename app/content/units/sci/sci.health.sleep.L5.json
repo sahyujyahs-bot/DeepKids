@@ -36,7 +36,8 @@
    "perspectives": [],
    "one_view": "Daily rhythms in plants, animals, fungi and many bacteria have been recorded for centuries, and nobody disputes that they exist. The disagreements are about how they are made, and those come in the next cards.",
    "art": "A circle split into day and night, with a hibiscus and a crow on the day side and a bat, a parijat flower and a sleeping child on the night side.",
-   "context": "This card starts with something you can see from a window: living beings change with the hour."
+   "context": "This card starts with something you can see from a window: living beings change with the hour.",
+   "tier": "req"
   },
   {
    "concept": "A circadian rhythm is a body change that repeats about every 24 hours",
@@ -59,7 +60,8 @@
     }
    ],
    "art": "A line graph of body temperature across 24 hours, dipping just before dawn and peaking in the early evening, with a small sleeping figure under the dip.",
-   "context": "This card gives the scientific name for the body's daily changes and puts numbers on one of them."
+   "context": "This card gives the scientific name for the body's daily changes and puts numbers on one of them.",
+   "tier": "req"
   },
   {
    "concept": "The rhythm keeps running in the dark, so the clock is inside",
@@ -86,7 +88,8 @@
     }
    ],
    "art": "A touch-me-not plant in a dark cupboard with leaves open, a clock outside the cupboard showing 9 in the morning, and beside it a cave with a small tent far underground.",
-   "context": "This card shows how scientists tested if the daily rhythm comes from the Sun or from inside the living being."
+   "context": "This card shows how scientists tested if the daily rhythm comes from the Sun or from inside the living being.",
+   "tier": "req"
   },
   {
    "concept": "The clock is made by genes and proteins inside almost every cell",
@@ -101,7 +104,8 @@
    "perspectives": [],
    "one_view": "The loop of clock genes and proteins has been measured in flies, mice, plants, fungi and human cells, and scientists agree on it. What they still study is how the many clocks talk to each other.",
    "art": "One cell with a gene in the centre and an arrow loop: gene on, protein piling up, protein switching the gene off, protein fading, with a Sun and Moon marking the halves of the loop.",
-   "context": "This card opens up one cell to show what the body clock is made of."
+   "context": "This card opens up one cell to show what the body clock is made of.",
+   "tier": "req"
   },
   {
    "concept": "A master clock in the brain keeps the body's millions of cell clocks together",
@@ -123,7 +127,8 @@
     }
    ],
    "art": "A side view of a head with a rice-grain-sized dot above the crossing of the eye nerves, and thin lines running from the dot to the liver, heart, gut and skin, each with a tiny clock.",
-   "context": "This card explains how the clocks in all your cells are kept in step."
+   "context": "This card explains how the clocks in all your cells are kept in step.",
+   "tier": "req"
   },
   {
    "concept": "Morning light resets the clock each day, through a light sensor in the eye that does not make pictures",
@@ -139,7 +144,8 @@
    "perspectives": [],
    "one_view": "That light sets the clock through melanopsin cells in the eye is measured and agreed. Some people who cannot see pictures at all still set their clock by light, because these cells still work.",
    "art": "A cross-section of an eye with rods and cones in grey and a few highlighted cells sending a dotted line to a small clock in the brain, with blue sky light entering the eye.",
-   "context": "This card explains how a clock that runs slightly slow is corrected every day."
+   "context": "This card explains how a clock that runs slightly slow is corrected every day.",
+   "tier": "req"
   },
   {
    "concept": "Melatonin is the body's signal for darkness",
@@ -154,7 +160,8 @@
    "perspectives": [],
    "one_view": "The daily rise and fall of melatonin, and its fall under bright light, have been measured many times. Whether anyone should take melatonin as a medicine is a question for a doctor, and this lesson does not answer it.",
    "art": "A night-time graph of melatonin rising after sunset and falling at dawn, with a small owl awake and a small child asleep under the same curve.",
-   "context": "This card explains how the news 'it is night' travels from the brain's clock to the whole body."
+   "context": "This card explains how the news 'it is night' travels from the brain's clock to the whole body.",
+   "tier": "rec"
   },
   {
    "concept": "Two things together decide when you feel sleepy: sleep pressure and the clock",
@@ -177,7 +184,8 @@
     }
    ],
    "art": "A graph with one line climbing through the day and falling at night, labelled sleep pressure, and one wave labelled clock, with the gap between them shaded and widest at bedtime.",
-   "context": "This card explains why you can be very tired and still wide awake, or sleepy at the same hour every night."
+   "context": "This card explains why you can be very tired and still wide awake, or sleepy at the same hour every night.",
+   "tier": "req"
   },
   {
    "concept": "People's clocks are set to different hours, and the setting changes through life",
@@ -199,7 +207,8 @@
     }
    ],
    "art": "A row of five people of different ages, each with a small clock over the head showing a different natural waking time, and a night camp where one person is always awake by the fire.",
-   "context": "This card explains why people in the same home can feel sleepy at different hours."
+   "context": "This card explains why people in the same home can feel sleepy at different hours.",
+   "tier": "opt"
   },
   {
    "concept": "When the clock and the day do not match, the body feels it",
@@ -214,7 +223,8 @@
    "perspectives": [],
    "one_view": "That the body clock shifts slowly, and that a mismatch brings tiredness, is well measured. How much long-term mismatch harms health is still being studied, and a doctor is the right person to ask about any one person's sleep.",
    "art": "A child in an aeroplane seat with two clocks above: one marked Chennai showing night, one marked London showing evening, and a small body clock still pointing to Chennai time.",
-   "context": "This card looks at what happens when the body clock says one time and the world says another."
+   "context": "This card looks at what happens when the body clock says one time and the world says another.",
+   "tier": "rec"
   },
   {
    "concept": "Light at night tells the clock that it is still day. How much screens matter is argued",
@@ -240,7 +250,8 @@
     }
    ],
    "art": "A split picture: on one side a family around an oil lamp long ago, on the other a room with a tube light, a television and a phone, each with a small melatonin gauge.",
-   "context": "This card gives the evidence and the argument about lamps and screens after sunset."
+   "context": "This card gives the evidence and the argument about lamps and screens after sunset.",
+   "tier": "opt"
   },
   {
    "concept": "Light at night also misleads turtles, birds, insects and trees",
@@ -263,7 +274,8 @@
     }
    ],
    "art": "A night beach with tiny turtle hatchlings, some heading to a moonlit sea and some turning towards a row of street lamps, with a volunteer holding a red-covered torch.",
-   "context": "This card shows that the lamps people use at night change the lives of other living beings too."
+   "context": "This card shows that the lamps people use at night change the lives of other living beings too.",
+   "tier": "rec"
   },
   {
    "concept": "A new memory lasts better if sleep follows the learning",
@@ -285,7 +297,8 @@
     }
    ],
    "art": "Two rows of ten syllable cards: after a day awake only one card is still bright, after a night asleep five are bright, with a Sun over the first row and a Moon over the second.",
-   "context": "This card moves from the clock to the question of what sleep is for, starting with memory."
+   "context": "This card moves from the clock to the question of what sleep is for, starting with memory.",
+   "tier": "rec"
   },
   {
    "concept": "During deep sleep the brain runs the day's patterns again",
@@ -299,7 +312,8 @@
    "perspectives": [],
    "one_view": "Replay has been recorded many times in rats and mice, and signs of it are seen in people. What replay is for is still argued, and the next card gives the views.",
    "art": "A rat on a curved track with three numbered spots lighting three neurons in turn, and below it the same rat asleep with the three neurons flashing in the same order, squeezed close together.",
-   "context": "This card shows what scientists saw when they listened to neurons in a sleeping brain."
+   "context": "This card shows what scientists saw when they listened to neurons in a sleeping brain.",
+   "tier": "opt"
   },
   {
    "concept": "What is sleep doing to memories? Three views",
@@ -325,7 +339,8 @@
     }
    ],
    "art": "Three small panels: an arrow carrying a memory from the inner brain to the outer brain, a set of thick and thin lines all being dimmed with the thick ones still visible, and a sleeping bat and a sleeping elephant with very different sleep hours.",
-   "context": "This card sets out what scientists think sleep does to memories, and where they disagree."
+   "context": "This card sets out what scientists think sleep does to memories, and where they disagree.",
+   "tier": "rec"
   },
   {
    "concept": "Skills also improve in sleep, in people and in songbirds",
@@ -339,7 +354,8 @@
    "perspectives": [],
    "one_view": "Overnight gains in simple finger and movement skills have been measured many times. How large the gain is depends on the task, and for some skills later studies found smaller gains than the first ones.",
    "art": "A hand tapping a four-key pattern with a stopwatch reading slower in the evening and faster the next morning, and a sleeping zebra finch with a small line of musical marks inside the head.",
-   "context": "This card adds that practice done by day is finished by night, in more animals than people."
+   "context": "This card adds that practice done by day is finished by night, in more animals than people.",
+   "tier": "opt"
   },
   {
    "concept": "Who sleeps? Science has no single agreed definition of sleep",
@@ -365,7 +381,8 @@
     }
    ],
    "art": "A night scene with a sleeping child, a still honeybee with drooped antennae, an upside-down jellyfish pulsing slowly, and a rain tree with folded leaves, each marked with a small question mark.",
-   "context": "This card asks how far sleep reaches among living beings, and admits that the word has no settled edge."
+   "context": "This card asks how far sleep reaches among living beings, and admits that the word has no settled edge.",
+   "tier": "opt"
   },
   {
    "concept": "Old Indian thinkers asked what a person is in deep sleep",
@@ -391,7 +408,8 @@
     }
    ],
    "art": "Three small pictures of the same person: awake with open eyes, dreaming with a thought-cloud, and in deep sleep with no cloud, with one soft ring drawn around all three.",
-   "context": "This card shows where the science of sleep runs out, and how Indian thinkers reasoned about the same puzzle."
+   "context": "This card shows where the science of sleep runs out, and how Indian thinkers reasoned about the same puzzle.",
+   "tier": "opt"
   },
   {
    "concept": "Engineers and planners now build with the body clock in mind",
@@ -406,7 +424,8 @@
    "perspectives": [],
    "one_view": "These are uses of agreed findings. Where a use is not yet proven, as with the evening colour setting on phones, the card says so.",
    "art": "A cutaway of a space station cabin with a blue-white lamp marked 'work' and a dim orange lamp marked 'before sleep', and through the window the Sun rising over the Earth's edge.",
-   "context": "This card shows where the science of body clocks is used in the world."
+   "context": "This card shows where the science of body clocks is used in the world.",
+   "tier": "opt"
   }
  ],
  "agreed": [

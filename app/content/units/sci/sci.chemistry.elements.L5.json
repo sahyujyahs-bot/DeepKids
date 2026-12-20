@@ -35,7 +35,292 @@
    "perspectives": [],
    "one_view": "That there are 118 kinds of atom is agreed. The word 'element' has had other meanings, which the last card tells.",
    "art": "A gold ring, an iron nail and a pinch of salt on a table, each labelled with the kind of atom or atoms in it.",
-   "context": "This card says what an element is and what a compound is. The whole table is a list of elements."
+   "context": "This card says what an element is and what a compound is. The whole table is a list of elements.",
+   "tier": "req",
+   "more": [
+    "Every atom has as many electrons as protons, so it has no charge overall. For the first 20 elements the shells fill in order: 2, then 8, then 8. This picture shows four atoms with every electron drawn.",
+    {
+     "type": "atom",
+     "title": "Four atoms, with every electron drawn",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 proton, 1 electron: 1 in the first shell."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 protons, 8 electrons: 2, then 6."
+      },
+      {
+       "el": "Na",
+       "z": 11,
+       "note": "11 protons, 11 electrons: 2, 8, then 1."
+      },
+      {
+       "el": "Cl",
+       "z": 17,
+       "note": "17 protons, 17 electrons: 2, 8, then 7."
+      }
+     ]
+    },
+    "Water is a compound. This picture shows one water molecule, a molecule being atoms joined by sharing. Oxygen shares one pair of electrons with each hydrogen.",
+    {
+     "type": "molecule",
+     "title": "A water molecule",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Each dot and cross is an electron shared by two atoms. Oxygen now has 8 around it, and each hydrogen has 2."
+    },
+    "These two equations show the two compounds in the text, with the atoms drawn under each one.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 H2 + O2 → 2 H2O",
+       "say": "Two hydrogen molecules and one oxygen molecule make two water molecules. There are 4 hydrogen atoms and 2 oxygen atoms on each side.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "2 Na + Cl2 → 2 NaCl",
+       "say": "Two sodium atoms and one chlorine molecule make two units of salt. Each sodium gives one electron to a chlorine atom, so salt is made of Na^+ and Cl^− ions.",
+       "pic": [
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "+",
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        },
+        "+",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "The pattern comes back",
@@ -50,7 +335,191 @@
    "perspectives": [],
    "one_view": "The repeat is a plain observation that anyone can make from the list. The reason for it comes in the later cards.",
    "art": "A row of twenty small element cards, with arrows jumping eight places from lithium to sodium to potassium, and from fluorine to chlorine.",
-   "context": "This card shows the repeat that the whole table is built on. Anyone can see it in a list of twenty elements."
+   "context": "This card shows the repeat that the whole table is built on. Anyone can see it in a list of twenty elements.",
+   "tier": "req",
+   "more": [
+    "Here is what repeats. Lithium, sodium and potassium each have 1 electron alone in the outer shell.",
+    {
+     "type": "atom",
+     "title": "Group 1: one outer electron each",
+     "atoms": [
+      {
+       "el": "Li",
+       "z": 3,
+       "note": "3 electrons: 2, then 1."
+      },
+      {
+       "el": "Na",
+       "z": 11,
+       "note": "11 electrons: 2, 8, then 1."
+      },
+      {
+       "el": "K",
+       "z": 19,
+       "note": "19 electrons: 2, 8, 8, then 1."
+      }
+     ]
+    },
+    "Fluorine and chlorine each have 7 outer electrons, one short of 8. Neon and argon have a full 8, and they do almost nothing.",
+    {
+     "type": "atom",
+     "title": "Groups 17 and 18",
+     "atoms": [
+      {
+       "el": "F",
+       "z": 9,
+       "note": "9 electrons: 2, then 7."
+      },
+      {
+       "el": "Cl",
+       "z": 17,
+       "note": "17 electrons: 2, 8, then 7."
+      },
+      {
+       "el": "Ne",
+       "z": 10,
+       "note": "10 electrons: 2, then 8, a full shell."
+      },
+      {
+       "el": "Ar",
+       "z": 18,
+       "note": "18 electrons: 2, 8, then 8, a full shell."
+      }
+     ]
+    },
+    "So the two equations have the same shape. Sodium gives one electron, and the fluorine or chlorine atom takes it.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 Na + F2 → 2 NaF",
+       "say": "Two sodium atoms and one fluorine molecule make two units of sodium fluoride. Each sodium gives one electron to a fluorine atom.",
+       "pic": [
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "+",
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "F",
+           "z": 9,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "F",
+           "z": 9,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        {
+         "el": "F",
+         "z": 9,
+         "charge": -1
+        },
+        "+",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        {
+         "el": "F",
+         "z": 9,
+         "charge": -1
+        }
+       ]
+      },
+      {
+       "eq": "2 Na + Cl2 → 2 NaCl",
+       "say": "The same shape with chlorine. Each sodium gives one electron to a chlorine atom.",
+       "pic": [
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "+",
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        },
+        "+",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Periods and groups",
@@ -65,7 +534,8 @@
    "perspectives": [],
    "one_view": "The grid is a convention for a pattern that is real. How people argue about the layout is told in a later card.",
    "art": "A periodic table with the seven rows labelled 1 to 7, the 18 columns numbered, and sodium and chlorine marked in the same row.",
-   "context": "This card turns the list into the table, and names its rows and columns."
+   "context": "This card turns the list into the table, and names its rows and columns.",
+   "tier": "req"
   },
   {
    "concept": "Outer electrons decide",
@@ -81,7 +551,298 @@
    "perspectives": [],
    "one_view": "That outer electrons decide the family is the central idea of chemistry, and is agreed.",
    "art": "Three atoms drawn as circles with their outer electrons as dots, sodium with one, chlorine with seven and argon with a full ring of eight.",
-   "context": "This card gives the reason for the repeat: the number of outer electrons comes round again."
+   "context": "This card gives the reason for the repeat: the number of outer electrons comes round again.",
+   "tier": "req",
+   "more": [
+    "Look at the outer shell of each atom. Sodium has 1 outer electron, chlorine has 7, and argon has a full 8.",
+    {
+     "type": "atom",
+     "title": "The outer shell decides",
+     "atoms": [
+      {
+       "el": "Na",
+       "z": 11,
+       "note": "1 outer electron, easy to give away."
+      },
+      {
+       "el": "Cl",
+       "z": 17,
+       "note": "7 outer electrons, room for 1 more."
+      },
+      {
+       "el": "Ar",
+       "z": 18,
+       "note": "8 outer electrons: full, so nothing to give or take."
+      }
+     ]
+    },
+    "Now watch the move. Sodium gives its outer electron to chlorine. Sodium is left with a full shell of 8 below, and chlorine ends with a full shell of 8.",
+    {
+     "type": "transfer",
+     "title": "Sodium gives an electron to chlorine",
+     "from": {
+      "el": "Na",
+      "z": 11
+     },
+     "to": {
+      "el": "Cl",
+      "z": 17
+     },
+     "n": 1
+    },
+    "These two lines are the two halves of that move.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "Na → Na^+ + e^−",
+       "say": "Sodium loses one electron, and the e− is the electron that leaves.",
+       "pic": [
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "→",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        "e−"
+       ]
+      },
+      {
+       "eq": "Cl + e^− → Cl^−",
+       "say": "Chlorine gains that electron and becomes a chloride ion.",
+       "pic": [
+        {
+         "el": "Cl",
+         "z": 17
+        },
+        "+",
+        "e−",
+        "→",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        }
+       ]
+      }
+     ]
+    },
+    "Calcium has 2 outer electrons, so it gives both. Each chlorine takes one, so calcium joins with two chlorines.",
+    {
+     "type": "atom",
+     "title": "Atoms with 2, 4 and 6 outer electrons",
+     "atoms": [
+      {
+       "el": "Ca",
+       "z": 20,
+       "note": "20 electrons: 2, 8, 8, then 2."
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "note": "6 electrons: 2, then 4."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 electrons: 2, then 6."
+      }
+     ]
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "Ca → Ca^2+ + 2 e^−",
+       "say": "Calcium gives away two electrons, and becomes an ion with a charge of plus 2.",
+       "pic": [
+        {
+         "el": "Ca",
+         "z": 20
+        },
+        "→",
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        "+",
+        "2 e−"
+       ]
+      },
+      {
+       "eq": "Ca + Cl2 → CaCl2",
+       "say": "One calcium atom and one chlorine molecule make calcium chloride. The two electrons go to two chlorine atoms, one each.",
+       "pic": [
+        {
+         "el": "Ca",
+         "z": 20
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        }
+       ]
+      }
+     ]
+    },
+    "Carbon has 4 outer electrons and shares all 4. In carbon dioxide it shares two pairs with each oxygen, so every atom has 8 around it.",
+    {
+     "type": "molecule",
+     "title": "Carbon dioxide: two double bonds",
+     "formula": "CO2",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": -1.25,
+       "y": 0
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.25,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       2
+      ]
+     ],
+     "say": "Carbon shares two pairs with each oxygen. A double bond is two shared pairs."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "C + O2 → CO2",
+       "say": "One carbon atom and one oxygen molecule make one carbon dioxide molecule. There is 1 carbon and 2 oxygen atoms on each side.",
+       "pic": [
+        {
+         "el": "C",
+         "z": 6
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Reading the map",
@@ -96,7 +857,27 @@
    "perspectives": [],
    "one_view": "The trends are measured and agreed. The exact sizes depend on how the edge of an atom is defined, since an atom has no sharp edge.",
    "art": "A periodic table with arrows labelled smaller to the right and bigger downwards, and a few atoms drawn as circles of different sizes.",
-   "context": "This card shows how much a place in the table tells: size, metal or non-metal, and how strongly an atom reacts."
+   "context": "This card shows how much a place in the table tells: size, metal or non-metal, and how strongly an atom reacts.",
+   "tier": "opt",
+   "more": [
+    "Compare lithium and fluorine, both in row 2. Each has two shells. Fluorine has 9 protons pulling, and lithium has only 3, so fluorine is smaller.",
+    {
+     "type": "atom",
+     "title": "Same two shells, a stronger pull",
+     "atoms": [
+      {
+       "el": "Li",
+       "z": 3,
+       "note": "3 protons pull 3 electrons: 2, then 1."
+      },
+      {
+       "el": "F",
+       "z": 9,
+       "note": "9 protons pull 9 electrons: 2, then 7."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "The alkali metals",
@@ -112,7 +893,582 @@
    "perspectives": [],
    "one_view": "The behaviour of this family is measured and agreed. Humphry Davy first made sodium and potassium in 1807, by passing electricity through their melted compounds.",
    "art": "A column of five metals from lithium at the top to caesium at the bottom, with a knife cutting a soft piece, and a thermometer beside each showing its melting point.",
-   "context": "This card describes the most reactive family of metals, and why they react."
+   "context": "This card describes the most reactive family of metals, and why they react.",
+   "tier": "req",
+   "more": [
+    "A metal in group 1 gives its one outer electron away. This line shows it, and all the equations below start this way.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "Na → Na^+ + e^−",
+       "say": "One sodium atom gives one electron. Potassium and lithium do the same.",
+       "pic": [
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "→",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        "e−"
+       ]
+      }
+     ]
+    },
+    "In sodium hydroxide, the sodium is a plus ion. The other part is the hydroxide ion, OH minus. It holds one shared pair and an extra electron that came from the metal.",
+    {
+     "type": "molecule",
+     "title": "The hydroxide ion",
+     "formula": "OH^−",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0,
+       "valence": 7
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.0,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ]
+     ],
+     "say": "Oxygen shares one pair with hydrogen. It has 8 around it, because of the one electron taken from the metal."
+    },
+    "The three equations have one shape, because the three metals have one outer electron each. Hydrogen gas is the H2 molecule on the right.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 Na + 2 H2O → 2 NaOH + H2",
+       "say": "Two sodium atoms and two water molecules make two sodium hydroxide units and one hydrogen molecule. Each sodium gives one electron, to the OH part.",
+       "pic": [
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "+",
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.0,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.0,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "2 K + 2 H2O → 2 KOH + H2",
+       "say": "Two potassium atoms and two water molecules make two potassium hydroxide units and one hydrogen molecule. Each potassium gives one electron, to the OH part.",
+       "pic": [
+        {
+         "el": "K",
+         "z": 19
+        },
+        "+",
+        {
+         "el": "K",
+         "z": 19
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "K",
+         "z": 19,
+         "charge": 1
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.0,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "el": "K",
+         "z": 19,
+         "charge": 1
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.0,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "2 Li + 2 H2O → 2 LiOH + H2",
+       "say": "Two lithium atoms and two water molecules make two lithium hydroxide units and one hydrogen molecule. Each lithium gives one electron, to the OH part.",
+       "pic": [
+        {
+         "el": "Li",
+         "z": 3
+        },
+        "+",
+        {
+         "el": "Li",
+         "z": 3
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Li",
+         "z": 3,
+         "charge": 1
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.0,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "el": "Li",
+         "z": 3,
+         "charge": 1
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.0,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "The halogens",
@@ -128,7 +1484,128 @@
    "perspectives": [],
    "one_view": "The properties are measured and agreed. Astatine is so rare that no visible amount has ever been made, so its properties are mostly guessed from its neighbours.",
    "art": "Four glass containers in a row, a pale gas, a pale green gas, a dark red-brown liquid and a dark grey solid with purple vapour, labelled fluorine, chlorine, bromine and iodine.",
-   "context": "This card describes the family of salt-makers, the most reactive non-metals."
+   "context": "This card describes the family of salt-makers, the most reactive non-metals.",
+   "tier": "req",
+   "more": [
+    "A halogen is one electron short. Fluorine and chlorine each have 7 outer electrons.",
+    {
+     "type": "atom",
+     "title": "Two halogens",
+     "atoms": [
+      {
+       "el": "F",
+       "z": 9,
+       "note": "9 electrons: 2, then 7."
+      },
+      {
+       "el": "Cl",
+       "z": 17,
+       "note": "17 electrons: 2, 8, then 7."
+      }
+     ]
+    },
+    "Chlorine gas comes as pairs. Two chlorine atoms share one pair, so each has 8 around it.",
+    {
+     "type": "molecule",
+     "title": "Chlorine gas",
+     "formula": "Cl2",
+     "atoms": [
+      {
+       "el": "Cl",
+       "z": 17,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "Cl",
+       "z": 17,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ]
+     ],
+     "say": "Two chlorine atoms share one pair of electrons."
+    },
+    "When chlorine meets sodium, each chlorine takes one electron and the two join as salt.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 Na + Cl2 → 2 NaCl",
+       "say": "Two sodium atoms give one electron each. The chlorine pair takes them and makes two chloride ions.",
+       "pic": [
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "+",
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        },
+        "+",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        }
+       ]
+      },
+      {
+       "eq": "Cl2 + 2 KBr → 2 KCl + Br2",
+       "say": "Chlorine takes the potassium's partner place and frees the bromine. Bromine is element 35, so its atoms are not drawn here. There are 2 chlorine, 2 potassium and 2 bromine atoms on each side."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "The noble gases",
@@ -151,7 +1628,32 @@
     }
    ],
    "art": "A column of six glowing glass tubes, helium, neon, argon, krypton, xenon and radon, each shining in a different colour, beside a drawing of a solar eclipse with a bright yellow line.",
-   "context": "This card describes the family that reacts least, and tells how a whole column was missed and then found."
+   "context": "This card describes the family that reacts least, and tells how a whole column was missed and then found.",
+   "tier": "req",
+   "more": [
+    "Every atom in group 18 has a full outer shell. Helium has a full first shell of 2, and the others have a full 8.",
+    {
+     "type": "atom",
+     "title": "Full shells",
+     "atoms": [
+      {
+       "el": "He",
+       "z": 2,
+       "note": "2 electrons: a full first shell."
+      },
+      {
+       "el": "Ne",
+       "z": 10,
+       "note": "10 electrons: 2, then 8."
+      },
+      {
+       "el": "Ar",
+       "z": 18,
+       "note": "18 electrons: 2, 8, then 8."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Columns predict formulas",
@@ -166,7 +1668,373 @@
    "perspectives": [],
    "one_view": "That a column predicts formulas is measured over thousands of compounds. Exceptions are rare and are studied one by one.",
    "art": "Three lines of formulas, NaCl, KCl, LiCl, then MgCl2, CaCl2, then H2O and H2S, each with the matching columns of the table drawn above them.",
-   "context": "This card uses the families to predict what compounds elements make."
+   "context": "This card uses the families to predict what compounds elements make.",
+   "tier": "opt",
+   "more": [
+    "A formula counts atoms or ions. Sodium chloride has one plus ion for each minus ion, so its formula is NaCl. This picture shows a flat slice of the crystal.",
+    {
+     "type": "lattice",
+     "title": "Salt crystal: a flat slice",
+     "rows": 3,
+     "cols": 5,
+     "say": "Blue circles are plus ions and orange circles are minus ions. They sit one for one, so the formula is NaCl."
+    },
+    "Lithium and potassium give one electron each, the same as sodium. So their formulas have the same pattern.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 Li + Cl2 → 2 LiCl",
+       "say": "Two lithium atoms give one electron each to the two chlorine atoms.",
+       "pic": [
+        {
+         "el": "Li",
+         "z": 3
+        },
+        "+",
+        {
+         "el": "Li",
+         "z": 3
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Li",
+         "z": 3,
+         "charge": 1
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        },
+        "+",
+        {
+         "el": "Li",
+         "z": 3,
+         "charge": 1
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        }
+       ]
+      },
+      {
+       "eq": "2 K + Cl2 → 2 KCl",
+       "say": "Two potassium atoms do the same.",
+       "pic": [
+        {
+         "el": "K",
+         "z": 19
+        },
+        "+",
+        {
+         "el": "K",
+         "z": 19
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "K",
+         "z": 19,
+         "charge": 1
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        },
+        "+",
+        {
+         "el": "K",
+         "z": 19,
+         "charge": 1
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        }
+       ]
+      }
+     ]
+    },
+    "Magnesium and calcium give two electrons each. So each metal atom needs two chlorine atoms, and the formulas end in 2.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "Mg + Cl2 → MgCl2",
+       "say": "One magnesium atom gives two electrons, one to each chlorine atom.",
+       "pic": [
+        {
+         "el": "Mg",
+         "z": 12
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Mg",
+         "z": 12,
+         "charge": 2
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        }
+       ]
+      },
+      {
+       "eq": "Ca + Cl2 → CaCl2",
+       "say": "One calcium atom does the same.",
+       "pic": [
+        {
+         "el": "Ca",
+         "z": 20
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        }
+       ]
+      }
+     ]
+    },
+    "Sulphur has 6 outer electrons, like oxygen. It shares two pairs with two hydrogens, so its molecule has the same shape as water.",
+    {
+     "type": "molecule",
+     "title": "Hydrogen sulphide",
+     "formula": "H2S",
+     "atoms": [
+      {
+       "el": "S",
+       "z": 16,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.95,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.95,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Sulphur shares one pair with each hydrogen, as oxygen does in water."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "H2 + S → H2S",
+       "say": "One hydrogen molecule and one sulphur atom make one hydrogen sulphide molecule. There are 2 hydrogen and 1 sulphur atom on each side.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "el": "S",
+         "z": 16
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "S",
+           "z": 16,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.95,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.95,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Why rows have those lengths",
@@ -181,7 +2049,27 @@
    "perspectives": [],
    "one_view": "That the row lengths follow from the places for electrons is agreed. The exact order in which the sets fill comes from long sums that are still being improved.",
    "art": "A hall with four kinds of seat rows holding 2, 6, 10 and 14, filled in order, beside the first rows of the table.",
-   "context": "This card explains the shape of the table: the row lengths come from how electrons fill their places."
+   "context": "This card explains the shape of the table: the row lengths come from how electrons fill their places.",
+   "tier": "opt",
+   "more": [
+    "Potassium and calcium show the filling. After 8 in the third shell, the next electron starts a fourth shell.",
+    {
+     "type": "atom",
+     "title": "A new shell begins",
+     "atoms": [
+      {
+       "el": "K",
+       "z": 19,
+       "note": "19 electrons: 2, 8, 8, then 1 in a new shell."
+      },
+      {
+       "el": "Ca",
+       "z": 20,
+       "note": "20 electrons: 2, 8, 8, then 2."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Rows are twice the squares",
@@ -195,7 +2083,8 @@
    "perspectives": [],
    "one_view": "This is arithmetic on the row lengths, and anyone can check it. Why electrons follow rules that give these numbers belongs to the lessons on the very small.",
    "art": "Dots laid out in squares of 1, 4, 9 and 16, each grown from the one before by an L-shaped layer of 3, 5 and 7.",
-   "context": "This card finds square numbers inside the periodic table."
+   "context": "This card finds square numbers inside the periodic table.",
+   "tier": "rec"
   },
   {
    "concept": "Elements known long ago",
@@ -215,7 +2104,154 @@
    ],
    "art": "A row of old objects: a gold ornament, a bronze lamp, an iron sickle, a lump of yellow sulphur and a piece of charcoal, each with a small label.",
    "context": "This card begins the history: people handled many elements long before the idea of a table.",
-   "one_view": "That these materials were known and worked in ancient times is shown by objects dug up on every continent. How each people thought about them differed, and one Indian tradition is given here."
+   "one_view": "That these materials were known and worked in ancient times is shown by objects dug up on every continent. How each people thought about them differed, and one Indian tradition is given here.",
+   "tier": "opt",
+   "more": [
+    "Carbon and sulphur burn by sharing electrons with oxygen. The pictures show the molecules that form.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "C + O2 → CO2",
+       "say": "One carbon atom and one oxygen molecule make carbon dioxide. Carbon shares two pairs with each oxygen.",
+       "pic": [
+        {
+         "el": "C",
+         "z": 6
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.25,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.25,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "S + O2 → SO2",
+       "say": "One sulphur atom and one oxygen molecule make sulphur dioxide. Sulphur shares two pairs with each oxygen.",
+       "pic": [
+        {
+         "el": "S",
+         "z": 16
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.0,
+           "y": 0.8
+          },
+          {
+           "el": "S",
+           "z": 16,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.0,
+           "y": 0.8
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Wootz steel and zinc",
@@ -235,7 +2271,20 @@
    ],
    "art": "A small sealed clay crucible glowing in a furnace, beside a row of clay zinc vessels from Zawar with drops of metal collecting below.",
    "context": "This card credits two Indian ways of working with elements that were ahead of the rest of the world.",
-   "one_view": "The furnaces, crucibles and waste heaps at these sites have been dug up and dated, so the skills are not in doubt. The exact dates are still being worked out."
+   "one_view": "The furnaces, crucibles and waste heaps at these sites have been dug up and dated, so the skills are not in doubt. The exact dates are still being worked out.",
+   "tier": "rec",
+   "more": [
+    "Zinc oxide is a compound of zinc and oxygen. Carbon pulls the oxygen away. Zinc is element 30, so its atoms are not drawn here.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "ZnO + C → Zn + CO",
+       "say": "One zinc oxide and one carbon atom make one zinc atom and one carbon monoxide molecule. Each side has 1 zinc, 1 oxygen and 1 carbon."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "How metals are won",
@@ -250,7 +2299,91 @@
    "perspectives": [],
    "one_view": "This is a rough rule that has exceptions. The Class 4 lesson on batteries and electrolysis explains how electricity frees metals.",
    "art": "A line of metals from gold on the left, through copper and iron, to aluminium and sodium on the right, with a picture of a hand, a fire and a battery beneath each group.",
-   "context": "This card links reactivity, which the table shows, to the order in which people learned to use metals."
+   "context": "This card links reactivity, which the table shows, to the order in which people learned to use metals.",
+   "tier": "opt",
+   "more": [
+    "In an ore, the metal has given up electrons to oxygen. Freeing the metal means giving the electrons back. Copper and iron are beyond element 20, so their atoms are not drawn.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 CuO + C → 2 Cu + CO2",
+       "say": "Carbon takes the oxygen from copper oxide. There are 2 copper, 2 oxygen and 1 carbon atoms on each side."
+      },
+      {
+       "eq": "2 Fe2O3 + 3 C → 4 Fe + 3 CO2",
+       "say": "Carbon takes the oxygen from iron oxide. There are 4 iron, 6 oxygen and 3 carbon atoms on each side."
+      },
+      {
+       "eq": "2 Al2O3 → 4 Al + 3 O2",
+       "say": "Electricity splits aluminium oxide into aluminium and oxygen. There are 4 aluminium and 6 oxygen atoms on each side."
+      },
+      {
+       "eq": "2 NaCl → 2 Na + Cl2",
+       "say": "Electricity splits salt. The Na^+ ions take electrons back and the Cl^− ions give them up.",
+       "pic": [
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        },
+        "+",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        },
+        "→",
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "+",
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Before Mendeleev",
@@ -277,7 +2410,8 @@
     }
    ],
    "art": "Four small drawings in a row, a triad of three elements, a cylinder with elements wound round it, a row of octaves and a laid-out table, each labelled with a name and a year.",
-   "context": "This card shows that the table was reached step by step, by many people who each saw a part."
+   "context": "This card shows that the table was reached step by step, by many people who each saw a part.",
+   "tier": "opt"
   },
   {
    "concept": "Mendeleev's empty boxes",
@@ -301,7 +2435,20 @@
     }
    ],
    "art": "A section of Mendeleev's table with a box marked eka-silicon and a list of its predicted weight, density and chloride, beside a real piece of grey germanium with its measured values.",
-   "context": "This card tells how empty boxes in the table became predictions, and how the predictions were tested."
+   "context": "This card tells how empty boxes in the table became predictions, and how the predictions were tested.",
+   "tier": "rec",
+   "more": [
+    "Germanium is element 32, so its atoms are not drawn here. Each chlorine molecule shares a pair, and germanium joins four chlorine atoms.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "Ge + 2 Cl2 → GeCl4",
+       "say": "One germanium atom and two chlorine molecules make one molecule with four chlorine atoms. There is 1 germanium and 4 chlorine atoms on each side."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Order by protons",
@@ -324,7 +2471,8 @@
     }
    ],
    "art": "Two small cards, tellurium and iodine, with weights printed above and proton counts below, and an arrow showing the order by protons.",
-   "context": "This card gives the real order behind the table, and how it was found."
+   "context": "This card gives the real order behind the table, and how it was found.",
+   "tier": "rec"
   },
   {
    "concept": "Isotopes and averages",
@@ -339,7 +2487,8 @@
    "perspectives": [],
    "one_view": "Isotope shares are measured by a mass spectrometer and are agreed. The Class 5 lesson on atoms tells more about isotopes.",
    "art": "A bag of 100 chlorine atoms, 76 marked with 35 and 24 marked with 37, and a calculator showing the average 35.5.",
-   "context": "This card explains the odd-looking weights in the table, and why weight sometimes gives the wrong order."
+   "context": "This card explains the odd-looking weights in the table, and why weight sometimes gives the wrong order.",
+   "tier": "rec"
   },
   {
    "concept": "The last gaps filled",
@@ -355,7 +2504,8 @@
    "perspectives": [],
    "one_view": "Which team made which element first has sometimes been argued, but all the places in the table are now filled and confirmed.",
    "art": "A periodic table with the filled-in gaps marked in colour, and small portraits of Marguerite Perey and Ida Tacke beside elements 87 and 75.",
-   "context": "This card tells how the last empty boxes were filled, and by whom."
+   "context": "This card tells how the last empty boxes were filled, and by whom.",
+   "tier": "opt"
   },
   {
    "concept": "Drawing the table",
@@ -382,7 +2532,11 @@
     }
    ],
    "art": "Three small tables side by side, with hydrogen, helium and group 3 drawn in different places in each, and arrows showing the differences.",
-   "context": "This card shows that the table is a map, and that map-makers still disagree about parts of it."
+   "context": "This card shows that the table is a map, and that map-makers still disagree about parts of it.",
+   "tier": "opt",
+   "quiz": [
+    11
+   ]
   },
   {
    "concept": "Where the pattern bends",
@@ -405,7 +2559,11 @@
     }
    ],
    "art": "A gold ring and a drop of mercury side by side, with a faint picture of a fast electron circling close to a gold nucleus, and a question mark beyond element 118.",
-   "context": "This card shows where the neat pattern of the table starts to fail, and where the table is still being extended."
+   "context": "This card shows where the neat pattern of the table starts to fail, and where the table is still being extended.",
+   "tier": "opt",
+   "quiz": [
+    4
+   ]
   },
   {
    "concept": "Meanings of 'element'",
@@ -432,7 +2590,8 @@
     }
    ],
    "art": "Four pictures in a row, the five great elements, Empedocles's four roots, Lavoisier's list of 33 with light and heat on it, and a modern periodic table.",
-   "context": "This card shows that the idea of an element has a long history in many cultures, and is still discussed."
+   "context": "This card shows that the idea of an element has a long history in many cultures, and is still discussed.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -976,6 +3135,24 @@
    "meaning": "Energy is a word for what it takes to make something change or move, and nobody has one final definition of it.",
    "example": "It takes energy to pull an electron off an atom.",
    "art": "A simple labelled picture for the word 'Energy': It takes energy to pull an electron off an atom."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A molecule is a group of atoms joined by sharing electrons.",
+   "example": "A water molecule is two hydrogen atoms and one oxygen atom.",
+   "art": "A picture of a water molecule, with the shared electrons."
+  },
+  {
+   "term": "Bond",
+   "meaning": "A bond is a pair of electrons shared by two atoms, which holds them together.",
+   "example": "In a hydrogen molecule, two atoms share one pair.",
+   "art": "Two atoms with a pair of dots between them."
+  },
+  {
+   "term": "Valence electron",
+   "meaning": "A valence electron is another name for an outer electron, one in the outermost shell.",
+   "example": "Sodium has one valence electron.",
+   "art": "An atom with its outer shell ringed."
   }
  ],
  "experiments": [
@@ -2506,7 +4683,8 @@
    ],
    "a": 2,
    "why": "Outer electrons meet other atoms first and decide how an atom reacts. Protons differ from row to row and neutrons do not set the behaviour.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 21
   },
   {
    "t": "mcq",
@@ -2597,7 +4775,8 @@
    ],
    "a": 3,
    "why": "Hydrogen has one outer electron like group 1 but acts like a non-metal gas. Chemists weigh the two and may place it differently.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 20
   },
   {
    "t": "mcq",

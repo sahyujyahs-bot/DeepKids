@@ -126,7 +126,8 @@
     "A naked mole-rat colony in underground tunnels, with one breeding female and a few breeding males."
    ],
    "perspectives": [],
-   "art": "Four small scenes in a row: a honeybee hive, a paper wasp nest, a termite mound and mole-rat tunnels, each with a queen drawn larger than the rest."
+   "art": "Four small scenes in a row: a honeybee hive, a paper wasp nest, a termite mound and mole-rat tunnels, each with a queen drawn larger than the rest.",
+   "tier": "req"
   },
   {
    "concept": "Division of labour: what sharing the jobs gains, and what it costs",
@@ -139,7 +140,8 @@
     "A kitchen at a wedding, with one person cutting vegetables, one frying and one serving."
    ],
    "perspectives": [],
-   "art": "A line of ten pin-makers each at a different task, next to one person trying to do all the steps alone."
+   "art": "A line of ten pin-makers each at a different task, next to one person trying to do all the steps alone.",
+   "tier": "req"
   },
   {
    "concept": "A honeybee's jobs change as she grows older",
@@ -152,7 +154,8 @@
     "A nurse bee feeding a grub with a creamy food that she makes in her head."
    ],
    "perspectives": [],
-   "art": "A timeline of a worker bee's life from day 1 to day 40, with a small drawing of her job at each stage."
+   "art": "A timeline of a worker bee's life from day 1 to day 40, with a small drawing of her job at each stage.",
+   "tier": "req"
   },
   {
    "concept": "Castes with different bodies: termite soldiers and big-headed carpenter ants",
@@ -165,7 +168,8 @@
     "A termite queen several times longer than a worker, who lays eggs all day."
    ],
    "perspectives": [],
-   "art": "A termite mound cut open, showing tunnels, a queen chamber, a fungus garden, and a soldier guarding a tunnel."
+   "art": "A termite mound cut open, showing tunnels, a queen chamber, a fungus garden, and a soldier guarding a tunnel.",
+   "tier": "opt"
   },
   {
    "concept": "The waggle dance: how a bee tells the others where to go",
@@ -178,7 +182,8 @@
     "A scout dancing on a swarm's surface to describe a hollow tree."
    ],
    "perspectives": [],
-   "art": "A honeybee dancing on the comb with an arrow showing the angle from straight up, next to a picture of the hive, the Sun and the flowers on the ground."
+   "art": "A honeybee dancing on the comb with an arrow showing the angle from straight up, next to a picture of the hive, the Sun and the flowers on the ground.",
+   "tier": "rec"
   },
   {
    "concept": "How a swarm picks a new home with no ruler",
@@ -191,7 +196,8 @@
     "A human committee that waits until enough members agree before it acts."
    ],
    "perspectives": [],
-   "art": "A swarm ball on a branch with scouts dancing on its surface, and three arrows to three different hollow trees, one arrow drawn much thicker than the others."
+   "art": "A swarm ball on a branch with scouts dancing on its surface, and three arrows to three different hollow trees, one arrow drawn much thicker than the others.",
+   "tier": "rec"
   },
   {
    "concept": "Are the resting ants lazy, or are they reserve workers?",
@@ -217,7 +223,8 @@
      "explanation": "Some scientists think that many still ants are checking the nest or sharing smell, or are simply too young or too old to be useful for now. They say that 'idle' is our word for what we cannot see them doing."
     }
    ],
-   "art": "A cutaway ant nest showing a chamber with several ants standing still next to another chamber where ants carry eggs."
+   "art": "A cutaway ant nest showing a chamber with several ants standing still next to another chamber where ants carry eggs.",
+   "tier": "opt"
   },
   {
    "concept": "What holds a society together: scent, shared food and shared warmth",
@@ -230,7 +237,8 @@
     "Bees fanning their wings at the hive door on a hot afternoon."
    ],
    "perspectives": [],
-   "art": "A hive door in cross-section showing a guard bee sniffing an arriving bee, fan bees at the entrance, and a drop of nectar passed between two bees inside."
+   "art": "A hive door in cross-section showing a guard bee sniffing an arriving bee, fan bees at the entrance, and a drop of nectar passed between two bees inside.",
+   "tier": "rec"
   },
   {
    "concept": "Why do workers help instead of having their own young?",
@@ -252,7 +260,8 @@
      "explanation": "Being related is not enough to explain it. The key step is a nest that can be defended and that has a lasting food supply. Animals that live in such a nest stay together, and the helpers come from the group living there."
     }
    ],
-   "art": "A family tree of a honeybee colony showing the queen, her worker daughters, and the lines of shared family."
+   "art": "A family tree of a honeybee colony showing the queen, her worker daughters, and the lines of shared family.",
+   "tier": "opt"
   },
   {
    "concept": "A mammal with a queen: the naked mole-rat",
@@ -265,7 +274,8 @@
     "A worker who carries a sweet potato tuber back to the nest."
    ],
    "perspectives": [],
-   "art": "A cutaway of underground tunnels with naked mole-rats in a digging chain, a nest chamber with a larger queen, and a food store."
+   "art": "A cutaway of underground tunnels with naked mole-rats in a digging chain, a nest chamber with a larger queen, and a food store.",
+   "tier": "opt"
   }
  ],
  "agreed": [

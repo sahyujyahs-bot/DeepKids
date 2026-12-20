@@ -120,7 +120,8 @@
    ],
    "perspectives": [],
    "art": "Five cards laid out on a table: a breeze, a tumbler of water, a plate of rice and dal, a cotton shirt, and a small house.",
-   "context": "This card names the five basic needs and says which three keep us alive."
+   "context": "This card names the five basic needs and says which three keep us alive.",
+   "tier": "req"
   },
   {
    "concept": "Why we need air",
@@ -134,7 +135,8 @@
    ],
    "perspectives": [],
    "art": "A simple body outline with air going into the lungs, red lines carrying oxygen to the arms and legs, and blue lines bringing carbon dioxide back to the lungs.",
-   "context": "This card is about why you can never stop breathing for long: your cells need oxygen all the time."
+   "context": "This card is about why you can never stop breathing for long: your cells need oxygen all the time.",
+   "tier": "req"
   },
   {
    "concept": "Why we need water, every day",
@@ -148,7 +150,8 @@
    ],
    "perspectives": [],
    "art": "A child drinking water, with arrows showing water leaving their body as breath, sweat from the skin and a trip to the toilet.",
-   "context": "This card is about why we need to drink every day: the body keeps letting water go."
+   "context": "This card is about why we need to drink every day: the body keeps letting water go.",
+   "tier": "req"
   },
   {
    "concept": "Why we need food",
@@ -162,7 +165,8 @@
    ],
    "perspectives": [],
    "art": "A thali of rice, dal, a vegetable and curd, with arrows from it to a running child, a growing height chart and a healing knee.",
-   "context": "This card is about the two jobs food does: giving energy and building the body."
+   "context": "This card is about the two jobs food does: giving energy and building the body.",
+   "tier": "rec"
   },
   {
    "concept": "Why we need clothes",
@@ -176,7 +180,8 @@
    ],
    "perspectives": [],
    "art": "Three children side by side: one in a loose cotton shirt in the sun, one in a woollen sweater and cap in snow, one in a raincoat in the rain.",
-   "context": "This card is about how clothes protect us, and why different weather needs different clothes."
+   "context": "This card is about how clothes protect us, and why different weather needs different clothes.",
+   "tier": "rec"
   },
   {
    "concept": "Why we need a home",
@@ -190,7 +195,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away drawing of a city flat with arrows of air flowing in through one window and out through another, a kitchen exhaust fan and a drain pipe.",
-   "context": "This card is about what a home protects us from, and what makes a home healthy."
+   "context": "This card is about what a home protects us from, and what makes a home healthy.",
+   "tier": "rec"
   },
   {
    "concept": "Taking care of our needs",
@@ -204,7 +210,8 @@
    ],
    "perspectives": [],
    "art": "A tidy Indian kitchen: a covered water pot with a ladle, covered dabbas, a plate of water under the sugar tin, an open window and a covered bin.",
-   "context": "This card gives the simple ways families keep each basic need clean and safe."
+   "context": "This card gives the simple ways families keep each basic need clean and safe.",
+   "tier": "rec"
   },
   {
    "concept": "Needs and wants",
@@ -230,7 +237,8 @@
     }
    ],
    "art": "A balance scale with a sweater on one side, and two small pictures beside it: snowy Shimla and sunny Chennai.",
-   "context": "This card is about how to tell needs from wants, and why the line between them is argued about."
+   "context": "This card is about how to tell needs from wants, and why the line between them is argued about.",
+   "tier": "rec"
   },
   {
    "concept": "Other living beings have needs too",
@@ -244,7 +252,8 @@
    ],
    "perspectives": [],
    "art": "A city flat with small labels: ants on a kitchen shelf, a gecko behind a picture frame, a tulsi plant on the balcony, a crow drinking from a bowl.",
-   "context": "This card is about the needs of the other living beings who share our homes."
+   "context": "This card is about the needs of the other living beings who share our homes.",
+   "tier": "opt"
   }
  ],
  "agreed": [

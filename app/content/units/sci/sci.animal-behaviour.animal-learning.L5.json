@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "Scientists agree on this working meaning of learning. What changes inside the learner is argued about, and later cards give the arguments.",
    "art": "A puppy drawn twice: on the left ignoring a person calling, on the right running to the same person three weeks later, with a calendar between.",
-   "context": "This card says what learning is and how scientists detect it, before any kind of learning is named."
+   "context": "This card says what learning is and how scientists detect it, before any kind of learning is named.",
+   "tier": "req"
   },
   {
    "concept": "The world teaches in two main ways: by what comes before, and by what follows what you did",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "These two names are agreed and used by all scientists who study learning. What each kind shows about the inside of the learner is argued in later cards.",
    "art": "A child's mouth watering at a spluttering pan on the left, and a dog sitting with a biscuit arriving on the right, labelled 'what comes before' and 'what follows'.",
-   "context": "This card names the two kinds of learning that the lesson takes one at a time: learning a signal, and learning from results."
+   "context": "This card names the two kinds of learning that the lesson takes one at a time: learning a signal, and learning from results.",
+   "tier": "req"
   },
   {
    "concept": "Pavlov found that a sound can make a dog's mouth water, if the sound comes just before food",
@@ -77,7 +79,8 @@
     }
    ],
    "art": "A dog standing beside a small glass tube and dish, a buzzer above, a plate of food, and a person noting numbers.",
-   "context": "This card tells how Pavlov turned a nuisance in his digestion work into the first measured study of a learned signal."
+   "context": "This card tells how Pavlov turned a nuisance in his digestion work into the first measured study of a learned signal.",
+   "tier": "req"
   },
   {
    "concept": "A learned signal first spreads to similar signals, and then sharpens",
@@ -92,7 +95,8 @@
    "perspectives": [],
    "one_view": "Spreading and sharpening have been measured in many kinds of animals and are agreed.",
    "art": "Two notes drawn as waves, one followed by a food bowl and the other by nothing, and a dog's drool drops shrinking for the second note.",
-   "context": "This card shows that a learned signal starts broad and narrows as the learner finds out what matters."
+   "context": "This card shows that a learned signal starts broad and narrows as the learner finds out what matters.",
+   "tier": "opt"
   },
   {
    "concept": "When a signal stops being followed by food, the response fades, but the link is not erased",
@@ -115,7 +119,8 @@
     }
    ],
    "art": "A line chart of drool drops falling with each buzzer, then jumping part of the way up after a gap marked 'one day later'.",
-   "context": "This card shows that a learned link can fade without being erased, which is why old habits can return."
+   "context": "This card shows that a learned link can fade without being erased, which is why old habits can return.",
+   "tier": "opt"
   },
   {
    "concept": "Learning follows surprise: a signal is learned only if it tells the learner something new",
@@ -142,7 +147,8 @@
     }
    ],
    "art": "Two rats: one hearing a tone only before a shock, one hearing tones and shocks at random, with the first rat crouching at the tone and the second ignoring it.",
-   "context": "This card shows that learning needs a signal that tells something new, and not just two things happening together."
+   "context": "This card shows that learning needs a signal that tells something new, and not just two things happening together.",
+   "tier": "req"
   },
   {
    "concept": "Certain brain cells in monkeys seem to signal the gap between what was expected and what came",
@@ -165,7 +171,8 @@
     }
    ],
    "art": "A monkey looking at a small light, with three short traces beside the head: a spike at juice, a spike at the light, and a dip where juice is missing.",
-   "context": "This card looks inside a brain for the surprise that the earlier card described, and says what scientists still argue about."
+   "context": "This card looks inside a brain for the surprise that the earlier card described, and says what scientists still argue about.",
+   "tier": "opt"
   },
   {
    "concept": "Learning from results: Thorndike's cats and Skinner's boxes",
@@ -180,7 +187,8 @@
    "perspectives": [],
    "one_view": "That results change how often an action is done has been measured in many animals, including people. What this shows about the inside of the learner is argued in later cards.",
    "art": "A cat inside a slatted wooden box pulling a loop, with a fish on a plate outside, and a rat beside a lever in a plain box.",
-   "context": "This card gives the first laboratory work on learning from results, and the plain meaning of reinforcement."
+   "context": "This card gives the first laboratory work on learning from results, and the plain meaning of reinforcement.",
+   "tier": "req"
   },
   {
    "concept": "Shaping: a whole new action can be built from small steps, each one rewarded",
@@ -203,7 +211,8 @@
     }
    ],
    "art": "A pigeon beside a ring of small footprints turning in a circle, with grains at four points, and a hand holding a small clicker.",
-   "context": "This card shows how new actions are taught in small rewarded steps, and credits two women who made it a craft."
+   "context": "This card shows how new actions are taught in small rewarded steps, and credits two women who made it a craft.",
+   "tier": "req"
   },
   {
    "concept": "A reward that comes only now and then keeps a habit going the longest",
@@ -218,7 +227,8 @@
    "perspectives": [],
    "one_view": "This effect has been measured in rats, pigeons and people, and is agreed. Makers of games and phone apps use it to keep people playing.",
    "art": "Two rats at levers with two small graphs: presses dropping to zero quickly for one rat, and carrying on for a long time for the other.",
-   "context": "This card shows that how often a reward comes decides how long a habit lasts, which the Sometimes-Star Test tries out."
+   "context": "This card shows that how often a reward comes decides how long a habit lasts, which the Sometimes-Star Test tries out.",
+   "tier": "rec"
   },
   {
    "concept": "Teaching with rewards works well, and teaching with fear has costs",
@@ -241,7 +251,8 @@
     }
    ],
    "art": "Two dogs in a training class: one with tail up, looking at a hand holding a biscuit, and one with head low, looking away from a raised finger.",
-   "context": "This card turns the science of rewards into advice for how to treat animals who live with people."
+   "context": "This card turns the science of rewards into advice for how to treat animals who live with people.",
+   "tier": "opt"
   },
   {
    "concept": "'Superstition' in pigeons: did rewards that came by the clock teach odd habits?",
@@ -264,7 +275,8 @@
     }
    ],
    "art": "A pigeon in a box turning in a circle, a clock with a 15-second mark, and a tray receiving grain.",
-   "context": "This card follows a famous claim about superstition in pigeons, and the later study that questioned it."
+   "context": "This card follows a famous claim about superstition in pigeons, and the later study that questioned it.",
+   "tier": "opt"
   },
   {
    "concept": "Rats learned a maze with no reward at all, and showed it only when food appeared",
@@ -291,7 +303,8 @@
     }
    ],
    "art": "A rat in a maze with a small dotted map drawn above the head, and a chart of three lines, one of which drops sharply after day 11.",
-   "context": "This card shows that animals learn without any reward, and gives the argument about what that learning looks like inside."
+   "context": "This card shows that animals learn without any reward, and gives the argument about what that learning looks like inside.",
+   "tier": "rec"
   },
   {
    "concept": "A being's own inborn habits can beat the reward",
@@ -314,7 +327,8 @@
     }
    ],
    "art": "A raccoon holding two coins and rubbing them together beside a small metal box with a slot.",
-   "context": "This card shows that rewards cannot make any animal do any action, and credits Marian Breland."
+   "context": "This card shows that rewards cannot make any animal do any action, and credits Marian Breland.",
+   "tier": "rec"
   },
   {
    "concept": "Copying is three different things: going where others go, copying the result, and copying the move",
@@ -337,7 +351,8 @@
     }
    ],
    "art": "A blue tit pecking a milk bottle cap on a doorstep while another tit watches, and a budgerigar opening a food cup with a foot.",
-   "context": "This card separates three kinds of copying, so that 'she copied' can be tested and not just said."
+   "context": "This card separates three kinds of copying, so that 'she copied' can be tested and not just said.",
+   "tier": "req"
   },
   {
    "concept": "A copied habit can spread through a group and outlast those who started it",
@@ -364,7 +379,8 @@
     }
    ],
    "art": "A young macaque washing a sweet potato in a stream while two others watch, and a great tit sliding a small door to the left on a box.",
-   "context": "This card shows that a copied habit can become a lasting tradition of a group."
+   "context": "This card shows that a copied habit can become a lasting tradition of a group.",
+   "tier": "opt"
   },
   {
    "concept": "Solving a problem by seeing the answer, or by fast trying? Köhler and the chimpanzee Sultan",
@@ -387,7 +403,8 @@
     }
    ],
    "art": "A chimpanzee fitting one bamboo stick into another, with fruit lying outside the bars and the sea behind.",
-   "context": "This card gives an old debate about whether an animal can solve a problem by seeing the answer."
+   "context": "This card gives an old debate about whether an animal can solve a problem by seeing the answer.",
+   "tier": "opt"
   },
   {
    "concept": "The thirsty crow tested: do crows understand why stones raise water?",
@@ -410,7 +427,8 @@
     }
    ],
    "art": "A crow beside a tall tube of water dropping a stone in while a floating worm rises, with a clay pot drawn faintly behind.",
-   "context": "This card tests an old story told in India and in Greece, and shows how scientists check whether an animal understands."
+   "context": "This card tests an old story told in India and in Greece, and shows how scientists check whether an animal understands.",
+   "tier": "rec"
   },
   {
    "concept": "Other bodies, other answers: an octopus with coconut shells and an elephant with a cube",
@@ -437,7 +455,8 @@
     }
    ],
    "art": "An octopus walking on arm tips with two coconut shell halves held underneath, and an elephant with front feet on a cube under hanging fruit.",
-   "context": "This card shows problem-solving in animals whose bodies are very unlike ours."
+   "context": "This card shows problem-solving in animals whose bodies are very unlike ours.",
+   "tier": "opt"
   },
   {
    "concept": "How should we read another animal's mind? The rule of caution and its critics",
@@ -464,7 +483,8 @@
     }
    ],
    "art": "A balance scale with a small chain of links on one pan and a thought bubble on the other, with a crow standing at the middle.",
-   "context": "This card gives the two sides of an old argument about how much thought to read into an animal's actions."
+   "context": "This card gives the two sides of an old argument about how much thought to read into an animal's actions.",
+   "tier": "opt"
   },
   {
    "concept": "A reward may be three things: wanting, liking and learning",
@@ -487,7 +507,8 @@
     }
    ],
    "art": "A rat with three separate small pictures above the head: a hand reaching for a sugar cube, a licking tongue, and a signpost.",
-   "context": "This card says that what we call a reward may be several things, and that science cannot yet say what any of them feels like."
+   "context": "This card says that what we call a reward may be several things, and that science cannot yet say what any of them feels like.",
+   "tier": "opt"
   },
   {
    "concept": "People teach wild animals by accident, and the lesson can harm them",
@@ -502,7 +523,8 @@
    "perspectives": [],
    "one_view": "Wildlife officers in India and many other countries give the same advice: do not feed, follow, touch or train a wild animal.",
    "art": "A macaque beside a road looking at a car window, a child watching from far away, and a sign showing a crossed-out hand holding food.",
-   "context": "This card turns the science of rewards into a rule for how to behave around wild animals."
+   "context": "This card turns the science of rewards into a rule for how to behave around wild animals.",
+   "tier": "rec"
   }
  ],
  "agreed": [

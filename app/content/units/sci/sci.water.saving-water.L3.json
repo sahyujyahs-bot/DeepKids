@@ -126,7 +126,8 @@
    ],
    "perspectives": [],
    "art": "A tall glass of water with three layers at the bottom (pebbles, sand, silt) and cloudy water above, with tiny dots labelled clay.",
-   "context": "This card explains why some dirt sinks in seconds and some stays floating for days. It is about what you saw in Shake the Mud, where you shook soil and water in a bottle."
+   "context": "This card explains why some dirt sinks in seconds and some stays floating for days. It is about what you saw in Shake the Mud, where you shook soil and water in a bottle.",
+   "tier": "req"
   },
   {
    "concept": "Why clay bits don't clump by themselves",
@@ -139,7 +140,8 @@
    ],
    "perspectives": [],
    "art": "Tiny clay bits drawn as dots, each with a small minus sign, with little arrows showing them pushing each other apart.",
-   "context": "This card explains why the tiny clay bits in muddy water stay apart instead of sticking together and sinking."
+   "context": "This card explains why the tiny clay bits in muddy water stay apart instead of sticking together and sinking.",
+   "tier": "req"
   },
   {
    "concept": "How phitkari clears muddy water",
@@ -153,7 +155,8 @@
    ],
    "perspectives": [],
    "art": "Three glasses in a row: cloudy water, then small fluffy flocs forming, then clear water with mud on the bottom. A phitkari lump beside the first.",
-   "context": "This card explains what you saw in the Phitkari Test, where muddy water with phitkari cleared and plain muddy water did not."
+   "context": "This card explains what you saw in the Phitkari Test, where muddy water with phitkari cleared and plain muddy water did not.",
+   "tier": "req"
   },
   {
    "concept": "How a sand filter cleans water",
@@ -166,7 +169,8 @@
    ],
    "perspectives": [],
    "art": "A cut view of a sand filter: dirty water on top, a thin green-brown living layer on the sand, thick sand, gravel underneath, and clear water flowing out of a pipe at the bottom.",
-   "context": "This card explains how sand can clean water, and the living layer on top that does much of the work."
+   "context": "This card explains how sand can clean water, and the living layer on top that does much of the work.",
+   "tier": "req"
   },
   {
    "concept": "How a city cleans its water",
@@ -179,7 +183,8 @@
    ],
    "perspectives": [],
    "art": "A simple left-to-right picture of a water plant: a river, a mixing tank with alum, a settling tank, a sand filter bed, a chlorine tank, and a pipe going to a city of flats.",
-   "context": "This card follows river water through the steps a city uses to make it clean."
+   "context": "This card follows river water through the steps a city uses to make it clean.",
+   "tier": "rec"
   },
   {
    "concept": "Clear is not the same as safe",
@@ -192,7 +197,8 @@
    ],
    "perspectives": [],
    "art": "Two glasses of clear water side by side: one with a magnifying circle showing tiny germs, the other steaming from a boiled vessel.",
-   "context": "This card explains why water that looks clean still needs boiling or a purifier before you drink it."
+   "context": "This card explains why water that looks clean still needs boiling or a purifier before you drink it.",
+   "tier": "rec"
   },
   {
    "concept": "Old ways of clearing water in India",
@@ -205,7 +211,8 @@
    ],
    "perspectives": [],
    "art": "An old clay pot on a kitchen floor, a hand rubbing a small round seed on the inner wall of the pot, and a few drumstick pods lying beside it.",
-   "context": "This card is about how people in India and Africa cleared water with seeds long before water treatment plants were built."
+   "context": "This card is about how people in India and Africa cleared water with seeds long before water treatment plants were built.",
+   "tier": "opt"
   },
   {
    "concept": "Is alum in drinking water safe?",
@@ -227,7 +234,8 @@
     }
    ],
    "art": "A scientist in a lab holding up a small glass of treated water against a light, with a chart on the wall.",
-   "context": "This card is about a real question people ask: is the alum used to clear water safe?"
+   "context": "This card is about a real question people ask: is the alum used to clear water safe?",
+   "tier": "opt"
   },
   {
    "concept": "Where water is lost at home",
@@ -241,7 +249,8 @@
    ],
    "perspectives": [],
    "art": "A cartoon home cut open: a running tap with nobody near it, a dripping flush, an overflowing tank on the roof, each with a small blue arrow going down a drain.",
-   "context": "This card shows where a home wastes clean water without anyone noticing."
+   "context": "This card shows where a home wastes clean water without anyone noticing.",
+   "tier": "rec"
   },
   {
    "concept": "Using water twice: grey water",
@@ -254,7 +263,8 @@
    ],
    "perspectives": [],
    "art": "Arrows from a kitchen sink and a bathroom bucket to a potted plant, a mop and a toilet, with a red cross on an arrow from an oily kadai.",
-   "context": "This card is about which used water can do a second job, and which must go down the drain."
+   "context": "This card is about which used water can do a second job, and which must go down the drain.",
+   "tier": "rec"
   },
   {
    "concept": "Why home RO purifiers throw water away",
@@ -267,7 +277,8 @@
    ],
    "perspectives": [],
    "art": "A wall-mounted water purifier with two pipes: one filling a steel jug with drinking water, the other filling a bucket with reject water.",
-   "context": "This card explains why many home water purifiers send water away, and how to use that water."
+   "context": "This card explains why many home water purifiers send water away, and how to use that water.",
+   "tier": "rec"
   },
   {
    "concept": "Why save water if the Earth has so much?",
@@ -280,7 +291,8 @@
    ],
    "perspectives": [],
    "art": "100 drops in a grid: 97 blue for sea water, 2 white for ice, 1 bright blue for the water we can use.",
-   "context": "This card explains why fresh clean water is limited, even though the Earth looks like a blue planet."
+   "context": "This card explains why fresh clean water is limited, even though the Earth looks like a blue planet.",
+   "tier": "opt"
   }
  ],
  "agreed": [

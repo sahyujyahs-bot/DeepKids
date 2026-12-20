@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "The meaning of the word is agreed among scientists. What mutations lead to is where views differ, and later cards give those views.",
    "art": "Two rows of DNA letters, identical except for one letter shown in a different colour, with a small arrow from the first row to the second.",
-   "context": "This card says what a mutation is and clears away the scary meaning the word has in films."
+   "context": "This card says what a mutation is and clears away the scary meaning the word has in films.",
+   "tier": "req"
   },
   {
    "concept": "Changes come in different sizes, from one letter to a whole chromosome",
@@ -48,7 +49,8 @@
    "perspectives": [],
    "one_view": "These kinds of change are seen directly when DNA is read. There is one honest list of them.",
    "art": "Four small strips of letters showing a swap, a gap, an added letter and a doubled stretch, each with the change picked out in colour.",
-   "context": "This card sorts changes by size, so that later cards can say which kind is meant."
+   "context": "This card sorts changes by size, so that later cards can say which kind is meant.",
+   "tier": "req"
   },
   {
    "concept": "First source of change: rare slips when DNA is copied",
@@ -62,7 +64,8 @@
    "perspectives": [],
    "one_view": "These rates have been measured in bacteria, yeast and human cells and are given as rough figures.",
    "art": "A copying enzyme on a DNA strand with a counter above it showing a very long row of correct ticks and one small cross.",
-   "context": "This card gives the first way DNA changes, and how rare a copying slip is."
+   "context": "This card gives the first way DNA changes, and how rare a copying slip is.",
+   "tier": "req"
   },
   {
    "concept": "Second source of change: DNA is damaged all day long by ordinary chemistry, sunlight and some chemicals",
@@ -76,7 +79,8 @@
    "perspectives": [],
    "one_view": "The rates of everyday damage are measured. They show that damage is a normal part of being alive, and nothing to fear in itself.",
    "art": "A DNA ladder with small sparks at several rungs, and around it a sun, a water drop, an oxygen symbol and a wisp of smoke.",
-   "context": "This card gives the second way DNA changes: damage, most of which comes from ordinary life inside the cell."
+   "context": "This card gives the second way DNA changes: damage, most of which comes from ordinary life inside the cell.",
+   "tier": "req"
   },
   {
    "concept": "Damage is not yet a mutation, because cells repair DNA using the undamaged strand as the guide",
@@ -98,7 +102,8 @@
     }
    ],
    "art": "A DNA ladder with one damaged rung, a small enzyme cutting out a short piece of one strand, and another enzyme filling the gap by reading the other strand.",
-   "context": "This card shows that damage is usually mended, and that the second strand is what makes mending possible."
+   "context": "This card shows that damage is usually mended, and that the second strand is what makes mending possible.",
+   "tier": "req"
   },
   {
    "concept": "When both strands break, the cell borrows from a matching chromosome or joins the ends",
@@ -112,7 +117,8 @@
    "perspectives": [],
    "one_view": "Both ways of repairing breaks are well studied. The use of gene editing raises questions of right and wrong, which have their own card.",
    "art": "A broken DNA ladder with two paths: one where a matching ladder beside it is used as a pattern, and one where the two ends are simply pressed together with a small gap.",
-   "context": "This card covers the hardest kind of damage and shows that gene editing relies on the cell's own repair."
+   "context": "This card covers the hardest kind of damage and shows that gene editing relies on the cell's own repair.",
+   "tier": "rec"
   },
   {
    "concept": "A change that escapes repair stays, and which cell holds the change matters",
@@ -126,7 +132,8 @@
    "perspectives": [],
    "one_view": "The difference between body-cell changes and inherited changes has been confirmed by reading the DNA of single cells.",
    "art": "A body outline with one small patch of differently coloured cells on an arm, and beside it a plant with one branch of different leaves.",
-   "context": "This card explains when damage becomes a mutation, and why most mutations end with the body they arose in."
+   "context": "This card explains when damage becomes a mutation, and why most mutations end with the body they arose in.",
+   "tier": "req"
   },
   {
    "concept": "Most mutations do nothing that can be noticed",
@@ -148,7 +155,8 @@
     }
    ],
    "art": "A long strip of DNA mostly shaded grey with a few small coloured sections for genes, and many small dots for changes falling mostly on the grey.",
-   "context": "This card explains why you can carry many mutations and notice none of them."
+   "context": "This card explains why you can carry many mutations and notice none of them.",
+   "tier": "req"
   },
   {
    "concept": "The same change can be a hardship or a help, depending on where a being lives: sickle cell",
@@ -170,7 +178,8 @@
     }
    ],
    "art": "Round red blood cells and a few curved ones in a small blood vessel, beside a mosquito, with a map of India showing central regions lightly shaded.",
-   "context": "This card shows that 'helpful' and 'harmful' are not fixed properties of a mutation, using one well-studied change."
+   "context": "This card shows that 'helpful' and 'harmful' are not fixed properties of a mutation, using one well-studied change.",
+   "tier": "rec"
   },
   {
    "concept": "Some changes cause illness, and a condition is something a person has, never what a person is",
@@ -196,7 +205,8 @@
     }
    ],
    "art": "A classroom with children of different bodies working together, one using a wheelchair at a table of the right height and one signing to a friend.",
-   "context": "This card says plainly that some mutations bring illness, and how to speak about that with care and accuracy."
+   "context": "This card says plainly that some mutations bring illness, and how to speak about that with care and accuracy.",
+   "tier": "rec"
   },
   {
    "concept": "Cancer begins when several changes build up in the genes that control cell division",
@@ -218,7 +228,8 @@
     }
    ],
    "art": "A row of ordinary cells with one cell shown passing through three checkpoints, each marked with a small gate, and a guard protein at the middle gate.",
-   "context": "This card explains calmly what cancer is, why it usually takes many years, and what scientists argue about."
+   "context": "This card explains calmly what cancer is, why it usually takes many years, and what scientists argue about.",
+   "tier": "opt"
   },
   {
    "concept": "Some changes help, and 'helpful' always means helpful to someone, somewhere",
@@ -232,7 +243,8 @@
    "perspectives": [],
    "one_view": "Each of these examples has been traced to the gene. That benefit depends on place and way of life is agreed.",
    "art": "Three small scenes: a mountain village, a rice stalk holding on to the grains beside one that has dropped them, and bacteria on a dish with a clear ring around a tablet and a few survivors inside the ring.",
-   "context": "This card gives changes that help, and shows that help depends on whose life and which place."
+   "context": "This card gives changes that help, and shows that help depends on whose life and which place.",
+   "tier": "opt"
   },
   {
    "concept": "Mutations supply the variety that evolution works on, and they are not aimed at what a being needs",
@@ -246,7 +258,8 @@
    "perspectives": [],
    "one_view": "That mutation comes first and selection second is supported by these and many later experiments. Arguments at the edges are given in the next card.",
    "art": "Several dishes of bacteria, each with a very different number of surviving colonies, and a round velvet stamp pressing a pattern from one dish onto another.",
-   "context": "This card connects mutation to evolution, and describes the tests showing that changes are not made to order."
+   "context": "This card connects mutation to evolution, and describes the tests showing that changes are not made to order.",
+   "tier": "req"
   },
   {
    "concept": "Are mutations truly random? Mostly, and scientists argue about the exceptions",
@@ -272,7 +285,8 @@
     }
    ],
    "art": "A strip of DNA with dots for mutations spread unevenly, thick in some regions and thin in others, and a dial marked 'rate' being turned up by a small cell.",
-   "context": "This card looks closely at the word 'random' and gives a real argument among scientists about its limits."
+   "context": "This card looks closely at the word 'random' and gives a real argument among scientists about its limits.",
+   "tier": "rec"
   },
   {
    "concept": "A copied gene is free to change, which is one way new abilities arise",
@@ -286,7 +300,8 @@
    "perspectives": [],
    "one_view": "Families of related genes are seen in every genome read so far. That duplication is a major source of new genes is agreed.",
    "art": "One gene drawn as a bar, then two identical bars side by side, then one bar unchanged and the other with a few coloured stripes.",
-   "context": "This card answers how new abilities can come from changes, when most changes to a working gene do harm or nothing."
+   "context": "This card answers how new abilities can come from changes, when most changes to a working gene do harm or nothing.",
+   "tier": "opt"
   },
   {
    "concept": "Jumping genes: Barbara McClintock found that pieces of DNA move",
@@ -308,7 +323,8 @@
     }
    ],
    "art": "A maize cob with speckled purple and yellow kernels, and a zoom showing a small piece of DNA hopping out of one place on a chromosome and into another.",
-   "context": "This card describes a kind of mutation nobody expected, and the scientist who was doubted for decades before it was accepted."
+   "context": "This card describes a kind of mutation nobody expected, and the scientist who was doubted for decades before it was accepted.",
+   "tier": "opt"
   },
   {
    "concept": "Viruses with RNA change fast, which is why some vaccines must be renewed",
@@ -322,7 +338,8 @@
    "perspectives": [],
    "one_view": "These mutation rates are measured. Whether a virus is alive is a separate question with no agreed answer.",
    "art": "A family tree of virus particles branching quickly, with most branches ending and a few continuing with a slightly different surface.",
-   "context": "This card shows that mutation rates differ hugely, and what a fast rate means for viruses and for vaccines."
+   "context": "This card shows that mutation rates differ hugely, and what a fast rate means for viruses and for vaccines.",
+   "tier": "opt"
   },
   {
    "concept": "Mutations tick like a slow clock, which lets scientists date old events",
@@ -336,7 +353,8 @@
    "perspectives": [],
    "one_view": "The clock is a widely used tool. Its rate varies between groups, and scientists correct for this as well as they can.",
    "art": "A branching tree of animals with small tick marks along each branch, more ticks on longer branches, and a clock face beside it.",
-   "context": "This card shows a use of neutral mutations: counting them to measure time."
+   "context": "This card shows a use of neutral mutations: counting them to measure time.",
+   "tier": "opt"
   },
   {
    "concept": "Farmers have read and kept mutations for ten thousand years, and India's rice varieties are the record",
@@ -358,7 +376,8 @@
     }
    ],
    "art": "A woman farmer holding up several rice panicles of different colours and lengths, with labelled clay pots of seed on a shelf behind her.",
-   "context": "This card shows people working with mutations for thousands of years, with India's rice as the example."
+   "context": "This card shows people working with mutations for thousands of years, with India's rice as the example.",
+   "tier": "rec"
   },
   {
    "concept": "Plant breeders also cause mutations on purpose and pick from the results",
@@ -372,7 +391,8 @@
    "perspectives": [],
    "one_view": "Mutation breeding has been used for almost a century, and thousands of such varieties are grown worldwide.",
    "art": "A tray of seeds passing under a lamp marked with a radiation sign, then a large field of plants with one plant circled.",
-   "context": "This card shows an engineering use: raising the mutation rate on purpose and selecting."
+   "context": "This card shows an engineering use: raising the mutation rate on purpose and selecting.",
+   "tier": "opt"
   },
   {
    "concept": "People can now change chosen letters of DNA, and must decide which changes are theirs to make",
@@ -398,7 +418,8 @@
     }
    ],
    "art": "A round table with a doctor, a scientist, a parent, a young wheelchair user and a farmer in discussion, a DNA ladder drawn on a sheet at the centre.",
-   "context": "This card moves from what can be done to what ought to be done, and gives the main views."
+   "context": "This card moves from what can be done to what ought to be done, and gives the main views.",
+   "tier": "opt"
   },
   {
    "concept": "There is no 'correct' human genome, so the word 'mistake' has no fixed meaning",
@@ -420,7 +441,11 @@
     }
    ],
    "art": "Many slightly different DNA strips fanned out like a hand of cards, with no one strip placed above the others.",
-   "context": "This card asks what 'mistake' is measured against, and shows that no standard human sequence exists."
+   "context": "This card asks what 'mistake' is measured against, and shows that no standard human sequence exists.",
+   "tier": "opt",
+   "quiz": [
+    2
+   ]
   }
  ],
  "agreed": [
@@ -1966,7 +1991,8 @@
    ],
    "a": 2,
    "why": "A mutation is any lasting change in the sequence. The word does not say whether the change is good or bad.",
-   "outcome": 0
+   "outcome": 0,
+   "card": 22
   },
   {
    "t": "mcq",

@@ -133,7 +133,8 @@
       "more": 3
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Subtracting is taking away",
@@ -164,7 +165,8 @@
       "n": 5
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Writing it down: the signs +, − and =",
@@ -187,7 +189,8 @@
     ],
     "answer": "8",
     "title": "5 + 3 = 8, written going down"
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Adding works in either order. Taking away does not.",
@@ -217,7 +220,8 @@
       "more": 5
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Counting on and counting back on a number line",
@@ -239,7 +243,8 @@
     "step": 1,
     "title": "Start on 9. Hop forward 4. Where do you land?",
     "value": 9
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Sums up to 20 with a ten-frame",
@@ -264,7 +269,8 @@
       "more": 5
      }
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Adding nothing, taking away nothing, taking away everything",
@@ -295,7 +301,8 @@
       "n": 0
      }
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Taking away here is adding there",
@@ -331,7 +338,11 @@
       "n": 7
      }
     ]
-   }
+   },
+   "tier": "opt",
+   "quiz": [
+    13
+   ]
   },
   {
    "concept": "Before you add: one name for both heaps",
@@ -362,7 +373,11 @@
       "n": 5
      }
     ]
-   }
+   },
+   "tier": "opt",
+   "quiz": [
+    15
+   ]
   },
   {
    "concept": "When 1 and 1 do not make 2: drops and dough",
@@ -389,7 +404,11 @@
       "n": 1
      }
     ]
-   }
+   },
+   "tier": "opt",
+   "quiz": [
+    16
+   ]
   },
   {
    "concept": "Adding and taking away are happening all around you",
@@ -417,7 +436,8 @@
       "n": 10
      }
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Chicks, bees and babies follow adding and taking away too",
@@ -453,7 +473,8 @@
       "n": 1
      }
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Stretch: can you take away more than you have?",
@@ -475,7 +496,8 @@
     "step": 1,
     "title": "A number line that goes below zero. The pointer is on −3.",
     "value": -3
-   }
+   },
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -3169,7 +3191,8 @@
       "n": 4
      }
     ]
-   }
+   },
+   "card": 8
   },
   {
    "t": "truefalse",
@@ -3201,7 +3224,8 @@
       "n": 3
      }
     ]
-   }
+   },
+   "card": 9
   },
   {
    "t": "mcq",
@@ -3213,7 +3237,8 @@
    ],
    "a": 2,
    "why": "2 beans. Beans stay separate, so you can still count two. Drops and dough join into one.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 10
   }
  ],
  "videos": [

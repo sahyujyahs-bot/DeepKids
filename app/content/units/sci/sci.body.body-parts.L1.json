@@ -64,7 +64,8 @@
    ],
    "perspectives": [],
    "context": "This card is about the jobs our body parts help us do.",
-   "art": "A child catching a ball, with small labels on the eyes (watch), the arms (reach) and the hands (close)."
+   "art": "A child catching a ball, with small labels on the eyes (watch), the arms (reach) and the hands (close).",
+   "tier": "req"
   },
   {
    "concept": "Your thumb meets your fingers",
@@ -78,7 +79,8 @@
    ],
    "perspectives": [],
    "context": "This card is about the thumb test, where you taped your thumb down and tried everyday jobs.",
-   "art": "Two hands side by side: one pinching a grain of rice between thumb and first finger, one with the thumb taped down, the grain slipping between two fingers."
+   "art": "Two hands side by side: one pinching a grain of rice between thumb and first finger, one with the thumb taped down, the grain slipping between two fingers.",
+   "tier": "rec"
   },
   {
    "concept": "Joints are where your body bends",
@@ -92,7 +94,8 @@
    ],
    "perspectives": [],
    "context": "This card is about joints, and the straight-arm test, where a newspaper tube stopped the elbow bending.",
-   "art": "An arm drawn with the bones showing faintly inside, bending at the elbow, with a muscle on top drawn shorter and fatter."
+   "art": "An arm drawn with the bones showing faintly inside, bending at the elbow, with a muscle on top drawn shorter and fatter.",
+   "tier": "req"
   },
   {
    "concept": "Bodies are alike, and each body is different",
@@ -106,7 +109,8 @@
    ],
    "perspectives": [],
    "context": "This card is about how people's bodies are the same and how they are different.",
-   "art": "Five hand outlines on one big paper, from a small child's hand to a big grandmother's hand, all with five fingers."
+   "art": "Five hand outlines on one big paper, from a small child's hand to a big grandmother's hand, all with five fingers.",
+   "tier": "rec"
   },
   {
    "concept": "Humans and other animals have many of the same parts",
@@ -120,7 +124,11 @@
    ],
    "perspectives": [],
    "context": "This card is about body parts in humans and in other animals.",
-   "art": "A child with arms out like wings next to a crow with wings open, with the arm bones and the wing bones drawn faintly in matching colours."
+   "art": "A child with arms out like wings next to a crow with wings open, with the arm bones and the wing bones drawn faintly in matching colours.",
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "Does only your brain think?",
@@ -142,7 +150,8 @@
     }
    ],
    "context": "This card is about where in your body sensing and deciding happen.",
-   "art": "A child's hand jumping back from a hot tawa, with a glowing line running from the hand up the arm to the spine and back."
+   "art": "A child's hand jumping back from a hot tawa, with a glowing line running from the hand up the arm to the spine and back.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -1850,7 +1859,8 @@
    ],
    "a": 1,
    "why": "An ant has six legs and two feelers. A crow has two legs and a cat has four.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 5
   }
  ],
  "applications": [

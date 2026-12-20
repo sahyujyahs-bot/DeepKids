@@ -67,7 +67,8 @@
     }
    ],
    "context": "This card says that all people are alike in many ways, and that each person is also different.",
-   "art": "A row of five children of different heights, skin colours and hair, all holding hands and laughing."
+   "art": "A row of five children of different heights, skin colours and hair, all holding hands and laughing.",
+   "tier": "req"
   },
   {
    "concept": "Children inherit features from both parents",
@@ -94,7 +95,8 @@
     }
    ],
    "context": "This card says how children get features from their parents.",
-   "art": "A mother, a father and a daughter in a row. A dotted line joins the mother's dimple to the girl's dimple, and another joins the father's eyebrows to the girl's eyebrows."
+   "art": "A mother, a father and a daughter in a row. A dotted line joins the mother's dimple to the girl's dimple, and another joins the father's eyebrows to the girl's eyebrows.",
+   "tier": "req"
   },
   {
    "concept": "Why children of the same parents are not the same",
@@ -117,7 +119,8 @@
     }
    ],
    "context": "This card says why brothers and sisters, and peas from one pod, are not exactly the same.",
-   "art": "A mother cat lying with four kittens of different colours: one black, one ginger, one white and one patchy."
+   "art": "A mother cat lying with four kittens of different colours: one black, one ginger, one white and one patchy.",
+   "tier": "rec"
   },
   {
    "concept": "A seed carries the parent plant's features",
@@ -140,7 +143,8 @@
     }
    ],
    "context": "This card says how a seed or a cut stem grows into a plant like the parent.",
-   "art": "A pea plant with white flowers and green pods climbing a stick in a pot, with a split pea beside the pot showing the tiny baby plant inside."
+   "art": "A pea plant with white flowers and green pods climbing a stick in a pot, with a split pea beside the pot showing the tiny baby plant inside.",
+   "tier": "rec"
   }
  ],
  "agreed": [

@@ -43,7 +43,8 @@
     }
    ],
    "art": "Four small maps: one dot in one town, many dots across a district, a steady light shading over a region, and dots across a whole globe.",
-   "context": "This card gives the four words that health workers use for the size of a spread."
+   "context": "This card gives the four words that health workers use for the size of a spread.",
+   "tier": "req"
   },
   {
    "concept": "If each sick person infects two others, the numbers double at every step",
@@ -58,7 +59,8 @@
    "perspectives": [],
    "one_view": "This is arithmetic, and it has one answer. What real outbreaks do with this arithmetic is the subject of the next cards.",
    "art": "A branching diagram of figures doubling over six rows, with the count 1, 2, 4, 8, 16, 32 written beside each row and a chessboard corner with rice grains doubling.",
-   "context": "This card works out what 'one infects two' leads to, step by step."
+   "context": "This card works out what 'one infects two' leads to, step by step.",
+   "tier": "req"
   },
   {
    "concept": "The R number is the average number of people that one sick person infects",
@@ -82,7 +84,8 @@
     }
    ],
    "art": "Three small chains side by side: one where each figure leads to two, one where each leads to one, and one where the chain thins out and stops, labelled R = 2, R = 1 and R below 1.",
-   "context": "This card names the number that says if an outbreak will grow, hold steady or shrink."
+   "context": "This card names the number that says if an outbreak will grow, hold steady or shrink.",
+   "tier": "req"
   },
   {
    "concept": "An outbreak slows and ends because the germ runs out of people who can still catch it",
@@ -105,7 +108,8 @@
     }
    ],
    "art": "A hill-shaped curve of weekly cases with three bars under it showing susceptible people shrinking, infected people rising and falling, and recovered people growing.",
-   "context": "This card explains why real outbreaks rise, peak and fall instead of doubling without end."
+   "context": "This card explains why real outbreaks rise, peak and fall instead of doubling without end.",
+   "tier": "req"
   },
   {
    "concept": "When enough people are immune, those who are not immune are protected as well",
@@ -128,7 +132,8 @@
     }
    ],
    "art": "A crowd of figures where most hold a small shield, a few do not, and a chain of infection arrows stops at the shields before reaching the unshielded figures.",
-   "context": "This card shows how one person's protection lowers the risk for someone else."
+   "context": "This card shows how one person's protection lowers the risk for someone else.",
+   "tier": "req"
   },
   {
    "concept": "A model is a simplified picture, and real people do not mix evenly",
@@ -151,7 +156,8 @@
     }
    ],
    "art": "Two networks of dots joined by lines: one evenly joined like a net, and one with a few big hubs joined to many dots, with an infection spreading differently through each.",
-   "context": "This card asks what the simple sums leave out about real people."
+   "context": "This card asks what the simple sums leave out about real people.",
+   "tier": "req"
   },
   {
    "concept": "Many germs spread before the person feels ill, which is why contacts are traced and asked to stay apart",
@@ -166,7 +172,8 @@
    "perspectives": [],
    "one_view": "That many germs spread before symptoms, and that tracing contacts shortens chains, is measured and agreed. How strict quarantine should be is a question of fairness, which a later card takes up.",
    "art": "A timeline for one person with three marked stretches: caught the germ, can pass the germ on, feels ill, with the second stretch starting before the third.",
-   "context": "This card explains why stopping a disease means finding people who do not yet feel ill."
+   "context": "This card explains why stopping a disease means finding people who do not yet feel ill.",
+   "tier": "rec"
   },
   {
    "concept": "Many human diseases began in other animals, and people pass diseases to other animals too",
@@ -189,7 +196,8 @@
     }
    ],
    "art": "A circle of animals including a person, a dog, a fruit bat, a duck, a cow and an elephant, joined by arrows that point both ways.",
-   "context": "This card explains where new diseases come from, and shows that the traffic runs in both directions."
+   "context": "This card explains where new diseases come from, and shows that the traffic runs in both directions.",
+   "tier": "rec"
   },
   {
    "concept": "A spillover happens when lives overlap: the story of Nipah and the fruit bats",
@@ -212,7 +220,8 @@
     }
    ],
    "art": "A flying fox hanging in a fruit tree at dusk, a fallen fruit with a bite mark below, and in the distance a cleared patch of forest with stumps.",
-   "context": "This card follows one real spillover in India and asks what truly caused it."
+   "context": "This card follows one real spillover in India and asks what truly caused it.",
+   "tier": "rec"
   },
   {
    "concept": "One Health: the health of people, other animals and the land rise and fall together",
@@ -235,7 +244,8 @@
     }
    ],
    "art": "Three linked rings labelled people, other animals and land, with a vulture, a cow, a dog, a monkey, a tick and a child placed where the rings overlap.",
-   "context": "This card shows, through two Indian examples, why a disease cannot be understood by looking at people alone."
+   "context": "This card shows, through two Indian examples, why a disease cannot be understood by looking at people alone.",
+   "tier": "opt"
   },
   {
    "concept": "Pandemics have followed the roads people travel: ships, armies and trains",
@@ -258,7 +268,8 @@
     }
    ],
    "art": "A world map with four trails in different colours: a caravan and sailing ship, a steamship, a troop train, and an aeroplane, each trail reaching farther and faster than the last.",
-   "context": "This card looks back at earlier pandemics to see what carried them."
+   "context": "This card looks back at earlier pandemics to see what carried them.",
+   "tier": "opt"
   },
   {
    "concept": "Public health means protecting a whole community at once",
@@ -281,7 +292,8 @@
     }
    ],
    "art": "A woman in a pink sari with a register and a vaccine carrier walking down a lane, with a hand pump, a covered drain, a mosquito net and an open window drawn along the lane.",
-   "context": "This card names the everyday tools that keep a whole community well, and the people who carry them."
+   "context": "This card names the everyday tools that keep a whole community well, and the people who carry them.",
+   "tier": "rec"
   },
   {
    "concept": "Finding the source is detective work with maps and counts",
@@ -296,7 +308,8 @@
    "perspectives": [],
    "one_view": "The method of counting and mapping cases is used everywhere and is not disputed. The disputes are about what to do once the source is found.",
    "art": "A hand-drawn street map with small black bars stacked along the streets, thickest around a water pump at the centre, and a magnifying glass over the pump.",
-   "context": "This card shows how the source of an outbreak is tracked down."
+   "context": "This card shows how the source of an outbreak is tracked down.",
+   "tier": "rec"
   },
   {
    "concept": "Stopping an epidemic can clash with people's freedom and livelihood, and the balance is argued",
@@ -323,7 +336,8 @@
     }
    ],
    "art": "A balance scale with a shut market and a walking family with bundles on one pan, and a hospital ward on the other, with a teacher carrying a child to a clinic in the background.",
-   "context": "This card looks at the hard choices in an epidemic, where careful people disagree."
+   "context": "This card looks at the hard choices in an epidemic, where careful people disagree.",
+   "tier": "opt"
   },
   {
    "concept": "Safe laboratories keep dangerous germs inside while scientists learn how to stop them",
@@ -338,7 +352,8 @@
    "perspectives": [],
    "one_view": "The levels and their rules are agreed standards used around the world.",
    "art": "A cutaway of a sealed laboratory with arrows showing air flowing inwards, a filter box on the roof, a scientist in a full air-fed suit, and a shower room at the exit.",
-   "context": "This card explains how scientists study dangerous germs without letting them out."
+   "context": "This card explains how scientists study dangerous germs without letting them out.",
+   "tier": "rec"
   },
   {
    "concept": "Germs change as they spread, and they do not always become milder",
@@ -361,7 +376,8 @@
     }
    ],
    "art": "A row of slightly different virus particles like beads with small changes of colour, and a graph of a rabbit virus's deadliness falling from very high to a middle level and wobbling.",
-   "context": "This card looks at how germs change during an epidemic, and tests a popular belief."
+   "context": "This card looks at how germs change during an epidemic, and tests a popular belief.",
+   "tier": "rec"
   },
   {
    "concept": "Ants, bees, lobsters and monkeys also fight epidemics as communities",
@@ -384,7 +400,8 @@
     }
    ],
    "art": "A cutaway ant nest with forager ants near the entrance and nurse ants with young deep inside, and beside it two lobster dens, one shared and one avoided.",
-   "context": "This card shows that guarding a community against disease is far older than people."
+   "context": "This card shows that guarding a community against disease is far older than people.",
+   "tier": "opt"
   },
   {
    "concept": "Old texts from India and elsewhere described epidemics and contagion long before germs were seen",
@@ -407,7 +424,8 @@
     }
    ],
    "art": "An open palm-leaf manuscript with four small pictures above it: wind, a water pot, a village and a seasonal Sun, and a shared garland and a shared plate below.",
-   "context": "This card shows what careful observers worked out about epidemics before anyone could see a germ."
+   "context": "This card shows what careful observers worked out about epidemics before anyone could see a germ.",
+   "tier": "opt"
   },
   {
    "concept": "No person, family or community is to blame for an epidemic",
@@ -422,7 +440,8 @@
    "perspectives": [],
    "one_view": "Studies across many epidemics agree that stigma delays care and helps a disease spread. This is a finding, and it is also a matter of fairness.",
    "art": "A lane where a neighbour hands a tiffin box across a doorstep to a family staying apart, with a health worker's pink sari visible down the lane.",
-   "context": "This card applies the science of spread to the old habit of blaming people for disease."
+   "context": "This card applies the science of spread to the old habit of blaming people for disease.",
+   "tier": "opt"
   }
  ],
  "agreed": [

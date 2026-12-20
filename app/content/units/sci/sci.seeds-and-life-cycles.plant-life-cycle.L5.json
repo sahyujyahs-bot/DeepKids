@@ -156,7 +156,8 @@
     "Paddy: wind carries the pollen. Each fertilised flower forms one grain, which is a fruit with one seed inside."
    ],
    "perspectives": [],
-   "art": "A circle of seven numbered pictures of a bhindi plant: a germinating seed, a leafy plant, a yellow flower, a bee on the flower, a cut flower showing a pollen tube, a green pod, and a dry pod dropping seeds."
+   "art": "A circle of seven numbered pictures of a bhindi plant: a germinating seed, a leafy plant, a yellow flower, a bee on the flower, a cut flower showing a pollen tube, a green pod, and a dry pod dropping seeds.",
+   "tier": "req"
   },
   {
    "concept": "Flowering and non-flowering plants: the same round without flowers",
@@ -169,7 +170,8 @@
     "Moss forms green cushions on shaded, damp bricks during the monsoon."
    ],
    "perspectives": [],
-   "art": "Three small cycles side by side: a bean plant with flower and pod, a pine with pollen cone and seed cone, and a fern with spores and a tiny heart-shaped plant."
+   "art": "Three small cycles side by side: a bean plant with flower and pod, a pine with pollen cone and seed cone, and a fern with spores and a tiny heart-shaped plant.",
+   "tier": "req"
   },
   {
    "concept": "Annual, biennial and perennial: three lengths of life",
@@ -182,7 +184,8 @@
     "Perennials: mango, coconut, jackfruit, tamarind, neem, tea, coffee, pepper vine, banana, ginger, grass in a lawn."
    ],
    "perspectives": [],
-   "art": "Three time lines one above the other: a paddy plant living four months, a carrot living two years, and a mango tree with a line that runs off the page."
+   "art": "Three time lines one above the other: a paddy plant living four months, a carrot living two years, and a mango tree with a line that runs off the page.",
+   "tier": "req"
   },
   {
    "concept": "First flowering age, and flowering once or many times",
@@ -195,7 +198,8 @@
     "Neelakurinji flowered across the hills in 1994, 2006 and 2018, each time 12 years apart."
    ],
    "perspectives": [],
-   "art": "Four life bars of different lengths, each with a small flower marking the first flowering: mustard, coconut, mango and neelakurinji, whose only flower is at the very end."
+   "art": "Four life bars of different lengths, each with a small flower marking the first flowering: mustard, coconut, mango and neelakurinji, whose only flower is at the very end.",
+   "tier": "req"
   },
   {
    "concept": "Why there are both annuals and perennials: a trade-off",
@@ -208,7 +212,8 @@
     "In 2018, the cyclone called Gaja blew down lakhs of coconut palms in Tamil Nadu. A new palm needs about eight years to bear."
    ],
    "perspectives": [],
-   "art": "A balance: on one pan a small plant with a big heap of seeds, on the other a young tree with thick roots and no seeds."
+   "art": "A balance: on one pan a small plant with a big heap of seeds, on the other a young tree with thick roots and no seeds.",
+   "tier": "req"
   },
   {
    "concept": "Where annuals live and where perennials live",
@@ -221,7 +226,8 @@
     "A paddy field is ploughed before every crop, so farmers make a disturbance on purpose."
    ],
    "perspectives": [],
-   "art": "A split picture: a river sandbank with small flowering weeds on one side, and a dark old grove of big trees on the other."
+   "art": "A split picture: a river sandbank with small flowering weeds on one side, and a dark old grove of big trees on the other.",
+   "tier": "rec"
   },
   {
    "concept": "How long plants live: from two months to nearly five thousand years",
@@ -234,7 +240,8 @@
     "A talipot palm lives for many decades and then dies after one flowering."
    ],
    "perspectives": [],
-   "art": "A long time line marked from 0 to 5,000 years, with tiny bars for moong and mustard at the start and long bars for a banyan, a peepal, a sequoia and a bristlecone pine."
+   "art": "A long time line marked from 0 to 5,000 years, with tiny bars for moong and mustard at the start and long bars for a banyan, a peepal, a sequoia and a bristlecone pine.",
+   "tier": "opt"
   },
   {
    "concept": "How we find out a plant's age",
@@ -247,7 +254,8 @@
     "In the Leaf Clock in this lesson, you estimate the age of a potted plant from the leaves made in three weeks."
    ],
    "perspectives": [],
-   "art": "A scientist drilling a thin core from a tree trunk, with a close-up of the core showing many fine rings, beside a coconut trunk with ring-shaped leaf scars."
+   "art": "A scientist drilling a thin core from a tree trunk, with a close-up of the core showing many fine rings, beside a coconut trunk with ring-shaped leaf scars.",
+   "tier": "rec"
   },
   {
    "concept": "How a plant passes from growth to flowering",
@@ -260,7 +268,8 @@
     "Farmers light chrysanthemum fields at night to delay the flowers until a festival."
    ],
    "perspectives": [],
-   "art": "A plant with one leaf under a small shade, and dotted arrows running inside the stem from that leaf up to a bud that is opening into a flower."
+   "art": "A plant with one leaf under a small shade, and dotted arrows running inside the stem from that leaf up to a bud that is opening into a flower.",
+   "tier": "opt"
   },
   {
    "concept": "Our food comes mostly from annuals",
@@ -273,7 +282,8 @@
     "After the cyclone of 2018, farmers in Tamil Nadu grew groundnut and banana between their new coconut seedlings."
    ],
    "perspectives": [],
-   "art": "A steel thali with rice and sambar, with thin lines joining each food to a small drawing of the plant: paddy, toor dal, a coconut palm, a tamarind tree, a pepper vine."
+   "art": "A steel thali with rice and sambar, with thin lines joining each food to a small drawing of the plant: paddy, toor dal, a coconut palm, a tamarind tree, a pepper vine.",
+   "tier": "rec"
   },
   {
    "concept": "Should our grain crops be perennial?",
@@ -299,7 +309,8 @@
      "explanation": "The two can share one field. Trees and perennial crops hold the soil and give something every year. Annual grains between them give the staple food. Neither one has to do everything."
     }
    ],
-   "art": "A split field: on one side a farmer ploughing bare soil, on the other a field of grass-like grain with very deep roots shown below the ground."
+   "art": "A split field: on one side a farmer ploughing bare soil, on the other a field of grass-like grain with very deep roots shown below the ground.",
+   "tier": "rec"
   },
   {
    "concept": "Does a tree grow old?",
@@ -321,7 +332,8 @@
      "explanation": "No tree lives for ever, and the oldest trees grow very little. Damage, rot and small errors in the cells build up with time. The tree becomes less able to survive the next storm or drought. That slow weakening is ageing, even if it takes thousands of years."
     }
    ],
-   "art": "A very old, twisted pine with mostly bare wood and one strip of green needles and fresh cones."
+   "art": "A very old, twisted pine with mostly bare wood and one strip of green needles and fresh cones.",
+   "tier": "opt"
   },
   {
    "concept": "One life cycle, one trip round the Sun",
@@ -334,7 +346,8 @@
     "In the rainforests of the Andaman Islands, almost every plant is a perennial."
    ],
    "perspectives": [],
-   "art": "The Earth shown at four points on a circle round the Sun, with a small annual plant drawn at each point: seed, green plant, flowering plant, dry plant with seeds."
+   "art": "The Earth shown at four points on a circle round the Sun, with a small annual plant drawn at each point: seed, green plant, flowering plant, dry plant with seeds.",
+   "tier": "opt"
   }
  ],
  "agreed": [

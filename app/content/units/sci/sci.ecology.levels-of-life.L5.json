@@ -143,7 +143,8 @@
     "Add the streams, the rain, the soil and the mist, and Silent Valley is an ecosystem. Silent Valley is one small part of the biosphere."
    ],
    "perspectives": [],
-   "art": "Five circles, one inside the next, with a single monkey at the centre, then a troop of monkeys, then a forest full of different beings, then the forest with its stream and rain, then the whole Earth."
+   "art": "Five circles, one inside the next, with a single monkey at the centre, then a troop of monkeys, then a forest full of different beings, then the forest with its stream and rain, then the whole Earth.",
+   "tier": "req"
   },
   {
    "concept": "No level can live alone",
@@ -156,7 +157,8 @@
     "About 2,400 million years ago, tiny bacteria began to fill the air with oxygen. Organisms too small to see changed the whole biosphere."
    ],
    "perspectives": [],
-   "art": "A ladder with five rungs labelled organism, population, community, ecosystem and biosphere, with arrows going both up and down between the rungs."
+   "art": "A ladder with five rungs labelled organism, population, community, ecosystem and biosphere, with arrows going both up and down between the rungs.",
+   "tier": "req"
   },
   {
    "concept": "Emergent properties: what a whole has that its parts do not",
@@ -169,7 +171,8 @@
     "You can ride a cycle. No single cell of your body can ride one."
    ],
    "perspectives": [],
-   "art": "A cluster of honeybees on a honeycomb with a thermometer reading 35, beside one bee alone on a leaf."
+   "art": "A cluster of honeybees on a honeycomb with a thermometer reading 35, beside one bee alone on a leaf.",
+   "tier": "req"
   },
   {
    "concept": "The biosphere is a very thin layer",
@@ -181,7 +184,8 @@
     "Mount Everest is less than 9 kilometres high. Bar-headed geese cross the Himalayas flying more than 7 kilometres up."
    ],
    "perspectives": [],
-   "art": "The Earth cut in half like a fruit, with a hair-thin green line on the outside labelled 'all of life is here'."
+   "art": "The Earth cut in half like a fruit, with a hair-thin green line on the outside labelled 'all of life is here'.",
+   "tier": "opt"
   },
   {
    "concept": "Energy passes through the biosphere, but matter stays and goes round",
@@ -193,7 +197,8 @@
     "The water you drank today has been drunk before, many times, by other animals and by plants."
    ],
    "perspectives": [],
-   "art": "The Earth with a yellow arrow of sunlight coming in, a red arrow of heat going out, and a closed green loop of arrows going round on its surface."
+   "art": "The Earth with a yellow arrow of sunlight coming in, a red arrow of heat going out, and a closed green loop of arrows going round on its surface.",
+   "tier": "req"
   },
   {
    "concept": "Living beings made the air",
@@ -206,7 +211,8 @@
     "The oxygen in the air built up over many millions of years. Each year, living beings use up almost as much oxygen as they make."
    ],
    "perspectives": [],
-   "art": "Three bars side by side for Venus, the Earth and Mars, each divided into coloured parts for carbon dioxide, nitrogen and oxygen."
+   "art": "Three bars side by side for Venus, the Earth and Mars, each divided into coloured parts for carbon dioxide, nitrogen and oxygen.",
+   "tier": "rec"
   },
   {
    "concept": "Living beings also move water, make soil and change the weather",
@@ -219,7 +225,8 @@
     "Coral animals built the islands of Lakshadweep. The land there was made by living beings."
    ],
    "perspectives": [],
-   "art": "A forested hill range with mist rising from the trees, the mist drifting east and falling as rain on dry fields."
+   "art": "A forested hill range with mist rising from the trees, the mist drifting east and falling as rain on dry fields.",
+   "tier": "opt"
   },
   {
    "concept": "Feedback: balancing and reinforcing",
@@ -232,7 +239,8 @@
     "Balancing, but very slow: warm, wet weather wears rock away faster. Wearing rock takes carbon dioxide out of the air, and that cools the Earth over about a million years."
    ],
    "perspectives": [],
-   "art": "Two loops of arrows side by side, one drawn as a see-saw settling level, the other as a snowball growing as it rolls downhill."
+   "art": "Two loops of arrows side by side, one drawn as a see-saw settling level, the other as a snowball growing as it rolls downhill.",
+   "tier": "rec"
   },
   {
    "concept": "The Gaia hypothesis",
@@ -269,7 +277,8 @@
      "explanation": "Scientists from four international research programmes agreed on this statement: the Earth behaves as a single, self-regulating system made of physical, chemical, biological and human parts. They did not say the system is sure to stay good for us."
     }
    ],
-   "art": "A round table with six chairs, each with a name card, and a globe in the middle of the table."
+   "art": "A round table with six chairs, each with a name card, and a globe in the middle of the table.",
+   "tier": "rec"
   },
   {
    "concept": "The Daisy Planet: what a model can show, and what it cannot",
@@ -290,7 +299,8 @@
      "explanation": "The model was built so that what is good for each daisy is also good for the planet. On the real Earth the two often differ. So the model shows that regulation is possible, not that it is likely."
     }
    ],
-   "art": "A small grey planet covered in patches of dark daisies and pale daisies, under a large yellow Sun."
+   "art": "A small grey planet covered in patches of dark daisies and pale daisies, under a large yellow Sun.",
+   "tier": "rec"
   },
   {
    "concept": "Is the Earth alive?",
@@ -319,7 +329,8 @@
      "explanation": "The Earth is a mother, and living beings are her children. Many communities across India treat a hill, a river or a grove as a living someone, and protect them for that reason."
     }
    ],
-   "art": "The Earth with a faint outline of a heartbeat line across it, and a question mark."
+   "art": "The Earth with a faint outline of a heartbeat line across it, and a question mark.",
+   "tier": "opt"
   },
   {
    "concept": "People in the biosphere",
@@ -331,7 +342,8 @@
     "When a forest in the Western Ghats is cut, one hornbill loses her nest tree. Farms far to the east may also lose some of their rain."
    ],
    "perspectives": [],
-   "art": "A line graph of carbon dioxide in the air rising steeply, drawn over a faint picture of chimneys on one side and a forest on the other."
+   "art": "A line graph of carbon dioxide in the air rising steeply, drawn over a faint picture of chimneys on one side and a forest on the other.",
+   "tier": "rec"
   }
  ],
  "agreed": [

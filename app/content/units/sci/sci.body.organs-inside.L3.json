@@ -157,7 +157,8 @@
    ],
    "perspectives": [],
    "art": "A brick, a brick wall and a kitchen room side by side, next to a cell, a strip of muscle and a heart.",
-   "context": "This card explains the main word of the whole unit: organ."
+   "context": "This card explains the main word of the whole unit: organ.",
+   "tier": "req"
   },
   {
    "concept": "The body map: where the four organs live",
@@ -171,7 +172,8 @@
    ],
    "perspectives": [],
    "art": "A child's body outline with four organs drawn in place, and dotted arrows from labels to the head, the middle of the chest, both sides of the chest and the upper left belly.",
-   "context": "This card shows where the heart, lungs, stomach and brain sit in your body."
+   "context": "This card shows where the heart, lungs, stomach and brain sit in your body.",
+   "tier": "req"
   },
   {
    "concept": "The heart: a pump that never rests",
@@ -185,7 +187,8 @@
    ],
    "perspectives": [],
    "art": "A fist-sized heart in the middle of a chest outline, tipped slightly left, with red arrows showing blood going out to the head, arms and legs.",
-   "context": "This card is about the heart: where it is and what it does."
+   "context": "This card is about the heart: where it is and what it does.",
+   "tier": "req"
   },
   {
    "concept": "The lungs: two spongy air bags",
@@ -199,7 +202,8 @@
    ],
    "perspectives": [],
    "art": "Two pink lungs on either side of a heart, the left one with a dent, and a windpipe branching like an upside-down tree.",
-   "context": "This card is about the lungs: where they are and what they do."
+   "context": "This card is about the lungs: where they are and what they do.",
+   "tier": "req"
   },
   {
    "concept": "The stomach: a stretchy bag that churns",
@@ -213,7 +217,8 @@
    ],
    "perspectives": [],
    "art": "A J-shaped stomach under the left ribs, with arrows showing its walls squeezing and food pieces breaking into soup.",
-   "context": "This card is about the stomach: where it is and what it does."
+   "context": "This card is about the stomach: where it is and what it does.",
+   "tier": "req"
   },
   {
    "concept": "The brain: the body's message centre",
@@ -227,7 +232,8 @@
    ],
    "perspectives": [],
    "art": "A brain inside a head outline, with glowing threads running down the spinal cord to the hands and feet, and little message sparks moving both ways.",
-   "context": "This card is about the brain: where it is and what it does."
+   "context": "This card is about the brain: where it is and what it does.",
+   "tier": "rec"
   },
   {
    "concept": "Bones that guard the soft organs",
@@ -241,7 +247,8 @@
    ],
    "perspectives": [],
    "art": "A skull drawn as a helmet around a brain, and a rib cage drawn as a birdcage around a heart and two lungs.",
-   "context": "This card is about how bones protect the organs inside you."
+   "context": "This card is about how bones protect the organs inside you.",
+   "tier": "rec"
   },
   {
    "concept": "Organs work as a team",
@@ -255,7 +262,8 @@
    ],
    "perspectives": [],
    "art": "Four organs joined in a ring by arrows: lungs passing oxygen, stomach passing food, heart pushing blood, brain sending message sparks to all of them.",
-   "context": "This card is about how the heart, lungs, stomach and brain help each other."
+   "context": "This card is about how the heart, lungs, stomach and brain help each other.",
+   "tier": "rec"
   },
   {
    "concept": "Zoom in: every cell does a little of every job",
@@ -269,7 +277,8 @@
    ],
    "perspectives": [],
    "art": "A zoomed-in circle on a toe showing one cell, with a bean-shaped mitochondrion and a small bubble of juice inside, and tiny sensors on the outside.",
-   "context": "This card zooms in from organs to cells, the tiny living pieces organs are made of."
+   "context": "This card zooms in from organs to cells, the tiny living pieces organs are made of.",
+   "tier": "opt"
   },
   {
    "concept": "Does the gut have a mind of its own?",
@@ -295,7 +304,8 @@
     }
    ],
    "art": "A stomach and coiled intestines covered in a fine glowing net of nerves, with a dotted line of messages running up to the brain.",
-   "context": "This card is about a question scientists still argue about: how much the stomach and gut decide on their own."
+   "context": "This card is about a question scientists still argue about: how much the stomach and gut decide on their own.",
+   "tier": "opt"
   },
   {
    "concept": "Is the brain where 'you' are?",
@@ -321,7 +331,8 @@
     }
    ],
    "art": "A child looking into a mirror, with the reflection showing a glowing brain and a question mark floating where the child's thoughts would be.",
-   "context": "This card is about a big open question: is your brain the same as your mind?"
+   "context": "This card is about a big open question: is your brain the same as your mind?",
+   "tier": "rec"
   },
   {
    "concept": "Other animals, other plans",
@@ -335,7 +346,8 @@
    ],
    "perspectives": [],
    "art": "Four small panels: an octopus with three hearts glowing, a cow with a four-part stomach, a fish with gills and a swim bladder, a sponge full of holes.",
-   "context": "This card compares our organs with the organs of other animals."
+   "context": "This card compares our organs with the organs of other animals.",
+   "tier": "rec"
   },
   {
    "concept": "How we found out what is inside",
@@ -349,7 +361,8 @@
    ],
    "perspectives": [],
    "art": "A timeline strip: an Egyptian jar for a mummy's organs, an old printed anatomy drawing, an X-ray of a hand with a ring, and a modern scanner screen showing a heart.",
-   "context": "This card tells how people found out what is inside the body."
+   "context": "This card tells how people found out what is inside the body.",
+   "tier": "opt"
   },
   {
    "concept": "The frontier: growing mini-organs",
@@ -362,7 +375,8 @@
    ],
    "perspectives": [],
    "art": "A small round lab dish holding a few tiny pink blobs, with a scientist looking at them through a microscope.",
-   "context": "This card is about something scientists are just beginning to do: growing tiny organs in a lab."
+   "context": "This card is about something scientists are just beginning to do: growing tiny organs in a lab.",
+   "tier": "rec"
   }
  ],
  "agreed": [

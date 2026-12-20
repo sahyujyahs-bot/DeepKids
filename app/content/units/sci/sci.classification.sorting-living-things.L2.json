@@ -97,7 +97,8 @@
    ],
    "perspectives": [],
    "context": "This card is about the first way to sort: by what covers an animal's body.",
-   "art": "Five small boxes in a row, each holding one covering: hair, a feather, fish scales, a snail shell and a frog's wet skin."
+   "art": "Five small boxes in a row, each holding one covering: hair, a feather, fish scales, a snail shell and a frog's wet skin.",
+   "tier": "req"
   },
   {
    "concept": "Sorting animals by legs",
@@ -113,7 +114,8 @@
    ],
    "perspectives": [],
    "context": "This card is about the second way to sort: by counting legs.",
-   "art": "A row of animals from no legs to many: an earthworm, a crow, a cow, an ant, a spider and a centipede, with a number under each."
+   "art": "A row of animals from no legs to many: an earthworm, a crow, a cow, an ant, a spider and a centipede, with a number under each.",
+   "tier": "req"
   },
   {
    "concept": "Sorting animals by food",
@@ -127,7 +129,8 @@
    ],
    "perspectives": [],
    "context": "This card is about the third way to sort: by what an animal eats. Read it after the Ant Lunch experiment.",
-   "art": "Three plates: one of grass and fruit, one with a fish bone, and one with rice and a dead insect, each with an animal beside the plate."
+   "art": "Three plates: one of grass and fruit, one with a fish bone, and one with rice and a dead insect, each with an animal beside the plate.",
+   "tier": "req"
   },
   {
    "concept": "One animal, many groups",
@@ -141,7 +144,8 @@
    ],
    "perspectives": [],
    "context": "This card is about the activity Who Sits With the Hen?, where the same hen card moved to new groups each time the rule changed.",
-   "art": "A hen card in the middle, with three arrows to three groups: feathered birds, two-legged animals with a child, and animals who eat both."
+   "art": "A hen card in the middle, with three arrows to three groups: feathered birds, two-legged animals with a child, and animals who eat both.",
+   "tier": "rec"
   },
   {
    "concept": "Similar and different",
@@ -154,7 +158,8 @@
    ],
    "perspectives": [],
    "context": "This card is about comparing two animals, as in the Same and Different Hoops activity.",
-   "art": "Two overlapping hoops on a floor, a crow on one side, a hen on the other, and a feather drawn in the middle."
+   "art": "Two overlapping hoops on a floor, a crow on one side, a hen on the other, and a feather drawn in the middle.",
+   "tier": "rec"
   },
   {
    "concept": "Food groups are not always neat",
@@ -181,7 +186,11 @@
     }
    ],
    "context": "This card is about animals who do not fit the three food groups well.",
-   "art": "A red panda sitting on a branch in a misty forest, chewing a bamboo leaf."
+   "art": "A red panda sitting on a branch in a misty forest, chewing a bamboo leaf.",
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   },
   {
    "concept": "Animals choose their food",
@@ -203,7 +212,8 @@
     }
    ],
    "context": "This card is about what the ants were doing in the Ant Lunch experiment.",
-   "art": "A close-up of an ant touching a crumb of banana with her antennae."
+   "art": "A close-up of an ant touching a crumb of banana with her antennae.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -1359,7 +1369,8 @@
    ],
    "a": 1,
    "why": "The hen, the crow and the ant all eat both plant food and animal food. A cow eats only plants and a tiger eats only meat.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 6
   },
   {
    "t": "mcq",

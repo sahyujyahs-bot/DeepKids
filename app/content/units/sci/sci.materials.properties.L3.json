@@ -181,7 +181,8 @@
    ],
    "perspectives": [],
    "art": "Four panels: an eye looking at a spoon, a hand on sandpaper, an ear next to a tapped spoon, and water dripping on a cloth.",
-   "context": "This card explains the main idea of the whole unit: what a property is and how we find one out."
+   "context": "This card explains the main idea of the whole unit: what a property is and how we find one out.",
+   "tier": "req"
   },
   {
    "concept": "One material, many properties, and the job decides",
@@ -195,7 +196,8 @@
    ],
    "perspectives": [],
    "art": "A steel object in the middle with six small labels around it: hard, strong, shiny, heavy, stiff, conducts heat. Two of the labels are circled for a bridge and a different two for a cooking pot.",
-   "context": "This card is about why the same material can be right for one job and wrong for another."
+   "context": "This card is about why the same material can be right for one job and wrong for another.",
+   "tier": "req"
   },
   {
    "concept": "Hard and soft: the scratch ladder",
@@ -209,7 +211,8 @@
    ],
    "perspectives": [],
    "art": "A ladder with rungs labelled soap, chalk, fingernail, steel nail, glass, quartz, ruby and diamond, a small arrow showing which one scratches which.",
-   "context": "This card explains what 'hard' means and how to compare hardness with a scratch test."
+   "context": "This card explains what 'hard' means and how to compare hardness with a scratch test.",
+   "tier": "req"
   },
   {
    "concept": "Rigid, flexible, elastic and brittle",
@@ -223,7 +226,8 @@
    ],
    "perspectives": [],
    "art": "Four strips: a rubber band that springs back, aluminium foil that stays bent, a steel ruler that springs back, and a glass bangle that snaps.",
-   "context": "This card is about the differences between rigid, flexible, elastic and brittle."
+   "context": "This card is about the differences between rigid, flexible, elastic and brittle.",
+   "tier": "req"
   },
   {
    "concept": "Strong is not the same as hard",
@@ -237,7 +241,8 @@
    ],
    "perspectives": [],
    "art": "Three pictures: a glass tumbler shattered on a floor, a soft jute rope pulling a heavy sack, and a steel chain holding an anchor.",
-   "context": "This card clears up a common mix-up between strong and hard."
+   "context": "This card clears up a common mix-up between strong and hard.",
+   "tier": "req"
   },
   {
    "concept": "Light through things: transparent, translucent, opaque",
@@ -251,7 +256,8 @@
    ],
    "perspectives": [],
    "art": "Three torches shining on clear glass, butter paper and a steel plate, with the spot of light on a wall behind each one: sharp, blurry and none.",
-   "context": "This card explains the three light words and why thickness matters."
+   "context": "This card explains the three light words and why thickness matters.",
+   "tier": "rec"
   },
   {
    "concept": "Inside the material: why glass is clear and metal is shiny",
@@ -265,7 +271,11 @@
    ],
    "perspectives": [],
    "art": "Two magnified panels: in glass, light passing through rows of tightly held electrons; in metal, light bouncing off a crowd of free electrons moving between atoms.",
-   "context": "This card zooms inside materials to show why they look and feel the way they do."
+   "context": "This card zooms inside materials to show why they look and feel the way they do.",
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "Waterproof and absorbent",
@@ -279,7 +289,8 @@
    ],
    "perspectives": [],
    "art": "Left: a paper towel dipped in water with water climbing up it. Right: a round drop of water beading on a colocasia leaf.",
-   "context": "This card explains why some things soak up water and some do not."
+   "context": "This card explains why some things soak up water and some do not.",
+   "tier": "rec"
   },
   {
    "concept": "Surface tension: why water forms round drops",
@@ -293,7 +304,8 @@
    ],
    "perspectives": [],
    "art": "A girl in an old-fashioned kitchen bending over a tin tray of water, balancing buttons on a tiny scale, with a magnified drop of water beside her showing a stretchy skin.",
-   "context": "This card is about why water forms drops and bubbles, and about the woman who first measured it carefully."
+   "context": "This card is about why water forms drops and bubbles, and about the woman who first measured it carefully.",
+   "tier": "opt"
   },
   {
    "concept": "Conductors and insulators of heat",
@@ -307,7 +319,8 @@
    ],
    "perspectives": [],
    "art": "Two spoons in a mug of hot water: the steel one with glowing arrows running up the handle and a hand pulling back, the wooden one with no arrows.",
-   "context": "This card explains why metal feels cold and wood feels warm, even in the same room."
+   "context": "This card explains why metal feels cold and wood feels warm, even in the same room.",
+   "tier": "rec"
   },
   {
    "concept": "Float or sink",
@@ -321,7 +334,8 @@
    ],
    "perspectives": [],
    "art": "A foil ball sinking in a bowl of water and a foil boat floating beside it.",
-   "context": "This card explains why some things float, and why it is not just about being heavy."
+   "context": "This card explains why some things float, and why it is not just about being heavy.",
+   "tier": "rec"
   },
   {
    "concept": "From words to numbers: measuring a property",
@@ -335,7 +349,8 @@
    ],
    "perspectives": [],
    "art": "A trader in an Indus Valley market weighing goods with small stone cubes on a balance, next to a child reading a ruler beside a drooping strip of card.",
-   "context": "This card explains why scientists use numbers and units for properties, and how to trust a measurement."
+   "context": "This card explains why scientists use numbers and units for properties, and how to trust a measurement.",
+   "tier": "opt"
   },
   {
    "concept": "Same atoms, different properties: diamond and pencil lead",
@@ -349,7 +364,8 @@
    ],
    "perspectives": [],
    "art": "Two magnified pictures of carbon atoms: a 3D locked framework labelled diamond and flat layered sheets sliding over each other labelled graphite.",
-   "context": "This card shows how the same atoms can make very different materials, and how scientists found out."
+   "context": "This card shows how the same atoms can make very different materials, and how scientists found out.",
+   "tier": "opt"
   },
   {
    "concept": "Why a rubber band stretches and springs back",
@@ -363,7 +379,8 @@
    ],
    "perspectives": [],
    "art": "A rubber band stretched across the page, with a magnified view above showing long tangled noodle-like chains straightening out as the band is pulled.",
-   "context": "This card zooms inside a rubber band to show why it springs back."
+   "context": "This card zooms inside a rubber band to show why it springs back.",
+   "tier": "opt"
   },
   {
    "concept": "Properties change: thickness, wetness and heat",
@@ -377,7 +394,8 @@
    ],
    "perspectives": [],
    "art": "Three pairs of pictures: one sheet and a tall stack of butter paper on a torch, a dry and a damp strip of toilet paper holding different amounts of water, cold wax and warm wax.",
-   "context": "This card explains why the same material can behave differently in different conditions."
+   "context": "This card explains why the same material can behave differently in different conditions.",
+   "tier": "rec"
   },
   {
    "concept": "Which is the strongest material?",
@@ -407,7 +425,8 @@
     }
    ],
    "art": "Four small pictures in a row: a steel bridge, a spider hanging on a thread, a sheet of graphene as a chicken-wire pattern, and a neutron star with a swirl of pasta-like shapes in a cut-away.",
-   "context": "This card asks which material is the strongest of all. Scientists give different answers."
+   "context": "This card asks which material is the strongest of all. Scientists give different answers.",
+   "tier": "opt"
   },
   {
    "concept": "Materials that grow: bone, wood and shell",
@@ -421,7 +440,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away of a bone showing a lattice of hard mineral with flexible fibres, a shell with brick-like layers, and a bamboo stem cut across showing bundled fibres.",
-   "context": "This card is about living things as makers of materials."
+   "context": "This card is about living things as makers of materials.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -3820,7 +3840,8 @@
    ],
    "a": 2,
    "outcome": 6,
-   "why": "Glass is an open puzzle. Its atoms are jumbled like a liquid's but stuck like a solid's. A famous physicist called it one of the deepest unsolved problems of solid matter. The other three have been tested again and again."
+   "why": "Glass is an open puzzle. Its atoms are jumbled like a liquid's but stuck like a solid's. A famous physicist called it one of the deepest unsolved problems of solid matter. The other three have been tested again and again.",
+   "card": 7
   },
   {
    "t": "mcq",

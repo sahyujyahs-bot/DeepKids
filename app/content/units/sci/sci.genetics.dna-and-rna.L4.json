@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "That cells contain DNA and that DNA carries hereditary information has been shown by many kinds of experiment since 1944, and biologists agree on it.",
    "art": "A zoom sequence: a child's hand, a patch of skin, one cell with a round nucleus, and a thread of DNA coiled inside the nucleus.",
-   "context": "This card says what DNA is and where DNA is found, before the lesson looks at DNA's shape."
+   "context": "This card says what DNA is and where DNA is found, before the lesson looks at DNA's shape.",
+   "tier": "req"
   },
   {
    "concept": "DNA has the shape of a twisted ladder, called a double helix",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "The double helix was proposed in 1953 and has since been confirmed by many methods, including microscopes that image single molecules.",
    "art": "A rope ladder being twisted by two hands, and beside it a neat drawing of a double helix with the two strands in one colour and the rungs in four colours.",
-   "context": "This card describes the shape of DNA in plain words: a ladder with a twist."
+   "context": "This card describes the shape of DNA in plain words: a ladder with a twist.",
+   "tier": "req"
   },
   {
    "concept": "The rungs are made of four bases, which we write as A, T, G and C",
@@ -63,7 +65,8 @@
    "perspectives": [],
    "one_view": "The four bases and their chemical structures have been known since the early 1900s and are not in question.",
    "art": "One strand of DNA shown as a chain of sugar and phosphate beads, with four differently shaped coloured tiles sticking out sideways, labelled A, T, G and C.",
-   "context": "This card names the four bases and shows that the information in DNA lies in their order."
+   "context": "This card names the four bases and shows that the information in DNA lies in their order.",
+   "tier": "req"
   },
   {
    "concept": "The pairing rule: A always pairs with T, and G always pairs with C",
@@ -77,7 +80,8 @@
    "perspectives": [],
    "one_view": "The pairing rule follows from the measured shapes of the bases and has been confirmed in every DNA ever examined.",
    "art": "Four jigsaw-like tiles: a large A fitting a small T, and a large G fitting a small C, with a crossed-out attempt to fit A to C.",
-   "context": "This card gives the one rule the rest of the lesson depends on: which base pairs with which."
+   "context": "This card gives the one rule the rest of the lesson depends on: which base pairs with which.",
+   "tier": "req"
   },
   {
    "concept": "Copying: the ladder unzips, and each half rebuilds the other half",
@@ -91,7 +95,8 @@
    "perspectives": [],
    "one_view": "This way of copying was predicted from the structure in 1953 and confirmed by experiment in 1958. Biologists agree on it.",
    "art": "A ladder opening like a zip from the top, with loose coloured bases moving in to pair with each exposed strand, and two finished ladders at the bottom each with one dark old strand and one light new strand.",
-   "context": "This card explains what your paper ladder showed: half a ladder is enough to rebuild the whole."
+   "context": "This card explains what your paper ladder showed: half a ladder is enough to rebuild the whole.",
+   "tier": "req"
   },
   {
    "concept": "The DNA in one human cell is about two metres long and holds roughly 600 crore base pairs",
@@ -105,7 +110,8 @@
    "perspectives": [],
    "one_view": "These lengths and counts come from direct reading of DNA and are agreed.",
    "art": "A child holding a two-metre measuring tape stretched from floor to above their head, with an arrow from the tape into a tiny dot labelled 'nucleus of one cell'.",
-   "context": "This card gives the size of the task: how much DNA a single cell holds and must copy."
+   "context": "This card gives the size of the task: how much DNA a single cell holds and must copy.",
+   "tier": "opt"
   },
   {
    "concept": "DNA is packed into chromosomes, and having more DNA does not make a being 'higher'",
@@ -127,7 +133,8 @@
     }
    ],
    "art": "A thread being wound round a row of small spools and then coiled into a thick X-shaped chromosome, beside a small chart comparing the DNA amounts of a human, an onion and a mountain plant.",
-   "context": "This card shows how so much DNA is packed, and breaks the idea that humans have the most or the best DNA."
+   "context": "This card shows how so much DNA is packed, and breaks the idea that humans have the most or the best DNA.",
+   "tier": "opt"
   },
   {
    "concept": "What is a gene? A useful word with no single agreed definition",
@@ -157,7 +164,8 @@
     }
    ],
    "art": "A long strip of DNA with several stretches highlighted, some overlapping, some far apart but joined by dotted lines, and a label 'gene?' with a question mark.",
-   "context": "This card introduces the word 'gene' and says honestly that science uses it without one final definition."
+   "context": "This card introduces the word 'gene' and says honestly that science uses it without one final definition.",
+   "tier": "opt"
   },
   {
    "concept": "Proteins do most of the work in a cell, and each is a chain folded into a shape",
@@ -171,7 +179,8 @@
    "perspectives": [],
    "one_view": "What proteins are and what they do has been established by a century of biochemistry.",
    "art": "A string of 20 differently coloured beads folding up into a compact knot, with three finished shapes beside it labelled hair, oxygen carrier and enzyme.",
-   "context": "This card introduces proteins, the molecules that the information in DNA is mostly used to make."
+   "context": "This card introduces proteins, the molecules that the information in DNA is mostly used to make.",
+   "tier": "req"
   },
   {
    "concept": "RNA carries a working copy of a gene out of the nucleus",
@@ -185,7 +194,8 @@
    "perspectives": [],
    "one_view": "Messenger RNA was demonstrated in 1961 by several teams, and its role is agreed.",
    "art": "A nucleus with DNA opened at one small spot, a single wavy strand of RNA being built there and slipping out through a pore into the rest of the cell.",
-   "context": "This card introduces RNA and shows how the information in a gene leaves the nucleus without the DNA leaving."
+   "context": "This card introduces RNA and shows how the information in a gene leaves the nucleus without the DNA leaving.",
+   "tier": "req"
   },
   {
    "concept": "Three bases stand for one amino acid: the genetic code, and Har Gobind Khorana's part in reading it",
@@ -199,7 +209,8 @@
    "perspectives": [],
    "one_view": "The genetic code has been fully worked out since the mid-1960s and confirmed countless times.",
    "art": "A strand of RNA with its bases bracketed in threes, each bracket pointing to a differently coloured bead, and the beads joining into a chain.",
-   "context": "This card explains how a cell turns an order of bases into an order of amino acids. It credits the Indian-born scientist who helped read the code."
+   "context": "This card explains how a cell turns an order of bases into an order of amino acids. It credits the Indian-born scientist who helped read the code.",
+   "tier": "req"
   },
   {
    "concept": "The ribosome builds the protein, and Venki Ramakrishnan helped show how",
@@ -213,7 +224,8 @@
    "perspectives": [],
    "one_view": "The structure and working of the ribosome have been determined atom by atom and are agreed.",
    "art": "A two-part blob gripping a strand of RNA, small L-shaped molecules arriving with beads attached, and a growing chain of beads coming out of the top.",
-   "context": "This card shows where proteins are actually put together, and credits a scientist born in Tamil Nadu."
+   "context": "This card shows where proteins are actually put together, and credits a scientist born in Tamil Nadu.",
+   "tier": "opt"
   },
   {
    "concept": "Nearly all life on Earth uses the same genetic code",
@@ -228,7 +240,8 @@
    "perspectives": [],
    "one_view": "The near-universal code is an observed fact. That it points to shared ancestry is accepted by biologists. Why this particular code arose is not known.",
    "art": "A bacterium, a paddy plant, a tiger and a child in a row, each holding the same small code table, joined at the bottom by branches of one tree.",
-   "context": "This card shows that the way of reading DNA is shared across all life, which points to common ancestors."
+   "context": "This card shows that the way of reading DNA is shared across all life, which points to common ancestors.",
+   "tier": "opt"
   },
   {
    "concept": "'Code', 'letters', 'instructions' and 'blueprint' are comparisons, and each one breaks somewhere",
@@ -258,7 +271,8 @@
     }
    ],
    "art": "A DNA helix in the centre with four thought bubbles around it showing a book, a blueprint of a house, a recipe card and a set of organ pipes, each with a small crack drawn across it.",
-   "context": "This card says plainly that the everyday words for DNA are comparisons, and shows where each stops being true."
+   "context": "This card says plainly that the everyday words for DNA are comparisons, and shows where each stops being true.",
+   "tier": "rec"
   },
   {
    "concept": "Every cell in a body has the same DNA and uses different parts of it",
@@ -272,7 +286,8 @@
    "perspectives": [],
    "one_view": "That cells of one body share DNA and differ in gene use is firmly established. How far switch settings can pass from parent to child is debated and is covered under the views that challenge.",
    "art": "Two very different cells, a branching nerve cell and a flat skin cell, each with the same row of DNA switches inside, but with different switches lit.",
-   "context": "This card answers a puzzle: how cells with identical DNA become so different from one another."
+   "context": "This card answers a puzzle: how cells with identical DNA become so different from one another.",
+   "tier": "rec"
   },
   {
    "concept": "Heredity: DNA is passed on, and DNA alone does not settle who anyone becomes",
@@ -295,7 +310,8 @@
     }
    ],
    "art": "Two seedlings grown from cuttings of one plant, one in a sunny pot and one in a shaded pot, looking clearly different, with the same small DNA symbol on each pot.",
-   "context": "This card explains what passes from one generation to the next, and why DNA is not destiny."
+   "context": "This card explains what passes from one generation to the next, and why DNA is not destiny.",
+   "tier": "opt"
   },
   {
    "concept": "Copying mistakes happen, and most do nothing",
@@ -309,7 +325,8 @@
    "perspectives": [],
    "one_view": "The rate and effects of mutations have been measured directly by reading the DNA of parents and children. The words 'mistake' and 'error' are ours. To the living world, these changes are simply a source of variety.",
    "art": "Two rows of bases, identical except for one highlighted base, and below them a round red blood cell beside a curved one.",
-   "context": "This card explains how DNA changes, using an example that matters to many families in India."
+   "context": "This card explains how DNA changes, using an example that matters to many families in India.",
+   "tier": "rec"
   },
   {
    "concept": "All humans share almost all their DNA, and DNA gives no ground for ranking people",
@@ -323,7 +340,8 @@
    "perspectives": [],
    "one_view": "The measurements of human genetic variation have been repeated with far more data and give the same answer. Geneticists agree that human populations cannot be ranked by their DNA.",
    "art": "A crowd of children of many appearances standing together, with a bar above them almost wholly one colour labelled 'the same' and a thin sliver at the end labelled 'differs'.",
-   "context": "This card states clearly what DNA shows about human sameness, and that DNA supports no hierarchy of people."
+   "context": "This card states clearly what DNA shows about human sameness, and that DNA supports no hierarchy of people.",
+   "tier": "rec"
   },
   {
    "concept": "Photo 51: how Rosalind Franklin and Raymond Gosling caught the shape of DNA",
@@ -337,7 +355,11 @@
    "perspectives": [],
    "one_view": "What Photo 51 shows and who took it are matters of record. The argument is about what happened next, in the following card.",
    "art": "A dark square photograph with a cross of smudges forming an X, beside a sketch of an X-ray beam passing through a thin fibre onto a film.",
-   "context": "This card tells how the shape of DNA was first captured, and what the famous photograph actually shows."
+   "context": "This card tells how the shape of DNA was first captured, and what the famous photograph actually shows.",
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   },
   {
    "concept": "Who found the double helix? Four names, one prize and a long argument about credit",
@@ -363,7 +385,8 @@
     }
    ],
    "art": "A tall metal-and-card model of the double helix on a table, with four portraits around it of equal size: a woman and three men, and a fifth smaller portrait of a young student.",
-   "context": "This card tells how the model was built from Franklin's results, and gives the different views on how credit should be shared."
+   "context": "This card tells how the model was built from Franklin's results, and gives the different views on how credit should be shared.",
+   "tier": "opt"
   },
   {
    "concept": "RNA can do work as well as carry information, which may be a clue to how life began",
@@ -385,7 +408,8 @@
     }
    ],
    "art": "A single RNA strand folded into a compact shape cutting another strand, beside a faint drawing of a hot vent on a dark sea floor with a question mark.",
-   "context": "This card shows that RNA is more than a messenger, and gives one leading idea, not yet proved, about the first life."
+   "context": "This card shows that RNA is more than a messenger, and gives one leading idea, not yet proved, about the first life.",
+   "tier": "opt"
   },
   {
    "concept": "Viruses carry DNA or RNA, and whether they are alive is an open question",
@@ -411,7 +435,8 @@
     }
    ],
    "art": "A tiny spiky ball landing on the surface of a much larger cell, and inside the cell many copies of the spiky ball being assembled.",
-   "context": "This card places viruses in the story of DNA and RNA, and says honestly that science has no agreed line between living and not living."
+   "context": "This card places viruses in the story of DNA and RNA, and says honestly that science has no agreed line between living and not living.",
+   "tier": "opt"
   },
   {
    "concept": "People can now read and change DNA, and must decide how far to go",
@@ -437,7 +462,8 @@
     }
    ],
    "art": "A pair of molecular scissors poised at one rung of a DNA ladder, and beside it a balance scale with a medicine bottle on one side and a question mark on the other.",
-   "context": "This card brings the story to today: we can read and change DNA, and people disagree about what should be done with that power."
+   "context": "This card brings the story to today: we can read and change DNA, and people disagree about what should be done with that power.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -2118,7 +2144,8 @@
    ],
    "a": 2,
    "why": "The photograph is a pattern of smudges. A helix scatters X-rays into such a pattern, and the spacing shows the width and the turn. A light microscope cannot see DNA.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 19
   },
   {
    "t": "mcq",

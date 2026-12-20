@@ -126,7 +126,8 @@
     "Indian packets show kilocalories. Packets from some other countries show kilojoules, and one kilocalorie is about 4.2 kilojoules."
    ],
    "perspectives": [],
-   "art": "A groundnut flame under a tumbler of water, with arrows showing some heat going into the water and most heat escaping into the air."
+   "art": "A groundnut flame under a tumbler of water, with arrows showing some heat going into the water and most heat escaping into the air.",
+   "tier": "req"
   },
   {
    "concept": "Three jobs: energy-giving, body-building and protective",
@@ -139,7 +140,8 @@
     "A mango is called a protective food for its vitamins A and C, and it also gives plenty of energy as sugar."
    ],
    "perspectives": [],
-   "art": "Three circles overlapping like a Venn diagram, labelled energy, building and protection, with groundnuts, milk and rice placed where the circles meet."
+   "art": "Three circles overlapping like a Venn diagram, labelled energy, building and protection, with groundnuts, milk and rice placed where the circles meet.",
+   "tier": "req"
   },
   {
    "concept": "Carbohydrates and fats: the fuel foods, and why fat holds more",
@@ -152,7 +154,8 @@
     "Migrating birds store fat before a long flight because a gram of fat holds more energy than a gram of anything else they can carry."
    ],
    "perspectives": [],
-   "art": "Two bars side by side, one for 100 grams of rice at 350 kilocalories and one for 100 grams of ghee at 900, with the gram weights drawn as equal heaps."
+   "art": "Two bars side by side, one for 100 grams of rice at 350 kilocalories and one for 100 grams of ghee at 900, with the gram weights drawn as equal heaps.",
+   "tier": "req"
   },
   {
    "concept": "Protein: building first, fuel when needed",
@@ -165,7 +168,8 @@
     "Protein from the egg white you eat is taken apart and rebuilt as the muscle in your leg."
    ],
    "perspectives": [],
-   "art": "A chain of coloured beads for a protein, with a bowl of rice supplying red beads and a bowl of dal supplying blue beads."
+   "art": "A chain of coloured beads for a protein, with a bowl of rice supplying red beads and a bowl of dal supplying blue beads.",
+   "tier": "req"
   },
   {
    "concept": "Protective foods: vitamins, minerals and fibre",
@@ -178,7 +182,8 @@
     "Ragi holds about 340 milligrams of calcium in 100 grams, and the same weight of milk holds about 120."
    ],
    "perspectives": [],
-   "art": "A row of fruit, vegetables and ragi, each with a small label showing the vitamin or mineral it gives, in a bright rainbow arc."
+   "art": "A row of fruit, vegetables and ragi, each with a small label showing the vitamin or mineral it gives, in a bright rainbow arc.",
+   "tier": "rec"
   },
   {
    "concept": "How your body burns food: respiration",
@@ -191,7 +196,8 @@
     "Yeast in dough get energy from sugar without oxygen, by fermenting it. They get less energy from the same sugar and make gas and alcohol instead."
    ],
    "perspectives": [],
-   "art": "A flame on the left and a cell on the right, both with sugar and oxygen going in and carbon dioxide, water and heat coming out, the cell drawn with many small steps."
+   "art": "A flame on the left and a cell on the right, both with sugar and oxygen going in and carbon dioxide, water and heat coming out, the cell drawn with many small steps.",
+   "tier": "rec"
   },
   {
    "concept": "Water in food: why energy is counted per 100 grams",
@@ -204,7 +210,8 @@
     "A hiker who carries dry food, such as chikki and groundnuts, carries much more energy in the same pack than one who carries idli."
    ],
    "perspectives": [],
-   "art": "A small scoop of raw rice beside a big pot of cooked rice, both labelled with the same total energy."
+   "art": "A small scoop of raw rice beside a big pot of cooked rice, both labelled with the same total energy.",
+   "tier": "rec"
   },
   {
    "concept": "Reading a food label",
@@ -217,7 +224,8 @@
     "'Sodium' is not salt. To find the salt, multiply the sodium by about two and a half."
    ],
    "perspectives": [],
-   "art": "The back of a biscuit packet with arrows pointing to the per 100 gram column, the servings line, the ingredient list, the green dot and the date."
+   "art": "The back of a biscuit packet with arrows pointing to the per 100 gram column, the servings line, the ingredient list, the green dot and the date.",
+   "tier": "rec"
   },
   {
    "concept": "Sugar hides under many names",
@@ -230,7 +238,8 @@
     "Honey, jaggery and sugar all give about 3 to 4 kilocalories in each gram."
    ],
    "perspectives": [],
-   "art": "Five teaspoons of sugar lined up in front of a small juice carton, with a list of sugar names on a card beside them."
+   "art": "Five teaspoons of sugar lined up in front of a small juice carton, with a list of sugar names on a card beside them.",
+   "tier": "opt"
   },
   {
    "concept": "Where a label's calorie number comes from, and how exact it is",
@@ -252,7 +261,8 @@
      "explanation": "Bodies differ in how much of a food they take in. Gut bacteria, how the food was chopped and cooked, and a person's own digestion can all change the answer. The number on a label may be right on average and wrong for you."
     }
    ],
-   "art": "A packet with a number 570 on it, and three different people eating the same food, with three slightly different numbers floating over them."
+   "art": "A packet with a number 570 on it, and three different people eating the same food, with three slightly different numbers floating over them.",
+   "tier": "rec"
   },
   {
    "concept": "Is the processing the problem, or the nutrients?",
@@ -274,7 +284,8 @@
      "explanation": "Processing is not one thing. What matters is the amount of sugar, salt, fat and fibre in a food, and a fair rule should look at those, as well as at how a food was made."
     }
    ],
-   "art": "Two plates with the same energy: a plate of boiled groundnuts and fruit, and a plate of packet snacks, with two children eating at different speeds."
+   "art": "Two plates with the same energy: a plate of boiled groundnuts and fruit, and a plate of packet snacks, with two children eating at different speeds.",
+   "tier": "opt"
   },
   {
    "concept": "How much energy does a child need?",
@@ -287,7 +298,8 @@
     "A packet that says 'based on a 2,000 kilocalorie diet' uses an adult number, so a child's share of each nutrient is usually different."
    ],
    "perspectives": [],
-   "art": "Two children, one running and one reading, each with a small bar showing different energy needs for the same day."
+   "art": "Two children, one running and one reading, each with a small bar showing different energy needs for the same day.",
+   "tier": "opt"
   }
  ],
  "agreed": [

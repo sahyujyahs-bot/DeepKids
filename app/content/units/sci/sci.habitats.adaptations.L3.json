@@ -168,7 +168,8 @@
    ],
    "perspectives": [],
    "art": "Four panels, each with a problem and an answer: a dry desert and a fat cactus, a snowy rock and a furry snow leopard, a pond and a duck's webbed foot, a dark cave and a pale fish with no eyes.",
-   "context": "What is an adaptation? This card explains the word, and how to understand any adaptation by asking about the living thing's problem first."
+   "context": "What is an adaptation? This card explains the word, and how to understand any adaptation by asking about the living thing's problem first.",
+   "tier": "req"
   },
   {
    "concept": "Keeping water in a hot, dry place: plants",
@@ -182,7 +183,8 @@
    ],
    "perspectives": [],
    "art": "A fat, round cactus with spines next to a broad, thin banana leaf, with small arrows of water vapour leaving the banana leaf from all over, and only a few leaving the cactus.",
-   "context": "How do plants in deserts keep their water? This card explains, using shape, a waxy coat and tiny holes in the leaves."
+   "context": "How do plants in deserts keep their water? This card explains, using shape, a waxy coat and tiny holes in the leaves.",
+   "tier": "req"
   },
   {
    "concept": "Keeping cool and saving water: desert animals",
@@ -196,7 +198,8 @@
    ],
    "perspectives": [],
    "art": "A camel lying in the sand at noon, a fennec fox with huge ears in the shade of a bush, and a cut-away of a cool burrow under the dunes with a gerbil inside.",
-   "context": "How do animals live in the heat of a desert, with little water? This card explains how the camel, the desert fox and burrowing animals do it."
+   "context": "How do animals live in the heat of a desert, with little water? This card explains how the camel, the desert fox and burrowing animals do it.",
+   "tier": "req"
   },
   {
    "concept": "Keeping warm in the cold",
@@ -210,7 +213,8 @@
    ],
    "perspectives": [],
    "art": "A snow leopard asleep on a snowy rock with their long thick tail wrapped round their face, and behind them a crowd of emperor penguins huddled in a blizzard.",
-   "context": "How do animals keep warm in icy places? This card explains fur, fat, small ears, curling up and huddling."
+   "context": "How do animals keep warm in icy places? This card explains fur, fat, small ears, curling up and huddling.",
+   "tier": "req"
   },
   {
    "concept": "Living through freezing",
@@ -223,7 +227,8 @@
    ],
    "perspectives": [],
    "art": "A frozen frog lying under fallen leaves in snow, and next to them the same frog in spring sunshine, hopping away.",
-   "context": "Can a living thing freeze and still live? This card is about frogs that freeze solid, and plants that hug the ground."
+   "context": "Can a living thing freeze and still live? This card is about frogs that freeze solid, and plants that hug the ground.",
+   "tier": "opt"
   },
   {
    "concept": "Suited to life in water",
@@ -237,7 +242,8 @@
    ],
    "perspectives": [],
    "art": "Under water: a streamlined fish with their fins, a duck's webbed foot paddling, a cut lotus stem showing its holes, and mangrove roots poking up from the mud.",
-   "context": "How are living things suited to water? This card explains gills, fins, webbed feet, oily feathers and air-filled plants."
+   "context": "How are living things suited to water? This card explains gills, fins, webbed feet, oily feathers and air-filled plants.",
+   "tier": "rec"
   },
   {
    "concept": "Living in the dark",
@@ -251,7 +257,8 @@
    ],
    "perspectives": [],
    "art": "A night scene: a slender loris with huge eyes on a branch, an owl turning their head, a cat's eyes shining in a torch beam, and a bat sending out sound waves towards a moth.",
-   "context": "How do animals find their way and their food in the dark? This card explains big eyes, eyeshine, whiskers and echolocation."
+   "context": "How do animals find their way and their food in the dark? This card explains big eyes, eyeshine, whiskers and echolocation.",
+   "tier": "rec"
   },
   {
    "concept": "Cave fish: why did they lose their eyes?",
@@ -277,7 +284,8 @@
     }
    ],
    "art": "Two fish side by side: a silvery river fish with big eyes, and a pale pink cave fish with no eyes, in a dark cave pool.",
-   "context": "Fish that live in dark caves often have no eyes. This card is about why, which scientists still discuss."
+   "context": "Fish that live in dark caves often have no eyes. This card is about why, which scientists still discuss.",
+   "tier": "rec"
   },
   {
    "concept": "Where do adaptations come from?",
@@ -303,7 +311,8 @@
     }
    ],
    "art": "A family tree of camels going back many generations, each one a little different, with the hot sun above them all.",
-   "context": "How did camels, cactuses and snow leopards come to be suited to their homes? This card gives the main answers people have given."
+   "context": "How did camels, cactuses and snow leopards come to be suited to their homes? This card gives the main answers people have given.",
+   "tier": "rec"
   },
   {
    "concept": "The same problem, the same answer",
@@ -316,7 +325,8 @@
    ],
    "perspectives": [],
    "art": "A cactus and a spiny euphorbia standing side by side, and below them a shark and a dolphin swimming in the same direction with the same shape.",
-   "context": "Why do living things that are not related sometimes look alike? This card explains that the same problem can lead to the same answer."
+   "context": "Why do living things that are not related sometimes look alike? This card explains that the same problem can lead to the same answer.",
+   "tier": "opt"
   },
   {
    "concept": "Every adaptation has a cost",
@@ -329,7 +339,8 @@
    ],
    "perspectives": [],
    "art": "A yak looking hot and unhappy on a sunny plain, next to the same yak happy on a snowy mountain.",
-   "context": "Is there a living thing that is suited to everywhere? This card explains why each adaptation fits one place and costs something."
+   "context": "Is there a living thing that is suited to everywhere? This card explains why each adaptation fits one place and costs something.",
+   "tier": "rec"
   },
   {
    "concept": "People adapt mostly with what they make",
@@ -342,7 +353,8 @@
    ],
    "perspectives": [],
    "art": "Three homes side by side: a flat-roofed Ladakhi house with a sunny window, a thick-walled mud hut with a thatched roof in the Thar, and a steep tiled roof in rainy Kerala.",
-   "context": "How do people live in hot, cold and wet places? This card explains how we mostly adapt with what we make."
+   "context": "How do people live in hot, cold and wet places? This card explains how we mostly adapt with what we make.",
+   "tier": "opt"
   }
  ],
  "agreed": [

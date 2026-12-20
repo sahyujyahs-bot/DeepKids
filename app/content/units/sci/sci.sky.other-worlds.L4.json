@@ -33,7 +33,8 @@
    "perspectives": [],
    "one_view": "That stars are distant suns, and how far the near ones are, has been measured directly and is agreed.",
    "art": "The Sun with its planets on the left, a long dotted line marked 4.2 light-years, and a small red star with one planet on the right.",
-   "context": "This card says what an exoplanet is and introduces the light-year, the measure for distances to stars."
+   "context": "This card says what an exoplanet is and introduces the light-year, the measure for distances to stars.",
+   "tier": "req"
   },
   {
    "concept": "People argued about other worlds for two thousand years before anyone found one",
@@ -59,7 +60,8 @@
     }
    ],
    "art": "Three old manuscripts side by side, Indian palm leaf, Greek scroll and Persian book, each with a small drawing of many suns or of one Earth at the centre.",
-   "context": "This card shows that the idea of many worlds is ancient and was argued both ways, long before it could be tested."
+   "context": "This card shows that the idea of many worlds is ancient and was argued both ways, long before it could be tested.",
+   "tier": "opt"
   },
   {
    "concept": "A planet is hidden in its star's glare",
@@ -73,7 +75,8 @@
    "perspectives": [],
    "one_view": "How much light a planet reflects compared with its star is worked out from measured sizes and distances and is agreed.",
    "art": "A blazing lighthouse lamp with a tiny firefly on its rim, seen from a far hill at night.",
-   "context": "This card explains why almost no exoplanet has been seen directly, which is why astronomers watch the star instead."
+   "context": "This card explains why almost no exoplanet has been seen directly, which is why astronomers watch the star instead.",
+   "tier": "req"
   },
   {
    "concept": "A star and its planet both go round a shared balance point",
@@ -95,7 +98,8 @@
     }
    ],
    "art": "A large star and a small planet on opposite sides of a marked balance point, the planet's path a big circle and the star's path a small circle around the same point.",
-   "context": "This card shows that a star with a planet cannot sit still, which is the key to finding planets we cannot see."
+   "context": "This card shows that a star with a planet cannot sit still, which is the key to finding planets we cannot see.",
+   "tier": "req"
   },
   {
    "concept": "The wobble method: a star's changing colour gives away a planet",
@@ -117,7 +121,8 @@
     }
    ],
    "art": "A star making a small circle, with its light drawn as waves squeezed bluer on the side coming towards a telescope and stretched redder on the side going away.",
-   "context": "This card explains how the first planet round a Sun-like star was found from its star's wobble in 1995."
+   "context": "This card explains how the first planet round a Sun-like star was found from its star's wobble in 1995.",
+   "tier": "req"
   },
   {
    "concept": "The dip method: a planet crossing its star blocks a little of the light",
@@ -131,7 +136,8 @@
    "perspectives": [],
    "one_view": "The dip method is plain geometry, and thousands of dips have been confirmed by other methods.",
    "art": "A star with a small dark dot crossing its face, and below it a graph of brightness against time with a flat line and a shallow, flat-bottomed dip.",
-   "context": "This card explains the dip method, which has found most of the planets known today."
+   "context": "This card explains the dip method, which has found most of the planets known today.",
+   "tier": "req"
   },
   {
    "concept": "Width from the dip and mass from the wobble together tell rock from gas",
@@ -145,7 +151,8 @@
    "perspectives": [],
    "one_view": "Density from mass and width is ordinary measurement. What the inside of each planet is really like is less certain and is studied with models.",
    "art": "Two planets on a balance scale and against a measuring ruler: a small one that weighs a lot labelled rock, and a wide one that weighs little labelled gas.",
-   "context": "This card shows how astronomers tell a rocky world from a gas world they have never seen."
+   "context": "This card shows how astronomers tell a rocky world from a gas world they have never seen.",
+   "tier": "req"
   },
   {
    "concept": "India finds planets too, from Mount Abu",
@@ -159,7 +166,8 @@
    "perspectives": [],
    "one_view": "These discoveries and names are a matter of published record.",
    "art": "A telescope dome on a rocky hilltop at Mount Abu at night, with a thin beam of starlight entering and a rainbow strip with dark lines beside it.",
-   "context": "This card tells of the planet weighed from Mount Abu and the star named after Bibha Chowdhuri."
+   "context": "This card tells of the planet weighed from Mount Abu and the star named after Bibha Chowdhuri.",
+   "tier": "opt"
   },
   {
    "concept": "The first surprise: giant planets right beside their stars",
@@ -181,7 +189,8 @@
     }
    ],
    "art": "Our solar system's layout on top, with small planets near and giants far, and below it a star with a giant planet hugging it closely.",
-   "context": "This card tells how the first planets found overturned the expectation that every planet family looks like ours."
+   "context": "This card tells how the first planets found overturned the expectation that every planet family looks like ours.",
+   "tier": "opt"
   },
   {
    "concept": "The second surprise: the most common kind of planet is missing from our solar system",
@@ -203,7 +212,8 @@
     }
    ],
    "art": "A row of planets by size from Earth to Neptune, with the middle sizes drawn in bright colour and labelled 'most common', and an empty outlined gap where our solar system has none.",
-   "context": "This card explains why nobody yet knows whether our solar system is ordinary or odd."
+   "context": "This card explains why nobody yet knows whether our solar system is ordinary or odd.",
+   "tier": "rec"
   },
   {
    "concept": "What counts as a planet? Astronomers have a working rule and no final one",
@@ -225,7 +235,8 @@
     }
    ],
    "art": "A line of bodies from Earth to Jupiter to a brown dwarf to a small star, with a dotted line marked '13 Jupiters' and a lone planet drifting in the dark apart from them.",
-   "context": "This card shows that the word 'planet' has only a working definition once we look beyond our own solar system."
+   "context": "This card shows that the word 'planet' has only a working definition once we look beyond our own solar system.",
+   "tier": "opt"
   },
   {
    "concept": "What does life need? We know only one example, life on Earth",
@@ -247,7 +258,11 @@
     }
    ],
    "art": "A drop of water in the middle with arrows to a bacterium, a leaf and a fish, and a second, greyed-out drop labelled 'methane?' with a question mark.",
-   "context": "This card says plainly that life has no final definition, and explains why the search for living worlds begins with liquid water."
+   "context": "This card says plainly that life has no final definition, and explains why the search for living worlds begins with liquid water.",
+   "tier": "opt",
+   "quiz": [
+    12
+   ]
   },
   {
    "concept": "The Goldilocks zone is the band of distances where a planet's water could be liquid",
@@ -269,7 +284,8 @@
     }
    ],
    "art": "The Sun with a green ring-shaped band around it, Venus inside the band's inner edge, Earth just within it and Mars near its fuzzy outer edge.",
-   "context": "This card defines the Goldilocks zone and shows that even for our own Sun its edges are estimates."
+   "context": "This card defines the Goldilocks zone and shows that even for our own Sun its edges are estimates.",
+   "tier": "req"
   },
   {
    "concept": "A dim star's zone is close in, and a bright star's zone is far out",
@@ -283,7 +299,8 @@
    "perspectives": [],
    "one_view": "That the zone's distance scales with the star's brightness follows directly from how light spreads, and is agreed.",
    "art": "Three stars in a row, a small red one, a yellow one and a large white one, each with a green band drawn round it, close in for the red and far out for the white.",
-   "context": "This card shows that 'the right distance' is different for every star."
+   "context": "This card shows that 'the right distance' is different for every star.",
+   "tier": "rec"
   },
   {
    "concept": "The zone is not enough: air decides the temperature",
@@ -297,7 +314,8 @@
    "perspectives": [],
    "one_view": "The temperatures of Venus, the Earth and Mars and the part their air plays are measured and agreed.",
    "art": "Venus, Earth and Mars in a row, each wrapped in a blanket of different thickness, with thermometers reading 465, 15 and minus 60 degrees Celsius.",
-   "context": "This card shows why being in the Goldilocks zone does not by itself make a planet's surface the right temperature."
+   "context": "This card shows why being in the Goldilocks zone does not by itself make a planet's surface the right temperature.",
+   "tier": "rec"
   },
   {
    "concept": "Size matters too: the Moon is in the zone and has no seas",
@@ -311,7 +329,8 @@
    "perspectives": [],
    "one_view": "That small bodies lose their air is well understood and is seen across our solar system.",
    "art": "The Earth and the Moon side by side at the same distance from the Sun, the Earth with a blue layer of air and seas, the Moon bare and grey, with small arrows showing gas escaping from it.",
-   "context": "This card uses the Moon to show that distance from the star is only one condition for liquid water."
+   "context": "This card uses the Moon to show that distance from the star is only one condition for liquid water.",
+   "tier": "rec"
   },
   {
    "concept": "Is the Earth rare? Scientists disagree about what else a living world needs",
@@ -337,7 +356,8 @@
     }
    ],
    "art": "The Earth with labelled helpers round it: a magnetic field, a large Moon, Jupiter in the distance and a crack showing moving plates, each with a small question mark.",
-   "context": "This card gives the argument over whether worlds like the Earth are common or rare, with the evidence each side uses."
+   "context": "This card gives the argument over whether worlds like the Earth are common or rare, with the evidence each side uses.",
+   "tier": "rec"
   },
   {
    "concept": "Red dwarf worlds: the most common homes may be the strangest",
@@ -359,7 +379,8 @@
     }
    ],
    "art": "A planet beside a red star, half in permanent daylight and half in darkness, with a thin green ring marked 'twilight' between, and a flare leaping from the star.",
-   "context": "This card looks at planets of red dwarf stars, the most common stars, and why their fitness for life is argued over."
+   "context": "This card looks at planets of red dwarf stars, the most common stars, and why their fitness for life is argued over.",
+   "tier": "opt"
   },
   {
    "concept": "Liquid water also exists far outside the zone, so the zone is only one guide",
@@ -381,7 +402,8 @@
     }
    ],
    "art": "A cutaway of an icy moon showing an ice shell, a dark ocean below and a rocky core, with a giant planet in the sky and arrows showing the moon being squeezed.",
-   "context": "This card shows where the Goldilocks idea falls short, using hidden oceans and life deep in rock."
+   "context": "This card shows where the Goldilocks idea falls short, using hidden oceans and life deep in rock.",
+   "tier": "opt"
   },
   {
    "concept": "Reading a far planet's air: the next step, and its first argument",
@@ -403,7 +425,8 @@
     }
    ],
    "art": "A planet crossing a star with a thin glowing ring of air around it, and a rainbow strip of the star's light with a few dark gaps, each gap labelled with a gas name.",
-   "context": "This card explains how astronomers read the air of a far planet, and tells of one claim that is being argued over now."
+   "context": "This card explains how astronomers read the air of a far planet, and tells of one claim that is being argued over now.",
+   "tier": "opt"
   },
   {
    "concept": "Could we go there? The distances are far beyond any spacecraft built so far",
@@ -417,7 +440,8 @@
    "perspectives": [],
    "one_view": "The distances and the speeds of our spacecraft are measured. Faster ways of travel are proposals that have not been built.",
    "art": "A long dotted line from the Sun to a red star, with a small spacecraft barely off the starting point and a sign reading '75,000 years'.",
-   "context": "This card gives an honest picture of how far away even the nearest other world is."
+   "context": "This card gives an honest picture of how far away even the nearest other world is.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -2511,7 +2535,8 @@
    ],
    "a": 0,
    "why": "For the first living beings on the Earth, oxygen was a poison. 'Just right' depends on who is asking.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 12
   }
  ],
  "applications": [

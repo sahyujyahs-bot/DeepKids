@@ -1,0 +1,20 @@
+{
+  "sci.the-very-small.atoms": [
+    { "id": "atom-builder", "title": "Build an atom", "why": "Add protons, neutrons and electrons and watch the element's name, charge and mass number change." }
+  ],
+  "sci.the-very-small.inside-the-atom": [
+    { "id": "atom-builder", "title": "Build an atom", "why": "Add protons, neutrons and electrons and watch the element's name, charge and mass number change." }
+  ],
+  "sci.the-very-small.molecules": [
+    { "id": "molecule-shapes", "title": "Turn a molecule and see its shape", "why": "Turn water, methane, glucose and four more molecules, and see why each has the shape it has." }
+  ],
+  "sci.chemistry.bonds": [
+    { "id": "molecule-shapes", "title": "Turn a molecule and see its shape", "why": "Turn water, methane, glucose and four more molecules, and see why each has the shape it has." }
+  ],
+  "sci.states.crystals": [
+    { "id": "crystal-lattices", "title": "Inside three crystals: salt, diamond, ice", "why": "Turn and slice the pattern of atoms inside salt, diamond and ice, and see why salt breaks along flat faces." }
+  ],
+  "sci.states.dissolving": [
+    { "id": "salt-dissolving", "title": "Where does the salt go?", "why": "Watch water pull a crumb of salt apart, then take the water away and see every bit of salt come back." }
+  ]
+}

@@ -375,6 +375,16 @@ Never put a chart where the reader needs to know what was done. `setup` goes on 
 
 ---
 
+### K2. Chemistry: show every electron, bond, ion and equation as a picture
+Wherever a card says electrons are given, taken or shared, a bond forms, or names an ion, element, molecule, compound or reaction, **show it**: the equation, what happens, and the atoms with their shells. Never leave it as a paragraph of words. Explain the fundamentals first (shells hold 2, 8, 8; the outer shell decides what an atom does; why each element has the outer electrons it has).
+Put the pictures in a card's `more` list, which may mix paragraph strings and chart objects, in teaching order. Each picture needs a sentence in the text saying what it shows. Chart types (all drawn by the app from the numbers; never paste a picture):
+- `{"type":"atom","title":"..","atoms":[{"el":"Na","z":11,"note":"11 electrons: 2, 8, 1"}]}`: atoms with shells (add `"charge":1` for an ion).
+- `{"type":"transfer","title":"..","from":{"el":"Na","z":11},"to":{"el":"Cl","z":17},"n":1}`: the equation, before, the electron(s) moving, after, and the charge count. One chart per metal/non-metal pair; for 2:1 ratios (CaCl2) draw one pair and say the metal does this twice.
+- `{"type":"molecule","title":"..","formula":"H2O","atoms":[{"el":"O","z":8,"x":0,"y":0},{"el":"H","z":1,"x":-0.9,"y":0.75}],"bonds":[[0,1,1]],"say":".."}`: shared pairs (`n` pairs per bond: 2 double, 3 triple). x and y are in atom-widths, about 1.1 to 1.2 apart.
+- `{"type":"lattice","title":"..","rows":3,"cols":5,"say":".."}` (ions of a crystal) and `{"type":"metal",...}` (plus ions in a sea of electrons).
+- `{"type":"equation","rows":[{"eq":"2 H2 + O2 \u2192 2 H2O","say":"..","pic":[atomOrMolecule,"+",atomOrMolecule,"\u2192",...]}]}`: write the arrow as the character \u2192, charges as `Na^+`, `Cl^\u2212`, subscripts as plain digits (H2). `pic` shows the atoms (`{"el":"Na","z":11,"charge":1}`) or molecules (same shape as the molecule chart, without title) under the equation. `pic` is ONE flat list (never a list of lists); every item is a string ("+", "\u2192"), an atom with `z`, or a molecule with `atoms`. Use `pic` for every equation that is about electrons or bonding; every reaction equation gets a `say` that explains each part in one sentence, and a balanced count of atoms on each side.
+Every number must be right (shell counts for the first 20 elements only: 2, 8, 8). Where an element beyond 20 is needed, use a plain equation row and say in words, not a drawn atom. Model unit: `sci/sci.chemistry.bonds.L4.json`.
+
 ## L. Safety
 
 - A safety line only for a real hazard: flame, heat, boiling water, spirit or other chemicals, chuna, sharp edges, glass, sun in the eyes, mains electricity, climbing, small parts near under-5s. Put the safe way in `safety`.

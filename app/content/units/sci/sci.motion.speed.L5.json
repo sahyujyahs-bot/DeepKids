@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "The rule is how speed is defined, so there is nothing in it to dispute.",
    "art": "Three small panels: a train with distance and time giving speed, a cyclist with speed and time giving distance, and a walker with distance and speed giving time.",
-   "context": "This card sets out the one rule the whole lesson uses, in its three forms. (Level 4 met speed as distance in a time. Here it becomes a tool for prediction.)"
+   "context": "This card sets out the one rule the whole lesson uses, in its three forms. (Level 4 met speed as distance in a time. Here it becomes a tool for prediction.)",
+   "tier": "req"
   },
   {
    "concept": "Two units for speed: metres per second and kilometres per hour",
@@ -58,7 +59,8 @@
     }
    ],
    "art": "A walker beside a 1 metre mark with a one-second clock, and the same walker beside a 3.6 kilometre road with a one-hour clock.",
-   "context": "This card shows how to change between the two common units of speed, and why the number is 3.6."
+   "context": "This card shows how to change between the two common units of speed, and why the number is 3.6.",
+   "tier": "req"
   },
   {
    "concept": "Average speed is the total distance divided by the total time, and it is not the average of the speeds",
@@ -73,7 +75,8 @@
    "perspectives": [],
    "one_view": "This follows directly from the definition of average speed.",
    "art": "A hill with a girl cycling down in a short time bar and pushing her cycle up in a time bar three times as long, with the sum 12 kilometres divided by 2 hours.",
-   "context": "This card shows a common mistake with average speed and the reason behind the correct answer. (Level 4 introduced average speed with a trip. Here the weighting is made exact.)"
+   "context": "This card shows a common mistake with average speed and the reason behind the correct answer. (Level 4 introduced average speed with a trip. Here the weighting is made exact.)",
+   "tier": "req"
   },
   {
    "concept": "A speed lets you say where a thing will be, before it gets there",
@@ -88,7 +91,8 @@
    "perspectives": [],
    "one_view": "Predicting a place from a steady speed is plain arithmetic. How far ahead any real prediction can be trusted is a separate question, raised later in this lesson.",
    "art": "A sailing ship on a chart with a row of dots marking its worked-out place every hour, and a navigator holding a sand-glass.",
-   "context": "This card shows what a speed is most used for: telling in advance where and when."
+   "context": "This card shows what a speed is most used for: telling in advance where and when.",
+   "tier": "req"
   },
   {
    "concept": "Relative speed: how fast the gap between two movers changes",
@@ -103,7 +107,8 @@
    "perspectives": [],
    "one_view": "For everyday speeds this adding and subtracting is exact enough for every purpose. Near the speed of light the rule changes, as the earlier lesson on speed explains.",
    "art": "Two trains approaching head-on with a shrinking gap marked '100 kilometres per hour', and below them two trains going the same way with a gap marked '20 kilometres per hour'.",
-   "context": "This card introduces relative speed, the speed that belongs to a pair of movers."
+   "context": "This card introduces relative speed, the speed that belongs to a pair of movers.",
+   "tier": "req"
   },
   {
    "concept": "Meeting and catching up: divide the gap by the relative speed",
@@ -118,7 +123,8 @@
    "perspectives": [],
    "one_view": "This is the speed rule applied to the gap between two movers, and it has one answer.",
    "art": "A 6 metre floor with two walkers, arrows of different lengths, and a strip of tape 4 metres from the faster walker's start.",
-   "context": "This card uses relative speed to predict the time and place of a meeting. The main test of this lesson checks such a prediction."
+   "context": "This card uses relative speed to predict the time and place of a meeting. The main test of this lesson checks such a prediction.",
+   "tier": "req"
   },
   {
    "concept": "A boat on a river has two speeds: one through the water and one past the bank",
@@ -133,7 +139,8 @@
    "perspectives": [],
    "one_view": "Adding the speed of the flow is agreed and is used in every flight plan and ship's passage plan.",
    "art": "A ferry going downstream with a long arrow past the bank and the same ferry going upstream with a short arrow, the river's own arrow drawn in the water each time.",
-   "context": "This card deals with moving on something that moves, and shows why a current always makes a round trip longer."
+   "context": "This card deals with moving on something that moves, and shows why a current always makes a round trip longer.",
+   "tier": "req"
   },
   {
    "concept": "Crossing a flow: the boat goes across and is carried along at the same time",
@@ -148,7 +155,8 @@
    "perspectives": [],
    "one_view": "That motions at right angles add without disturbing each other has been tested since Galileo's time and is used in all navigation.",
    "art": "A canal from above with a swimmer's dotted straight aim, her real slanting path landing downstream, and a ferry pointed upstream travelling straight across.",
-   "context": "This card extends relative motion from one line to two directions at once."
+   "context": "This card extends relative motion from one line to two directions at once.",
+   "tier": "rec"
   },
   {
    "concept": "Which speed matters depends on the question you are asking",
@@ -163,7 +171,8 @@
    "perspectives": [],
    "one_view": "That collisions depend on relative speed is agreed and measured. Why no one speed is the 'true' one is discussed in the earlier lesson on speed.",
    "art": "Two small satellites nearly touching above the curved Earth, with one long arrow each labelled '28,000 kilometres per hour' and a tiny arrow between them labelled '1 centimetre per second'.",
-   "context": "This card shows that choosing the right speed is part of solving any problem about motion."
+   "context": "This card shows that choosing the right speed is part of solving any problem about motion.",
+   "tier": "opt"
   },
   {
    "concept": "The fastest animals in air, on land and in water, and what the word 'fastest' leaves out",
@@ -186,7 +195,8 @@
     }
    ],
    "art": "A peregrine falcon in a steep dive, a swift in level flight and a cheetah at full stretch, each with its speed and a small label saying 'dive', 'level flight' or 'sprint'.",
-   "context": "This card gives the best-measured top speeds of animals and shows why 'fastest' always needs fine print. (Level 4 gave a first ladder of animal speeds. Here the question is how they were measured.)"
+   "context": "This card gives the best-measured top speeds of animals and shows why 'fastest' always needs fine print. (Level 4 gave a first ladder of animal speeds. Here the question is how they were measured.)",
+   "tier": "rec"
   },
   {
    "concept": "How fast is a sailfish? A famous record that newer measurements doubt",
@@ -208,7 +218,8 @@
     }
    ],
    "art": "A sailfish with raised sail among sardines, with an old fishing reel on one side marked '110?' and an underwater camera on the other marked 'about 30 to 36'.",
-   "context": "This card uses one famous record to show how animal speeds are measured, and why a figure in a book can be wrong."
+   "context": "This card uses one famous record to show how animal speeds are measured, and why a figure in a book can be wrong.",
+   "tier": "opt"
   },
   {
    "concept": "Why are the biggest animals not the fastest? Leading explanations",
@@ -235,7 +246,8 @@
     }
    ],
    "art": "A hill-shaped curve of top speed against body size, with a mouse and a hare on the rising side, a cheetah at the top, and a lion and an elephant on the falling side.",
-   "context": "This card looks at a measured pattern in animal speeds and at scientists' different explanations for it."
+   "context": "This card looks at a measured pattern in animal speeds and at scientists' different explanations for it.",
+   "tier": "opt"
   },
   {
    "concept": "The fastest movements in living beings come from springs and latches, in plants, fungi and small animals",
@@ -258,7 +270,8 @@
     }
    ],
    "art": "A mulberry flower stalk flinging a puff of pollen, a mantis shrimp striking a shell and an ant with open jaws, each beside a small drawing of a bent spring and a catch.",
-   "context": "This card shows that the fastest movers of all are plants, fungi and small animals who use stored spring energy."
+   "context": "This card shows that the fastest movers of all are plants, fungi and small animals who use stored spring energy.",
+   "tier": "opt"
   },
   {
    "concept": "The fastest machines, and what holds each kind back",
@@ -273,7 +286,8 @@
    "perspectives": [],
    "one_view": "These are measured records, and new ones will replace them.",
    "art": "A ladder of machines from a train and a jet to a rocket and a small probe near the Sun, each rung marked with its speed in kilometres per hour.",
-   "context": "This card lists the fastest machines and names what limits each kind. (Level 4 had a ladder of speeds. Here the question is what holds each machine back.)"
+   "context": "This card lists the fastest machines and names what limits each kind. (Level 4 had a ladder of speeds. Here the question is what holds each machine back.)",
+   "tier": "opt"
   },
   {
    "concept": "Going twice as fast through air costs much more than twice as much",
@@ -288,7 +302,8 @@
    "perspectives": [],
    "one_view": "The four-times and eight-times rules are measured in wind tunnels. They are close approximations for cars, cycles and trains at ordinary speeds.",
    "art": "A cyclist at 15 kilometres per hour with one small arrow of air against her, and the same cyclist at 30 with an arrow four times as long and a power meter showing eight bars.",
-   "context": "This card explains why speed is expensive, which is the main limit on everyday vehicles."
+   "context": "This card explains why speed is expensive, which is the main limit on everyday vehicles.",
+   "tier": "rec"
   },
   {
    "concept": "Faster than sound: the Mach number, the sonic boom and the crack of a whip",
@@ -303,7 +318,8 @@
    "perspectives": [],
    "one_view": "The speed of sound and the shock wave are measured and agreed.",
    "art": "A jet with a cone-shaped shock wave trailing from its nose to the ground, and a small inset of a whip with a loop near its tip.",
-   "context": "This card compares speeds with the speed of sound, and explains the boom when a thing goes faster."
+   "context": "This card compares speeds with the speed of sound, and explains the boom when a thing goes faster.",
+   "tier": "opt"
   },
   {
    "concept": "Every tool that measures speed compares the mover with something else",
@@ -318,7 +334,8 @@
    "perspectives": [],
    "one_view": "How each instrument works is a matter of engineering and is agreed.",
    "art": "Three panels: a cycle wheel with a counter, a phone with dotted lines to three satellites, and a radar gun sending waves at a cricket ball.",
-   "context": "This card looks inside three speed-measuring tools and finds that each one compares the mover with something."
+   "context": "This card looks inside three speed-measuring tools and finds that each one compares the mover with something.",
+   "tier": "rec"
   },
   {
    "concept": "How living beings judge their own speed: by the way the world streams past",
@@ -341,7 +358,8 @@
     }
    ],
    "art": "A honeybee flying through a narrow tunnel with a chequered pattern on its walls, and an aircraft window showing fields far below drifting slowly.",
-   "context": "This card asks how a body knows its speed, and finds that it judges by the streaming of the scene and not by any inner speedometer."
+   "context": "This card asks how a body knows its speed, and finds that it judges by the streaming of the scene and not by any inner speedometer.",
+   "tier": "opt"
   },
   {
    "concept": "Older ways of thinking about speed: Aryabhata's planets, Sayana's note and Oresme's pictures",
@@ -363,7 +381,8 @@
     }
    ],
    "art": "A circle of planets on rings of different sizes all covering equal arcs, beside a medieval-style drawing of a triangle and a rectangle of equal area on a time line.",
-   "context": "This card gives three older views of speed, from India and from Europe, and says honestly what each got right."
+   "context": "This card gives three older views of speed, from India and from Europe, and says honestly what each got right.",
+   "tier": "opt"
   },
   {
    "concept": "Distance and time are now defined through a speed, and nobody can say what they finally are",
@@ -389,7 +408,8 @@
     }
    ],
    "art": "Three words, 'distance', 'time' and 'speed', placed in a ring with an arrow from each to the next, and a light beam and an atom drawn inside the ring.",
-   "context": "This card shows that the three ideas in the speed rule are defined through one another, and says where science's knowledge stops."
+   "context": "This card shows that the three ideas in the speed rule are defined through one another, and says where science's knowledge stops.",
+   "tier": "opt"
   }
  ],
  "agreed": [

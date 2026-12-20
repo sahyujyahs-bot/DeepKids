@@ -83,7 +83,8 @@
     "A tray mat must stop tumblers sliding, so rubber is a good choice."
    ],
    "perspectives": [],
-   "art": "A steel tumbler with two labels: 'holds water, does not break' in green, and 'shiny' crossed out in grey."
+   "art": "A steel tumbler with two labels: 'holds water, does not break' in green, and 'shiny' crossed out in grey.",
+   "tier": "req"
   },
   {
    "concept": "Friction: why rubber grips and plastic slips",
@@ -97,7 +98,8 @@
     "Wet tiles are slippery, because a thin layer of water keeps your feet from touching the tiles."
    ],
    "perspectives": [],
-   "art": "A zoom-in picture: soft rubber squashing into the tiny bumps under a steel katori, and beside it a hard plastic sheet touching the katori only at a few bump tops."
+   "art": "A zoom-in picture: soft rubber squashing into the tiny bumps under a steel katori, and beside it a hard plastic sheet touching the katori only at a few bump tops.",
+   "tier": "req"
   },
   {
    "concept": "Cloth bag or plastic bag: more than one thing to think about",
@@ -123,7 +125,8 @@
      "explanation": "A cloth bag must be used many times before it does less harm than a plastic bag. The best bag is the one you already have, used for as long as it lasts."
     }
    ],
-   "art": "A girl at a vegetable stall holding a cloth bag in one hand and a plastic bag in the other, with a thinking bubble above her."
+   "art": "A girl at a vegetable stall holding a cloth bag in one hand and a plastic bag in the other, with a thinking bubble above her.",
+   "tier": "opt"
   }
  ],
  "agreed": [

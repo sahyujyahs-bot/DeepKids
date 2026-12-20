@@ -47,7 +47,8 @@
     }
    ],
    "art": "A map of India with a blue arrow from the southwest marked June to September and an orange arrow from the northeast marked October to February.",
-   "context": "This card says what the word monsoon means, so that the rest of the lesson can explain why the wind turns."
+   "context": "This card says what the word monsoon means, so that the rest of the lesson can explain why the wind turns.",
+   "tier": "req"
   },
   {
    "concept": "Land heats up much faster than water, and cools down faster too",
@@ -62,7 +63,8 @@
    "perspectives": [],
    "one_view": "How much heat sand and water need has been measured many times, and scientists agree on it.",
    "art": "Two bowls in sunshine, one of dry sand and one of water, each with a thermometer, the sand's reading much higher.",
-   "context": "This card gives the one fact that starts the monsoon: land and sea do not heat at the same rate."
+   "context": "This card gives the one fact that starts the monsoon: land and sea do not heat at the same rate.",
+   "tier": "req"
   },
   {
    "concept": "Hot land makes the air above it lighter, and heavier air flows in from the cooler sea",
@@ -77,7 +79,8 @@
    "perspectives": [],
    "one_view": "Air pressure is measured every day at thousands of weather stations, and the flow from high to low pressure is agreed physics.",
    "art": "A side view from the sea to the land: sinking air over a cool sea marked HIGH, rising air over hot land marked LOW, and an arrow of wind between them near the ground.",
-   "context": "This card explains why a difference in heat between land and sea turns into a wind."
+   "context": "This card explains why a difference in heat between land and sea turns into a wind.",
+   "tier": "req"
   },
   {
    "concept": "The summer wind starts south of the Equator and gathers water all the way to India",
@@ -92,7 +95,8 @@
    "perspectives": [],
    "one_view": "The path of the wind has been tracked by ships, balloons, aircraft and satellites, and scientists agree on it.",
    "art": "A map of the Indian Ocean with a long arrow from near Mauritius, curving past Somalia and across the Arabian Sea to Kerala, with small upward wisps of vapour joining it.",
-   "context": "This card answers the question from the summary: in May, India's rain was still water in an ocean thousands of kilometres away."
+   "context": "This card answers the question from the summary: in May, India's rain was still water in an ocean thousands of kilometres away.",
+   "tier": "req"
   },
   {
    "concept": "The wind arrives from the southwest because the Earth is turning under it",
@@ -115,7 +119,8 @@
     }
    ],
    "art": "A globe seen from the side with three dots at the Equator, Mumbai and Delhi, each with an eastward arrow of a different length, and a wind arrow bending to the right as it goes north.",
-   "context": "This card explains why a wind pulled towards northwest India comes in from the southwest and does not blow straight north."
+   "context": "This card explains why a wind pulled towards northwest India comes in from the southwest and does not blow straight north.",
+   "tier": "rec"
   },
   {
    "concept": "When the wet wind climbs the Western Ghats, the air cools and drops its rain on one side",
@@ -130,7 +135,8 @@
    "perspectives": [],
    "one_view": "Rain gauges on both sides of the Ghats have recorded this pattern for more than a hundred years.",
    "art": "A side view of a mountain range with wet wind climbing the sea side under heavy rain, and thin dry air coming down over brown fields on the far side.",
-   "context": "This card shows why two towns close together can get very different amounts of rain from the same wind."
+   "context": "This card shows why two towns close together can get very different amounts of rain from the same wind.",
+   "tier": "req"
   },
   {
    "concept": "The summer monsoon reaches India in two branches and takes about five weeks to cover the country",
@@ -145,7 +151,8 @@
    "perspectives": [],
    "one_view": "The average dates come from more than a hundred years of rain records kept by the weather office.",
    "art": "A map of India with curved lines showing the average date the monsoon reaches each place, from 1 June at Kerala to 8 July at western Rajasthan, and two arrows for the two branches.",
-   "context": "This card follows the summer wind across India and gives the dates on which it usually arrives."
+   "context": "This card follows the summer wind across India and gives the dates on which it usually arrives.",
+   "tier": "req"
   },
   {
    "concept": "Monsoon rain comes in wet spells and dry breaks",
@@ -167,7 +174,8 @@
     }
    ],
    "art": "A strip calendar of July with rainy days in blue and dry days in yellow, showing two wet spells with a long yellow gap between them.",
-   "context": "This card shows that the monsoon comes in bursts, and that the gaps between bursts matter to crops."
+   "context": "This card shows that the monsoon comes in bursts, and that the gaps between bursts matter to crops.",
+   "tier": "opt"
   },
   {
    "concept": "In autumn the wind reverses, and the northeast monsoon waters Tamil Nadu",
@@ -182,7 +190,8 @@
    "perspectives": [],
    "one_view": "The reversal of the wind and the rain records of Tamil Nadu are measured facts that scientists agree on.",
    "art": "A map of India in November with arrows from the northeast, dry and pale over the land, turning blue as they cross the Bay of Bengal and reach the Tamil Nadu coast.",
-   "context": "This card explains the second monsoon, which matters most to the southeast coast."
+   "context": "This card explains the second monsoon, which matters most to the southeast coast.",
+   "tier": "req"
   },
   {
    "concept": "Is the monsoon a giant sea breeze? Scientists give different answers",
@@ -212,7 +221,8 @@
     }
    ],
    "art": "Three small panels of the same map: one with hot land pulling sea air, one with a belt of clouds sliding north over India, and one with the Himalayas as a wall holding back cold air.",
-   "context": "This card shows that scientists still argue about what drives the monsoon, and gives each view."
+   "context": "This card shows that scientists still argue about what drives the monsoon, and gives each view.",
+   "tier": "rec"
   },
   {
    "concept": "The ocean is the Earth's great store of heat",
@@ -227,7 +237,8 @@
    "perspectives": [],
    "one_view": "The heat held by sea water and the temperatures of the two seas are measured by ships, buoys and satellites.",
    "art": "A cut-away view of the Bay of Bengal with a thin, pale layer of fresh river water on top of darker salty water, the Sun heating the top layer and clouds growing above.",
-   "context": "This card explains why the temperature of the sea surface matters so much to the rain."
+   "context": "This card explains why the temperature of the sea surface matters so much to the rain.",
+   "tier": "req"
   },
   {
    "concept": "The currents of the northern Indian Ocean turn round with the monsoon",
@@ -242,7 +253,8 @@
    "perspectives": [],
    "one_view": "The reversing currents have been measured by ships, drifting buoys and satellites, and no other view is held by scientists.",
    "art": "Two small maps of the Arabian Sea and the Bay of Bengal, one for July and one for January, with current arrows pointing in opposite directions.",
-   "context": "This card shows that the monsoon wind moves the sea as well as the air."
+   "context": "This card shows that the monsoon wind moves the sea as well as the air.",
+   "tier": "opt"
   },
   {
    "concept": "Monsoon winds bring cold, rich water to the surface, and the fish follow",
@@ -265,7 +277,8 @@
     }
    ],
    "art": "A cut-away view of the sea beside a coast: wind pushing surface water away, cold deep water rising, green specks of phytoplankton near the top and a shoal of sardines feeding among them.",
-   "context": "This card connects the monsoon wind to the living beings of the sea and to the people who fish."
+   "context": "This card connects the monsoon wind to the living beings of the sea and to the people who fish.",
+   "tier": "opt"
   },
   {
    "concept": "El Niño: when the Pacific Ocean heats up, India's monsoon is often weaker",
@@ -292,7 +305,8 @@
     }
    ],
    "art": "Two side views of the Pacific Ocean: a normal year with warm water and rain clouds near Indonesia, and an El Niño year with the warm water and clouds moved east and dry sinking air over India.",
-   "context": "This card shows how an ocean on the far side of the world can change the rain over India."
+   "context": "This card shows how an ocean on the far side of the world can change the rain over India.",
+   "tier": "rec"
   },
   {
    "concept": "The Indian Ocean has its own see-saw, called the Indian Ocean Dipole",
@@ -318,7 +332,8 @@
     }
    ],
    "art": "A map of the Indian Ocean with the water near Africa shaded red, the water near Sumatra shaded blue, and an arrow of moist wind bending towards India.",
-   "context": "This card shows that the ocean right beside India has a pattern of its own that can help or hurt the monsoon."
+   "context": "This card shows that the ocean right beside India has a pattern of its own that can help or hurt the monsoon.",
+   "tier": "opt"
   },
   {
    "concept": "Forecasting the monsoon months ahead is hard, and scientists argue about how to do it",
@@ -345,7 +360,8 @@
     }
    ],
    "art": "A bar showing 87 centimetres as the average, with a green band marked normal from 96 to 104 parts in 100 and two red marks below it for 2002 and 2009.",
-   "context": "This card says what a monsoon forecast is, how it has gone wrong, and why scientists disagree about the best method."
+   "context": "This card says what a monsoon forecast is, how it has gone wrong, and why scientists disagree about the best method.",
+   "tier": "rec"
   },
   {
    "concept": "A normal monsoon for all of India can hide a flood in one place and a drought in another",
@@ -360,7 +376,8 @@
    "perspectives": [],
    "one_view": "This is a fact about averages, and the rain records of 2018 are measured.",
    "art": "A map of India coloured normal overall, with a magnifying glass showing one district deep blue with flood and a neighbouring one brown and cracked.",
-   "context": "This card shows why one number for the whole country cannot tell the story of a monsoon."
+   "context": "This card shows why one number for the whole country cannot tell the story of a monsoon.",
+   "tier": "opt"
   },
   {
    "concept": "Farmers plan the year around a rain they cannot be sure of",
@@ -383,7 +400,8 @@
     }
    ],
    "art": "A chain of three tanks on a gentle slope in Tamil Nadu, each spilling into the next, with green paddy below the lowest tank.",
-   "context": "This card shows what the monsoon's uncertainty means for people who grow food, and what they have built to live with it."
+   "context": "This card shows what the monsoon's uncertainty means for people who grow food, and what they have built to live with it.",
+   "tier": "opt"
   },
   {
    "concept": "People in India have recorded and forecast the rains for more than two thousand years",
@@ -410,7 +428,8 @@
     }
    ],
    "art": "An old stone bowl used as a rain gauge beside a palm-leaf manuscript, and a farmer looking up at a line of clouds.",
-   "context": "This card shows that watching and measuring the monsoon is very old in India, and asks fairly how well the old signs work."
+   "context": "This card shows that watching and measuring the monsoon is very old in India, and asks fairly how well the old signs work.",
+   "tier": "opt"
   },
   {
    "concept": "Many living beings time their lives by the monsoon",
@@ -433,7 +452,8 @@
     }
    ],
    "art": "A rain pool at the edge of a forest with a bright yellow bullfrog calling, globe skimmer dragonflies above the water and a teak tree in new leaf.",
-   "context": "This card shows that the monsoon sets the calendar for frogs, dragonflies and trees as well as for people."
+   "context": "This card shows that the monsoon sets the calendar for frogs, dragonflies and trees as well as for people.",
+   "tier": "opt"
   },
   {
    "concept": "The monsoon is changing, and scientists are not sure how it will go on",
@@ -459,7 +479,8 @@
     }
    ],
    "art": "A graph with two lines from 1950 to today, one for heavy rain days rising and one for total seasonal rain wobbling, with a question mark at the right-hand end.",
-   "context": "This card says what has been measured about the changing monsoon and where scientists are still unsure."
+   "context": "This card says what has been measured about the changing monsoon and where scientists are still unsure.",
+   "tier": "opt"
   }
  ],
  "agreed": [

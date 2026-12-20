@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "The structure of the membrane has been seen with electron microscopes and measured many times.",
    "art": "A round cell with a double-layered skin drawn large, small K letters crowded inside and Na letters crowded outside.",
-   "context": "This card starts at the smallest self: one cell with a skin that keeps inside and outside different."
+   "context": "This card starts at the smallest self: one cell with a skin that keeps inside and outside different.",
+   "tier": "req"
   },
   {
    "concept": "The edge is a busy gate: a cell that sealed itself off would die",
@@ -57,7 +58,8 @@
     }
    ],
    "art": "A close view of a membrane with small doorways and a revolving pump, and tiny particles going in and out in both directions.",
-   "context": "This card corrects the picture of the self as a sealed box: the edge works only because things cross it."
+   "context": "This card corrects the picture of the self as a sealed box: the edge works only because things cross it.",
+   "tier": "req"
   },
   {
    "concept": "How did the first 'inside' begin? Two leading ideas about the first cells",
@@ -83,7 +85,8 @@
     }
    ],
    "art": "On one side a drying pool with small bubbles, on the other a dark sea-floor chimney full of tiny rock pockets, and a question mark between them.",
-   "context": "This card asks where the very first line between inside and outside came from, and says plainly that it is unknown."
+   "context": "This card asks where the very first line between inside and outside came from, and says plainly that it is unknown.",
+   "tier": "opt"
   },
   {
    "concept": "A bacterium measures their own body: proteins sweep from end to end to find the middle",
@@ -105,7 +108,8 @@
     }
    ],
    "art": "A rod-shaped bacterium drawn three times: a glowing cloud at the left end, then at the right end, then a ring forming exactly in the middle.",
-   "context": "This card shows a single cell keeping a map of their own body, which is the bacterium's map named in this lesson's aims."
+   "context": "This card shows a single cell keeping a map of their own body, which is the bacterium's map named in this lesson's aims.",
+   "tier": "req"
   },
   {
    "concept": "A bacterium marks their own DNA, and cuts any DNA that lacks the mark",
@@ -120,7 +124,8 @@
    "perspectives": [],
    "one_view": "The tagging and cutting system has been measured in hundreds of kinds of bacteria. It is a chemical way of telling self from other.",
    "art": "A loop of DNA with small flags on it beside a strand without flags being snipped by scissors-shaped proteins.",
-   "context": "This card shows that telling self from other is done at the level of molecules, inside a single cell."
+   "context": "This card shows that telling self from other is done at the level of molecules, inside a single cell.",
+   "tier": "req"
   },
   {
    "concept": "Bacteria keep a memory of past attackers, written into their own DNA",
@@ -134,7 +139,8 @@
    "perspectives": [],
    "one_view": "The CRISPR memory has been shown directly by experiment. Scientists later turned it into a tool for changing genes.",
    "art": "A strand of bacterial DNA with a row of small coloured cards slotted in, each card matching a different virus drawn above.",
-   "context": "This card shows a single cell remembering who attacked them, and passing the memory to their daughters."
+   "context": "This card shows a single cell remembering who attacked them, and passing the memory to their daughters.",
+   "tier": "opt"
   },
   {
    "concept": "Bacteria know their kin: two colonies of the same family merge, and strangers leave a line between them",
@@ -148,7 +154,8 @@
    "perspectives": [],
    "one_view": "The boundary can be seen with the naked eye and has been repeated for more than seventy years.",
    "art": "A round dish seen from above with two swarms: on the left half they merge smoothly, on the right half a clear thin line runs between them.",
-   "context": "This card shows that even bacteria tell family from strangers, in a way you could see without a microscope."
+   "context": "This card shows that even bacteria tell family from strangers, in a way you could see without a microscope.",
+   "tier": "rec"
   },
   {
    "concept": "Plant roots may tell family from strangers, and plant scientists argue about this",
@@ -170,7 +177,8 @@
     }
    ],
    "art": "Two see-through pots: in one, two seedlings with tangled thick fine roots, in the other, two seedlings with calmer roots leaning apart.",
-   "context": "This card takes the question of self and kin to plants, where the evidence is real and still disputed."
+   "context": "This card takes the question of self and kin to plants, where the evidence is real and still disputed.",
+   "tier": "opt"
   },
   {
    "concept": "A sponge pushed through cloth puts themselves back together, and cells of two sponges sort apart",
@@ -184,7 +192,8 @@
    "perspectives": [],
    "one_view": "Wilson's result has been repeated many times and is a standard finding of biology.",
    "art": "Three steps: a red sponge, a cloud of red dots falling through cloth into water, and small red sponges forming again on the bottom of a dish.",
-   "context": "This card shows sponge cells, who sense each other by touch and by molecules on their surface, recognising their own kind and rebuilding a body."
+   "context": "This card shows sponge cells, who sense each other by touch and by molecules on their surface, recognising their own kind and rebuilding a body.",
+   "tier": "rec"
   },
   {
    "concept": "You carry about as many bacterial cells as human cells, so where does 'you' stop?",
@@ -207,7 +216,8 @@
     }
    ],
    "art": "An outline of a child filled with two colours of dots in nearly equal numbers, with the gut region densest in the second colour.",
-   "context": "This card gives the careful count of the cells in a body, and asks which of them are 'you'."
+   "context": "This card gives the careful count of the cells in a body, and asks which of them are 'you'.",
+   "tier": "rec"
   },
   {
    "concept": "Your cells wear identity markers, and your defence cells are schooled to accept them",
@@ -221,7 +231,8 @@
    "perspectives": [],
    "one_view": "Markers and the thymus test are measured and agreed. Whether 'self against not-self' is the right summary of what the defence system does is the debate in the next card.",
    "art": "A row of cells each wearing the same small badge, a patrolling round cell checking badges, and a tiny classroom inside the chest where young cells are tested.",
-   "context": "This card explains how the body's defence cells learn which cells are 'me'."
+   "context": "This card explains how the body's defence cells learn which cells are 'me'.",
+   "tier": "req"
   },
   {
    "concept": "Does the body really sort 'self' from 'not-self'? The danger theory says no",
@@ -251,7 +262,8 @@
     }
    ],
    "art": "A cell on patrol with two thought bubbles: one asks 'Is this me?' and the other asks 'Is anything being hurt?'",
-   "context": "This card shows that the idea 'the body attacks what is not self' is itself questioned by scientists."
+   "context": "This card shows that the idea 'the body attacks what is not self' is itself questioned by scientists.",
+   "tier": "rec"
   },
   {
    "concept": "Mothers and children carry a few of each other's living cells for decades",
@@ -265,7 +277,8 @@
    "perspectives": [],
    "one_view": "That the cells cross over and persist has been measured many times. Whether they help, harm or do nothing is an open question.",
    "art": "A mother and a grown child standing apart, each drawn with a few small dots of the other's colour inside their outline.",
-   "context": "This card shows that even at the level of cells, two people are not fully separate."
+   "context": "This card shows that even at the level of cells, two people are not fully separate.",
+   "tier": "opt"
   },
   {
    "concept": "Your brain keeps a map of where your body is, built from signals in your muscles and joints",
@@ -280,7 +293,8 @@
    "perspectives": [],
    "one_view": "The sensors and their nerve paths are well mapped. How the brain turns their reports into the feeling 'this is my body' is taken up in the next card.",
    "art": "A child with eyes shut touching the tip of their nose, with small glowing sensors drawn at the elbow, wrist and shoulder.",
-   "context": "This card explains the body sense that the Hidden Hand Test measures."
+   "context": "This card explains the body sense that the Hidden Hand Test measures.",
+   "tier": "req"
   },
   {
    "concept": "The feeling 'this is my body' can be moved onto a rubber hand, or stay in an arm that is gone",
@@ -295,7 +309,8 @@
    "perspectives": [],
    "one_view": "Both effects are well established. They show that the feeling of owning a body is something the brain produces from evidence, and can produce wrongly.",
    "art": "A table with a screen down the middle: a real hand hidden on one side, a rubber hand in view on the other, and two paintbrushes stroking both at once.",
-   "context": "This card shows that the line around 'my body' is drawn by the brain and can be shifted in minutes."
+   "context": "This card shows that the line around 'my body' is drawn by the brain and can be shifted in minutes.",
+   "tier": "rec"
   },
   {
    "concept": "Who recognises themselves in a mirror, and is a mirror a fair test?",
@@ -321,7 +336,8 @@
     }
    ],
    "art": "A row of animals each before a mirror: a chimpanzee touching an eyebrow, an elephant reaching a trunk to her head, a magpie, a small fish, and a dog sniffing a jar instead.",
-   "context": "This card asks how we could know whether another being has a sense of self, and whether our test is fair to them."
+   "context": "This card asks how we could know whether another being has a sense of self, and whether our test is fair to them.",
+   "tier": "opt"
   },
   {
    "concept": "One self or many? Ant colonies, lichens and a banyan with a thousand trunks",
@@ -348,7 +364,8 @@
     }
    ],
    "art": "Three panels: an ant colony drawn inside the outline of one large ant, a lichen on a rock split into three coloured layers, and a banyan with many trunks under one canopy.",
-   "context": "This card shows that even counting 'one' living being depends on a rule that people choose."
+   "context": "This card shows that even counting 'one' living being depends on a rule that people choose.",
+   "tier": "rec"
   },
   {
    "concept": "A living being makes their own parts and their own edge: the idea of autopoiesis",
@@ -374,7 +391,8 @@
     }
    ],
    "art": "A cell drawn as a circle of arrows: the inside builds the membrane, and the membrane protects the inside.",
-   "context": "This card offers one way to sum up the lesson: a self as something a living being keeps doing."
+   "context": "This card offers one way to sum up the lesson: a self as something a living being keeps doing.",
+   "tier": "opt"
   },
   {
    "concept": "What is a self? Thinkers have given opposite answers, and science has no final definition",
@@ -412,7 +430,11 @@
     }
    ],
    "art": "A child looking into a still pond, with six small reflections each drawn in a different style around the child's own.",
-   "context": "This card gathers the main answers people have given to 'what is a self?' and leaves the choice to the reader."
+   "context": "This card gathers the main answers people have given to 'what is a self?' and leaves the choice to the reader.",
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   }
  ],
  "agreed": [
@@ -2619,7 +2641,8 @@
    ],
    "a": 2,
    "why": "A wiggle sends fresh signals from muscles and joints, and the brain redraws the map. The true spot never changed.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 19
   },
   {
    "t": "mcq",

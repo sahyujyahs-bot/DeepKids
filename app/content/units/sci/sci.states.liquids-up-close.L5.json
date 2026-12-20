@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "The inward pull on surface particles is measured and agreed. Views differ on finer points, which come later in this lesson.",
    "art": "A cut-away of water: one particle deep inside with arrows from all sides, and one at the top with arrows only from below and from the sides.",
-   "context": "This card gives the cause of surface tension, which every later card about drops and bubbles uses."
+   "context": "This card gives the cause of surface tension, which every later card about drops and bubbles uses.",
+   "tier": "req"
   },
   {
    "concept": "A ball has the smallest surface for its amount, so a free drop is round",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "That the sphere has the least surface is proved in mathematics, and floating drops show it.",
    "art": "A cube and a ball of the same amount of water side by side, each with its surface area written below: 6 and about 4.8 square centimetres.",
-   "context": "This card explains why the shape a liquid takes by itself is a ball."
+   "context": "This card explains why the shape a liquid takes by itself is a ball.",
+   "tier": "req"
   },
   {
    "concept": "Small drops are round and big puddles are flat, because surface tension and gravity compete",
@@ -65,7 +67,8 @@
    "perspectives": [],
    "one_view": "The balance between surface tension and weight is measured and agreed.",
    "art": "A colocasia leaf with three amounts of water on it: a tiny ball, a flattened bun and a wide flat pool, with small arrows for surface pull and for weight.",
-   "context": "This card explains why we usually see liquids lying flat, though a liquid left alone makes a ball."
+   "context": "This card explains why we usually see liquids lying flat, though a liquid left alone makes a ball.",
+   "tier": "req"
   },
   {
    "concept": "A falling raindrop is not shaped like a tear",
@@ -80,7 +83,8 @@
    "perspectives": [],
    "one_view": "High-speed photographs of falling drops show these shapes directly.",
    "art": "Four drops in a row from small to large: a ball, a slightly flattened ball, a bun shape and a bag bursting into droplets, with a crossed-out teardrop beside them.",
-   "context": "This card corrects the common picture of the tear-shaped raindrop, using the contest between surface tension and air."
+   "context": "This card corrects the common picture of the tear-shaped raindrop, using the contest between surface tension and air.",
+   "tier": "opt"
   },
   {
    "concept": "Surface tension can be measured, and counting drops is one way",
@@ -99,7 +103,8 @@
     }
    ],
    "art": "A dropper tip with a hanging drop, an arrow down marked weight and small arrows round the rim marked surface pull, beside a tally of drops for water and for soapy water.",
-   "context": "This card explains the main investigation: why counting drops compares the surface tension of liquids."
+   "context": "This card explains the main investigation: why counting drops compares the surface tension of liquids.",
+   "tier": "rec"
   },
   {
    "concept": "Whether a drop spreads or beads up depends on what the liquid clings to more: itself or the surface",
@@ -122,7 +127,8 @@
     }
    ],
    "art": "A drop spread flat on a steel plate, and a round drop sitting on a leaf, with a zoom-in showing the drop resting on the tips of tiny bumps.",
-   "context": "This card explains why water beads on some surfaces and spreads on others, and what is special about a lotus leaf."
+   "context": "This card explains why water beads on some surfaces and spreads on others, and what is special about a lotus leaf.",
+   "tier": "req"
   },
   {
    "concept": "A spoonful of oil spreads over a pond until the layer is one molecule thick",
@@ -137,7 +143,8 @@
    "perspectives": [],
    "one_view": "Films one molecule thick have been measured many times and are now seen directly with modern microscopes.",
    "art": "A pond seen from above with a smooth patch spreading from a spoon, and a zoom-in showing a single row of tadpole-shaped molecules standing on the water.",
-   "context": "This card shows how spreading oil on water revealed the size of a molecule, and prepares for soap bubbles."
+   "context": "This card shows how spreading oil on water revealed the size of a molecule, and prepares for soap bubbles.",
+   "tier": "opt"
   },
   {
    "concept": "Plain water cannot make a lasting bubble, and soapy water can",
@@ -152,7 +159,8 @@
    "perspectives": [],
    "one_view": "The make-up of a soap film is measured and agreed.",
    "art": "A slice through a soap film: two rows of tadpole-shaped soap molecules with a thin band of water between them, tails pointing outwards into the air.",
-   "context": "This card explains what a soap film is and why it does not fall apart at once."
+   "context": "This card explains what a soap film is and why it does not fall apart at once.",
+   "tier": "req"
   },
   {
    "concept": "A bubble squeezes the air inside it, and a small bubble squeezes harder than a big one",
@@ -167,7 +175,8 @@
    "perspectives": [],
    "one_view": "The pressure rule is measured and agreed.",
    "art": "A small bubble and a large bubble joined by a straw, with an arrow showing air flowing from the small one to the large one.",
-   "context": "This card shows that a bubble's film presses on its air, and that small bubbles press hardest."
+   "context": "This card shows that a bubble's film presses on its air, and that small bubbles press hardest.",
+   "tier": "opt"
   },
   {
    "concept": "Where bubbles touch, the films always meet three at a time, at 120 degrees",
@@ -182,7 +191,8 @@
    "perspectives": [],
    "one_view": "The rules are proved in mathematics and seen in every froth.",
    "art": "Three bubbles pressed together seen from above, their walls meeting at a point with three equal angles each marked 120 degrees.",
-   "context": "This card gives the rule for how bubbles join, found by a blind scientist and the people who were his eyes."
+   "context": "This card gives the rule for how bubbles join, found by a blind scientist and the people who were his eyes.",
+   "tier": "rec"
   },
   {
    "concept": "The colours on a bubble show how thick its skin is",
@@ -197,7 +207,8 @@
    "perspectives": [],
    "one_view": "Thin-film colours are measured and agreed.",
    "art": "A large bubble with horizontal bands of colour, widest at the bottom, and a small black patch at the very top.",
-   "context": "This card explains where a bubble's colours come from and what they tell about the film."
+   "context": "This card explains where a bubble's colours come from and what they tell about the film.",
+   "tier": "rec"
   },
   {
    "concept": "Where surface tension is uneven, the stronger part drags the surface towards itself",
@@ -216,7 +227,8 @@
     }
    ],
    "art": "A wide steel plate of water seen from above with a tiny white crumb and a zigzag trail, small arrows showing the surface pulling away from the crumb.",
-   "context": "This card shows what happens when one part of a liquid's surface pulls harder than another."
+   "context": "This card shows what happens when one part of a liquid's surface pulls harder than another.",
+   "tier": "opt"
   },
   {
    "concept": "Viscosity is friction inside a liquid, and it is a different thing from surface tension",
@@ -231,7 +243,8 @@
    "perspectives": [],
    "one_view": "Viscosity and surface tension are measured separately and agreed to be different properties.",
    "art": "Two tilted jars, water pouring freely and honey as a slow rope, and a zoom-in of liquid layers sliding with small drag arrows between them.",
-   "context": "This card says what viscosity is and keeps it apart from surface tension."
+   "context": "This card says what viscosity is and keeps it apart from surface tension.",
+   "tier": "req"
   },
   {
    "concept": "Heat makes a liquid flow more easily, and the change is large",
@@ -246,7 +259,8 @@
    "perspectives": [],
    "one_view": "These changes are measured with standard instruments and agreed.",
    "art": "Three spoons pouring the same honey at three temperatures shown by thermometers: a slow rope, a thin stream and a fast runny stream.",
-   "context": "This card explains how heat changes the thickness of a liquid, with numbers."
+   "context": "This card explains how heat changes the thickness of a liquid, with numbers.",
+   "tier": "req"
   },
   {
    "concept": "A gas does the opposite: heat makes it more viscous",
@@ -260,7 +274,8 @@
    "perspectives": [],
    "one_view": "The rise of gas viscosity with temperature is measured and agreed.",
    "art": "Two boxes: a liquid with particles packed close and a thermometer rising beside a down arrow marked viscosity, and a gas with few particles and an up arrow marked viscosity.",
-   "context": "This card tests the idea that heat always makes a fluid thinner, and shows that gases break it."
+   "context": "This card tests the idea that heat always makes a fluid thinner, and shows that gases break it.",
+   "tier": "rec"
   },
   {
    "concept": "In a narrow tube, a small change in width makes a very large change in flow",
@@ -275,7 +290,8 @@
    "perspectives": [],
    "one_view": "The rule is measured and agreed for smooth, steady flow. Swirling flow follows other rules.",
    "art": "Two tubes, one twice as wide as the other, with sixteen arrows of flow coming out of the wide one and one arrow out of the narrow one.",
-   "context": "This card shows why viscosity matters so much in blood vessels, straws and pipes."
+   "context": "This card shows why viscosity matters so much in blood vessels, straws and pipes.",
+   "tier": "opt"
   },
   {
    "concept": "For a bacterium, water is as thick as honey is for us",
@@ -289,7 +305,8 @@
    "perspectives": [],
    "one_view": "These sums have been checked against films of swimming bacteria. Nobody knows what, if anything, swimming is like for a bacterium.",
    "art": "A bacterium with a corkscrew tail in water drawn as thick syrup, beside a child gliding from the wall of a pool.",
-   "context": "This card shows how the same water is a very different thing for a being of a very different size."
+   "context": "This card shows how the same water is a very different thing for a being of a very different size.",
+   "tier": "opt"
   },
   {
    "concept": "A liquid with no viscosity at all exists: helium colder than 2 degrees above the lowest possible temperature",
@@ -304,7 +321,8 @@
    "perspectives": [],
    "one_view": "Zero viscosity in cold liquid helium has been measured many times. How best to picture what the atoms are doing is still discussed.",
    "art": "A small cup of liquid with a thin film creeping up the inside wall, over the rim and dripping from the bottom, a thermometer beside it reading minus 271.",
-   "context": "This card shows the far end of the scale of thickness: a liquid with no inner friction at all."
+   "context": "This card shows the far end of the scale of thickness: a liquid with no inner friction at all.",
+   "tier": "opt"
   },
   {
    "concept": "An old Indian science of matter said that water flows by its nature and ghee flows only when heated",
@@ -326,7 +344,8 @@
     }
    ],
    "art": "A palm-leaf page beside a brass pot of water, a lump of ghee half melted on a hot dosa and a small bar of metal glowing in a furnace.",
-   "context": "This card gives an old Indian account of why things flow, and how it compares with today's account."
+   "context": "This card gives an old Indian account of why things flow, and how it compares with today's account.",
+   "tier": "opt"
   },
   {
    "concept": "Where does 'liquid' end? It depends on how long you are willing to wait",
@@ -353,7 +372,8 @@
     }
    ],
    "art": "A time line from one second to a million years with honey, pitch, a glacier and a mountain placed along it, each drawn drooping at its own place on the line.",
-   "context": "This card says honestly that science has no single sharp line between a very thick liquid and a solid."
+   "context": "This card says honestly that science has no single sharp line between a very thick liquid and a solid.",
+   "tier": "rec"
   }
  ],
  "agreed": [

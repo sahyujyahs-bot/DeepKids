@@ -132,7 +132,8 @@
    ],
    "perspectives": [],
    "art": "A scatter of dots on a graph climbing from bottom left to top right, labelled Golas sold and Sunburn cases.",
-   "context": "This card explains what a correlation is, and why it is only the start of an answer."
+   "context": "This card explains what a correlation is, and why it is only the start of an answer.",
+   "tier": "req"
   },
   {
    "concept": "The hidden third thing",
@@ -146,7 +147,8 @@
    ],
    "perspectives": [],
    "art": "The sun in the middle with one arrow down to a gola and one to a sunburnt shoulder, and a dotted line with a cross between the gola and the shoulder.",
-   "context": "This card explains what a hidden third thing is and how to check for one."
+   "context": "This card explains what a hidden third thing is and how to check for one.",
+   "tier": "req"
   },
   {
    "concept": "Which way round? Sometimes the arrow points the other way",
@@ -160,7 +162,8 @@
    ],
    "perspectives": [],
    "art": "A child in a dentist's chair with two arrows: a crossed-out one from dentist to fillings and a ticked one from sore teeth to dentist.",
-   "context": "This card explains another thing to check when two things go together: which one came first."
+   "context": "This card explains another thing to check when two things go together: which one came first.",
+   "tier": "req"
   },
   {
    "concept": "Chance can make patterns",
@@ -174,7 +177,8 @@
    ],
    "perspectives": [],
    "art": "A strip of twenty coins in a row with a bracket under four heads in a row, labelled luck.",
-   "context": "This card explains why luck alone can look like a pattern, as the 200 coin flips in The Lucky Coin experiment show."
+   "context": "This card explains why luck alone can look like a pattern, as the 200 coin flips in The Lucky Coin experiment show.",
+   "tier": "rec"
   },
   {
    "concept": "More tries, steadier results",
@@ -188,7 +192,8 @@
    ],
    "perspectives": [],
    "art": "Two bar charts side by side: one made from 10 flips with uneven bars, and one made from 200 flips with bars close to the middle.",
-   "context": "This card explains why a few tries are shaky evidence and why many tries are steadier."
+   "context": "This card explains why a few tries are shaky evidence and why many tries are steadier.",
+   "tier": "rec"
   },
   {
    "concept": "A fair comparison needs a control group",
@@ -202,7 +207,8 @@
    ],
    "perspectives": [],
    "art": "Two pots of the same plant side by side, one labelled Test and one labelled Control, in the same sunny window.",
-   "context": "This card explains why you need a control group to see what any treatment really does."
+   "context": "This card explains why you need a control group to see what any treatment really does.",
+   "tier": "req"
   },
   {
    "concept": "Let a coin choose the groups",
@@ -216,7 +222,8 @@
    ],
    "perspectives": [],
    "art": "A hand flipping a coin over six seedlings, with heads going to a left tray and tails to a right tray.",
-   "context": "This card explains why a coin flip is a fair way to make two groups."
+   "context": "This card explains why a coin flip is a fair way to make two groups.",
+   "tier": "req"
   },
   {
    "concept": "Blind tests and the placebo effect",
@@ -230,7 +237,8 @@
    ],
    "perspectives": [],
    "art": "Two identical white pills on a spoon with a curtain between a doctor and a patient.",
-   "context": "This card explains blind tests and the placebo effect, and why testers use them."
+   "context": "This card explains blind tests and the placebo effect, and why testers use them.",
+   "tier": "rec"
   },
   {
    "concept": "Sneaky tricks in evidence",
@@ -244,7 +252,8 @@
    ],
    "perspectives": [],
    "art": "Two bar charts of the same two numbers, one starting at zero with similar bars and one starting at 90 with a tiny bar and a tall bar.",
-   "context": "This card lists five tricks that can make true numbers mislead, and what to ask about each."
+   "context": "This card lists five tricks that can make true numbers mislead, and what to ask about each.",
+   "tier": "rec"
   },
   {
    "concept": "When you cannot run the test: a natural experiment",
@@ -258,7 +267,8 @@
    ],
    "perspectives": [],
    "art": "A street of terrace houses with a blue pipe going to the left side and a green pipe going to the right side, and red crosses on mostly the blue houses.",
-   "context": "This card explains how a doctor in 1854 found a cause without being able to run a test."
+   "context": "This card explains how a doctor in 1854 found a cause without being able to run a test.",
+   "tier": "rec"
   },
   {
    "concept": "Stronger and weaker evidence",
@@ -271,7 +281,8 @@
    ],
    "perspectives": [],
    "art": "A ladder with five rungs labelled A story, A table of all cases, A control group, Random and blind, Many tests agree, with a child climbing it.",
-   "context": "This card gives one way to rank evidence, and says honestly that people still argue about it."
+   "context": "This card gives one way to rank evidence, and says honestly that people still argue about it.",
+   "tier": "opt"
   },
   {
    "concept": "How strong must the evidence be?",
@@ -296,7 +307,8 @@
     }
    ],
    "art": "Three people at a see-saw, with a feather labelled Weather forecast on one side and a heavy stone labelled Moon is cheese on the other.",
-   "context": "This card is about a question people still argue over: how strong must evidence be before a claim is accepted?"
+   "context": "This card is about a question people still argue over: how strong must evidence be before a claim is accepted?",
+   "tier": "opt"
   }
  ],
  "agreed": [

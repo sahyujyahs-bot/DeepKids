@@ -65,7 +65,8 @@
    ],
    "perspectives": [],
    "context": "This card says what a feeling is.",
-   "art": "Four small pictures of the same child: heart thumping beside a barking dog, red face beside a fallen tower of blocks, a tear while waving goodbye at a door, and a big laugh."
+   "art": "Four small pictures of the same child: heart thumping beside a barking dog, red face beside a fallen tower of blocks, a tear while waving goodbye at a door, and a big laugh.",
+   "tier": "req"
   },
   {
    "concept": "Every feeling is all right to have",
@@ -79,7 +80,8 @@
    ],
    "perspectives": [],
    "context": "This card says that no feeling is a bad feeling.",
-   "art": "A child stepping back from the edge of a busy road with cars and autos going past, holding a grown-up's hand."
+   "art": "A child stepping back from the edge of a busy road with cars and autos going past, holding a grown-up's hand.",
+   "tier": "req"
   },
   {
    "concept": "Feelings come and go",
@@ -93,7 +95,8 @@
    ],
    "perspectives": [],
    "context": "This card is about how feelings change through a day.",
-   "art": "A row of five faces drawn by a child, labelled with clock times from morning to night: sleepy, happy, cross, calm, excited."
+   "art": "A row of five faces drawn by a child, labelled with clock times from morning to night: sleepy, happy, cross, calm, excited.",
+   "tier": "rec"
   },
   {
    "concept": "Naming a feeling helps",
@@ -106,7 +109,8 @@
    ],
    "perspectives": [],
    "context": "This card is about why saying the name of a feeling helps.",
-   "art": "A child with fists clenched saying 'I am angry!' to her mother, with a small cloud above her head getting smaller."
+   "art": "A child with fists clenched saying 'I am angry!' to her mother, with a small cloud above her head getting smaller.",
+   "tier": "rec"
   },
   {
    "concept": "What helps when you feel sad or angry",
@@ -132,7 +136,8 @@
     }
    ],
    "context": "This card is about the things that help with big, hard feelings.",
-   "art": "A child sitting on a floor cushion, breathing out slowly with puffed cheeks, while an older person sits beside them with an arm round their shoulders."
+   "art": "A child sitting on a floor cushion, breathing out slowly with puffed cheeks, while an older person sits beside them with an arm round their shoulders.",
+   "tier": "req"
   },
   {
    "concept": "Other animals have feelings too",
@@ -154,7 +159,8 @@
     }
    ],
    "context": "This card is about feelings in humans and other animals.",
-   "art": "A happy dog jumping up at a girl coming in through a flat's front door, with a touch-me-not plant in a pot on the windowsill, leaves folded."
+   "art": "A happy dog jumping up at a girl coming in through a flat's front door, with a touch-me-not plant in a pot on the windowsill, leaves folded.",
+   "tier": "rec"
   }
  ],
  "agreed": [

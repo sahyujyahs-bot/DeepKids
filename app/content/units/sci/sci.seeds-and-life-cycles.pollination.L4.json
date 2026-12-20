@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "That seeds need pollen was proved by Rudolf Camerarius in 1694 and has been confirmed in every flowering plant tested.",
    "art": "A hibiscus flower cut in half, with labels on the anthers, the stigma and the ovules at the base, and a dotted arrow from an anther to a stigma.",
-   "context": "This card says what pollination is and why a flower needs it."
+   "context": "This card says what pollination is and why a flower needs it.",
+   "tier": "req"
   },
   {
    "concept": "A plant cannot walk to a mate, so something must carry the pollen",
@@ -48,7 +49,8 @@
    "perspectives": [],
    "one_view": "The need for a carrier follows from plants being rooted. The estimate of animal pollination is one study's count and is marked as such.",
    "art": "Two papaya trees a short distance apart, one with small pollen flowers and one with young fruit, and a dotted path through the air between them with a question mark.",
-   "context": "This card explains why pollen has to travel, and gives the share of plants that use animals, wind and water."
+   "context": "This card explains why pollen has to travel, and gives the share of plants that use animals, wind and water.",
+   "tier": "req"
   },
   {
    "concept": "Wind carries pollen for maize, bajra and the grasses",
@@ -63,7 +65,8 @@
    "perspectives": [],
    "one_view": "The features of wind flowers and the amounts of pollen are measured and agreed.",
    "art": "A maize plant with pollen drifting from the tassel at the top down to the silks of a cob, and a small inset of a cob with a few missing kernels.",
-   "context": "This card describes wind pollination and the kind of flower that uses it."
+   "context": "This card describes wind pollination and the kind of flower that uses it.",
+   "tier": "req"
   },
   {
    "concept": "A few plants send their pollen by water",
@@ -77,7 +80,8 @@
    "perspectives": [],
    "one_view": "Water pollination is rare and well described. Fewer than 2 in 100 kinds of flowering plant are thought to use it.",
    "art": "A pond in cross-section with tape grass on the bottom, a seed flower on a long stalk at the surface, and tiny boat-like pollen flowers floating towards it.",
-   "context": "This card shows the rarest carrier of pollen, water, with a plant found in Indian ponds."
+   "context": "This card shows the rarest carrier of pollen, water, with a plant found in Indian ponds.",
+   "tier": "rec"
   },
   {
    "concept": "What a bee comes for: nectar and pollen",
@@ -91,7 +95,8 @@
    "perspectives": [],
    "one_view": "What bees collect and how pollen sticks to them have been measured directly. The electric charge was shown in 2013 by Dominic Clarke, Daniel Robert and colleagues.",
    "art": "A honeybee on a flower, magnified, with yellow pollen grains stuck all over her branched hairs and her tongue reaching into the flower's centre.",
-   "context": "This card says why a bee visits flowers and how pollen ends up on her body."
+   "context": "This card says why a bee visits flowers and how pollen ends up on her body.",
+   "tier": "req"
   },
   {
    "concept": "India has more than 700 kinds of bee, and most are not honeybees",
@@ -117,7 +122,8 @@
     }
    ],
    "art": "A row of Indian bees drawn to scale: a large rock bee, a hive bee, a tiny dwarf bee, a very small stingless bee, a big black carpenter bee and a blue-banded bee.",
-   "context": "This card introduces the bees of India and shows that honeybees are a small part of them."
+   "context": "This card introduces the bees of India and shows that honeybees are a small part of them.",
+   "tier": "req"
   },
   {
    "concept": "Buzz pollination: brinjal and tomato pollen comes out only when shaken",
@@ -131,7 +137,8 @@
    "perspectives": [],
    "one_view": "Buzz pollination has been filmed and measured in many plants. Why so many unrelated plants have come to lock their pollen away is discussed in the next card.",
    "art": "A cross-section of a brinjal flower with tube-shaped anthers and a carpenter bee curled round them, with vibration lines and a puff of pollen coming from the tips.",
-   "context": "This card explains why some flowers need a bee who can buzz."
+   "context": "This card explains why some flowers need a bee who can buzz.",
+   "tier": "rec"
   },
   {
    "concept": "Bee and flower want different things from the same pollen",
@@ -157,7 +164,8 @@
     }
    ],
    "art": "A bee combing pollen from her body into a yellow ball on her back leg, with a few stray grains circled on her back where her legs cannot reach.",
-   "context": "This card looks at what the bee and the flower each want, and shows that they are not the same."
+   "context": "This card looks at what the bee and the flower each want, and shows that they are not the same.",
+   "tier": "req"
   },
   {
    "concept": "Cheats on both sides: nectar thieves and flowers that give nothing",
@@ -179,7 +187,8 @@
     }
    ],
    "art": "A long tube flower with a carpenter bee biting a slit at its base, and beside it an orchid shaped and coloured like a female bee.",
-   "context": "This card gives cases where a visitor takes without pollinating, or a flower attracts without paying."
+   "context": "This card gives cases where a visitor takes without pollinating, or a flower attracts without paying.",
+   "tier": "opt"
   },
   {
    "concept": "A flower's signs: 'open', 'this way' and 'already visited'",
@@ -193,7 +202,8 @@
    "perspectives": [],
    "one_view": "Colour change after pollination has been recorded in several hundred kinds of plant. Martha Weiss showed in 1991 that pollinators use it.",
    "art": "A lantana flower cluster seen from above with yellow flowers in the centre and pink ones round the rim, and a butterfly's tongue in a yellow one.",
-   "context": "This card shows how a flower signals to visitors, including a signal that a flower has no nectar left."
+   "context": "This card shows how a flower signals to visitors, including a signal that a flower has no nectar left.",
+   "tier": "rec"
   },
   {
    "concept": "How a honeybee tells her sisters where the flowers are",
@@ -215,7 +225,8 @@
     }
    ],
    "art": "A comb with one bee tracing a figure-of-eight path, a dotted waggle line in the middle, and a small diagram showing the same angle between the Sun and a patch of flowers.",
-   "context": "This card explains how honeybees share the location of flowers, and how the idea was tested."
+   "context": "This card explains how honeybees share the location of flowers, and how the idea was tested.",
+   "tier": "opt"
   },
   {
    "concept": "Birds carry pollen for red and orange flowers with deep cups of nectar",
@@ -229,7 +240,8 @@
    "perspectives": [],
    "one_view": "The match between flower features and bird visitors is well recorded. It is a tendency with exceptions, and the card says 'usually'.",
    "art": "A purple-rumped sunbird hanging on a red coral tree flower with yellow pollen on the bird's forehead, and a palm squirrel on a flame of the forest branch behind.",
-   "context": "This card describes bird pollination with Indian birds and trees."
+   "context": "This card describes bird pollination with Indian birds and trees.",
+   "tier": "rec"
   },
   {
    "concept": "The night shift: moths and bats, and a moth who was predicted before anyone found one",
@@ -243,7 +255,8 @@
    "perspectives": [],
    "one_view": "Night pollination and the Madagascar moth are documented. The prediction is a famous case of an idea tested by a later discovery.",
    "art": "A night scene with a hawkmoth hovering at a white tube flower, the long tongue uncoiled, and a fruit bat with a pollen-dusted face at a kapok flower.",
-   "context": "This card describes pollination by moths and bats, and a prediction that came true."
+   "context": "This card describes pollination by moths and bats, and a prediction that came true.",
+   "tier": "opt"
   },
   {
    "concept": "Flies and beetles: mango flowers are visited mostly by flies, and chocolate needs a midge",
@@ -257,7 +270,8 @@
    "perspectives": [],
    "one_view": "The counts of flower visitors come from field studies on several continents and are not disputed.",
    "art": "A spray of tiny mango flowers with several flies and a hoverfly on it, and an inset of a very small midge inside a cocoa flower.",
-   "context": "This card gives credit to flies and other insects that pollinate without being noticed."
+   "context": "This card gives credit to flies and other insects that pollinate without being noticed.",
+   "tier": "opt"
   },
   {
    "concept": "The fig and the fig wasp: neither can have young without the other",
@@ -279,7 +293,8 @@
     }
    ],
    "art": "A cluster fig cut open to show the inside lined with tiny flowers, with a minute wasp entering through the hole at the end.",
-   "context": "This card tells how figs are pollinated, the closest partnership between a plant and an insect that is known."
+   "context": "This card tells how figs are pollinated, the closest partnership between a plant and an insect that is known.",
+   "tier": "req"
   },
   {
    "concept": "Which came first, flowers or pollinators?",
@@ -301,7 +316,8 @@
     }
    ],
    "art": "A timeline with a cone plant and a beetle at 165 and 99 million years, the first small flower at 130 million years, and a bee in amber at 100 million years.",
-   "context": "This card asks whether pollinators are older than flowers, and gives the evidence from fossils and from DNA."
+   "context": "This card asks whether pollinators are older than flowers, and gives the evidence from fossils and from DNA.",
+   "tier": "opt"
   },
   {
    "concept": "People pollinate by hand, and a boy of twelve showed the world how to do vanilla",
@@ -316,7 +332,8 @@
    "perspectives": [],
    "one_view": "These are historical records. The card gives credit where the records place it.",
    "art": "A boy's hands holding a pale green vanilla flower, lifting a small flap inside it with a thin stick.",
-   "context": "This card shows that people act as pollinators too, and tells who discovered how to pollinate vanilla."
+   "context": "This card shows that people act as pollinators too, and tells who discovered how to pollinate vanilla.",
+   "tier": "rec"
   },
   {
    "concept": "What on your plate needed a pollinator?",
@@ -331,7 +348,8 @@
    "perspectives": [],
    "one_view": "The crop list is from one large review that is widely used. The estimate of deaths is one model's figure and is marked as an estimate.",
    "art": "A thali divided in two: on one side rice, roti and a ragi ball, on the other a heap of fruits, vegetables, mustard oil and a cup of coffee, with small bees and flies drawn over the second side.",
-   "context": "This card sorts everyday foods by whether they need animal pollinators."
+   "context": "This card sorts everyday foods by whether they need animal pollinators.",
+   "tier": "opt"
   },
   {
    "concept": "Are pollinators disappearing?",
@@ -353,7 +371,8 @@
     }
    ],
    "art": "Two notebooks side by side: one from Britain full of dated tallies of bees, and one labelled India with nearly empty pages and a pencil lying on it.",
-   "context": "This card gives the evidence and the gaps on the question of pollinator decline."
+   "context": "This card gives the evidence and the gaps on the question of pollinator decline.",
+   "tier": "rec"
   },
   {
    "concept": "Is keeping more honeybees the way to protect pollination?",
@@ -379,7 +398,8 @@
     }
    ],
    "art": "An apple orchard in bloom with a row of bee boxes on one side and, on the other, a rough bank of wild flowers with several different wild bees.",
-   "context": "This card gives the argument about whether honeybees can stand in for wild pollinators."
+   "context": "This card gives the argument about whether honeybees can stand in for wild pollinators.",
+   "tier": "opt"
   },
   {
    "concept": "Engineers and farmers try to do the pollinator's job",
@@ -401,7 +421,8 @@
     }
    ],
    "art": "A person on a ladder in a blossoming pear tree dabbing flowers with a feather brush, and in the corner a child blowing soap bubbles towards a branch of flowers.",
-   "context": "This card shows how people have tried to replace pollinators with hands and machines, and how the attempts compare."
+   "context": "This card shows how people have tried to replace pollinators with hands and machines, and how the attempts compare.",
+   "tier": "opt"
   }
  ],
  "agreed": [

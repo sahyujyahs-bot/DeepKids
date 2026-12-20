@@ -260,9 +260,10 @@ function pinOrder(s, q) {
 }
 // the opposite of logSession: a lesson ticked off by mistake goes back to not done
 function unlogSession(u, date) {
-  const i = S.log.findIndex((l) => l.date === date && l.key === u.k && l.kind !== "skipped");
-  if (i < 0) return;
-  S.log.splice(i, 1);
+  const n = S.log.length;
+  S.log = S.log.filter((l) => !(l.date === date && l.key === u.k && l.kind !== "skipped"));
+  if (u.board === "unit") S.tl[date + "|unticked|" + u.k] = Date.now(); // the unit's clock must not tick it done again
+  if (S.log.length === n) return;
   const p = u.board !== "unit" && S.progress[u.k];
   if (!p) return;
   p.sessions = Math.max(0, (p.sessions || 0) - 1);
@@ -270,6 +271,7 @@ function unlogSession(u, date) {
   else if (p.status === "completed" && p.sessions < sessionsFor(u)) p.status = "learning";
 }
 function logSession(u, kind) {
+  delete S.tl[today + "|unticked|" + u.k];
   if (u.board === "unit") {
     const d = new Date();
     S.log.unshift({

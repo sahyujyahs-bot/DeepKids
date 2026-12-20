@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "These four names are used by pilots and engineers everywhere, and the forces are measured in flight.",
    "art": "A side view of an airliner with four arrows: weight down, lift up, thrust forward and drag backward.",
-   "context": "This card names the four forces that every later card uses."
+   "context": "This card names the four forces that every later card uses.",
+   "tier": "req"
   },
   {
    "concept": "A wing gets lift by turning air downward, and the air pushes the wing up",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "That a lifting wing sends air downward is measured behind every wing. A later card gives two other correct ways of describing lift, and the argument about them.",
    "art": "A child walking with a tilted postcard held out, with lines of air bending down behind the card and a short arrow pushing the card up.",
-   "context": "This card gives the plain cause of lift, which the lesson then puts numbers on."
+   "context": "This card gives the plain cause of lift, which the lesson then puts numbers on.",
+   "tier": "req"
   },
   {
    "concept": "Drag is the air's push backward, and every flyer pays it",
@@ -64,7 +66,8 @@
    "perspectives": [],
    "one_view": "Drag is measured in wind tunnels and in flight, and the measurements agree. The Class 5 lesson on air and water resistance takes drag further.",
    "art": "A paper dart and a crumpled paper ball in the same stream of air, with a short backward arrow on the dart and a long backward arrow on the ball.",
-   "context": "This card names the force that lift must always be weighed against."
+   "context": "This card names the force that lift must always be weighed against.",
+   "tier": "req"
   },
   {
    "concept": "Twice the speed gives about four times the lift",
@@ -79,7 +82,8 @@
    "perspectives": [],
    "one_view": "The square rule for lift is measured in wind tunnels and in flight tests, and the results agree.",
    "art": "Two identical wings, one with a speed arrow of length 1 and a lift arrow of length 1, the other with a speed arrow of length 2 and a lift arrow of length 4.",
-   "context": "This card gives the most important number rule in flight."
+   "context": "This card gives the most important number rule in flight.",
+   "tier": "req"
   },
   {
    "concept": "A bigger wing lifts more, and thin air lifts less",
@@ -94,7 +98,8 @@
    "perspectives": [],
    "one_view": "How lift depends on wing area and air density is measured and agreed.",
    "art": "Two boxes of one cubic metre, one crowded with dots marked 'sea level' and one with fewer dots marked 'Leh', and under each the same wing with a long and a shorter lift arrow.",
-   "context": "This card adds wing size and the air itself to the things that set lift."
+   "context": "This card adds wing size and the air itself to the things that set lift.",
+   "tier": "rec"
   },
   {
    "concept": "In level flight, lift equals weight, so what matters is the weight on each square metre of wing",
@@ -109,7 +114,8 @@
    "perspectives": [],
    "one_view": "That lift equals weight in level flight follows from the laws of motion. Wing loading is plain division of measured numbers.",
    "art": "A paper plane and an airliner side by side, each with its wing area marked and the weight on each square metre written below.",
-   "context": "This card gives wing loading, which decides how fast a flyer must go. A paper dart carries 170 grams on each square metre, and an airliner 570 kilograms."
+   "context": "This card gives wing loading, which decides how fast a flyer must go. A paper dart carries 170 grams on each square metre, and an airliner 570 kilograms.",
+   "tier": "req"
   },
   {
    "concept": "A heavily loaded wing must fly fast, which is why a jet needs a long runway",
@@ -132,7 +138,8 @@
     }
    ],
    "art": "Two aeroplanes on a runway: a light biplane lifting off after a short run, and a big jet lifting off at the far end of a long runway, with speeds written beside them.",
-   "context": "This card joins the square rule to wing loading, and explains runways and high airports."
+   "context": "This card joins the square rule to wing loading, and explains runways and high airports.",
+   "tier": "rec"
   },
   {
    "concept": "How 70 tonnes stays up: the wings send about 85 tonnes of air downward every second",
@@ -147,7 +154,8 @@
    "perspectives": [],
    "one_view": "That lift goes with downward-moving air follows from the laws of motion. Exact sums for a real plane are done by computer and checked in wind tunnels.",
    "art": "An airliner seen from the front with a wide tube of air in front of it, and the tube leaving behind it bent downward.",
-   "context": "This card answers the lesson's main question with real numbers for a real plane."
+   "context": "This card answers the lesson's main question with real numbers for a real plane.",
+   "tier": "opt"
   },
   {
    "concept": "Tilt a wing more and it lifts more, until it stalls",
@@ -167,7 +175,8 @@
    ],
    "one_view": "The stall is measured in wind tunnels and met by pilots in training everywhere, and all agree on what happens.",
    "art": "Three side views of a wing at 5, 12 and 20 degrees, with smooth lines of air on the first two and a swirl of broken air on top of the third.",
-   "context": "This card gives the fourth thing that sets lift, and the limit that every pilot must respect."
+   "context": "This card gives the fourth thing that sets lift, and the limit that every pilot must respect.",
+   "tier": "req"
   },
   {
    "concept": "A curved wing gives more lift for less drag than a flat sheet",
@@ -190,7 +199,8 @@
     }
    ],
    "art": "Three wing cross-sections side by side: a flat plate with a messy wake, a curved thin wing with smooth air, and a thick rounded airliner wing.",
-   "context": "This card explains the shape of a wing, and how that shape was found by testing."
+   "context": "This card explains the shape of a wing, and how that shape was found by testing.",
+   "tier": "opt"
   },
   {
    "concept": "Flaps and slats let a fast wing fly slowly for take-off and landing",
@@ -213,7 +223,8 @@
     }
    ],
    "art": "An airliner wing seen from behind with flaps down and slats out, and a dotted line showing the longer, more curved shape the wing has for landing.",
-   "context": "This card shows how one wing is made to work at two very different speeds."
+   "context": "This card shows how one wing is made to work at two very different speeds.",
+   "tier": "opt"
   },
   {
    "concept": "The glide ratio: how many metres forward for each metre down",
@@ -228,7 +239,8 @@
    "perspectives": [],
    "one_view": "Glide ratios are measured in flight, and the Air Transat landing is recorded in the official accident report.",
    "art": "A glide path drawn as a long slope: a plane at height 1,000 metres, the ground reached 17,000 metres away, and the two lengths written as a fraction.",
-   "context": "This card joins lift and drag into one number that a child can measure with a paper plane."
+   "context": "This card joins lift and drag into one number that a child can measure with a paper plane.",
+   "tier": "rec"
   },
   {
    "concept": "Engines do not hold a plane up: they push it forward against drag",
@@ -248,7 +260,8 @@
    ],
    "one_view": "That thrust balances drag in steady flight is measured on every flight, and no other account is in use.",
    "art": "A propeller blade seen from the side with its lift arrow pointing forward, and next to it a jet engine with a long arrow of air going out of the back.",
-   "context": "This card corrects the most common wrong idea about how planes stay up."
+   "context": "This card corrects the most common wrong idea about how planes stay up.",
+   "tier": "req"
   },
   {
    "concept": "A heavier glider flies faster down the same slope, and goes about as far",
@@ -268,7 +281,8 @@
    ],
    "one_view": "That weight changes the speed of a glide and hardly changes its slope is measured by flying the same glider at different loads.",
    "art": "Two gliders on the same sloping path: a light one drawn with a short speed arrow and a heavy one with a longer arrow, both landing at the same spot.",
-   "context": "This card explains the result of the Heavy Plane test, which most people guess wrongly."
+   "context": "This card explains the result of the Heavy Plane test, which most people guess wrongly.",
+   "tier": "rec"
   },
   {
    "concept": "Long narrow wings glide best, and short broad wings turn best",
@@ -291,7 +305,8 @@
     }
    ],
    "art": "Four wings side by side, from above: a sailplane's very long narrow wing, a vulture's broad fingered wing, a crow's short wing and an airliner wing with a small upturned tip.",
-   "context": "This card explains why wings come in such different outlines, in birds and in machines."
+   "context": "This card explains why wings come in such different outlines, in birds and in machines.",
+   "tier": "opt"
   },
   {
    "concept": "Bigger flyers carry more on each square metre of wing, so they must fly faster",
@@ -306,7 +321,8 @@
    "perspectives": [],
    "one_view": "That weight grows faster than wing area is plain geometry, and the effect on flying speed has been measured across insects, birds and aircraft.",
    "art": "The same bird shape drawn at two sizes, with 1 and 2 written for the lengths, 1 and 4 for the wing areas, and 1 and 8 for the weights.",
-   "context": "This card uses wing loading to explain why big flyers are fast and why flying animals have a largest size."
+   "context": "This card uses wing loading to explain why big flyers are fast and why flying animals have a largest size.",
+   "tier": "opt"
   },
   {
    "concept": "A flapping wing is a wing and a propeller in one",
@@ -329,7 +345,8 @@
     }
    ],
    "art": "A flying pigeon seen from the side with the inner wing marked 'lift' and the outer wing marked 'thrust', and a small drawing of an insect wing with a swirl along the front edge.",
-   "context": "This card shows how animals fly without separate engines, and where aeroplane sums stop working."
+   "context": "This card shows how animals fly without separate engines, and where aeroplane sums stop working.",
+   "tier": "opt"
   },
   {
    "concept": "A balloon stays up in a different way: it floats, as a boat does",
@@ -344,7 +361,8 @@
    "perspectives": [],
    "one_view": "Floating in air follows the same measured rule as floating in water. The Class 5 lesson on air and water resistance explains upthrust.",
    "art": "A hot-air balloon with an arrow of upthrust, beside a wing with an arrow of lift, with the words 'pushes air aside' and 'sends air down'.",
-   "context": "This card sets wings beside the other way of staying up, so that the difference is clear."
+   "context": "This card sets wings beside the other way of staying up, so that the difference is clear.",
+   "tier": "opt"
   },
   {
    "concept": "A wing can push in any direction: down on a racing car, up under a boat, sideways on a sail",
@@ -364,7 +382,8 @@
    ],
    "one_view": "Wings that push down, and wings in water, follow the same measured rules as wings on a plane.",
    "art": "A racing car with a wing on its back and a downward arrow, a boat lifted on underwater wings, and a sailing boat seen from above with arrows for wind and push.",
-   "context": "This card shows that 'lift' is a sideways push from a flow, of which flying upward is one case."
+   "context": "This card shows that 'lift' is a sideways push from a flow, of which flying upward is one case.",
+   "tier": "opt"
   },
   {
    "concept": "Near the speed of sound the air cannot get out of the way, so fast wings are swept back",
@@ -387,7 +406,8 @@
     }
    ],
    "art": "Two wings seen from above, a straight one and a swept one, with lines of air meeting each at different angles and a small shock wave sketched on the straight one.",
-   "context": "This card explains the swept shape of airliner wings, and credits an engineer who was long left out."
+   "context": "This card explains the swept shape of airliner wings, and credits an engineer who was long left out.",
+   "tier": "opt"
   },
   {
    "concept": "Why is there lift? Three correct descriptions, and an argument about which explains best",
@@ -414,7 +434,8 @@
     }
    ],
    "art": "A wing in a smoke tunnel drawn three times: with arrows of downward-turned air, with high and low pressure marked below and above, and with a ring of circling flow round it.",
-   "context": "This card shows a real, living argument among experts who all agree on the measurements."
+   "context": "This card shows a real, living argument among experts who all agree on the measurements.",
+   "tier": "rec"
   },
   {
    "concept": "Flying chariots in India's old stories, and what a test of one text found",
@@ -441,7 +462,8 @@
     }
    ],
    "art": "A sky with a winged chariot drawn in the style of an old painting, beside a festival kite and a small modern glider.",
-   "context": "This card treats an often-heated question calmly: what the stories are, what one text claims, and what testing found."
+   "context": "This card treats an often-heated question calmly: what the stories are, what one text claims, and what testing found.",
+   "tier": "opt"
   }
  ],
  "agreed": [

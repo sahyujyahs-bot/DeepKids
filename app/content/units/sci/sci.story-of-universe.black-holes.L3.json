@@ -100,7 +100,8 @@
     "The black hole at the centre of our galaxy is about 4 million times as heavy as the Sun."
    ],
    "perspectives": [],
-   "art": "A drawing in three steps: a big ball, the same ball squeezed smaller, and finally a tiny black dot with arrows of light curling back into it."
+   "art": "A drawing in three steps: a big ball, the same ball squeezed smaller, and finally a tiny black dot with arrows of light curling back into it.",
+   "tier": "req"
   },
   {
    "concept": "Why a black hole looks black",
@@ -113,7 +114,8 @@
     "Astronomers can see the area round a black hole, because gas there glows very hot. The black hole itself sends out no light."
    ],
    "perspectives": [],
-   "art": "Three panels: light bouncing off white paper, light mostly soaked up by black paper with one weak bounce, and light going into a hole in a box and never coming out."
+   "art": "Three panels: light bouncing off white paper, light mostly soaked up by black paper with one weak bounce, and light going into a hole in a box and never coming out.",
+   "tier": "req"
   },
   {
    "concept": "Escape speed: why light cannot get out",
@@ -126,7 +128,8 @@
     "Light travels at about 3 lakh kilometres a second. It escapes the Earth and the Sun easily, but not a black hole."
    ],
    "perspectives": [],
-   "art": "Three balls thrown up from the ground: a slow one that comes straight back, a faster one that goes higher, and a very fast one that keeps going into space."
+   "art": "Three balls thrown up from the ground: a slow one that comes straight back, a faster one that goes higher, and a very fast one that keeps going into space.",
+   "tier": "req"
   },
   {
    "concept": "How a black hole forms",
@@ -138,7 +141,8 @@
     "The black hole in Cygnus X-1, about 7,000 light-years away, is about 20 times as heavy as the Sun. It formed from a giant star."
    ],
    "perspectives": [],
-   "art": "A giant star in four steps: shining, swelling, its middle collapsing with a bright flash, and finally a small black dot where the middle was."
+   "art": "A giant star in four steps: shining, swelling, its middle collapsing with a bright flash, and finally a small black dot where the middle was.",
+   "tier": "rec"
   },
   {
    "concept": "Black holes do not suck things in from far away",
@@ -150,7 +154,8 @@
     "The nearest black hole we know of, Gaia BH1, has a star going round it once every 186 days, at a safe distance."
    ],
    "perspectives": [],
-   "art": "Two pictures side by side: the Earth going round the Sun, and the Earth going round a tiny black hole on exactly the same path, in darkness."
+   "art": "Two pictures side by side: the Earth going round the Sun, and the Earth going round a tiny black hole on exactly the same path, in darkness.",
+   "tier": "rec"
   },
   {
    "concept": "How we find something we cannot see",
@@ -163,7 +168,8 @@
     "India's AstroSat space telescope, launched in 2015, measures X-rays from hot gas falling towards black holes."
    ],
    "perspectives": [],
-   "art": "A spot of empty dark space with three stars moving on tight oval paths round it, and a telescope on a mountain pointing at them."
+   "art": "A spot of empty dark space with three stars moving on tight oval paths round it, and a telescope on a mountain pointing at them.",
+   "tier": "rec"
   },
   {
    "concept": "How did the giant black holes in the centres of galaxies get so big?",
@@ -182,7 +188,8 @@
      "explanation": "Some started big. A huge cloud of gas may have collapsed straight into a heavy black hole, without becoming a star first. This would give them a head start."
     }
    ],
-   "art": "Two paths drawn side by side: many small black holes joining into one big one, and a huge gas cloud collapsing straight into a big black hole."
+   "art": "Two paths drawn side by side: many small black holes joining into one big one, and a huge gas cloud collapsing straight into a big black hole.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -1,0 +1,3111 @@
+{
+ "id": "drama",
+ "name": "Drama and theatre",
+ "for": [
+  "Drama & Theatre"
+ ],
+ "match": [
+  "drama",
+  "theatre",
+  "theater",
+  "acting",
+  "actor",
+  "play",
+  "stage",
+  "puppet",
+  "puppets",
+  "puppetry",
+  "koothu",
+  "skit",
+  "mime"
+ ],
+ "about": "A child who acts, tells stories or loves puppets learns what makes a voice, how a hall carries sound, how shadows and beats and stages work, what the body does when we feel, how memory holds lines, and the many great stages of India and the world. It ends with the child writing, staging and performing a short play or puppet show for family.",
+ "sessions": [
+  {
+   "id": "voice",
+   "n": 1,
+   "title": "Where does my voice come from?",
+   "question": "When I speak or sing, what is actually making the sound?",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Rest your fingertips lightly on the front of your throat and say a long \"mmmm\". Feel the tiny buzz? Now stop, and say nothing. The buzz is gone. Your voice is not a thing hiding in your mouth. It is a movement you can feel with your hand. Today you find out what is moving.",
+     "pic": {
+      "k": "draw",
+      "w": 100,
+      "h": 92,
+      "items": [
+       [
+        "paper",
+        "M24 28A16 16 0 1 0 56 28A16 16 0 1 0 24 28Z"
+       ],
+       [
+        "soft",
+        "M34 44H46V60H34Z"
+       ],
+       [
+        "dark",
+        "M37 52A3 3 0 1 0 43 52A3 3 0 1 0 37 52Z"
+       ],
+       [
+        "fill",
+        "M21 74A9 9 0 1 0 39 74A9 9 0 1 0 21 74Z"
+       ],
+       [
+        "fill",
+        "M41 74A9 9 0 1 0 59 74A9 9 0 1 0 41 74Z"
+       ],
+       [
+        "cut",
+        "M40 66L40 56M38.8 58.3L40 56L41.2 58.3"
+       ],
+       [
+        "red",
+        "M58 28L82 28M79.7 26.8L82 28L79.7 29.2"
+       ],
+       [
+        "red",
+        "M58 32L80 36M78 34.4L80 36L77.5 36.8"
+       ]
+      ],
+      "text": [
+       [
+        66,
+        50,
+        "folds buzz here"
+       ],
+       [
+        40,
+        90,
+        "lungs push air up"
+       ],
+       [
+        72,
+        22,
+        "sound"
+       ]
+      ],
+      "caption": "A side picture of a head and neck. Air from two lungs goes up the neck past two small folds that buzz, and sound comes out of the mouth."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Feel your own voice",
+     "need": "Your own hands, and a quiet spot. A small strip of paper or a tissue if you have one.",
+     "steps": [
+      {
+       "t": "Rest two fingers on the front of your throat. Hum a low note, like a sleepy bee. Then hum a high note, like a mosquito. Does the buzz feel the same?"
+      },
+      {
+       "t": "Say a long \"sss\" like a snake, then a long \"zzz\" like a bee. Keep your fingers on your throat. One of them buzzes and one does not."
+      },
+      {
+       "t": "Hold the paper strip a hand's width in front of your lips. Say \"p\" with a puff, and then say \"mmm\" with your lips closed. Watch the strip."
+      },
+      {
+       "t": "Take a breath, hum one steady note, and count in your head, \"one, two, three...\" until you run out of air. Ask a helper to count with a clock."
+      }
+     ],
+     "record": [
+      {
+       "k": "buzzSound",
+       "label": "Which one buzzed in your throat, sss or zzz",
+       "unit": ""
+      },
+      {
+       "k": "humSeconds",
+       "label": "Seconds you could hum on one breath",
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "When you slide your hum from a low note to a high note, what changes inside your throat?",
+     "options": [
+      "The buzzing gets slower",
+      "The buzzing gets faster",
+      "The buzzing stops and a different thing takes over"
+     ],
+     "answer": 1,
+     "why": "Higher notes are faster buzzes. A high note and a low note are the same kind of movement, only quicker or slower. If you guessed slower, you are not alone: many people think a high note is \"more\" of something, but it is not more, it is quicker."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "wave",
+      "freq": [
+       1,
+       10,
+       3
+      ],
+      "amp": [
+       1,
+       10,
+       5
+      ]
+     },
+     "do": "Drag the frequency slider up and down, and then the amplitude slider. Keep the other one still each time.",
+     "see": "Frequency is how many wiggles happen every second. More wiggles a second sounds higher, like a mosquito. Amplitude is how tall each wiggle is. Taller wiggles sound louder. A voice can change both, which is why you can sing a high quiet note and a low loud one."
+    },
+    {
+     "type": "know",
+     "title": "Two little folds that open and close",
+     "text": "In your throat, at the top of the windpipe, sit two soft folds of skin called the vocal folds. Many people call them vocal cords. When you are quiet, they are open and air passes between them without a sound.\n\nWhen you speak or sing, the muscles bring the folds close together. Air from your lungs pushes through the narrow gap, and the folds are pushed open, then spring back, open again, shut again, very fast. In normal speaking this happens somewhere between about 100 and 300 times every second, slower in low voices and faster in high ones. That buzzing in the air is the sound.\n\nThe buzz itself is a plain hum. Your throat, mouth, tongue, lips and nose then shape it into \"ah\" or \"ee\" or \"oo\", and your tongue and lips make the clicks and puffs of \"k\" and \"p\". That is why \"zzz\" buzzed and \"sss\" did not: \"z\" uses the folds and \"s\" only uses hissing air.\n\nShorter folds buzz faster, so children's voices are usually higher than grown-ups'. In the teenage years the folds grow longer and thicker in most people and the voice drops. Other animals have voices too. Birds sing with a different part, called the syrinx, and elephants make rumbles so low that human ears can hardly hear them.",
+     "unit": "sci.sound.vibration"
+    },
+    {
+     "type": "math",
+     "title": "Counting buzzes",
+     "text": "If you know how many times something happens in one second, you can find out how many times it happens in more seconds by multiplying. Scientists write \"per second\" as hertz, or Hz for short.",
+     "worked": [
+      {
+       "t": "A lullaby note buzzes the folds 220 times a second. How many times in 1 second?",
+       "eq": "220"
+      },
+      {
+       "t": "In 10 seconds:",
+       "eq": "220 × 10 = 2200"
+      },
+      {
+       "t": "A low voice makes 110 buzzes a second. In 5 seconds:",
+       "eq": "110 × 5 = 550"
+      },
+      {
+       "t": "The high note is exactly twice as fast as the low note.",
+       "eq": "110 × 2 = 220"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You hummed for {humSeconds} seconds on one breath. If your note buzzed 200 times each second, about how many buzzes did your folds make in all?",
+       "a": "Multiply your seconds by 200. For example, 12 seconds makes 12 × 200 = 2400.",
+       "hint": "Seconds times buzzes per second."
+      },
+      {
+       "q": "Someone sings a note at 440 Hz. How many times faster is that than a note at 220 Hz?",
+       "a": "Exactly 2 times as fast, because 440 ÷ 220 = 2. Musicians call that an octave higher.",
+       "hint": "Divide the bigger number by the smaller."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Manuel García the younger, and his sisters Maria Malibran and Pauline Viardot",
+     "when": "Manuel García 1805 to 1906; Maria Malibran 1808 to 1836; Pauline Viardot 1821 to 1910",
+     "where": "Spain, France and London",
+     "text": "For thousands of years nobody had seen a living voice at work, because the folds are hidden deep in the neck. In 1854 Manuel García, a singing teacher in London, held a small mirror at the back of his own throat, caught sunlight on it with another mirror, and saw his own vocal folds moving as he sang. It was the first time anyone had watched them. His idea became the doctor's tool for looking at the throat that is still in use today, in a more modern form.",
+     "credit": "García's two sisters were among the most famous singers of their century, and they trained in the same family school of singing. In books the teacher is remembered and the great voices he grew up with, who were women, are often only mentioned in passing."
+    },
+    {
+     "type": "open",
+     "q": "Do other animals' voices count as language?",
+     "views": [
+      {
+       "who": "Con Slobodchikoff, who studies prairie dogs in North America",
+       "view": "The alarm calls of prairie dogs seem to carry details about the visitor, such as whether it is a hawk, a dog or a person. He thinks this is a language of its own."
+      },
+      {
+       "who": "Noam Chomsky and linguists who follow him",
+       "view": "Human language has features, such as building endless new sentences from parts, that no other animal has been shown to use, so it is a different kind of thing."
+      },
+      {
+       "who": "Many researchers of animal communication",
+       "view": "We do not need to decide who has \"real\" language. Each kind of animal has a way of talking that fits their life, and we are only starting to learn how to listen."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Page 1 of your theatre book. Draw your head and neck and mark where your voice starts. Write your hum time, and say in your own words: 'My voice is...'",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "breath",
+   "n": 2,
+   "title": "How do I make my voice reach the back?",
+   "question": "Why can some people be heard clearly across a whole crowded courtyard without shouting?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Lie flat on your back with a light book on your tummy and breathe in slowly. Watch the book. It rises as you breathe in and sinks as you breathe out. Your voice is made from your breath, so the way you breathe decides how long and how strongly your voice can go. Remember session 1: the folds need air pushing through them.",
+     "pic": {
+      "k": "draw",
+      "w": 100,
+      "h": 90,
+      "items": [
+       [
+        "paper",
+        "M30 8H70V84H30Z"
+       ],
+       [
+        "fill",
+        "M31 34A11 11 0 1 0 53 34A11 11 0 1 0 31 34Z"
+       ],
+       [
+        "fill",
+        "M47 34A11 11 0 1 0 69 34A11 11 0 1 0 47 34Z"
+       ],
+       [
+        "dark",
+        "M30 60L40 52L60 52L70 60"
+       ],
+       [
+        "red",
+        "M50 84L50 66M48.8 68.3L50 66L51.2 68.3"
+       ]
+      ],
+      "text": [
+       [
+        78,
+        34,
+        "lungs"
+       ],
+       [
+        78,
+        58,
+        "diaphragm"
+       ],
+       [
+        50,
+        88,
+        "breath in"
+       ]
+      ],
+      "caption": "A drawing of a body with two lungs and a flat muscle below them called the diaphragm. An arrow shows the diaphragm moving down as air comes in."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Breath, tissue and the far wall",
+     "need": "A tissue or a thin strip of paper, a watch or phone timer, a book, and two rooms or a room and a courtyard.",
+     "steps": [
+      {
+       "t": "Lie down with the book on your belly. Breathe normally for one minute and count how many times the book rises. Ask a helper to time you."
+      },
+      {
+       "t": "Sit up straight. Hold the tissue by one corner in front of your mouth. Say a long, steady \"ssss\" so that the tissue just lifts and stays lifted. Do not blow harder at the end. How long can you keep it steady?"
+      },
+      {
+       "t": "Now say, in one breath, \"one, two, three...\" slowly and as far as you can. Count how many numbers you reach."
+      },
+      {
+       "t": "Stand at one end of a room and say \"The grey cat sat on the mat\" to a helper at the far end. First mumbling, then speaking with a wide mouth and clear lips, using the same loudness. Ask which one was easier to understand."
+      }
+     ],
+     "record": [
+      {
+       "k": "breathsMin",
+       "label": "Breaths in one minute, lying down",
+       "unit": "breaths"
+      },
+      {
+       "k": "steadySec",
+       "label": "Seconds you kept the tissue steady",
+       "unit": "s"
+      },
+      {
+       "k": "numbersOneBreath",
+       "label": "Numbers you counted on one breath",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Two people call across a courtyard. One shouts with a tight, scratchy throat. The other speaks strongly with steady breath and a wide, clear mouth. Who will be understood better at the far side?",
+     "options": [
+      "The shouter, because louder is always better",
+      "The steady speaker with the clear mouth",
+      "They will be exactly the same"
+     ],
+     "answer": 1,
+     "why": "Loudness helps, but understanding comes from clear \"p\", \"t\" and \"k\" sounds, an open mouth and steady air. Shouting with a tight throat also tires the folds and can hurt them. People who speak all night in the open air, like the performers of village theatre, learn to send strong, steady, clear sound, not to scream."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How far away the listener stands",
+      "min": 1,
+      "max": 8,
+      "start": 1,
+      "unit": "m",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "1 metre: the full strength of your voice reaches the ear."
+       },
+       {
+        "at": [
+         2,
+         3
+        ],
+        "say": "2 to 3 metres: at 2 metres the sound is spread over 4 times as much air, so only one quarter of the strength arrives. At 3 metres, one ninth."
+       },
+       {
+        "at": [
+         4,
+         7
+        ],
+        "say": "4 to 7 metres: at 4 metres only one sixteenth is left. This is why a hall wants walls that send the sound forward to the listener."
+       },
+       {
+        "at": [
+         8,
+         8
+        ],
+        "say": "8 metres: one sixty-fourth of the strength. A small voice has almost vanished, unless the hall helps it."
+       }
+      ]
+     },
+     "do": "Slide the listener away from you, one step at a time, and read what is left of the sound.",
+     "see": "Sound spreads in all directions, like a growing bubble. Double the distance and the same sound is spread over four times the space. That is why a voice that is easy at one metre feels tiny across a field, and why steady breath and a clear mouth matter so much."
+    },
+    {
+     "type": "know",
+     "title": "Breath, belly and the muscle called the diaphragm",
+     "text": "Your lungs have no muscles of their own. Breathing is done by a flat, dome-shaped muscle under the lungs, the diaphragm, and by small muscles between the ribs. When the diaphragm tightens it pulls down, the chest gets bigger, and air flows in. When it relaxes the air flows out. That is why a book on your tummy moves: the belly gets pushed out a little when the diaphragm goes down.\n\nSpeaking and singing need air to leave slowly and steadily, much more slowly than a normal breath out. Voice teachers call this breath support. A person who has good control can say a whole long sentence without gasping, and can make a quiet word or a loud word without the voice wobbling.\n\nProjection means sending your voice out to the listener. It is made of four things: steady breath, an open mouth, clear lips and tongue, and a clear wish to speak to the person at the far end. It is not the same as shouting. Here is what we know so far: voice teachers and scientists describe breath support in different ways, and not every teaching story about the body is exactly how muscles work. What is certain is that practice changes how long and how steadily you can speak.",
+     "unit": "sci.body.how-we-breathe"
+    },
+    {
+     "type": "math",
+     "title": "Halving and quartering the sound",
+     "text": "The sound spreads like the surface of a bubble. When you go twice as far, the bubble's surface is 2 × 2 = 4 times bigger. Three times as far makes it 3 × 3 = 9 times bigger. So the share of sound at a place is one divided by that number.",
+     "worked": [
+      {
+       "t": "Listener at 2 times the distance:",
+       "eq": "1 ÷ (2 × 2) = 1/4"
+      },
+      {
+       "t": "Listener at 3 times the distance:",
+       "eq": "1 ÷ (3 × 3) = 1/9"
+      },
+      {
+       "t": "Listener at 5 times the distance:",
+       "eq": "1 ÷ (5 × 5) = 1/25"
+      }
+     ],
+     "ask": [
+      {
+       "q": "How much of the sound is left at 6 times the distance?",
+       "a": "1/36, because 6 × 6 = 36.",
+       "hint": "Multiply the distance number by itself, then put 1 over it."
+      },
+      {
+       "q": "You counted {breathsMin} breaths a minute lying down. How many breaths is that in an hour?",
+       "a": "Multiply your number by 60. For example, 16 × 60 = 960. Over a whole day it is more than 20,000 breaths, and you never forget to do it.",
+       "hint": "There are 60 minutes in an hour."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Cicely Berry and Kristin Linklater",
+     "when": "Cicely Berry 1926 to 2018; Kristin Linklater 1936 to 2020",
+     "where": "England and Scotland, then the USA",
+     "text": "Two women changed how actors all over the world learn to use their voices. Cicely Berry was the voice director of the Royal Shakespeare Company in England for many years. She wrote 'Voice and the Actor' (1973) and worked with actors by asking them to move, speak against a wall and take the words into their bodies. Kristin Linklater, born in Scotland, taught in the USA and wrote 'Freeing the Natural Voice' (1976). Her idea was that everyone is born with a voice that is already free, and that tension we pick up as we grow is what we need to let go.",
+     "credit": "The teaching of the voice for the stage was built in large part by women whose names are far less famous than the male directors and actors they trained."
+    },
+    {
+     "type": "open",
+     "q": "What is the best way to breathe for a big voice?",
+     "views": [
+      {
+       "who": "Many singing and acting teachers, in the line of Cicely Berry and Kristin Linklater",
+       "view": "Let go of tension, let the belly and ribs move freely, and the voice will find its own strength."
+      },
+      {
+       "who": "Ingo Titze, a voice scientist",
+       "view": "Measure what the folds and the air are really doing. Some of his exercises, such as singing through a drinking straw, are taken from research on how to make the folds work gently."
+      },
+      {
+       "who": "Many folk performers who learned by years of listening, not by lessons",
+       "view": "Long practice with a master is what teaches the body; the words of the lessons come second."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write your three results: breaths in a minute, seconds of steady 'ssss', numbers on one breath. Then draw yourself calling across a courtyard, with arrows showing how the sound spreads.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "hall",
+   "n": 3,
+   "title": "How can everyone in a big hall hear one voice?",
+   "question": "Why can a whisper on a stage in ancient Greece be heard in the top row, and why does a bathroom sound different from a bedroom?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Clap once in a bathroom, then clap once in a bedroom full of beds and cushions. Listen for the tail of sound that follows each clap. A bathroom clap rings. A bedroom clap stops almost at once. The same clap, the same hands, and two different places. Remember session 2: sound spreads out like a bubble and fades. Today we see where it goes.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M6 10H114V66H6Z"
+       ],
+       [
+        "dark",
+        "M17 44A3 3 0 1 0 23 44A3 3 0 1 0 17 44Z"
+       ],
+       [
+        "red",
+        "M24 44L56 24M53.4 24.2L56 24L54.7 26.3"
+       ],
+       [
+        "red",
+        "M56 24L92 50M90.9 47.7L92 50L89.4 49.7"
+       ],
+       [
+        "red",
+        "M92 50L108 38M105.4 38.4L108 38L106.9 40.4"
+       ],
+       [
+        "dark",
+        "M101 50A3 3 0 1 0 107 50A3 3 0 1 0 101 50Z"
+       ]
+      ],
+      "text": [
+       [
+        20,
+        60,
+        "clap"
+       ],
+       [
+        104,
+        62,
+        "ear"
+       ],
+       [
+        60,
+        8,
+        "hard walls bounce sound"
+       ]
+      ],
+      "caption": "A room seen from above. A clap at the left sends a path of sound that bounces off two hard walls and reaches an ear on the right."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Three rooms and a paper trumpet",
+     "need": "A sheet of paper or thin card, tape, a bathroom, a bedroom or room with soft things, and a long corridor or open space.",
+     "steps": [
+      {
+       "t": "Clap once in each of three places: a bathroom or kitchen, a room with beds and curtains, and outside or in a big hall. Close your eyes and listen to how long the sound lasts."
+      },
+      {
+       "t": "Rank them from the one that rings longest to the shortest."
+      },
+      {
+       "t": "Roll the paper into a cone, with the small end at your mouth. Tape it. Ask a helper to walk away until they cannot hear your whisper, with no cone. Mark that spot and count the steps."
+      },
+      {
+       "t": "Repeat with the cone, whispering into it and pointing it at the helper. Count the steps again."
+      }
+     ],
+     "record": [
+      {
+       "k": "ringLongest",
+       "label": "Which of your three places rang longest",
+       "unit": ""
+      },
+      {
+       "k": "whisperPlain",
+       "label": "Steps away you could still be heard, no cone",
+       "unit": "steps"
+      },
+      {
+       "k": "whisperCone",
+       "label": "Steps away you could still be heard, with cone",
+       "unit": "steps"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Why does a room full of curtains, beds and cushions sound \"dead\" after a clap?",
+     "options": [
+      "Soft things soak up the sound instead of bouncing it back",
+      "Soft things cannot be heard through, so the sound is trapped outside",
+      "Soft things make the sound louder but shorter"
+     ],
+     "answer": 0,
+     "why": "Hard flat walls bounce sound back like a ball. Soft rough things, like cloth and cushions, take in a lot of the movement and turn it into a tiny bit of warmth. So there is less sound left to come back to your ears."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "morph",
+      "w": 120,
+      "h": 80,
+      "label": "How far away the wall is",
+      "min": 25,
+      "max": 90,
+      "start": 60,
+      "unit": "m",
+      "items": [
+       [
+        "paper",
+        "M6 10H114V66H6Z",
+        "M6 10H114V66H6Z"
+       ],
+       [
+        "thin",
+        "M18 38L34 52",
+        "M18 38L34 52"
+       ],
+       [
+        "red",
+        "M18 38L43 38L34 52",
+        "M18 38L108 38L34 52"
+       ],
+       [
+        "fill",
+        "M43 12h4v52h-4Z",
+        "M108 12h4v52h-4Z"
+       ],
+       [
+        "dark",
+        "M15 38C15 36.3 16.3 35 18 35C19.7 35 21 36.3 21 38C21 39.7 19.7 41 18 41C16.3 41 15 39.7 15 38Z",
+        "M15 38C15 36.3 16.3 35 18 35C19.7 35 21 36.3 21 38C21 39.7 19.7 41 18 41C16.3 41 15 39.7 15 38Z"
+       ],
+       [
+        "dark",
+        "M31 52C31 50.3 32.3 49 34 49C35.7 49 37 50.3 37 52C37 53.7 35.7 55 34 55C32.3 55 31 53.7 31 52Z",
+        "M31 52C31 50.3 32.3 49 34 49C35.7 49 37 50.3 37 52C37 53.7 35.7 55 34 55C32.3 55 31 53.7 31 52Z"
+       ]
+      ],
+      "text": [
+       [
+        18,
+        30,
+        "clap"
+       ],
+       [
+        34,
+        62,
+        "listener"
+       ]
+      ],
+      "show": [
+       {
+        "at": [
+         25,
+         29
+        ],
+        "say": "The echo reaches the listener about 0.07 seconds after the clap. That is under about a tenth of a second behind the clap, so the echo blurs into it and the hall just sounds boomy."
+       },
+       {
+        "at": [
+         30,
+         34
+        ],
+        "say": "The echo reaches the listener about 0.09 seconds after the clap. That is under about a tenth of a second behind the clap, so the echo blurs into it and the hall just sounds boomy."
+       },
+       {
+        "at": [
+         35,
+         39
+        ],
+        "say": "The echo reaches the listener about 0.12 seconds after the clap. Now the clap and its echo are far enough apart to hear as two."
+       },
+       {
+        "at": [
+         40,
+         44
+        ],
+        "say": "The echo reaches the listener about 0.15 seconds after the clap. Now the clap and its echo are far enough apart to hear as two."
+       },
+       {
+        "at": [
+         45,
+         49
+        ],
+        "say": "The echo reaches the listener about 0.17 seconds after the clap. Now the clap and its echo are far enough apart to hear as two."
+       },
+       {
+        "at": [
+         50,
+         54
+        ],
+        "say": "The echo reaches the listener about 0.20 seconds after the clap. A clear echo, well after the clap. It also comes back fainter, because the sound has spread out over the longer way."
+       },
+       {
+        "at": [
+         55,
+         59
+        ],
+        "say": "The echo reaches the listener about 0.23 seconds after the clap. A clear echo, well after the clap. It also comes back fainter, because the sound has spread out over the longer way."
+       },
+       {
+        "at": [
+         60,
+         64
+        ],
+        "say": "The echo reaches the listener about 0.26 seconds after the clap. A clear echo, well after the clap. It also comes back fainter, because the sound has spread out over the longer way."
+       },
+       {
+        "at": [
+         65,
+         69
+        ],
+        "say": "The echo reaches the listener about 0.29 seconds after the clap. A clear echo, well after the clap. It also comes back fainter, because the sound has spread out over the longer way."
+       },
+       {
+        "at": [
+         70,
+         74
+        ],
+        "say": "The echo reaches the listener about 0.32 seconds after the clap. A clear echo, well after the clap. It also comes back fainter, because the sound has spread out over the longer way."
+       },
+       {
+        "at": [
+         75,
+         79
+        ],
+        "say": "The echo reaches the listener about 0.34 seconds after the clap. A clear echo, well after the clap. It also comes back fainter, because the sound has spread out over the longer way."
+       },
+       {
+        "at": [
+         80,
+         84
+        ],
+        "say": "The echo reaches the listener about 0.37 seconds after the clap. A clear echo, well after the clap. It also comes back fainter, because the sound has spread out over the longer way."
+       },
+       {
+        "at": [
+         85,
+         89
+        ],
+        "say": "The echo reaches the listener about 0.40 seconds after the clap. A clear echo, well after the clap. It also comes back fainter, because the sound has spread out over the longer way."
+       },
+       {
+        "at": [
+         90,
+         90
+        ],
+        "say": "The echo reaches the listener about 0.43 seconds after the clap. A clear echo, well after the clap. It also comes back fainter, because the sound has spread out over the longer way."
+       }
+      ],
+      "caption": "A hall seen from above. A clap at the left, a listener nearby, and a wall on the right that can be moved. The grey line is the straight way to the listener; the red line is the way by the wall."
+     },
+     "do": "Slide the wall nearer and farther. The red line is the clap's way to the wall and back to the listener. Watch it grow, and read the seconds.",
+     "see": "The listener hears the clap straight away, and then a little later hears it again from the wall. That second one is an echo. The longer the way back, the later it arrives, and the fainter it is. The seconds use 343 metres a second for sound in warm air, and the picture has one metre to each step across."
+    },
+    {
+     "type": "know",
+     "title": "Sound is a push that travels, and walls bounce it",
+     "text": "Sound is a pushing of the air, passed from one bit of air to the next. It moves through air at about 340 metres every second. That is fast, but light is a very great deal faster, which is why you see a distant drum before you hear it.\n\nWhen sound reaches a hard flat wall, most of it bounces back. If the wall is far enough away, you hear the bounce as a separate echo. In a room full of walls close together, the bounces arrive so quickly that they blur into a long ring, called reverberation. A bathroom has a lot of ringing. A bedroom has almost none.\n\nA hall for plays must be a careful balance. Too much ring and the words smear into each other. Too little and the voice is thin and quiet, and the actors have to push harder. Builders use soft things to cut the ringing, and hard curved or angled surfaces to send the sound towards people.\n\nA paper trumpet worked a little because it kept the sound from spreading in every direction at once and sent more of it one way. That is exactly what a megaphone does, and the old Greek theatres did something like it with the shape of the whole hillside.",
+     "unit": "sci.sound.sound-moves"
+    },
+    {
+     "type": "math",
+     "title": "How long does a sound take?",
+     "text": "Distance equals speed times time. If sound goes 340 metres in one second, then to find the time, divide the distance by 340.",
+     "worked": [
+      {
+       "t": "An actor at the front and a listener 34 metres away. How long for the voice to arrive?",
+       "eq": "34 ÷ 340 = 0.1 s"
+      },
+      {
+       "t": "A wall is 17 metres behind the listener. The sound goes there and back: 17 + 17 = 34 metres, so the echo comes about 0.1 seconds after the first sound.",
+       "eq": "34 ÷ 340 = 0.1 s"
+      },
+      {
+       "t": "The back row is 51 metres away.",
+       "eq": "51 ÷ 340 = 0.15 s"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A friend claps 85 metres away. How long until you hear it?",
+       "a": "85 ÷ 340 = 0.25 seconds, a quarter of a second.",
+       "hint": "Distance divided by 340."
+      },
+      {
+       "q": "You clap in a corridor and hear the echo from the end wall about half a second later. About how long is the corridor?",
+       "a": "Sound travels 340 × 0.5 = 170 metres in that time, and that is there and back, so the wall is about 85 metres away.",
+       "hint": "Work out the whole distance first, then halve it."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "The hill theatre of Epidaurus",
+     "text": "In Greece, in the 300s BCE, the people of Epidaurus built a theatre into a hillside. Its rows of stone seats rise in a half circle, and by most counts it held about 14,000 people. Visitors today are told that a match struck on the stage can be heard from the top row. Greek theatre began in festivals for the god Dionysus. Actors wore masks, all of them men, even when they played women, and a group called the chorus sang and spoke together.\n\nFar to the east, performers in Kerala, in Tamil Nadu and in other parts of India were also telling stories to crowds long before microphones, in open courtyards and temple grounds, using strong trained voices and drums.",
+     "when": "300s BCE onwards"
+    },
+    {
+     "type": "people",
+     "who": "Cindy Dekeyser and Nico Declercq",
+     "when": "A study published in 2007",
+     "where": "Published in the Journal of the Acoustical Society of America",
+     "text": "These two researchers looked at the famous clear sound in Epidaurus. They measured how sound moves over the rows of seats and found that the ridged rows act like a filter: they soften the low rumbling noises, such as people's feet and murmurs, and let the higher sounds of speech travel up cleanly.",
+     "credit": "Many popular stories say simply that 'the Greeks knew the secret of sound' and credit no builder by name. The tradition of the time names an architect, Polykleitos the Younger, but we have no way of being sure."
+    },
+    {
+     "type": "open",
+     "q": "What is the real reason the sound at Epidaurus is so clear?",
+     "views": [
+      {
+       "who": "Declercq and Dekeyser",
+       "view": "The ridged rows of seats filter out low noise and let the voice rise to the top."
+      },
+      {
+       "who": "Other researchers of old theatres",
+       "view": "The curved shape of the bowl, the open sky and the quiet of the place are also part of the answer, and the effect may depend on how the building is used and who is listening."
+      },
+      {
+       "who": "Some visitors and writers",
+       "view": "The stories of hearing a match or a coin drop from the top row have been repeated so often that they may be bigger than what you really hear. The only way to know is to go and listen."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your three rooms and rank them from ringing longest to shortest. Write your two whisper distances. Then draw a hill theatre with sound arrows going from the stage up the seats.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "house",
+   "n": 4,
+   "title": "How many people fit, and what does a show cost?",
+   "question": "If I put on a show at home, how many people can I seat, and how much money would it take?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at a row of chairs, a bus, or a cinema. People who run theatres count seats all the time. They do not count one by one. They count one row and multiply by the number of rows. Look at the picture and count the seats two ways: one by one, and then rows times seats in a row.",
+     "pic": {
+      "k": "draw",
+      "w": 100,
+      "h": 70,
+      "items": [
+       [
+        "fill",
+        "M14 16H23V23H14Z"
+       ],
+       [
+        "fill",
+        "M27 16H36V23H27Z"
+       ],
+       [
+        "fill",
+        "M40 16H49V23H40Z"
+       ],
+       [
+        "fill",
+        "M53 16H62V23H53Z"
+       ],
+       [
+        "fill",
+        "M66 16H75V23H66Z"
+       ],
+       [
+        "fill",
+        "M79 16H88V23H79Z"
+       ],
+       [
+        "fill",
+        "M14 27H23V34H14Z"
+       ],
+       [
+        "fill",
+        "M27 27H36V34H27Z"
+       ],
+       [
+        "fill",
+        "M40 27H49V34H40Z"
+       ],
+       [
+        "fill",
+        "M53 27H62V34H53Z"
+       ],
+       [
+        "fill",
+        "M66 27H75V34H66Z"
+       ],
+       [
+        "fill",
+        "M79 27H88V34H79Z"
+       ],
+       [
+        "fill",
+        "M14 38H23V45H14Z"
+       ],
+       [
+        "fill",
+        "M27 38H36V45H27Z"
+       ],
+       [
+        "fill",
+        "M40 38H49V45H40Z"
+       ],
+       [
+        "fill",
+        "M53 38H62V45H53Z"
+       ],
+       [
+        "fill",
+        "M66 38H75V45H66Z"
+       ],
+       [
+        "fill",
+        "M79 38H88V45H79Z"
+       ],
+       [
+        "fill",
+        "M14 49H23V56H14Z"
+       ],
+       [
+        "fill",
+        "M27 49H36V56H27Z"
+       ],
+       [
+        "fill",
+        "M40 49H49V56H40Z"
+       ],
+       [
+        "fill",
+        "M53 49H62V56H53Z"
+       ],
+       [
+        "fill",
+        "M66 49H75V56H66Z"
+       ],
+       [
+        "fill",
+        "M79 49H88V56H79Z"
+       ],
+       [
+        "cut",
+        "M8 66L92 66"
+       ]
+      ],
+      "text": [
+       [
+        50,
+        8,
+        "the stage is up here"
+       ],
+       [
+        50,
+        62,
+        "the doors"
+       ]
+      ],
+      "caption": "Seats seen from above, in 4 rows with 6 seats in each row, with the stage at the top."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Plan a living-room theatre",
+     "need": "A tape measure or a long piece of string, paper, pencil, and permission to move a few chairs.",
+     "steps": [
+      {
+       "t": "Choose the room where your show would happen. Walk along the longest side counting your steps, and then the shortest. One of your steps is a bit less than a metre."
+      },
+      {
+       "t": "Mark on paper a rectangle for the stage at one end. Leave space to walk in at the sides. Sit two cushions or chairs side by side to see how much room one seat needs."
+      },
+      {
+       "t": "Draw rows of seats on your plan. Leave a clear gap in the middle for a walking path. Count the rows and the seats in one row."
+      },
+      {
+       "t": "Ask your helper to stand where your furthest row would be. Can they see the whole stage and hear a whisper?"
+      }
+     ],
+     "record": [
+      {
+       "k": "rows",
+       "label": "Rows of seats in your plan",
+       "unit": "rows"
+      },
+      {
+       "k": "perRow",
+       "label": "Seats in one row",
+       "unit": "seats"
+      }
+     ],
+     "safety": "Keep a path clear to the door, and never block it with chairs."
+    },
+    {
+     "type": "predict",
+     "q": "A hall has 6 rows with 8 seats in each row, and 4 extra seats at the back. How many seats are there in all?",
+     "options": [
+      "48",
+      "52",
+      "18"
+     ],
+     "answer": 1,
+     "why": "6 × 8 = 48 seats in the rows, and 48 + 4 = 52. If you picked 48 you forgot the back seats. If you picked 18 you added 6 + 8 + 4 instead of multiplying the rows by the seats."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "🪑",
+      "total": 24,
+      "pick": "the chairs in the hall"
+     },
+     "do": "Tap each chair to cross it off as you count. Try counting in fours as you tap.",
+     "see": "Counting in groups is quicker and you make fewer mistakes. If you cross off a row of 6 in one go, then another, you reach 24 in 4 rows. That is exactly why people count in rows."
+    },
+    {
+     "type": "know",
+     "title": "Counting without counting every one",
+     "text": "When the number is big, a trick saves time: count a small part carefully, then multiply. A row of seats in a hall has 20 seats, and there are 15 rows. You do not count 300 seats one by one. You do 20 × 15.\n\nThe same idea works for a standing crowd. In the 1960s a journalism teacher in the USA, Herbert Jacobs, became well known for a method: mark out a small square on the ground, count how many people stand in it, then work out how many such squares fill the whole place. It is only a guess, but a good guess tells you much more than 'a lot'.\n\nIf you do this, be honest about it. Say 'about 300', not '312', when you estimate. And remember that the number of people the room can safely hold is also decided by how many exits there are, not only by how many chairs fit. A grown-up who organises a real show has to think about this.",
+     "unit": "math.number-sense.counting"
+    },
+    {
+     "type": "math",
+     "title": "Seats, fractions and a made-up budget",
+     "text": "Here is a pretend show by Meera and her friends. Every price below is made up, so you can practise the sums.",
+     "worked": [
+      {
+       "t": "The hall has 8 rows of 12 chairs.",
+       "eq": "8 × 12 = 96 seats"
+      },
+      {
+       "t": "On the night, 3/4 of the seats are taken.",
+       "eq": "96 ÷ 4 × 3 = 24 × 3 = 72 people"
+      },
+      {
+       "t": "Each ticket costs ₹20.",
+       "eq": "72 × 20 = ₹1440"
+      },
+      {
+       "t": "They paid ₹250 for cloth, ₹120 for chart paper and ₹80 for paint. All together:",
+       "eq": "250 + 120 + 80 = ₹450"
+      },
+      {
+       "t": "What was left over:",
+       "eq": "1440 − 450 = ₹990"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your plan has {rows} rows of {perRow} seats. How many seats is that?",
+       "a": "Multiply rows by seats in a row.",
+       "hint": "Rows times seats."
+      },
+      {
+       "q": "If half your seats are taken and each ticket is ₹10, how much money do you collect?",
+       "a": "Half of your seats times 10. For example, 12 seats × 10 = ₹120.",
+       "hint": "Halve the seats first."
+      },
+      {
+       "q": "Meera's show spent ₹450 and she wants to earn it back. How many ₹20 tickets must she sell to cover the cost?",
+       "a": "450 ÷ 20 = 22.5, so she needs 23 tickets.",
+       "hint": "Divide, and then round up, because you cannot sell half a ticket."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Jennifer Kendal and Shashi Kapoor",
+     "when": "Jennifer Kendal 1934 to 1984; the Prithvi Theatre in Juhu opened in 1978",
+     "where": "Mumbai, India",
+     "text": "Prithvi Theatre in Juhu, Mumbai, is a small theatre of around 200 seats, built so that the audience sits close to the actors. Jennifer Kendal, an English-born actor who spent her life in Indian theatre, and her husband Shashi Kapoor built it in memory of his father Prithviraj Kapoor, who had run a travelling theatre company. Their daughter Sanjna Kapoor now looks after it.",
+     "credit": "Jennifer came from a family of travelling Shakespeare players, the Shakespeareana company of her father Geoffrey Kendal, who toured India for years. She is a key reason such a small, loved theatre exists, though she is often mentioned after her famous husband."
+    },
+    {
+     "type": "open",
+     "q": "Is a big audience better than a small one?",
+     "views": [
+      {
+       "who": "Producers of large shows",
+       "view": "Big halls pay the actors and the building. A big audience also makes the laughs and the silence feel bigger."
+      },
+      {
+       "who": "Jerzy Grotowski, a Polish director, and his followers",
+       "view": "Real theatre can be tiny. A very small audience, very close to the actors, can feel more than a big hall."
+      },
+      {
+       "who": "Augusto Boal, a Brazilian director who made 'Theatre of the Oppressed'",
+       "view": "The audience should not only watch. People in the seats can step in, change the story and try different endings. He called them 'spect-actors'."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your seating plan on a page. Write rows × seats = total seats. Then make your own pretend budget: three things you would need to buy, the price of each, and the total.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "beat",
+   "n": 5,
+   "title": "How do drummers and actors keep time together?",
+   "question": "What is a beat, and how do people on a stage keep exactly together without anyone counting out loud?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Listen to a clock ticking, or a dhol at a festival, or your own steps as you walk. All of them have a steady pulse, one beat after another. On a stage, the pulse is what lets two people speak at the same time, or a dancer move on the same instant as a drum. The picture shows one common 8-beat cycle from South Indian music, with a clap at the start of each group.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 50,
+      "items": [
+       [
+        "fill",
+        "M5 24A5 5 0 1 0 15 24A5 5 0 1 0 5 24Z"
+       ],
+       [
+        "paper",
+        "M19 24A5 5 0 1 0 29 24A5 5 0 1 0 19 24Z"
+       ],
+       [
+        "paper",
+        "M33 24A5 5 0 1 0 43 24A5 5 0 1 0 33 24Z"
+       ],
+       [
+        "paper",
+        "M47 24A5 5 0 1 0 57 24A5 5 0 1 0 47 24Z"
+       ],
+       [
+        "fill",
+        "M61 24A5 5 0 1 0 71 24A5 5 0 1 0 61 24Z"
+       ],
+       [
+        "paper",
+        "M75 24A5 5 0 1 0 85 24A5 5 0 1 0 75 24Z"
+       ],
+       [
+        "fill",
+        "M89 24A5 5 0 1 0 99 24A5 5 0 1 0 89 24Z"
+       ],
+       [
+        "paper",
+        "M103 24A5 5 0 1 0 113 24A5 5 0 1 0 103 24Z"
+       ],
+       [
+        "cut",
+        "M8 40L60 40"
+       ],
+       [
+        "cut",
+        "M64 40L88 40"
+       ],
+       [
+        "cut",
+        "M92 40L112 40"
+       ]
+      ],
+      "text": [
+       [
+        10,
+        10,
+        "1"
+       ],
+       [
+        24,
+        10,
+        "2"
+       ],
+       [
+        38,
+        10,
+        "3"
+       ],
+       [
+        52,
+        10,
+        "4"
+       ],
+       [
+        66,
+        10,
+        "5"
+       ],
+       [
+        80,
+        10,
+        "6"
+       ],
+       [
+        94,
+        10,
+        "7"
+       ],
+       [
+        108,
+        10,
+        "8"
+       ],
+       [
+        34,
+        48,
+        "4"
+       ],
+       [
+        76,
+        48,
+        "2"
+       ],
+       [
+        102,
+        48,
+        "2"
+       ]
+      ],
+      "caption": "Eight beats in a row, split into groups of 4, 2 and 2. The first beat of each group is marked."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Clap a cycle and time yourself",
+     "need": "A clock with a seconds hand, or a phone timer, and a helper.",
+     "steps": [
+      {
+       "t": "Clap steadily and count out loud 1, 2, 3, 4, 5, 6, 7, 8, then start again at 1. Clap harder on beat 1, and on beats 5 and 7."
+      },
+      {
+       "t": "Ask your helper to time 20 seconds. Clap one steady beat every second and count how many claps you make."
+      },
+      {
+       "t": "Try again going faster, as fast as you can still keep it even. Count the claps in 20 seconds."
+      },
+      {
+       "t": "With your helper, clap together. Then try speaking a short line together, one word on each beat, and see if you stay in time."
+      }
+     ],
+     "record": [
+      {
+       "k": "clapsSlow",
+       "label": "Claps in 20 seconds, steady pace",
+       "unit": "claps"
+      },
+      {
+       "k": "clapsFast",
+       "label": "Claps in 20 seconds, as fast as you could stay even",
+       "unit": "claps"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "If you clap 60 times in one minute and then clap twice as fast, how many claps do you make each second?",
+     "options": [
+      "1",
+      "2",
+      "4"
+     ],
+     "answer": 1,
+     "why": "60 claps in a minute is 1 clap each second. Twice as fast is 2 claps each second, which is 120 claps in a minute. People who set a speed for music say 'beats per minute' for this."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "beat",
+      "bpm": [
+       40,
+       180,
+       60
+      ],
+      "lights": 8,
+      "what": "Beats a minute"
+     },
+     "do": "Slide the speed and watch the lights go round. Say out loud how long one beat is.",
+     "see": "Faster beats are shorter. The number of beats in a minute is the speed, and one beat lasts 60 divided by that number of seconds."
+    },
+    {
+     "type": "know",
+     "title": "Beat, rhythm and cycle",
+     "text": "A beat is a steady pulse. Rhythm is the pattern of long and short sounds that rides on top of the beat. In Carnatic music a repeating cycle of beats is called a talam. The talam in the picture, with 8 beats grouped as 4 + 2 + 2, is called Adi talam. In Hindustani music, a very well-known cycle of 16 beats, grouped 4 + 4 + 4 + 4, is called Teentaal.\n\nActors have a different use of the word. A beat in a script is a small piece of action, where one thing is wanted and then something changes. Good actors also talk about timing: the pause before a joke, the silence before a reply. They are using the same sense of pulse that a drummer uses.\n\nIn many Indian theatre forms, a drum leads the actors. In Kathakali, drummers play the chenda and the maddalam. In Therukoothu, the musicians and their drum stay close to the actor. The drum tells the actor when a scene starts and when to move.\n\nHere is what we know so far: people everywhere seem to feel a beat, and even very young babies notice it. How much of this is in our bodies from the start, and how much is learned, is still being studied.",
+     "unit": "sci.sound.music"
+    },
+    {
+     "type": "math",
+     "title": "From beats a minute to seconds a beat",
+     "text": "To find how long one beat lasts, divide 60 by the beats per minute. To find how many beats fit in some time, multiply.",
+     "worked": [
+      {
+       "t": "At 60 beats a minute, one beat lasts:",
+       "eq": "60 ÷ 60 = 1 second"
+      },
+      {
+       "t": "At 120 beats a minute:",
+       "eq": "60 ÷ 120 = 0.5 seconds"
+      },
+      {
+       "t": "At 90 beats a minute:",
+       "eq": "60 ÷ 90 = 2/3 second, about 0.67"
+      },
+      {
+       "t": "A scene lasts 240 beats at 120 beats a minute. How many minutes?",
+       "eq": "240 ÷ 120 = 2 minutes"
+      },
+      {
+       "t": "Adi talam has 8 beats. Three rounds make:",
+       "eq": "3 × 8 = 24 beats"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You clapped {clapsSlow} claps in 20 seconds. How many would that be in a whole minute?",
+       "a": "Multiply by 3, because 20 seconds goes into 60 seconds three times. For example, 18 claps in 20 seconds is 54 claps a minute.",
+       "hint": "20 × 3 = 60."
+      },
+      {
+       "q": "A drum plays Teentaal, 16 beats a round, at 80 beats a minute. How many seconds does one round last?",
+       "a": "16 ÷ 80 = 0.2 of a minute, and 0.2 × 60 = 12 seconds.",
+       "hint": "First find how many minutes 16 beats take."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Sukkanya Ramgopal",
+     "when": "Playing in concerts for several decades",
+     "where": "Bengaluru, Karnataka",
+     "text": "Sukkanya Ramgopal is a Carnatic percussionist who plays the ghatam, a clay pot played with fingers and palms, which makes a deep, bright sound. She is known as one of the first women to take up the ghatam as a concert instrument.",
+     "credit": "In many music traditions, drumming and percussion were thought of as work for men, and girls were quietly kept away. Women like her opened the way, and the names of many who came before are not recorded."
+    },
+    {
+     "type": "open",
+     "q": "Why do humans move to a beat, and do other animals?",
+     "views": [
+      {
+       "who": "Aniruddh Patel, who studied a cockatoo named Snowball, and Irena Schulz, who looked after him",
+       "view": "Snowball danced in time to music, changing speed to match it. Patel suggests that only animals that can copy sounds, such as parrots and humans, can keep a beat."
+      },
+      {
+       "who": "Peter Cook, Colleen Reichmuth and their team, who studied a sea lion named Ronan",
+       "view": "Ronan learned to bob her head in time to music at different speeds. Sea lions are not known as copiers of sounds, so this may mean beat-keeping is more widespread."
+      },
+      {
+       "who": "Many other researchers",
+       "view": "We still do not know how much of keeping a beat is in the body, how much is learned, or whether other animals feel the beat in the way we do."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write your two clap counts. Then draw the 8-beat cycle as a row of eight circles, mark beats 1, 5 and 7, and write the speed you like best.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "shadow",
+   "n": 6,
+   "title": "How do I make a shadow grow and shrink?",
+   "question": "How can a small puppet cast a huge shadow on a screen, and a big one a small shadow?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Hold your hand between a torch (or a phone light) and a wall. You get a shadow of your hand. Move your hand towards the wall and the shadow gets sharp and small. Move it towards the light and the shadow gets big and soft. That is exactly how shadow puppet shows work. The puppet is flat and the whole show is made of light and dark.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 70,
+      "items": [
+       [
+        "fill",
+        "M8 38A4 4 0 1 0 16 38A4 4 0 1 0 8 38Z"
+       ],
+       [
+        "thin",
+        "M16 38L112 26"
+       ],
+       [
+        "thin",
+        "M16 38L112 50"
+       ],
+       [
+        "dark",
+        "M50 32H53V44H50Z"
+       ],
+       [
+        "soft",
+        "M110 26H115V50H110Z"
+       ]
+      ],
+      "text": [
+       [
+        12,
+        28,
+        "light"
+       ],
+       [
+        52,
+        52,
+        "puppet"
+       ],
+       [
+        110,
+        62,
+        "screen"
+       ]
+      ],
+      "caption": "A small light on the left, a small puppet in the middle and a tall shadow on the screen at the right. Two lines show light edges spreading from the light."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A shadow screen and a card puppet",
+     "need": "A white bed-sheet or a bare light-coloured wall, a torch or the light on a phone, stiff card or cardboard, a pencil or straw, tape, scissors (a grown-up cuts any hard card) and a ruler.",
+     "steps": [
+      {
+       "t": "Draw a simple animal or person about 10 centimetres tall on the card. A grown-up can cut it out, or you can tear the shape with your fingers. Tape it to a straw or pencil as a handle."
+      },
+      {
+       "t": "In a dim room, put the torch 100 centimetres from the wall. Hold your puppet 10 centimetres from the wall. Measure the height of its shadow."
+      },
+      {
+       "t": "Move the puppet to 50 centimetres from the wall. Measure the shadow again. Then to 80 centimetres."
+      },
+      {
+       "t": "Notice how the edge of the shadow looks sharp or fuzzy at each distance."
+      }
+     ],
+     "record": [
+      {
+       "k": "sh10",
+       "label": "Shadow height with the puppet 10 cm from the wall",
+       "unit": "cm"
+      },
+      {
+       "k": "sh50",
+       "label": "Shadow height with the puppet 50 cm from the wall",
+       "unit": "cm"
+      },
+      {
+       "k": "sh80",
+       "label": "Shadow height with the puppet 80 cm from the wall",
+       "unit": "cm"
+      }
+     ],
+     "safety": "Use a torch or a phone light, never a candle or an oil lamp, and a grown-up cuts the hard card."
+    },
+    {
+     "type": "predict",
+     "q": "The torch stays still. You move the puppet closer to the torch and farther from the wall. What happens to the shadow?",
+     "options": [
+      "It gets smaller",
+      "It gets bigger",
+      "It stays the same size, only fuzzier"
+     ],
+     "answer": 1,
+     "why": "The shadow gets bigger. Light travels in straight lines out of the torch, spreading like a fan. The closer the puppet is to the light, the more of the fan it blocks, and the wider the shadow it makes on the wall."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "shadow",
+      "tall": 10,
+      "screen": 50,
+      "dist": [
+       10,
+       100,
+       40
+      ]
+     },
+     "do": "Slide the lamp towards the puppet and away from it. The puppet is 10 centimetres tall and the screen is 50 centimetres behind it. Read how tall the shadow is each time.",
+     "see": "The nearer the lamp comes to the puppet, the faster the shadow grows. Far away, the shadow is only a little bigger than the puppet; right up close, it is enormous."
+    },
+    {
+     "type": "know",
+     "title": "Light goes straight, so shadows are copies",
+     "text": "Light travels in straight lines. When something solid blocks it, nothing gets through to the place behind, and that dark place is the shadow. The edges of the shadow are straight lines from the light past the edge of the puppet.\n\nA tiny light, like a phone torch, makes a sharp shadow. A big light, like a tube light or a window, makes a soft shadow with a fuzzy edge, because each part of the big light sends its own shadow from a slightly different place, and they overlap.\n\nThe shadow is always a flat copy, even if the puppet is flat too. Shadow puppeteers cut shapes from leather or card so the outline tells the whole story. Some leather puppets are painted in colours and thin enough that the colour shows through, which is why some shadow plays glow with red and green.\n\nA puppet moved a little closer to the light grows. Puppeteers use this on purpose to make a figure seem to loom or to shrink away.",
+     "unit": "sci.light.shadows"
+    },
+    {
+     "type": "math",
+     "title": "Similar shapes and the shadow rule",
+     "text": "The shadow is a bigger copy of the puppet, with every part stretched by the same number. That number is the distance from the light to the screen, divided by the distance from the light to the puppet.",
+     "worked": [
+      {
+       "t": "The light is 100 cm from the screen. The puppet is 40 cm from the screen, so it is 100 − 40 = 60 cm from the light. The stretch number is:",
+       "eq": "100 ÷ 60 = 1.67"
+      },
+      {
+       "t": "The puppet is 20 cm tall. The shadow is:",
+       "eq": "20 × 1.67 = 33.3 cm"
+      },
+      {
+       "t": "At 50 cm from the screen, the stretch number is:",
+       "eq": "100 ÷ 50 = 2"
+      },
+      {
+       "t": "A 20 cm puppet makes a shadow of:",
+       "eq": "20 × 2 = 40 cm"
+      },
+      {
+       "t": "At 80 cm from the screen, the puppet is 20 cm from the light:",
+       "eq": "100 ÷ 20 = 5, so 20 × 5 = 100 cm"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your puppet is about 10 centimetres tall. Your shadow at 50 cm from the wall was {sh50} centimetres. About what stretch number is that?",
+       "a": "Divide the shadow height by 10. If it is near 20 centimetres, the stretch number is about 2, as the rule says, if your torch was 100 cm from the wall.",
+       "hint": "Shadow height ÷ puppet height."
+      },
+      {
+       "q": "A big shadow figure on a village screen is 2 metres tall. The puppet is 40 centimetres tall. How many times has it been stretched?",
+       "a": "200 ÷ 40 = 5 times.",
+       "hint": "Use the same unit for both: 2 metres is 200 centimetres."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "Shadows that tell the old stories",
+     "text": "In India, shadow puppet theatre has several homes. In Kerala it is called Tholpavakoothu, and it is traditionally played in temples, using leather puppets in front of a screen lit by rows of oil lamps. In Karnataka it is Togalu Gombeyatta, played with leather puppets by families such as the Killekyatha community. In Andhra Pradesh it is Tholu Bommalata, with big painted leather figures. In Odisha it is Ravana Chhaya, with figures cut from leather and usually left unpainted. Many of these tell the story of the Ramayana, though each region sings it differently.\n\nOutside India, Indonesia has a shadow theatre called wayang kulit, recognised by UNESCO in 2003, and China has a long tradition of shadow plays too. Nobody knows for sure where shadow theatre began.",
+     "when": "Many centuries old"
+    },
+    {
+     "type": "people",
+     "who": "The Pulavar families of Kerala and the Killekyatha families of Karnataka",
+     "when": "Their tradition goes back many generations",
+     "where": "Kerala and Karnataka, South India",
+     "text": "These are the families who carry the shadow puppet tradition. They cut and paint the leather figures, learn the long songs by heart, and move several puppets at once while the story is sung. A single show can last through the night.",
+     "credit": "The people who make and move the puppets are rarely named in books about theatre. In Kerala, the tradition has mostly been passed within families, and in recent years it has begun to open to women and to people from outside the families. Credit for these long arts belongs to many people who never became famous."
+    },
+    {
+     "type": "open",
+     "q": "Where did shadow puppetry begin?",
+     "views": [
+      {
+       "who": "Some historians of puppetry",
+       "view": "India may be the home, because puppet shows are very old here and some old writings may mention them, but the writings are not clear enough to be sure."
+      },
+      {
+       "who": "Other historians",
+       "view": "China has a story, told from about two thousand years ago, of a court magician making the shadow of a lost queen for an emperor, and many say shadow plays began there."
+      },
+      {
+       "who": "Historians who are careful about proof",
+       "view": "Shadow plays are easy to make, so people in several places may have started separately, and we have no way yet to prove who was first."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write your three shadow measurements. Draw your puppet and its shadow at the three distances, side by side, with the shadow heights written next to them.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "stage",
+   "n": 7,
+   "title": "Where do I stand? The maths of a stage",
+   "question": "How big should a stage be, and where should each actor stand so everyone can see?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Actors do not wander about by chance. In a play, the director plans where every person stands and moves, and writes it down. That plan is called blocking. To write it down, the stage is split into a grid. Look at the grid and imagine you are on the stage facing the audience. The part nearest the audience is called downstage, and the part farthest from them is upstage.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 80,
+      "items": [
+       [
+        "cut",
+        "M20 12H50V30H20Z"
+       ],
+       [
+        "cut",
+        "M50 12H80V30H50Z"
+       ],
+       [
+        "cut",
+        "M80 12H110V30H80Z"
+       ],
+       [
+        "cut",
+        "M20 30H50V48H20Z"
+       ],
+       [
+        "cut",
+        "M50 30H80V48H50Z"
+       ],
+       [
+        "cut",
+        "M80 30H110V48H80Z"
+       ],
+       [
+        "cut",
+        "M20 48H50V66H20Z"
+       ],
+       [
+        "cut",
+        "M50 48H80V66H50Z"
+       ],
+       [
+        "cut",
+        "M80 48H110V66H80Z"
+       ],
+       [
+        "red",
+        "M65 76L65 68M63.8 70.3L65 68L66.2 70.3"
+       ]
+      ],
+      "text": [
+       [
+        35,
+        22,
+        "up right"
+       ],
+       [
+        65,
+        22,
+        "up centre"
+       ],
+       [
+        95,
+        22,
+        "up left"
+       ],
+       [
+        35,
+        40,
+        "right"
+       ],
+       [
+        65,
+        40,
+        "centre"
+       ],
+       [
+        95,
+        40,
+        "left"
+       ],
+       [
+        35,
+        58,
+        "down right"
+       ],
+       [
+        65,
+        58,
+        "down centre"
+       ],
+       [
+        95,
+        58,
+        "down left"
+       ],
+       [
+        65,
+        78,
+        "audience"
+       ]
+      ],
+      "caption": "A stage seen from above, split into nine blocks in three rows. The audience is at the bottom. Right and left are as the actor sees them, facing the audience."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Tape a stage and walk your plan",
+     "need": "String, tape or chalk that comes off easily, a ruler or tape measure, paper, two helpers.",
+     "steps": [
+      {
+       "t": "With string or tape, mark a stage on the floor that is 4 steps long and 3 steps wide. Measure each side with a ruler or by your own step."
+      },
+      {
+       "t": "Use more tape to divide it into nine equal parts, three across and three deep, like the picture."
+      },
+      {
+       "t": "Choose a short scene of two people meeting. Walk it: where does each begin, where do they meet, who ends nearest the audience? Use the names of the nine blocks to write it down."
+      },
+      {
+       "t": "Make your own seat 3 steps from the stage, then 3 steps off to one side. Do you still see the whole stage from the side seat?"
+      }
+     ],
+     "record": [
+      {
+       "k": "stageLong",
+       "label": "Long side of your stage, in steps",
+       "unit": "steps"
+      },
+      {
+       "k": "stageShort",
+       "label": "Short side of your stage, in steps",
+       "unit": "steps"
+      }
+     ],
+     "safety": "Clear the floor of anything to trip over, and use tape that lifts off cleanly."
+    },
+    {
+     "type": "predict",
+     "q": "Two stages have a tape border of the same total length, 14 metres. One is a rectangle 4 m by 3 m. The other is a square, 3.5 m by 3.5 m. Which has more floor to act on?",
+     "options": [
+      "The 4 by 3 rectangle",
+      "The square",
+      "Exactly the same"
+     ],
+     "answer": 1,
+     "why": "The square has more floor. Both have a border of 14 metres. The rectangle's floor is 4 × 3 = 12 square metres, and the square's is 3.5 × 3.5 = 12.25 square metres. A square always has the most floor for a border of a given length among rectangles, and a circle has even more among all shapes."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How much of the stage the audience surrounds",
+      "min": 90,
+      "max": 360,
+      "start": 90,
+      "unit": "degrees",
+      "show": [
+       {
+        "at": [
+         90,
+         179
+        ],
+        "say": "A picture-frame stage: the audience sits on one side. Actors can use the back wall for scenery, but must always face front to be seen."
+       },
+       {
+        "at": [
+         180,
+         269
+        ],
+        "say": "A stage with the audience on two sides, or at a long edge and around it. Actors have to play to more than one side."
+       },
+       {
+        "at": [
+         270,
+         359
+        ],
+        "say": "A thrust stage: the audience is on three sides. Some people always see a side or a back, so actors keep turning."
+       },
+       {
+        "at": [
+         360,
+         360
+        ],
+        "say": "Theatre in the round: the audience is all the way round, 360 degrees. Every actor must turn and move so that all sides get to see a face."
+       }
+      ]
+     },
+     "do": "Slide from 90 to 360 degrees, and read how the actors' job changes.",
+     "see": "The more directions the audience comes from, the more an actor must keep moving and turning. A full circle needs no front or back at all."
+    },
+    {
+     "type": "know",
+     "title": "Kinds of stage and the words for them",
+     "text": "Stages come in a few main shapes. A proscenium stage has an arch like a picture frame, and the audience sits in front. A thrust stage sticks out into the audience, who sit on three sides. In the round means the audience sits all the way around. And in many places in India, the stage is simply open ground, with the audience in a ring, as in village Therukoothu, Yakshagana or Nautanki.\n\nThe words upstage and downstage come from old theatres where the stage was built on a slope that rose away from the audience. An actor walking away from the audience was literally going up the slope. Stage right and stage left are named from the actor's point of view, facing the audience, so they are the opposite of the audience's right and left. This is why directors say them clearly.\n\nThe Natya Shastra, the old Sanskrit book on theatre, describes playhouses in three shapes and different sizes. It names rectangular, square and triangular houses. Scholars still discuss how these were really built and used.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 50,
+      "items": [
+       [
+        "paper",
+        "M10 8H50V40H10Z"
+       ],
+       [
+        "paper",
+        "M70 8L110 8L110 40L70 40Z"
+       ],
+       [
+        "red",
+        "M70 8L110 8"
+       ]
+      ],
+      "text": [
+       [
+        30,
+        48,
+        "audience in front"
+       ],
+       [
+        90,
+        48,
+        "audience all around"
+       ]
+      ],
+      "caption": "Two stage shapes. On the left, a stage seen from the front. On the right, a stage with audience on all sides."
+     }
+    },
+    {
+     "type": "math",
+     "title": "Area, perimeter and the circle",
+     "text": "The distance round the edge is the perimeter. The space inside is the area. For a rectangle, perimeter is 2 × (long + short), and area is long × short. For a circle, the distance round is π times the width across, and π is about 3.14.",
+     "worked": [
+      {
+       "t": "A rectangle stage 4 m by 3 m. Perimeter:",
+       "eq": "2 × (4 + 3) = 14 m"
+      },
+      {
+       "t": "Area:",
+       "eq": "4 × 3 = 12 square metres"
+      },
+      {
+       "t": "A round stage 4 m across. Distance round the edge:",
+       "eq": "3.14 × 4 = 12.56 m, about 12.6 m"
+      },
+      {
+       "t": "Area of that circle: radius 2 m, so",
+       "eq": "3.14 × 2 × 2 = 12.56 square metres"
+      },
+      {
+       "t": "A position written as a pair: (3, 2) means 3 steps along, 2 steps up from the corner."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your stage is {stageLong} steps by {stageShort} steps. What is its area in square steps, and its perimeter?",
+       "a": "Area is long times short. Perimeter is 2 times (long plus short).",
+       "hint": "Multiply for area, add and double for perimeter."
+      },
+      {
+       "q": "How far does an actor walk if she goes once all the way round a 6 metre wide round stage?",
+       "a": "3.14 × 6 = 18.84 metres, about 19 metres.",
+       "hint": "Distance round = 3.14 × width across."
+      },
+      {
+       "q": "Two actors stand at (1, 1) and (4, 5) on a grid where each square is 1 metre. How many steps to the right and up is the second actor from the first?",
+       "a": "4 − 1 = 3 steps to the right and 5 − 1 = 4 steps up. That is the 3, 4, 5 triangle, so the straight-line distance between them is 5 metres.",
+       "hint": "Subtract the first numbers, then the second numbers."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "A stage inside a temple",
+     "text": "In Kerala, Sanskrit plays have been performed for a very long time in temple theatre halls called koothambalams. The art is called Kutiyattam, and UNESCO recognised it in 2001 as a masterpiece of living heritage. A Chakyar man plays the main roles and tells the story with stories and jokes, and a Nangiar woman performs the women's roles. They perform on a raised wooden stage, with the large copper drum called the mizhavu near the actors.\n\nA koothambalam is a tall hall with a roof, built so that the sound of the actor and the drum stays inside and carries to those sitting before it.",
+     "when": "At least several hundred years old"
+    },
+    {
+     "type": "people",
+     "who": "Mani Madhava Chakyar, and the Nangiar women of Kerala",
+     "when": "Mani Madhava Chakyar 1899 to 1990",
+     "where": "Kerala",
+     "text": "Mani Madhava Chakyar was one of the greatest Kutiyattam actors, known for his face and his eyes, and one of the first to perform this temple art in public outside the temple, so that more people could see it. The Nangiars, the women of the community, played women's parts and sang and recited the verses. Without them the plays could not go on.",
+     "credit": "Women kept Kutiyattam going for centuries, and they are often a line in the story, while the leading male actors are known by name. Today women artists such as Kapila Venu, who performs and teaches Kutiyattam, are carrying it on."
+    },
+    {
+     "type": "open",
+     "q": "Does the shape of a stage change the story?",
+     "views": [
+      {
+       "who": "Peter Brook, a British director (1925 to 2022)",
+       "view": "Any empty space can be a stage. A person walking across an empty space while someone else watches is, he said, all that theatre needs."
+      },
+      {
+       "who": "Village performers of forms like Therukoothu, who play on bare ground in the open",
+       "view": "The ground, the crowd and the night around them are the stage; no building is needed."
+      },
+      {
+       "who": "Architects of theatres",
+       "view": "The shape of the place shapes how close people feel and how loud actors must be, so the building also tells a story."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your taped stage as a grid of nine boxes. Write the area and perimeter. Draw your two actors' paths in your scene with arrows and say who ends nearest the audience.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "feeling",
+   "n": 8,
+   "title": "What happens inside me when I feel something?",
+   "question": "Why does my heart thump before I go on stage, and how can an actor show a feeling that the audience can see?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Remember a time when you were about to do something big, like a race, a test or a performance. Your tummy felt odd, your heart thumped, your hands may have been cold or sweaty. These are not signs that something is wrong with you. They are your body getting ready. Today we listen to those signals and learn to use them.",
+     "pic": {
+      "k": "draw",
+      "w": 100,
+      "h": 90,
+      "items": [
+       [
+        "paper",
+        "M40 18A10 10 0 1 0 60 18A10 10 0 1 0 40 18Z"
+       ],
+       [
+        "fill",
+        "M40 28H60V64H40Z"
+       ],
+       [
+        "dark",
+        "M45 40A5 5 0 1 0 55 40A5 5 0 1 0 45 40Z"
+       ],
+       [
+        "red",
+        "M78 40L58 40M60.3 41.2L58 40L60.3 38.8"
+       ],
+       [
+        "thin",
+        "M40 64L36 84"
+       ],
+       [
+        "thin",
+        "M60 64L64 84"
+       ]
+      ],
+      "text": [
+       [
+        82,
+        38,
+        "heart thumps"
+       ],
+       [
+        50,
+        6,
+        "fast breath, wide eyes"
+       ],
+       [
+        50,
+        88,
+        "legs ready to move"
+       ]
+      ],
+      "caption": "A figure with a head, a body and a heart marked in the chest. Notes say the heart thumps, the breath is fast and the legs are ready."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Take your own pulse",
+     "need": "A clock or phone timer with seconds, a helper, a mirror.",
+     "steps": [
+      {
+       "t": "Sit quietly for 2 minutes. Place two fingers on your wrist, below the thumb, until you feel the beat. Count the beats for 15 seconds while your helper times you."
+      },
+      {
+       "t": "Hop on the spot 20 times. Straight away, count your pulse for 15 seconds again."
+      },
+      {
+       "t": "Now sit and imagine you are about to walk onto a stage in front of a hundred people. Hold the feeling for a minute. Count again for 15 seconds."
+      },
+      {
+       "t": "In the mirror, make your face show these feelings one at a time: very happy, very sad, scared, angry, surprised. Which part of your face changed most each time?"
+      }
+     ],
+     "record": [
+      {
+       "k": "pulseRest",
+       "label": "Beats in 15 seconds, resting",
+       "unit": "beats"
+      },
+      {
+       "k": "pulseHop",
+       "label": "Beats in 15 seconds, after hopping",
+       "unit": "beats"
+      },
+      {
+       "k": "pulseNerves",
+       "label": "Beats in 15 seconds, imagining the stage",
+       "unit": "beats"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Which feelings can make your heart beat faster?",
+     "options": [
+      "Only fear",
+      "Only excitement",
+      "Fear, excitement, anger and many others"
+     ],
+     "answer": 2,
+     "why": "Many different feelings use the same body signals. Heart, breath and sweat do not carry a label saying 'fear' or 'joy'. This is why stage nerves and eager excitement can feel almost the same inside. Some performers learn to tell themselves 'I am excited', and an experiment from 2014 by Alison Wood Brooks suggested this may help people do better than telling themselves to calm down."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Heartbeats in one minute",
+      "min": 50,
+      "max": 180,
+      "start": 80,
+      "unit": "beats",
+      "show": [
+       {
+        "at": [
+         50,
+         99
+        ],
+        "say": "Resting or sitting still. For many children at rest, around 70 to 100 beats a minute is usual."
+       },
+       {
+        "at": [
+         100,
+         139
+        ],
+        "say": "Walking quickly, or a bit nervous. The heart is sending more blood to the muscles."
+       },
+       {
+        "at": [
+         140,
+         180
+        ],
+        "say": "Running, or very excited or frightened. This is the body at full alert. After you stop, it slows down again."
+       }
+      ]
+     },
+     "do": "Move the slider to where your own pulse was, after multiplying your 15-second counts by 4.",
+     "see": "One body, one heart, many different feelings. Notice how running and stage fright can land in the same place on the line."
+    },
+    {
+     "type": "know",
+     "title": "The body's alarm and how it helps an actor",
+     "text": "When your brain decides something important is happening, it sends messages through your nerves and a chemical messenger called adrenaline from small glands above the kidneys. Your heart beats faster to send more blood to your muscles, your breathing quickens, and your mouth can go dry. Blood is also sent away from the tummy, which is probably part of the fluttery 'butterflies' feeling.\n\nThis is the same system that helps a deer to run, a crow to fly off and a person to dodge a ball. Humans are animals, and many of these signals are shared with others. Charles Darwin wrote a book in 1872 called 'The Expression of the Emotions in Man and Animals' about how feelings show on faces and bodies.\n\nActors use all this. A real memory can make the body signals appear, and the audience sees them in the face and breath. Actors also learn the reverse: take a shape, such as a tight jaw or a slow walk, and the feeling can follow. Here is what we know so far: how feelings are made in the brain is still being studied, and scientists do not agree on everything.",
+     "unit": "sci.health.feelings-and-wellbeing"
+    },
+    {
+     "type": "math",
+     "title": "From 15 seconds to a minute",
+     "text": "It takes a minute to count a whole minute of heartbeats, but a quick count for 15 seconds is enough. 15 seconds goes into 60 seconds exactly 4 times, so multiply by 4.",
+     "worked": [
+      {
+       "t": "Aditi counted 18 beats in 15 seconds at rest.",
+       "eq": "18 × 4 = 72 beats a minute"
+      },
+      {
+       "t": "After hopping she counted 30.",
+       "eq": "30 × 4 = 120 beats a minute"
+      },
+      {
+       "t": "How much faster is that?",
+       "eq": "120 − 72 = 48 more beats every minute"
+      },
+      {
+       "t": "As a fraction of her resting pulse:",
+       "eq": "48 ÷ 72 = 2/3 more"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your resting count was {pulseRest} in 15 seconds. How many beats is that in a minute?",
+       "a": "Multiply by 4.",
+       "hint": "15 seconds × 4 = 60 seconds."
+      },
+      {
+       "q": "How many more beats a minute did you have after hopping than at rest?",
+       "a": "Your hopping count × 4, minus your resting count × 4. Use {pulseHop} and {pulseRest}.",
+       "hint": "Work out both minutes first, then subtract."
+      },
+      {
+       "q": "If a heart beats 72 times a minute, how many beats in 10 minutes?",
+       "a": "72 × 10 = 720.",
+       "hint": "Add a zero."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "The rasas of the Natya Shastra",
+     "text": "The Natya Shastra is an ancient Sanskrit book on theatre, dance and music. It is traditionally linked to the sage Bharata, and scholars place it somewhere between about 200 BCE and 200 CE, though they do not agree. It describes the rasas: the lasting 'tastes' of feeling that an audience is meant to savour from a play. The first text names eight, and later writers added a ninth. The nine are: love or beauty (shringara), laughter (hasya), sorrow (karuna), anger (raudra), courage (veera), fear (bhayanaka), disgust (bibhatsa), wonder (adbhuta), and peace (shanta).\n\nIn this teaching, a skilful actor shows the feeling so clearly that the audience can taste the rasa, even though the actor and the audience are not in danger or in grief themselves.",
+     "when": "About 200 BCE to 200 CE, dates disputed"
+    },
+    {
+     "type": "people",
+     "who": "Kapila Vatsyayan",
+     "when": "1928 to 2020",
+     "where": "Delhi, India",
+     "text": "Kapila Vatsyayan was a scholar who spent her life studying Indian dance, theatre and the arts and how they connect with each other and with other parts of life. Her book 'Classical Indian Dance in Literature and the Arts' (1968) became one of the key books on the subject. She was the founding head of the Indira Gandhi National Centre for the Arts in Delhi and was honoured with the Padma Vibhushan in 2011.",
+     "credit": "She treated village and temple forms, not only the grand court ones, as part of the same long story. Many scholars before her wrote about dance and theatre as if they had only one centre."
+    },
+    {
+     "type": "open",
+     "q": "Do the same faces mean the same feelings everywhere?",
+     "views": [
+      {
+       "who": "Paul Ekman, an American psychologist",
+       "view": "People in many countries make and understand a small set of faces for emotions such as anger, fear and joy in much the same way."
+      },
+      {
+       "who": "Lisa Feldman Barrett, a neuroscientist",
+       "view": "Faces do not map neatly to feelings. Context, culture and past life change what a face means, and the brain builds emotions as it goes."
+      },
+      {
+       "who": "Performers in traditions like Kathakali and Kutiyattam",
+       "view": "Faces and eyes are trained to show a feeling clearly through a learned and shared language, whether or not it is the same as an everyday face."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw nine small faces, one for each rasa, and write its name under it. Write your three pulse counts and your three pulse rates in beats a minute.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "memory",
+   "n": 9,
+   "title": "How do I remember all my lines?",
+   "question": "What helps a memory stick, and why do some things fade overnight?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "You know the words of a song you heard many times, but you can forget a shopping list written minutes ago. Memory is not like a cupboard where you just put things. It is more like a path you walk again and again until it is worn clear. An actor with a long part has to wear the path in for hundreds of lines. Today you test what makes the path stay.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 60,
+      "items": [
+       [
+        "fill",
+        "M9 30A5 5 0 1 0 19 30A5 5 0 1 0 9 30Z"
+       ],
+       [
+        "fill",
+        "M41 30A5 5 0 1 0 51 30A5 5 0 1 0 41 30Z"
+       ],
+       [
+        "fill",
+        "M73 30A5 5 0 1 0 83 30A5 5 0 1 0 73 30Z"
+       ],
+       [
+        "fill",
+        "M105 30A5 5 0 1 0 115 30A5 5 0 1 0 105 30Z"
+       ],
+       [
+        "red",
+        "M20 30L40 30M37.7 28.8L40 30L37.7 31.2"
+       ],
+       [
+        "red",
+        "M52 30L72 30M69.7 28.8L72 30L69.7 31.2"
+       ],
+       [
+        "red",
+        "M84 30L104 30M101.7 28.8L104 30L101.7 31.2"
+       ]
+      ],
+      "text": [
+       [
+        14,
+        46,
+        "line 1"
+       ],
+       [
+        46,
+        46,
+        "line 2"
+       ],
+       [
+        78,
+        46,
+        "line 3"
+       ],
+       [
+        110,
+        46,
+        "line 4"
+       ],
+       [
+        62,
+        12,
+        "each line leads to the next"
+       ]
+      ],
+      "caption": "Four circles in a row joined by arrows. Each line of a speech leads to the next line."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Three ways to learn four lines",
+     "need": "A helper, paper, a pencil, a clock.",
+     "steps": [
+      {
+       "t": "Here are four lines to learn. 'The tall mango tree / drops one sweet gift for me, / I share it with the crow, / and we both say hello.'"
+      },
+      {
+       "t": "Way one: read the four lines aloud five times, and then cover the page and say them. Count the lines you got right."
+      },
+      {
+       "t": "Way two, with different lines you or your helper makes up: say each line with an action. Pretend to hold up a mango, hand it to a crow, wave. Do this five times, then cover the page and say them."
+      },
+      {
+       "t": "Wait 10 minutes and do something else. Then try to say each set again. Try again the next day, without looking."
+      }
+     ],
+     "record": [
+      {
+       "k": "memRead",
+       "label": "Lines right, learned by reading only (out of 4)",
+       "unit": "lines"
+      },
+      {
+       "k": "memAct",
+       "label": "Lines right, learned with actions (out of 4)",
+       "unit": "lines"
+      },
+      {
+       "k": "memNextDay",
+       "label": "Lines right next day, the better way (out of 4)",
+       "unit": "lines"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "You have 6 days before a show and a long part to learn. Which plan will help the lines stay longest?",
+     "options": [
+      "Read it ten times on the first night, then not at all",
+      "Read it three times a day for two days, then rest",
+      "A little each day, going back over earlier parts as you go"
+     ],
+     "answer": 2,
+     "why": "A little each day, with going back, works best for most people. Memory scientists call this spacing. A famous German researcher, Hermann Ebbinghaus, measured his own forgetting in the 1880s and found that we forget fastest right after learning, and that returning to something again and again makes it fade more slowly."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Hours since you learned the lines",
+      "min": 0,
+      "max": 72,
+      "start": 0,
+      "unit": "h",
+      "show": [
+       {
+        "at": [
+         0,
+         1
+        ],
+        "say": "Just learned: nearly all the lines are there. This is the memory that is easy to lose."
+       },
+       {
+        "at": [
+         2,
+         24
+        ],
+        "say": "The first day: a lot fades unless you go over it. This is the best time to check and fix."
+       },
+       {
+        "at": [
+         25,
+         72
+        ],
+        "say": "Days later: what you kept fades more slowly. Each time you call it up from memory, the path gets stronger."
+       }
+      ]
+     },
+     "do": "Slide forward in time and read what happens to a new memory.",
+     "see": "Forgetting is fastest at the start and slow later. That is why a quick look after a day is worth more than another hour of reading right now."
+    },
+    {
+     "type": "know",
+     "title": "Short memory, long memory and how to join them",
+     "text": "Your mind has a small work space for the things you are holding right now, such as a phone number you are repeating. It can hold only a few things at once, perhaps about four to seven, and they fade in seconds. Longer-lasting memory is built only when you use something again, make links with what you already know, or feel strongly about it.\n\nActors use this. Psychologists Helga Noice and Tony Noice studied actors and found that many learn lines not by repeating words but by working out what the character wants at each moment, so the words follow. Movement helps too: your body remembers the walk and the lines come back with it. Grouping lines into small chunks and joining them with pictures or actions also helps.\n\nSleep seems to help memories settle. Scientists believe that during sleep the brain goes over the day and strengthens some of its links. So a good sleep after practising is part of learning your lines.",
+     "unit": "sci.mind.thinking-and-memory"
+    },
+    {
+     "type": "math",
+     "title": "Planning practice and counting lines",
+     "text": "A part has 36 lines and the show is in 12 days. A plan is a sum.",
+     "worked": [
+      {
+       "t": "Learn 4 new lines every day.",
+       "eq": "36 ÷ 4 = 9 days to learn them all"
+      },
+      {
+       "t": "That leaves 12 − 9 = 3 days to go over everything."
+      },
+      {
+       "t": "Spaced practice: go over a line on days 1, 2, 4 and 8. Each gap is twice the last one.",
+       "eq": "1, 2, 4, 8, ... doubling"
+      },
+      {
+       "t": "Number of times the line is practised by day 8:",
+       "eq": "4 times"
+      },
+      {
+       "t": "If 3 actors share 36 lines evenly:",
+       "eq": "36 ÷ 3 = 12 lines each"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A part has 45 lines. You learn 5 new lines a day. How many days to learn it all?",
+       "a": "45 ÷ 5 = 9 days.",
+       "hint": "Divide the lines by lines a day."
+      },
+      {
+       "q": "If you practise on days 1, 2, 4 and 8, what is the next day in the doubling pattern?",
+       "a": "Day 16.",
+       "hint": "Double the last gap."
+      },
+      {
+       "q": "You remembered {memRead} of 4 lines by reading and {memAct} of 4 with actions. What fraction of each set did you remember?",
+       "a": "Your count over 4, for example 3/4 and 4/4. Which one was larger?",
+       "hint": "The top number is the lines right, the bottom is 4."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Teejan Bai",
+     "when": "Born in 1956",
+     "where": "Chhattisgarh, India",
+     "text": "Teejan Bai is a performer of Pandvani, in which the story of the Mahabharata's Pandavas is sung and spoken by one person, with a tambura in her hand, often through a long evening. She learned by listening and holding the long story in her memory. She has been honoured with the Padma Shri (1987), the Padma Bhushan (2003) and the Padma Vibhushan (2019), and has performed in many countries.",
+     "credit": "She is said to be among the first women to perform Pandvani standing and acting out the story in the more dramatic style that men used. Before her, many people thought this style was only for men."
+    },
+    {
+     "type": "open",
+     "q": "How does a brain keep a memory?",
+     "views": [
+      {
+       "who": "Susumu Tonegawa's research group at MIT, working with mice",
+       "view": "Certain groups of cells seem to hold a particular memory, and lighting up those cells in a mouse can bring the memory back."
+      },
+      {
+       "who": "Randy Gallistel and some others",
+       "view": "Memory may be stored inside the cells in a way we do not yet understand, and not only in the links between them. Many neuroscientists do not agree."
+      },
+      {
+       "who": "Many researchers",
+       "view": "No single theory yet explains everything about how we remember, forget and sometimes remember things that did not happen."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write the four lines about the mango tree from memory. Write your results for the two ways and say which worked better for you. Then make a practice plan for your own short play, day by day.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "folk",
+   "n": 10,
+   "title": "Who keeps the whole village awake with a story?",
+   "question": "How do the theatre forms of different parts of India tell their stories, and who made them?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Long before cinema and microphones, India had many kinds of theatre made by village and town communities. Many were performed on bare ground, at night, for a whole crowd sitting in a ring. Look at the picture. One performer stands in the middle and the people ring round. Everyone must be able to see a face and hear a voice. That one problem has been solved in many different ways across India.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 90,
+      "items": [
+       [
+        "fill",
+        "M91.4 45A2.6 2.6 0 1 0 96.6 45A2.6 2.6 0 1 0 91.4 45Z"
+       ],
+       [
+        "fill",
+        "M88.8 58A2.6 2.6 0 1 0 94 58A2.6 2.6 0 1 0 88.8 58Z"
+       ],
+       [
+        "fill",
+        "M81.4 69A2.6 2.6 0 1 0 86.6 69A2.6 2.6 0 1 0 81.4 69Z"
+       ],
+       [
+        "fill",
+        "M70.4 76.4A2.6 2.6 0 1 0 75.6 76.4A2.6 2.6 0 1 0 70.4 76.4Z"
+       ],
+       [
+        "fill",
+        "M57.4 79A2.6 2.6 0 1 0 62.6 79A2.6 2.6 0 1 0 57.4 79Z"
+       ],
+       [
+        "fill",
+        "M44.4 76.4A2.6 2.6 0 1 0 49.6 76.4A2.6 2.6 0 1 0 44.4 76.4Z"
+       ],
+       [
+        "fill",
+        "M33.4 69A2.6 2.6 0 1 0 38.6 69A2.6 2.6 0 1 0 33.4 69Z"
+       ],
+       [
+        "fill",
+        "M26 58A2.6 2.6 0 1 0 31.2 58A2.6 2.6 0 1 0 26 58Z"
+       ],
+       [
+        "fill",
+        "M23.4 45A2.6 2.6 0 1 0 28.6 45A2.6 2.6 0 1 0 23.4 45Z"
+       ],
+       [
+        "fill",
+        "M26 32A2.6 2.6 0 1 0 31.2 32A2.6 2.6 0 1 0 26 32Z"
+       ],
+       [
+        "fill",
+        "M33.4 21A2.6 2.6 0 1 0 38.6 21A2.6 2.6 0 1 0 33.4 21Z"
+       ],
+       [
+        "fill",
+        "M44.4 13.6A2.6 2.6 0 1 0 49.6 13.6A2.6 2.6 0 1 0 44.4 13.6Z"
+       ],
+       [
+        "fill",
+        "M57.4 11A2.6 2.6 0 1 0 62.6 11A2.6 2.6 0 1 0 57.4 11Z"
+       ],
+       [
+        "fill",
+        "M70.4 13.6A2.6 2.6 0 1 0 75.6 13.6A2.6 2.6 0 1 0 70.4 13.6Z"
+       ],
+       [
+        "fill",
+        "M81.4 21A2.6 2.6 0 1 0 86.6 21A2.6 2.6 0 1 0 81.4 21Z"
+       ],
+       [
+        "fill",
+        "M88.8 32A2.6 2.6 0 1 0 94 32A2.6 2.6 0 1 0 88.8 32Z"
+       ],
+       [
+        "dark",
+        "M55 45A5 5 0 1 0 65 45A5 5 0 1 0 55 45Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        8,
+        "audience in a ring"
+       ],
+       [
+        60,
+        48,
+        "performer"
+       ],
+       [
+        60,
+        88,
+        "the whole night is the stage"
+       ]
+      ],
+      "caption": "A ring of sixteen small dots, the audience, around one larger dot in the middle, the performer."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A paper crown, a loud opening and a string puppet",
+     "need": "A strip of card or paper about 60 centimetres long, tape, thread, a piece of stiff paper, a grown-up with scissors, and an audience of one or two.",
+     "steps": [
+      {
+       "t": "Ask a grown-up or an elder if they remember a folk play, a puppet show or a street performance from your family's village or town. Write down its name and where they saw it."
+      },
+      {
+       "t": "Make a tall paper crown: a grown-up helps you cut a strip, decorate it with shapes, and tape it to fit your head. Big headgear is part of Yakshagana, Therukoothu and Kathakali, because the performer must be seen from far away."
+      },
+      {
+       "t": "Plan a loud opening line that gets the audience to reply, such as 'Listen, listen, a story is coming!' and they answer 'Tell it!'. Say it with a big voice, with your feet planted, turning to each side of the room."
+      },
+      {
+       "t": "Make a tiny string puppet: a grown-up cuts a paper figure with a separate arm. Join them with a loop of thread. Hold the body and pull a thread to make the arm wave. Make it greet your audience."
+      }
+     ],
+     "record": [
+      {
+       "k": "folkName",
+       "label": "Name of a folk performance an elder remembers",
+       "unit": ""
+      },
+      {
+       "k": "folkAudience",
+       "label": "How many people watched you",
+       "unit": "people"
+      }
+     ],
+     "safety": "A grown-up uses the scissors. Never put lamps or flames in the crown or the puppet."
+    },
+    {
+     "type": "predict",
+     "q": "Which of these is a leather shadow puppet play from Karnataka?",
+     "options": [
+      "Togalu Gombeyatta",
+      "Tamasha",
+      "Nautanki"
+     ],
+     "answer": 0,
+     "why": "Togalu Gombeyatta uses leather puppets. Tamasha is a travelling folk theatre of Maharashtra, with songs and dance. Nautanki is a loud, song-filled theatre of northern India, from places such as Kanpur and Hathras."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 90,
+      "items": [
+       [
+        "fill",
+        "M91.4 45A2.6 2.6 0 1 0 96.6 45A2.6 2.6 0 1 0 91.4 45Z"
+       ],
+       [
+        "fill",
+        "M88.8 58A2.6 2.6 0 1 0 94 58A2.6 2.6 0 1 0 88.8 58Z"
+       ],
+       [
+        "fill",
+        "M81.4 69A2.6 2.6 0 1 0 86.6 69A2.6 2.6 0 1 0 81.4 69Z"
+       ],
+       [
+        "fill",
+        "M70.4 76.4A2.6 2.6 0 1 0 75.6 76.4A2.6 2.6 0 1 0 70.4 76.4Z"
+       ],
+       [
+        "fill",
+        "M57.4 79A2.6 2.6 0 1 0 62.6 79A2.6 2.6 0 1 0 57.4 79Z"
+       ],
+       [
+        "fill",
+        "M44.4 76.4A2.6 2.6 0 1 0 49.6 76.4A2.6 2.6 0 1 0 44.4 76.4Z"
+       ],
+       [
+        "fill",
+        "M33.4 69A2.6 2.6 0 1 0 38.6 69A2.6 2.6 0 1 0 33.4 69Z"
+       ],
+       [
+        "fill",
+        "M26 58A2.6 2.6 0 1 0 31.2 58A2.6 2.6 0 1 0 26 58Z"
+       ],
+       [
+        "fill",
+        "M23.4 45A2.6 2.6 0 1 0 28.6 45A2.6 2.6 0 1 0 23.4 45Z"
+       ],
+       [
+        "fill",
+        "M26 32A2.6 2.6 0 1 0 31.2 32A2.6 2.6 0 1 0 26 32Z"
+       ],
+       [
+        "fill",
+        "M33.4 21A2.6 2.6 0 1 0 38.6 21A2.6 2.6 0 1 0 33.4 21Z"
+       ],
+       [
+        "fill",
+        "M44.4 13.6A2.6 2.6 0 1 0 49.6 13.6A2.6 2.6 0 1 0 44.4 13.6Z"
+       ],
+       [
+        "fill",
+        "M57.4 11A2.6 2.6 0 1 0 62.6 11A2.6 2.6 0 1 0 57.4 11Z"
+       ],
+       [
+        "fill",
+        "M70.4 13.6A2.6 2.6 0 1 0 75.6 13.6A2.6 2.6 0 1 0 70.4 13.6Z"
+       ],
+       [
+        "fill",
+        "M81.4 21A2.6 2.6 0 1 0 86.6 21A2.6 2.6 0 1 0 81.4 21Z"
+       ],
+       [
+        "fill",
+        "M88.8 32A2.6 2.6 0 1 0 94 32A2.6 2.6 0 1 0 88.8 32Z"
+       ],
+       [
+        "dark",
+        "M55 45A5 5 0 1 0 65 45A5 5 0 1 0 55 45Z"
+       ],
+       [
+        "red",
+        "M56 45A4 4 0 1 0 64 45A4 4 0 1 0 56 45Z"
+       ]
+      ],
+      "caption": "A performer moves in a circle round the playing ground, so each side of the audience gets a turn to see a face.",
+      "moves": [
+       {
+        "item": 17,
+        "path": "M60 25 A20 20 0 1 1 60 65 A20 20 0 1 1 60 25",
+        "dur": 6,
+        "loop": true
+       }
+      ]
+     },
+     "do": "Watch the red dot circle the ground. Count how long it faces each side of the audience.",
+     "see": "A performer in a ring cannot face everyone at once, so she moves. Each side gets the performer's face for a while and then her back. That is why performers in open ground use big gestures and strong voices: everybody, even from behind, must still get the story."
+    },
+    {
+     "type": "know",
+     "title": "A tour of India's open-air stages",
+     "text": "Therukoothu, also called Kattaikkuttu, is street theatre of northern Tamil Nadu. Performers act, sing and dance through the night at village festivals, often telling stories from the Mahabharata. They wear painted faces and large headgear and shoulder ornaments made of light wood. Musicians sit close by with a drum and sing the story.\n\nYakshagana is the night-long theatre of coastal Karnataka. A singer called the Bhagavata leads the story, and actors with huge crowns and bright faces dance and speak. Kathakali, from Kerala, is a more formal art where actors do not speak. They tell the story with hand signs, face and eye movement, with painted faces and drummers.\n\nTamasha is the theatre of Maharashtra, with songs, dance and jokes. Nautanki, from Uttar Pradesh and nearby places, tells love and hero stories with loud singing, high up and strong. Bhand Pather, from Kashmir, is a theatre of laughter and satire, performed in the open by families of players who make fun of the powerful.\n\nIndia also has many kinds of puppet theatre. Rajasthan's Kathputli, which means 'wooden doll', uses string puppets carved from wood and made by the Bhat community. Tamil Nadu's Bommalattam uses large, heavy puppets worked with strings and rods. In many traditions the puppets are treated with great respect before a show, and the puppeteers often use a special high voice for them.",
+     "unit": "sci.community.festivals"
+    },
+    {
+     "type": "math",
+     "title": "Hours, songs and a ring of people",
+     "text": "All-night performances need planning. And a ring of people around a ground is a circle, so you can use the circle rule from session 7.",
+     "worked": [
+      {
+       "t": "A play begins at 9 at night and ends at 5 in the morning. How many hours?",
+       "eq": "12 − 9 + 5 = 8 hours"
+      },
+      {
+       "t": "That is 8 hours of 60 minutes:",
+       "eq": "8 × 60 = 480 minutes"
+      },
+      {
+       "t": "If each song and scene is about 6 minutes:",
+       "eq": "480 ÷ 6 = 80 scenes and songs"
+      },
+      {
+       "t": "A playing ground is 10 metres across. The distance round the edge is:",
+       "eq": "3.14 × 10 = 31.4 metres"
+      },
+      {
+       "t": "If each person sitting on the ground needs half a metre of space on the ring:",
+       "eq": "31.4 ÷ 0.5 = about 62 people in the first ring"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A show runs from 8 in the evening to 6 the next morning. How many hours is that?",
+       "a": "4 hours until midnight and 6 more: 10 hours.",
+       "hint": "Count to midnight, then add the morning hours."
+      },
+      {
+       "q": "A second ring of people sits behind the first. If the ground plus the first ring is 12 metres across, about how many people are in the second ring, with half a metre each?",
+       "a": "3.14 × 12 = 37.7 metres, and 37.7 ÷ 0.5 = about 75 people.",
+       "hint": "Work out the distance round the bigger circle."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "Theatre belongs to those who make it",
+     "text": "Most of these forms are held by particular communities, who learned them from their elders and often had little money or power. Many were looked down on by city people, who called them 'folk' as if they were less important. In the 1900s, writers, scholars and some performers began to ask why. Old Indian books on music and dance use two words, marga and desi, for what is 'on the path' and what is 'of the place', and later writers often used them to rank one above the other. Many artists today say that no art deserves to be placed below another.\n\nSince 1990, the Kattaikkuttu Sangam in Tamil Nadu has worked to carry on Therukoothu, and it has taught children from performer families, girls as well as boys.",
+     "when": "1900s to today"
+    },
+    {
+     "type": "people",
+     "who": "Vithabai Narayangaonkar, Gulab Bai, and P. Rajagopal",
+     "when": "Vithabai about 1935 to 2002",
+     "where": "Maharashtra; Kanpur, Uttar Pradesh; Tamil Nadu",
+     "text": "Vithabai Narayangaonkar was one of the best-known stars of Tamasha. She came from a Dalit community, the Mang community, and became so famous that crowds waited for her troupe. Gulab Bai of Kanpur became the best-known woman star of Nautanki, a theatre once performed mostly by men, and was later honoured with the Padma Shri. P. Rajagopal, a performer and teacher, set up the Kattaikkuttu Sangam, a school and company in Tamil Nadu, and works with the scholar Hanne de Bruin to teach young people the old art.",
+     "credit": "For a long time, women in these forms were looked down on, or kept out of them, and people from communities treated as lower in the caste order were often not allowed to be seen as artists at all. These performers made their place against the odds."
+    },
+    {
+     "type": "open",
+     "q": "What should we call these forms, and who should decide?",
+     "views": [
+      {
+       "who": "Many scholars",
+       "view": "Words like 'folk' and 'classical' are useful for sorting but may suggest one is 'higher'. They prefer to name each form and its community."
+      },
+      {
+       "who": "Many performers",
+       "view": "They are proud of their art and do not want to be called 'folk', as if it were little more than village fun."
+      },
+      {
+       "who": "Some who work with traditional communities",
+       "view": "The words matter less than whether the artists are paid fairly, respected and able to pass on their art."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a map of India, roughly, and put in each place a form of theatre you learned about. Add the name of the folk performance your elder remembered, and draw yourself in your paper crown.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "voices",
+   "n": 11,
+   "title": "Who was kept off the stage, and who took it back?",
+   "question": "Who got to act, who was kept out, and how did street plays change what people dared to say?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In many places and times, there have been rules about who could be on a stage. Think about who is missing. In Athens, in Shakespeare's London, and in many Indian forms, men and boys played the women's parts. Today, women are on every stage. Someone had to change that. And street theatre, which needs no building, has been used by ordinary people to say things that were hard to say. Today we listen to those voices.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 60,
+      "items": [
+       [
+        "fill",
+        "M12 30A8 8 0 1 0 28 30A8 8 0 1 0 12 30Z"
+       ],
+       [
+        "fill",
+        "M38 30A8 8 0 1 0 54 30A8 8 0 1 0 38 30Z"
+       ],
+       [
+        "fill",
+        "M64 30A8 8 0 1 0 80 30A8 8 0 1 0 64 30Z"
+       ],
+       [
+        "paper",
+        "M90 30A8 8 0 1 0 106 30A8 8 0 1 0 90 30Z"
+       ]
+      ],
+      "text": [
+       [
+        20,
+        48,
+        "mask"
+       ],
+       [
+        46,
+        48,
+        "boy"
+       ],
+       [
+        72,
+        48,
+        "man"
+       ],
+       [
+        98,
+        48,
+        "her turn"
+       ]
+      ],
+      "caption": "Four circles in a row. The first three are filled and the last one is empty with the words her turn under it."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A three-minute street play",
+     "need": "Two or three helpers, a loud voice, a clear space, a small drum or a pot to tap.",
+     "steps": [
+      {
+       "t": "Choose a small problem in your street or building that people could talk about: too much litter, a noisy night, water running out. Make it a problem, not a person."
+      },
+      {
+       "t": "Plan with your helpers: one character has the problem, one does not care, one finds a way. Open with a loud drum beat and a call, such as 'Neighbours, come and see!'."
+      },
+      {
+       "t": "Speak loudly. Stay in a ring so no one has to look at your back. End by asking the audience a question, not by giving a lecture."
+      },
+      {
+       "t": "Perform it for any people at home. Tally how many people watched and how many said they would do something."
+      }
+     ],
+     "record": [
+      {
+       "k": "streetWatched",
+       "label": "People who watched",
+       "unit": "people"
+      },
+      {
+       "k": "streetWilling",
+       "label": "People who said they would try something",
+       "unit": "people"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "In Shakespeare's theatre company in the 1590s, who played Juliet?",
+     "options": [
+      "A grown woman actor",
+      "A boy actor",
+      "A visiting singer from abroad"
+     ],
+     "answer": 1,
+     "why": "Boys, usually trained from young as apprentices to the actors, played the women's parts. Women did not act on public stages in England until around 1660. In India too, in many theatre forms, men played the women's roles, and in Kerala's Kutiyattam, as you saw, women from a community of their own played women's parts."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Year",
+      "min": 1560,
+      "max": 2000,
+      "start": 1600,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         1560,
+         1659
+        ],
+        "say": "Shakespeare's time. In London boys play women's parts. In India many forms, such as Yakshagana and Kathakali, have men playing women's roles, while in Kerala's Kutiyattam the Nangiar women play the women's parts."
+       },
+       {
+        "at": [
+         1660,
+         1859
+        ],
+        "say": "Around 1660, women begin to act on public stages in England. In 1860 the Bengali play Nil Darpan, about farmers forced to grow indigo, shakes the British rulers."
+       },
+       {
+        "at": [
+         1860,
+         1920
+        ],
+        "say": "Around 1874 a girl of about twelve, Binodini Dasi, begins to act in Calcutta. In 1876 the British make a law, the Dramatic Performances Act, to control plays. In 1913, in India's first full-length film, Anna Salunke plays the women's parts, because few women would act."
+       },
+       {
+        "at": [
+         1921,
+         1970
+        ],
+        "say": "The Indian People's Theatre Association begins in 1943. Zohra Sehgal, Tripti Mitra and many women join the stage. Habib Tanvir founds Naya Theatre in 1959."
+       },
+       {
+        "at": [
+         1971,
+         2000
+        ],
+        "say": "In 1973 the Jana Natya Manch begins to play in streets. In 1989 Safdar Hashmi is killed while performing, and two days later his group finishes the play."
+       }
+      ]
+     },
+     "do": "Slide through time and read who is on stage.",
+     "see": "Each rule that kept people off the stage was made by people, so people could change it. The list is only a small part of the story, and many more names have been left out."
+    },
+    {
+     "type": "know",
+     "title": "The theatre of Athens, Shakespeare, and the Indian stage",
+     "text": "In Athens, in the 400s BCE, plays were part of festivals for the god Dionysus. Writers such as Sophocles, Aeschylus, Euripides and the comic writer Aristophanes won prizes. Only men acted, wearing masks, and women were not allowed on the stage, though the plays are full of strong women characters such as Antigone and the war-stopping women of Aristophanes' play Lysistrata.\n\nIn London, William Shakespeare (1564 to 1616) wrote for a company who played in the Globe, which opened in 1599. People could stand in front of the stage for a penny. Boys played the women's parts.\n\nIn India, there are many traditions. In some, men played women. In others, such as the Nangiars of Kerala, women took the women's parts. In the 1800s, plays on the stage of Calcutta, Bombay and Madras began to include women, many of them from poor families who were looked down on by society, but who had great talent. Plays also began to be used to speak against injustice, such as Nil Darpan in 1860, about farmers forced to grow indigo. The British rulers passed the Dramatic Performances Act in 1876 to allow them to ban such plays."
+    },
+    {
+     "type": "math",
+     "title": "Tallies and fractions of an audience",
+     "text": "Last time we counted seats. Now count what the audience does. A tally is a way to keep a count in groups of five.",
+     "worked": [
+      {
+       "t": "Lalnunmawii's street play had 20 neighbours watching. 15 of them clapped.",
+       "eq": "15 out of 20 = 15/20 = 3/4"
+      },
+      {
+       "t": "As a percentage, three-quarters is:",
+       "eq": "3 ÷ 4 = 0.75 = 75 out of 100"
+      },
+      {
+       "t": "Of the 20, 9 said they would try something.",
+       "eq": "9/20 = 45 out of 100"
+      },
+      {
+       "t": "How many did not?",
+       "eq": "20 − 9 = 11"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You had {streetWatched} watchers, and {streetWilling} said they would try something. Write that as a fraction.",
+       "a": "The number who would try, over the number who watched.",
+       "hint": "Part over whole."
+      },
+      {
+       "q": "If 6 of 8 neighbours at a play clapped, is that more or less than three-quarters?",
+       "a": "6/8 = 3/4, exactly three-quarters.",
+       "hint": "Divide top and bottom by 2."
+      }
+     ],
+     "unit": "math.data.sorting-and-tallies"
+    },
+    {
+     "type": "people",
+     "who": "Binodini Dasi, K. B. Sundarambal and Zohra Sehgal",
+     "when": "Binodini 1862 to 1941; Sundarambal 1908 to 1980; Zohra Sehgal 1912 to 2014",
+     "where": "Kolkata; Tamil Nadu; Uttar Pradesh, Germany, Mumbai and London",
+     "text": "Binodini Dasi began acting on the Calcutta stage as a young girl of about twelve and became one of the great stars of Bengali theatre. She wrote her life story, Amar Katha, in 1912. K. B. Sundarambal, from Kodumudi in Tamil Nadu, born to a poor family, became one of the best-known singing actors of the Tamil stage. Zohra Sehgal, born in Saharanpur, studied dance in Germany, danced in Uday Shankar's troupe, acted with the Indian People's Theatre Association and Prithvi Theatre, and kept performing into her nineties. She died aged 102. She was honoured with the Padma Shri, the Padma Bhushan and the Padma Vibhushan.",
+     "credit": "These women began with little: poverty and a society that looked down on actresses. Their talent is the reason many women came after them. In many books their names come after those of male directors and writers."
+    },
+    {
+     "type": "people",
+     "who": "Safdar Hashmi and Habib Tanvir",
+     "when": "Safdar Hashmi 1954 to 1989; Habib Tanvir 1923 to 2009",
+     "where": "Delhi; Chhattisgarh and Delhi",
+     "text": "Safdar Hashmi helped found Jana Natya Manch, or Janam, in 1973, a theatre that played short plays in streets and factory gates for working people. On 1 January 1989 he was attacked while performing his street play 'Halla Bol' near Delhi, and died the next day. Two days later, his wife Moloyashree Hashmi and the group returned to the same place and finished the play. Habib Tanvir, with his company Naya Theatre, which he began in 1959, worked with actors from Chhattisgarh who spoke their own language, and made plays such as 'Charandas Chor' from their stories and songs.",
+     "credit": "Habib Tanvir's greatest plays came from the village actors of Chhattisgarh, such as Govindram Nirmalkar, who were trained in their own tradition and not in a drama school. The credit for such plays is shared with them, though the director's name is better known."
+    },
+    {
+     "type": "open",
+     "q": "Should theatre take a side?",
+     "views": [
+      {
+       "who": "Safdar Hashmi and Jana Natya Manch",
+       "view": "Theatre should be about the lives of working people, and should say things that are hard to say."
+      },
+      {
+       "who": "Some artists who believe in art for its own sake",
+       "view": "A play should be a beautiful story and let each person take what they want from it, without being told what to think."
+      },
+      {
+       "who": "Habib Tanvir and others who worked with folk actors",
+       "view": "The stories the village tells already carry sharp ideas about power and justice, so a director need only listen and give them a stage."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write the name of one person from this session whose story you want to find out more about, and why. Then write your street play's problem and the question you ended with, and your audience tally.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "show",
+   "n": 12,
+   "title": "Our show: write it, stage it, perform it",
+   "question": "Can I write a short play or puppet show, stage it, and perform it so that an audience understands every word?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "This is the last session, and it is your show. You have a voice (session 1), steady breath (2), a way to be heard (3), a house to plan (4), a beat (5), shadows (6), a stage (7), feelings (8), a memory (9), and the great stages of India and the world (10 and 11). A play is all of these together. You will write a play that lasts about three minutes, with one clear want, a problem, and a change.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 70,
+      "items": [
+       [
+        "paper",
+        "M20 12H110V50H20Z"
+       ],
+       [
+        "cut",
+        "M20 12H110V50H20Z"
+       ],
+       [
+        "fill",
+        "M45 34A5 5 0 1 0 55 34A5 5 0 1 0 45 34Z"
+       ],
+       [
+        "fill",
+        "M75 34A5 5 0 1 0 85 34A5 5 0 1 0 75 34Z"
+       ],
+       [
+        "red",
+        "M56 34L74 34M71.7 32.8L74 34L71.7 35.2"
+       ],
+       [
+        "cut",
+        "M10 62L120 62"
+       ]
+      ],
+      "text": [
+       [
+        65,
+        8,
+        "stage"
+       ],
+       [
+        50,
+        44,
+        "you"
+       ],
+       [
+        80,
+        44,
+        "friend"
+       ],
+       [
+        65,
+        68,
+        "audience"
+       ]
+      ],
+      "caption": "A stage seen from above with two actors facing each other and a long audience line below."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Write the play",
+     "need": "Paper, pencil, a helper to listen, and the pages of your theatre book.",
+     "steps": [
+      {
+       "t": "Choose: a play with people or a puppet show (shadow puppets from session 6, or a string puppet from session 10). Choose two or three characters. Give each a name and one thing they want."
+      },
+      {
+       "t": "Write the story in five small steps: 1. Someone begins with a want. 2. They try. 3. Something blocks them. 4. They try something new. 5. Things end up changed. Each step can be a few lines."
+      },
+      {
+       "t": "Write the lines. Short lines, clear words. Say each aloud as you write it, for breath and beat. If you cannot say a line in one breath, shorten it."
+      },
+      {
+       "t": "Read it to your helper. Ask: Did you want what the character wanted? Where were you lost? Fix those parts."
+      }
+     ],
+     "record": [
+      {
+       "k": "playTitle",
+       "label": "The name of your play",
+       "unit": ""
+      },
+      {
+       "k": "playMinutes",
+       "label": "How many minutes you think it will last",
+       "unit": "min"
+      }
+     ]
+    },
+    {
+     "type": "try",
+     "title": "Stage it and perform it",
+     "need": "Tape or string for a stage, a drum or a pot to tap, any simple costume or puppets, a torch and sheet if you use shadows, and an audience of at least two.",
+     "steps": [
+      {
+       "t": "Tape your stage (session 7) and draw your blocking: who starts where, who moves where, who ends nearest the audience."
+      },
+      {
+       "t": "Practise three times over three days. First read it, then say it standing, then do it with your voice and body and no paper (session 9). Time it."
+      },
+      {
+       "t": "Warm up before the show: breathe steady, hum low and high, say the loud opening line (sessions 1 and 2). If your heart thumps, say 'I am excited'. That is the body getting ready (session 8)."
+      },
+      {
+       "t": "Perform. Speak to the back row. If it is a shadow show, stand the screen and light as in session 6. After you finish, ask the audience: What did you see? What did you want to know more about?"
+      }
+     ],
+     "record": [
+      {
+       "k": "showTime",
+       "label": "Minutes your show actually took",
+       "unit": "min"
+      },
+      {
+       "k": "showAudience",
+       "label": "People who watched",
+       "unit": "people"
+      }
+     ],
+     "safety": "Keep the floor clear, use a torch or phone light and never a flame, and have a grown-up stay in the room."
+    },
+    {
+     "type": "predict",
+     "q": "Which of these is most likely to make your audience lose the story?",
+     "options": [
+      "Speaking too fast and facing away from them",
+      "Standing quite still for a moment before a big line",
+      "Giving each character a name"
+     ],
+     "answer": 0,
+     "why": "Speed and a turned back are the two common ways to lose people. A pause before a big line is often useful: it is the actor's timing, and the audience leans in. Names help people follow."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How many minutes your play lasts",
+      "min": 1,
+      "max": 10,
+      "start": 3,
+      "unit": "min",
+      "show": [
+       {
+        "at": [
+         1,
+         2
+        ],
+        "say": "A very short play. Good for a first one: one want, one problem, one change. Easy to remember."
+       },
+       {
+        "at": [
+         3,
+         5
+        ],
+        "say": "Three to five minutes: enough for a clear story with a middle. About what most home plays last."
+       },
+       {
+        "at": [
+         6,
+         10
+        ],
+        "say": "A longer play needs more lines to learn, more rehearsals, and more of your audience's patience. It is fine, but give it more days."
+       }
+      ]
+     },
+     "do": "Slide to the length you plan for your play.",
+     "see": "A longer play is not always better. A clear three-minute play is a good one."
+    },
+    {
+     "type": "know",
+     "title": "How a story is built",
+     "text": "Many traditions have found that a story needs a want, an obstacle and a change. Aristotle, in his book on drama written in the 300s BCE in Greece, said a play should have a beginning, a middle and an end, and that the parts should fit so that taking one out would break the whole.\n\nThe Natya Shastra describes five stages of action in a play: arambha, a beginning; prayatna, an effort; prapti-sambhava, a possibility of reaching the goal; niyatapti, a certainty of reaching it; and phalagama, the result. It is a very old way of saying nearly the same thing: someone wants something, tries, hits trouble, sees a way, and reaches an end.\n\nPuppets give you the same structure. A puppet show is a play where the actors are made of paper or leather or cloth, and where your voice, hands and breath bring each one to life."
+    },
+    {
+     "type": "math",
+     "title": "A schedule, a budget and a headcount",
+     "text": "Real theatre companies plan their weeks. You can too, with the maths from earlier sessions.",
+     "worked": [
+      {
+       "t": "A play lasts 3 minutes. In seconds:",
+       "eq": "3 × 60 = 180 seconds"
+      },
+      {
+       "t": "If each of 5 steps takes about the same time:",
+       "eq": "180 ÷ 5 = 36 seconds each"
+      },
+      {
+       "t": "Rehearsal: 6 days, 15 minutes a day.",
+       "eq": "6 × 15 = 90 minutes"
+      },
+      {
+       "t": "Seats: 3 rows of 4 chairs.",
+       "eq": "3 × 4 = 12 seats"
+      },
+      {
+       "t": "If 9 of the 12 seats are filled:",
+       "eq": "9/12 = 3/4 full"
+      }
+     ],
+     "ask": [
+      {
+       "q": "You planned your play for {playMinutes} minutes, and it took {showTime}. How different were they?",
+       "a": "Subtract the smaller from the larger. If they are close, your timing was good.",
+       "hint": "Bigger minus smaller."
+      },
+      {
+       "q": "Your audience had {showAudience} people. If you had seats for 12, what fraction of them were full?",
+       "a": "Number of people over 12.",
+       "hint": "Part over whole."
+      },
+      {
+       "q": "You rehearse 10 minutes a day for 7 days. How many hours and minutes is that?",
+       "a": "70 minutes, which is 1 hour and 10 minutes.",
+       "hint": "60 minutes make an hour."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Badal Sircar, Usha Ganguli and Mahasweta Devi",
+     "when": "Badal Sircar 1925 to 2011; Mahasweta Devi 1926 to 2016",
+     "where": "Kolkata, West Bengal",
+     "text": "Badal Sircar, a Bengali playwright, made what he called 'Third Theatre': plays with no stage, no costumes and no tickets, performed in parks and village squares, where the actors use only their bodies and voices. Usha Ganguli founded the Hindi theatre group Rangakarmee in Kolkata in 1976, and her play 'Rudali', from a story by the writer Mahasweta Devi, is about poor women who are paid to cry at funerals. Mahasweta Devi wrote about tribal and poor communities for many years.",
+     "credit": "Mahasweta Devi's work gave a voice to people who were left out of most stories, and the stage let it reach people who could not read."
+    },
+    {
+     "type": "open",
+     "q": "Can a puppet be as good an actor as a person?",
+     "views": [
+      {
+       "who": "Heinrich von Kleist, a German writer, in an essay in 1810",
+       "view": "A puppet can move with a grace no human actor has, because it has no self-doubt and no showing off."
+      },
+      {
+       "who": "Edward Gordon Craig, a British theatre designer, about 1907",
+       "view": "He dreamed of a 'super-puppet' that could replace the actor's wavering feelings."
+      },
+      {
+       "who": "Many Indian puppet traditions",
+       "view": "The puppet is not a lesser actor but a someone with their own life, treated with respect, and in many places worshipped before the show."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Paste or write the whole script of your play in your book. Add your blocking drawing, the times you planned and measured, and your audience's answer to 'What did you see?'. Finish with a few lines: what you learned about the voice, the beat, the stage and yourself.",
+     "kind": "write"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Theatre Book",
+  "closing": "By the end the child has a book of pages: a voice and breath record, a drawing of how sound moves in a hall, a seating plan and a pretend budget, a beat cycle, shadow measurements, a stage grid, nine faces of feeling, a practice plan, a map of India's open-air theatre, notes on people who changed the stage, and the script of a play or puppet show that the child wrote, staged and performed."
+ }
+}

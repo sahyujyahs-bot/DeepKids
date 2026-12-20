@@ -68,6 +68,30 @@
    "meaning": "An alloy is a metal made by melting two or more elements together. An alloy is not an element.",
    "example": "Brass is copper and zinc mixed. Steel is mostly iron, with a little carbon.",
    "art": "A brass lamp and a steel tumbler, each with a zoomed-in circle showing two kinds of balls mixed together."
+  },
+  {
+   "term": "Electron",
+   "meaning": "An electron is a tiny part of an atom that carries a minus charge. Electrons move around the middle of the atom.",
+   "example": "Atoms of every element have electrons, and a spark of static is electrons moving.",
+   "art": "An atom with a small middle and tiny dots in rings around it."
+  },
+  {
+   "term": "Shell",
+   "meaning": "A shell is a ring around the middle of an atom where electrons sit. The first shell holds 2 electrons and the next holds 8.",
+   "example": "Oxygen has 2 electrons in its first shell and 6 in its second.",
+   "art": "An atom drawn with two rings, with dots on each ring."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A molecule is a group of atoms joined together by sharing electrons.",
+   "example": "A water molecule is one oxygen atom joined to two hydrogen atoms.",
+   "art": "Three balls joined in a V shape, labelled water."
+  },
+  {
+   "term": "Ion",
+   "meaning": "An ion is an atom that has gained or lost electrons, so it has a plus or minus charge.",
+   "example": "In salt, sodium is a plus ion and chlorine is a minus ion.",
+   "art": "Two balls with plus and minus signs, pulling towards each other."
   }
  ],
  "explanations": [
@@ -83,7 +107,8 @@
    ],
    "perspectives": [],
    "context": "This card says what everything is made of.",
-   "art": "A gold sheet being cut in half again and again, each piece smaller, ending in one tiny ball labelled atom."
+   "art": "A gold sheet being cut in half again and again, each piece smaller, ending in one tiny ball labelled atom.",
+   "tier": "req"
   },
   {
    "concept": "One kind of atom",
@@ -97,7 +122,38 @@
    ],
    "perspectives": [],
    "context": "This card says what an element is.",
-   "art": "Three boxes side by side: gold balls only, grey iron balls only, and small blue oxygen balls only, each labelled with its element name."
+   "art": "Three boxes side by side: gold balls only, grey iron balls only, and small blue oxygen balls only, each labelled with its element name.",
+   "tier": "req",
+   "more": [
+    "Every atom has a middle with plus charges, and electrons around it. The electrons sit in shells, like rings. The first shell holds 2, the next holds 8, and the third holds 8 for the first 20 elements.",
+    "An atom has as many electrons as plus charges in the middle. Each element has its own number of plus charges: hydrogen 1, carbon 6, oxygen 8, aluminium 13. The electrons fill the shells from the inside. Whatever is left over sits in the outer shell.",
+    {
+     "type": "atom",
+     "title": "Four elements, with every electron counted",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 electron, alone in the first shell."
+      },
+      {
+       "el": "C",
+       "z": 6,
+       "note": "6 electrons: 2 in the first shell and 4 in the second."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 electrons: 2 in the first shell and 6 in the second."
+      },
+      {
+       "el": "Al",
+       "z": 13,
+       "note": "13 electrons: 2, then 8, then 3 in the third shell."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Elements joined together",
@@ -111,7 +167,345 @@
    ],
    "perspectives": [],
    "context": "This card says why most things are not elements.",
-   "art": "A glass of water, a heap of salt and a heap of sugar, each with a zoomed-in circle showing two or three kinds of balls joined in small groups."
+   "art": "A glass of water, a heap of salt and a heap of sugar, each with a zoomed-in circle showing two or three kinds of balls joined in small groups.",
+   "tier": "rec",
+   "more": [
+    "The outer shell decides what an atom does. An atom with a nearly full outer shell takes electrons, and an atom with only one or two outer electrons gives them away. Atoms can also share electrons. A bond is the pull that holds joined atoms together.",
+    "A molecule is a group of atoms joined by sharing electrons. Here are the molecules in the equation for water. Each line between atoms is one shared pair of electrons.",
+    {
+     "type": "molecule",
+     "title": "Hydrogen gas: one shared pair",
+     "formula": "H2",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 1.15,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ]
+     ],
+     "say": "Two hydrogen atoms share one pair. Each now has 2 electrons around it, which fills its first shell."
+    },
+    {
+     "type": "molecule",
+     "title": "Oxygen gas: two shared pairs",
+     "formula": "O2",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "say": "Two oxygen atoms share two pairs, a double bond. Each now has 8 electrons around it."
+    },
+    {
+     "type": "molecule",
+     "title": "A water molecule",
+     "formula": "H2O",
+     "atoms": [
+      {
+       "el": "O",
+       "z": 8,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Oxygen shares one pair with each hydrogen. The oxygen ends with 8 electrons around it and each hydrogen with 2."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 H2 + O2 → 2 H2O",
+       "say": "Two hydrogen molecules and one oxygen molecule make two water molecules. There are 4 hydrogen atoms and 2 oxygen atoms on each side.",
+       "pic": [
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ]
+         ]
+        },
+        "→",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "Salt is different. Sodium has 1 outer electron and chlorine has 7. Sodium gives its electron to chlorine, and neither atom shares it. Each atom becomes an ion, an atom with a plus or minus charge. The plus and minus ions pull on each other.",
+    {
+     "type": "transfer",
+     "title": "Sodium gives an electron to chlorine",
+     "from": {
+      "el": "Na",
+      "z": 11
+     },
+     "to": {
+      "el": "Cl",
+      "z": 17
+     },
+     "n": 1
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "2 Na + Cl2 → 2 NaCl",
+       "say": "Two sodium atoms and one chlorine molecule make two bits of salt. There are 2 sodium and 2 chlorine atoms on each side. Each sodium gives one electron.",
+       "pic": [
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "+",
+        {
+         "el": "Na",
+         "z": 11
+        },
+        "+",
+        {
+         "atoms": [
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        },
+        "+",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "lattice",
+     "title": "Salt crystal: a flat slice",
+     "rows": 3,
+     "cols": 5,
+     "say": "Plus sodium ions and minus chloride ions sit in rows. Each ion is held by the opposite ions around it."
+    }
+   ]
   },
   {
    "concept": "Silver dark, gold bright",
@@ -125,7 +519,85 @@
    ],
    "perspectives": [],
    "context": "This card says why some metals change colour and gold does not.",
-   "art": "Three ornaments in a row: a black silver anklet, a rusty iron key and a shiny gold bangle."
+   "art": "Three ornaments in a row: a black silver anklet, a rusty iron key and a shiny gold bangle.",
+   "tier": "rec",
+   "more": [
+    "Each of these changes is a reaction, and each equation has the same number of every kind of atom on both sides. Silver, iron and gold are beyond the first 20 elements, so we draw them as symbols and not as shells. Ag is silver, Fe is iron and S is sulfur.",
+    {
+     "type": "molecule",
+     "title": "Hydrogen sulfide: the egg-smell gas",
+     "formula": "H2S",
+     "atoms": [
+      {
+       "el": "S",
+       "z": 16,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": -0.9,
+       "y": 0.75
+      },
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0.9,
+       "y": 0.75
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       0,
+       2,
+       1
+      ]
+     ],
+     "say": "Sulfur shares one pair with each hydrogen, as oxygen does in water."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "4 Ag + 2 H2S + O2 → 2 Ag2S + 2 H2O",
+       "say": "Silver, sulfur gas and oxygen make black silver sulfide and water. There are 4 silver, 4 hydrogen, 2 sulfur and 2 oxygen atoms on each side."
+      },
+      {
+       "eq": "4 Fe + 3 O2 → 2 Fe2O3",
+       "say": "Iron and oxygen make rust, iron oxide. There are 4 iron and 6 oxygen atoms on each side."
+      },
+      {
+       "eq": "3 Ag2S + 2 Al → 6 Ag + Al2S3",
+       "say": "Aluminium takes the sulfur and leaves the silver bright. There are 6 silver, 3 sulfur and 2 aluminium atoms on each side."
+      }
+     ]
+    },
+    "In aluminium sulfide, each aluminium atom gives away its 3 outer electrons and each sulfur atom takes 2. So 2 aluminium and 3 sulfur balance exactly: 6 electrons given and 6 taken.",
+    {
+     "type": "atom",
+     "title": "The ions in aluminium sulfide",
+     "atoms": [
+      {
+       "el": "Al",
+       "z": 13,
+       "charge": 3,
+       "note": "Lost 3 electrons, so 10 are left: 2 and 8. Charge plus 3."
+      },
+      {
+       "el": "S",
+       "z": 16,
+       "charge": -2,
+       "note": "Gained 2 electrons, so 18 are there: 2, 8 and 8. Charge minus 2."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Alloys: mixed metals",
@@ -139,7 +611,8 @@
    ],
    "perspectives": [],
    "context": "This card says why a steel tumbler is not one element.",
-   "art": "A steel tumbler, a brass lamp and a gold chain, each with a small pie of coloured parts showing what it is made of."
+   "art": "A steel tumbler, a brass lamp and a gold chain, each with a small pie of coloured parts showing what it is made of.",
+   "tier": "opt"
   },
   {
    "concept": "Where elements came from",
@@ -161,7 +634,8 @@
     }
    ],
    "context": "This card says where the atoms in gold, iron and oxygen first came from.",
-   "art": "Two glowing stars crashing together in space, with tiny gold sparks flying out."
+   "art": "Two glowing stars crashing together in space, with tiny gold sparks flying out.",
+   "tier": "opt"
   }
  ],
  "agreed": [

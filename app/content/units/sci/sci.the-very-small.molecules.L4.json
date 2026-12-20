@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "The make-up of these molecules has been measured in many independent ways.",
    "art": "A large red ball with two small white balls attached at an angle, labelled O, H and H, with the formula H2O written beneath.",
-   "context": "This card gives the meaning of molecule and of a formula, using water."
+   "context": "This card gives the meaning of molecule and of a formula, using water.",
+   "tier": "req"
   },
   {
    "concept": "Molecules are so small that one drop of water holds a number with 22 digits",
@@ -48,7 +49,8 @@
    "perspectives": [],
    "one_view": "Jean Perrin first measured the number of molecules in a known amount of a substance in 1908. Several different methods have confirmed it since.",
    "art": "One steel tumbler of water in the foreground and a wide ocean behind it, with a 'greater than' sign pointing from the tumbler to the ocean.",
-   "context": "This card gives a feel for the size and number of molecules before the lesson looks inside one."
+   "context": "This card gives a feel for the size and number of molecules before the lesson looks inside one.",
+   "tier": "rec"
   },
   {
    "concept": "Atoms join by sharing electrons, and each kind of atom makes a set number of joins",
@@ -62,7 +64,8 @@
    "perspectives": [],
    "one_view": "The bond counts are confirmed by the make-up of millions of known substances. What a bond is, more deeply, is taken up in a later card.",
    "art": "Four clay balls in a row: a white one with one stick, a red one with two sticks, a blue one with three and a black one with four.",
-   "context": "This card gives the building rule for every clay model in the lesson."
+   "context": "This card gives the building rule for every clay model in the lesson.",
+   "tier": "req"
   },
   {
    "concept": "A water molecule is bent, and its two ends carry slight opposite charges",
@@ -76,7 +79,8 @@
    "perspectives": [],
    "one_view": "The angle and the charges are measured and agreed.",
    "art": "A bent water molecule with a small minus sign beside the oxygen and small plus signs beside the two hydrogens.",
-   "context": "This card gives the shape of the water molecule, which explains the dome on the coin."
+   "context": "This card gives the shape of the water molecule, which explains the dome on the coin.",
+   "tier": "req"
   },
   {
    "concept": "Water molecules hold on to each other, which is why water domes on a coin",
@@ -90,7 +94,8 @@
    "perspectives": [],
    "one_view": "Hydrogen bonding in water is measured in many ways. Each such bond lasts only about a millionth of a millionth of a second before it breaks and re-forms with another neighbour.",
    "art": "A close view of the edge of a water dome on a coin, with small bent molecules drawn inside, each joined to its neighbours by dotted lines, and the surface row pulled inward.",
-   "context": "This card explains the result of the main investigation from the shape of the molecule."
+   "context": "This card explains the result of the main investigation from the shape of the molecule.",
+   "tier": "req"
   },
   {
    "concept": "A soap molecule has two different ends, and that breaks the water's skin",
@@ -104,7 +109,8 @@
    "perspectives": [],
    "one_view": "How soap acts at a water surface has been measured since the work of Agnes Pockels in the 1880s.",
    "art": "A drop of oil in water surrounded by tadpole-shaped soap molecules, tails pointing into the oil and round heads facing the water.",
-   "context": "This card explains the second half of the main investigation, and why soap cleans."
+   "context": "This card explains the second half of the main investigation, and why soap cleans.",
+   "tier": "rec"
   },
   {
    "concept": "Ice floats because its molecules lock into an open pattern",
@@ -118,7 +124,8 @@
    "perspectives": [],
    "one_view": "The structure of ordinary ice is known from X-ray studies and is agreed.",
    "art": "A six-sided ring of water molecules joined by dotted lines with an empty hollow in the middle, and beside it a snowflake with six arms.",
-   "context": "This card shows the shape of one molecule deciding something as large as how a lake freezes."
+   "context": "This card shows the shape of one molecule deciding something as large as how a lake freezes.",
+   "tier": "opt"
   },
   {
    "concept": "Not everything is made of molecules: salt, metals, diamond and argon",
@@ -132,7 +139,8 @@
    "perspectives": [],
    "one_view": "These structures are established by X-ray studies.",
    "art": "Four small panels: a cube-shaped stack of two kinds of balls for salt, a block of identical balls for copper, a network of balls each with four links for diamond, and scattered single balls for argon.",
-   "context": "This card corrects the idea that the molecule is the only way atoms are arranged."
+   "context": "This card corrects the idea that the molecule is the only way atoms are arranged.",
+   "tier": "rec"
   },
   {
    "concept": "An element can form molecules by itself: the oxygen we breathe is O2, and ozone is O3",
@@ -146,7 +154,8 @@
    "perspectives": [],
    "one_view": "The make-up of air and of ozone is measured and agreed.",
    "art": "Two red balls joined by two sticks labelled O2 beside three red balls in a bent row labelled O3.",
-   "context": "This card shows that the number of atoms joined, even of one kind, changes the substance."
+   "context": "This card shows that the number of atoms joined, even of one kind, changes the substance.",
+   "tier": "opt"
   },
   {
    "concept": "A chemical reaction joins the same atoms in a new way, and no atom is made or lost",
@@ -160,7 +169,8 @@
    "perspectives": [],
    "one_view": "That atoms are neither made nor lost in a chemical reaction has been confirmed to the limits of the best balances. Only nuclear changes, which are a different matter, alter the atoms themselves.",
    "art": "On the left two H2 models and one O2 model, an arrow in the middle, and on the right two bent water models, with the same four white and two red balls on each side.",
-   "context": "This card explains how gases that burn can become water that puts out fire: the atoms are the same and the joining is new."
+   "context": "This card explains how gases that burn can become water that puts out fire: the atoms are the same and the joining is new.",
+   "tier": "req"
   },
   {
    "concept": "The same atoms, joined differently, make a different substance",
@@ -174,7 +184,8 @@
    "perspectives": [],
    "one_view": "Isomers are a basic, well-tested fact of chemistry.",
    "art": "Two clay models side by side made from identical sets of balls, one with the red ball at the end of a chain and one with the red ball in the middle.",
-   "context": "This card carries the lesson's main idea: knowing which atoms are present is not enough to know the substance."
+   "context": "This card carries the lesson's main idea: knowing which atoms are present is not enough to know the substance.",
+   "tier": "req"
   },
   {
    "concept": "Mirror-image molecules: the same atoms and the same joins, and still not the same",
@@ -188,7 +199,8 @@
    "perspectives": [],
    "one_view": "Mirror-image molecules are well established. Why life on Earth uses one hand and not the other is unknown, and is listed with the open questions.",
    "art": "A pair of hands facing each other across a dotted mirror line, and below them two clay molecules that are mirror images, one beside a mint leaf and one beside caraway seeds.",
-   "context": "This card pushes the main idea one step further: even the same joins can give two different molecules."
+   "context": "This card pushes the main idea one step further: even the same joins can give two different molecules.",
+   "tier": "opt"
   },
   {
    "concept": "A clay model tells some truths about a molecule and leaves others out",
@@ -210,7 +222,8 @@
     }
    ],
    "art": "The same water molecule drawn three ways in a row: as the letters H2O, as balls and sticks, and as three overlapping spheres with a fuzzy edge and motion lines.",
-   "context": "This card looks at the clay models themselves and asks what they do and do not show."
+   "context": "This card looks at the clay models themselves and asks what they do and do not show.",
+   "tier": "rec"
   },
   {
    "concept": "What is a bond, and is water simply H2O?",
@@ -236,7 +249,8 @@
     }
    ],
    "art": "Two neighbouring water molecules with one small white ball caught in mid-hop between them, leaving one molecule with three white balls and the other with one.",
-   "context": "This card shows where the tidy picture of sticks and fixed molecules begins to blur."
+   "context": "This card shows where the tidy picture of sticks and fixed molecules begins to blur.",
+   "tier": "opt"
   },
   {
    "concept": "Carbon's four bonds build chains and rings: cooking gas, sugar and plastics",
@@ -250,7 +264,8 @@
    "perspectives": [],
    "one_view": "The structures of these carbon compounds are established.",
    "art": "A row of clay models growing longer: one black ball with four white, then chains of two, three and four black balls, then a six-sided ring.",
-   "context": "This card shows how one atom's bonding rule leads to the huge variety of substances around us."
+   "context": "This card shows how one atom's bonding rule leads to the huge variety of substances around us.",
+   "tier": "opt"
   },
   {
    "concept": "The giant molecules of life: proteins and DNA",
@@ -272,7 +287,8 @@
     }
    ],
    "art": "Three coloured strands wound together like a coir rope, with a magnified inset showing the atoms of each strand.",
-   "context": "This card shows molecules at their largest, and credits work done in Chennai."
+   "context": "This card shows molecules at their largest, and credits work done in Chennai.",
+   "tier": "opt"
   },
   {
    "concept": "Molecules carry messages: smell, ripening fruit and plants that warn each other",
@@ -294,7 +310,8 @@
     }
    ],
    "art": "A jasmine flower with tiny molecule shapes drifting from it towards a child's nose, and behind, a chewed leaf sending similar shapes to a neighbouring plant.",
-   "context": "This card shows molecules as the means by which living beings, including plants, sense one another."
+   "context": "This card shows molecules as the means by which living beings, including plants, sense one another.",
+   "tier": "opt"
   },
   {
    "concept": "How the shapes of molecules were found: X-rays and patient women",
@@ -308,7 +325,8 @@
    "perspectives": [],
    "one_view": "X-ray crystallography has given the structures of lakhs of substances, and its results are confirmed by other methods.",
    "art": "A beam of X-rays passing through a small crystal on to a photographic plate covered with a pattern of dots, with a woman at a desk beside it filling a page with numbers.",
-   "context": "This card explains how anyone knows the shapes used in the clay models."
+   "context": "This card explains how anyone knows the shapes used in the clay models.",
+   "tier": "rec"
   },
   {
    "concept": "For a hundred years, many scientists doubted that molecules were real",
@@ -334,7 +352,8 @@
     }
    ],
    "art": "A magnified view of a speck in water being knocked about by many tiny unseen molecules, with its zigzag path traced behind it.",
-   "context": "This card tells how the idea of molecules was doubted and then accepted, and gives older Indian ideas of atoms joining."
+   "context": "This card tells how the idea of molecules was doubted and then accepted, and gives older Indian ideas of atoms joining.",
+   "tier": "rec"
   },
   {
    "concept": "Can a substance be fully worked out from its atoms?",
@@ -356,7 +375,8 @@
     }
    ],
    "art": "A single small water molecule on the left with a question mark, and on the right a great crowd of them forming a domed drop.",
-   "context": "This card asks how far knowing the parts takes you, with the best case on each side."
+   "context": "This card asks how far knowing the parts takes you, with the best case on each side.",
+   "tier": "opt"
   },
   {
    "concept": "Molecules in space, and the argument over where the Earth's water came from",
@@ -378,7 +398,8 @@
     }
    ],
    "art": "A dark cloud between stars with small molecule shapes scattered in it, and below, the young Earth being struck by a small icy body.",
-   "context": "This card takes molecules beyond the Earth and ends on an open question about water itself."
+   "context": "This card takes molecules beyond the Earth and ends on an open question about water itself.",
+   "tier": "opt"
   }
  ],
  "agreed": [

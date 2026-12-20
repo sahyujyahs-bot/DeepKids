@@ -187,7 +187,8 @@
    ],
    "perspectives": [],
    "art": "A heap of things on a floor, a question-mark card, and two boxes labelled Yes and No with the things divided between them.",
-   "context": "This card explains the main idea of the whole unit: what sorting is, and what its three parts are."
+   "context": "This card explains the main idea of the whole unit: what sorting is, and what its three parts are.",
+   "tier": "req"
   },
   {
    "concept": "One heap, many rules",
@@ -249,7 +250,8 @@
       "metal"
      ]
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "What makes a good rule",
@@ -263,7 +265,8 @@
    ],
    "perspectives": [],
    "art": "Two question cards: 'Is it shiny?' with a tick, and 'Is it pretty?' with a cross and two children arguing.",
-   "context": "Not every question works for sorting. This card explains what a good sorting rule looks like."
+   "context": "Not every question works for sorting. This card explains what a good sorting rule looks like.",
+   "tier": "req"
   },
   {
    "concept": "The tricky middle",
@@ -277,7 +280,8 @@
    ],
    "perspectives": [],
    "art": "A candle on the line between a Hard box and a Soft box, with a child holding a fingernail over it.",
-   "context": "This card is about things that do not fit neatly in any group, and what to do about them."
+   "context": "This card is about things that do not fit neatly in any group, and what to do about them.",
+   "tier": "req"
   },
   {
    "concept": "Two rules at once: Venn and Carroll",
@@ -311,7 +315,8 @@
       "woollen sock"
      ]
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "The branching key",
@@ -355,7 +360,8 @@
       "32"
      ]
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Families of rules",
@@ -370,7 +376,8 @@
    ],
    "perspectives": [],
    "art": "Five signposts pointing in five directions, labelled made of, like, used for, came from, and state.",
-   "context": "There are many kinds of sorting rules. This card gives a map of the main families, so you can pick one on purpose."
+   "context": "There are many kinds of sorting rules. This card gives a map of the main families, so you can pick one on purpose.",
+   "tier": "opt"
   },
   {
    "concept": "Sorting a heap for real: people and machines",
@@ -385,7 +392,8 @@
    ],
    "perspectives": [],
    "art": "A conveyor belt with a magnet lifting tins, a camera above it and little air jets blowing plastic bottles into bins, with a waste picker sorting by hand beside it.",
-   "context": "People and machines sort heaps all day. This card shows how, and why each sort uses the rule it does."
+   "context": "People and machines sort heaps all day. This card shows how, and why each sort uses the rule it does.",
+   "tier": "rec"
   },
   {
    "concept": "Solid, liquid, gas: a rule with a fuzzy edge",
@@ -411,7 +419,8 @@
     }
    ],
    "art": "A kitchen shelf with rice, ketchup, toothpaste and jelly each sitting on a line between a stone and a glass of water.",
-   "context": "You might think sorting into solid, liquid and gas is easy. This card is about the things that will not stay in one group."
+   "context": "You might think sorting into solid, liquid and gas is easy. This card is about the things that will not stay in one group.",
+   "tier": "rec"
   },
   {
    "concept": "Sorting the atoms: Mendeleev's gaps",
@@ -424,7 +433,8 @@
    ],
    "perspectives": [],
    "art": "A big grid of cards on a table with a few empty squares, and a hand holding a card that fits into one gap.",
-   "context": "Scientists sorted all the kinds of atoms into one big chart. This card tells how, and how the sort let them predict new elements."
+   "context": "Scientists sorted all the kinds of atoms into one big chart. This card tells how, and how the sort let them predict new elements.",
+   "tier": "rec"
   },
   {
    "concept": "Why the table works: electrons",
@@ -437,7 +447,8 @@
    ],
    "perspectives": [],
    "art": "Three atoms drawn as a nucleus with rings of electrons, the outer ring highlighted, sitting in a column.",
-   "context": "Mendeleev sorted the elements by how they behave, without knowing why his sort worked. This card goes inside the atom to find the reason."
+   "context": "Mendeleev sorted the elements by how they behave, without knowing why his sort worked. This card goes inside the atom to find the reason.",
+   "tier": "opt"
   },
   {
    "concept": "Sorting the stars",
@@ -496,7 +507,8 @@
       "Betelgeuse"
      ]
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Sorting living things: where does the platypus go?",
@@ -522,7 +534,8 @@
     }
    ],
    "art": "A platypus in a river with arrows pointing to three boxes labelled mammal, bird and reptile, and a question mark.",
-   "context": "Biologists sort plants and animals. This card shows that even experts disagree about where some living things belong."
+   "context": "Biologists sort plants and animals. This card shows that even experts disagree about where some living things belong.",
+   "tier": "rec"
   },
   {
    "concept": "When the boxes break: quasicrystals",
@@ -536,7 +549,8 @@
    ],
    "perspectives": [],
    "art": "A tiled floor with a regular repeating pattern next to a jumbled heap of tiles, and between them a pattern of star-shaped tiles that never repeats, with a scientist looking puzzled.",
-   "context": "This card is about a scientist who found a material that fitted no group, and what happened next."
+   "context": "This card is about a scientist who found a material that fitted no group, and what happened next.",
+   "tier": "opt"
   },
   {
    "concept": "Your body is a sorting machine",
@@ -550,7 +564,8 @@
    ],
    "perspectives": [],
    "art": "A body outline with a kidney sieve, a coiled ear tube with high and low sounds marked along it, and a brain with little boxes.",
-   "context": "Sorting is not only something we do with our hands. This card shows three ways your own body does it."
+   "context": "Sorting is not only something we do with our hands. This card shows three ways your own body does it.",
+   "tier": "opt"
   },
   {
    "concept": "Who decides the rule?",
@@ -575,7 +590,11 @@
     }
    ],
    "art": "A pair of hands holding a ring of string around some objects, and a second pair of hands drawing a different ring around the same objects.",
-   "context": "Every sort needs someone to choose the rule. Are groups found in nature, or made by us? This card also asks what happens when the sorter is unfair."
+   "context": "Every sort needs someone to choose the rule. Are groups found in nature, or made by us? This card also asks what happens when the sorter is unfair.",
+   "tier": "opt",
+   "quiz": [
+    12
+   ]
   },
   {
    "concept": "Other ways to sort the world",
@@ -596,7 +615,8 @@
     }
    ],
    "art": "A row of five lamps for earth, water, fire, air and space, beside the first row of the Devanagari alphabet with a mouth diagram showing the throat.",
-   "context": "People have sorted the world in many different ways. This card gives a few, from India, Greece and China."
+   "context": "People have sorted the world in many different ways. This card gives a few, from India, Greece and China.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -3697,7 +3717,8 @@
    ],
    "a": 2,
    "why": "A good pattern can point to things nobody has found yet. Mendeleev left gaps like this, and gallium, scandium and germanium were later found and matched his predictions.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 16
   },
   {
    "t": "mcq",

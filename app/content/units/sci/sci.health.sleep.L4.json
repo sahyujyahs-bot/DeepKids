@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "These four marks are a working test that sleep scientists share. The disagreements are about why sleep exists, and they come in later cards.",
    "art": "Four small pictures of a sleeping street dog: lying still, a bell ringing unheard, the dog jumping up, and the dog sleeping longer the next day.",
-   "context": "This card says how scientists decide that a being is asleep, so that the same test can be used on a child, a fly or a dolphin."
+   "context": "This card says how scientists decide that a being is asleep, so that the same test can be used on a child, a fly or a dolphin.",
+   "tier": "req"
   },
   {
    "concept": "Two things make you sleepy: a pressure that builds all day, and a clock inside you",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "The two-part picture has been tested for about forty years and is widely used. Scientists still study what other chemicals besides adenosine carry the pressure.",
    "art": "A graph with a line climbing through the day and dropping at night, and a wavy clock line beneath it, with a sleepy child where the two meet.",
-   "context": "This card explains why you feel sleepy when you do, using two separate causes."
+   "context": "This card explains why you feel sleepy when you do, using two separate causes.",
+   "tier": "req"
   },
   {
    "concept": "The body clock runs without any clue from outside, and light sets it each day",
@@ -65,7 +67,8 @@
    "perspectives": [],
    "one_view": "That the clock is internal and is set by light has been measured many times, in people and in other animals.",
    "art": "An eye with a beam of morning light entering, an arrow to a small glowing dot deep in a brain, and a moon with the word melatonin beside it.",
-   "context": "This card shows that the clock is built into the body, and says how daylight keeps it on time."
+   "context": "This card shows that the clock is built into the body, and says how daylight keeps it on time.",
+   "tier": "req"
   },
   {
    "concept": "Plants, flies and even bacteria keep a daily clock, run by genes inside single cells",
@@ -92,7 +95,8 @@
     }
    ],
    "art": "A touch-me-not plant inside a dark cupboard with leaves open, beside the same plant with leaves folded and a small moon above.",
-   "context": "This card shows that the daily clock is far older than brains, and asks if a plant's night rest should be called sleep."
+   "context": "This card shows that the daily clock is far older than brains, and asks if a plant's night rest should be called sleep.",
+   "tier": "rec"
   },
   {
    "concept": "A night of sleep goes round in cycles, and the first half of the night differs from the second",
@@ -107,7 +111,8 @@
    "perspectives": [],
    "one_view": "The stages are read directly from brain-wave recordings and are agreed. What each stage is for is argued over, as later cards show.",
    "art": "A staircase graph of one night: steps down to deep sleep early on, and long flat REM bars near morning.",
-   "context": "This card lays out the order of one night, so the next cards can look at each stage in turn."
+   "context": "This card lays out the order of one night, so the next cards can look at each stage in turn.",
+   "tier": "req"
   },
   {
    "concept": "Deep sleep: slow waves, growth and repair, and the hardest time to wake",
@@ -122,7 +127,8 @@
    "perspectives": [],
    "one_view": "The body measurements of deep sleep are agreed. Why the slow waves matter is covered in the cards on memory and on cleaning.",
    "art": "A side view of a sleeping child with a wide, slow wave drawn above the head and a slow heartbeat line beside the chest.",
-   "context": "This card describes what the body and brain do in deep sleep, and corrects the idea that sleepwalkers are acting out dreams."
+   "context": "This card describes what the body and brain do in deep sleep, and corrects the idea that sleepwalkers are acting out dreams.",
+   "tier": "req"
   },
   {
    "concept": "REM sleep: the eyes dart, the brain is as busy as when awake, and the muscles are switched off",
@@ -137,7 +143,8 @@
    "perspectives": [],
    "one_view": "REM sleep is measured the same way in every sleep laboratory. Its purpose is one of the open arguments of this lesson.",
    "art": "A sleeping face with closed lids and small arrows showing the eyes moving beneath, a busy zigzag brain wave above, and a relaxed limp arm.",
-   "context": "This card tells how REM sleep was found by a student watching his son, and why a dreamer does not act out the dream."
+   "context": "This card tells how REM sleep was found by a student watching his son, and why a dreamer does not act out the dream.",
+   "tier": "req"
   },
   {
    "concept": "A dream is a world the brain builds with the eyes shut, and most dreams are never remembered",
@@ -160,7 +167,8 @@
     }
    ],
    "art": "A sleeping child with shut eyes, and above the head a bright market street with a talking crow, drawn as if lit from inside the head.",
-   "context": "This card says what a dream is and why you remember so few of them, which the Fading Dream Test lets you check."
+   "context": "This card says what a dream is and why you remember so few of them, which the Fading Dream Test lets you check.",
+   "tier": "rec"
   },
   {
    "concept": "Why do we dream? Five answers, and no agreement",
@@ -194,7 +202,8 @@
     }
    ],
    "art": "Five doors in a row above a sleeping child, each with a small sign: wish, story from noise, practice, sorting, no purpose.",
-   "context": "This card gives the main rival ideas about the purpose of dreams, with the evidence for and against."
+   "context": "This card gives the main rival ideas about the purpose of dreams, with the evidence for and against.",
+   "tier": "rec"
   },
   {
    "concept": "In a lucid dream the dreamer knows it is a dream, and this has been proved in a laboratory",
@@ -208,7 +217,8 @@
    "perspectives": [],
    "one_view": "That lucid dreams happen is now measured and agreed. What they tell us about awareness is open, and comes in the last card.",
    "art": "A sleeping person wired to a machine, with a paper trace showing a clear left-right-left-right pattern, and a small dream bubble in which the same person waves.",
-   "context": "This card shows how a clever signal turned a doubted report into a measured fact."
+   "context": "This card shows how a clever signal turned a doubted report into a measured fact.",
+   "tier": "opt"
   },
   {
    "concept": "The sleeping brain replays the day, and that helps memories last",
@@ -230,7 +240,8 @@
     }
    ],
    "art": "A rat running along a track with three lit dots in order, and beside it the same rat asleep with the same three dots lighting in the same order.",
-   "context": "This card gives the mechanism behind 'sleeping on it': the brain runs the day again."
+   "context": "This card gives the mechanism behind 'sleeping on it': the brain runs the day again.",
+   "tier": "rec"
   },
   {
    "concept": "Does the brain wash itself in sleep? A famous finding that is now disputed",
@@ -252,7 +263,8 @@
     }
    ],
    "art": "Two mouse brains side by side with blue arrows of fluid, one labelled 2013 with many arrows and one labelled 2024 with few, and a question mark between them.",
-   "context": "This card shows a well-known claim about sleep being tested again, and what happens when two good studies disagree."
+   "context": "This card shows a well-known claim about sleep being tested again, and what happens when two good studies disagree.",
+   "tier": "rec"
   },
   {
    "concept": "What too little sleep does, and what a boy who stayed awake for 11 days showed",
@@ -267,7 +279,8 @@
    "perspectives": [],
    "one_view": "The effects of lost sleep on attention and mood are measured and agreed. How much sleep each person needs differs, and a doctor is the right person to ask about a sleep worry.",
    "art": "A tired teenager at a table with a clock showing day 11 and a calm scientist taking notes beside him.",
-   "context": "This card tells what was learned from one famous experiment in staying awake, without suggesting anyone copy it."
+   "context": "This card tells what was learned from one famous experiment in staying awake, without suggesting anyone copy it.",
+   "tier": "rec"
   },
   {
    "concept": "Half a brain at a time: how dolphins, seals and some birds sleep and stay on watch",
@@ -282,7 +295,8 @@
    "perspectives": [],
    "one_view": "Half-brain sleep has been recorded directly in several species. Whether a half-asleep dolphin experiences anything like being half awake is not known.",
    "art": "A dolphin near the surface with one eye open and one shut, and a brain drawn in two halves, one with slow waves and one with quick waves.",
-   "context": "This card shows that asleep and awake can exist in one animal at the same moment."
+   "context": "This card shows that asleep and awake can exist in one animal at the same moment.",
+   "tier": "rec"
   },
   {
    "concept": "Sleeping on their feet: how horses, elephants and perching birds lock their bodies",
@@ -305,7 +319,8 @@
     }
    ],
    "art": "A horse standing asleep with the locked leg joints marked, a small bird gripping a wire, and an elephant dozing with trunk resting on the ground.",
-   "context": "This card explains the body engineering that lets an animal sleep without lying down, and why even a horse must lie down sometimes."
+   "context": "This card explains the body engineering that lets an animal sleep without lying down, and why even a horse must lie down sometimes.",
+   "tier": "rec"
   },
   {
    "concept": "Do other animals dream? Octopuses change colour and spiders twitch in their sleep",
@@ -327,7 +342,8 @@
     }
    ],
    "art": "A sleeping octopus drawn twice, once pale and once flushed with patches of colour, and a small jumping spider hanging from a thread with curled legs.",
-   "context": "This card looks at the evidence that beings very unlike us may dream, and at why it is hard to be sure."
+   "context": "This card looks at the evidence that beings very unlike us may dream, and at why it is hard to be sure.",
+   "tier": "opt"
   },
   {
    "concept": "Sleep is risky, yet no animal has been shown to do without sleep. Why?",
@@ -357,7 +373,8 @@
     }
    ],
    "art": "A sleeping deer in tall grass with a watching leopard far off, and four small signs around the deer: save energy, tidy the links, repair, sort memories.",
-   "context": "This card sets out the deepest puzzle about sleep and the best competing answers."
+   "context": "This card sets out the deepest puzzle about sleep and the best competing answers.",
+   "tier": "opt"
   },
   {
    "concept": "Is anyone there in deep, dreamless sleep? 'Consciousness' is a word science has not finished defining",
@@ -387,7 +404,8 @@
     }
    ],
    "art": "Three panels of the same child: awake in a room, in a bright dream, and in plain darkness with a small question mark.",
-   "context": "This card says honestly where the science of sleep stops, and sets old Indian views beside modern ones."
+   "context": "This card says honestly where the science of sleep stops, and sets old Indian views beside modern ones.",
+   "tier": "opt"
   }
  ],
  "agreed": [

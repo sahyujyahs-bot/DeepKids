@@ -38,7 +38,8 @@
    "perspectives": [],
    "one_view": "This card only names the shapes. The different ways of sorting land, and the trouble with the borders between landforms, come in later cards.",
    "art": "One wide side-view drawing of land from left to right: snowy mountains, a high flat plateau, a low green plain with a river, a sandy desert, a coast with waves and an island in the sea, each labelled.",
-   "context": "This card says what a landform is and names the six that the lesson covers."
+   "context": "This card says what a landform is and names the six that the lesson covers.",
+   "tier": "req"
   },
   {
    "concept": "Height is measured from the level of the sea",
@@ -62,7 +63,8 @@
     }
    ],
    "art": "A side view with a blue sea line marked 0 metres and a ruler rising from it, with Chennai just above the line, Bengaluru at 900, Leh at 3,500 and Everest at 8,849.",
-   "context": "This card gives the starting line for every height in the lesson, so the numbers on later cards make sense."
+   "context": "This card gives the starting line for every height in the lesson, so the numbers on later cards make sense.",
+   "tier": "req"
   },
   {
    "concept": "A mountain is land that stands high and steep above the land around",
@@ -85,7 +87,8 @@
     }
    ],
    "art": "A hill and a mountain drawn side by side to the same scale, with a thermometer showing lower temperature higher up and a snow cap on the mountain, and a dotted question mark at the height where 'hill' might become 'mountain'.",
-   "context": "This card says what a mountain is and admits that no fixed height separates a hill from a mountain."
+   "context": "This card says what a mountain is and admits that no fixed height separates a hill from a mountain.",
+   "tier": "req"
   },
   {
    "concept": "A plateau is high land with a wide, fairly flat top",
@@ -101,7 +104,8 @@
    "perspectives": [],
    "one_view": "What a plateau is, and how the Deccan lava and the Tibetan uplift formed, are measured and agreed. The argument about what the Deccan eruptions did to life on Earth is given under the challenging views.",
    "art": "A side view of a plateau drawn like a table, with a city on top, steep edges at the sides, and a cut-away showing stacked layers of dark lava rock like steps.",
-   "context": "This card says what a plateau is and how the Deccan, where much of South India lives, was built."
+   "context": "This card says what a plateau is and how the Deccan, where much of South India lives, was built.",
+   "tier": "req"
   },
   {
    "concept": "A plain is wide, low, flat land, and rivers built most of the large ones",
@@ -124,7 +128,8 @@
     }
    ],
    "art": "A river flowing out of mountains and slowing on flat ground, dropping layers of brown silt, with green fields and villages on the level land on both sides.",
-   "context": "This card says what a plain is and shows that rivers carried the northern plains down from the mountains, grain by grain."
+   "context": "This card says what a plain is and shows that rivers carried the northern plains down from the mountains, grain by grain.",
+   "tier": "req"
   },
   {
    "concept": "A desert is land that gets very little rain, whether hot or cold",
@@ -147,7 +152,8 @@
     }
    ],
    "art": "Three deserts side by side: the Thar with scrub, a khejri tree and a camel, Ladakh with bare brown mountains and a monastery, and Antarctica with ice, each with a small rain gauge showing very little water.",
-   "context": "This card corrects the picture of a desert as hot sand: a desert is defined by how little rain falls."
+   "context": "This card corrects the picture of a desert as hot sand: a desert is defined by how little rain falls.",
+   "tier": "req"
   },
   {
    "concept": "A coast is where land meets sea, and India has coastal plains beside both seas",
@@ -162,7 +168,8 @@
    "perspectives": [],
    "one_view": "The positions of India's two coastal plains are plain map facts. The puzzle of how long a coast is comes in the next card.",
    "art": "A map of peninsular India with a thin green strip down the west coast and a wider green strip down the east coast, the two seas named, and small boats and river mouths on the eastern side.",
-   "context": "This card places India's two coastal plains, one beside the Arabian Sea and one beside the Bay of Bengal."
+   "context": "This card places India's two coastal plains, one beside the Arabian Sea and one beside the Bay of Bengal.",
+   "tier": "req"
   },
   {
    "concept": "A wiggly coast has no single length: the shorter the ruler, the longer the coast",
@@ -185,7 +192,8 @@
     }
    ],
    "art": "The same wiggly coastline drawn three times, stepped along with a long ruler, a medium ruler and a short ruler, with the total length written under each getting larger.",
-   "context": "This card explains the result of the Torn Coast Test, and why India's coast has two published lengths."
+   "context": "This card explains the result of the Torn Coast Test, and why India's coast has two published lengths.",
+   "tier": "rec"
   },
   {
    "concept": "An island has water all round, and India has two island groups in two seas",
@@ -209,7 +217,8 @@
     }
    ],
    "art": "A map of India with the Andaman and Nicobar chain in the Bay of Bengal and the Lakshadweep dots in the Arabian Sea, and a side view showing the Andaman peaks as the tips of an undersea mountain range.",
-   "context": "This card places India's two island groups, one in each sea, and says how each was made."
+   "context": "This card places India's two island groups, one in each sea, and says how each was made.",
+   "tier": "req"
   },
   {
    "concept": "Indira Point, India's southernmost point, shows that the edge of the land can move",
@@ -224,7 +233,8 @@
    "perspectives": [],
    "one_view": "The place of Indira Point and the sinking of the land in 2004 were measured by surveyors and are agreed.",
    "art": "A lighthouse standing in shallow sea at the tip of a forested island, with a small inset map showing Kanyakumari on the mainland and Indira Point far to the south-east.",
-   "context": "This card names India's southernmost point and uses it to show that land can sink or rise within a day."
+   "context": "This card names India's southernmost point and uses it to show that land can sink or rise within a day.",
+   "tier": "rec"
   },
   {
    "concept": "India has six physical divisions, from the northern mountains to the islands",
@@ -248,7 +258,8 @@
     }
    ],
    "art": "A map of India coloured in six shades with a key: mountains in the north, plains below them, a large plateau in the centre and south, desert in the west, thin coastal strips and two island groups.",
-   "context": "This card gives the six physical divisions of India, which sort the whole country by landform."
+   "context": "This card gives the six physical divisions of India, which sort the whole country by landform.",
+   "tier": "rec"
   },
   {
    "concept": "The Himalaya is young, still rising, and made of old sea floor",
@@ -275,7 +286,8 @@
     }
    ],
    "art": "Two blocks of land pushing together with the layers between them crumpling up into high folds, a small arrow labelled 'India moving north', and a coiled fossil shell drawn large near a snowy peak.",
-   "context": "This card tells how the Himalaya was made, and why shells from the sea lie high in the mountains."
+   "context": "This card tells how the Himalaya was made, and why shells from the sea lie high in the mountains.",
+   "tier": "rec"
   },
   {
    "concept": "The Western and Eastern Ghats are the raised edges of the Deccan, and they decide where the rain falls",
@@ -291,7 +303,8 @@
    "perspectives": [],
    "one_view": "The shape of the Ghats and the rain shadow are measured and agreed. How people and other beings live differently on each kind of land is a separate subject.",
    "art": "A side view from west to east across South India: the Arabian Sea, a narrow coast, the tall Western Ghats with rain clouds piling against them, the gently sloping Deccan plateau, the low broken Eastern Ghats, a wide coast and the Bay of Bengal.",
-   "context": "This card places the two Ghats at the edges of the Deccan and shows how a landform decides where rain falls."
+   "context": "This card places the two Ghats at the edges of the Deccan and shows how a landform decides where rain falls.",
+   "tier": "opt"
   },
   {
    "concept": "Mountains have roots: the Earth's crust floats on hotter, softer rock",
@@ -318,7 +331,8 @@
     }
    ],
    "art": "A cut-away of the Earth's outer layers with a mountain range above and a deep downward bulge of crust below it sinking into orange mantle, beside a small picture of an iceberg floating with most of it under water.",
-   "context": "This card shows what lies under a mountain, a discovery that began with a surveying puzzle in India."
+   "context": "This card shows what lies under a mountain, a discovery that began with a surveying puzzle in India.",
+   "tier": "opt"
   },
   {
    "concept": "Every landform is being built up and worn down at the same time",
@@ -341,7 +355,8 @@
     }
    ],
    "art": "One long picture of a river's journey: rock breaking on a high peak, a brown river carrying it across a plain, and a fan-shaped delta with mangrove trees growing into the sea, with arrows labelled 'pushed up' and 'worn down'.",
-   "context": "This card shows that landforms are not finished objects: each is being raised and worn away now."
+   "context": "This card shows that landforms are not finished objects: each is being raised and worn away now.",
+   "tier": "opt"
   },
   {
    "concept": "Most of the Earth's landforms lie under the sea",
@@ -368,7 +383,8 @@
     }
    ],
    "art": "A cut-away of an ocean with the water drawn clear: a long undersea mountain ridge, a flat sea-floor plain, a deep trench with a tiny Everest drawn inside it for scale, and an island shown as the tip of a huge undersea mountain.",
-   "context": "This card looks under the sea, where most landforms are, and shows that 'tallest' depends on the starting line."
+   "context": "This card looks under the sea, where most landforms are, and shows that 'tallest' depends on the starting line.",
+   "tier": "opt"
   },
   {
    "concept": "The six landforms are found across the world, shaped in the same ways",
@@ -384,7 +400,8 @@
    "perspectives": [],
    "one_view": "The landforms named here and the ways they were made are well mapped and agreed by geographers of every country.",
    "art": "A world map with six small picture labels: the Andes, the Tibetan plateau, the Great Plains, the Sahara, the coast of Norway and the islands of Indonesia, each joined by a line to its Indian match on a small map of India.",
-   "context": "This card carries the six landforms from India out to the rest of the world."
+   "context": "This card carries the six landforms from India out to the rest of the world.",
+   "tier": "opt"
   },
   {
    "concept": "Who measures a mountain, and who names it? Radhanath Sikdar, Nain Singh Rawat and Chomolungma",
@@ -407,7 +424,8 @@
     }
    ],
    "art": "A man in pilgrim's clothes walking a mountain path with a string of beads in his hand, a far-off snowy peak labelled with three names (Chomolungma, Sagarmatha, Everest), and a desk with pages of sums beside it.",
-   "context": "This card credits the Indians who measured the Himalaya, and asks whose name for a landform ends up on the map."
+   "context": "This card credits the Indians who measured the Himalaya, and asks whose name for a landform ends up on the map.",
+   "tier": "opt"
   },
   {
    "concept": "The five tinai: how the old Tamil poets sorted land by its whole life, not only its shape",
@@ -434,7 +452,8 @@
     }
    ],
    "art": "Five small landscape panels in a row, each with its flower drawn above: blue kurinji on a mountain, jasmine in a forest pasture, a river plain with paddy, a seashore with a water lily and boats, and a dry cracked land with a lone tree.",
-   "context": "This card gives an old Indian way of sorting land that includes its living beings, beside the modern way that uses shape alone."
+   "context": "This card gives an old Indian way of sorting land that includes its living beings, beside the modern way that uses shape alone.",
+   "tier": "rec"
   },
   {
    "concept": "Other worlds have landforms too, and some are far larger than the Earth's",
@@ -449,7 +468,8 @@
    "perspectives": [],
    "one_view": "The landforms of the Moon and Mars have been photographed and measured by spacecraft from several countries, and the figures are agreed.",
    "art": "Three worlds side by side: the Earth with Everest, Mars with the much taller Olympus Mons to the same scale, and the Moon's cratered ground with a small rover.",
-   "context": "This card takes landforms beyond the Earth and shows the same forces making different shapes on other worlds."
+   "context": "This card takes landforms beyond the Earth and shows the same forces making different shapes on other worlds.",
+   "tier": "opt"
   },
   {
    "concept": "Why does the Earth have moving plates? Nobody knows for certain",
@@ -475,7 +495,8 @@
     }
    ],
    "art": "The Earth drawn with its plates outlined and arrows on them, beside Venus and Mars drawn with smooth unbroken shells, and a large question mark between them.",
-   "context": "This card marks where the science of landforms runs out: the cause behind the cause is still unknown."
+   "context": "This card marks where the science of landforms runs out: the cause behind the cause is still unknown.",
+   "tier": "opt"
   }
  ],
  "agreed": [

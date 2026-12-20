@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "Period and frequency are defined terms, used the same way everywhere.",
    "art": "A pendulum with its path marked left, right and back to left, labelled 'one full swing = one period', beside a one-second clock face with two small swings drawn inside it.",
-   "context": "This card gives the two measures used for anything that swings: how long one swing takes, and how many fit in a second."
+   "context": "This card gives the two measures used for anything that swings: how long one swing takes, and how many fit in a second.",
+   "tier": "req"
   },
   {
    "concept": "The four-times rule: to double the period, make the pendulum four times as long",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "The rule has been measured countless times since the 1600s. It is very close to exact for small swings, and it is refined for wide swings.",
    "art": "Four pendulums of 25 centimetres, 1 metre, 2.25 metres and 4 metres drawn to scale, each labelled with its period of 1, 2, 3 and 4 seconds.",
-   "context": "This card states the main rule of the lesson with real numbers. The main test checks it. (Level 4 gave the rule with square roots. Here you find it by test and use it to predict.)"
+   "context": "This card states the main rule of the lesson with real numbers. The main test checks it. (Level 4 gave the rule with square roots. Here you find it by test and use it to predict.)",
+   "tier": "req"
   },
   {
    "concept": "A graph turns the rule into a straight line, and a straight line lets you predict",
@@ -65,7 +67,8 @@
    "perspectives": [],
    "one_view": "This is a matter of arithmetic and measurement. The number 4 comes from the strength of the Earth's gravity and holds only near the Earth's surface.",
    "art": "Two graphs side by side: on the left a bending curve of period against length, on the right a straight line of 'period times period' against length, with a dotted extension to 9 metres.",
-   "context": "This card shows how a graph can make a hidden rule plain, and how the rule predicts a pendulum nobody has timed."
+   "context": "This card shows how a graph can make a hidden rule plain, and how the rule predicts a pendulum nobody has timed.",
+   "tier": "req"
   },
   {
    "concept": "The length that counts runs from the fixed point to the middle of the bob's mass",
@@ -80,7 +83,8 @@
    "perspectives": [],
    "one_view": "Where to measure the length follows from the mechanics of swinging bodies and is agreed.",
    "art": "A child sitting on a swing and the same child standing on it, with a dot at the centre of mass in each and a measuring line from the bar to the dot.",
-   "context": "This card says exactly what 'length' means for a pendulum, and why standing on a swing changes its period."
+   "context": "This card says exactly what 'length' means for a pendulum, and why standing on a swing changes its period.",
+   "tier": "opt"
   },
   {
    "concept": "The strength of gravity sets the period too, so one pendulum swings differently on the Moon",
@@ -95,7 +99,8 @@
    "perspectives": [],
    "one_view": "The part played by gravity is measured and agreed. What gravity finally is remains an open question in physics, and science has no final definition of it.",
    "art": "The same pendulum drawn on the Earth and on the Moon, with a stopwatch showing 2 seconds beside the first and nearly 5 seconds beside the second.",
-   "context": "This card adds the second thing that sets a pendulum's period: the strength of gravity where it hangs. (Level 4 met the Moon example. Here it is part of one rule.)"
+   "context": "This card adds the second thing that sets a pendulum's period: the strength of gravity where it hangs. (Level 4 met the Moon example. Here it is part of one rule.)",
+   "tier": "req"
   },
   {
    "concept": "Gravity is not the same everywhere on the Earth, and pendulums were the first tools to show it",
@@ -110,7 +115,8 @@
    "perspectives": [],
    "one_view": "These differences in gravity are measured to many decimal places today by satellites, and the old pendulum results agree with them.",
    "art": "A globe with a slight bulge at the equator, a pendulum clock in Paris and another near the equator, the second with a small '2 and a half minutes slow' label.",
-   "context": "This card tells how a clock that ran slow showed that the Earth's pull changes from place to place. (Level 4 told Richer's story briefly. Here it goes on to Indian measurements.)"
+   "context": "This card tells how a clock that ran slow showed that the Earth's pull changes from place to place. (Level 4 told Richer's story briefly. Here it goes on to Indian measurements.)",
+   "tier": "opt"
   },
   {
    "concept": "The seconds pendulum is almost exactly one metre long, and that is no accident",
@@ -125,7 +131,8 @@
    "perspectives": [],
    "one_view": "The history of the metre is documented, and the length of the seconds pendulum is measured.",
    "art": "A tall clock case with a one-metre rule beside its pendulum, and a small old document labelled '1790: a unit of length from a pendulum?'.",
-   "context": "This card joins the pendulum to the metre, and shows why the first plan for the metre was given up."
+   "context": "This card joins the pendulum to the metre, and shows why the first plan for the metre was given up.",
+   "tier": "opt"
   },
   {
    "concept": "A pendulum clock has three parts: a beat-keeper, a counter and a supply of energy",
@@ -140,7 +147,8 @@
    "perspectives": [],
    "one_view": "How a pendulum clock works is a matter of engineering and is agreed.",
    "art": "A cut-away pendulum clock showing a hanging weight on a cord, a toothed wheel, an anchor-shaped piece rocking above the wheel, and the pendulum hanging from the anchor.",
-   "context": "This card opens up a pendulum clock and shows that the pendulum only keeps the beat, while other parts feed it and count it."
+   "context": "This card opens up a pendulum clock and shows that the pendulum only keeps the beat, while other parts feed it and count it.",
+   "tier": "req"
   },
   {
    "concept": "Wide swings take slightly longer, and Huygens found a curve on which every swing takes the same time",
@@ -155,7 +163,8 @@
    "perspectives": [],
    "one_view": "The effect of wide swings and the property of the cycloid are proved by mathematics and confirmed by experiment.",
    "art": "A rolling wheel with a marked spot tracing arches, and below it a pendulum whose thread wraps against two curved cheeks so that the bob follows an upside-down arch.",
-   "context": "This card deals with the one thing the simple rule leaves out, the width of the swing, and with Huygens's answer to it."
+   "context": "This card deals with the one thing the simple rule leaves out, the width of the swing, and with Huygens's answer to it.",
+   "tier": "opt"
   },
   {
    "concept": "Heat makes a pendulum longer, so a pendulum clock runs slow in summer",
@@ -170,7 +179,8 @@
    "perspectives": [],
    "one_view": "The growth of metals with heat is measured, and its effect on clocks is agreed.",
    "art": "A pendulum made of alternating rods of two metals side by side, with small arrows showing some rods growing downward and others pushing upward.",
-   "context": "This card shows how heat spoils a pendulum's timekeeping, and how clockmakers used a second metal to cancel the error."
+   "context": "This card shows how heat spoils a pendulum's timekeeping, and how clockmakers used a second metal to cancel the error.",
+   "tier": "rec"
   },
   {
    "concept": "Every clock is something that repeats, joined to something that counts",
@@ -193,7 +203,8 @@
     }
    ],
    "art": "A row of clocks: a copper bowl floating in a tub, a pendulum clock, a wristwatch with a tiny crystal shown inside, and a box labelled 'caesium atoms', each with a counter beside it.",
-   "context": "This card sets the pendulum among other clocks, from the sinking bowl of old India to atoms, and finds the same two parts in each."
+   "context": "This card sets the pendulum among other clocks, from the sinking bowl of old India to atoms, and finds the same two parts in each.",
+   "tier": "req"
   },
   {
    "concept": "Drawn against time, a swing makes a smooth wave",
@@ -208,7 +219,8 @@
    "perspectives": [],
    "one_view": "The wave shape of a small swing is derived from the laws of motion and matches measurement.",
    "art": "A paper cone trailing salt over a sheet of dark paper that a hand pulls sideways, leaving a smooth wave with its amplitude and its period marked.",
-   "context": "This card turns a swing into a picture, a wave on paper, and reads the amplitude and the period from it."
+   "context": "This card turns a swing into a picture, a wave on paper, and reads the amplitude and the period from it.",
+   "tier": "rec"
   },
   {
    "concept": "Two swings at right angles draw looped figures, and the simplest figure needs lengths of four to one",
@@ -223,7 +235,8 @@
    "perspectives": [],
    "one_view": "These figures follow from adding two wave motions and are the same for everyone who draws them.",
    "art": "A Y-shaped thread pendulum between two chairs with a salt cone, and below it three salt figures: a figure of eight, a three-looped figure and a filled rectangle.",
-   "context": "This card combines two swings into one pattern, and uses the four-times rule to plan the figure."
+   "context": "This card combines two swings into one pattern, and uses the four-times rule to plan the figure.",
+   "tier": "opt"
   },
   {
    "concept": "Swinging things that are joined can pass their motion back and forth, and can fall into step",
@@ -250,7 +263,8 @@
     }
    ],
    "art": "Two pendulum clocks hanging from one wooden beam with their pendulums swinging in opposite directions, and a tree at night covered in fireflies all lit at once.",
-   "context": "This card shows what happens when swinging things are joined: they trade their motion, and they can come to keep the same beat."
+   "context": "This card shows what happens when swinging things are joined: they trade their motion, and they can come to keep the same beat.",
+   "tier": "rec"
   },
   {
    "concept": "Legs swing like pendulums, so the length of a leg sets a walker's natural pace",
@@ -265,7 +279,8 @@
    "perspectives": [],
    "one_view": "That walking uses pendulum-like leg swing is supported by many measurements of energy use. A real leg has muscles that also add and remove energy, so the pendulum is a first model.",
    "art": "A grown-up and a small child walking side by side with the swinging leg of each drawn as a pendulum from the hip, and a row of dinosaur footprints with a stride length marked.",
-   "context": "This card finds the pendulum rule in walking bodies, and shows how the rule gave the speed of a dinosaur from footprints."
+   "context": "This card finds the pendulum rule in walking bodies, and shows how the rule gave the speed of a dinosaur from footprints.",
+   "tier": "opt"
   },
   {
    "concept": "A long pendulum left to swing all day slowly changes its line, because the Earth turns beneath it",
@@ -280,7 +295,8 @@
    "perspectives": [],
    "one_view": "Foucault's result has been repeated in hundreds of places and always gives the rate that the latitude predicts.",
    "art": "A long pendulum swinging under a dome above a ring of small pegs on the floor, some pegs knocked over, with a curved arrow showing the floor turning beneath it.",
-   "context": "This card shows how a simple pendulum, left alone for a day, gives evidence that the Earth turns."
+   "context": "This card shows how a simple pendulum, left alone for a day, gives evidence that the Earth turns.",
+   "tier": "rec"
   },
   {
    "concept": "Engineers hang pendulums to keep things still: in towers, and in detectors of the faintest tremors",
@@ -295,7 +311,8 @@
    "perspectives": [],
    "one_view": "These are working engineering devices, and how they act is agreed.",
    "art": "A cut-away of a tall tower with a huge ball hanging near the top, and beside it a mirror hanging from a chain of four small pendulums above a shaking ground.",
-   "context": "This card shows two modern uses of pendulums: to calm a swaying tower and to hold a mirror still enough to sense ripples in space."
+   "context": "This card shows two modern uses of pendulums: to calm a swaying tower and to hold a mirror still enough to sense ripples in space.",
+   "tier": "opt"
   },
   {
    "concept": "A pendulum hung from a pendulum follows exact rules and still cannot be predicted for long",
@@ -322,7 +339,8 @@
     }
    ],
    "art": "A double pendulum with two faint tangled trails of its lower bob, drawn in two colours, that start together and then go completely different ways.",
-   "context": "This card shows the limit of the lesson's main idea: some swinging systems follow exact rules and still defeat prediction."
+   "context": "This card shows the limit of the lesson's main idea: some swinging systems follow exact rules and still defeat prediction.",
+   "tier": "rec"
   },
   {
    "concept": "Is any beat perfectly regular? A clock can only be checked against another clock",
@@ -344,7 +362,8 @@
     }
    ],
    "art": "A pendulum, a spinning Earth, a quartz crystal and an atom arranged in a ring, each with an arrow pointing to the next as its 'checker'.",
-   "context": "This card asks what makes a clock 'right', and shows that science can compare clocks with each other and cannot yet say what time is."
+   "context": "This card asks what makes a clock 'right', and shows that science can compare clocks with each other and cannot yet say what time is.",
+   "tier": "opt"
   },
   {
    "concept": "Is the four-times rule in the pendulum, or in our way of describing it?",
@@ -370,7 +389,8 @@
     }
    ],
    "art": "On the left a perfect pendulum drawn with ruler lines and a neat formula, on the right a real eraser on a fraying thread in moving air, and a question mark between them.",
-   "context": "This card asks what kind of thing a rule of nature is, using the lesson's own rule, and gives three serious answers."
+   "context": "This card asks what kind of thing a rule of nature is, using the lesson's own rule, and gives three serious answers.",
+   "tier": "opt"
   }
  ],
  "agreed": [

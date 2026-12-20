@@ -150,7 +150,8 @@
     "In the Yeast Fuel Test, yeast cells break sugar down, and you catch the gas they give off in a balloon."
    ],
    "perspectives": [],
-   "art": "A cell with small molecules coming in from a blood vessel, some going to a 'break down' side and some to a 'build up' side."
+   "art": "A cell with small molecules coming in from a blood vessel, some going to a 'break down' side and some to a 'build up' side.",
+   "tier": "req"
   },
   {
    "concept": "Catabolism: breaking down releases energy",
@@ -163,7 +164,8 @@
     "A camel's hump is fat. Over days without food, the camel's cells break that fat down for energy."
    ],
    "perspectives": [],
-   "art": "A glucose molecule passing down a staircase of small steps, with a little energy caught at each step, and carbon dioxide and water at the bottom."
+   "art": "A glucose molecule passing down a staircase of small steps, with a little energy caught at each step, and carbon dioxide and water at the bottom.",
+   "tier": "req"
   },
   {
    "concept": "Anabolism: building up costs energy",
@@ -176,7 +178,8 @@
     "In Grown in the Dark, a moong seedling builds a root and a shoot with energy from breaking down the food stored in the seed."
    ],
    "perspectives": [],
-   "art": "Loose amino acids being joined into a long folded chain inside a cell, with small ATP symbols being used up at each join."
+   "art": "Loose amino acids being joined into a long folded chain inside a cell, with small ATP symbols being used up at each join.",
+   "tier": "req"
   },
   {
    "concept": "ATP carries energy from the breaking to the building",
@@ -189,7 +192,8 @@
     "A firefly spends ATP to make light."
    ],
    "perspectives": [],
-   "art": "A loop with ATP being loaded at a mitochondrion and spent at a muscle fibre and at a protein being built, then returning as ADP."
+   "art": "A loop with ATP being loaded at a mitochondrion and spent at a muscle fibre and at a protein being built, then returning as ADP.",
+   "tier": "req"
   },
   {
    "concept": "Why every step gives off heat",
@@ -202,7 +206,8 @@
     "In Warmer Than the Room, the tumbler of water goes cool and you stay warm, because you keep making heat and the water does not."
    ],
    "perspectives": [],
-   "art": "A glucose molecule with 100 units of energy, an arrow of about 40 units going to ATP and an arrow of about 60 units leaving as heat waves."
+   "art": "A glucose molecule with 100 units of energy, an arrow of about 40 units going to ATP and an arrow of about 60 units leaving as heat waves.",
+   "tier": "req"
   },
   {
    "concept": "Why you feel warm after eating",
@@ -215,7 +220,8 @@
     "In the Lunch Test you count your pulse and take your temperature before and after a meal."
    ],
    "perspectives": [],
-   "art": "A child after lunch with arrows showing blood flowing to the gut and to the skin, and small heat waves leaving the skin."
+   "art": "A child after lunch with arrows showing blood flowing to the gut and to the skin, and small heat waves leaving the skin.",
+   "tier": "rec"
   },
   {
    "concept": "Basal metabolic rate: what a resting body spends energy on",
@@ -228,7 +234,8 @@
     "A person with fever has a higher metabolic rate, because chemical changes go faster in a warmer body."
    ],
    "perspectives": [],
-   "art": "An outline of a resting adult body with the brain, liver, heart and kidneys coloured strongly and the muscles coloured faintly."
+   "art": "An outline of a resting adult body with the brain, liver, heart and kidneys coloured strongly and the muscles coloured faintly.",
+   "tier": "rec"
   },
   {
    "concept": "Energy stores: glycogen and fat",
@@ -241,7 +248,8 @@
     "During an overnight fast your liver glycogen keeps the glucose in your blood steady until breakfast."
    ],
    "perspectives": [],
-   "art": "A liver and a leg muscle each holding a small branching store, and fat cells under the skin holding a large store, with arrows to and from the blood."
+   "art": "A liver and a leg muscle each holding a small branching store, and fat cells under the skin holding a large store, with arrows to and from the blood.",
+   "tier": "rec"
   },
   {
    "concept": "Turnover: your body is rebuilt all the time",
@@ -254,7 +262,8 @@
     "A healing bone is first joined by rough new bone, which is then taken apart and rebuilt into its proper shape."
    ],
    "perspectives": [],
-   "art": "A human outline made of small tiles, with old tiles leaving on one side and new tiles arriving from a plate of food on the other."
+   "art": "A human outline made of small tiles, with old tiles leaving on one side and new tiles arriving from a plate of food on the other.",
+   "tier": "rec"
   },
   {
    "concept": "Where the atoms of your food go",
@@ -267,7 +276,8 @@
     "A candle gets shorter as it burns, because its wax leaves as carbon dioxide and water vapour."
    ],
    "perspectives": [],
-   "art": "A fat cell with arrows showing most of its atoms leaving through the lungs as carbon dioxide and a smaller share leaving as water drops."
+   "art": "A fat cell with arrows showing most of its atoms leaving through the lungs as carbon dioxide and a smaller share leaving as water drops.",
+   "tier": "rec"
   },
   {
    "concept": "With oxygen and without: respiration and fermentation",
@@ -280,7 +290,8 @@
     "Yeast given air and stirred well use oxygen and grow faster on the same sugar."
    ],
    "perspectives": [],
-   "art": "One glucose molecule at the top of a path that forks: one branch with oxygen ends in carbon dioxide, water and many ATP, and the other ends in alcohol, carbon dioxide and few ATP."
+   "art": "One glucose molecule at the top of a path that forks: one branch with oxygen ends in carbon dioxide, water and many ATP, and the other ends in alcohol, carbon dioxide and few ATP.",
+   "tier": "rec"
   },
   {
    "concept": "Metabolic rate in other animals, and in a flower",
@@ -293,7 +304,8 @@
     "On a cool morning, a lotus flower in a temple tank can be several degrees warmer than the air around it."
    ],
    "perspectives": [],
-   "art": "A tiny shrew beside a heap of insects twice their size, an elephant beside a small heap of grass for their size, and a lotus flower with a thermometer reading warmer than the air."
+   "art": "A tiny shrew beside a heap of insects twice their size, an elephant beside a small heap of grass for their size, and a lotus flower with a thermometer reading warmer than the air.",
+   "tier": "rec"
   },
   {
    "concept": "Why does metabolic rate change with body size in the way it does?",
@@ -318,7 +330,8 @@
      "explanation": "There is no single law. Careful measurements give different patterns for small animals and large ones, and for resting and active animals. So there may be several causes working together."
     }
    ],
-   "art": "A row of animals from a shrew to an elephant, each with a flame showing total energy use growing more slowly than body size."
+   "art": "A row of animals from a shrew to an elephant, each with a flame showing total energy use growing more slowly than body size.",
+   "tier": "opt"
   },
   {
    "concept": "Does a more active person always use more energy in a day?",
@@ -338,7 +351,8 @@
      "explanation": "They point out that the result depends on how body size is allowed for. Many studies show that energy use does rise with activity. They think any saving is small, and that it appears only at very high levels of activity."
     }
    ],
-   "art": "Two people of the same size, one walking through grassland with a bow and one sitting at a desk, with similar-sized flames above them and a question mark between."
+   "art": "Two people of the same size, one walking through grassland with a bow and one sitting at a desk, with similar-sized flames above them and a question mark between.",
+   "tier": "opt"
   },
   {
    "concept": "Which came first when life began: metabolism or genes?",
@@ -350,7 +364,8 @@
     "Some of the steps of metabolism can be made to happen in a laboratory with only water, iron and simple molecules, with no enzymes at all."
    ],
    "perspectives": [],
-   "art": "A sea-floor vent with warm water rising through rock chimneys, and simple molecules joining in tiny pores in the rock."
+   "art": "A sea-floor vent with warm water rising through rock chimneys, and simple molecules joining in tiny pores in the rock.",
+   "tier": "opt"
   }
  ],
  "agreed": [

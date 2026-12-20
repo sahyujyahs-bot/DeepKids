@@ -126,7 +126,8 @@
    ],
    "perspectives": [],
    "art": "Two homes on a map joined by a curved arrow going one way and another arrow coming back, a nest at one end and a lake at the other.",
-   "context": "This card says what migration means, and what does not count as migration."
+   "context": "This card says what migration means, and what does not count as migration.",
+   "tier": "req"
   },
   {
    "concept": "Why animals migrate",
@@ -139,7 +140,8 @@
    ],
    "perspectives": [],
    "art": "A see-saw with a nest and summer insects on one side, and a warm mudflat full of worms on the other, with a bird flying between them.",
-   "context": "This card says why animals make such long and difficult journeys."
+   "context": "This card says why animals make such long and difficult journeys.",
+   "tier": "req"
   },
   {
    "concept": "What the journey costs",
@@ -152,7 +154,8 @@
    ],
    "perspectives": [],
    "art": "A small bird with a round belly of stored fat, and beside her a fuel gauge reading full.",
-   "context": "This card is about how hard migration is, and why animals do it anyway."
+   "context": "This card is about how hard migration is, and why animals do it anyway.",
+   "tier": "req"
   },
   {
    "concept": "The record travellers",
@@ -165,7 +168,8 @@
    ],
    "perspectives": [],
    "art": "A globe with a long looping line for an Arctic tern, a shorter one in the sea for a whale, and one over America for a monarch.",
-   "context": "This card meets the animals that make the longest journeys."
+   "context": "This card meets the animals that make the longest journeys.",
+   "tier": "rec"
   },
   {
    "concept": "A journey longer than one life",
@@ -178,7 +182,8 @@
    ],
    "perspectives": [],
    "art": "Four butterflies along a map from Mexico to Canada, each a different colour, joined by small eggs between them.",
-   "context": "This card is about journeys that are too long for one life."
+   "context": "This card is about journeys that are too long for one life.",
+   "tier": "rec"
   },
   {
    "concept": "Two ways to find the way: a direction, or a place",
@@ -191,7 +196,8 @@
    ],
    "perspectives": [],
    "art": "Two dotted arrows on a map: one young bird following a straight arrow from a wrong start and missing a lake, and an older bird bending towards the lake.",
-   "context": "This card explains the two ways of finding the way that you tested with the bowl."
+   "context": "This card explains the two ways of finding the way that you tested with the bowl.",
+   "tier": "req"
   },
   {
    "concept": "What tells a bird which way to go?",
@@ -217,7 +223,8 @@
     }
    ],
    "art": "A bird flying at night with the stars above, faint curved magnetic lines around the Earth below, and a coastline far ahead.",
-   "context": "This card is about how birds know which way to fly. Scientists know some answers and still argue about others."
+   "context": "This card is about how birds know which way to fly. Scientists know some answers and still argue about others.",
+   "tier": "rec"
   },
   {
    "concept": "Riding the wind",
@@ -230,7 +237,8 @@
    ],
    "perspectives": [],
    "art": "A dragonfly flying over the sea with long wind arrows behind her, and a small island ahead.",
-   "context": "This card is about how wind helps travellers, which you tested with a paper butterfly."
+   "context": "This card is about how wind helps travellers, which you tested with a paper butterfly.",
+   "tier": "rec"
   },
   {
    "concept": "People migrate too",
@@ -244,7 +252,8 @@
    ],
    "perspectives": [],
    "art": "A family of shepherds walking up a mountain path with a flock of sheep and goats, snowy peaks behind.",
-   "context": "This card shows that humans are migrating animals too."
+   "context": "This card shows that humans are migrating animals too.",
+   "tier": "opt"
   },
   {
    "concept": "How we know where they go",
@@ -257,7 +266,8 @@
    ],
    "perspectives": [],
    "art": "A bird scientist's hands gently holding a small bird, with a tiny numbered ring on one leg.",
-   "context": "This card says how people find out where migrating animals go."
+   "context": "This card says how people find out where migrating animals go.",
+   "tier": "rec"
   }
  ],
  "agreed": [

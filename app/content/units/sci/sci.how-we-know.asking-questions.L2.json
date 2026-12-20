@@ -78,7 +78,8 @@
     "Answered by asking: 'What did Ammamma eat when she was small?' Ask her."
    ],
    "perspectives": [],
-   "art": "Four boxes on a page: a spoon sinking in water with a tick, a mango and a banana with two smiling faces, a dark starry sky with a question mark, and a grandmother talking to a child."
+   "art": "Four boxes on a page: a spoon sinking in water with a tick, a mango and a banana with two smiling faces, a dark starry sky with a question mark, and a grandmother talking to a child.",
+   "tier": "req"
   },
   {
    "concept": "A book or a chart can answer some questions",
@@ -91,7 +92,8 @@
     "Which month brings most rain to your town? Look along the rainfall chart in an atlas and find the tallest bar."
    ],
    "perspectives": [],
-   "art": "A child with a finger on a bar chart in a book, next to a question written on a slip of paper."
+   "art": "A child with a finger on a bar chart in a book, next to a question written on a slip of paper.",
+   "tier": "req"
   },
   {
    "concept": "A prediction is a guess with a reason",
@@ -105,7 +107,8 @@
     "'It will rain today, because the sky is dark grey and the wind is cool.'"
    ],
    "perspectives": [],
-   "art": "A girl writing on a slip of paper, 'I think it will fall because...', next to an untouched rice bottle."
+   "art": "A girl writing on a slip of paper, 'I think it will fall because...', next to an untouched rice bottle.",
+   "tier": "req"
   },
   {
    "concept": "A wrong prediction still teaches you something",
@@ -118,7 +121,8 @@
     "In the Rice Bottle Lift, loose rice lets the pencil slide out. That result tells you to try packing the rice."
    ],
    "perspectives": [],
-   "art": "A boy scratching his head as a rice bottle hangs from a pencil, with a crossed-out guess and a new guess written on a slip beside him."
+   "art": "A boy scratching his head as a rice bottle hangs from a pencil, with a crossed-out guess and a new guess written on a slip beside him.",
+   "tier": "rec"
   },
   {
    "concept": "Why the rice held the pencil",
@@ -131,7 +135,8 @@
     "A gunny sack of rice stands up by itself when it is full and tight."
    ],
    "perspectives": [],
-   "art": "A cut-away drawing of a bottle with rice grains packed tightly around a pencil, with small arrows from the grains pressing on the pencil."
+   "art": "A cut-away drawing of a bottle with rice grains packed tightly around a pencil, with small arrows from the grains pressing on the pencil.",
+   "tier": "rec"
   },
   {
    "concept": "Some things can be predicted every time, and some can't",
@@ -146,7 +151,8 @@
     "Eclipses can be predicted years ahead. In 499 CE, Aryabhata wrote that a solar eclipse happens when the Moon covers the Sun, and a lunar eclipse when the Moon moves into the Earth's shadow."
    ],
    "perspectives": [],
-   "art": "A spoon falling with ten ticks beside it, and a coin in the air with a mix of ticks and crosses beside it."
+   "art": "A spoon falling with ten ticks beside it, and a coin in the air with a mix of ticks and crosses beside it.",
+   "tier": "rec"
   },
   {
    "concept": "Can we test what it is like to be someone else?",
@@ -167,7 +173,8 @@
      "explanation": "We can test what others do, but what it feels like inside them can never be checked from outside, not even for another person."
     }
    ],
-   "art": "A girl lying on the floor looking closely at an ant carrying a sugar grain, with a thought bubble over the ant left blank."
+   "art": "A girl lying on the floor looking closely at an ant carrying a sugar grain, with a thought bubble over the ant left blank.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -152,7 +152,8 @@
    "perspectives": [],
    "one_view": "This is how scientists who study behaviour use the word. Where exactly a crowd ends and a society begins is a line people draw, and some groups sit on the line.",
    "art": "Two panels: moths circling a street lamp marked 'crowd', and a troop of macaques grooming on a wall marked 'society'.",
-   "context": "This card says what a society is, so that the cards after it can ask how one holds together."
+   "context": "This card says what a society is, so that the cards after it can ask how one holds together.",
+   "tier": "req"
   },
   {
    "concept": "A rank order is the pattern of who gives way to whom",
@@ -175,7 +176,8 @@
     }
    ],
    "art": "Hens around a feed tray, one eating at the centre and one stepping back, with small arrows showing who gives way to whom.",
-   "context": "This card gives the first pattern of animal societies: a rank order, taught as who steps back."
+   "context": "This card gives the first pattern of animal societies: a rank order, taught as who steps back.",
+   "tier": "req"
   },
   {
    "concept": "Once the order is settled, most quarrels end with a look",
@@ -198,7 +200,8 @@
     }
    ],
    "art": "Two monkeys beside one fallen guava: one stares, the other is already turning to leave.",
-   "context": "This card explains what a rank order does for the group: it replaces most fights with small signals."
+   "context": "This card explains what a rank order does for the group: it replaces most fights with small signals.",
+   "tier": "opt"
   },
   {
    "concept": "Giving way is not the same as following: rank and leading are different",
@@ -221,7 +224,8 @@
     }
    ],
    "art": "A map view of a baboon troop: several dotted GPS tracks heading right, one track of a large male first heading left and then bending to join the others.",
-   "context": "This card separates two ideas that books often mix up: who gives way, and who leads."
+   "context": "This card separates two ideas that books often mix up: who gives way, and who leads.",
+   "tier": "req"
   },
   {
    "concept": "Rank can come from who stands behind you",
@@ -244,7 +248,8 @@
     }
    ],
    "art": "A tiny young macaque facing a large young male, with her mother and two aunts sitting close behind her.",
-   "context": "This card shows that rank is often held up by relatives and friends, and not only by size."
+   "context": "This card shows that rank is often held up by relatives and friends, and not only by size.",
+   "tier": "rec"
   },
   {
    "concept": "Elephants: a family of mothers, guided by the oldest",
@@ -267,7 +272,8 @@
     }
    ],
    "art": "An old female elephant walking first along a dry riverbed, with daughters and calves in a line behind her.",
-   "context": "This card gives the first full case of a society held together by females: the elephant family."
+   "context": "This card gives the first full case of a society held together by females: the elephant family.",
+   "tier": "rec"
   },
   {
    "concept": "Orcas: grandmothers who lead in the hungry years",
@@ -290,7 +296,8 @@
     }
    ],
    "art": "A pod of orcas travelling in a line, an older female at the front and a larger male with a tall fin beside her.",
-   "context": "This card gives the second female-led case, in the sea, and marks what cannot be known about the leader's memory."
+   "context": "This card gives the second female-led case, in the sea, and marks what cannot be known about the leader's memory.",
+   "tier": "opt"
   },
   {
    "concept": "Spotted hyenas and bonobos: females who stand together",
@@ -313,7 +320,8 @@
     }
    ],
    "art": "Two panels: a hyena mother and cub at the front of a clan, and three bonobo females side by side facing a male who is turning away.",
-   "context": "This card adds two cases where females hold the highest ranks, one through relatives and one through friends."
+   "context": "This card adds two cases where females hold the highest ranks, one through relatives and one through friends.",
+   "tier": "opt"
   },
   {
    "concept": "Meerkats, honeybees and mole-rats: one mother and many helpers",
@@ -336,7 +344,8 @@
     }
    ],
    "art": "A meerkat on lookout above a burrow where others feed pups, beside a honeycomb with one long-bodied mother bee among many workers.",
-   "context": "This card completes the female-led cases and sets the word 'queen' right: she is a mother, and the colony has no ruler."
+   "context": "This card completes the female-led cases and sets the word 'queen' right: she is a mother, and the colony has no ruler.",
+   "tier": "opt"
   },
   {
    "concept": "Rank reaches inside the body",
@@ -359,7 +368,8 @@
     }
    ],
    "art": "A baboon troop under an acacia: one hunched baboon alone at the edge, and two baboons grooming close together.",
-   "context": "This card links how a society works with what happens inside each member's body."
+   "context": "This card links how a society works with what happens inside each member's body.",
+   "tier": "opt"
   },
   {
    "concept": "A society's way of life can change, and newcomers learn the new way",
@@ -386,7 +396,8 @@
     }
    ],
    "art": "Male baboons grooming each other on a rock, with a newly arrived young male watching from a little way off.",
-   "context": "This card shows that the way a society treats its members is not fixed at birth. It can change and be handed on."
+   "context": "This card shows that the way a society treats its members is not fixed at birth. It can change and be handed on.",
+   "tier": "opt"
   },
   {
    "concept": "A territory is a space an animal keeps others out of",
@@ -401,7 +412,8 @@
    "perspectives": [],
    "one_view": "The meaning of territory is agreed. The size of any one animal's territory changes with the forest and the season, so the numbers here are rough.",
    "art": "A map of a neighbourhood from above, with coloured patches for three magpie-robins, each bird singing from a rooftop at the centre of his patch.",
-   "context": "This card moves from contests inside a group to contests over space, and says what a territory is."
+   "context": "This card moves from contests inside a group to contests over space, and says what a territory is.",
+   "tier": "req"
   },
   {
    "concept": "Guarding a territory pays only when the gain is bigger than the cost",
@@ -424,7 +436,8 @@
     }
    ],
    "art": "A golden-winged sunbird chasing another from a bush of orange flowers, with a small balance drawn beside: 'nectar gained' on one pan, 'energy spent chasing' on the other.",
-   "context": "This card gives the rule for territories: an owner guards only when guarding pays."
+   "context": "This card gives the rule for territories: an owner guards only when guarding pays.",
+   "tier": "req"
   },
   {
    "concept": "Most contests are settled by display, and real fights are rare",
@@ -447,7 +460,8 @@
     }
    ],
    "art": "Two red deer stags on a misty hillside, both roaring, with a third panel showing them walking side by side.",
-   "context": "This card describes what animals do in place of fighting. The next card asks why this is the usual way."
+   "context": "This card describes what animals do in place of fighting. The next card asks why this is the usual way.",
+   "tier": "req"
   },
   {
    "concept": "The hawk and dove game: two plans meet for a prize",
@@ -462,7 +476,8 @@
    "perspectives": [],
    "one_view": "These are the rules of a model, so there is nothing to dispute in them. Whether the model fits real animals is the subject of the next card.",
    "art": "A score table with rows 'hawk' and 'dove' and columns 'meets hawk' and 'meets dove', filled with minus 3, 4, 0 and 2, and paper tokens marked H and D beside it.",
-   "context": "This card sets out the rules of the hawk and dove game, which you play with paper tokens in the second experiment."
+   "context": "This card sets out the rules of the hawk and dove game, which you play with paper tokens in the second experiment.",
+   "tier": "req"
   },
   {
    "concept": "No plan is best by itself: the score depends on what the others do",
@@ -489,7 +504,8 @@
     }
    ],
    "art": "Three bags of tokens: 1 H with 9 D, 9 H with 1 D, and 4 H with 6 D, each with a small bar chart of the hawk's score and the dove's score.",
-   "context": "This card gives the result of the game: the pay of a plan depends on how common it is, so groups settle at a mix."
+   "context": "This card gives the result of the game: the pay of a plan depends on how common it is, so groups settle at a mix.",
+   "tier": "rec"
   },
   {
    "concept": "The puzzle of helping: why would an animal pay a cost for another?",
@@ -512,7 +528,8 @@
     }
    ],
    "art": "A ground squirrel standing upright and calling in a mountain meadow, a weasel in the grass, and other squirrels with small family-colour tags diving into burrows.",
-   "context": "This card sets the puzzle of costly helping and shows the field study that pointed to family as the answer."
+   "context": "This card sets the puzzle of costly helping and shows the field study that pointed to family as the answer.",
+   "tier": "rec"
   },
   {
    "concept": "Hamilton's rule: helping a relative pays when relatedness times gain beats the cost",
@@ -539,7 +556,8 @@
     }
    ],
    "art": "A balance: on one pan a small weight marked 'cost to me: 1', on the other three weights marked 'gain to my sister: 3' with a label 'counts as half: 1.5'.",
-   "context": "This card gives the sum that tells when helping a relative pays, with one worked example."
+   "context": "This card gives the sum that tells when helping a relative pays, with one worked example.",
+   "tier": "rec"
   },
   {
    "concept": "Helping those who are not relatives: help is traded over time",
@@ -566,7 +584,8 @@
     }
    ],
    "art": "Two panels: two vervet monkeys grooming, and later one of them lifting her head towards a hidden speaker in a bush.",
-   "context": "This card covers cooperation and trust between animals who are not relatives, and says what can and cannot be measured."
+   "context": "This card covers cooperation and trust between animals who are not relatives, and says what can and cannot be measured.",
+   "tier": "rec"
   },
   {
    "concept": "People are animals who live in societies too: are we built for rank?",
@@ -592,7 +611,8 @@
     }
    ],
    "art": "A circle of people sharing food from one large leaf, one person holding up a small catch while the others laugh kindly.",
-   "context": "This card turns the lesson's ideas towards human animals, and leaves the question open."
+   "context": "This card turns the lesson's ideas towards human animals, and leaves the question open.",
+   "tier": "opt"
   }
  ],
  "agreed": [

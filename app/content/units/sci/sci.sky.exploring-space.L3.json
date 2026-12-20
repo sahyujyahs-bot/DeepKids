@@ -120,7 +120,8 @@
    ],
    "perspectives": [],
    "art": "A tall drawing of the sky above a city: a pigeon at the bottom, a plane at 11 kilometres, a mountain top at 9 kilometres, and a line at 100 kilometres marked 'space begins', with the blue fading into black.",
-   "context": "This card is about where the sky ends and space begins, and how close that is."
+   "context": "This card is about where the sky ends and space begins, and how close that is.",
+   "tier": "req"
   },
   {
    "concept": "Why a flame needs air",
@@ -134,7 +135,8 @@
    ],
    "perspectives": [],
    "art": "Three glass jars of different sizes over three tealights on steel plates, with small clocks showing that the flame under the biggest jar lasted longest.",
-   "context": "This card explains The Jar and the Flame: why the candle went out under the jar, and why the bigger jar kept it burning longer."
+   "context": "This card explains The Jar and the Flame: why the candle went out under the jar, and why the bigger jar kept it burning longer.",
+   "tier": "rec"
   },
   {
    "concept": "Why a rocket carries its own oxygen",
@@ -148,7 +150,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away rocket showing two tanks inside, one labelled 'fuel' and one labelled 'oxygen', with pipes leading down to a flame in the engine.",
-   "context": "This card answers the question at the start of the unit: how a rocket's fire keeps burning where there is no air."
+   "context": "This card answers the question at the start of the unit: how a rocket's fire keeps burning where there is no air.",
+   "tier": "req"
   },
   {
    "concept": "How a rocket moves up",
@@ -162,7 +165,8 @@
    ],
    "perspectives": [],
    "art": "A rocket rising with arrows: a big arrow of gas pointing down out of the engine and a big arrow pointing up on the rocket, and an empty lower stage falling away below.",
-   "context": "This card is about how a rocket moves: what it pushes on, and why it throws away its empty parts."
+   "context": "This card is about how a rocket moves: what it pushes on, and why it throws away its empty parts.",
+   "tier": "req"
   },
   {
    "concept": "What a telescope is really for",
@@ -176,7 +180,8 @@
    ],
    "perspectives": [],
    "art": "A small eye with a tiny opening catching a few lines of starlight, beside a big telescope mirror catching many lines of the same light.",
-   "context": "This card explains what you saw in Half a Lens, where you covered half of a magnifying glass, and why telescopes are built so big."
+   "context": "This card explains what you saw in Half a Lens, where you covered half of a magnifying glass, and why telescopes are built so big.",
+   "tier": "rec"
   },
   {
    "concept": "Why some telescopes go into space",
@@ -190,7 +195,8 @@
    ],
    "perspectives": [],
    "art": "A telescope on a mountain looking up through wavy air at a blurred star, and a telescope in orbit above the air seeing the same star as a sharp point.",
-   "context": "This card is about why people put telescopes on rockets and send them above the air."
+   "context": "This card is about why people put telescopes on rockets and send them above the air.",
+   "tier": "opt"
   },
   {
    "concept": "Staying alive as an astronaut",
@@ -204,7 +210,8 @@
    ],
    "perspectives": [],
    "art": "The inside of a space station: an astronaut drinking from a pouch, a machine with a label 'oxygen from water', a fan, and a sleeping bag strapped to the wall.",
-   "context": "This card is about what an astronaut needs to stay alive, and where each thing comes from."
+   "context": "This card is about what an astronaut needs to stay alive, and where each thing comes from.",
+   "tier": "rec"
   },
   {
    "concept": "India in space",
@@ -218,7 +225,8 @@
    ],
    "perspectives": [],
    "art": "A timeline drawn as a rising rocket trail: a small rocket at Thumba in 1963, Aryabhata in 1975, Mangalyaan at Mars in 2014, and Vikram on the Moon in 2023.",
-   "context": "This card is a short history of India in space, from the first small rocket to the Moon's south pole."
+   "context": "This card is a short history of India in space, from the first small rocket to the Moon's south pole.",
+   "tier": "rec"
   },
   {
    "concept": "Indian astronauts",
@@ -232,7 +240,8 @@
    ],
    "perspectives": [],
    "art": "Rakesh Sharma in a 1984 spacesuit, Kalpana Chawla in an orange shuttle suit, and Shubhanshu Shukla in a 2025 suit, standing side by side.",
-   "context": "This card is about the Indians who have travelled into space so far."
+   "context": "This card is about the Indians who have travelled into space so far.",
+   "tier": "opt"
   },
   {
    "concept": "Should people go to space, or only robots?",
@@ -257,7 +266,8 @@
     }
    ],
    "art": "A rover on the left and an astronaut on the right, both on grey Moon dust, with a question mark between them.",
-   "context": "This card is about a real argument: is it better to send people or robots to explore space?"
+   "context": "This card is about a real argument: is it better to send people or robots to explore space?",
+   "tier": "rec"
   }
  ],
  "agreed": [

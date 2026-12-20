@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "The make-up of nuclei has been measured for every known element.",
    "art": "Two small clusters of red and grey balls side by side, one with 6 red and 6 grey labelled carbon-12 and one with 6 red and 8 grey labelled carbon-14.",
-   "context": "This card gives the parts of the nucleus and the word isotope, which every later card needs."
+   "context": "This card gives the parts of the nucleus and the word isotope, which every later card needs.",
+   "tier": "req"
   },
   {
    "concept": "Some nuclei are unstable and change by themselves, as Henri Becquerel found in a drawer",
@@ -48,7 +49,8 @@
    "perspectives": [],
    "one_view": "That some nuclei are unstable is measured and agreed. Why a given nucleus changes at the moment it does is a separate question, in a later card.",
    "art": "An open wooden drawer holding a wrapped photographic plate with a small heap of yellow-green crystals on top, and beside it the developed plate with a dark smudge the same shape.",
-   "context": "This card defines radioactivity and tells how it was first noticed."
+   "context": "This card defines radioactivity and tells how it was first noticed.",
+   "tier": "req"
   },
   {
    "concept": "Marie Curie showed that the rays come from inside the atom",
@@ -70,7 +72,8 @@
     }
    ],
    "art": "A woman in a dark dress beside a small brass and glass electric meter on a wooden bench, with jars of grey powder lined up to be tested.",
-   "context": "This card gives the reasoning that moved radioactivity from chemistry into the atom."
+   "context": "This card gives the reasoning that moved radioactivity from chemistry into the atom.",
+   "tier": "rec"
   },
   {
    "concept": "Three kinds of radiation: alpha, beta and gamma",
@@ -84,7 +87,8 @@
    "perspectives": [],
    "one_view": "The three kinds of radiation and what stops them are measured and agreed.",
    "art": "Three arrows from a small rock: one stopped by a sheet of paper, one passing the paper and stopped by a thin metal sheet, one passing both and fading inside a thick grey block.",
-   "context": "This card names the three kinds of radiation and compares how far each can go."
+   "context": "This card names the three kinds of radiation and compares how far each can go.",
+   "tier": "req"
   },
   {
    "concept": "A radioactive change turns one element into another",
@@ -98,7 +102,8 @@
    "perspectives": [],
    "one_view": "Transmutation by radioactive change is measured for thousands of isotopes.",
    "art": "A staircase going down from a block marked uranium-238 through small steps to a block marked lead-206, with a tiny particle flying off at each step.",
-   "context": "This card shows that radioactivity changes what an atom is."
+   "context": "This card shows that radioactivity changes what an atom is.",
+   "tier": "req"
   },
   {
    "concept": "Half-life: the time in which half of the nuclei change",
@@ -112,7 +117,8 @@
    "perspectives": [],
    "one_view": "Half-lives are measured to high accuracy and do not change with heat, pressure or chemical form, apart from very small effects in a few isotopes.",
    "art": "A bar chart with bars of 64, 32, 16, 8 and 4 small squares, each bar half the height of the one before.",
-   "context": "This card gives the rule of radioactive change, which the main investigation models."
+   "context": "This card gives the rule of radioactive change, which the main investigation models.",
+   "tier": "req"
   },
   {
    "concept": "Nobody can say when one nucleus will change",
@@ -138,7 +144,8 @@
     }
    ],
    "art": "Two identical nuclei side by side, one bursting with a small flash and one sitting calm, with a clock face between them that has no hands.",
-   "context": "This card takes the half-life rule down to one nucleus and finds chance at the bottom."
+   "context": "This card takes the half-life rule down to one nucleus and finds chance at the bottom.",
+   "tier": "rec"
   },
   {
    "concept": "Beta decay seemed to lose energy, and the puzzle led to the neutrino",
@@ -152,7 +159,8 @@
    "perspectives": [],
    "one_view": "The neutrino is well established. Its exact mass is still unknown and is listed with the open questions.",
    "art": "A neutron changing to a proton with an electron flying one way and a faint dotted particle flying the other, the dotted one passing straight through a drawing of the Earth.",
-   "context": "This card shows a puzzle in the measurements leading to a new particle."
+   "context": "This card shows a puzzle in the measurements leading to a new particle.",
+   "tier": "opt"
   },
   {
    "concept": "Radiation is all around us and inside us, and always has been",
@@ -167,7 +175,8 @@
    "perspectives": [],
    "one_view": "Background radiation is measured all over the world. What very small doses do to health is argued, and has its own card.",
    "art": "A cut-away scene with arrows of radiation from rock below, from the air, from a banana on a plate and from the sky, all reaching a child who is calmly eating.",
-   "context": "This card puts radiation in its ordinary place before the lesson turns to large doses."
+   "context": "This card puts radiation in its ordinary place before the lesson turns to large doses.",
+   "tier": "rec"
   },
   {
    "concept": "What radiation does to living cells depends on the dose",
@@ -181,7 +190,8 @@
    "perspectives": [],
    "one_view": "The effects of large doses are well known from medicine and from accidents. The effects of very small doses are argued in the next card.",
    "art": "A strand of DNA with one break in it and two small repair molecules moving in to mend the break.",
-   "context": "This card explains calmly why radiation needs care, and that the amount is what matters."
+   "context": "This card explains calmly why radiation needs care, and that the amount is what matters.",
+   "tier": "rec"
   },
   {
    "concept": "Is a very small dose harmful? Scientists disagree",
@@ -207,7 +217,8 @@
     }
    ],
    "art": "A graph with a solid line rising from the top right down towards the corner, which then splits into three dotted lines near zero, each with a question mark.",
-   "context": "This card shows an honest gap in knowledge on a question that affects safety rules everywhere."
+   "context": "This card shows an honest gap in knowledge on a question that affects safety rules everywhere.",
+   "tier": "opt"
   },
   {
    "concept": "Unstable nuclei are clocks: dating old charcoal and the Earth itself",
@@ -221,7 +232,8 @@
    "perspectives": [],
    "one_view": "Radioactive dating is checked against tree rings, layered ice and several isotopes at once, and the methods agree.",
    "art": "A piece of charcoal beside an hourglass in which the top sand is labelled carbon-14 and the bottom sand nitrogen.",
-   "context": "This card shows the half-life rule being used to read the past."
+   "context": "This card shows the half-life rule being used to read the past.",
+   "tier": "opt"
   },
   {
    "concept": "Radioactivity heats the Earth from inside",
@@ -235,7 +247,8 @@
    "perspectives": [],
    "one_view": "That radioactivity supplies a large share of the Earth's inner heat is agreed. The exact share is still being measured.",
    "art": "The Earth cut open with a glowing interior, small sparks scattered through the rock layer, and a volcano and a mountain range on the surface.",
-   "context": "This card shows radioactivity as a force that shapes the whole planet."
+   "context": "This card shows radioactivity as a force that shapes the whole planet.",
+   "tier": "opt"
   },
   {
    "concept": "The energy comes from mass: the pieces weigh less than the whole",
@@ -257,7 +270,8 @@
     }
    ],
    "art": "A balance with one large nucleus on the left pan and its two fragments on the right pan, the right pan slightly higher, and a small burst of light above.",
-   "context": "This card answers the lesson's opening question about where the energy comes from, and marks energy as a word without a final definition."
+   "context": "This card answers the lesson's opening question about where the energy comes from, and marks energy as a word without a final definition.",
+   "tier": "opt"
   },
   {
    "concept": "Fission: a heavy nucleus can split in two, as Lise Meitner worked out",
@@ -279,7 +293,8 @@
     }
    ],
    "art": "A large nucleus drawn as a wobbling drop, pinching in the middle and parting into two smaller drops, with three small neutrons flying out.",
-   "context": "This card explains what splitting an atom means and credits the people the usual account leaves out."
+   "context": "This card explains what splitting an atom means and credits the people the usual account leaves out.",
+   "tier": "req"
   },
   {
    "concept": "A chain reaction: each split can cause more splits, and a reactor keeps this steady",
@@ -294,7 +309,8 @@
    "perspectives": [],
    "one_view": "How a reactor works is established engineering. Whether to build reactors is a matter of judgement, and has its own card.",
    "art": "A branching diagram of one neutron splitting a nucleus, which releases three neutrons, with grey rods catching two of every three.",
-   "context": "This card shows how the energy of fission is released steadily and used."
+   "context": "This card shows how the energy of fission is released steadily and used.",
+   "tier": "req"
   },
   {
    "concept": "Nature built a nuclear reactor roughly 200 crore years ago",
@@ -308,7 +324,8 @@
    "perspectives": [],
    "one_view": "The Oklo reactors are well studied and accepted.",
    "art": "A cross-section of layered rock with a glowing seam of ore, water trickling down into it and steam rising out, under an ancient bare landscape.",
-   "context": "This card shows that a chain reaction is a natural process and not only a human invention."
+   "context": "This card shows that a chain reaction is a natural process and not only a human invention.",
+   "tier": "opt"
   },
   {
    "concept": "Bombs, accidents and waste: is nuclear power wise?",
@@ -335,7 +352,8 @@
     }
    ],
    "art": "A balance with a clear sky and a lit town on one pan and a sealed yellow drum deep underground on the other, with people of different ages looking on.",
-   "context": "This card sets out the gravest uses and risks of the nucleus plainly, and gives each side of the argument its best case."
+   "context": "This card sets out the gravest uses and risks of the nucleus plainly, and gives each side of the argument its best case.",
+   "tier": "rec"
   },
   {
    "concept": "Fusion: light nuclei join, and that is why the Sun shines",
@@ -349,7 +367,8 @@
    "perspectives": [],
    "one_view": "That stars shine by fusion was worked out by Hans Bethe and others by 1939 and is confirmed by neutrinos counted from the Sun's core.",
    "art": "The Sun cut open to its glowing core, with four small hydrogen nuclei joining into one helium nucleus and a ray of light leaving.",
-   "context": "This card explains the second way a nucleus can release energy, and what powers the Sun."
+   "context": "This card explains the second way a nucleus can release energy, and what powers the Sun.",
+   "tier": "rec"
   },
   {
    "concept": "Fusion on Earth: nearly within reach, and still not a power station",
@@ -371,7 +390,8 @@
     }
    ],
    "art": "A ring-shaped machine cut open to show a glowing pink ring of hot gas held away from the walls by curved magnetic field lines.",
-   "context": "This card says honestly where fusion power stands today."
+   "context": "This card says honestly where fusion power stands today.",
+   "tier": "opt"
   },
   {
    "concept": "The uranium in a reactor was forged in the death of stars",
@@ -385,7 +405,8 @@
    "perspectives": [],
    "one_view": "That heavy elements come from such events is agreed. Which kind of event made most of them is still argued.",
    "art": "Two small dense stars spiralling into each other with a burst of light, and from the burst a trail leading across space to a seam of ore in the young Earth.",
-   "context": "This card joins fission and fusion into one story about where the heavy nuclei came from."
+   "context": "This card joins fission and fusion into one story about where the heavy nuclei came from.",
+   "tier": "opt"
   },
   {
    "concept": "Unstable nuclei at work in hospitals, kitchens and farms",
@@ -399,7 +420,8 @@
    "perspectives": [],
    "one_view": "These uses are established and regulated.",
    "art": "A hospital scan picture of a skeleton with a few bright spots, beside a crate of onions on a moving belt passing a shielded source.",
-   "context": "This card shows the everyday good that comes from understanding unstable nuclei."
+   "context": "This card shows the everyday good that comes from understanding unstable nuclei.",
+   "tier": "opt"
   }
  ],
  "agreed": [

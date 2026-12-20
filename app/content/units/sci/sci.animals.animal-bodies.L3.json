@@ -163,7 +163,8 @@
    ],
    "perspectives": [],
    "art": "A cell drawn as a little factory with doors: food and oxygen go in, energy sparks, carbon dioxide and water come out.",
-   "context": "This card explains the main idea behind all breathing: why animals need oxygen at all."
+   "context": "This card explains the main idea behind all breathing: why animals need oxygen at all.",
+   "tier": "req"
   },
   {
    "concept": "What every breathing part has in common",
@@ -177,7 +178,8 @@
    ],
    "perspectives": [],
    "art": "Three zoomed-in circles side by side: a lung air sac, a gill thread and frog skin, each a thin wall with oxygen dots passing into red blood underneath.",
-   "context": "This card shows how lungs, gills and breathing skin are really the same idea underneath."
+   "context": "This card shows how lungs, gills and breathing skin are really the same idea underneath.",
+   "tier": "req"
   },
   {
    "concept": "How lungs work",
@@ -191,7 +193,8 @@
    ],
    "perspectives": [],
    "art": "A child's body outline with the windpipe branching into two lungs like an upside-down tree, and a dome-shaped diaphragm below, with arrows showing it pull down.",
-   "context": "This card explains how lungs work, from the nose to the tiny air sacs."
+   "context": "This card explains how lungs work, from the nose to the tiny air sacs.",
+   "tier": "req"
   },
   {
    "concept": "How gills work",
@@ -205,7 +208,8 @@
    ],
    "perspectives": [],
    "art": "A fish's head cut away to show water arrows flowing in at the mouth, over red gill threads, and out under the gill cover, with blood arrows going the other way.",
-   "context": "This card explains how fish take oxygen out of water with their gills."
+   "context": "This card explains how fish take oxygen out of water with their gills.",
+   "tier": "req"
   },
   {
    "concept": "Breathing through skin",
@@ -219,7 +223,8 @@
    ],
    "perspectives": [],
    "art": "An earthworm in a cross-section of damp soil, a frog half in a pond, and a flat-headed frog in a rushing stream, each with small oxygen dots passing into the skin.",
-   "context": "This card explains animals that breathe through their skin, like earthworms and frogs."
+   "context": "This card explains animals that breathe through their skin, like earthworms and frogs.",
+   "tier": "rec"
   },
   {
    "concept": "Other clever ways to breathe",
@@ -233,7 +238,8 @@
    ],
    "perspectives": [],
    "art": "A grasshopper with their air pipes drawn like branching silver threads, next to a climbing perch with a maze-like labyrinth organ above their gills, gulping air at a pond's surface.",
-   "context": "This card shows more ways animals breathe: insects' air pipes and fish that gulp air."
+   "context": "This card shows more ways animals breathe: insects' air pipes and fish that gulp air.",
+   "tier": "opt"
   },
   {
    "concept": "Holding breath and thin air",
@@ -247,7 +253,8 @@
    ],
    "perspectives": [],
    "art": "A Ganges river dolphin surfacing in a brown river, and high above the snowy Himalayas a V of bar-headed geese.",
-   "context": "This card is about animals that hold their breath for a long time, or breathe very thin air."
+   "context": "This card is about animals that hold their breath for a long time, or breathe very thin air.",
+   "tier": "opt"
   },
   {
    "concept": "How animals find food: their senses",
@@ -261,7 +268,8 @@
    ],
    "perspectives": [],
    "art": "A row of animals each with one glowing sense: a dog's nose, an eagle's eye, an owl's ears, a cat's whiskers, a bat's sound waves and a snake's heat pits.",
-   "context": "This card explains how animals use their senses to find food."
+   "context": "This card explains how animals use their senses to find food.",
+   "tier": "rec"
   },
   {
    "concept": "Ways animals get their food",
@@ -275,7 +283,8 @@
    ],
    "perspectives": [],
    "art": "Six small scenes in a grid: a cow grazing, a cheetah running, a crocodile waiting, a flamingo filtering, a spider's web and a vulture.",
-   "context": "This card explains the different ways animals get their food."
+   "context": "This card explains the different ways animals get their food.",
+   "tier": "rec"
   },
   {
    "concept": "Smell may be the oldest sense",
@@ -289,7 +298,8 @@
    ],
    "perspectives": [],
    "art": "A drop of water under a microscope with tiny bacteria all swimming towards a sugar crystal at one side.",
-   "context": "This card shares an idea about the very first way living things found food."
+   "context": "This card shares an idea about the very first way living things found food.",
+   "tier": "opt"
   },
   {
    "concept": "Where did lungs come from?",
@@ -312,7 +322,8 @@
     }
    ],
    "art": "A muddy ancient swamp with a fish poking their mouth above the water to gulp air, and a cut-away of their throat showing a small air pouch.",
-   "context": "This card is about a puzzle: did lungs come from fish swim bladders, or the other way round?"
+   "context": "This card is about a puzzle: did lungs come from fish swim bladders, or the other way round?",
+   "tier": "opt"
   },
   {
    "concept": "Why do earthworms come out when it rains?",
@@ -339,7 +350,8 @@
     }
    ],
    "art": "A wet path in the monsoon with several earthworms on it, and three thought bubbles above them: a bubble, a road, and a mole.",
-   "context": "This card is about a puzzle nobody has fully solved: why earthworms crawl out after rain."
+   "context": "This card is about a puzzle nobody has fully solved: why earthworms crawl out after rain.",
+   "tier": "rec"
   }
  ],
  "agreed": [

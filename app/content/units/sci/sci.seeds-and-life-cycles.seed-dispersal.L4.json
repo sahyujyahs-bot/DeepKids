@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "This card gives the meaning of the term as botanists use it.",
    "art": "A parent tree in the centre with dotted paths leading out to seeds carried by a bird, by wind, by a stream and on a dog's fur.",
-   "context": "This card says what seed dispersal means and that the travelling part may be a seed or a whole fruit."
+   "context": "This card says what seed dispersal means and that the travelling part may be a seed or a whole fruit.",
+   "tier": "req"
   },
   {
    "concept": "With no carrier, most seeds land close to the parent: the seed shadow",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "Seed shadows have been measured for many plants, and the dense-near, thin-far shape is agreed.",
    "art": "A tree seen from above with seeds as dots, crowded densely under the canopy and thinning out to a few far dots.",
-   "context": "This card names the pattern you mapped in the Seed Shadow Test and shows it under real trees."
+   "context": "This card names the pattern you mapped in the Seed Shadow Test and shows it under real trees.",
+   "tier": "req"
   },
   {
    "concept": "First reason to leave: under the parent, a seedling must compete for light and water",
@@ -64,7 +66,8 @@
    "perspectives": [],
    "one_view": "Competition among crowded seedlings is easy to observe and is not disputed.",
    "art": "A dense patch of thin, pale seedlings in deep shade under a large tree, and one sturdy green seedling in a sunny gap nearby.",
-   "context": "This card gives the first reason a seed does better away from the parent: less shade and less crowding."
+   "context": "This card gives the first reason a seed does better away from the parent: less shade and less crowding.",
+   "tier": "req"
   },
   {
    "concept": "Second reason to leave: seed-eaters and diseases gather where seeds are thickest",
@@ -86,7 +89,8 @@
     }
    ],
    "art": "A parent tree with a ring of beetles and mould marks on the seedlings close by, and a healthy seedling standing alone at a distance.",
-   "context": "This card gives the second reason a seed does better far away: enemies find crowded seeds first. Scientists still argue about how much this shapes forests."
+   "context": "This card gives the second reason a seed does better far away: enemies find crowded seeds first. Scientists still argue about how much this shapes forests.",
+   "tier": "rec"
   },
   {
    "concept": "Third reason to leave: good new ground keeps appearing somewhere else",
@@ -100,7 +104,8 @@
    "perspectives": [],
    "one_view": "Arrival of plants on new ground by dispersal has been recorded directly, as on Surtsey.",
    "art": "A small black volcanic island in grey sea with one green plant near the shore and a gull flying in.",
-   "context": "This card gives the third reason for dispersal: reaching new, empty ground before others."
+   "context": "This card gives the third reason for dispersal: reaching new, empty ground before others.",
+   "tier": "rec"
   },
   {
    "concept": "Far is not always better: some plants keep their seeds close",
@@ -114,7 +119,8 @@
    "perspectives": [],
    "one_view": "That dispersal distance differs between kinds and can change with conditions is measured. The Montpellier study has been widely accepted.",
    "art": "A groundnut plant drawn in cut-away soil, with stalks bending from the flowers down into the earth and pods forming at their tips.",
-   "context": "This card shows the other side: staying near the parent can also be the better course, as with groundnut."
+   "context": "This card shows the other side: staying near the parent can also be the better course, as with groundnut.",
+   "tier": "rec"
   },
   {
    "concept": "Wind carries the smallest seeds as dust",
@@ -128,7 +134,8 @@
    "perspectives": [],
    "one_view": "The size, number and fungus partnership of orchid seeds are well studied and agreed.",
    "art": "A split orchid pod releasing a cloud of dust-like seeds, with a magnified circle showing one seed as a tiny net-like sac.",
-   "context": "This card shows wind dispersal at its smallest: dust seeds made in huge numbers with almost no food."
+   "context": "This card shows wind dispersal at its smallest: dust seeds made in huge numbers with almost no food.",
+   "tier": "req"
   },
   {
    "concept": "A parachute of fine hairs keeps a heavier seed in the air long enough to drift",
@@ -143,7 +150,11 @@
    "perspectives": [],
    "one_view": "The slower fall is measured, and the ring of swirling air was filmed and has been confirmed by others.",
    "art": "A tridax seed with a ring of hairs drifting sideways, with a small swirl of air drawn just above the hairs.",
-   "context": "This card explains how a tuft of hairs lets wind carry a seed that is too heavy to float as dust."
+   "context": "This card explains how a tuft of hairs lets wind carry a seed that is too heavy to float as dust.",
+   "tier": "opt",
+   "quiz": [
+    6
+   ]
   },
   {
    "concept": "Water carries seeds and fruits that float and keep water out",
@@ -166,7 +177,8 @@
     }
    ],
    "art": "A coconut cut in half to show husk, shell and seed, floating on waves, and beside it a mangrove branch with long green seedlings hanging down.",
-   "context": "This card explains how floating fruits and seedlings travel by sea, river and rain."
+   "context": "This card explains how floating fruits and seedlings travel by sea, river and rain.",
+   "tier": "req"
   },
   {
    "concept": "A fleshy fruit is food for an animal, and the animal carries the seeds away inside",
@@ -189,7 +201,8 @@
     }
    ],
    "art": "A great hornbill in flight with a red fruit in the tip of the beak, and below, a line of seedlings under a tall tree with a nest hole.",
-   "context": "This card explains dispersal by fruit-eating animals: what each side gets, with hornbills as the example."
+   "context": "This card explains dispersal by fruit-eating animals: what each side gets, with hornbills as the example.",
+   "tier": "req"
   },
   {
    "concept": "Very large fruits need very large animals, and some may have lost their carriers long ago",
@@ -211,7 +224,8 @@
     }
    ],
    "art": "An elephant walking away from a heap of dung with small seedlings sprouting from an older heap, and a faded outline of a giant ground sloth reaching for an avocado.",
-   "context": "This card looks at the largest fruits and their carriers, and an untested idea about fruits whose carriers died out."
+   "context": "This card looks at the largest fruits and their carriers, and an untested idea about fruits whose carriers died out.",
+   "tier": "opt"
   },
   {
    "concept": "Hooks and barbs fix a seed to fur, feathers or cloth",
@@ -225,7 +239,8 @@
    "perspectives": [],
    "one_view": "How burs attach can be seen under a lens, and the history of Velcro is documented.",
    "art": "A sock with several burs stuck to it, and a magnified circle showing one hook caught in a loop of thread.",
-   "context": "This card explains dispersal by hooks and shows the invention that copied them."
+   "context": "This card explains dispersal by hooks and shows the invention that copied them.",
+   "tier": "req"
   },
   {
    "concept": "Ants carry seeds that have a small food parcel attached",
@@ -239,7 +254,8 @@
    "perspectives": [],
    "one_view": "Seed carrying by ants has been observed and tested in many places and is not disputed.",
    "art": "Two ants carrying a mottled castor seed by the pale lump at one end, heading for a nest hole.",
-   "context": "This card explains how ants are paid with a food parcel and where they leave the seed."
+   "context": "This card explains how ants are paid with a food parcel and where they leave the seed.",
+   "tier": "opt"
   },
   {
    "concept": "Animals who store seeds also plant the ones they do not come back for",
@@ -261,7 +277,8 @@
     }
    ],
    "art": "A squirrel pressing a seed into soil with the front paws, with dotted outlines showing other buried seeds and one sprouting.",
-   "context": "This card shows that animals who hide seeds to eat later end up planting some of them."
+   "context": "This card shows that animals who hide seeds to eat later end up planting some of them.",
+   "tier": "opt"
   },
   {
    "concept": "Some pods store tension as they dry, and then burst and throw the seeds",
@@ -276,7 +293,8 @@
    "perspectives": [],
    "one_view": "The build-up and release of tension in drying pod walls has been filmed and measured.",
    "art": "A balsam pod shown in three stages: plump and whole, splitting along a seam, and with five strips curled back and seeds flying out.",
-   "context": "This card explains how a drying pod stores tension and throws seeds with no outside carrier."
+   "context": "This card explains how a drying pod stores tension and throws seeds with no outside carrier.",
+   "tier": "req"
   },
   {
    "concept": "A dry pod or bristle moves with no living muscle, as water enters and leaves its walls",
@@ -290,7 +308,8 @@
    "perspectives": [],
    "one_view": "The fibre layers and their response to dampness have been examined under microscopes and tested, and the explanation is agreed.",
    "art": "A pine cone drawn twice, closed with raindrops around and open under a sun, and a small inset of two fibre layers bending as one shrinks.",
-   "context": "This card explains how dry plant tissue moves, and how engineers use the same principle."
+   "context": "This card explains how dry plant tissue moves, and how engineers use the same principle.",
+   "tier": "rec"
   },
   {
    "concept": "People chose crop plants whose pods do not burst, and now carry more seeds farther than any other animal",
@@ -312,7 +331,8 @@
     }
    ],
    "art": "A wild grass stalk shedding its grains on the ground beside a crop stalk holding all its grains, and behind them a sailing ship with sacks on deck.",
-   "context": "This card shows how farming changed plants' own dispersal and made people the main carriers of seeds."
+   "context": "This card shows how farming changed plants' own dispersal and made people the main carriers of seeds.",
+   "tier": "opt"
   },
   {
    "concept": "When the carriers disappear, trees may stop spreading",
@@ -334,7 +354,8 @@
     }
    ],
    "art": "A forest floor with rotting fruit heaped under a large tree and no seedlings, and above, an empty sky with the faint outline of a hornbill.",
-   "context": "This card asks what happens to plants when seed-carrying animals are lost, and tells a famous claim that did not hold up."
+   "context": "This card asks what happens to plants when seed-carrying animals are lost, and tells a famous claim that did not hold up.",
+   "tier": "rec"
   },
   {
    "concept": "The few seeds who travel very far decide how fast a kind of plant can spread",
@@ -348,7 +369,8 @@
    "perspectives": [],
    "one_view": "The mismatch Reid found is real, and that rare long journeys explain it is now the accepted answer. How often such journeys happen for each plant is still poorly known.",
    "art": "A map of Britain with a dense cluster of oak dots in the south, a few lone dots far to the north, and a jay flying between them.",
-   "context": "This card shows why the rare seed who goes very far matters more than the many who stay near."
+   "context": "This card shows why the rare seed who goes very far matters more than the many who stay near.",
+   "tier": "rec"
   },
   {
    "concept": "Does a plant decide when and where the seeds go?",
@@ -374,7 +396,8 @@
     }
    ],
    "art": "A dandelion head with some tufts open and some closed, a small sun on one side and a raincloud on the other, and a question mark above.",
-   "context": "This card asks if 'the plant sends seeds' is only a way of speaking, and gives the views of scientists who disagree."
+   "context": "This card asks if 'the plant sends seeds' is only a way of speaking, and gives the views of scientists who disagree.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -2553,7 +2576,8 @@
    ],
    "a": 2,
    "why": "A tuft of hairs slows the fall so that the wind can carry the seed.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 8
   },
   {
    "t": "mcq",

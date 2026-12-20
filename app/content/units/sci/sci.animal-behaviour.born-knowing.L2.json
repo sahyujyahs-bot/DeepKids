@@ -78,7 +78,8 @@
     "Olive ridley turtle hatchlings crawl to the sea at night."
    ],
    "perspectives": [],
-   "art": "Four small pictures: a spiderling spinning, a wobbly calf standing beside his mother, a baby drinking milk, and turtle hatchlings on sand."
+   "art": "Four small pictures: a spiderling spinning, a wobbly calf standing beside his mother, a baby drinking milk, and turtle hatchlings on sand.",
+   "tier": "req"
   },
   {
    "concept": "Learned: by trying and by watching",
@@ -93,7 +94,8 @@
     "A child learns to ride a cycle after many falls."
    ],
    "perspectives": [],
-   "art": "A mother cat crouching to pounce on a leaf, with her kitten crouched beside her copying."
+   "art": "A mother cat crouching to pounce on a leaf, with her kitten crouched beside her copying.",
+   "tier": "req"
   },
   {
    "concept": "Most things are both",
@@ -107,7 +109,8 @@
     "A baby is born ready to learn a language, but learns the one she hears."
    ],
    "perspectives": [],
-   "art": "A row of three hanging grass nests on a palm leaf: one messy, one better, one neat, with a yellow-headed baya weaver bird at the neat one."
+   "art": "A row of three hanging grass nests on a palm leaf: one messy, one better, one neat, with a yellow-headed baya weaver bird at the neat one.",
+   "tier": "rec"
   },
   {
    "concept": "Your born-with actions: reflexes",
@@ -121,7 +124,8 @@
     "Pulling your hand back from a hot tawa before you even feel it hurt."
    ],
    "perspectives": [],
-   "art": "A child sitting on a bed edge with legs hanging, a grown-up tapping just below the kneecap, and an arrow showing a message going from the knee to the backbone and back."
+   "art": "A child sitting on a bed edge with legs hanging, a grown-up tapping just below the kneecap, and an arrow showing a message going from the knee to the backbone and back.",
+   "tier": "rec"
   },
   {
    "concept": "Does an instinct need thinking?",
@@ -143,7 +147,8 @@
      "explanation": "An instinct is a set of steps built into the body, and it runs the same way every time it is switched on. They prefer to say that the spider responds, not that she thinks."
     }
    ],
-   "art": "A garden spider in the middle of a round web inside a small metal box floating in a space station, with an astronaut watching through the glass."
+   "art": "A garden spider in the middle of a round web inside a small metal box floating in a space station, with an astronaut watching through the glass.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -46,7 +46,8 @@
     }
    ],
    "art": "A room with five small scenes of change marked by arrows: a turning fan, a pot on a stove, a lit phone, a breathing child and a plant in a sunny window.",
-   "context": "This card says why everything needs energy and states honestly that science has no final definition of the word."
+   "context": "This card says why everything needs energy and states honestly that science has no final definition of the word.",
+   "tier": "req"
   },
   {
    "concept": "Energy is never made and never used up, so a 'source' is a place where we collect it",
@@ -60,7 +61,8 @@
    "perspectives": [],
    "one_view": "That energy is conserved is among the most tested results in science. The lesson on energy on the move covers it fully, so this card only draws out what it means for the word 'source'.",
    "art": "A full gas cylinder with a tight bright glow inside it, and beside it a kitchen with the same amount of glow spread thin as a faint haze.",
-   "context": "This card corrects the phrases 'making energy' and 'using up energy' and says what a source really is."
+   "context": "This card corrects the phrases 'making energy' and 'using up energy' and says what a source really is.",
+   "tier": "req"
   },
   {
    "concept": "Counting energy: the watt tells how fast, and the unit tells how much",
@@ -75,7 +77,8 @@
    "perspectives": [],
    "one_view": "These are agreed units of measurement. The watt is named after James Watt, the Scottish engineer who improved the steam engine in the 1760s.",
    "art": "Four appliances in a row with their watt numbers on tags (9, 75, 1,000, 2,000) and under each a clock face showing how long it takes to use one unit.",
-   "context": "This card teaches the two numbers needed to count electrical energy: watts and units."
+   "context": "This card teaches the two numbers needed to count electrical energy: watts and units.",
+   "tier": "req"
   },
   {
    "concept": "The first sources: muscles, wood fires, wind and falling water",
@@ -98,7 +101,8 @@
     }
    ],
    "art": "Four small scenes: bullocks turning an oil press, a wood fire under a clay pot, a sailing boat with a full sail, and a small stone hut with a stream turning a wooden wheel beneath it.",
-   "context": "This card shows the four oldest sources of energy, all still in use in India."
+   "context": "This card shows the four oldest sources of energy, all still in use in India.",
+   "tier": "opt"
   },
   {
    "concept": "A fuel is a substance that holds stored energy and gives it out as heat when it burns",
@@ -112,7 +116,8 @@
    "perspectives": [],
    "one_view": "The heat given by each fuel is measured by burning a weighed sample in a sealed vessel. The numbers vary a little with the quality of the fuel.",
    "art": "A row of fuels each with a bar above it showing units of heat per kilogram: wood, coal, LPG and petrol, with the LPG and petrol bars about three times taller.",
-   "context": "This card defines a fuel and compares how much energy common fuels store, using the same unit as the electricity bill."
+   "context": "This card defines a fuel and compares how much energy common fuels store, using the same unit as the electricity bill.",
+   "tier": "req"
   },
   {
    "concept": "The energy in wood, coal, oil and gas is sunlight that plants and other living beings caught long ago",
@@ -127,7 +132,8 @@
    "perspectives": [],
    "one_view": "The plant origin of coal is shown by the fossils inside it and by its chemistry, and is agreed. A small number of scientists once argued that oil formed deep in the Earth without life. The evidence is against this for nearly all known oil.",
    "art": "A time strip in three panels: a swamp forest of giant ferns under the Sun, the same forest buried under layers of mud and rock, and a black coal seam with a leaf print in one lump.",
-   "context": "This card traces the energy in fuels back to sunlight caught by plants and other living beings."
+   "context": "This card traces the energy in fuels back to sunlight caught by plants and other living beings.",
+   "tier": "req"
   },
   {
    "concept": "Burning a fuel gives heat, and also smoke and a gas that heats the whole Earth",
@@ -150,7 +156,8 @@
     }
    ],
    "art": "A woman cooking at a clay chulha with smoke filling a small kitchen and a child nearby, and beside it the same kitchen with a gas stove and clear air.",
-   "context": "This card gives the two main costs of burning fuels, smoke and carbon dioxide, and who bears them."
+   "context": "This card gives the two main costs of burning fuels, smoke and carbon dioxide, and who bears them.",
+   "tier": "opt"
   },
   {
    "concept": "Electricity is made by spinning: the turbine and the generator",
@@ -165,7 +172,8 @@
    "perspectives": [],
    "one_view": "How a generator works follows from Faraday's law, which is fully tested. The one common way of making electricity without anything spinning is the solar cell, which comes in a later card.",
    "art": "A cut-away of a turbine wheel on a shaft joined to a generator, with a magnet spinning inside coils and wires leading off to a pylon, and three arrows marked steam, water and wind pointing at the blades.",
-   "context": "This card explains how movement becomes electricity and why electricity is a carrier of energy, not a source of it."
+   "context": "This card explains how movement becomes electricity and why electricity is a carrier of energy, not a source of it.",
+   "tier": "req"
   },
   {
    "concept": "A coal power station boils water to spin a turbine, and passes on only about a third of the coal's heat",
@@ -180,7 +188,11 @@
    "perspectives": [],
    "one_view": "The efficiency of power stations is measured and published. The best new coal stations reach a little over 40 parts out of every 100, and no design can reach 100.",
    "art": "A flow picture: coal into a furnace, pipes of water turning to steam, a turbine and generator, then three equal blocks of energy leaving, one along the wires and two as heat from a cooling tower.",
-   "context": "This card shows how a coal power station works and that two-thirds of the coal's heat never becomes electricity."
+   "context": "This card shows how a coal power station works and that two-thirds of the coal's heat never becomes electricity.",
+   "tier": "opt",
+   "quiz": [
+    13
+   ]
   },
   {
    "concept": "Falling water spins a turbine without burning anything, because the Sun lifted the water first",
@@ -207,7 +219,8 @@
     }
    ],
    "art": "A hillside cut-away with the Sun lifting vapour from the sea, rain falling on hills, a dam and lake, a pipe running steeply down to a turbine house, and a village at the edge of the lake.",
-   "context": "This card explains hydroelectricity, traces it back to the Sun, and gives the views of those who build dams and those who are moved by them."
+   "context": "This card explains hydroelectricity, traces it back to the Sun, and gives the views of those who build dams and those who are moved by them.",
+   "tier": "rec"
   },
   {
    "concept": "Wind is air set moving by the Sun, and doubling the wind's speed gives eight times the power",
@@ -230,7 +243,8 @@
     }
    ],
    "art": "A map-like view of the southern tip of India with a gap in a mountain range and arrows of wind funnelling through it past rows of turbines, with a small graph showing power rising steeply with wind speed.",
-   "context": "This card traces wind back to the Sun, gives the rule that links wind speed to power, and names a cost to birds."
+   "context": "This card traces wind back to the Sun, gives the rule that links wind speed to power, and names a cost to birds.",
+   "tier": "opt"
   },
   {
    "concept": "A solar cell collects sunlight directly, with nothing spinning",
@@ -245,7 +259,8 @@
    "perspectives": [],
    "one_view": "The amount of sunlight reaching the ground and the output of panels are measured facts. How panels should be recycled at the end of their life is a practical problem still being worked out.",
    "art": "A square metre of ground marked '1,000 watts in' under a noon Sun, and a solar panel of the same size marked '200 watts out' wired to two fans and three bulbs.",
-   "context": "This card gives the numbers for sunlight and solar panels and notes the one common way to make electricity without a turbine."
+   "context": "This card gives the numbers for sunlight and solar panels and notes the one common way to make electricity without a turbine.",
+   "tier": "rec"
   },
   {
    "concept": "Wind, rivers, wood and coal are sunlight of different ages",
@@ -259,7 +274,8 @@
    "perspectives": [],
    "one_view": "Each link in these chains is measured: sunlight drives winds, the water cycle and plant growth, and fossils show the plant origin of coal. The lesson on renewable and non-renewable energy looks at how fast each store refills.",
    "art": "A timeline from left to right with the Sun at the far left: a solar panel at '8 minutes', a turbine at 'days', a dam at 'weeks', a tree at 'years', and a coal seam at '300 million years'.",
-   "context": "This card joins the earlier cards together and shows that most sources are sunlight collected at different times."
+   "context": "This card joins the earlier cards together and shows that most sources are sunlight collected at different times.",
+   "tier": "opt"
   },
   {
    "concept": "Three sources that do not come from the Sun: the atom, the Earth's own heat and the tides",
@@ -282,7 +298,8 @@
     }
    ],
    "art": "Three panels: a domed nuclear station on a coast with a tiny fuel pellet shown beside a heap of coal, a steaming hot spring in snowy mountains, and a tidal barrier with the Moon above the sea.",
-   "context": "This card completes the list of sources with the three that do not trace back to the Sun, and gives both views on nuclear power."
+   "context": "This card completes the list of sources with the three that do not trace back to the Sun, and gives both views on nuclear power.",
+   "tier": "rec"
   },
   {
    "concept": "Electricity must be made at the instant it is used, so sources that come and go need a store",
@@ -297,7 +314,8 @@
    "perspectives": [],
    "one_view": "That supply and demand on a grid must balance at every instant is basic electrical engineering. Which kind of storage will prove cheapest and least harmful is still being worked out.",
    "art": "A graph of a day with a hump of solar output at noon and a hump of use in the evening, and below it two lakes at different heights with water pumped up at noon and running down at night.",
-   "context": "This card explains why Sun and wind need storage, and how a pumped store works."
+   "context": "This card explains why Sun and wind need storage, and how a pumped store works.",
+   "tier": "opt"
   },
   {
    "concept": "A unit saved at home saves about three units of coal heat",
@@ -312,7 +330,8 @@
    "perspectives": [],
    "one_view": "The losses in power stations and wires are measured, and so are the watts of each appliance. The sum follows from them.",
    "art": "A balance scale with one glowing LED bulb on one side and three lumps of coal on the other, and below it an old 60 watt bulb beside a 9 watt LED giving the same pool of light.",
-   "context": "This card shows why saving electricity at home is multiplied back at the power station, and how much lighting has already saved."
+   "context": "This card shows why saving electricity at home is multiplied back at the power station, and how much lighting has already saved.",
+   "tier": "rec"
   },
   {
    "concept": "Most of a home's energy goes into heating and cooling, so that is where saving counts most",
@@ -327,7 +346,8 @@
    "perspectives": [],
    "one_view": "These savings have been measured in homes and laboratories. The exact amount varies with the house, the weather and the appliance.",
    "art": "A house cut-away with the appliances drawn at sizes that match their watts: a tiny LED, a small fan, a large iron, a larger water heater and air conditioner, with a pressure cooker on the stove.",
-   "context": "This card points to where most household energy goes and gives savings in cooking and cooling."
+   "context": "This card points to where most household energy goes and gives savings in cooking and cooling.",
+   "tier": "opt"
   },
   {
    "concept": "Does using energy more efficiently always mean using less of it? Scientists and economists disagree",
@@ -353,7 +373,8 @@
     }
    ],
    "art": "Two pictures of the same street: one with a single dim oil lamp in a window, and one with many bright LED lights in every window and along the road.",
-   "context": "This card questions the simple idea that efficiency always reduces energy use, and gives three views on how much is taken back."
+   "context": "This card questions the simple idea that efficiency always reduces energy use, and gives three views on how much is taken back.",
+   "tier": "rec"
   },
   {
    "concept": "Too little energy harms people as surely as too much burning does",
@@ -375,7 +396,8 @@
     }
    ],
    "art": "Two homes side by side at night: a large house with every window lit and three air-conditioner boxes, and a small house with one bulb, where a girl reads beside it.",
-   "context": "This card balances the advice to save energy with the fact that many families have too little."
+   "context": "This card balances the advice to save energy with the fact that many families have too little.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -1106,7 +1128,8 @@
    ],
    "a": 1,
    "why": "For each unit of electricity, about three units of heat are burned. So saving one unit at home saves about three at the station.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 9
   },
   {
    "t": "mcq",

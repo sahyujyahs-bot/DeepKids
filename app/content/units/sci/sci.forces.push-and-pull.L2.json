@@ -76,7 +76,8 @@
     "At the Rath Yatra in Puri, in Odisha, thousands of people pull huge wooden chariots with ropes."
    ],
    "perspectives": [],
-   "art": "A home drawn as a cut-away doll's house, with small labelled pictures of a hand opening a drawer, a fan blowing a paper and a spoon falling."
+   "art": "A home drawn as a cut-away doll's house, with small labelled pictures of a hand opening a drawer, a fan blowing a paper and a spoon falling.",
+   "tier": "req"
   },
   {
    "concept": "We cannot see a force, but we see and feel what it does",
@@ -89,7 +90,8 @@
     "During the monsoon in Kerala, strong winds bend the coconut trees."
    ],
    "perspectives": [],
-   "art": "Clothes flapping on a washing line on a flat's balcony, with wavy lines showing the wind."
+   "art": "Clothes flapping on a washing line on a flat's balcony, with wavy lines showing the wind.",
+   "tier": "req"
   },
   {
    "concept": "Forces can be big or small",
@@ -102,7 +104,8 @@
     "A breeze pushes a feather. A storm can push over a tree."
    ],
    "perspectives": [],
-   "art": "Two hands side by side: one holding a light cloth bag easily, one bent down by a bag with two big water bottles."
+   "art": "Two hands side by side: one holding a light cloth bag easily, one bent down by a bag with two big water bottles.",
+   "tier": "rec"
   },
   {
    "concept": "How your hand feels a pull",
@@ -124,7 +127,8 @@
      "explanation": "Sensing happens all along the way. The nerve cells in your skin notice the pull themselves, and they send fewer signals when a pull stays the same for a while. Your body as a whole feels the bag, not only your brain."
     }
    ],
-   "art": "A close-up drawing of a fingertip with a hanky bundle pressing on it, and tiny dots in the skin lighting up."
+   "art": "A close-up drawing of a fingertip with a hanky bundle pressing on it, and tiny dots in the skin lighting up.",
+   "tier": "rec"
   }
  ],
  "agreed": [

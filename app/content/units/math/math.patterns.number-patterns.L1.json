@@ -131,7 +131,8 @@
       "n": 4
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "One more each time",
@@ -167,7 +168,8 @@
       "more": 1
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Two more each time",
@@ -202,7 +204,8 @@
       "n": 8
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Shrinking patterns: one fewer, two fewer",
@@ -241,7 +244,8 @@
       "n": 1
      }
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "How to find the rule",
@@ -263,7 +267,8 @@
     "step": 1,
     "title": "From 3 to 5: how many hops?",
     "value": 3
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Finding a missing number or a wrong number",
@@ -284,7 +289,8 @@
      "4  6  ▢  10"
     ],
     "answer": "▢ = ?"
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Growing, shrinking or repeating?",
@@ -315,7 +321,8 @@
       ]
      }
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "Number patterns in the sky and in your day",
@@ -347,7 +354,8 @@
       "n": 1
      }
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "A teak tree and a coconut palm keep a pattern too",
@@ -391,7 +399,8 @@
       "n": 4
      }
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Stretch: when the step itself grows",
@@ -427,7 +436,8 @@
       "n": 10
      }
     ]
-   }
+   },
+   "tier": "opt"
   }
  ],
  "agreed": [

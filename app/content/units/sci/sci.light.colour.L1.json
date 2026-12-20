@@ -68,7 +68,8 @@
     }
    ],
    "context": "This card says what you found in the Colour Mixing Test, when you mixed two paints at a time.",
-   "art": "Three colour sums painted on paper: a yellow blob plus a blue blob equals a green blob, red plus yellow equals orange, and red plus blue equals purple."
+   "art": "Three colour sums painted on paper: a yellow blob plus a blue blob equals a green blob, red plus yellow equals orange, and red plus blue equals purple.",
+   "tier": "req"
   },
   {
    "concept": "Primary colours: the three you start with",
@@ -89,7 +90,8 @@
      "who": "Goethe",
      "explanation": "Colours arise where light meets darkness. Scientists today follow Newton on light and note that Goethe studied how colours look to us."
     }
-   ]
+   ],
+   "tier": "req"
   },
   {
    "concept": "Why mixing paints makes colours darker",
@@ -112,7 +114,8 @@
     }
    ],
    "context": "This card says why the mixes in the Colour Mixing Test came out darker, and why all three paints made brown.",
-   "art": "A simple drawing of a torch shining on a yellow paint patch, a blue paint patch and a green patch, with fewer and fewer little arrows of light bouncing back, and almost none from a brown patch."
+   "art": "A simple drawing of a torch shining on a yellow paint patch, a blue paint patch and a green patch, with fewer and fewer little arrows of light bouncing back, and almost none from a brown patch.",
+   "tier": "rec"
   },
   {
    "concept": "Colours around us, and colours on living beings",
@@ -135,7 +138,8 @@
     }
    ],
    "context": "This card is about the colours you found in the Colour Hunt and in Colour at the Window.",
-   "art": "A pigeon on a window ledge with a shining green and purple neck, a green parrot on a neem branch, and a bee landing on an orange marigold."
+   "art": "A pigeon on a window ledge with a shining green and purple neck, a green parrot on a neem branch, and a bee landing on an orange marigold.",
+   "tier": "rec"
   }
  ],
  "agreed": [

@@ -74,7 +74,8 @@
      "explanation": "In groups such as Navdanya, farmers keep and share old seeds as a living inheritance of their villages. A seed is the memory of generations of care."
     }
    ],
-   "art": "A big drawing of a chana seed opened up, with the seed coat, a tiny baby plant at one edge, and the two big halves full of food."
+   "art": "A big drawing of a chana seed opened up, with the seed coat, a tiny baby plant at one edge, and the two big halves full of food.",
+   "tier": "req"
   },
   {
    "concept": "The root comes out first",
@@ -97,7 +98,8 @@
      "explanation": "Found tiny heavy grains in the root tip that settle and sense which way is down. Some say a plant has a kind of intelligence, and some call it automatic."
     }
    ],
-   "art": "Four chana seeds in a row on a plate, from left to right: a fat seed, a seed with a short root, a seed with a long root, and a seed with a long root and a curled shoot."
+   "art": "Four chana seeds in a row on a plate, from left to right: a fat seed, a seed with a short root, a seed with a long root, and a seed with a long root and a curled shoot.",
+   "tier": "req"
   },
   {
    "concept": "A seed grows into the same kind of plant as the plant that made the seed",
@@ -120,7 +122,8 @@
      "explanation": "Know that seeds saved from a hybrid crop do not grow true. They give plants unlike the parent, so the same kind of plant is not always the same."
     }
    ],
-   "art": "Three pairs side by side: a pumpkin seed and a pumpkin plant, a tamarind seed and a tamarind tree, and a mango stone and a mango tree."
+   "art": "Three pairs side by side: a pumpkin seed and a pumpkin plant, a tamarind seed and a tamarind tree, and a mango stone and a mango tree.",
+   "tier": "rec"
   }
  ],
  "agreed": [

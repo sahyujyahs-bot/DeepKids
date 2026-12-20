@@ -66,7 +66,8 @@
    ],
    "perspectives": [],
    "context": "This card is about the ways all people are alike.",
-   "art": "A row of children from different parts of India, of different heights and colours, all holding up two hands."
+   "art": "A row of children from different parts of India, of different heights and colours, all holding up two hands.",
+   "tier": "req"
   },
   {
    "concept": "Each of us is different",
@@ -80,7 +81,8 @@
    ],
    "perspectives": [],
    "context": "This card is about the ways each person is different from everyone else.",
-   "art": "A close-up of five different fingertips side by side, each with a different pattern of lines."
+   "art": "A close-up of five different fingertips side by side, each with a different pattern of lines.",
+   "tier": "req"
   },
   {
    "concept": "One food, many tastes",
@@ -94,7 +96,8 @@
    ],
    "perspectives": [],
    "context": "This card is about why the same food can taste different to two people. It goes with the taste test called Same Food, Different Faces.",
-   "art": "A tongue drawn big, with tiny bumps on it and a few taste buds shown as little round shapes inside one bump."
+   "art": "A tongue drawn big, with tiny bumps on it and a few taste buds shown as little round shapes inside one bump.",
+   "tier": "rec"
   },
   {
    "concept": "Why do we like different foods?",
@@ -115,7 +118,8 @@
     }
    ],
    "context": "This card is about a question scientists are still working on.",
-   "art": "A small girl at a table with a plate of food, with a little drawing of a tongue on one side and a family eating together on the other."
+   "art": "A small girl at a table with a plate of food, with a little drawing of a tongue on one side and a family eating together on the other.",
+   "tier": "opt"
   },
   {
    "concept": "Being kind",
@@ -130,7 +134,8 @@
    ],
    "perspectives": [],
    "context": "This card is about kindness, in people and in other animals.",
-   "art": "A mother elephant touching a young elephant with her trunk, and beside them a girl putting an arm round a crying friend."
+   "art": "A mother elephant touching a young elephant with her trunk, and beside them a girl putting an arm round a crying friend.",
+   "tier": "rec"
   },
   {
    "concept": "Doing things together",
@@ -144,7 +149,8 @@
    ],
    "perspectives": [],
    "context": "This card is about joining in a game or a job with other people, and how each person has a part.",
-   "art": "Three children kneeling around a rangoli on a courtyard floor, each holding a different colour of powder, with a fourth child being waved over to join."
+   "art": "Three children kneeling around a rangoli on a courtyard floor, each holding a different colour of powder, with a fourth child being waved over to join.",
+   "tier": "rec"
   }
  ],
  "agreed": [

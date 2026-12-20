@@ -1,0 +1,35 @@
+{
+  "sci.sound.waves": [
+    {
+      "id": "sound-push-wave",
+      "title": "How sound moves through air",
+      "why": "Change the pitch and loudness of a drum and watch the squeezes travel while each bit of air only shakes on the spot."
+    }
+  ],
+  "sci.sound.adding-waves": [
+    {
+      "id": "beats-two-notes",
+      "title": "Two notes that swell and fade",
+      "why": "Slide two notes close together and count the swells: they come as often as the gap between the notes."
+    },
+    {
+      "id": "standing-wave-string",
+      "title": "Find the notes that fit a rope",
+      "why": "Shake a rope faster and slower to find the few speeds where it swings in 1, 2, 3 or 4 big loops."
+    }
+  ],
+  "sci.sound.doppler-and-shock": [
+    {
+      "id": "siren-rings",
+      "title": "A siren that moves",
+      "why": "Speed up a siren and see its rings bunch up in front and spread out behind, then form a cone when it goes faster than sound."
+    }
+  ],
+  "sci.light.light-tricks": [
+    {
+      "id": "two-point-ripples",
+      "title": "Two ripples that cross",
+      "why": "Change the gap and the wavelength of two ripples and watch the bright and dark bands on the screen move."
+    }
+  ]
+}

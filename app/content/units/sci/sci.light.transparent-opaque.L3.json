@@ -126,7 +126,8 @@
    ],
    "perspectives": [],
    "art": "Three panels: light arrows going straight through glass, zigzagging through butter paper, and stopping at a steel plate.",
-   "context": "This card explains the main idea of the whole unit: what light can do when it meets a material."
+   "context": "This card explains the main idea of the whole unit: what light can do when it meets a material.",
+   "tier": "req"
   },
   {
    "concept": "Transparent: light goes straight through",
@@ -140,7 +141,8 @@
    ],
    "perspectives": [],
    "art": "A child looking through a window at a sharp tree, with straight light lines from the tree passing through the glass to the eye.",
-   "context": "This card is about transparent materials, the ones you can see clearly through."
+   "context": "This card is about transparent materials, the ones you can see clearly through.",
+   "tier": "req"
   },
   {
    "concept": "Translucent: light gets through, but scattered",
@@ -154,7 +156,8 @@
    ],
    "perspectives": [],
    "art": "A zoomed-in drawing of butter paper as a tangle of threads, with a light arrow bouncing between them and coming out in many directions.",
-   "context": "This card is about translucent materials, the ones that let light through but not a clear picture."
+   "context": "This card is about translucent materials, the ones that let light through but not a clear picture.",
+   "tier": "req"
   },
   {
    "concept": "Opaque: light is stopped",
@@ -168,7 +171,8 @@
    ],
    "perspectives": [],
    "art": "A torch beam hitting a wooden door, with a few arrows bouncing back and the rest fading into the wood, and darkness behind.",
-   "context": "This card is about opaque materials, the ones that do not let light through."
+   "context": "This card is about opaque materials, the ones that do not let light through.",
+   "tier": "req"
   },
   {
    "concept": "Many tiny edges make things cloudy",
@@ -182,7 +186,8 @@
    ],
    "perspectives": [],
    "art": "Three bowls: a pile of white sugar, a spoon stirring it into water, and a clear glass of sugar water with sparkles fading.",
-   "context": "This card explains why some things are cloudy or white even when they are made of clear materials."
+   "context": "This card explains why some things are cloudy or white even when they are made of clear materials.",
+   "tier": "rec"
   },
   {
    "concept": "Why glass is see-through but metal is not",
@@ -196,7 +201,8 @@
    ],
    "perspectives": [],
    "art": "Two zoomed-in panels: on the left, light arrows passing between the atoms of glass untouched; on the right, loose electrons in a metal catching light arrows and sending them back.",
-   "context": "This card zooms in to the atoms, to explain why glass is see-through and metal is not."
+   "context": "This card zooms in to the atoms, to explain why glass is see-through and metal is not.",
+   "tier": "opt"
   },
   {
    "concept": "See-through depends on the kind of light",
@@ -210,7 +216,8 @@
    ],
    "perspectives": [],
    "art": "A brick wall with sunlight bouncing off it while wavy radio waves pass right through to a phone inside.",
-   "context": "This card is about a surprise: whether something is see-through depends on which kind of light is shining on it."
+   "context": "This card is about a surprise: whether something is see-through depends on which kind of light is shining on it.",
+   "tier": "rec"
   },
   {
    "concept": "Which side is brighter",
@@ -224,7 +231,8 @@
    ],
    "perspectives": [],
    "art": "Two pictures of the same window with a thin curtain: by day a girl inside is hidden and the street is bright; by night her lamp is on and her shape shows to the street.",
-   "context": "This card explains why a thin curtain hides you in the day but not at night."
+   "context": "This card explains why a thin curtain hides you in the day but not at night.",
+   "tier": "rec"
   },
   {
    "concept": "Using the three kinds: windows, curtains and sunglasses",
@@ -238,7 +246,8 @@
    ],
    "perspectives": [],
    "art": "A house cut in half showing a clear window, a frosted bathroom window, a thick bedroom curtain, a kandil lantern, and a child in sunglasses on the balcony.",
-   "context": "This card is about how people use transparent, translucent and opaque materials in daily life."
+   "context": "This card is about how people use transparent, translucent and opaque materials in daily life.",
+   "tier": "req"
   },
   {
    "concept": "See-through animals",
@@ -252,7 +261,8 @@
    ],
    "perspectives": [],
    "art": "A glass frog asleep on a leaf, their body pale and see-through, with a small shiny liver visible inside.",
-   "context": "This card is about animals that are almost see-through, and how it helps them."
+   "context": "This card is about animals that are almost see-through, and how it helps them.",
+   "tier": "opt"
   },
   {
    "concept": "Light that takes thousands of years to leave the Sun",
@@ -273,7 +283,11 @@
     }
    ],
    "art": "A cut-away Sun with a tiny light dot zigzagging through a crowd of particles from the centre to the edge.",
-   "context": "This card is about how the inside of the Sun is not see-through, and how long light takes to escape it."
+   "context": "This card is about how the inside of the Sun is not see-through, and how long light takes to escape it.",
+   "tier": "opt",
+   "quiz": [
+    3
+   ]
   },
   {
    "concept": "The universe was once a glowing fog",
@@ -286,7 +300,11 @@
    ],
    "perspectives": [],
    "art": "A timeline from left to right: a bright foggy glow, then a clearing where light rays shoot freely across to a tiny modern Earth.",
-   "context": "This card follows the idea of opaque and transparent all the way out to the whole universe."
+   "context": "This card follows the idea of opaque and transparent all the way out to the whole universe.",
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "Matter that is perfectly see-through: dark matter",
@@ -307,7 +325,8 @@
     }
    ],
    "art": "A spiral galaxy inside a faint, see-through cloud drawn with dotted lines, with light rays passing straight through it.",
-   "context": "This card goes out into space, to matter that light passes straight through."
+   "context": "This card goes out into space, to matter that light passes straight through.",
+   "tier": "opt"
   },
   {
    "concept": "Nothing is perfectly transparent",
@@ -328,7 +347,11 @@
     }
    ],
    "art": "A window at night faintly showing the lit room, with a few tiny light dots bouncing back and most passing through.",
-   "context": "This card is about how even clear glass is not perfectly see-through, and the chance involved."
+   "context": "This card is about how even clear glass is not perfectly see-through, and the chance involved.",
+   "tier": "opt",
+   "quiz": [
+    4
+   ]
   }
  ],
  "agreed": [
@@ -2771,7 +2794,8 @@
    "a": 2,
    "why": "A hand can wobble, or someone can say 'stop' too late. Three tries, and taking the middle result, give a fairer answer.",
    "outcome": 1,
-   "how": "e1"
+   "how": "e1",
+   "card": 11
   },
   {
    "t": "mcq",
@@ -2783,7 +2807,8 @@
    ],
    "a": 2,
    "why": "The rough surface has many tiny bumps with air between them, and each edge scatters light. Water fills the gaps, so light is scattered less and the patch looks clearer.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 14
   },
   {
    "t": "mcq",
@@ -2855,7 +2880,8 @@
    ],
    "a": 1,
    "why": "Everyone agrees glass is transparent and can break. But glass is stiff like a solid while its atoms are jumbled like a liquid's, and scientists still study what kind of material that makes it.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 12
   },
   {
    "t": "mcq",

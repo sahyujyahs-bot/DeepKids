@@ -162,7 +162,8 @@
     "The tiny power stations inside your cells, called mitochondria, almost always come from the egg cell, so from your mother."
    ],
    "perspectives": [],
-   "art": "A large round egg cell with one tiny sperm touching the edge, and a ruler mark showing a tenth of a millimetre."
+   "art": "A large round egg cell with one tiny sperm touching the edge, and a ruler mark showing a tenth of a millimetre.",
+   "tier": "req"
   },
   {
    "concept": "Why are there two sizes at all?",
@@ -182,7 +183,8 @@
      "explanation": "Other causes may matter too, such as how easily sex cells meet in open water. The question is still being worked on."
     }
    ],
-   "art": "One lump of dough on the left, and on the right the same amount shaped as three big balls on one plate and thirty tiny balls on another."
+   "art": "One lump of dough on the left, and on the right the same amount shaped as three big balls on one plate and thirty tiny balls on another.",
+   "tier": "opt"
   },
   {
    "concept": "Sexual selection: competing and choosing",
@@ -195,7 +197,8 @@
     "Female jacanas compete with each other for mates, so competition is not only something males do."
    ],
    "perspectives": [],
-   "art": "A split picture: on the left two male blackbuck with horns locked, on the right a female blackbuck walking between several males who each stand on a small patch of bare ground."
+   "art": "A split picture: on the left two male blackbuck with horns locked, on the right a female blackbuck walking between several males who each stand on a small patch of bare ground.",
+   "tier": "req"
   },
   {
    "concept": "Parental investment: whoever gives more to each young chooses more carefully",
@@ -208,7 +211,8 @@
     "A pigeon mother and father spend about the same on each chick, and they look alike and court each other."
    ],
    "perspectives": [],
-   "art": "A balance with a cow and her calf on one pan and a bull on the other, with the cow's side much heavier and labelled 'nine months and milk'."
+   "art": "A balance with a cow and her calf on one pan and a bull on the other, with the cow's side much heavier and labelled 'nine months and milk'.",
+   "tier": "req"
   },
   {
    "concept": "Every young has one mother and one father",
@@ -220,7 +224,8 @@
     "In pigeons, who live as pairs, nearly every female and nearly every male raises chicks, so there is little to fight over."
    ],
    "perspectives": [],
-   "art": "Ten seal pups in a row, each joined by one line to a mother and one line to a father. The mothers' lines are spread evenly. Eight of the fathers' lines go to one large male."
+   "art": "Ten seal pups in a row, each joined by one line to a mother and one line to a father. The mothers' lines are spread evenly. Eight of the fathers' lines go to one large male.",
+   "tier": "req"
   },
   {
    "concept": "Five family systems",
@@ -234,7 +239,8 @@
     "Helpers: older sisters and aunts in an elephant family."
    ],
    "perspectives": [],
-   "art": "Five small panels in a row: two cranes, a gorilla with three females, a large jacana with three small ones, a group of chimpanzees, and an elephant calf among several adult females."
+   "art": "Five small panels in a row: two cranes, a gorilla with three females, a large jacana with three small ones, a group of chimpanzees, and an elephant calf among several adult females.",
+   "tier": "req"
   },
   {
    "concept": "A pair you can see is not always the whole story",
@@ -246,7 +252,8 @@
     "A female bird may live with one male and still have a chick fathered by a neighbour."
    ],
    "perspectives": [],
-   "art": "A bird's nest with four chicks, three coloured like the male perched beside the nest and one coloured like a different male on a far branch."
+   "art": "A bird's nest with four chicks, three coloured like the male perched beside the nest and one coloured like a different male on a far branch.",
+   "tier": "opt"
   },
   {
    "concept": "Why most birds are pairs and most mammals are not",
@@ -259,7 +266,8 @@
     "A newborn calf drinks only milk, so only the mother can feed her."
    ],
    "perspectives": [],
-   "art": "On the left a hornbill father passing a fig through a slit in a sealed tree hollow. On the right a cow feeding a calf while the bull grazes far away."
+   "art": "On the left a hornbill father passing a fig through a slit in a sealed tree hollow. On the right a cow feeding a calf while the bull grazes far away.",
+   "tier": "req"
   },
   {
    "concept": "The seahorse: a father who carries the young",
@@ -272,7 +280,8 @@
     "The seahorse mother's eggs cost her a great deal. Making one batch can use up about a third of her body weight."
    ],
    "perspectives": [],
-   "art": "Two seahorses rising belly to belly through green seagrass, the female passing eggs into the open pouch of the male."
+   "art": "Two seahorses rising belly to belly through green seagrass, the female passing eggs into the open pouch of the male.",
+   "tier": "rec"
   },
   {
    "concept": "Why seahorse fathers, and not mothers?",
@@ -296,7 +305,8 @@
      "explanation": "Male fish already guarded eggs on their patch. A pouch is the far end of a long row of small changes."
     }
    ],
-   "art": "Three related fish in a row: a pipefish with eggs stuck under the belly, a pipefish with skin flaps half covering the eggs, and a seahorse with a closed round pouch."
+   "art": "Three related fish in a row: a pipefish with eggs stuck under the belly, a pipefish with skin flaps half covering the eggs, and a seahorse with a closed round pouch.",
+   "tier": "opt"
   },
   {
    "concept": "Fish and frogs: when the eggs are outside, the father often guards",
@@ -316,7 +326,8 @@
      "explanation": "When eggs are fertilised outside the body in front of him, a male is surer that they are his."
     }
    ],
-   "art": "An orange and white clownfish fanning a patch of small orange eggs on a rock beside a sea anemone."
+   "art": "An orange and white clownfish fanning a patch of small orange eggs on a rock beside a sea anemone.",
+   "tier": "opt"
   },
   {
    "concept": "The jacana: a test that the theory passed",
@@ -329,7 +340,8 @@
     "The male, who spends the most on each chick, is the one the females compete for. Trivers's idea predicted this."
    ],
    "perspectives": [],
-   "art": "A small jacana father standing on a lotus leaf with two pairs of long chick legs dangling from under his wings."
+   "art": "A small jacana father standing on a lotus leaf with two pairs of long chick legs dangling from under his wings.",
+   "tier": "rec"
   },
   {
    "concept": "What one animal can guard",
@@ -342,7 +354,8 @@
     "Sarus crane pairs hold a large patch of wetland. One male could not guard two such patches."
    ],
    "perspectives": [],
-   "art": "A beach seen from above with females crowded into one small cove and one large male beside them, and beside it a city map with pigeon nests dotted far apart."
+   "art": "A beach seen from above with females crowded into one small cove and one large male beside them, and beside it a city map with pigeon nests dotted far apart.",
+   "tier": "opt"
   },
   {
    "concept": "Groups that females lead",
@@ -355,7 +368,8 @@
     "In a troop of bonnet macaques or langurs, the daughters stay for life and the sons leave."
    ],
    "perspectives": [],
-   "art": "An old female elephant standing with her ears spread and her trunk raised, with younger females and calves bunched close behind her."
+   "art": "An old female elephant standing with her ears spread and her trunk raised, with younger females and calves bunched close behind her.",
+   "tier": "rec"
   },
   {
    "concept": "Care is paid for in energy",
@@ -368,7 +382,8 @@
     "A turtle mother puts all her investment into the eggs, and none into care afterwards."
    ],
    "perspectives": [],
-   "art": "An emperor penguin father drawn twice: plump at the start of winter, and thin at the end, with the same egg on his feet in both."
+   "art": "An emperor penguin father drawn twice: plump at the start of winter, and thin at the end, with the same egg on his feet in both.",
+   "tier": "rec"
   },
   {
    "concept": "People: many hands raise a child",
@@ -388,7 +403,8 @@
      "explanation": "The bond between mother and father, and the father's help, mattered most. Helpers added to it."
     }
    ],
-   "art": "A child in the middle of a ring of people: a mother, a father, a grandmother, an older sister, an uncle and a neighbour, each handing the child something or holding a hand."
+   "art": "A child in the middle of a ring of people: a mother, a father, a grandmother, an older sister, an uncle and a neighbour, each handing the child something or holding a hand.",
+   "tier": "opt"
   },
   {
    "concept": "Female and male are not always fixed for life",
@@ -401,7 +417,8 @@
     "People who protect turtle nests on Chennai's beaches sometimes measure the warmth of the sand."
    ],
    "perspectives": [],
-   "art": "A sea anemone with three clownfish of different sizes, the largest labelled female and the second labelled male, and beside it a turtle nest in sand with a thermometer."
+   "art": "A sea anemone with three clownfish of different sizes, the largest labelled female and the second labelled male, and beside it a turtle nest in sand with a thermometer.",
+   "tier": "opt"
   },
   {
    "concept": "Does the size of the sex cells decide the roles?",
@@ -425,7 +442,8 @@
      "explanation": "The fruit fly test that started the idea of eager males and choosy females was flawed. Roles vary much more than that idea allowed."
     }
    ],
-   "art": "A seesaw with a large egg cell on one end and a tiny sperm on the other, and around it a pigeon pair, a jacana family and a seal harem."
+   "art": "A seesaw with a large egg cell on one end and a tiny sperm on the other, and around it a pigeon pair, a jacana family and a seal harem.",
+   "tier": "opt"
   }
  ],
  "agreed": [

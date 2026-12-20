@@ -35,7 +35,8 @@
    "one_view": "The four steps are observed everywhere and are not in dispute. The cards that follow show that real water takes many more paths than a simple ring.",
    "art": "Six labelled boxes for sea, air, ice, ground, rivers and lakes, and living bodies, joined by arrows named evaporation, condensation, precipitation and collection.",
    "context": "This card names the stores and the four steps, so the later cards can put numbers on them.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The air is a very small store, yet all rain passes through it",
@@ -50,7 +51,8 @@
    "one_view": "These amounts come from many decades of weather balloon and satellite measurements, and estimates from different teams agree closely.",
    "art": "A globe wrapped in a thin blue band labelled '25 millimetres', beside a rain gauge showing one metre for a year.",
    "context": "This card separates how much a store holds from how much flows through it, which the next card turns into a sum.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "How long water stays in a store: divide the store by the flow",
@@ -68,7 +70,8 @@
    "one_view": "Residence time is a definition and a sum. The numbers are averages, and single molecules may stay much less or much longer.",
    "art": "A bucket with a tap above and a hole below, labelled 10 litres and 2 litres a minute, beside a bar chart of residence times from days to hundreds of thousands of years.",
    "context": "This card gives the main tool of this lesson: a sum that says how long water stays in each store.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "The Sun lifts close to 480,000 cubic kilometres of water a year, and most of it from the sea",
@@ -83,7 +86,8 @@
    "one_view": "The amounts are measured from satellites and ocean buoys, and the Sun's role is not disputed. The word 'energy' is used here in its working sense, and physics has no final account of what energy is.",
    "art": "Sun rays striking a wide sea with thin arrows of vapour rising, and salt crystals drawn left behind in a shallow pan at the shore.",
    "context": "This card names the engine of the cycle and gives the size of the yearly lift.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Water vapour carries heat up into the sky and gives it back when it condenses",
@@ -98,7 +102,8 @@
    "one_view": "The heat taken in and given out is measured exactly, and its role in storms is agreed.",
    "art": "A drop on the sea taking in a red arrow of heat as it rises as vapour, and giving out the same red arrow inside a cloud high above.",
    "context": "This card shows that moving water also moves heat, which is why the cycle shapes the weather.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "The sea loses more water to the air than it gets back as rain, and the land gets the difference",
@@ -113,7 +118,8 @@
    "one_view": "Different research teams give totals that differ by a few per cent. All agree that the transfer from sea to land equals the return flow.",
    "art": "A balance sheet drawn as two columns, sea and land, with evaporation arrows up, rain arrows down, one arrow of 40 blowing from sea to land and one river arrow of 40 flowing back.",
    "context": "This card balances the Earth's water accounts and shows that rivers exist because of one small difference.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Plants lift water from the soil into the air through their leaves",
@@ -136,7 +142,8 @@
     }
    ],
    "art": "A tree cut away to show a blue line from roots to leaves, and a magnified leaf underside with open pores releasing vapour.",
-   "context": "This card adds living beings to the cycle as movers of water, and shows that their exact share is still argued over."
+   "context": "This card adds living beings to the cycle as movers of water, and shows that their exact share is still argued over.",
+   "tier": "req"
   },
   {
    "concept": "Much of the rain over land is water that already fell on land and rose again",
@@ -158,7 +165,8 @@
     }
    ],
    "art": "A long forest seen from the side with rain falling, vapour rising and rain falling again in a chain of loops moving inland from the sea.",
-   "context": "This card follows the plants' vapour back down, and shows that forests feed rain to places far away."
+   "context": "This card follows the plants' vapour back down, and shows that forests feed rain to places far away.",
+   "tier": "opt"
   },
   {
    "concept": "Rain that lands has four paths, and they must add up",
@@ -173,7 +181,8 @@
    "one_view": "The budget is a matter of counting, since water is not made or destroyed in these steps. Measuring each part for a real place is hard, and that is where the uncertainty lies.",
    "art": "A raindrop above a hillside with four arrows: over the surface to a stream, into the soil, up a root, and down to deeper ground, with a sum written beside them.",
    "context": "This card opens up the word 'collection' and gives the sum that every water planner uses.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Groundwater: the slow river under our feet",
@@ -196,7 +205,8 @@
     }
    ],
    "art": "A cut through a hillside showing soil grains with water in the gaps, a dotted water table line, a well reaching below it and a spring where the line meets the slope.",
-   "context": "This card follows water underground, the store that feeds wells and keeps rivers running in dry months."
+   "context": "This card follows water underground, the store that feeds wells and keeps rivers running in dry months.",
+   "tier": "req"
   },
   {
    "concept": "Ice is the store that holds water for seasons, centuries and longer",
@@ -211,7 +221,8 @@
    "one_view": "The amounts of ice and the shrinking of most glaciers are measured by satellites and field teams, and are agreed.",
    "art": "A glacier running down a mountain valley with snow falling on its top end, meltwater streaming from its lower end, and a year scale along its length.",
    "context": "This card adds the slowest surface store, and shows how it evens out the flow of India's northern rivers.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Living bodies are stores and paths of the water cycle",
@@ -231,7 +242,8 @@
    ],
    "art": "A child, an elephant, a tree and an earthworm, each with a small blue arrow going in and another coming out, all joined to a larger ring of arrows through sea and sky.",
    "context": "This card puts living beings, the reader included, inside the water cycle.",
-   "one_view": "That living bodies hold and pass on water is measured and agreed. The one study named here is a credit to researchers who counted diagrams, not a rival view."
+   "one_view": "That living bodies hold and pass on water is measured and agreed. The one study named here is a credit to researchers who counted diagrams, not a rival view.",
+   "tier": "opt"
   },
   {
    "concept": "Is today's water the same water that dinosaurs drank? Mostly, but molecules are also broken and remade",
@@ -254,7 +266,8 @@
     }
    ],
    "art": "A leaf splitting a water molecule into a hydrogen pair and an oxygen atom, and beside it a small animal with a new water molecule forming inside from hydrogen and oxygen.",
-   "context": "This card questions a popular saying and shows that the water cycle is tied to the chemistry of life."
+   "context": "This card questions a popular saying and shows that the water cycle is tied to the chemistry of life.",
+   "tier": "rec"
   },
   {
    "concept": "Scientists follow water by its heavy and light molecules",
@@ -269,7 +282,8 @@
    "one_view": "The method was worked out by Willi Dansgaard and others in the 1950s and 1960s. It is used worldwide and is not in dispute.",
    "art": "A cloud moving inland dropping rain, with the first raindrops drawn slightly larger and labelled 'heavier' and the last ones over a mountain labelled 'lighter'.",
    "context": "This card explains how the claims in the earlier cards can be checked: water carries labels.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Water breaks rock by freezing in cracks and by slowly dissolving it",
@@ -284,7 +298,8 @@
    "one_view": "Both kinds of weathering are observed and measured, and geologists agree on them.",
    "art": "A limestone hill cut open to show rain soaking down, a cave with dripping water and stone icicles, and a magnified crack with ice wedging rock apart.",
    "context": "This card begins the second half of the lesson: what moving water does to the land.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Moving water carries the land to the sea and builds new land there",
@@ -300,7 +315,8 @@
    "one_view": "Erosion and deposition are measured directly in rivers, and geologists agree on how they work. The lesson on rivers follows one river's work in detail.",
    "art": "A river running from steep hills to a flat delta, with large stones drawn in the upper course, sand in the middle and fine mud at the sea, and a brown plume spreading under the water.",
    "context": "This card shows water moving the broken rock, and joins the water cycle to the slow making of plains and deltas.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Ice and waves shape land too",
@@ -315,7 +331,8 @@
    "one_view": "The work of glaciers and waves is observed and measured. The Chennai case is a well-documented result of harbour building.",
    "art": "Two valleys side by side, one V-shaped with a river and one U-shaped with a glacier, and a coast with a harbour wall, a wide beach on one side and a worn shore on the other.",
    "context": "This card completes the shaping of land with the two forms of water the last card left out.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "People now move a large share of the Earth's fresh water",
@@ -338,7 +355,8 @@
     }
    ],
    "art": "A landscape with a large dam, a pump at a well, a watered field, a city of roofs with drains, and a chain of small tanks, each with an arrow showing which path of the cycle it changes.",
-   "context": "This card brings people into the cycle as one of its large movers, with the disagreement about how to do it well."
+   "context": "This card brings people into the cycle as one of its large movers, with the disagreement about how to do it well.",
+   "tier": "opt"
   },
   {
    "concept": "Old texts in India, China and West Asia described the circle of water long before it was measured",
@@ -364,7 +382,8 @@
     }
    ],
    "art": "Three small panels: a palm-leaf with a cloud over the sea, a Chinese ink mountain with mist rising, and a Greek drawing of rivers flowing out of caverns inside a mountain.",
-   "context": "This card gives the old statements of the cycle, and the rival Greek idea that later measurement overturned."
+   "context": "This card gives the old statements of the cycle, and the rival Greek idea that later measurement overturned.",
+   "tier": "opt"
   },
   {
    "concept": "Where did the Earth's water come from? Scientists disagree",
@@ -390,7 +409,8 @@
     }
    ],
    "art": "A young glowing Earth with three arrows pointing at it, from a comet, a dark asteroid and a lump of the Earth's own building rock, each with a small bar showing its heavy hydrogen share beside the sea's.",
-   "context": "This card asks the question that the cycle cannot answer, and gives the three current answers."
+   "context": "This card asks the question that the cycle cannot answer, and gives the three current answers.",
+   "tier": "rec"
   },
   {
    "concept": "There may be a deeper, slower water cycle through the inside of the Earth",
@@ -412,7 +432,8 @@
     }
    ],
    "art": "A cut through the Earth showing sea floor bending downward on one side, a blue-tinted layer deep inside, and a volcano on the other side releasing steam.",
-   "context": "This card stretches the cycle to its longest loop, and marks it clearly as an idea still being tested."
+   "context": "This card stretches the cycle to its longest loop, and marks it clearly as an idea still being tested.",
+   "tier": "opt"
   }
  ],
  "agreed": [

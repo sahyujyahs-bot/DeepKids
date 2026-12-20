@@ -141,7 +141,8 @@
      "explanation": "Said the magnet fills the space around it with a field, and the field pushes on things inside it."
     }
    ],
-   "art": "A magnet beside a glass of water with a paper clip inside, being pulled across the glass wall, and a faint halo around the magnet."
+   "art": "A magnet beside a glass of water with a paper clip inside, being pulled across the glass wall, and a faint halo around the magnet.",
+   "tier": "req"
   },
   {
    "concept": "The magnetic field: the space around a magnet",
@@ -164,7 +165,8 @@
      "explanation": "The field is a set of numbers at every point of space, and lines are only a drawing that helps us see it."
     }
    ],
-   "art": "A bar magnet in the middle of a table with small arrows spread out around it in all directions, long near the magnet and short far away."
+   "art": "A bar magnet in the middle of a table with small arrows spread out around it in all directions, long near the magnet and short far away.",
+   "tier": "req"
   },
   {
    "concept": "Field lines: how we draw the field",
@@ -187,7 +189,8 @@
      "explanation": "In the 1860s turned Faraday's lines into mathematics. He treated the field as something with a strength and a direction at every point, and the lines as a way to draw it."
     }
    ],
-   "art": "A bar magnet with smooth curved lines leaving the north end and entering the south end, bunched near the poles and spread out far away."
+   "art": "A bar magnet with smooth curved lines leaving the north end and entering the south end, bunched near the poles and spread out far away.",
+   "tier": "req"
   },
   {
    "concept": "What a compass shows",
@@ -210,7 +213,8 @@
      "explanation": "Explained the compass: the Earth itself is a magnet, and the needle lines up with its field."
     }
    ],
-   "art": "Compasses placed at four positions around a bar magnet, each with its red end pointing along a curved path from the north pole to the south pole."
+   "art": "Compasses placed at four positions around a bar magnet, each with its red end pointing along a curved path from the north pole to the south pole.",
+   "tier": "req"
   },
   {
    "concept": "Why a magnet is strongest at its poles",
@@ -233,7 +237,8 @@
      "explanation": "Is also a magnet. Its field is about twice as strong near its poles as at the equator, which is why compasses point steeply downward near the poles."
     }
    ],
-   "art": "A bar magnet dipped in a heap of paper clips, with clusters at both ends and none in the middle."
+   "art": "A bar magnet dipped in a heap of paper clips, with clusters at both ends and none in the middle.",
+   "tier": "rec"
   },
   {
    "concept": "How quickly the pull fades with distance",
@@ -256,7 +261,8 @@
      "explanation": "Find that a whole magnet has two poles that partly cancel, so its field falls faster, with the cube of the distance for a small magnet. The shape of the magnet matters."
     }
    ],
-   "art": "A chart of pull against distance, a steep curve that falls quickly at first and then flattens, with a magnet drawn at the left."
+   "art": "A chart of pull against distance, a steep curve that falls quickly at first and then flattens, with a magnet drawn at the left.",
+   "tier": "rec"
   },
   {
    "concept": "Fields add and cancel",
@@ -279,7 +285,8 @@
      "explanation": "In 1838 George Airy placed iron and small magnets near ship compasses so that the ship's own magnetism cancelled out. It is the same adding of fields."
     }
    ],
-   "art": "Two pairs of bar magnets side by side, one pair with north next to north and arrows adding, one with north next to south and arrows cancelling."
+   "art": "Two pairs of bar magnets side by side, one pair with north next to north and arrows adding, one with north next to south and arrows cancelling.",
+   "tier": "rec"
   },
   {
    "concept": "What blocks a magnetic field and what does not",
@@ -302,7 +309,8 @@
      "explanation": "Say that a layer of soft iron, or mu-metal, carries the field through itself and so shields what is inside. Superconductors push magnetic fields out completely, which is called the Meissner effect, found in 1933."
     }
    ],
-   "art": "A magnet, a thick iron lid and a paper clip, with field lines running into the lid and not reaching the clip."
+   "art": "A magnet, a thick iron lid and a paper clip, with field lines running into the lid and not reaching the clip.",
+   "tier": "rec"
   },
   {
    "concept": "One picture that explains both attract and repel",
@@ -325,7 +333,8 @@
      "explanation": "Says magnets push and pull by passing tiny packets of light between them. The rubber band picture is a model that helps us see what happens."
     }
    ],
-   "art": "Two pictures: unlike poles joined by lines with a stretched rubber band drawn along them, and like poles with the lines bulging apart."
+   "art": "Two pictures: unlike poles joined by lines with a stretched rubber band drawn along them, and like poles with the lines bulging apart.",
+   "tier": "rec"
   },
   {
    "concept": "Where a magnet's field comes from",
@@ -348,7 +357,8 @@
      "explanation": "The field of a bar magnet comes mostly from the spin of electrons in its atoms, which act like tiny currents without any wire."
     }
    ],
-   "art": "A bar magnet cut open to show many tiny arrows all pointing the same way, next to a plain iron bar with arrows pointing every way."
+   "art": "A bar magnet cut open to show many tiny arrows all pointing the same way, next to a plain iron bar with arrows pointing every way.",
+   "tier": "opt"
   }
  ],
  "agreed": [

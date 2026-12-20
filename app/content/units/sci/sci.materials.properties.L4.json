@@ -144,7 +144,8 @@
     "Woven cloth stretches very little along its threads and a lot on the slant."
    ],
    "art": "A rectangle of wood with a long arrow along the grain labelled hard to break and a short arrow across the grain labelled easy to split.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Paper has a grain, and where it comes from",
@@ -157,7 +158,8 @@
     "A wet strip of paper bends or curls because the fibres swell across, not along."
    ],
    "art": "A paper mill belt carrying wet fibres, with a close-up showing the fibres lined up along the direction of the belt.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Wood: bundles of long tubes",
@@ -170,7 +172,8 @@
     "A stick of firewood is hard to pull apart along its length but easy to split."
    ],
    "art": "A log cut open showing long straw-like cells running up the trunk, with an axe wedge splitting it along the grain.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Bamboo: a grass that is stronger than it looks",
@@ -183,7 +186,8 @@
     "A broken bamboo stick shows long splinters, not a neat edge."
    ],
    "art": "A basket maker's hands splitting a bamboo stem lengthwise into thin strips, with a finished basket beside them.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Cloth: threads, the weave and the slant",
@@ -196,7 +200,11 @@
     "A knitted sock stretches round your foot in all directions."
    ],
    "art": "A square of woven cloth with threads shown and a diagonal pull turning the squares of the weave into long thin diamonds.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt",
+   "quiz": [
+    8
+   ]
   },
   {
    "concept": "Crossed layers cancel the direction",
@@ -209,7 +217,8 @@
     "Bone is a composite of a hard mineral and a flexible protein."
    ],
    "art": "A cut-away of three-layer plywood with arrows showing the grain on each layer, turned across the layer below it.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Shape makes a stiffer thing: material and object are different",
@@ -222,7 +231,8 @@
     "A thick plank is about eight times as stiff as a plank half as thick."
    ],
    "art": "Three paper bridges over a gap with coins on them: a flat sheet sagging, a zigzag-folded sheet holding many coins, and a rolled tube holding the most.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Stiff, strong and tough are three different things",
@@ -235,7 +245,8 @@
     "A steel beam is stiff, strong and tough."
    ],
    "art": "Three drawings side by side: a steel ruler barely bending (stiff), a thread holding a heavy weight (strong), and a rubber band stretching far before breaking (tough).",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Fatigue: a property can wear out with use",
@@ -248,7 +259,8 @@
     "A plastic spoon or ruler bent back and forth shows a pale line where it has been bent."
    ],
    "art": "A paper clip being bent back and forth, with a close-up of a crack growing from the outside of the bend.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Work hardening: where the metal was bent, it gets harder",
@@ -261,7 +273,8 @@
     "A coin pressed between steel dies is harder than the blank it was cut from."
    ],
    "art": "A paper clip with a bend shaded dark, and a close-up of tiny faults piling up inside the metal at the bend.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Why materials have a direction: the inside story",
@@ -274,7 +287,8 @@
     "A plastic bag is easier to tear in one direction than the other."
    ],
    "art": "Three close-ups side by side: wood fibres in a line, mica layers in a stack and plastic chains stretched in a row, each with an arrow along its strong direction.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Designing the inside: new properties from structure",
@@ -287,7 +301,8 @@
     "A gecko sticks to a wall with millions of tiny hairs on each foot."
    ],
    "art": "A rubber band getting thinner when stretched next to an auxetic foam getting fatter, with a hinged pattern of shapes drawn inside the foam.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Can we predict a material's properties from its atoms?",
@@ -309,7 +324,8 @@
      "who": "Careful scientists",
      "explanation": "Real materials are full of flaws and mixtures that are very hard to model. Tests on real samples will always be needed, and a prediction is only as good as the test that checks it."
     }
-   ]
+   ],
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -2945,7 +2961,8 @@
    ],
    "a": 2,
    "why": "The strips came from one cloth and carried the same bottle. The only difference was the direction of the cut. So the difference in stretch comes from the direction.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 5
   },
   {
    "t": "truefalse",

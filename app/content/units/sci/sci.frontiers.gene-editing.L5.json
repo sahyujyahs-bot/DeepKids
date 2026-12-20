@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "How cutting and repair produce an edit has been measured in many kinds of cell and is agreed. The views differ on what should be done with the tool, and they come in later cards.",
    "art": "A strand of DNA with a pair of scissors at one marked place, and a team of small repair proteins rejoining the ends with one letter missing.",
-   "context": "This card explains that an editor only cuts, and that the cell's own repair makes the change."
+   "context": "This card explains that an editor only cuts, and that the cell's own repair makes the change.",
+   "tier": "req"
   },
   {
    "concept": "Edits come in three sizes, and the rules of many countries turn on which size was made",
@@ -48,7 +49,8 @@
    "perspectives": [],
    "one_view": "The three labels are a sorting scheme used by regulators in India and elsewhere. People disagree about what rules should follow from the labels, and that argument has its own card.",
    "art": "Three copies of one recipe page: one with a word smudged out, one with a single word neatly changed, and one with a pasted strip of different-coloured paper.",
-   "context": "This card sorts edits into three sizes, because laws treat them differently."
+   "context": "This card sorts edits into three sizes, because laws treat them differently.",
+   "tier": "req"
   },
   {
    "concept": "Did the edit land only where it was aimed? Scientists check by reading the whole DNA",
@@ -62,7 +64,8 @@
    "perspectives": [],
    "one_view": "That unplanned changes happen, and that whole-DNA reading can find them, is agreed. How much checking should be required by law is argued in the cards that follow.",
    "art": "Two long strips of letters laid one above the other, with a magnifying glass moving along them and two places circled, one marked 'aimed' and one marked 'not aimed'.",
-   "context": "This card explains how an edit can go astray, and how scientists check that it did not."
+   "context": "This card explains how an edit can go astray, and how scientists check that it did not.",
+   "tier": "req"
   },
   {
    "concept": "A one-letter edit can be identical to a chance change, so no test on the plant can say how the change arose",
@@ -88,7 +91,8 @@
     }
    ],
    "art": "Two identical strips of DNA letters, each with the same letter changed, one beside a pair of dice and one beside a small pair of scissors, and a puzzled reader between them.",
-   "context": "This card shows why small edits cannot be told from chance changes, and why that matters to everyone who makes rules."
+   "context": "This card shows why small edits cannot be told from chance changes, and why that matters to everyone who makes rules.",
+   "tier": "rec"
   },
   {
    "concept": "India's rule of 2022, and the two gene-edited rice varieties announced in 2025",
@@ -102,7 +106,8 @@
    "perspectives": [],
    "one_view": "The rule and the announcement are matters of record. The yield figures are the developers' reports and have not all been repeated by independent groups. The disagreement about the release is laid out in the next card.",
    "art": "A map of India with a rice plant at Hyderabad and one at New Delhi, each joined by a dotted line to the Andhra coast where the starting varieties were bred.",
-   "context": "This card says what India's rule on gene-edited plants is, and what the first two edited rice varieties are reported to be."
+   "context": "This card says what India's rule on gene-edited plants is, and what the first two edited rice varieties are reported to be.",
+   "tier": "req"
   },
   {
    "concept": "The edited rice is welcomed by some and opposed by others, for reasons that deserve a fair hearing",
@@ -128,7 +133,8 @@
     }
    ],
    "art": "A village meeting under a tree with a scientist holding a rice plant, a farmer holding a seed pot, and a woman with a ledger, each speaking in turn.",
-   "context": "This card gives the main views on India's gene-edited rice, each at its strongest."
+   "context": "This card gives the main views on India's gene-edited rice, each at its strongest.",
+   "tier": "rec"
   },
   {
    "concept": "Judge the method or judge the plant? Countries have written opposite rules",
@@ -154,7 +160,8 @@
     }
    ],
    "art": "A world map with a single rice grain travelling along a dotted line, passing three border posts that show a green tick, a red cross and a question mark.",
-   "context": "This card compares how different countries regulate the same edited plant, and the reasoning behind each choice."
+   "context": "This card compares how different countries regulate the same edited plant, and the reasoning behind each choice.",
+   "tier": "opt"
   },
   {
    "concept": "After thirty years of GM crops, the evidence on food safety is steadier than the evidence on farms and nature",
@@ -176,7 +183,8 @@
     }
    ],
    "art": "A balance scale with a plate of food on one pan marked with a steady tick, and a field with weeds and insects on the other pan marked with a wavering line.",
-   "context": "This card sums up what long study of GM crops has and has not shown."
+   "context": "This card sums up what long study of GM crops has and has not shown.",
+   "tier": "rec"
   },
   {
    "concept": "The same searching protein can be used to read DNA without changing anything: a paper-strip test made in India",
@@ -190,7 +198,8 @@
    "perspectives": [],
    "one_view": "The test's working and approval are on record. How it compares with other tests in everyday use is an ordinary question of measurement, and no deep dispute hangs on it.",
    "art": "A paper strip with two coloured lines lying beside a small tube, with a drawing of a detective's magnifying glass over a string of letters.",
-   "context": "This card shows gene-editing tools used for finding rather than changing, in a test built in India."
+   "context": "This card shows gene-editing tools used for finding rather than changing, in a test built in India.",
+   "tier": "opt"
   },
   {
    "concept": "A clone is a living being with the same DNA as one parent, and plants have made clones for far longer than people have farmed",
@@ -204,7 +213,8 @@
    "perspectives": [],
    "one_view": "That these plants reproduce as clones is plain to see and agreed by all.",
    "art": "A banana plant with three small suckers at the base, one being lifted out with a spade, and beside it a sugarcane piece and a potato piece each sprouting.",
-   "context": "This card explains what a clone is, starting with plants that clone themselves."
+   "context": "This card explains what a clone is, starting with plants that clone themselves.",
+   "tier": "req"
   },
   {
    "concept": "A field of clones meets every danger with one and the same body",
@@ -218,7 +228,8 @@
    "perspectives": [],
    "one_view": "The loss of Gros Michel and the spread of the new fungus are recorded history. What farmers should do about it is taken up in the story.",
    "art": "A plantation of identical banana plants with yellowing leaves spreading from one corner, beside a small mixed plot of different banana kinds where only one kind has yellowed.",
-   "context": "This card shows the risk of sameness, using the banana that the world lost."
+   "context": "This card shows the risk of sameness, using the banana that the world lost.",
+   "tier": "rec"
   },
   {
    "concept": "Cloning an animal: the centre of a body cell is moved into an emptied egg",
@@ -244,7 +255,8 @@
     }
    ],
    "art": "Three sheep in a row with arrows to a dish: one arrow carries a cell, one an emptied egg, and the third sheep is shown with a lamb beside her.",
-   "context": "This card explains how an animal is cloned, tells Dolly's story with real numbers, and asks who deserves the credit."
+   "context": "This card explains how an animal is cloned, tells Dolly's story with real numbers, and asks who deserves the credit.",
+   "tier": "req"
   },
   {
    "concept": "India has cloned buffaloes and a pashmina goat, and most attempts at cloning animals still fail",
@@ -270,7 +282,8 @@
     }
    ],
    "art": "A buffalo calf standing beside her carrier mother in a clean shed in Haryana, with a faint row of empty stalls behind them to show the attempts that failed.",
-   "context": "This card tells of India's cloned animals and counts what cloning costs the animals involved."
+   "context": "This card tells of India's cloned animals and counts what cloning costs the animals involved.",
+   "tier": "opt"
   },
   {
    "concept": "A clone is never an exact copy, because DNA is only one of the things that shape a body and a life",
@@ -284,7 +297,8 @@
    "perspectives": [],
    "one_view": "That clones differ in looks and behaviour is observed in every cloned species and in identical twins, and is not disputed.",
    "art": "Two cats sitting side by side, one with orange, black and white patches and one brown-striped and white, with a matching strip of DNA drawn above both.",
-   "context": "This card shows with a real pair of cats that the same DNA does not give the same animal."
+   "context": "This card shows with a real pair of cats that the same DNA does not give the same animal.",
+   "tier": "rec"
   },
   {
    "concept": "Cloning and editing are being tried to save vanishing species, and people disagree about what the result is",
@@ -310,7 +324,8 @@
     }
    ],
    "art": "A slender ferret with a dark mask peering from a burrow, and beside her a frosted storage tube labelled 1988.",
-   "context": "This card looks at cloning and editing used for wild species, and at an argument over what counts as bringing a species back."
+   "context": "This card looks at cloning and editing used for wild species, and at an argument over what counts as bringing a species back.",
+   "tier": "rec"
   },
   {
    "concept": "Editing as medicine raises a fairness question in India: who can reach a cure, and who was asked what counts as a cure?",
@@ -336,7 +351,8 @@
     }
    ],
    "art": "A health worker testing a child's blood drop on a strip in a forest village clinic, with a distant city hospital small on the horizon.",
-   "context": "This card asks who can reach gene-editing medicine in India, and who should say what needs treating."
+   "context": "This card asks who can reach gene-editing medicine in India, and who should say what needs treating.",
+   "tier": "rec"
   },
   {
    "concept": "Who decides in India today: committees, states, courts and farmers each hold a part",
@@ -350,7 +366,11 @@
    "perspectives": [],
    "one_view": "This card describes the law as it stands. Opinions on who ought to decide come in the next card.",
    "art": "A diagram with a seed at the centre and four arrows pointing to it from a laboratory committee, a ministry building, a state map and a court's scales, with a farmer's hand holding the seed.",
-   "context": "This card names the bodies that decide about changed genes in India, and one case that farmers won."
+   "context": "This card names the bodies that decide about changed genes in India, and one case that farmers won.",
+   "tier": "opt",
+   "quiz": [
+    4
+   ]
   },
   {
    "concept": "Who should decide? Scientists, elected governments, markets and citizens' juries have each been tried",
@@ -376,7 +396,8 @@
     }
    ],
    "art": "A circle of women farmers seated on the ground with notebooks, facing a row of chairs where a scientist, an official and a company worker wait to be questioned.",
-   "context": "This card compares ways of deciding about new powers over genes, including a jury of small farmers in Telangana."
+   "context": "This card compares ways of deciding about new powers over genes, including a jury of small farmers in Telangana.",
+   "tier": "rec"
   },
   {
    "concept": "The edited ones are never asked, and science has no final definition of life to settle what they are owed",
@@ -402,7 +423,8 @@
     }
    ],
    "art": "A buffalo, a rice plant and a ferret standing outside a closed meeting-room door, with voices drawn as lines coming from inside.",
-   "context": "This card asks what is owed to the beings who are edited, and says plainly that science has no final definition of life."
+   "context": "This card asks what is owed to the beings who are edited, and says plainly that science has no final definition of life.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -2437,7 +2459,8 @@
    ],
    "a": 1,
    "why": "A patent is a legal right to stop others using an invention without paying, so a fee could pass into the price of seed.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 17
   },
   {
    "t": "mcq",

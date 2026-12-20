@@ -96,7 +96,8 @@
     "A child who was adopted as a baby: the parents are the child's parents, just as much as anyone's."
    ],
    "perspectives": [],
-   "art": "Four small pictures of different families: a big joint family, a mother and daughter, two grandparents with a grandson, and a couple with an adopted baby."
+   "art": "Four small pictures of different families: a big joint family, a mother and daughter, two grandparents with a grandson, and a couple with an adopted baby.",
+   "tier": "req"
   },
   {
    "concept": "How relatives are related",
@@ -116,7 +117,8 @@
      "explanation": "Using computer models of how people have moved and had children over thousands of years, they estimated that the most recent person who is an ancestor of every human alive today may have lived only a few thousand years ago. A few thousand years further back, every person alive was either an ancestor of everyone living now or of no one. Family trees must join, which is accepted, but the exact dates are uncertain because they depend on how much people moved and mixed."
     }
    ],
-   "art": "A family tree with Tamil and English names under each face: Amma, Appa, Mama, Athai, Paati, Thatha."
+   "art": "A family tree with Tamil and English names under each face: Amma, Appa, Mama, Athai, Paati, Thatha.",
+   "tier": "req"
   },
   {
    "concept": "Home work is work",
@@ -135,7 +137,8 @@
      "explanation": "In her book If Women Counted (1988), Waring showed that the way countries measure their economy leaves out unpaid work done at home, such as cooking, cleaning, caring for children and elders, and fetching water, most of which is done by women. So the work that keeps families alive appears to be worth nothing. Her work helped persuade countries to run time-use surveys, and India's first national Time Use Survey (2019) found women spending about five hours a day on this work and men about one and a half."
     }
    ],
-   "art": "A bar chart drawn on a kitchen wall: a tall bar for women's minutes of home work and a short bar for men's."
+   "art": "A bar chart drawn on a kitchen wall: a tall bar for women's minutes of home work and a short bar for men's.",
+   "tier": "rec"
   },
   {
    "concept": "What parents and guardians must give a child",
@@ -149,7 +152,8 @@
     "Listening when a child says they are scared."
    ],
    "perspectives": [],
-   "art": "A mother holding a girl's hand at a vaccination counter, with a school bag on the girl's back."
+   "art": "A mother holding a girl's hand at a vaccination counter, with a school bag on the girl's back.",
+   "tier": "req"
   },
   {
    "concept": "Girls and women, then and now",
@@ -163,7 +167,8 @@
     "A daughter now has the same right as a son to go to school, by law."
    ],
    "perspectives": [],
-   "art": "Savitribai Phule walking to school with a cloth bag, and a group of girls waiting for her at the door."
+   "art": "Savitribai Phule walking to school with a cloth bag, and a group of girls waiting for her at the door.",
+   "tier": "rec"
   },
   {
    "concept": "How animal families raise their young",
@@ -177,7 +182,8 @@
     "Elephants: a herd of related females, led by an older female, looks after the calves together."
    ],
    "perspectives": [],
-   "art": "A row of animal families: two crows feeding chicks in a nest, a penguin father with an egg on his feet, a mugger crocodile with babies in her mouth, and jungle babblers feeding a chick together."
+   "art": "A row of animal families: two crows feeding chicks in a nest, a penguin father with an egg on his feet, a mugger crocodile with babies in her mouth, and jungle babblers feeding a chick together.",
+   "tier": "rec"
   },
   {
    "concept": "Why human children need so many helpers",
@@ -202,7 +208,8 @@
      "explanation": "A baby needs one main carer, usually the mother, above all others. Later studies found that most babies attach to several people."
     }
    ],
-   "art": "A baby being passed from a mother to a grandmother while an older sister holds out a toy."
+   "art": "A baby being passed from a mother to a grandmother while an older sister holds out a toy.",
+   "tier": "rec"
   }
  ],
  "agreed": [

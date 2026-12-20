@@ -156,7 +156,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away drawing of a child, a fish and a snake, each with their backbone shown in white, next to an earthworm with nothing inside but soft rings.",
-   "context": "This card explains the first idea of the unit: what a backbone is, and which animals have one."
+   "context": "This card explains the first idea of the unit: what a backbone is, and which animals have one.",
+   "tier": "req"
   },
   {
    "concept": "Most animals have no backbone",
@@ -170,7 +171,8 @@
    ],
    "perspectives": [],
    "art": "A big pie chart drawn as a cake: one thin slice with a fish, a bird and a cat, and the rest of the cake crowded with beetles, ants, worms, snails, spiders and crabs.",
-   "context": "This card explains the big surprise of the unit: animals with a backbone are only a small slice of all animals."
+   "context": "This card explains the big surprise of the unit: animals with a backbone are only a small slice of all animals.",
+   "tier": "req"
   },
   {
    "concept": "Bodies held firm by water: worms",
@@ -184,7 +186,8 @@
    ],
    "perspectives": [],
    "art": "A see-through earthworm in three pictures: the front part squeezed long and thin, then the back part pulled short and fat, with tiny bristles gripping the soil.",
-   "context": "This card explains how worms stay firm and move without bones. It goes with the Water Bones experiment."
+   "context": "This card explains how worms stay firm and move without bones. It goes with the Water Bones experiment.",
+   "tier": "req"
   },
   {
    "concept": "Shells: snails and other molluscs",
@@ -198,7 +201,8 @@
    ],
    "perspectives": [],
    "art": "A snail shell cut in half to show the spiral inside, with the soft snail and their mantle at the open edge adding a new white rim.",
-   "context": "This card explains how a snail gets their shell. The snail makes the shell, and the shell grows with the snail."
+   "context": "This card explains how a snail gets their shell. The snail makes the shell, and the shell grows with the snail.",
+   "tier": "req"
   },
   {
    "concept": "Armour on the outside: crabs, spiders and insects",
@@ -212,7 +216,8 @@
    ],
    "perspectives": [],
    "art": "A crab drawn half see-through: hard red armour outside, pale muscles inside pulling on the shell, and an empty old shell lying beside it.",
-   "context": "This card explains exoskeletons, the armour that crabs, spiders and insects wear on the outside."
+   "context": "This card explains exoskeletons, the armour that crabs, spiders and insects wear on the outside.",
+   "tier": "req"
   },
   {
    "concept": "Count the legs: insect, spider, crab or centipede?",
@@ -226,7 +231,8 @@
    ],
    "perspectives": [],
    "art": "Four animals in a row, ant, spider, crab and centipede, with their legs numbered and their body parts outlined in different colours.",
-   "context": "This card explains how to tell an insect, a spider, a crab and a centipede apart by counting legs and body parts."
+   "context": "This card explains how to tell an insect, a spider, a crab and a centipede apart by counting legs and body parts.",
+   "tier": "rec"
   },
   {
    "concept": "Starfish: five arms and a ring of nerves instead of a brain",
@@ -240,7 +246,8 @@
    ],
    "perspectives": [],
    "art": "A starfish turned over to show their mouth in the middle and rows of tiny tube feet along each arm, with one small arm growing back.",
-   "context": "This card explains starfish: animals with five matching arms, tube feet and a ring of nerves instead of a brain."
+   "context": "This card explains starfish: animals with five matching arms, tube feet and a ring of nerves instead of a brain.",
+   "tier": "opt"
   },
   {
    "concept": "Jellyfish: a body made mostly of water",
@@ -254,7 +261,8 @@
    ],
    "perspectives": [],
    "art": "A see-through jellyfish in blue water, their bell squeezing, tentacles trailing, with one tentacle zoomed in to show coiled stinging threads.",
-   "context": "This card explains jellyfish: soft animals made mostly of water, held up by the sea."
+   "context": "This card explains jellyfish: soft animals made mostly of water, held up by the sea.",
+   "tier": "opt"
   },
   {
    "concept": "'Invertebrate' is not one family",
@@ -268,7 +276,8 @@
    ],
    "perspectives": [],
    "art": "A simple branching tree: jellyfish on a low early branch, then a split, with worms, snails, insects, spiders and crabs on one side, and starfish, fish, birds and a child on the other.",
-   "context": "This card explains that 'animals without backbones' is not a real family. It is everything except one branch."
+   "context": "This card explains that 'animals without backbones' is not a real family. It is everything except one branch.",
+   "tier": "rec"
   },
   {
    "concept": "Why are most invertebrates small?",
@@ -295,7 +304,8 @@
     }
    ],
    "art": "A modern dragonfly next to the shadow of a giant ancient one with a 70 cm wingspan, and a school ruler drawn underneath for size.",
-   "context": "This card is about a question scientists still argue about: why most animals without backbones are small."
+   "context": "This card is about a question scientists still argue about: why most animals without backbones are small.",
+   "tier": "opt"
   },
   {
    "concept": "Shells, chalk and marble: invertebrates build the Earth",
@@ -309,7 +319,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away of the sea floor: living snails and corals at the top, old shells piling up below, then layers of pale rock, and at the bottom a block of white marble.",
-   "context": "This card explains how shells built by animals without backbones turn into rock over millions of years."
+   "context": "This card explains how shells built by animals without backbones turn into rock over millions of years.",
+   "tier": "opt"
   },
   {
    "concept": "Tiny and tough: tardigrades and the first animals",
@@ -323,7 +334,8 @@
    ],
    "perspectives": [],
    "art": "A plump, eight-legged tardigrade drawn huge on a moss leaf, with a small spacecraft and stars in a round window behind them.",
-   "context": "This card is about the first animals, which had no backbones, and the tardigrade, a tiny animal that survived in space."
+   "context": "This card is about the first animals, which had no backbones, and the tardigrade, a tiny animal that survived in space.",
+   "tier": "opt"
   },
   {
    "concept": "Which animal branched off first?",
@@ -346,7 +358,8 @@
     }
    ],
    "art": "A branching tree with a question mark at the very bottom, a sponge on one side and a rainbow-lit comb jelly on the other.",
-   "context": "This card is about an open argument: which animal group is the oldest branch of the family tree."
+   "context": "This card is about an open argument: which animal group is the oldest branch of the family tree.",
+   "tier": "opt"
   },
   {
    "concept": "Small animals feel, remember and decide",
@@ -369,7 +382,8 @@
     }
    ],
    "art": "A hermit crab peeking out of their shell, a child crouched at a kind distance, and a bee visiting a flower behind them.",
-   "context": "This card is about how small animals feel, remember and decide, and what scientists still argue about. It is why we handle small animals gently."
+   "context": "This card is about how small animals feel, remember and decide, and what scientists still argue about. It is why we handle small animals gently.",
+   "tier": "rec"
   }
  ],
  "agreed": [

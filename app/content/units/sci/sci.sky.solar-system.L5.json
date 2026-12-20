@@ -150,7 +150,8 @@
     "Ganymede and Titan are both wider than Mercury. But they go round Jupiter and Saturn, so they are satellites."
    ],
    "perspectives": [],
-   "art": "Three small pictures in a row: the Sun glowing, the Earth on a path round the Sun, and the Moon on a path round the Earth, each with an arrow showing what it goes round."
+   "art": "Three small pictures in a row: the Sun glowing, the Earth on a path round the Sun, and the Moon on a path round the Earth, each with an arrow showing what it goes round.",
+   "tier": "req"
   },
   {
    "concept": "The eight planets, and the Earth among them",
@@ -163,7 +164,8 @@
     "Distance from the Sun in astronomical units: Mercury 0.4, Venus 0.7, the Earth 1, Mars 1.5, Jupiter 5.2, Saturn 9.5, Uranus 19, Neptune 30."
    ],
    "perspectives": [],
-   "art": "The eight planets in a row in order from the Sun, drawn at the right sizes compared with each other, with the Earth marked by a small arrow."
+   "art": "The eight planets in a row in order from the Sun, drawn at the right sizes compared with each other, with the Earth marked by a small arrow.",
+   "tier": "req"
   },
   {
    "concept": "Satellites: natural ones and the ones people make",
@@ -176,7 +178,8 @@
     "The Chandrayaan-2 orbiter goes round the Moon. So it is a satellite of a satellite."
    ],
    "perspectives": [],
-   "art": "The Earth with the Moon far off on one side, and close to the Earth a space station and a satellite with a dish, each on its own ring."
+   "art": "The Earth with the Moon far off on one side, and close to the Earth a space station and a satellite with a dish, each on its own ring.",
+   "tier": "req"
   },
   {
    "concept": "Two worlds both go round their balance point",
@@ -189,7 +192,8 @@
     "The Sun and Jupiter: the balance point is about 46,000 kilometres above the Sun's surface."
    ],
    "perspectives": [],
-   "art": "A big ball and a small ball joined by a faint line, with a cross on the line close to the big ball, a small circle drawn round the cross for the big ball's path and a wide circle for the small ball's path."
+   "art": "A big ball and a small ball joined by a faint line, with a cross on the line close to the big ball, a small circle drawn round the cross for the big ball's path and a wide circle for the small ball's path.",
+   "tier": "rec"
   },
   {
    "concept": "What counts as a planet: the three tests of 2006",
@@ -211,7 +215,8 @@
      "explanation": "A planet should be judged by what it is, not by where it is. Pluto is round and has mountains, glaciers, air and five moons. Any world heavy enough to be round should be called a planet, even if that gives more than a hundred planets."
     }
    ],
-   "art": "Three tick-boxes labelled 'goes round the Sun', 'is round' and 'has cleared its path', with the Earth getting three ticks and Pluto getting two ticks and a cross."
+   "art": "Three tick-boxes labelled 'goes round the Sun', 'is round' and 'has cleared its path', with the Earth getting three ticks and Pluto getting two ticks and a cross.",
+   "tier": "req"
   },
   {
    "concept": "Dwarf planets and small bodies",
@@ -224,7 +229,8 @@
     "In between: Vesta, at 525 kilometres wide, is nearly round but not quite."
    ],
    "perspectives": [],
-   "art": "A row of bodies from small to large: a tiny lumpy Eros, a potato-shaped Phobos, a nearly round Vesta, then round Ceres and round Pluto."
+   "art": "A row of bodies from small to large: a tiny lumpy Eros, a potato-shaped Phobos, a nearly round Vesta, then round Ceres and round Pluto.",
+   "tier": "rec"
   },
   {
    "concept": "A true model uses one scale for sizes and distances",
@@ -237,7 +243,8 @@
     "The nearest star after the Sun is about 50,000 kilometres away on this scale. That is further than the distance once round the real Earth."
    ],
    "perspectives": [],
-   "art": "A long straight street seen from above with a person-sized yellow ball at one end and a tiny marble near the other end, the distance between them marked 190 metres."
+   "art": "A long straight street seen from above with a person-sized yellow ball at one end and a tiny marble near the other end, the distance between them marked 190 metres.",
+   "tier": "req"
   },
   {
    "concept": "A ball twice as wide holds eight times as much",
@@ -250,7 +257,8 @@
     "Jupiter, about 11 times as wide as the Earth: about 1,300 times the volume."
    ],
    "perspectives": [],
-   "art": "A small ball, a ball twice as wide and a ball three times as wide in a row, with 1, 8 and 27 small balls stacked under them."
+   "art": "A small ball, a ball twice as wide and a ball three times as wide in a row, with 1, 8 and 27 small balls stacked under them.",
+   "tier": "rec"
   },
   {
    "concept": "Almost all the mass of the solar system is in the Sun",
@@ -263,7 +271,8 @@
     "Jupiter has about two and a half times the mass of all the other planets put together."
    ],
    "perspectives": [],
-   "art": "A large heap of rice on a steel plate labelled 'the Sun', with one single grain set apart labelled 'Jupiter' and a few broken bits labelled 'everything else'."
+   "art": "A large heap of rice on a steel plate labelled 'the Sun', with one single grain set apart labelled 'Jupiter' and a few broken bits labelled 'everything else'.",
+   "tier": "rec"
   },
   {
    "concept": "The Earth and the Moon: a planet with an unusually large satellite",
@@ -285,7 +294,8 @@
      "explanation": "Moon rock is almost too much like Earth rock for a simple crash. Newer ideas include a much harder crash, or several smaller ones. Nobody saw it happen, so the evidence is still being weighed."
     }
    ],
-   "art": "The Earth and the Moon drawn at the right sizes and the right distance apart across a wide page, with 30 faint Earth-sized circles filling the gap between them."
+   "art": "The Earth and the Moon drawn at the right sizes and the right distance apart across a wide page, with 30 faint Earth-sized circles filling the gap between them.",
+   "tier": "opt"
   },
   {
    "concept": "Where does the solar system end?",
@@ -307,7 +317,8 @@
      "explanation": "The solar system is everything the Sun's gravity holds. By that measure Voyager 1 is still deep inside it. It will need about 300 years to reach the Oort cloud."
     }
    ],
-   "art": "The Sun and planets as a tiny dot inside a bubble, the bubble inside a huge round shell of small icy dots, with a small spacecraft between the bubble and the shell."
+   "art": "The Sun and planets as a tiny dot inside a bubble, the bubble inside a huge round shell of small icy dots, with a small spacecraft between the bubble and the shell.",
+   "tier": "rec"
   },
   {
    "concept": "A wobbling star gives away hidden planets",
@@ -320,7 +331,8 @@
     "A heavier planet, or one closer to its star, makes a wobble that is easier to measure."
    ],
    "perspectives": [],
-   "art": "A star drawn three times in slightly different places along a tiny circle, with a faint small planet on the far side of a much wider circle."
+   "art": "A star drawn three times in slightly different places along a tiny circle, with a faint small planet on the far side of a much wider circle.",
+   "tier": "opt"
   },
   {
    "concept": "The Earth's two movements and its tilt",
@@ -334,7 +346,8 @@
     "Guide: a sailor or traveller in the north who finds the Pole Star on a clear night knows which way is north."
    ],
    "perspectives": [],
-   "art": "The Earth at four places on its path round the Sun, with its axis leaning the same way each time, and the Sun's light falling more on the northern half at one place and on the southern half at the opposite place."
+   "art": "The Earth at four places on its path round the Sun, with its axis leaning the same way each time, and the Sun's light falling more on the northern half at one place and on the southern half at the opposite place.",
+   "tier": "rec"
   }
  ],
  "agreed": [

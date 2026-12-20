@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "How charge behaves is measured very exactly, and all scientists agree on it. Why charge exists at all is an open question.",
    "art": "A plastic pen held above small paper bits, with a few bits lifting towards it, and a child watching.",
-   "context": "This card says what electric charge is, using things a child has felt. Every later card about the atom uses it."
+   "context": "This card says what electric charge is, using things a child has felt. Every later card about the atom uses it.",
+   "tier": "req"
   },
   {
    "concept": "There are two kinds of charge: the same kinds push apart, and different kinds pull together",
@@ -62,7 +63,8 @@
     }
    ],
    "art": "Two balloons hanging on threads and swinging apart, and a third balloon lifting a child's hair towards it.",
-   "context": "This card gives the two kinds of charge and the rule for push and pull. The rule explains what holds an atom together."
+   "context": "This card gives the two kinds of charge and the rule for push and pull. The rule explains what holds an atom together.",
+   "tier": "req"
   },
   {
    "concept": "Everything is made of atoms, and every atom is built from three kinds of piece",
@@ -77,7 +79,8 @@
    "perspectives": [],
    "one_view": "That atoms are built from protons, neutrons and electrons has been tested since 1932, and no other account is in use. Older ideas about the smallest pieces come in the card on counting.",
    "art": "A simple atom drawn as a small centre of red and white beads with a soft cloud of black dots around it, each kind labelled with its charge.",
-   "context": "This card names the three pieces of an atom and says which charge each carries."
+   "context": "This card names the three pieces of an atom and says which charge each carries.",
+   "tier": "req"
   },
   {
    "concept": "Atoms differ only in how many of each piece they hold, and the count of protons names the atom",
@@ -108,7 +111,8 @@
     }
    ],
    "art": "A child's bead model of carbon beside one of oxygen, drawn with the same three colours of bead in different numbers.",
-   "context": "This card shows that every atom is a different count of the same three pieces. It also gives older views of the smallest pieces."
+   "context": "This card shows that every atom is a different count of the same three pieces. It also gives older views of the smallest pieces.",
+   "tier": "req"
   },
   {
    "concept": "Charge comes in a smallest amount, so counting charge is counting electrons and protons",
@@ -135,7 +139,8 @@
     }
    ],
    "art": "A tiny oil drop floating between two metal plates, with five small minus signs drawn on it.",
-   "context": "This card shows that charge cannot be divided without end. It comes in whole amounts, one for each electron or proton."
+   "context": "This card shows that charge cannot be divided without end. It comes in whole amounts, one for each electron or proton.",
+   "tier": "rec"
   },
   {
    "concept": "A whole atom is neutral because its counts match, and an atom that gains or loses an electron is an ion",
@@ -150,7 +155,8 @@
    "perspectives": [],
    "one_view": "Counting charges to tell atoms from ions is agreed throughout chemistry and physics. How shared and moved electrons join atoms is told in the lesson on molecules.",
    "art": "A sodium atom with eleven red beads in its centre and eleven black beads round it, beside a sodium ion with one black bead moved away.",
-   "context": "This card shows why whole atoms have no charge, and what an ion is."
+   "context": "This card shows why whole atoms have no charge, and what an ion is.",
+   "tier": "req"
   },
   {
    "concept": "Almost all the weight of an atom sits in the nucleus, because a proton is about 1,836 times as heavy as an electron",
@@ -165,7 +171,8 @@
    "perspectives": [],
    "one_view": "These masses are measured to many digits. What mass finally is remains open, and the Class 4 lesson 'Inside the atom' explains why most of a proton's mass is energy.",
    "art": "A seesaw with one heavy red bead on one end and a great pile of tiny black beads on the other, perfectly balanced.",
-   "context": "This card says where the weight of an atom is, and why."
+   "context": "This card says where the weight of an atom is, and why.",
+   "tier": "req"
   },
   {
    "concept": "The nucleus is about 1 lakh times narrower than its atom: a hair across a hall",
@@ -180,7 +187,8 @@
    "perspectives": [],
    "one_view": "The ratio comes from measured sizes, so only one reading exists. Whether the rest of the atom should be called 'empty' is a real question, taken up in the cards on fields.",
    "art": "A long hall drawn in plan, with a faint cloud of dots filling it and a single hair-thin speck in the middle marked 'proton, 0.08 millimetre'.",
-   "context": "This card compares the width of an atom with the width of its nucleus, in a picture a ruler can check."
+   "context": "This card compares the width of an atom with the width of its nucleus, in a picture a ruler can check.",
+   "tier": "rec"
   },
   {
    "concept": "Room shrinks much faster than width, so the nucleus fills about one part in 10 crore crore of its atom",
@@ -195,7 +203,8 @@
    "perspectives": [],
    "one_view": "This is arithmetic done on measured sizes, so only one honest reading exists.",
    "art": "A one-metre box with a tiny dot in the middle, beside a sugar cube cut into 1,000 tiny cubes.",
-   "context": "This card turns the width of the nucleus into the room it takes up, using a cube sum."
+   "context": "This card turns the width of the nucleus into the room it takes up, using a cube sum.",
+   "tier": "opt"
   },
   {
    "concept": "Your hand does not sink into a table, because electrons push back and cannot be crowded together",
@@ -210,7 +219,8 @@
    "perspectives": [],
    "one_view": "That electrons resist being pressed together is tested and agreed. What the word 'touch' should mean, when nothing ever meets, is left to the big questions.",
    "art": "A fingertip pressing on a table top, with a close-up circle showing two fuzzy electron clouds facing each other and small arrows pushing them apart.",
-   "context": "This card answers a puzzle the sizes raise: why things made of nearly empty atoms feel solid."
+   "context": "This card answers a puzzle the sizes raise: why things made of nearly empty atoms feel solid.",
+   "tier": "req"
   },
   {
    "concept": "The space around a charge is not idle: a field fills it",
@@ -237,7 +247,8 @@
     }
    ],
    "art": "A charged pen with faint lines spreading out from it in all directions, thick near the pen and thin far away, and bits of paper lying along the lines.",
-   "context": "This card explains what a field is, so that the 'empty' part of an atom can be looked at again."
+   "context": "This card explains what a field is, so that the 'empty' part of an atom can be looked at again.",
+   "tier": "req"
   },
   {
    "concept": "Is the field inside an atom perfectly still? A test on hydrogen in 1947 said no",
@@ -264,7 +275,8 @@
     }
    ],
    "art": "A hydrogen atom drawn as a small red speck in the middle, a soft cloud around it, and faint wavy lines of field crossing the whole picture.",
-   "context": "This card gives one measured clue about what the empty part of an atom holds, and the ways physicists read it."
+   "context": "This card gives one measured clue about what the empty part of an atom holds, and the ways physicists read it.",
+   "tier": "opt"
   },
   {
    "concept": "Squeeze the empty room out of atoms and you get a white dwarf or a neutron star",
@@ -291,7 +303,8 @@
     }
    ],
    "art": "A teaspoon on a kitchen table, with the small dark pearl of a neutron star on it and a tiny city shown beside the pearl for scale.",
-   "context": "This card shows what happens when gravity removes the empty room of atoms, and who first worked it out."
+   "context": "This card shows what happens when gravity removes the empty room of atoms, and who first worked it out.",
+   "tier": "opt"
   },
   {
    "concept": "Atoms with the same protons and different numbers of neutrons are isotopes, and they behave alike",
@@ -314,7 +327,8 @@
     }
    ],
    "art": "Three carbon atoms in a row, each with six red beads, and six, seven and eight white beads, labelled carbon-12, carbon-13 and carbon-14.",
-   "context": "This card shows what happens to an atom when only the number of neutrons changes."
+   "context": "This card shows what happens to an atom when only the number of neutrons changes.",
+   "tier": "rec"
   },
   {
    "concept": "Protons push each other apart, so a stronger pull must hold the nucleus together",
@@ -341,7 +355,8 @@
     }
    ],
    "art": "Two red beads with small arrows pushing them apart, held together by thick short bands that also wrap two white beads beside them.",
-   "context": "This card asks why a nucleus full of protons holds together, and names the force that does it."
+   "context": "This card asks why a nucleus full of protons holds together, and names the force that does it.",
+   "tier": "opt"
   },
   {
    "concept": "A nucleus weighs less than the pieces it is made of, and the missing mass left as energy",
@@ -364,7 +379,8 @@
     }
    ],
    "art": "A balance with four loose beads on one pan and the same four beads tied into a single small ball on the other pan, which is tipping slightly lighter.",
-   "context": "This card shows how a sum of masses reveals the energy that holds a nucleus together."
+   "context": "This card shows how a sum of masses reveals the energy that holds a nucleus together.",
+   "tier": "opt"
   },
   {
    "concept": "A neutron by itself changes into a proton in about 15 minutes, though inside many nuclei it lasts and lasts",
@@ -391,7 +407,8 @@
     }
    ],
    "art": "A single white bead alone on a table, with an arrow showing it turning into a red bead while a tiny black bead and a faint neutrino fly away.",
-   "context": "This card shows that how long a neutron lasts depends on where the neutron is."
+   "context": "This card shows that how long a neutron lasts depends on where the neutron is.",
+   "tier": "opt"
   },
   {
    "concept": "Protons and neutrons are themselves made of smaller pieces called quarks",
@@ -418,7 +435,11 @@
     }
    ],
    "art": "A red bead made of three small beads, two marked up and one marked down, beside a white bead made of one up and two downs.",
-   "context": "This card gives the pieces inside protons and neutrons, and shows that their charges add up correctly."
+   "context": "This card gives the pieces inside protons and neutrons, and shows that their charges add up correctly.",
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   },
   {
    "concept": "A neutron becomes a proton when one down quark turns into an up quark",
@@ -441,7 +462,11 @@
     }
    ],
    "art": "A white bead of one up and two down beads, with an arrow flipping one down bead to up, and a tiny black bead and a faint neutrino leaving.",
-   "context": "This card shows what really changes when a neutron turns into a proton."
+   "context": "This card shows what really changes when a neutron turns into a proton.",
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "Quarks group in other ways too: in pairs, and since 2015 in fives",
@@ -464,7 +489,8 @@
     }
    ],
    "art": "Five small quark beads drawn in a tight bag on the left, and a three-bead clump touching a two-bead clump on the right, with a question mark between them.",
-   "context": "This card shows that three quarks in a proton is one pattern among several, and tells where physicists disagree."
+   "context": "This card shows that three quarks in a proton is one pattern among several, and tells where physicists disagree.",
+   "tier": "opt"
   },
   {
    "concept": "A proton has no sharp edge, so its size is the number you get from a bounce test",
@@ -487,7 +513,8 @@
     }
    ],
    "art": "A soft round cloud of red dots, thick in the middle and fading outwards, with a few small arrows showing electrons bouncing off it at different angles.",
-   "context": "This card says what 'the size of a proton' means when a proton has no sharp edge."
+   "context": "This card says what 'the size of a proton' means when a proton has no sharp edge.",
+   "tier": "opt"
   },
   {
    "concept": "No proton has ever been seen to fall apart, and the search sets a limit with 34 zeros",
@@ -514,7 +541,11 @@
     }
    ],
    "art": "A huge water tank deep under a mountain, lined with round light sensors, with a tiny question mark in the middle of the water.",
-   "context": "This card says how long protons last, how that is measured, and what physicists argue about."
+   "context": "This card says how long protons last, how that is measured, and what physicists argue about.",
+   "tier": "opt",
+   "quiz": [
+    3
+   ]
   },
   {
    "concept": "The same pieces give the same colours everywhere, and that lets us read the stars",
@@ -541,7 +572,8 @@
     }
    ],
    "art": "A rainbow strip with a few dark lines, a star at one end and a hydrogen lamp at the other, with arrows joining matching lines.",
-   "context": "This card shows how identical, counted pieces let people on Earth read what the stars are made of."
+   "context": "This card shows how identical, counted pieces let people on Earth read what the stars are made of.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -2661,7 +2693,8 @@
    ],
    "a": 3,
    "why": "The heavy pieces, the protons and neutrons, are in the nucleus. An electron is far lighter. The cloud sets the width, and the nucleus sets the weight.",
-   "outcome": 1
+   "outcome": 1,
+   "card": 22
   },
   {
    "t": "mcq",
@@ -2739,7 +2772,8 @@
    ],
    "a": 1,
    "why": "One up and two down give +2 −1 −1, which is 0 thirds. Two up and one down give +3 thirds, which is a whole amount. Three down give −3 thirds. Three up give +6 thirds.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 18
   },
   {
    "t": "mcq",
@@ -2752,7 +2786,8 @@
    ],
    "a": 0,
    "why": "One down quark becomes an up quark. The electron that leaves is made at the moment of the change, and was not there before.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 19
   },
   {
    "t": "mcq",

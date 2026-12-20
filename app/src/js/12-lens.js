@@ -57,6 +57,15 @@ function uwLens(day = dayNo) {
       (k) => lensLeft().some((x) => at(x) === k),
     ),
     [L, m] = lensLeft().find((x) => at(x) === key) || [];
+  const J = L && jnyOf(L.k),
+    nx = J && jnyNext(J);
+  if (nx)
+    return uwTried(
+      "k-warm",
+      `data-act="jnygo" data-k="${L.k}" data-s="${nx.id}"`,
+      `<span class="eyebrow">Learn through ${esc(L.name.toLowerCase())} · session ${J.sessions.indexOf(nx) + 1} of ${J.sessions.length}</span><b>${esc(nx.title)}</b><span class="sm muted">${esc(nx.question)}</span>`,
+      lensKey(L, m),
+    );
   return L
     ? uwTried(
         "k-warm",
@@ -68,6 +77,7 @@ function uwLens(day = dayNo) {
 }
 // one lens: each moment is a short card that says what to notice; tapping it opens why, something to try, and the unit
 function lensView() {
+  if (jnyOf(ui.sheet.k)) return jnyView(jnyOf(ui.sheet.k));
   const L = lensAll().find((x) => x.k === ui.sheet.k),
     M = L.moments.filter((m) => !triedSt().no[lensKey(L, m)]),
     n = M.filter((m) => triedDone(lensKey(L, m))).length;
@@ -86,7 +96,7 @@ Object.assign(ACT, {
   lens(b) {
     const L0 = lensAll().find((x) => x.k === b.dataset.k),
       m0 = L0?.moments[+b.dataset.m];
-    if (L0 && m0) {
+    if (L0 && m0 && !jnyOf(L0.k)) {
       beganSt()[lensKey(L0, m0)] ||= today;
       save();
     }

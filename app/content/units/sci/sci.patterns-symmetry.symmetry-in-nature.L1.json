@@ -69,7 +69,8 @@
     }
    ],
    "context": "This card says what symmetry means. You looked for it in the Leaf Look and the Mirror Test.",
-   "art": "Four pictures in a row: a butterfly, a spoon and the letter A, each with a dotted line down the middle, and a chappal with a question mark."
+   "art": "Four pictures in a row: a butterfly, a spoon and the letter A, each with a dotted line down the middle, and a chappal with a question mark.",
+   "tier": "req"
   },
   {
    "concept": "Why a mirror shows the other half",
@@ -92,7 +93,8 @@
     }
    ],
    "context": "This card says why the Mirror Test works. Read it after you have done the test.",
-   "art": "A hand mirror standing upright on the middle of a letter A, showing a whole A, beside a mirror on a letter F showing a strange new shape."
+   "art": "A hand mirror standing upright on the middle of a letter A, showing a whole A, beside a mirror on a letter F showing a strange new shape.",
+   "tier": "req"
   },
   {
    "concept": "Why butterflies, fish and people have two matching sides",
@@ -115,7 +117,8 @@
     }
    ],
    "context": "This card says why so many living beings have two matching sides.",
-   "art": "A butterfly flying straight towards a hibiscus flower, a fish swimming with a fin on each side, and a child walking along a straight line on the floor."
+   "art": "A butterfly flying straight towards a hibiscus flower, a fish swimming with a fin on each side, and a child walking along a straight line on the floor.",
+   "tier": "rec"
   },
   {
    "concept": "Nearly, never exactly",
@@ -138,7 +141,8 @@
     }
    ],
    "context": "This card is about the surprise in the Mirror Test, when the mirror face did not quite look like the real person.",
-   "art": "A photo of a smiling woman's face, and beside it two mirror-made faces, one a little wider and one a little narrower, both looking almost like her."
+   "art": "A photo of a smiling woman's face, and beside it two mirror-made faces, one a little wider and one a little narrower, both looking almost like her.",
+   "tier": "rec"
   }
  ],
  "agreed": [

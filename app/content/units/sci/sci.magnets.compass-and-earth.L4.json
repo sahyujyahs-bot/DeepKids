@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "This is an observation anyone can repeat, and it comes out the same everywhere except very close to the Earth's magnetic poles.",
    "art": "A bar magnet hanging level from a thread tied to a ruler between two piles of books, with a dotted line on the table marked N and S.",
-   "context": "This card gives the basic observation the whole lesson explains: a free magnet always finds the same line."
+   "context": "This card gives the basic observation the whole lesson explains: a free magnet always finds the same line.",
+   "tier": "req"
   },
   {
    "concept": "A compass is a small, light magnet with almost no friction holding it",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "This describes how the instrument is made. The ideas about why the needle turns come in later cards.",
    "art": "A cut-away pocket compass showing the needle balanced on a pin, with the north end coloured red and a direction card beneath.",
-   "context": "This card says what a compass is and why its needle must be light and free."
+   "context": "This card says what a compass is and why its needle must be light and free.",
+   "tier": "req"
   },
   {
    "concept": "You can make a compass by stroking a needle with a magnet and floating it",
@@ -66,7 +68,8 @@
    "perspectives": [],
    "one_view": "This is a method, and it works the same way for anyone who follows the steps.",
    "art": "Three step pictures: a magnet stroking a needle in one direction with a curved return arrow in the air, the needle laid on a small leaf, and the leaf floating in the centre of a bowl.",
-   "context": "This card gives the method for making a needle compass at home."
+   "context": "This card gives the method for making a needle compass at home.",
+   "tier": "req"
   },
   {
    "concept": "People in China floated magnetised needles about a thousand years ago",
@@ -93,7 +96,8 @@
     }
    ],
    "art": "A scholar's desk in old China with a needle hanging from a silk thread over a marked board, and a lodestone beside it.",
-   "context": "This card tells who first made needle compasses and how we know."
+   "context": "This card tells who first made needle compasses and how we know.",
+   "tier": "opt"
   },
   {
    "concept": "The Earth's magnetism is very weak, about a hundred times weaker than a fridge magnet's",
@@ -108,7 +112,8 @@
    "perspectives": [],
    "one_view": "The strength of the Earth's field is measured every day at observatories, including one at Alibag in Maharashtra, and the numbers are agreed.",
    "art": "Two needles on floats: one next to a fridge magnet with a thick arrow, one alone in a bowl with a thin arrow, each arrow labelled with how strong the field is.",
-   "context": "This card says how weak the Earth's field is, which explains why the needle must float."
+   "context": "This card says how weak the Earth's field is, which explains why the needle must float.",
+   "tier": "req"
   },
   {
    "concept": "The Earth turns the needle but does not drag it north",
@@ -131,7 +136,8 @@
     }
    ],
    "art": "A floating needle seen from above with two equal arrows, one on the north end pointing north and one on the south end pointing south, and a curved arrow showing the turn.",
-   "context": "This card separates turning from pulling, and shows that the Earth only turns the needle."
+   "context": "This card separates turning from pulling, and shows that the Earth only turns the needle.",
+   "tier": "req"
   },
   {
    "concept": "A compass shows all the magnetism at its own spot, so iron, magnets and currents nearby fool it",
@@ -155,7 +161,8 @@
     }
    ],
    "art": "A floating needle in a bowl with a spoon, a phone and a pair of scissors placed around it, each with a small arrow showing how it tugs the needle off line.",
-   "context": "This card shows what fools a compass, and why: the needle reads everything magnetic at its own spot."
+   "context": "This card shows what fools a compass, and why: the needle reads everything magnetic at its own spot.",
+   "tier": "req"
   },
   {
    "concept": "The magnetic pole in the Arctic is, by a magnet's own rules, a south pole",
@@ -169,7 +176,8 @@
    "perspectives": [],
    "one_view": "This is a matter of naming. Scientists agree on the physics and keep the old names because changing them would cause more confusion.",
    "art": "A globe with a bar magnet drawn inside, the magnet's S end near the Arctic and N end near the Antarctic, and a compass needle outside with its N end pointing up towards the S.",
-   "context": "This card clears up why the north pole of a needle points to a place called the North Magnetic Pole."
+   "context": "This card clears up why the north pole of a needle points to a place called the North Magnetic Pole.",
+   "tier": "opt"
   },
   {
    "concept": "The Earth's field has the shape of the field of a huge bar magnet, tilted about 10 degrees",
@@ -192,7 +200,8 @@
     }
    ],
    "art": "The Earth with curved field lines looping from near the south geographic pole to near the north, a faint tilted bar magnet inside, and the spin axis drawn as a separate straight line.",
-   "context": "This card gives the overall shape of the Earth's magnetic field."
+   "context": "This card gives the overall shape of the Earth's magnetic field.",
+   "tier": "opt"
   },
   {
    "concept": "There is no bar magnet inside the Earth: the field comes from moving liquid iron",
@@ -215,7 +224,8 @@
     }
    ],
    "art": "The Earth cut open to show the solid inner core, the liquid outer core with spiral arrows of flowing iron, and field lines rising from it.",
-   "context": "This card explains what makes the Earth's field, and why a solid magnet inside is impossible."
+   "context": "This card explains what makes the Earth's field, and why a solid magnet inside is impossible.",
+   "tier": "req"
   },
   {
    "concept": "Magnetic north is not true north, and the gap between them changes from place to place",
@@ -238,7 +248,8 @@
     }
    ],
    "art": "A map of India with a child's position marked and two arrows from it, one to the geographic North Pole and one a few degrees aside to the magnetic pole, with the small angle between them shaded.",
-   "context": "This card separates magnetic north from true north and names the angle between them."
+   "context": "This card separates magnetic north from true north and names the angle between them.",
+   "tier": "rec"
   },
   {
    "concept": "The field also points into the ground, and the angle of that dip depends on where you are",
@@ -258,7 +269,8 @@
    ],
    "art": "A side view of the Earth with field lines, and three small dip needles on the surface: level at the southern tip of India, slanting in northern India and pointing straight down near the Arctic.",
    "context": "This card adds the up-and-down direction of the field, which a flat compass hides.",
-   "one_view": "Dip is measured by instruments at observatories, and the numbers are agreed. The line where dip is zero moves slowly as the field changes."
+   "one_view": "Dip is measured by instruments at observatories, and the numbers are agreed. The line where dip is zero moves slowly as the field changes.",
+   "tier": "rec"
   },
   {
    "concept": "Rocks keep a record of the field from the day they cooled",
@@ -273,7 +285,8 @@
    "perspectives": [],
    "one_view": "The method has been checked against lava flows of known date and place, and scientists across the world use it in the same way.",
    "art": "Two panels: glowing lava with tiny grains pointing every way, then the same lava cold and grey with every grain's arrow lined up with a field line.",
-   "context": "This card explains how rocks record the Earth's magnetic field, which the next card depends on."
+   "context": "This card explains how rocks record the Earth's magnetic field, which the next card depends on.",
+   "tier": "rec"
   },
   {
    "concept": "The Earth's field has flipped many times, so that a compass would have pointed south",
@@ -299,7 +312,8 @@
     }
    ],
    "art": "A cliff made of stacked lava flows, each with an arrow, the arrows pointing north in the top layers and south in lower ones, and beside it a strip of sea floor with matching stripes either side of a ridge.",
-   "context": "This card tells what the rock record shows: the Earth's magnetic poles have swapped many times."
+   "context": "This card tells what the rock record shows: the Earth's magnetic poles have swapped many times.",
+   "tier": "rec"
   },
   {
    "concept": "Is the next flip on its way? Scientists disagree",
@@ -321,7 +335,8 @@
     }
    ],
    "art": "A world map shaded by field strength with a pale patch over the South Atlantic, and a line graph beside it sloping gently down from the 1830s to today, ending in a question mark.",
-   "context": "This card gives both sides of a live debate about whether the Earth's field is heading for a reversal."
+   "context": "This card gives both sides of a live debate about whether the Earth's field is heading for a reversal.",
+   "tier": "opt"
   },
   {
    "concept": "Some bacteria carry a chain of tiny magnets and are turned by the Earth's field as a needle is",
@@ -344,7 +359,8 @@
     }
    ],
    "art": "A single rod-shaped bacterium with a whip-like tail and a neat chain of dark crystals inside, lined up along a slanting field line that leads down into mud.",
-   "context": "This card shows the smallest living compass: bacteria who carry a chain of magnetic crystals."
+   "context": "This card shows the smallest living compass: bacteria who carry a chain of magnetic crystals.",
+   "tier": "rec"
   },
   {
    "concept": "Birds and sea turtles sense the Earth's field, and how they do it is still argued over",
@@ -375,7 +391,8 @@
     }
    ],
    "art": "A robin perched in a round cage ringed by wire coils, a small turtle in a round tank with the same coils, and between them two question-mark bubbles: an eye and a tiny crystal.",
-   "context": "This card gives the evidence that birds and turtles sense the Earth's field, and the two competing ideas for how."
+   "context": "This card gives the evidence that birds and turtles sense the Earth's field, and the two competing ideas for how.",
+   "tier": "rec"
   },
   {
    "concept": "Does the Earth's field protect the air and life? Partly, and how much is debated",
@@ -397,7 +414,8 @@
     }
    ],
    "art": "The Earth with its field drawn as a long teardrop shape, streams of particles from the Sun bending round it, and green rings of aurora round both magnetic poles.",
-   "context": "This card looks at the common claim that the Earth's field is a shield for life, and gives the evidence on both sides."
+   "context": "This card looks at the common claim that the Earth's field is a shield for life, and gives the evidence on both sides.",
+   "tier": "opt"
   },
   {
    "concept": "What is a magnetic field? Science can map it and use it, and cannot say what it is made of",
@@ -423,7 +441,8 @@
     }
    ],
    "art": "A floating needle in a bowl with faint curved lines passing through the whole room, the walls and the child, and a question mark where the lines pass through empty air.",
-   "context": "This card says plainly where the science of magnetism runs out: nobody can say what a field finally is."
+   "context": "This card says plainly where the science of magnetism runs out: nobody can say what a field finally is.",
+   "tier": "opt"
   }
  ],
  "agreed": [

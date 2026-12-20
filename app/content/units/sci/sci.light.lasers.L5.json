@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "Both kinds of emission have been measured many times, and every laser depends on them.",
    "art": "Two small panels: an excited atom sending a wavy arrow off in a random direction, and an excited atom with one wave arriving and two matching waves leaving side by side.",
-   "context": "This card recalls the two ways an excited atom gives out light. The whole lesson builds on the second way."
+   "context": "This card recalls the two ways an excited atom gives out light. The whole lesson builds on the second way.",
+   "tier": "req"
   },
   {
    "concept": "The same wave that sets off an excited atom is swallowed by an unexcited one",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "The balance between absorption and stimulated emission is measured physics with no competing account.",
    "art": "A wave crossing two boxes of atoms: in the first box most atoms are low and the wave shrinks, and in the second most atoms are high and the wave grows.",
-   "context": "This card shows why light normally fades in matter, and what head count of atoms is needed to make it grow."
+   "context": "This card shows why light normally fades in matter, and what head count of atoms is needed to make it grow.",
+   "tier": "req"
   },
   {
    "concept": "With only two levels, pumping harder can never win",
@@ -64,7 +66,8 @@
    "perspectives": [],
    "one_view": "That two levels cannot be inverted by steady light follows directly from the equal chances of absorption and stimulated emission.",
    "art": "A two-step ladder with ten atoms, five on each step, and a bright lamp shining on them with equal arrows going up and down.",
-   "context": "This card shows the obstacle that held lasers back: with two levels, the pump undoes its own work."
+   "context": "This card shows the obstacle that held lasers back: with two levels, the pump undoes its own work.",
+   "tier": "req"
   },
   {
    "concept": "A third, waiting level solves it: pump to one step, and collect on another",
@@ -79,7 +82,8 @@
    "perspectives": [],
    "one_view": "Three-level and four-level pumping are standard, tested designs used in almost every laser.",
    "art": "A three-step ladder: a thick arrow labelled 'pump' from bottom to top, a short quick arrow from top to a middle step crowded with atoms, and a red wavy arrow from the middle step to the bottom.",
-   "context": "This card gives the trick that makes lasers possible: a separate waiting level that the pump cannot empty."
+   "context": "This card gives the trick that makes lasers possible: a separate waiting level that the pump cannot empty.",
+   "tier": "req"
   },
   {
    "concept": "The maser came first, and used microwaves from ammonia molecules",
@@ -94,7 +98,8 @@
    "perspectives": [],
    "one_view": "The dates and the working of the ammonia maser are well recorded.",
    "art": "A stream of small molecules passing between four charged rods, with the upper-level molecules steered into a metal box and the others fanning away, and a smooth wave leaving the box.",
-   "context": "This card tells how the first stimulated-emission device worked: by sorting molecules, with microwaves and not light."
+   "context": "This card tells how the first stimulated-emission device worked: by sorting molecules, with microwaves and not light.",
+   "tier": "rec"
   },
   {
    "concept": "Masers became the world's steadiest clocks and most sensitive radio ears",
@@ -109,7 +114,8 @@
    "perspectives": [],
    "one_view": "These uses are engineering in daily service.",
    "art": "A navigation satellite above the Earth with a small clock face on it, and on the ground three radio dishes on different continents, each with a small clock box beside it.",
-   "context": "This card shows what masers are for: keeping time and hearing very faint radio signals."
+   "context": "This card shows what masers are for: keeping time and hearing very faint radio signals.",
+   "tier": "opt"
   },
   {
    "concept": "The first laser used a ruby, a flash lamp and the three-level trick",
@@ -124,7 +130,8 @@
    "perspectives": [],
    "one_view": "The ruby laser's working is agreed. Who deserves credit for inventing the laser is disputed, and the first lasers lesson gives the three answers.",
    "art": "A small pink rod with shiny ends inside a spiral glass flash lamp, with green arrows going from the lamp into the rod and a thin red beam leaving one end.",
-   "context": "This card shows the three-level idea at work in the first laser, and why light was harder than microwaves."
+   "context": "This card shows the three-level idea at work in the first laser, and why light was harder than microwaves.",
+   "tier": "req"
   },
   {
    "concept": "The space between the two mirrors chooses which waves build up",
@@ -139,7 +146,8 @@
    "perspectives": [],
    "one_view": "Standing waves between two ends are measured on strings, in air columns and in laser cavities, and the rule of whole half-waves holds for all.",
    "art": "A tube with a mirror at each end and a wave standing between them in neat loops, and below it a rope tied to a door handle standing in three loops.",
-   "context": "This card explains the second job of a laser's mirrors: they keep only the waves that fit the gap."
+   "context": "This card explains the second job of a laser's mirrors: they keep only the waves that fit the gap.",
+   "tier": "req"
   },
   {
    "concept": "What a laser is made of sets its wavelength, so there are many kinds",
@@ -154,7 +162,8 @@
    "perspectives": [],
    "one_view": "The wavelengths of these lasers are measured and listed, and follow from the energy levels of each medium.",
    "art": "A ruler of wavelengths from ultraviolet to infrared with four small lasers placed along it: excimer at 193, helium-neon at 633, neodymium at 1,064 and carbon dioxide at 10,600 nanometres.",
-   "context": "This card shows why lasers come in many kinds: the material inside decides the wavelength."
+   "context": "This card shows why lasers come in many kinds: the material inside decides the wavelength.",
+   "tier": "req"
   },
   {
    "concept": "The most common laser is a chip smaller than a grain of salt",
@@ -169,7 +178,8 @@
    "perspectives": [],
    "one_view": "Diode lasers are made in the crores each year, and how they work is settled.",
    "art": "A fingertip with a grain of salt and a tiny dark chip beside it, and a magnified view of the chip with a current arrow going in and a small beam leaving its edge.",
-   "context": "This card introduces the diode laser, the small, efficient kind found in fibre links, printers and disc players."
+   "context": "This card introduces the diode laser, the small, efficient kind found in fibre links, printers and disc players.",
+   "tier": "opt"
   },
   {
    "concept": "Power is energy per second, so a short pulse and a small spot make the same light do more",
@@ -184,7 +194,8 @@
    "perspectives": [],
    "one_view": "Energy, power and their units are defined by agreement and used the same way everywhere.",
    "art": "Two bars of equal area: one long and low labelled '1 joule in 1 second', one very thin and very tall labelled '1 joule in a billionth of a second'.",
-   "context": "This card separates energy from power, and shows why short pulses and small spots make laser light so effective."
+   "context": "This card separates energy from power, and shows why short pulses and small spots make laser light so effective.",
+   "tier": "rec"
   },
   {
    "concept": "Even a laser beam spreads, and a wider beam spreads less",
@@ -199,7 +210,8 @@
    "perspectives": [],
    "one_view": "Diffraction is measured for water waves, sound and light, and sets a limit that no lens or mirror can remove.",
    "art": "Two beams leaving the Earth towards the Moon: a thin one that fans out widely, and a wide one that stays nearly the same width.",
-   "context": "This card shows that a laser beam is not perfectly straight, and why a wide beam is used to reach far."
+   "context": "This card shows that a laser beam is not perfectly straight, and why a wide beam is used to reach far.",
+   "tier": "opt"
   },
   {
    "concept": "In medicine, light can pass through clear parts of the eye and do its work at the back",
@@ -214,7 +226,8 @@
    "perspectives": [],
    "one_view": "Laser treatment of the retina has been tested in large trials since the 1970s and is standard care.",
    "art": "A side view of an eye with a green beam passing through the clear front and lens and ending as a row of small dots on the retina at the back.",
-   "context": "This card shows the first medical idea: send the light through what is clear and let it act where it is absorbed."
+   "context": "This card shows the first medical idea: send the light through what is clear and let it act where it is absorbed.",
+   "tier": "rec"
   },
   {
    "concept": "Doctors pick the wavelength that the target soaks up and its neighbours do not",
@@ -229,7 +242,8 @@
    "perspectives": [],
    "one_view": "Which tissue absorbs which wavelength is measured, and these treatments are in everyday use.",
    "art": "Three beams of different colours arriving at a cross-section of an eye: an ultraviolet beam stopping at the very front surface, a green beam reaching the retina, and an infrared beam stopping in the middle.",
-   "context": "This card gives the rule behind laser medicine: match the wavelength to the tissue you want to treat."
+   "context": "This card gives the rule behind laser medicine: match the wavelength to the tissue you want to treat.",
+   "tier": "rec"
   },
   {
    "concept": "In industry, lasers cut, join, mark and print things too fine for any blade",
@@ -244,7 +258,8 @@
    "perspectives": [],
    "one_view": "These are working industrial methods with no dispute about how they work.",
    "art": "A workshop scene with a laser head above a steel sheet cutting a curved shape with a bright spot, and an inset of a medicine strip with a date marked on it.",
-   "context": "This card shows what the focused, exactly placed energy of a laser does in factories."
+   "context": "This card shows what the focused, exactly placed energy of a laser does in factories.",
+   "tier": "opt"
   },
   {
    "concept": "Lasers are the finest rulers people have made",
@@ -259,7 +274,8 @@
    "perspectives": [],
    "one_view": "Both methods are in daily use, and the 2015 detection has been repeated many times since.",
    "art": "An aircraft firing a fan of thin lines down through a forest canopy to the ground, with the shape of hidden walls showing on a screen, and an inset of an L-shaped detector with two long arms.",
-   "context": "This card shows the laser as a measuring tool, from mapping land to sensing ripples in space."
+   "context": "This card shows the laser as a measuring tool, from mapping land to sensing ripples in space.",
+   "tier": "opt"
   },
   {
    "concept": "In war, lasers first served to find and to guide",
@@ -282,7 +298,8 @@
     }
    ],
    "art": "A hillside with a soldier holding a tripod instrument pointed at a distant bridge, a dotted invisible line reaching the bridge, and a small scroll beside it showing a curved mirror focusing sunlight.",
-   "context": "This card tells how lasers first entered war, as tools for measuring and aiming, and gives two views of what accuracy achieves."
+   "context": "This card tells how lasers first entered war, as tools for measuring and aiming, and gives two views of what accuracy achieves.",
+   "tier": "rec"
   },
   {
    "concept": "Lasers that damage by their own heat now exist, and lasers made to blind people are banned",
@@ -309,7 +326,8 @@
     }
    ],
    "art": "A truck with a boxy laser turret under a hazy sky and a small drone far above, and beside the scene a document with a crossed-out eye symbol on it.",
-   "context": "This card describes laser weapons as they are today, the one kind that is banned, and the open argument about building them."
+   "context": "This card describes laser weapons as they are today, the one kind that is banned, and the open argument about building them.",
+   "tier": "rec"
   },
   {
    "concept": "A laser can be made without atoms' steps, and even with a living cell",
@@ -324,7 +342,8 @@
    "perspectives": [],
    "one_view": "Both devices have been built and measured. What matters for a laser is feeding energy in and getting light out in step, by whatever means.",
    "art": "A long row of alternating magnets with a wiggling electron path between them and a bright beam at the end, and an inset of a single round cell glowing green between two tiny mirrors.",
-   "context": "This card widens the idea of a laser: the three needs can be met by free electrons, or by a living cell."
+   "context": "This card widens the idea of a laser: the three needs can be met by free electrons, or by a living cell.",
+   "tier": "opt"
   },
   {
    "concept": "Why does stimulated emission make an exact copy? The sums say it must, and the picture behind them is argued over",
@@ -347,7 +366,8 @@
     }
    ],
    "art": "A row of identical wavy arrows marching together, with one more arrow curving in to join them, and a small portrait frame labelled 'S. N. Bose, Dhaka, 1924'.",
-   "context": "This card says where the explanation of the laser stops: the rule for copying is exact, and the picture of light behind it is open."
+   "context": "This card says where the explanation of the laser stops: the rule for copying is exact, and the picture of light behind it is open.",
+   "tier": "opt"
   }
  ],
  "agreed": [

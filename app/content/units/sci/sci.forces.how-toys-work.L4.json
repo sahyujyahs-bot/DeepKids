@@ -42,7 +42,8 @@
     }
    ],
    "art": "The same ball rolling down the same board at two heights, one book and two books, with a tick beside 'only one thing changed'.",
-   "context": "This card says what a rule is and how to test a toy fairly, which every later test in the lesson uses."
+   "context": "This card says what a rule is and how to test a toy fairly, which every later test in the lesson uses.",
+   "tier": "req"
   },
   {
    "concept": "The button spinner: a twisted string stores your pull and gives it back as spin",
@@ -56,7 +57,8 @@
    "perspectives": [],
    "one_view": "How a twisted string stores energy and returns it as spin can be measured with a camera and a ruler, and those who have measured it agree.",
    "art": "A child's two hands pulling a looped string with a blurred spinning button in the middle, and small arrows showing the twist on each side.",
-   "context": "This card uses the button spinner to show what stored energy is and how it turns into spin and back."
+   "context": "This card uses the button spinner to show what stored energy is and how it turns into spin and back.",
+   "tier": "req"
   },
   {
    "concept": "Stored energy is the rule behind the yo-yo, the pull-back car and the jumping paper frog",
@@ -79,7 +81,8 @@
     }
    ],
    "art": "Four toys in a row, a button spinner, a pull-back car cut open to show the coiled spring, a yo-yo and a paper frog, each with a small 'in slowly, out quickly' arrow.",
-   "context": "This card shows that toys which look different can share one rule, the storing and giving back of energy, and that none gives back more than was put in."
+   "context": "This card shows that toys which look different can share one rule, the storing and giving back of energy, and that none gives back more than was put in.",
+   "tier": "req"
   },
   {
    "concept": "Turning uses up energy, so a rolling thing moves forward more slowly than a sliding one",
@@ -93,7 +96,8 @@
    "perspectives": [],
    "one_view": "The sharing of energy between moving forward and turning was worked out by Leonhard Euler and others in the 1700s and has been confirmed by measurement ever since.",
    "art": "A yo-yo and a ball dropped from the same hand height, the ball already on the floor and the yo-yo only a third of the way down, spinning.",
-   "context": "This card explains why a yo-yo falls slowly and why some shapes roll down a slope faster than others."
+   "context": "This card explains why a yo-yo falls slowly and why some shapes roll down a slope faster than others.",
+   "tier": "rec"
   },
   {
    "concept": "What is inside decides how a thing rolls and spins",
@@ -107,7 +111,8 @@
    "perspectives": [],
    "one_view": "That a liquid filling lags behind its container, in rolling and in spinning, is measured and agreed.",
    "art": "A cut-away view of two rolling bottles: in one, sand grains turning round with the bottle, and in the other, water staying level while the bottle wall turns round it.",
-   "context": "This card explains the result of the bottle race and the egg spin: a liquid filling does not join in the turning straight away."
+   "context": "This card explains the result of the bottle race and the egg spin: a liquid filling does not join in the turning straight away.",
+   "tier": "rec"
   },
   {
    "concept": "The same test reads the inside of a planet that nobody can open",
@@ -121,7 +126,8 @@
    "perspectives": [],
    "one_view": "Mercury's partly liquid core and the Earth's liquid outer core are measured results that planetary scientists accept.",
    "art": "A raw egg spinning on a table beside a cut-away Mercury with a liquid layer inside, and a radio dish on Earth sending a dotted beam to the planet.",
-   "context": "This card shows the egg-spin rule at the size of a planet: scientists found liquid inside Mercury and the Earth from the way each one moves."
+   "context": "This card shows the egg-spin rule at the size of a planet: scientists found liquid inside Mercury and the Earth from the way each one moves.",
+   "tier": "opt"
   },
   {
    "concept": "A spinning thing keeps pointing the same way",
@@ -136,7 +142,8 @@
    "perspectives": [],
    "one_view": "That a spinning body keeps the direction of its axis is measured and used every day in navigation.",
    "art": "A plastic lid thrown twice across a room: once tumbling with no spin, once flat and level with small curved arrows showing the spin.",
-   "context": "This card shows that spin steadies a thing's direction, in a thrown lid, a cricket ball, the Earth and a gyroscope."
+   "context": "This card shows that spin steadies a thing's direction, in a thrown lid, a cricket ball, the Earth and a gyroscope.",
+   "tier": "opt"
   },
   {
    "concept": "Friction can lift a spinning thing: the boiled egg that stands on its end",
@@ -158,7 +165,8 @@
     }
    ],
    "art": "Three drawings of one boiled egg on a table: lying and spinning, tilting up, and spinning upright on its end.",
-   "context": "This card shows a surprise of spin: friction with the table can raise a fast-spinning boiled egg onto its end."
+   "context": "This card shows a surprise of spin: friction with the table can raise a fast-spinning boiled egg onto its end.",
+   "tier": "opt"
   },
   {
    "concept": "The rattling plate: why does a spun plate speed up its rattle and then stop dead?",
@@ -180,7 +188,8 @@
     }
    ],
    "art": "A steel plate rolling on its rim close to the floor, with sound lines getting closer together, and a small graph of rattle speed climbing and then dropping to zero.",
-   "context": "This card gives a puzzle from the kitchen floor that scientists still argue about: what stops a spun plate so suddenly."
+   "context": "This card gives a puzzle from the kitchen floor that scientists still argue about: what stops a spun plate so suddenly.",
+   "tier": "opt"
   },
   {
    "concept": "A slanted blade turns a flow into a spin, and a spin into a flow",
@@ -195,7 +204,8 @@
    "perspectives": [],
    "one_view": "How a slanted blade trades flow for spin is measured in every wind tunnel and agreed.",
    "art": "A paper pinwheel with wind arrows turning it, beside a ceiling fan with arrows of air pushed down, and an equals sign with two arrows between them.",
-   "context": "This card finds one rule in the pinwheel and the fan: a slanted blade changes a straight flow into spin, or spin into a flow."
+   "context": "This card finds one rule in the pinwheel and the fan: a slanted blade changes a straight flow into spin, or spin into a flow.",
+   "tier": "rec"
   },
   {
    "concept": "Every thing has one balance point, called the centre of gravity",
@@ -217,7 +227,8 @@
     }
    ],
    "art": "A ruler balanced on a finger at its middle, and the same ruler with a lump of dough on one end, balanced with the finger moved towards the dough.",
-   "context": "This card says what the centre of gravity is and how to find it, which the standing-up toys depend on."
+   "context": "This card says what the centre of gravity is and how to find it, which the standing-up toys depend on.",
+   "tier": "req"
   },
   {
    "concept": "A low centre of gravity makes a toy stand back up",
@@ -231,7 +242,8 @@
    "perspectives": [],
    "one_view": "The link between a low centre of gravity and stability is measured and agreed.",
    "art": "A round-based Thanjavur doll tilted to one side with a dot marking the low centre of gravity and an arrow showing it falling back, beside a pencil on its point falling over.",
-   "context": "This card explains why a round-based doll rights itself and a pencil on its point falls, using the height of the centre of gravity."
+   "context": "This card explains why a round-based doll rights itself and a pencil on its point falls, using the height of the centre of gravity.",
+   "tier": "req"
   },
   {
    "concept": "Floating and sinking depend on density, and a diver toy changes its own density",
@@ -245,7 +257,8 @@
    "perspectives": [],
    "one_view": "Why the diver sinks is fully explained by density and the squeezing of air, and scientists agree.",
    "art": "A plastic bottle full of water shown twice: unsqueezed with a pen-cap diver at the top and a large bubble inside the cap, and squeezed with the diver at the bottom and a smaller bubble.",
-   "context": "This card explains floating and sinking through density, using a pen-cap diver that sinks when the bottle is squeezed."
+   "context": "This card explains floating and sinking through density, using a pen-cap diver that sinks when the bottle is squeezed.",
+   "tier": "req"
   },
   {
    "concept": "Fish, submarines and dancing raisins use the diver's rule",
@@ -260,7 +273,8 @@
    "perspectives": [],
    "one_view": "How swim bladders and submarine tanks change density is measured and agreed.",
    "art": "A fish with a gas bag drawn inside, a submarine with water tanks along its sides and a raisin covered in bubbles, all at different depths in one tank of water.",
-   "context": "This card finds the diver toy's rule in fishes, submarines and raisins in a fizzy drink."
+   "context": "This card finds the diver toy's rule in fishes, submarines and raisins in a fizzy drink.",
+   "tier": "rec"
   },
   {
    "concept": "A steel needle can rest on water: a rule that works only for small things",
@@ -274,7 +288,8 @@
    "perspectives": [],
    "one_view": "Surface tension is measured and agreed. The card's other point, that each rule has a range, is how all scientists treat rules.",
    "art": "A side view of a needle resting on water with the surface dented under it, and a pond skater standing beside it with four dents under their feet.",
-   "context": "This card shows where the density rule for floating stops working: very small things are held up by surface tension."
+   "context": "This card shows where the density rule for floating stops working: very small things are held up by surface tension.",
+   "tier": "opt"
   },
   {
    "concept": "Does a rule found in a toy hold for big things?",
@@ -297,7 +312,8 @@
     }
    ],
    "art": "A small model ship being towed along a long indoor water tank by a carriage, with a full-sized ship drawn faintly behind it.",
-   "context": "This card asks when a rule found in a small toy can be trusted for a large machine or a living body."
+   "context": "This card asks when a rule found in a small toy can be trusted for a large machine or a living body.",
+   "tier": "rec"
   },
   {
    "concept": "Toy makers are engineers",
@@ -312,7 +328,8 @@
    "perspectives": [],
    "one_view": "That toy making uses the rules of forces, balance and energy is plain from the toys themselves. Nobody disputes it.",
    "art": "A woman at a lathe in a Channapatna workshop pressing a stick of coloured lac against a spinning wooden top, with finished tops and round-based dolls on a shelf.",
-   "context": "This card credits the toy makers of India as engineers who put the rules of spin, balance and stored energy to work."
+   "context": "This card credits the toy makers of India as engineers who put the rules of spin, balance and stored energy to work.",
+   "tier": "opt"
   },
   {
    "concept": "Other animals handle and test objects too, and scientists argue about what to call it",
@@ -334,7 +351,8 @@
     }
    ],
    "art": "A bumblebee holding and rolling a small wooden ball, an octopus aiming a jet of water at a floating bottle, and a crow on a snowy roof with a lid.",
-   "context": "This card shows that handling and testing objects is not only a human habit, and gives both sides of the debate about calling it play."
+   "context": "This card shows that handling and testing objects is not only a human habit, and gives both sides of the debate about calling it play.",
+   "tier": "opt"
   },
   {
    "concept": "Why do a few rules cover so many things? Nobody knows",
@@ -360,7 +378,8 @@
     }
    ],
    "art": "Six small rule cards in the middle of a page, with lines fanning out to more than twenty toys, a fish, a submarine, a wind turbine and a planet.",
-   "context": "This card asks why so few rules explain so many different things, and says honestly that science has no agreed answer."
+   "context": "This card asks why so few rules explain so many different things, and says honestly that science has no agreed answer.",
+   "tier": "rec"
   }
  ],
  "agreed": [

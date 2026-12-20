@@ -34,7 +34,8 @@
    ],
    "perspectives": [],
    "one_view": "Current as charge passing each second is a definition that all scientists and engineers share. Since 2019 the ampere has been fixed by counting electron charges.",
-   "art": "A wire cut open to show many small dots drifting one way, with a gate across the wire and a counter that reads 'charge each second'."
+   "art": "A wire cut open to show many small dots drifting one way, with a gate across the wire and a counter that reads 'charge each second'.",
+   "tier": "req"
   },
   {
    "concept": "Voltage is the push, and a push is always a difference between two points",
@@ -49,7 +50,8 @@
    ],
    "perspectives": [],
    "one_view": "That voltage is a difference between two points is how the quantity is defined and measured everywhere.",
-   "art": "A bird on a single power line with both feet at the same level marked 'no difference', beside an AA cell with its two ends marked 'crowded' and 'thinned' and 1.5 volts between."
+   "art": "A bird on a single power line with both feet at the same level marked 'no difference', beside an AA cell with its two ends marked 'crowded' and 'thinned' and 1.5 volts between.",
+   "tier": "req"
   },
   {
    "concept": "Resistance is how much a path holds the current back: a long, thin wire resists more than a short, thick one",
@@ -64,7 +66,8 @@
    ],
    "perspectives": [],
    "one_view": "How resistance depends on length, thickness and material is measured and agreed.",
-   "art": "Four pipes with water coming out: short and wide (most), long and wide, short and narrow, long and narrow (least), each beside a matching wire."
+   "art": "Four pipes with water coming out: short and wide (most), long and wide, short and narrow, long and narrow (least), each beside a matching wire.",
+   "tier": "req"
   },
   {
    "concept": "Inside a metal, electrons are knocked off course by shaking atoms, and that turns their energy into heat",
@@ -79,7 +82,8 @@
    ],
    "perspectives": [],
    "one_view": "The scattering picture of resistance in metals has been tested for a century. Materials where it fails are described in the cards on Ohm's law and on superconductors.",
-   "art": "Rows of round atoms with small shake marks, and one electron zigzagging through them leaving small heat sparks behind."
+   "art": "Rows of round atoms with small shake marks, and one electron zigzagging through them leaving small heat sparks behind.",
+   "tier": "rec"
   },
   {
    "concept": "Ohm's law in words: twice the push gives twice the flow, and twice the resistance gives half the flow",
@@ -102,7 +106,8 @@
      "explanation": "Ohm used a steady source of electricity made from two joined metals, one end heated and one cooled. He showed that the current falls in a regular way as the wire is made longer. Other scientists in Germany received the book coldly, and he gave up his teaching post. The Royal Society in London honoured him fourteen years later."
     }
    ],
-   "art": "Three small circuits side by side: 3 volts and 10 ohms with one flow arrow, 6 volts and 10 ohms with two arrows, 6 volts and 20 ohms with one arrow."
+   "art": "Three small circuits side by side: 3 volts and 10 ohms with one flow arrow, 6 volts and 10 ohms with two arrows, 6 volts and 20 ohms with one arrow.",
+   "tier": "req"
   },
   {
    "concept": "Ohm's law finds whichever of the three numbers is missing, and it tells us what one ohm is",
@@ -117,7 +122,8 @@
    ],
    "perspectives": [],
    "one_view": "These are three ways of writing one relation, and the ohm is defined by it.",
-   "art": "A triangle with 'volts' at the top and 'amperes' and 'ohms' at the bottom, and a finger covering one corner at a time."
+   "art": "A triangle with 'volts' at the top and 'amperes' and 'ohms' at the bottom, and a finger covering one corner at a time.",
+   "tier": "req"
   },
   {
    "concept": "Ohm's law is not obeyed by everything: a glowing filament, an LED and salty water each break it",
@@ -140,7 +146,8 @@
      "explanation": "The most useful parts are the ones that break the law. Diodes, LEDs and transistors change their resistance by huge amounts, and every phone and computer is built from them. Ohm's law is kept as the simplest case."
     }
    ],
-   "art": "Three small graphs side by side: a straight sloping line marked 'copper wire', a line that bends over marked 'bulb', and a line flat then shooting up marked 'LED'."
+   "art": "Three small graphs side by side: a straight sloping line marked 'copper wire', a line that bends over marked 'bulb', and a line flat then shooting up marked 'LED'.",
+   "tier": "rec"
   },
   {
    "concept": "Round any loop, the pushes of the cells are exactly used up across the parts: Kirchhoff's loop rule",
@@ -155,7 +162,8 @@
    ],
    "perspectives": [],
    "one_view": "The loop rule follows from the fact that energy is not lost or made in a circuit, and it has been confirmed in every circuit measured.",
-   "art": "A loop drawn as a hill path: a steep climb at the battery marked '+9', then two downward slopes marked '-3' and '-6' back to the start."
+   "art": "A loop drawn as a hill path: a steep climb at the battery marked '+9', then two downward slopes marked '-3' and '-6' back to the start.",
+   "tier": "req"
   },
   {
    "concept": "At a junction the current splits, and what flows in equals what flows out: Kirchhoff's junction rule",
@@ -170,7 +178,8 @@
    ],
    "perspectives": [],
    "one_view": "The junction rule follows from the fact that charge is never created or destroyed, and it has no known exception.",
-   "art": "A wire that forks into two and joins again, with a thick arrow marked 0.3 before the fork, two thin arrows marked 0.15 in the branches and a thick arrow marked 0.3 after."
+   "art": "A wire that forks into two and joins again, with a thick arrow marked 0.3 before the fork, two thin arrows marked 0.15 in the branches and a thick arrow marked 0.3 after.",
+   "tier": "req"
   },
   {
    "concept": "When the branches are unequal, more current takes the easier branch, and some current takes every branch",
@@ -185,7 +194,8 @@
    ],
    "perspectives": [],
    "one_view": "The sharing of current between branches follows directly from Ohm's law and the junction rule.",
-   "art": "A fork with one wide branch marked 10 ohms carrying a thick arrow 0.6 and one narrow branch marked 20 ohms carrying a thinner arrow 0.3."
+   "art": "A fork with one wide branch marked 10 ohms carrying a thick arrow 0.6 and one narrow branch marked 20 ohms carrying a thinner arrow 0.3.",
+   "tier": "opt"
   },
   {
    "concept": "Adding a branch gives the current one more way through, so the total resistance goes down",
@@ -200,7 +210,8 @@
    ],
    "perspectives": [],
    "one_view": "The fall in total resistance when branches are added is a direct result of the junction rule and Ohm's law.",
-   "art": "A ticket window with one counter and a long queue, then two counters with a short queue, beside one bulb and then two bulbs side by side joined to a cell."
+   "art": "A ticket window with one counter and a long queue, then two counters with a short queue, beside one bulb and then two bulbs side by side joined to a cell.",
+   "tier": "rec"
   },
   {
    "concept": "A short circuit is Ohm's law with almost no resistance: the current becomes huge, and the cell and wire heat up",
@@ -215,7 +226,8 @@
    ],
    "perspectives": [],
    "one_view": "This follows from Ohm's law and from the measured resistance inside cells, and battery safety rules everywhere are based on it.",
-   "art": "An AA cell with a wire joining its two ends, heat lines rising from both, and a large red cross over the picture. Beside it a safe loop with a glowing bulb and a green tick."
+   "art": "An AA cell with a wire joining its two ends, heat lines rising from both, and a large red cross over the picture. Beside it a safe loop with a glowing bulb and a green tick.",
+   "tier": "rec"
   },
   {
    "concept": "Long power lines run at lakhs of volts so that the current, and the heat lost in the wire, can be small",
@@ -230,7 +242,8 @@
    ],
    "perspectives": [],
    "one_view": "Why high voltage loses less in the wire follows from Ohm's law and is the basis of every country's power grid.",
-   "art": "A map of India with a line drawn from Chhattisgarh to Tamil Nadu, tall pylons along it, and a small house at the southern end with steps down marked 800,000, 400,000 and 230 volts."
+   "art": "A map of India with a line drawn from Chhattisgarh to Tamil Nadu, tall pylons along it, and a small house at the southern end with steps down marked 800,000, 400,000 and 230 volts.",
+   "tier": "opt"
   },
   {
    "concept": "To measure current the meter goes in the path, and to measure voltage the meter goes across a part",
@@ -245,7 +258,8 @@
    ],
    "perspectives": [],
    "one_view": "How ammeters and voltmeters are connected follows from what current and voltage are, and is standard practice.",
-   "art": "One bulb circuit drawn twice: first with a round meter marked A cut into the loop, then with a round meter marked V bridging the two ends of the bulb."
+   "art": "One bulb circuit drawn twice: first with a round meter marked A cut into the loop, then with a round meter marked V bridging the two ends of the bulb.",
+   "tier": "opt"
   },
   {
    "concept": "Some resistances change with light, heat or a turning knob, and that is how circuits sense and control",
@@ -260,7 +274,8 @@
    ],
    "perspectives": [],
    "one_view": "These devices are standard engineering, built directly on the rules of resistance.",
-   "art": "A street lamp at dusk with a small sensor on top, a digital thermometer and a round volume knob with a strip of carbon shown inside."
+   "art": "A street lamp at dusk with a small sensor on top, a digital thermometer and a round volume knob with a strip of carbon shown inside.",
+   "tier": "opt"
   },
   {
    "concept": "Living cells run on the same rules: a nerve cell is a tiny circuit with a voltage, a current and changing resistance",
@@ -287,7 +302,8 @@
      "explanation": "Both were right. Two metals do make a voltage, as Volta said. And living cells do make their own voltages and currents, as the Galvanis said."
     }
    ],
-   "art": "A zoom-in on a nerve cell's skin with small gates, some shut and some open with dots passing through, and a tiny circuit diagram of a battery and a resistor drawn beside it."
+   "art": "A zoom-in on a nerve cell's skin with small gates, some shut and some open with dots passing through, and a tiny circuit diagram of a battery and a resistor drawn beside it.",
+   "tier": "opt"
   },
   {
    "concept": "Superconductors have no resistance at all when very cold, and nobody knows if one can work at room temperature",
@@ -314,7 +330,8 @@
      "explanation": "No law of physics is known to forbid one. Each failed claim has taught the field to demand that several laboratories repeat a result before believing it."
     }
    ],
-   "art": "A graph of resistance against temperature that slopes gently down and then drops straight to zero, beside a small magnet floating above a frosty black disc."
+   "art": "A graph of resistance against temperature that slopes gently down and then drops straight to zero, beside a small magnet floating above a frosty black disc.",
+   "tier": "opt"
   },
   {
    "concept": "Nature has its own exact step of resistance, about 25,813 ohms, and the ohm is now checked against it",
@@ -329,7 +346,8 @@
    ],
    "perspectives": [],
    "one_view": "The exact steps of this resistance have been measured many times and are the basis of the international standard for the ohm.",
-   "art": "A staircase graph with flat steps labelled 25,813, 12,906 and 8,604 ohms, and a tiny chip in a cold flask beside it."
+   "art": "A staircase graph with flat steps labelled 25,813, 12,906 and 8,604 ohms, and a tiny chip in a cold flask beside it.",
+   "tier": "opt"
   },
   {
    "concept": "What is the push made of? A volt is energy for each bit of charge, and science cannot finally say what energy is",
@@ -352,7 +370,8 @@
      "explanation": "The fields in the space around the wires carry the energy, and the wires only guide it. This picture is needed to understand radio, light and why a signal crosses a long wire at nearly the speed of light."
     }
    ],
-   "art": "A cut pipe spilling water beside a cut wire with nothing coming out, and a large question mark over the word 'energy'."
+   "art": "A cut pipe spilling water beside a cut wire with nothing coming out, and a large question mark over the word 'energy'.",
+   "tier": "rec"
   }
  ],
  "agreed": [

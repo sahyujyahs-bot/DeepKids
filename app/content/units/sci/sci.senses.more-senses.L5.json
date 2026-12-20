@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "How sensors and nerve signals work has been measured in many kinds of animals, and scientists agree on it. What it is like to have a sense is a separate question, taken up in the card on inner experience.",
    "art": "A gate drawn in a cell, with a small picture of light, a push and a chemical each trying a different gate, and one gate opening with a spark running along a nerve.",
-   "context": "This card says what a sense is, the idea every later card uses."
+   "context": "This card says what a sense is, the idea every later card uses.",
+   "tier": "req"
   },
   {
    "concept": "Each kind of animal has the sensors her way of life needs, so no two kinds sense the same world",
@@ -58,7 +59,8 @@
     }
    ],
    "art": "One pond drawn three times side by side: as a child sees it, as a fish senses it with ripples of moving water, and as a mosquito senses it with clouds of breath.",
-   "context": "This card shows that senses differ from animal to animal, which opens the question of which senses people lack."
+   "context": "This card shows that senses differ from animal to animal, which opens the question of which senses people lack.",
+   "tier": "req"
   },
   {
    "concept": "Electric charge is what makes a rubbed comb pull at bits of paper",
@@ -82,7 +84,8 @@
     }
    ],
    "art": "A plastic comb held over small bits of paper that are leaping up to it, with tiny minus signs on the comb and plus signs on the paper.",
-   "context": "This card explains electric charge, which is needed to understand how any animal can sense electricity."
+   "context": "This card explains electric charge, which is needed to understand how any animal can sense electricity.",
+   "tier": "req"
   },
   {
    "concept": "Around every charge is an electric field, and every living body makes a faint one",
@@ -97,7 +100,8 @@
    "perspectives": [],
    "one_view": "That charges make fields, and that living bodies make faint ones, is measured and agreed. Scientists disagree only about which animals sense such fields and how.",
    "art": "A flatfish lying on the sea floor with faint curved lines spreading from her gills and body into the water, and a small inset of a torch cell marked 1.5 volts.",
-   "context": "This card explains what an electric field is and why every living body in water has one."
+   "context": "This card explains what an electric field is and why every living body in water has one.",
+   "tier": "opt"
   },
   {
    "concept": "Sharks and rays sense the faint electric fields of living bodies",
@@ -113,7 +117,8 @@
    "perspectives": [],
    "one_view": "Tests in tanks and in the open sea agree that sharks and rays sense electric fields. What sensing a field is like for a shark is not known.",
    "art": "A dogfish shark above a sandy sea floor with a buried flatfish, thin curved field lines rising from the sand and dotted pores on the shark's snout.",
-   "context": "This card gives the first and best-tested example of an electric sense."
+   "context": "This card gives the first and best-tested example of an electric sense.",
+   "tier": "req"
   },
   {
    "concept": "Some fish make their own electric field and sense how things bend it",
@@ -136,7 +141,8 @@
     }
    ],
    "art": "A knifefish in dark river water with curved field lines around her body, one line bent by a rock and another bent by a water plant.",
-   "context": "This card adds a second kind of electric sense: making a field and sensing the changes in it."
+   "context": "This card adds a second kind of electric sense: making a field and sensing the changes in it.",
+   "tier": "opt"
   },
   {
    "concept": "Bumblebees and spiders respond to electric fields in the air",
@@ -159,7 +165,8 @@
     }
    ],
    "art": "A bumblebee near a flower with fine field lines, hairs on the bee's back bending towards the flower, and a small spider rising on a silk thread in the same field.",
-   "context": "This card shows that insects and spiders, as well as fish, respond to electric fields."
+   "context": "This card shows that insects and spiders, as well as fish, respond to electric fields.",
+   "tier": "opt"
   },
   {
    "concept": "The Earth is a weak magnet, and its magnetic field reaches every place on its surface",
@@ -174,7 +181,8 @@
    "perspectives": [],
    "one_view": "The Earth's magnetic field is measured every day at stations around the world, such as the one at Alibag in Maharashtra. Why the field sometimes reverses is still studied.",
    "art": "The Earth with curved field lines from pole to pole, and three small compass needles drawn at the southern tip of India, at Delhi and near the North Pole, each tilted differently.",
-   "context": "This card explains the Earth's magnetic field and its tilt, which the cards on birds and turtles use."
+   "context": "This card explains the Earth's magnetic field and its tilt, which the cards on birds and turtles use.",
+   "tier": "req"
   },
   {
    "concept": "Migrating birds have a magnetic compass sense",
@@ -197,7 +205,8 @@
     }
    ],
    "art": "A robin in a funnel-shaped cage inside a ring of coils with arrows for the field, and the bird's footprints marked in the direction of her journey.",
-   "context": "This card gives the evidence that birds sense the Earth's magnetic field."
+   "context": "This card gives the evidence that birds sense the Earth's magnetic field.",
+   "tier": "req"
   },
   {
    "concept": "Sea turtles may use the magnetic field as a map as well as a compass",
@@ -220,7 +229,8 @@
     }
    ],
    "art": "An olive ridley turtle crossing an ocean map with faint field lines, a small tank beside it with coils, and a beach marked at the end of her journey.",
-   "context": "This card shows a magnetic sense that may work as a map, and says plainly where the evidence ends."
+   "context": "This card shows a magnetic sense that may work as a map, and says plainly where the evidence ends.",
+   "tier": "opt"
   },
   {
    "concept": "Nobody has yet found the magnetic sensor, and there are two main guesses",
@@ -244,7 +254,8 @@
     }
    ],
    "art": "A bird's eye split open to show a light-sensitive molecule, beside a cell with a tiny chain of iron crystals turning like a compass needle, each with a question mark.",
-   "context": "This card gives two guesses for how a magnetic sense may work, and why neither is settled."
+   "context": "This card gives two guesses for how a magnetic sense may work, and why neither is settled.",
+   "tier": "rec"
   },
   {
    "concept": "Do cows, deer and dogs line up with north? A claim, and the tests that followed",
@@ -267,7 +278,8 @@
     }
    ],
    "art": "A satellite view of a green field with small cattle shapes, some lined up north-south and some in other directions, with a magnifying glass over one group and a question mark.",
-   "context": "This card shows a disputed claim about a magnetic sense, and how scientists test such claims."
+   "context": "This card shows a disputed claim about a magnetic sense, and how scientists test such claims.",
+   "tier": "opt"
   },
   {
    "concept": "Whether people sense magnetism at all is not settled",
@@ -290,7 +302,8 @@
     }
    ],
    "art": "A person seated in a dark room with sensors on the scalp, coils around the room and a wavy brain trace beside them with a question mark.",
-   "context": "This card asks whether people have a magnetic sense, and says that the answer is open."
+   "context": "This card asks whether people have a magnetic sense, and says that the answer is open.",
+   "tier": "opt"
   },
   {
    "concept": "Hot things give off infrared light, which our eyes cannot see",
@@ -305,7 +318,8 @@
    "perspectives": [],
    "one_view": "That hot objects give off infrared light is measured and agreed, and is the basis of every thermal camera.",
    "art": "A hand held beside a hot tawa with wavy lines of infrared crossing the gap, and a thermal-camera picture of a rat glowing against a dark floor.",
-   "context": "This card explains infrared light, which the heat senses of beetles and snakes respond to."
+   "context": "This card explains infrared light, which the heat senses of beetles and snakes respond to.",
+   "tier": "opt"
   },
   {
    "concept": "Fire beetles and pit vipers sense infrared from a distance",
@@ -329,7 +343,8 @@
     }
    ],
    "art": "A small jewel beetle in flight towards a distant glowing forest fire, with her heat-sensing pits shown as small spots behind her legs.",
-   "context": "This card shows two heat senses that work at a distance, one for hunting and one for finding a place to lay eggs."
+   "context": "This card shows two heat senses that work at a distance, one for hunting and one for finding a place to lay eggs.",
+   "tier": "rec"
   },
   {
    "concept": "What a sense is like for another animal is not known, and science has no way yet to measure it",
@@ -360,7 +375,8 @@
     }
    ],
    "art": "A shark in water and a question mark in a speech-free thought bubble above her, with a scientist outside the water holding a meter and an equal question mark.",
-   "context": "This card says plainly what science can measure about another animal's senses, and what science cannot."
+   "context": "This card says plainly what science can measure about another animal's senses, and what science cannot.",
+   "tier": "rec"
   },
   {
    "concept": "All nerve signals look alike, so the brain tells senses apart by where each signal arrives",
@@ -383,7 +399,8 @@
     }
    ],
    "art": "A girl with a headset, a camera on her forehead and a grid of dots lighting up on a screen, and beside her a person making a tongue-click with sound waves bouncing off a wall.",
-   "context": "This card shows that the brain builds sight, sound and touch from signals that all look alike."
+   "context": "This card shows that the brain builds sight, sound and touch from signals that all look alike.",
+   "tier": "req"
   },
   {
    "concept": "The brain gives more weight to the more exact sense, which is why a puppet seems to speak",
@@ -406,7 +423,8 @@
     }
    ],
    "art": "A puppeteer behind a screen speaking while a puppet's mouth moves, with a sound wave leaving the puppeteer and an arrow pointing wrongly at the puppet.",
-   "context": "This card shows how a brain joins two senses by trusting the more exact one."
+   "context": "This card shows how a brain joins two senses by trusting the more exact one.",
+   "tier": "rec"
   },
   {
    "concept": "One sense can change what another seems to report",
@@ -421,7 +439,8 @@
    "perspectives": [],
    "one_view": "The effects have been measured many times. Why people differ in how strongly they are fooled is still being studied.",
    "art": "A face saying one sound with a speech balloon showing a different sound, and in the middle a third sound shown as the listener's answer.",
-   "context": "This card gives two cases where one sense changes what another seems to report."
+   "context": "This card gives two cases where one sense changes what another seems to report.",
+   "tier": "rec"
   },
   {
    "concept": "A made-up word fits the same shape for most people, in most languages",
@@ -448,7 +467,8 @@
     }
    ],
    "art": "A spiky star shape and a round cloud shape on cards, with the words kiki and bouba on little flags beside them, and a mouth drawing next to each.",
-   "context": "This card shows that hearing and seeing are linked even for made-up words, and sets up the main test of the lesson."
+   "context": "This card shows that hearing and seeing are linked even for made-up words, and sets up the main test of the lesson.",
+   "tier": "opt"
   },
   {
    "concept": "A rattlesnake's brain joins heat and sight in single nerve cells",
@@ -463,7 +483,8 @@
    "perspectives": [],
    "one_view": "The recordings from snake and cat midbrains have been repeated by several labs. What the joined signal feels like to the animal is not known.",
    "art": "A snake's head with a heat pit and an eye, two thin lines running into one brain cell in the middle that glows when both lines carry a signal.",
-   "context": "This card shows that brains join senses in animals with very different sense organs."
+   "context": "This card shows that brains join senses in animals with very different sense organs.",
+   "tier": "opt"
   },
   {
    "concept": "How separate signals become one scene is not known: the binding problem",
@@ -490,7 +511,8 @@
     }
    ],
    "art": "Four separate coloured threads for colour, shape, sound and place running from different parts of a head into one knot in the middle, with a question mark over the knot.",
-   "context": "This card names the biggest open puzzle about how a brain builds one picture."
+   "context": "This card names the biggest open puzzle about how a brain builds one picture.",
+   "tier": "opt"
   },
   {
    "concept": "People have built sensors for what our bodies cannot sense, and some are copied from other animals",
@@ -513,7 +535,8 @@
     }
    ],
    "art": "A row of tools, a compass, a thermal camera and a robot knifefish, each beside a thin dotted line showing the signal it senses.",
-   "context": "This card shows how people extend their senses with tools, and what every such tool has to do."
+   "context": "This card shows how people extend their senses with tools, and what every such tool has to do.",
+   "tier": "rec"
   }
  ],
  "agreed": [

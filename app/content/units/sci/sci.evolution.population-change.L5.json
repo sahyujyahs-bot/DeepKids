@@ -149,7 +149,8 @@
     "A population can change a great deal in shares while looking the same from outside. Many gene versions change nothing that we can see."
    ],
    "perspectives": [],
-   "art": "A pie chart half dark and half pale beside a tumbler of four dark and four pale beans."
+   "art": "A pie chart half dark and half pale beside a tumbler of four dark and four pale beans.",
+   "tier": "req"
   },
   {
    "concept": "Genetic drift: change by chance",
@@ -162,7 +163,8 @@
     "In 1956 Peter Buri kept 107 small populations of fruit flies. Each began with two versions of an eye-colour gene in equal shares. After 19 generations, more than half the populations had lost one version or the other."
    ],
    "perspectives": [],
-   "art": "Four wobbly lines starting from the same point and wandering off in four different directions."
+   "art": "Four wobbly lines starting from the same point and wandering off in four different directions.",
+   "tier": "req"
   },
   {
    "concept": "Why chance is strong in a small group and weak in a large one",
@@ -175,7 +177,8 @@
     "The last wild Asiatic lions all live in and around one forest in Gujarat. A population in one small place is where drift works fastest."
    ],
    "perspectives": [],
-   "art": "A small tumbler with a steep wobbly line above it and a large bowl with a nearly flat line above it."
+   "art": "A small tumbler with a steep wobbly line above it and a large bowl with a nearly flat line above it.",
+   "tier": "req"
   },
   {
    "concept": "Drift removes variety, and chance does not bring it back",
@@ -188,7 +191,8 @@
     "In the Narrow Neck, 40 beans of 5 kinds pass through a bottleneck of 5 survivors. Most often only 3 kinds are left."
    ],
    "perspectives": [],
-   "art": "A row of four tumblers, two all dark, one all pale and one mixed."
+   "art": "A row of four tumblers, two all dark, one all pale and one mixed.",
+   "tier": "req"
   },
   {
    "concept": "Bottlenecks: a population squeezed through a few survivors",
@@ -201,7 +205,8 @@
     "By the early 1990s fewer than 30 Florida panthers were left. Many had heart defects and bent tail tips, which are signs of inbreeding."
    ],
    "perspectives": [],
-   "art": "A crowd of seals of many different shades on one side of a narrow gap, a few seals passing through, and a large crowd of nearly identical seals on the other side."
+   "art": "A crowd of seals of many different shades on one side of a narrow gap, a few seals passing through, and a large crowd of nearly identical seals on the other side.",
+   "tier": "req"
   },
   {
    "concept": "The founder effect, and the black tigers of Similipal",
@@ -214,7 +219,8 @@
     "The team first traced the changed version through families of black tigers living in Indian zoos, where the parents of every cub are known."
    ],
    "perspectives": [],
-   "art": "A tiger with wide merged black stripes beside a tiger with ordinary narrow stripes, in sal forest."
+   "art": "A tiger with wide merged black stripes beside a tiger with ordinary narrow stripes, in sal forest.",
+   "tier": "rec"
   },
   {
    "concept": "Gene flow: gene versions travel between populations",
@@ -227,7 +233,8 @@
     "Wind carries pollen from one field of maize or bajra to the next. That is gene flow between fields."
    ],
    "perspectives": [],
-   "art": "Two tumblers joined by a small paper bridge, with one bean crossing in each direction."
+   "art": "Two tumblers joined by a small paper bridge, with one bean crossing in each direction.",
+   "tier": "req"
   },
   {
    "concept": "How little mixing is enough, and what genetic rescue can do",
@@ -240,7 +247,8 @@
     "Rescue has a risk. If far too many migrants arrive, the gene versions special to the small population could be swamped. In Florida, studies found that this did not happen."
    ],
    "perspectives": [],
-   "art": "A panther with two kittens in tall swamp grass."
+   "art": "A panther with two kittens in tall swamp grass.",
+   "tier": "rec"
   },
   {
    "concept": "Barriers that people make",
@@ -253,7 +261,8 @@
     "The 2017 study found no group that was a separate kind of human. It found small groups within one well-mixed species, each with a few versions made common by the founder effect."
    ],
    "perspectives": [],
-   "art": "A raised highway on tall pillars with a tiger and a herd of chital walking through the forest underneath."
+   "art": "A raised highway on tall pillars with a tiger and a herd of chital walking through the forest underneath.",
+   "tier": "opt"
   },
   {
    "concept": "From two populations to two species: the barriers that keep them apart",
@@ -267,7 +276,8 @@
     "After mating: a horse has 64 chromosomes and a donkey has 62. Their mule has 63, an odd number that cannot be shared out evenly, so a mule cannot make working egg or sperm cells."
    ],
    "perspectives": [],
-   "art": "Four small panels: a calendar with two different months circled, two fireflies with different flash patterns, a bee at a pink flower beside a hummingbird at a red flower, and a mule."
+   "art": "Four small panels: a calendar with two different months circled, two fireflies with different flash patterns, a bee at a pink flower beside a hummingbird at a red flower, and a mule.",
+   "tier": "rec"
   },
   {
    "concept": "A sea that became land: the snapping shrimps of Panama",
@@ -280,7 +290,8 @@
     "The same event that split the sea animals joined the land animals. Animals from the two continents walked across the new land and met."
    ],
    "perspectives": [],
-   "art": "A map of the narrow land of Panama with a small shrimp drawn in the sea on each side, the two shrimps a little different in colour."
+   "art": "A map of the narrow land of Panama with a small shrimp drawn in the sea on each side, the two shrimps a little different in colour.",
+   "tier": "opt"
   },
   {
    "concept": "When separated populations meet again",
@@ -293,7 +304,8 @@
     "Most people living today carry short pieces of Neanderthal DNA. Two human populations that had been apart for a very long time met, and had children together."
    ],
    "perspectives": [],
-   "art": "A map with black crows on the left, grey and black crows on the right, and a thin band of in-between crows where they meet."
+   "art": "A map with black crows on the left, grey and black crows on the right, and a thin band of in-between crows where they meet.",
+   "tier": "opt"
   },
   {
    "concept": "A new species in one step: doubled chromosomes",
@@ -307,7 +319,8 @@
     "The bananas we eat have three sets of chromosomes. An odd number cannot be shared out evenly, which is why they have no seeds and are grown from shoots."
    ],
    "perspectives": [],
-   "art": "A stalk of wheat with three small wild grasses drawn behind, and arrows from the grasses joining at the wheat."
+   "art": "A stalk of wheat with three small wild grasses drawn behind, and arrows from the grasses joining at the wheat.",
+   "tier": "rec"
   },
   {
    "concept": "Can a new species form with no wall at all?",
@@ -332,7 +345,8 @@
      "explanation": "Both happen, and the argument is about how often. Some also ask whether the apple flies had help from gene versions that arose long ago in separated populations."
     }
    ],
-   "art": "A red apple and a cluster of small red hawthorn fruits side by side, with a small striped-winged fly on each."
+   "art": "A red apple and a cluster of small red hawthorn fruits side by side, with a small striped-winged fly on each.",
+   "tier": "opt"
   },
   {
    "concept": "Chance or selection: which has shaped more of life?",
@@ -361,7 +375,8 @@
      "explanation": "Selection on one gene also drags along the DNA beside that gene. So selection may shape much more of the genome than the neutral theory allows."
     }
    ],
-   "art": "A balance scale with a die on one pan and a sieve on the other, and a long strip of DNA letters underneath."
+   "art": "A balance scale with a die on one pan and a sieve on the other, and a long strip of DNA letters underneath.",
+   "tier": "rec"
   },
   {
    "concept": "Humans: one well-mixed species",
@@ -374,7 +389,8 @@
     "Two people from the same village can differ more in their DNA than one of them differs from someone on another continent."
    ],
    "perspectives": [],
-   "art": "Three bowls of mixed dark and pale beans that look nearly the same, with a child holding up one bean and looking puzzled."
+   "art": "Three bowls of mixed dark and pale beans that look nearly the same, with a child holding up one bean and looking puzzled.",
+   "tier": "rec"
   },
   {
    "concept": "Following the idea further: atoms, the moving Earth and what nobody knows",
@@ -395,7 +411,8 @@
      "explanation": "Ordinary chemistry is enough to explain nearly all mutations: heat, copying slips, chemicals and radiation."
     }
    ],
-   "art": "Three stacked panels: a pair of DNA letters with one tiny particle hopping between them, a globe with arrows on moving plates, and two islands joined by a strip of land at low sea level."
+   "art": "Three stacked panels: a pair of DNA letters with one tiny particle hopping between them, a globe with arrows on moving plates, and two islands joined by a strip of land at low sea level.",
+   "tier": "opt"
   }
  ],
  "agreed": [

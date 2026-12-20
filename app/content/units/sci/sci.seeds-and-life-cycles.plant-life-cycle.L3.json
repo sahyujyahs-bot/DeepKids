@@ -175,7 +175,8 @@
    ],
    "perspectives": [],
    "art": "A circle of six pictures joined by arrows: a moong seed, a seedling, a bushy plant, a yellow flower, a green pod, and a black pod with seeds.",
-   "context": "This card explains the main idea of the whole unit: what a plant's life cycle is, and why the stages go in a circle."
+   "context": "This card explains the main idea of the whole unit: what a plant's life cycle is, and why the stages go in a circle.",
+   "tier": "req"
   },
   {
    "concept": "From seed to seedling",
@@ -188,7 +189,8 @@
    ],
    "perspectives": [],
    "art": "Three steps: a bean splitting with a root going down, a hooked shoot coming up, and a seedling with two round seed leaves and two true leaves.",
-   "context": "A life cycle starts again every time a seed sprouts. This card is a short reminder of how a seed becomes a seedling."
+   "context": "A life cycle starts again every time a seed sprouts. This card is a short reminder of how a seed becomes a seedling.",
+   "tier": "req"
   },
   {
    "concept": "Growing up: leaves make food from sunlight",
@@ -250,7 +252,8 @@
      }
     ],
     "note": "These numbers are made up, to show the usual shape: slow, then fast, then slow. Your plant will be different."
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "When a plant is ready to flower",
@@ -264,7 +267,8 @@
    ],
    "perspectives": [],
    "art": "A plant under a moon and stars with a long night shown on a clock, and a glowing message travelling from a leaf up the stem to a flower bud.",
-   "context": "How does a plant know when to stop growing leaves and start making flowers? This card explains."
+   "context": "How does a plant know when to stop growing leaves and start making flowers? This card explains.",
+   "tier": "rec"
   },
   {
    "concept": "A flower is where the fruit will grow",
@@ -277,7 +281,8 @@
    ],
    "perspectives": [],
    "art": "A flower cut in half and labelled from outside in: sepals, petals, pollen stalks, and the bottle-shaped middle with its swollen base full of tiny seed-starts.",
-   "context": "Every fruit you eat was once a flower. This card shows which part of the flower becomes the fruit."
+   "context": "Every fruit you eat was once a flower. This card shows which part of the flower becomes the fruit.",
+   "tier": "req"
   },
   {
    "concept": "A fruit is a flower's base grown big, holding seeds",
@@ -291,7 +296,8 @@
    ],
    "perspectives": [],
    "art": "Kitchen fruits cut open in a row, each with an arrow to its flower leftovers: tomato star, brinjal cap, pomegranate crown, banana tip.",
-   "context": "Is a tomato a fruit or a vegetable? This card explains what a fruit is to a scientist, and how to spot the flower's leftovers on it."
+   "context": "Is a tomato a fruit or a vegetable? This card explains what a fruit is to a scientist, and how to spot the flower's leftovers on it.",
+   "tier": "req"
   },
   {
    "concept": "Why plants make fruits: sending seeds away",
@@ -305,7 +311,8 @@
    ],
    "perspectives": [],
    "art": "A bulbul eating a red chilli, a mouse turning away from the chilli, and seeds dropping from the bird far away.",
-   "context": "Why does a plant wrap their seeds in sweet fruit? This card explains how fruits help seeds travel."
+   "context": "Why does a plant wrap their seeds in sweet fruit? This card explains how fruits help seeds travel.",
+   "tier": "rec"
   },
   {
    "concept": "Short and long life cycles",
@@ -360,7 +367,8 @@
       "Dies after flowering"
      ]
     ]
-   }
+   },
+   "tier": "rec"
   },
   {
    "concept": "New plants without seeds",
@@ -374,7 +382,8 @@
    ],
    "perspectives": [],
    "art": "A potato with shoots from its eyes, an onion in a glass growing roots, and a patharchatta leaf with tiny plants along its edge.",
-   "context": "Not every new plant grows from a seed. This card is about plants that make copies of themselves from a piece."
+   "context": "Not every new plant grows from a seed. This card is about plants that make copies of themselves from a piece.",
+   "tier": "rec"
   },
   {
    "concept": "Deep down: a plant is built from air",
@@ -387,7 +396,8 @@
    ],
    "perspectives": [],
    "art": "A huge neem tree with a cut-away showing the tree built of tiny atoms drifting in from the air, and only a thin trickle coming up from the soil.",
-   "context": "Where does a big tree's body come from? This card answers, and the answer surprises most grown-ups."
+   "context": "Where does a big tree's body come from? This card answers, and the answer surprises most grown-ups.",
+   "tier": "rec"
   },
   {
    "concept": "Death feeds the next life",
@@ -400,7 +410,8 @@
    ],
    "perspectives": [],
    "art": "A dead plant lying on soil, with mushrooms, earthworms and bacteria breaking them down, and arrows showing atoms going into the air and soil and up into a new seedling.",
-   "context": "Does a plant's life cycle end when they die? This card follows what happens to a plant's body after death."
+   "context": "Does a plant's life cycle end when they die? This card follows what happens to a plant's body after death.",
+   "tier": "rec"
   },
   {
    "concept": "Every seed carries a copy of the plant's instructions",
@@ -413,7 +424,8 @@
    ],
    "perspectives": [],
    "art": "A pea pod open with peas, each pea holding a tiny glowing scroll of instructions, and Mendel's garden behind it.",
-   "context": "Why does a moong seed always grow into moong? This card is about the instructions every seed carries."
+   "context": "Why does a moong seed always grow into moong? This card is about the instructions every seed carries.",
+   "tier": "opt"
   },
   {
    "concept": "Why did flowering plants take over the world?",
@@ -438,7 +450,8 @@
     }
    ],
    "art": "A dinosaur-age landscape of ferns and conifers, with the first small flowers appearing at the edge and a few early insects visiting them.",
-   "context": "Flowers have not always existed. This card is about a puzzle Charles Darwin called 'an abominable mystery'."
+   "context": "Flowers have not always existed. This card is about a puzzle Charles Darwin called 'an abominable mystery'.",
+   "tier": "opt"
   },
   {
    "concept": "How does bamboo count the years?",
@@ -459,7 +472,8 @@
     }
    ],
    "art": "A green hillside of bamboo all flowering at once, with a giant question-mark clock in the sky.",
-   "context": "Some plants wait many years and then flower all at once. This card is about an open puzzle: how do they keep count?"
+   "context": "Some plants wait many years and then flower all at once. This card is about an open puzzle: how do they keep count?",
+   "tier": "rec"
   },
   {
    "concept": "A life cycle in space",
@@ -472,7 +486,8 @@
    ],
    "perspectives": [],
    "art": "Small white-flowered thale cress plants growing in a box inside a space station, with Earth in the window.",
-   "context": "Could a plant grow from seed to seed far from Earth? This card is about plants that did."
+   "context": "Could a plant grow from seed to seed far from Earth? This card is about plants that did.",
+   "tier": "opt"
   }
  ],
  "agreed": [

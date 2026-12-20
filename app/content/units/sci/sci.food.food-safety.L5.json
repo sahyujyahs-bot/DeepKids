@@ -176,7 +176,8 @@
     "A soft biscuit in the monsoon has taken in water from the air."
    ],
    "perspectives": [],
-   "art": "A kitchen shelf with five things in a row: a bowl of frothy dal, a sprouting onion, a jar of atta with small beetles, an open jar of groundnuts and a bent, soft biscuit."
+   "art": "A kitchen shelf with five things in a row: a bowl of frothy dal, a sprouting onion, a jar of atta with small beetles, an open jar of groundnuts and a bent, soft biscuit.",
+   "tier": "req"
   },
   {
    "concept": "How microbes spoil food: they digest it from outside",
@@ -190,7 +191,8 @@
     "A soft, wet patch on a tomato appears because microbes cut the glue between the cells."
    ],
    "perspectives": [],
-   "art": "A zoom-in of rod-shaped cells on a food surface, with small arrows going out from the cells to chains in the food and other arrows bringing small pieces back."
+   "art": "A zoom-in of rod-shaped cells on a food surface, with small arrows going out from the cells to chains in the food and other arrows bringing small pieces back.",
+   "tier": "req"
   },
   {
    "concept": "Bacteria, yeasts and moulds: which spoils which food",
@@ -203,7 +205,8 @@
     "A lemon grows a blue-green mould patch after a week or more. It almost never turns slimy."
    ],
    "perspectives": [],
-   "art": "Three clear bags in a row holding wet rice with slime, a bread slice with fuzzy spots and a lemon slice with a blue-green patch."
+   "art": "Three clear bags in a row holding wet rice with slime, a bread slice with fuzzy spots and a lemon slice with a blue-green patch.",
+   "tier": "rec"
   },
   {
    "concept": "One microbe after another: how milk spoils in turns",
@@ -216,7 +219,8 @@
     "After that, bacteria that eat protein take over, and the smell turns rotten."
    ],
    "perspectives": [],
-   "art": "Three bowls of milk in a row labelled first, next and last: one set and sour, one with a mould skin, one grey and broken."
+   "art": "Three bowls of milk in a row labelled first, next and last: one set and sour, one with a mould skin, one grey and broken.",
+   "tier": "opt"
   },
   {
    "concept": "Spoiled food and unsafe food are not the same",
@@ -229,7 +233,8 @@
     "Groundnuts that are shrivelled, mouldy or bitter should be thrown away."
    ],
    "perspectives": [],
-   "art": "Two bowls of rice that look exactly the same, one with a small clock showing 1 hour and one with a clock showing 10 hours."
+   "art": "Two bowls of rice that look exactly the same, one with a small clock showing 1 hour and one with a clock showing 10 hours.",
+   "tier": "req"
   },
   {
    "concept": "Time and temperature: why two hours",
@@ -242,7 +247,8 @@
     "The two hours add up: one hour on the table at lunch and one hour at dinner make two."
    ],
    "perspectives": [],
-   "art": "A line graph with three lines from the same starting point: one shooting steeply up, one rising gently and one staying flat, each with a small thermometer."
+   "art": "A line graph with three lines from the same starting point: one shooting steeply up, one rising gently and one staying flat, each with a small thermometer.",
+   "tier": "req"
   },
   {
    "concept": "Why a big pot stays warm in the middle",
@@ -255,7 +261,8 @@
     "Cooks who make food for hundreds divide it into shallow trays to cool."
    ],
    "perspectives": [],
-   "art": "A cut-away drawing of a deep pot of rice with the middle coloured red and the edges blue, beside a flat tray of rice coloured blue all over."
+   "art": "A cut-away drawing of a deep pot of rice with the middle coloured red and the edges blue, beside a flat tray of rice coloured blue all over.",
+   "tier": "rec"
   },
   {
    "concept": "Cooling, storing and reheating cooked food",
@@ -268,7 +275,8 @@
     "Soup from the fridge is safe to serve when it bubbles all over, and the middle is hot too."
    ],
    "perspectives": [],
-   "art": "A deep cooker of rice with an arrow pointing to three flat steel boxes of rice with lids beside a fridge."
+   "art": "A deep cooker of rice with an arrow pointing to three flat steel boxes of rice with lids beside a fridge.",
+   "tier": "rec"
   },
   {
    "concept": "A place for each food",
@@ -282,7 +290,8 @@
     "Keep cooking oil in a closed bottle away from the stove, because warmth and light turn oil rancid."
    ],
    "perspectives": [],
-   "art": "A kitchen drawn in cross-section with a steel dabba on a dry shelf, a basket of potatoes in a dark corner, a fridge with milk and covered bowls, and an oil bottle in a closed cupboard."
+   "art": "A kitchen drawn in cross-section with a steel dabba on a dry shelf, a basket of potatoes in a dark corner, a fridge with milk and covered bowls, and an oil bottle in a closed cupboard.",
+   "tier": "rec"
   },
   {
    "concept": "Keeping grain and dal for a year",
@@ -295,7 +304,8 @@
     "A sealed bag of cowpeas in which the weevils stopped feeding within days."
    ],
    "perspectives": [],
-   "art": "A woman spreading rice on a cloth on a sunny terrace, with a tall steel grain bin with a tight lid standing in the doorway behind her."
+   "art": "A woman spreading rice on a cloth on a sunny terrace, with a tall steel grain bin with a tight lid standing in the doorway behind her.",
+   "tier": "rec"
   },
   {
    "concept": "Chemical preservatives: a dose that helps, a dose that harms",
@@ -309,7 +319,8 @@
    ],
    "perspectives": [],
    "art": "A glass jar of lime pickle on a kitchen shelf, with a small spoon of salt beside it.",
-   "context": "This card is about chemical preservatives, which are added to food to keep it safe for longer."
+   "context": "This card is about chemical preservatives, which are added to food to keep it safe for longer.",
+   "tier": "rec"
   },
   {
    "concept": "Pasteurised milk, UHT milk, tins and the cold chain",
@@ -322,7 +333,8 @@
     "Ice cream that has melted and frozen again has ice crystals in it, a sign that the cold chain broke."
    ],
    "perspectives": [],
-   "art": "A woman in a village pouring a can of milk into a steel cooling tank, with an insulated milk tanker waiting outside."
+   "art": "A woman in a village pouring a can of milk into a steel cooling tank, with an insulated milk tanker waiting outside.",
+   "tier": "rec"
   },
   {
    "concept": "When to take extra care",
@@ -335,7 +347,8 @@
     "For a feast, food cooked the night before is the usual cause of trouble."
    ],
    "perspectives": [],
-   "art": "A family table with a baby, a pregnant woman, a grandmother and a child, and a plate of hot idlis being served."
+   "art": "A family table with a baby, a pregnant woman, a grandmother and a child, and a plate of hot idlis being served.",
+   "tier": "rec"
   },
   {
    "concept": "Hot food: straight into the fridge, or cool it first?",
@@ -360,7 +373,11 @@
      "explanation": "Both are right about a different pot. A big pot must never go in whole, because its middle stays warm in any fridge. Divide it, stand the trays in cold water for half an hour, and then chill them."
     }
    ],
-   "art": "A woman holding a pot of steaming dal in front of an open fridge, looking at a clock on the wall."
+   "art": "A woman holding a pot of steaming dal in front of an open fridge, looking at a clock on the wall.",
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   }
  ],
  "agreed": [
@@ -3085,7 +3102,8 @@
    ],
    "a": 1,
    "why": "A large amount cooked hours ahead cools slowly, and many people will eat it. The other three are fresh and hot, or protected by a peel, or dry.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 14
   },
   {
    "t": "mcq",

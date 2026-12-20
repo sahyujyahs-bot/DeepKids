@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "The size of the old ice sheets is mapped from the rock and soil they left behind. It is also mapped from the rising of the land since. All the methods agree closely.",
    "art": "A globe seen from above the North Pole, with today's small white patches of ice and a much larger pale outline showing the ice of 20,000 years ago over Canada and northern Europe.",
-   "context": "This card shows how much more ice the Earth carried 20,000 years ago, so the child has a picture of what 'ice age' means."
+   "context": "This card shows how much more ice the Earth carried 20,000 years ago, so the child has a picture of what 'ice age' means.",
+   "tier": "req"
   },
   {
    "concept": "An ice sheet grows whenever summer is too cool to melt all of the winter's snow",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "That an ice sheet's growth depends on what is left over after summer is measured on glaciers every year, and no other account is held.",
    "art": "A cut-away of a snowy plain shown in three steps: one year's leftover snow, many layers piled up, and a thick dome of ice with arrows showing it spreading outward.",
-   "context": "This card gives the simple rule for how ice sheets grow, which later explains why the Earth's wobbles matter."
+   "context": "This card gives the simple rule for how ice sheets grow, which later explains why the Earth's wobbles matter.",
+   "tier": "req"
   },
   {
    "concept": "The water for the ice came from the sea, so the sea stood about 120 metres lower",
@@ -72,7 +74,8 @@
     }
    ],
    "art": "A side view of a coast with two water lines: a low one labelled '20,000 years ago' and a high one labelled 'today', with a 40-storey building drawn between them for scale.",
-   "context": "This card shows where the ice-age sea level stood and what that did to the map of India and the world."
+   "context": "This card shows where the ice-age sea level stood and what that did to the map of India and the world.",
+   "tier": "req"
   },
   {
    "concept": "In India there was no ice sheet, but the glaciers were longer, the monsoon was weaker and other animals lived here",
@@ -92,7 +95,8 @@
    ],
    "art": "A dry, grassy Indian plain 20,000 years ago with ostriches, a distant line of snow mountains with long glaciers, and a small group of people making stone tools by a thin river.",
    "context": "This card brings the ice age home to India: cooler, drier, with longer glaciers and a weaker monsoon.",
-   "one_view": "The cooler, drier India of the cold time is read from glacier ridges, desert dunes and sea-floor mud, and these records agree on the main picture."
+   "one_view": "The cooler, drier India of the cold time is read from glacier ridges, desert dunes and sea-floor mud, and these records agree on the main picture.",
+   "tier": "opt"
   },
   {
    "concept": "Carried boulders, scratched rock and U-shaped valleys show where ice once lay",
@@ -115,7 +119,8 @@
     }
    ],
    "art": "A wide U-shaped mountain valley with a single huge boulder sitting on flat ground, long parallel scratches on a rock in the foreground and a curved ridge of stones across the valley floor.",
-   "context": "This card lists the marks that ice leaves on land, so the child can see how the old ice was discovered."
+   "context": "This card lists the marks that ice leaves on land, so the child can see how the old ice was discovered.",
+   "tier": "opt"
   },
   {
    "concept": "In the scientist's meaning of the words, we are living in an ice age now",
@@ -137,7 +142,8 @@
     }
    ],
    "art": "A long timeline bar labelled 'the present ice age, 2.6 million years', with many thin blue cold stripes and narrow orange mild stripes, and a tiny arrow at the far right saying 'we are here'.",
-   "context": "This card sorts out the words ice age, glacial and interglacial, and places today inside them."
+   "context": "This card sorts out the words ice age, glacial and interglacial, and places today inside them.",
+   "tier": "rec"
   },
   {
    "concept": "The cold and mild times have come in a rhythm: about every 100,000 years lately, and every 41,000 years before that",
@@ -159,7 +165,8 @@
     }
    ],
    "art": "A saw-tooth graph of temperature over 800,000 years with eight slow slides down and eight steep climbs, the last climb ending at 'today'.",
-   "context": "This card shows that glacial times came in a regular rhythm, which is the clue that led scientists to look at the sky."
+   "context": "This card shows that glacial times came in a regular rhythm, which is the clue that led scientists to look at the sky.",
+   "tier": "req"
   },
   {
    "concept": "First slow change: the Earth's tilt nods between 22.1 and 24.5 degrees every 41,000 years",
@@ -173,7 +180,8 @@
    "perspectives": [],
    "one_view": "The slow change of the tilt is calculated from the laws of gravity and checked against ancient eclipse and solstice records, and astronomers agree on it.",
    "art": "The Earth drawn twice side by side, once leaning 22.1 degrees and once 24.5 degrees, with sunlight arrows showing the pole tipped further into the light in the second.",
-   "context": "This card describes the first of three slow changes in the Earth's motion: the nodding of its tilt."
+   "context": "This card describes the first of three slow changes in the Earth's motion: the nodding of its tilt.",
+   "tier": "req"
   },
   {
    "concept": "Second slow change: the Earth's axis swings round like a spinning top's, once in about 26,000 years",
@@ -196,7 +204,8 @@
     }
    ],
    "art": "A leaning Earth whose axis traces a dotted circle among the stars, with Thuban, Polaris and Vega marked on the circle, and a small spinning top beside it doing the same.",
-   "context": "This card describes the second slow change: the circling of the Earth's axis, with a sign of it in the Indian calendar."
+   "context": "This card describes the second slow change: the circling of the Earth's axis, with a sign of it in the Indian calendar.",
+   "tier": "req"
   },
   {
    "concept": "Third slow change: the Earth's path stretches from nearly a circle to a slight oval and back, over about 100,000 years",
@@ -211,7 +220,8 @@
    "perspectives": [],
    "one_view": "The slow stretching of the Earth's orbit follows from the laws of gravity and the measured positions of the planets. It can be calculated for millions of years into the past.",
    "art": "The Sun with two orbits drawn round it, one a circle and one a slight oval, with the Earth shown at its nearest and farthest points on the oval and the distances written beside them.",
-   "context": "This card describes the third slow change: the stretching of the Earth's orbit under the pull of the giant planets."
+   "context": "This card describes the third slow change: the stretching of the Earth's orbit under the pull of the giant planets.",
+   "tier": "req"
   },
   {
    "concept": "Milankovitch's idea: the ice grows when the three changes line up to give cool summers in the far north",
@@ -238,7 +248,8 @@
     }
    ],
    "art": "A globe with a band marked at 65 degrees north crossing Canada, Scandinavia and Siberia, a pale Sun with weak summer rays, and a hand-drawn wavy curve of sunlight on old paper beside it.",
-   "context": "This card puts the three slow changes together into Milankovitch's explanation of what times the ice."
+   "context": "This card puts the three slow changes together into Milankovitch's explanation of what times the ice.",
+   "tier": "req"
   },
   {
    "concept": "The same wobble strengthens and weakens the monsoon, and it once made the Sahara green",
@@ -258,7 +269,8 @@
    ],
    "art": "A split scene of the same Saharan landscape: on the left a lake with hippopotamuses, grass and herders with cattle, on the right bare dunes with a faded rock painting of swimmers.",
    "context": "This card shows that the Earth's wobble also changes monsoons, with the green Sahara as the example.",
-   "one_view": "That the monsoon strengthens and weakens in step with the Earth's wobble is found in many records, and scientists agree on it. Only the speed of some changes is argued."
+   "one_view": "That the monsoon strengthens and weakens in step with the Earth's wobble is found in many records, and scientists agree on it. Only the speed of some changes is argued.",
+   "tier": "opt"
   },
   {
    "concept": "Shells in sea-floor mud recorded how much ice there was, and in 1976 they showed the same rhythms as the sky",
@@ -278,7 +290,8 @@
    ],
    "art": "A research ship above a cut-away of the sea, with a long tube pushed into layered mud on the sea floor, and a magnified circle showing a tiny coiled shell.",
    "context": "This card explains the evidence that tested Milankovitch's idea: the record of ice kept by shells in sea-floor mud.",
-   "one_view": "That shells in mud record the amount of ice is measured in many cores round the world, and the rhythms match the sky's. The old disagreement was about how much of the signal is ice and how much is temperature."
+   "one_view": "That shells in mud record the amount of ice is measured in many cores round the world, and the rhythms match the sky's. The old disagreement was about how much of the signal is ice and how much is temperature.",
+   "tier": "rec"
   },
   {
    "concept": "An ice core: snow falls on snow, traps the air between the flakes, and keeps the layers in order",
@@ -293,7 +306,8 @@
    "perspectives": [],
    "one_view": "How snow becomes ice and seals in air is observed directly in pits and drill holes, and the method is agreed. The debates are about what the record means, and they come in the next cards.",
    "art": "A cut-away of an ice sheet with a drill tower on top and a core hole going down, with three magnified circles: loose snow near the top, packed grains lower down, and solid ice with sealed bubbles at depth.",
-   "context": "This card explains what an ice core is and how snow traps air, which is the lesson's main tool for reading the past."
+   "context": "This card explains what an ice core is and how snow traps air, which is the lesson's main tool for reading the past.",
+   "tier": "rec"
   },
   {
    "concept": "The ice itself tells the temperature of long ago, and its dust and ash tell of winds and volcanoes",
@@ -313,7 +327,8 @@
    ],
    "art": "A length of ice core lying on a table with a few darker bands, one labelled 'volcanic ash' and one labelled 'dust', and a graph line of temperature rising and falling along its length.",
    "context": "This card explains how temperature, dust and volcanic ash are read from the ice of a core.",
-   "one_view": "That the share of heavy water in snow follows temperature is measured directly in rain and snow today. No other account is held."
+   "one_view": "That the share of heavy water in snow follows temperature is measured directly in rain and snow today. No other account is held.",
+   "tier": "rec"
   },
   {
    "concept": "The bubbles hold real air from the past, and carbon dioxide in them rose and fell with the temperature",
@@ -340,7 +355,8 @@
     }
    ],
    "art": "Two wavy lines over 800,000 years, one labelled 'temperature' and one 'carbon dioxide', rising and falling together, with a magnified ice bubble beside them.",
-   "context": "This card explains what the air bubbles show, and a real debate about which rose first, the temperature or the carbon dioxide."
+   "context": "This card explains what the air bubbles show, and a real debate about which rose first, the temperature or the carbon dioxide.",
+   "tier": "rec"
   },
   {
    "concept": "The 100,000-year puzzle: the weakest of the three cycles seems to set the strongest rhythm, and nobody is sure why",
@@ -366,7 +382,11 @@
     }
    ],
    "art": "A graph whose left half shows small, quick up-and-down waves labelled '41,000 years' and whose right half shows large, slow saw-teeth labelled '100,000 years', with a large question mark at the point where they change.",
-   "context": "This card presents the biggest unsolved problem about ice ages, with three ideas that scientists are testing."
+   "context": "This card presents the biggest unsolved problem about ice ages, with three ideas that scientists are testing.",
+   "tier": "opt",
+   "quiz": [
+    12
+   ]
   },
   {
    "concept": "Stalagmites, tree rings, corals and lake mud keep records too, and scientists trust a date only when several agree",
@@ -386,7 +406,8 @@
    ],
    "art": "Four round or striped cross-sections in a row: an ice core, a stalagmite, a tree trunk and a coral, each with bands, joined by a dotted line through one matching band in each.",
    "context": "This card shows that ice cores are checked against other natural records, and why agreement between them matters.",
-   "one_view": "A change that shows in several different records at one date is more likely real. That is a basic rule of evidence, and scientists agree on it."
+   "one_view": "A change that shows in several different records at one date is more likely real. That is a basic rule of evidence, and scientists agree on it.",
+   "tier": "opt"
   },
   {
    "concept": "Over the Earth's whole history, ice at the poles is unusual, and India's rocks hold a much older ice age",
@@ -412,7 +433,8 @@
     }
    ],
    "art": "An old map of the southern lands joined together, with India tucked between Africa and Antarctica under a white ice cap, and a small picture of a boulder-studded rock layer labelled 'Talchir, Odisha'.",
-   "context": "This card steps back over hundreds of millions of years to show that ice ages are rare, and that India's own rocks record an ancient one."
+   "context": "This card steps back over hundreds of millions of years to show that ice ages are rare, and that India's own rocks record an ancient one.",
+   "tier": "opt"
   },
   {
    "concept": "Living beings moved and changed with the ice, and people began farming only when the climate grew steady",
@@ -439,7 +461,8 @@
     }
    ],
    "art": "A timeline with a mammoth on a cold grassland at the left, a retreating ice edge in the middle, and at the right a small field of barley beside mud-brick houses.",
-   "context": "This card looks at how living beings, including people, lived through the swings of ice, and what changed when the climate steadied."
+   "context": "This card looks at how living beings, including people, lived through the swings of ice, and what changed when the climate steadied.",
+   "tier": "opt"
   },
   {
    "concept": "When is the next glacial due? The orbit says not for a very long time, and the gases people have added push it later still",
@@ -465,7 +488,11 @@
     }
    ],
    "art": "A long timeline running from 800,000 years ago to 100,000 years ahead, with the past saw-teeth on the left, a marker at 'now', and to the right a flat dotted line with a faint question mark far along it.",
-   "context": "This card asks when the next cold time might come, and gives the calculation, a minority idea and an old news story."
+   "context": "This card asks when the next cold time might come, and gives the calculation, a minority idea and an old news story.",
+   "tier": "opt",
+   "quiz": [
+    8
+   ]
   }
  ],
  "agreed": [
@@ -2630,7 +2657,8 @@
    ],
    "a": 0,
    "why": "Snow falls in winter nearly everywhere in the far north. Whether any is left over depends on how much the summer melts.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 21
   },
   {
    "t": "mcq",
@@ -2682,7 +2710,8 @@
    ],
    "a": 0,
    "why": "The orbit's stretch changes sunlight very little, yet the last million years of ice follow it. No explanation has won. The other questions are settled.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 17
   }
  ],
  "applications": [

@@ -205,7 +205,8 @@
     "A tulsi plant in the dark takes in oxygen and gives out carbon dioxide, like you."
    ],
    "perspectives": [],
-   "art": "A child's chest with the lungs drawn in blue and the heart and blood vessels in red, and a small circle zooming in on the place where an air sac touches a capillary."
+   "art": "A child's chest with the lungs drawn in blue and the heart and blood vessels in red, and a small circle zooming in on the place where an air sac touches a capillary.",
+   "tier": "req"
   },
   {
    "concept": "The path of air, from nose to alveoli",
@@ -219,7 +220,8 @@
     "When you hum, you can feel the buzz of your larynx with your fingers on your throat."
    ],
    "perspectives": [],
-   "art": "The airways as an upside-down tree, with a magnified circle showing one air sac, its thin wall and a capillary with red blood cells in single file."
+   "art": "The airways as an upside-down tree, with a magnified circle showing one air sac, its thin wall and a capillary with red blood cells in single file.",
+   "tier": "req"
   },
   {
    "concept": "Tidal flow: your lungs never empty",
@@ -232,7 +234,8 @@
     "When you pant after a race, you take bigger and faster breaths, so more of the old air is changed each time."
    ],
    "perspectives": [],
-   "art": "A pair of lungs drawn three times: after a quiet breath out, mostly full of pale blue; after a breath in, with a small band of fresh colour added at the top; and after mixing, an even colour slightly fresher than before."
+   "art": "A pair of lungs drawn three times: after a quiet breath out, mostly full of pale blue; after a breath in, with a small band of fresh colour added at the top; and after mixing, an even colour slightly fresher than before.",
+   "tier": "req"
   },
   {
    "concept": "The path of blood: two loops at two pressures",
@@ -245,7 +248,8 @@
     "The pulse at your wrist comes from the left ventricle. The beat of the right ventricle goes only to your lungs."
    ],
    "perspectives": [],
-   "art": "A figure-of-eight diagram with the heart at the centre, a small pale loop to the lungs marked 'gentle push' and a large bold loop to the body marked 'strong push'."
+   "art": "A figure-of-eight diagram with the heart at the centre, a small pale loop to the lungs marked 'gentle push' and a large bold loop to the body marked 'strong push'.",
+   "tier": "req"
   },
   {
    "concept": "Arteries, veins and capillaries",
@@ -258,7 +262,8 @@
     "The aorta leaves the left ventricle, and the venae cavae enter the right atrium."
    ],
    "perspectives": [],
-   "art": "The heart in the middle with a thick red tube leaving the top, labelled aorta, two blue tubes entering the right side, labelled venae cavae, and small arrows to show direction."
+   "art": "The heart in the middle with a thick red tube leaving the top, labelled aorta, two blue tubes entering the right side, labelled venae cavae, and small arrows to show direction.",
+   "tier": "req"
   },
   {
    "concept": "Capillaries leak, and lymph brings the liquid back",
@@ -271,7 +276,8 @@
     "The 'glands' in your neck that swell with a sore throat are lymph nodes, where the lymph is checked for microbes."
    ],
    "perspectives": [],
-   "art": "A capillary passing between body cells with small drops leaking out, and a thin green tube with a valve in it collecting the drops."
+   "art": "A capillary passing between body cells with small drops leaking out, and a thin green tube with a valve in it collecting the drops.",
+   "tier": "req"
   },
   {
    "concept": "Heart attack: when an artery to the heart is blocked",
@@ -283,7 +289,8 @@
     "A narrow, fat-lined artery drawn beside a clear one."
    ],
    "perspectives": [],
-   "art": "Two arteries cut open, one clear and one narrowed by a yellow fatty lining with a red clot stuck in it."
+   "art": "Two arteries cut open, one clear and one narrowed by a yellow fatty lining with a red clot stuck in it.",
+   "tier": "rec"
   },
   {
    "concept": "Looking after your lungs and heart",
@@ -296,7 +303,8 @@
     "A child who has an asthma inhaler still does yoga, but follows the doctor's advice first."
    ],
    "perspectives": [],
-   "art": "A grandmother doing slow breathing on a mat on a terrace at sunrise while a child cycles in the lane below."
+   "art": "A grandmother doing slow breathing on a mat on a terrace at sunrise while a child cycles in the lane below.",
+   "tier": "rec"
   },
   {
    "concept": "Gills: breathing water",
@@ -309,7 +317,8 @@
     "A wet paintbrush out of water clumps into a point, the way gill filaments do."
    ],
    "perspectives": [],
-   "art": "A fish's head cut away to show water entering the mouth, passing between rows of red gill plates and leaving behind the gill cover, with blue arrows for the water."
+   "art": "A fish's head cut away to show water entering the mouth, passing between rows of red gill plates and leaving behind the gill cover, with blue arrows for the water.",
+   "tier": "rec"
   },
   {
    "concept": "Counter-flow exchange: why direction matters",
@@ -322,7 +331,8 @@
     "Engineers copy the plan in heat exchangers, which pass heat from one liquid to another in factories and power stations."
    ],
    "perspectives": [],
-   "art": "Two diagrams: on top, two arrows pointing the same way with dots that even out half-way along; below, two arrows pointing opposite ways with dots crossing along the whole length."
+   "art": "Two diagrams: on top, two arrows pointing the same way with dots that even out half-way along; below, two arrows pointing opposite ways with dots crossing along the whole length.",
+   "tier": "rec"
   },
   {
    "concept": "Three heart plans: fish, frog and human",
@@ -335,7 +345,8 @@
     "In the Squirt Test, the water that has passed through cotton wool has lost its push, as blood has after the gills."
    ],
    "perspectives": [],
-   "art": "Three simple hearts in a row with their loops: a fish heart with two chambers and one loop, a frog heart with three chambers, and a human heart with four chambers and two loops."
+   "art": "Three simple hearts in a row with their loops: a fish heart with two chambers and one loop, a frog heart with three chambers, and a human heart with four chambers and two loops.",
+   "tier": "rec"
   },
   {
    "concept": "A frog breathes in three ways",
@@ -348,7 +359,8 @@
     "Tadpoles in a rain puddle have gills. As legs grow, lungs grow too, and the gills are lost."
    ],
    "perspectives": [],
-   "art": "A frog sitting half in water with the throat puffed, small arrows of oxygen entering through the skin, and a tadpole with feathery gills swimming below."
+   "art": "A frog sitting half in water with the throat puffed, small arrows of oxygen entering through the skin, and a tadpole with feathery gills swimming below.",
+   "tier": "rec"
   },
   {
    "concept": "Bird lungs: air that flows one way",
@@ -361,7 +373,8 @@
     "A bird has no diaphragm. Muscles of the ribs and belly move the breastbone to work the air sacs."
    ],
    "perspectives": [],
-   "art": "A goose in flight shown in outline, with small stiff lungs in the middle, large pale air sacs in front and behind, and arrows showing air passing one way through the lungs."
+   "art": "A goose in flight shown in outline, with small stiff lungs in the middle, large pale air sacs in front and behind, and arrows showing air passing one way through the lungs.",
+   "tier": "rec"
   },
   {
    "concept": "Open and closed circulation",
@@ -374,7 +387,8 @@
     "An octopus, with a closed system and three hearts, can hunt fast. A garden snail, with an open system, lives slowly."
    ],
    "perspectives": [],
-   "art": "Two diagrams side by side: a ring of closed tubes with a heart, and a tube heart open at the front pouring liquid into a wide space filled with organs."
+   "art": "Two diagrams side by side: a ring of closed tubes with a heart, and a tube heart open at the front pouring liquid into a wide space filled with organs.",
+   "tier": "rec"
   },
   {
    "concept": "Insects: air tubes, and blood that carries almost no oxygen",
@@ -387,7 +401,8 @@
     "A few insects, such as the red larvae of some midges, do have haemoglobin. It helps them live in mud with very little oxygen."
    ],
    "perspectives": [],
-   "art": "A grasshopper drawn in outline with a row of dots along the side, silver tubes branching inward from each dot, and a magnified circle showing a tube tip touching a muscle cell."
+   "art": "A grasshopper drawn in outline with a row of dots along the side, silver tubes branching inward from each dot, and a magnified circle showing a tube tip touching a muscle cell.",
+   "tier": "opt"
   },
   {
    "concept": "Blood of other colours, and blood with no colour",
@@ -400,7 +415,8 @@
     "Antarctic icefish: clear blood, with no haemoglobin at all."
    ],
    "perspectives": [],
-   "art": "Four drops in a row labelled human, earthworm, octopus and icefish, coloured red, red, pale blue and clear."
+   "art": "Four drops in a row labelled human, earthworm, octopus and icefish, coloured red, red, pale blue and clear.",
+   "tier": "opt"
   },
   {
    "concept": "Is one way of breathing better than another?",
@@ -426,7 +442,8 @@
      "explanation": "You can still compare how well each design does one job. For taking oxygen out of what flows past, bird lungs and fish gills beat ours. For keeping blood pressure high, a closed system beats an open one. 'Better' always needs the question 'better at what?'"
     }
    ],
-   "art": "A fish, a frog, a grasshopper, a goose and a child standing side by side on one level line, with no steps or ladder between them."
+   "art": "A fish, a frog, a grasshopper, a goose and a child standing side by side on one level line, with no steps or ladder between them.",
+   "tier": "opt"
   }
  ],
  "agreed": [

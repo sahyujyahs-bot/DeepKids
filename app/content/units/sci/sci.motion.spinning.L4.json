@@ -133,7 +133,8 @@
    "perspectives": [],
    "art": "Three small pictures in a row: a whirled bag with a string arrow to the centre, a car on a bend with a tyre arrow to the centre, and the Moon with a gravity arrow to the Earth.",
    "context": "This card gives the main idea of the unit: a thing going round needs a pull towards the middle.",
-   "how": "e1"
+   "how": "e1",
+   "tier": "req"
   },
   {
    "concept": "Without the pull, a thing flies off in a straight line",
@@ -148,7 +149,8 @@
    "perspectives": [],
    "art": "A circle with a stone moving round it, and three straight lines at different points showing where the stone would go if let go there.",
    "context": "This card explains what happens when the pull towards the middle stops.",
-   "how": "a4"
+   "how": "a4",
+   "tier": "req"
   },
   {
    "concept": "A faster circle needs a much bigger pull",
@@ -163,7 +165,8 @@
    "perspectives": [],
    "art": "Two whirlers side by side: one with 4 coins hanging and the bag going round slowly, and one with 16 coins hanging and the bag going round twice as fast.",
    "context": "This card is about how the pull changes when the speed changes.",
-   "how": "e1"
+   "how": "e1",
+   "tier": "req"
   },
   {
    "concept": "A tighter circle needs a bigger pull",
@@ -178,7 +181,8 @@
    "perspectives": [],
    "art": "A coin near the middle and a coin near the edge of a turntable, with a longer arrow on the outer coin.",
    "context": "This card is about how the pull changes when the circle gets smaller or bigger.",
-   "how": "e2"
+   "how": "e2",
+   "tier": "req"
   },
   {
    "concept": "More mass needs a bigger pull: the whole rule in one sentence",
@@ -193,7 +197,8 @@
    "perspectives": [],
    "art": "A formula card showing mass, speed and radius with three arrows: bigger mass, bigger pull; bigger speed, much bigger pull; bigger radius, smaller pull.",
    "context": "This card puts all three changes into one rule, and gives numbers.",
-   "how": "e1"
+   "how": "e1",
+   "tier": "rec"
   },
   {
    "concept": "The outward feeling on a bend is your own body going straight",
@@ -208,7 +213,8 @@
    "perspectives": [],
    "art": "A top view of a bus turning left, with a girl pressed against the right window, an arrow from the window pointing inward, and a dotted line showing the straight path her body wants.",
    "context": "This card explains the feeling of being pushed outward on a bend.",
-   "how": "a2"
+   "how": "a2",
+   "tier": "rec"
   },
   {
    "concept": "A spin sorts things: the dryer, the cream separator and the centrifuge",
@@ -223,7 +229,8 @@
    "perspectives": [],
    "art": "A spin dryer drum with clothes against the wall and water drops leaving through holes, beside a test tube with settled blood cells at the outer end.",
    "context": "This card is about how spinning separates parts of a mixture.",
-   "how": "a4"
+   "how": "a4",
+   "tier": "rec"
   },
   {
    "concept": "Bends in roads, rails and cycles: friction, tilt and lean",
@@ -238,7 +245,8 @@
    "perspectives": [],
    "art": "Three small pictures: a car sliding straight off a wet bend, a railway curve with the outer rail higher, and a cyclist leaning into a turn.",
    "context": "This card explains why bends are dangerous at speed, and what builders and riders do about it.",
-   "how": "e2"
+   "how": "e2",
+   "tier": "rec"
   },
   {
    "concept": "Circles that go up and down: buckets, loops and giant wheels",
@@ -253,7 +261,8 @@
    "perspectives": [],
    "art": "A girl swinging a bucket in a vertical circle, with the bucket at the top upside down and the water staying in it.",
    "context": "This card is about circles that go up and down, such as a swung bucket and a loop.",
-   "how": "a3"
+   "how": "a3",
+   "tier": "opt"
   },
   {
    "concept": "The Moon and the satellites: falling and always missing",
@@ -267,7 +276,8 @@
    ],
    "perspectives": [],
    "art": "A very tall mountain on the Earth with three cannonballs fired at different speeds, the fastest going right round the Earth.",
-   "context": "This card applies the same idea to the Moon and to satellites."
+   "context": "This card applies the same idea to the Moon and to satellites.",
+   "tier": "rec"
   },
   {
    "concept": "Is centrifugal force real?",
@@ -296,7 +306,8 @@
     }
    ],
    "art": "A girl in a spinning drum fairground ride pressed against the wall, with two thought bubbles beside her, one saying 'inertia' and one saying 'centrifugal force'.",
-   "context": "This card is about a question scientists still discuss: whether the outward feeling should be called a force."
+   "context": "This card is about a question scientists still discuss: whether the outward feeling should be called a force.",
+   "tier": "rec"
   }
  ],
  "agreed": [

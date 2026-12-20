@@ -80,7 +80,8 @@
     }
    ],
    "context": "This card is about the five ways of moving you tried in Five Ways With My Body: roll, slide, spin, swing and bounce.",
-   "art": "Five small drawings in a row: a rolling ball, a sliding plate, a spinning top, a swinging bag and a bouncing ball."
+   "art": "Five small drawings in a row: a rolling ball, a sliding plate, a spinning top, a swinging bag and a bouncing ball.",
+   "tier": "req"
   },
   {
    "concept": "Rolling goes further than sliding",
@@ -103,7 +104,8 @@
     }
    ],
    "context": "This card is about the Roll or Slide Test, where you pushed the same dabba lying on its side and standing flat.",
-   "art": "One dabba rolling on its side with a long arrow, and the same dabba standing flat with a short arrow and rub lines under it."
+   "art": "One dabba rolling on its side with a long arrow, and the same dabba standing flat with a short arrow and rub lines under it.",
+   "tier": "req"
   },
   {
    "concept": "Bouncing is squashing and springing back",
@@ -126,7 +128,8 @@
     }
    ],
    "context": "This card is about the Bounce Test, where you dropped different balls from the same height.",
-   "art": "A rubber ball bouncing high next to a flat, squashed ball of dough on the floor."
+   "art": "A rubber ball bouncing high next to a flat, squashed ball of dough on the floor.",
+   "tier": "rec"
   },
   {
    "concept": "Spinning and swinging go round a still point",
@@ -149,7 +152,8 @@
     }
    ],
    "context": "This card is about the Spin It and Swing It activities, where you spun a plate and swung a bag.",
-   "art": "A ceiling fan with a dot at its still middle, next to a cloth bag swinging on a door handle with a dot at the handle."
+   "art": "A ceiling fan with a dot at its still middle, next to a cloth bag swinging on a door handle with a dot at the handle.",
+   "tier": "rec"
   }
  ],
  "agreed": [

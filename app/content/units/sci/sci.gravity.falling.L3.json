@@ -168,7 +168,8 @@
    ],
    "perspectives": [],
    "art": "Four panels: a mango falling, a ball thrown up and coming back, a river flowing downhill, rain falling.",
-   "context": "This card explains the main idea of the whole unit: what gravity is."
+   "context": "This card explains the main idea of the whole unit: what gravity is.",
+   "tier": "req"
   },
   {
    "concept": "Down means towards the middle of the Earth",
@@ -181,7 +182,8 @@
    ],
    "perspectives": [],
    "art": "A round Earth with children standing in India, Argentina and on both sides, each with an arrow pointing to the centre, and a plumb line hanging from a mason's hand.",
-   "context": "Why don't people on the other side of the Earth fall off? This card explains what 'down' really means."
+   "context": "Why don't people on the other side of the Earth fall off? This card explains what 'down' really means.",
+   "tier": "req"
   },
   {
    "concept": "Heavy and light fall together",
@@ -195,7 +197,8 @@
    ],
    "perspectives": [],
    "art": "A full and a nearly empty plastic bottle falling side by side from the same height, both just about to touch the floor at the same moment.",
-   "context": "Do heavy things fall faster than light things? This card gives the answer that surprised the world, and explains why."
+   "context": "Do heavy things fall faster than light things? This card gives the answer that surprised the world, and explains why.",
+   "tier": "req"
   },
   {
    "concept": "Air slows some falling things",
@@ -209,7 +212,8 @@
    ],
    "perspectives": [],
    "art": "A flat paper sheet rocking slowly down and a crumpled paper ball dropping straight, with small air arrows pushing up under the flat sheet.",
-   "context": "Why does a feather float down slowly but a stone drops fast? This card explains the part the air plays."
+   "context": "Why does a feather float down slowly but a stone drops fast? This card explains the part the air plays.",
+   "tier": "req"
   },
   {
    "concept": "Who first found that heavy and light fall together?",
@@ -238,7 +242,8 @@
     }
    ],
    "art": "A timeline of falling stones: Aristotle teaching in Athens, Philoponus on a roof in Alexandria, Stevin dropping lead balls from a church tower in Delft, Galileo with a ramp, and an astronaut on the Moon.",
-   "context": "This card is about the history of one question: do heavy things fall faster? Several people found the answer, and they argued about it for centuries."
+   "context": "This card is about the history of one question: do heavy things fall faster? Several people found the answer, and they argued about it for centuries.",
+   "tier": "rec"
   },
   {
    "concept": "Galileo's tied-together stones",
@@ -251,7 +256,8 @@
    ],
    "perspectives": [],
    "art": "Two stones, one big and one small, tied together with a string, falling, with a puzzled question mark above them.",
-   "context": "Can you prove an idea wrong just by thinking? This card shows how Galileo did it with two imaginary stones tied together."
+   "context": "Can you prove an idea wrong just by thinking? This card shows how Galileo did it with two imaginary stones tied together.",
+   "tier": "opt"
   },
   {
    "concept": "Falling things speed up",
@@ -293,7 +299,8 @@
       "value": 80
      }
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Everything pulls everything",
@@ -307,7 +314,8 @@
    ],
    "perspectives": [],
    "art": "A child and the Earth with two equal arrows pulling towards each other, the Earth's arrow labelled with a tiny wobble.",
-   "context": "Is it only the Earth that pulls? This card explains that everything with mass pulls on everything else, even you."
+   "context": "Is it only the Earth that pulls? This card explains that everything with mass pulls on everything else, even you.",
+   "tier": "rec"
   },
   {
    "concept": "Gurutva: old Indian ideas about falling",
@@ -336,7 +344,8 @@
     }
    ],
    "art": "An old palm-leaf manuscript with Sanskrit writing, a stone falling beside it, and the word gurutva glowing.",
-   "context": "This card is about what ancient Indian thinkers wrote about falling. People still argue about how much they knew."
+   "context": "This card is about what ancient Indian thinkers wrote about falling. People still argue about how much they knew.",
+   "tier": "opt"
   },
   {
    "concept": "Einstein's picture: mass bends space and time",
@@ -358,7 +367,11 @@
     }
    ],
    "art": "A dupatta held stretched by four hands, a heavy ball making a deep dent in the middle, a marble curving in towards it.",
-   "context": "Is gravity really a pull? This card gives Einstein's answer: mass bends space and time, and falling things follow the bends."
+   "context": "Is gravity really a pull? This card gives Einstein's answer: mass bends space and time, and falling things follow the bends.",
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "Falling together feels like floating",
@@ -372,7 +385,8 @@
    ],
    "perspectives": [],
    "art": "Astronauts and a floating water bottle inside the space station, with the round Earth below and a dotted line showing the station falling round it.",
-   "context": "Why do astronauts float? This card explains that falling things feel weightless, even when gravity is still strong."
+   "context": "Why do astronauts float? This card explains that falling things feel weightless, even when gravity is still strong.",
+   "tier": "rec"
   },
   {
    "concept": "Can you jump into space? Escape speed",
@@ -413,7 +427,8 @@
       "emoji": "🪐"
      }
     ]
-   }
+   },
+   "tier": "opt"
   },
   {
    "concept": "Places that stay in step: Lagrange points",
@@ -426,7 +441,8 @@
    ],
    "perspectives": [],
    "art": "The Sun on the left, the Earth on the right, and a small spacecraft between them on the same line, with dotted circles showing the Earth and the spacecraft going round the Sun together.",
-   "context": "Can a spacecraft stay in one place between the Sun and the Earth? This card is about Lagrange points, and India's Sun-watching spacecraft."
+   "context": "Can a spacecraft stay in one place between the Sun and the Earth? This card is about Lagrange points, and India's Sun-watching spacecraft.",
+   "tier": "opt"
   },
   {
    "concept": "Light falls too",
@@ -439,7 +455,8 @@
    ],
    "perspectives": [],
    "art": "Starlight from a far star curving around the edge of the eclipsed Sun on its way to a telescope on Earth.",
-   "context": "Does gravity pull on light? This card tells how a 1919 eclipse showed that light falls too."
+   "context": "Does gravity pull on light? This card tells how a 1919 eclipse showed that light falls too.",
+   "tier": "rec"
   },
   {
    "concept": "Clocks tick slower lower down",
@@ -452,7 +469,8 @@
    ],
    "perspectives": [],
    "art": "Two clocks, one on a shelf and one on the floor, the higher one ticking a tiny bit faster, with a GPS satellite in the sky above.",
-   "context": "Can gravity change time? This card shows that clocks tick slower lower down, and why phone maps depend on it."
+   "context": "Can gravity change time? This card shows that clocks tick slower lower down, and why phone maps depend on it.",
+   "tier": "opt"
   },
   {
    "concept": "How living things know which way is down",
@@ -474,7 +492,8 @@
     }
    ],
    "art": "A bean seedling planted sideways in a glass jar, the root curving down and the shoot curving up, with a tiny zoom showing starch grains settling at the bottom of a root cell.",
-   "context": "Your body and plants both sense gravity. This card is about how, and what scientists are still unsure of."
+   "context": "Your body and plants both sense gravity. This card is about how, and what scientists are still unsure of.",
+   "tier": "rec"
   },
   {
    "concept": "What is gravity, deep down? Gravitons and the big unknown",
@@ -495,7 +514,8 @@
     }
    ],
    "art": "Two giant black holes spiralling together, sending ripples across a space-time grid, with a tiny question mark among the ripples.",
-   "context": "We know how gravity behaves, but not what it is. This card is about the biggest open question of all, and the hunt for gravitons."
+   "context": "We know how gravity behaves, but not what it is. This card is about the biggest open question of all, and the hunt for gravitons.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -3665,7 +3685,8 @@
    "a": 0,
    "why": "The heavy ball bends the sheet and makes a dent, so the marbles roll down into it. This is a model of Einstein's idea that mass bends space.",
    "outcome": 4,
-   "how": "a2"
+   "how": "a2",
+   "card": 10
   },
   {
    "t": "mcq",

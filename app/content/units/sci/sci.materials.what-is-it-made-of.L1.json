@@ -89,7 +89,8 @@
     }
    ],
    "context": "This card says what a material is. In the Material Hunt, you sorted kitchen things by material.",
-   "art": "A kitchen shelf with a steel kadai, a glass jar, a plastic dabba, a wooden ladle, a folded towel and a paper bag, each with a small label."
+   "art": "A kitchen shelf with a steel kadai, a glass jar, a plastic dabba, a wooden ladle, a folded towel and a paper bag, each with a small label.",
+   "tier": "req"
   },
   {
    "concept": "How to tell what a thing is made of",
@@ -112,7 +113,8 @@
     }
    ],
    "context": "This card shows how to be a material detective, using your eyes, hands and ears.",
-   "art": "A boy tapping a steel plate with a spoon and listening, while a girl beside him looks at the grain on a wooden board."
+   "art": "A boy tapping a steel plate with a spoon and listening, while a girl beside him looks at the grain on a wooden board.",
+   "tier": "req"
   },
   {
    "concept": "One material makes many things, and one thing can have many materials",
@@ -135,7 +137,8 @@
     }
    ],
    "context": "In the Paper Cup Puzzle, you cut a paper cup open and found a thin plastic skin inside. This card explains how one thing can be made of two materials.",
-   "art": "A paper cup cut open and laid flat, with a thin clear plastic skin peeling away from the inside, next to an open umbrella with arrows to its fabric, metal and handle."
+   "art": "A paper cup cut open and laid flat, with a thin clear plastic skin peeling away from the inside, next to an open umbrella with arrows to its fabric, metal and handle.",
+   "tier": "rec"
   },
   {
    "concept": "Where materials come from",
@@ -158,7 +161,8 @@
     }
    ],
    "context": "This card says where the six materials come from.",
-   "art": "A simple chart with six arrows: a tree to a wooden chair, a cotton plant to a shirt, a rock to a steel spoon, sand to a glass jar, a dark oil drop to a plastic bucket, and a tree to a book."
+   "art": "A simple chart with six arrows: a tree to a wooden chair, a cotton plant to a shirt, a rock to a steel spoon, sand to a glass jar, a dark oil drop to a plastic bucket, and a tree to a book.",
+   "tier": "rec"
   }
  ],
  "agreed": [

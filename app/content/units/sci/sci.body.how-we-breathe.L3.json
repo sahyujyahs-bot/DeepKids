@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "That we breathe in and out without stopping, and how often, is counted and agreed. The different ways of thinking about breath come in later cards.",
    "art": "A clock face with a ring of twenty small puffs of air around it, and a child sitting cross-legged in the middle.",
-   "context": "This card says what breathing is and how many breaths a child takes in a minute and in a day."
+   "context": "This card says what breathing is and how many breaths a child takes in a minute and in a day.",
+   "tier": "req"
   },
   {
    "concept": "The nose cleans, warms and wets the air before it goes deeper",
@@ -58,7 +59,8 @@
     }
    ],
    "art": "A side view of a head cut through the nose, showing nostril hairs, folded inner walls coated with mucus, and dust specks stuck to the walls.",
-   "context": "This card follows air through the first part of the air path, the nose, and says what the nose does to the air."
+   "context": "This card follows air through the first part of the air path, the nose, and says what the nose does to the air.",
+   "tier": "req"
   },
   {
    "concept": "You breathe mostly through one nostril at a time, and the two take turns",
@@ -84,7 +86,8 @@
     }
    ],
    "art": "A steel plate held under a nose with two fog patches, one large and one small, and a small clock arrow showing them swapping.",
-   "context": "This card shows that the two nostrils take turns, which a child can test with a steel plate."
+   "context": "This card shows that the two nostrils take turns, which a child can test with a steel plate.",
+   "tier": "opt"
   },
   {
    "concept": "The windpipe is a tube held open by rings, with a flap that keeps food out",
@@ -98,7 +101,8 @@
    "perspectives": [],
    "one_view": "The shape and working of the windpipe can be seen directly in the body and on scans, and doctors agree about it.",
    "art": "A front view of a neck and chest with the ridged windpipe in front, the smooth food pipe behind, and a small flap folding over the windpipe.",
-   "context": "This card follows air from the throat into the windpipe and explains why food does not go the same way."
+   "context": "This card follows air from the throat into the windpipe and explains why food does not go the same way.",
+   "tier": "opt"
   },
   {
    "concept": "Your voice is made from breath on its way out",
@@ -113,7 +117,8 @@
    "perspectives": [],
    "one_view": "Cameras passed down the throat show the vocal cords shaking, so there is one agreed account of how the voice is made.",
    "art": "A child with two fingers on her throat, and a small circle beside her showing two folds close together with air passing up between them.",
-   "context": "This card shows a second job of the air path: the breath going out is what makes the voice."
+   "context": "This card shows a second job of the air path: the breath going out is what makes the voice.",
+   "tier": "opt"
   },
   {
    "concept": "The windpipe branches again and again, like a tree turned upside down",
@@ -128,7 +133,8 @@
    "perspectives": [],
    "one_view": "The branching of the air tubes has been traced and counted in real lungs, so only one account exists.",
    "art": "Two lungs drawn see-through, with the windpipe as a trunk at the top and finer and finer branches filling each lung like an upside-down tree.",
-   "context": "This card shows how one windpipe divides into millions of tiny tubes, so that air can reach every part of the lungs."
+   "context": "This card shows how one windpipe divides into millions of tiny tubes, so that air can reach every part of the lungs.",
+   "tier": "req"
   },
   {
    "concept": "At the tip of every twig are tiny air sacs, where air meets blood",
@@ -143,7 +149,8 @@
    "perspectives": [],
    "one_view": "The air sacs and the passing of gases through their walls have been seen and measured, and scientists agree. How blood carries the oxygen onward belongs to the lesson on heart, blood and breath.",
    "art": "A zoom-in from a lung to one twig ending in a grape-like bunch of air sacs, with red and blue hair-thin blood tubes wrapped round one sac and small arrows for oxygen going in and carbon dioxide coming out.",
-   "context": "This card reaches the end of the air path, the tiny air sacs, and says what happens there."
+   "context": "This card reaches the end of the air path, the tiny air sacs, and says what happens there.",
+   "tier": "req"
   },
   {
    "concept": "A thin soapy film stops the wet air sacs from sticking shut",
@@ -157,7 +164,8 @@
    "perspectives": [],
    "one_view": "The soapy film has been collected and measured, and treating babies with it works, so doctors agree about what it does.",
    "art": "Two tiny air sacs side by side: one collapsed and stuck like a wet bag, one round and open with a thin shiny film lining its inside.",
-   "context": "This card explains why millions of wet, tiny air sacs do not collapse. It also names the woman who found out why early babies struggled to breathe."
+   "context": "This card explains why millions of wet, tiny air sacs do not collapse. It also names the woman who found out why early babies struggled to breathe.",
+   "tier": "opt"
   },
   {
    "concept": "The lungs cannot move themselves: the diaphragm and the rib muscles change the size of the chest",
@@ -172,7 +180,8 @@
    "perspectives": [],
    "one_view": "X-ray and scan films show the diaphragm and ribs moving at each breath, so there is one agreed account.",
    "art": "Two side-by-side chests: breathing in with the diaphragm flat and low and the ribs lifted, breathing out with the diaphragm domed and the ribs lowered.",
-   "context": "This card names the two sets of muscles that do the work of breathing, because the lungs cannot do it themselves."
+   "context": "This card names the two sets of muscles that do the work of breathing, because the lungs cannot do it themselves.",
+   "tier": "req"
   },
   {
    "concept": "When the chest makes more room, the air outside pushes in",
@@ -195,7 +204,8 @@
     }
    ],
    "art": "A child's chest drawn as a box getting wider, with small arrows of outside air pressing on the body from all sides and one stream of arrows going in through the nose.",
-   "context": "This card explains what actually moves the air: the push of the air around us, after the muscles have made room."
+   "context": "This card explains what actually moves the air: the push of the air around us, after the muscles have made room.",
+   "tier": "req"
   },
   {
    "concept": "The air you breathe out still holds most of its oxygen",
@@ -210,7 +220,8 @@
    "perspectives": [],
    "one_view": "The gases in breathed-in and breathed-out air are measured with instruments and the figures are agreed.",
    "art": "Two bars of 100 squares side by side, one for air in and one for air out, coloured to show nitrogen, oxygen and carbon dioxide, with water drops beside the second bar.",
-   "context": "This card compares the air going in with the air coming out, with numbers."
+   "context": "This card compares the air going in with the air coming out, with numbers.",
+   "tier": "rec"
   },
   {
    "concept": "Breathing moves air, and respiration is what cells do with the oxygen",
@@ -232,7 +243,8 @@
     }
    ],
    "art": "A child running, with a zoom-in circle on one leg muscle cell showing sugar and oxygen going in and carbon dioxide, water and a small warm glow coming out.",
-   "context": "This card separates two words that are often mixed up: breathing, done by the chest, and respiration, done by every cell."
+   "context": "This card separates two words that are often mixed up: breathing, done by the chest, and respiration, done by every cell.",
+   "tier": "req"
   },
   {
    "concept": "You breathe faster when you run because carbon dioxide builds up",
@@ -246,7 +258,8 @@
    "perspectives": [],
    "one_view": "The body's sensing of carbon dioxide has been measured in many experiments. Who sets the pace of heart and lungs is taken further in the lesson on organs.",
    "art": "A girl running with small grey puffs labelled carbon dioxide leaving her leg muscles into the blood, an arrow to a sensor at the base of the brain, and an arrow back to the diaphragm.",
-   "context": "This card answers why running makes you breathe faster, and names the signal the body listens to."
+   "context": "This card answers why running makes you breathe faster, and names the signal the body listens to.",
+   "tier": "req"
   },
   {
    "concept": "Breath runs without you, and you can also take charge of it",
@@ -273,7 +286,8 @@
     }
    ],
    "art": "A child blowing gently on a pinwheel, with a small picture of the base of the brain marked 'runs without asking' and the front of the brain marked 'can take charge'.",
-   "context": "This card shows that breathing is both automatic and chosen, and gives three ways people have used that fact."
+   "context": "This card shows that breathing is both automatic and chosen, and gives three ways people have used that fact.",
+   "tier": "opt"
   },
   {
    "concept": "A moving carpet of mucus sweeps dust out, and coughs and sneezes blast it out",
@@ -287,7 +301,11 @@
    "perspectives": [],
    "one_view": "The cilia and the moving mucus can be watched under a microscope and timed, so there is one agreed account.",
    "art": "A zoom-in on the wall of an air tube: a row of cells with tiny hairs all bending the same way, carrying a sheet of mucus dotted with dust specks upward.",
-   "context": "This card shows how the air path cleans itself, with mucus, tiny hairs, coughs and sneezes."
+   "context": "This card shows how the air path cleans itself, with mucus, tiny hairs, coughs and sneezes.",
+   "tier": "opt",
+   "quiz": [
+    1
+   ]
   },
   {
    "concept": "Smoke and very fine dust get past the guards and harm the air path",
@@ -303,7 +321,8 @@
    "perspectives": [],
    "one_view": "The harm done by smoke and fine dust is measured in many studies in many countries. What is not settled is how low the level must be before it is fully safe, and that is given in the open questions.",
    "art": "A cut-through air tube with large dust stuck in mucus near the top and tiny smoke specks drifting past limp, flattened hairs down into the air sacs.",
-   "context": "This card says what smoke and fine dust do to the air path, where they come from, and what lowers them."
+   "context": "This card says what smoke and fine dust do to the air path, where they come from, and what lowers them.",
+   "tier": "rec"
   },
   {
    "concept": "In high mountains each breath holds less oxygen",
@@ -318,7 +337,8 @@
    "perspectives": [],
    "one_view": "The thinning of air with height is measured with instruments, and its effect on breathing is agreed.",
    "art": "A tall column of air dots above a seashore child, closely packed, beside a short column above a child in Leh, loosely spread, with a goose flying over mountain peaks.",
-   "context": "This card uses the push of the air again, to explain why breathing is harder in high mountains."
+   "context": "This card uses the push of the air again, to explain why breathing is harder in high mountains.",
+   "tier": "opt"
   },
   {
    "concept": "Other animals take in oxygen through gills, skin and air tubes, and all of them use a thin wet surface",
@@ -333,7 +353,11 @@
    "perspectives": [],
    "one_view": "These body parts can be seen and their working is measured. The lesson on lungs, gills and air tubes compares them in detail.",
    "art": "Four small panels: a fish with red gills, an earthworm with arrows through the skin, a cockroach with dots along the side and fine tubes inside, and a child's air sacs, each with a blue wet layer marked.",
-   "context": "This card looks at how other animals take in oxygen, and finds the one thing all the ways share."
+   "context": "This card looks at how other animals take in oxygen, and finds the one thing all the ways share.",
+   "tier": "opt",
+   "quiz": [
+    15
+   ]
   },
   {
    "concept": "Plants take in and give out gases through tiny pores",
@@ -356,7 +380,11 @@
     }
    ],
    "art": "The underside of a leaf under a lens showing many tiny bean-shaped pairs of guard cells, some open and some closed, with a mangrove root poking out of mud in the corner.",
-   "context": "This card shows how plants exchange gases, and corrects a common half-truth about plants and oxygen."
+   "context": "This card shows how plants exchange gases, and corrects a common half-truth about plants and oxygen.",
+   "tier": "opt",
+   "quiz": [
+    16
+   ]
   },
   {
    "concept": "Why do we yawn? Nobody is sure",
@@ -382,7 +410,8 @@
     }
    ],
    "art": "A child, a dog and a parrot all yawning at once, with three thought bubbles holding a snowflake, an alarm clock and a group of linked figures.",
-   "context": "This card takes one everyday kind of breath, the yawn, and shows that science has several ideas about it and no settled answer."
+   "context": "This card takes one everyday kind of breath, the yawn, and shows that science has several ideas about it and no settled answer.",
+   "tier": "opt"
   },
   {
    "concept": "Is breath only moving air, or is it life itself? Prana, qi and spirit",
@@ -408,7 +437,8 @@
     }
    ],
    "art": "A child breathing out a faint cloud in which the words prana, qi and spiritus float, with a small flask and gas tube drawn on the other side.",
-   "context": "This card sets the old idea that breath is life beside the scientific account of gases, and says honestly where science stops."
+   "context": "This card sets the old idea that breath is life beside the scientific account of gases, and says honestly where science stops.",
+   "tier": "opt"
   },
   {
    "concept": "Engineers copy the chest to help people breathe",
@@ -423,7 +453,8 @@
    "perspectives": [],
    "one_view": "These machines are built and tested, and they work on measured rules about the push of air.",
    "art": "A row of five tools: a blacksmith's bellows, a stethoscope, a peak flow meter, an N95 mask and a hospital ventilator, each with a small arrow showing which way air moves.",
-   "context": "This card shows how the rule behind breathing is used in tools that listen to, measure, clean and assist the breath."
+   "context": "This card shows how the rule behind breathing is used in tools that listen to, measure, clean and assist the breath.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -2545,7 +2576,8 @@
    ],
    "a": 1,
    "why": "The nose hairs catch big specks, and the mucus catches smaller ones and germs. The nose is the first guard, and the air sacs are at the very end of the path.",
-   "outcome": 0
+   "outcome": 0,
+   "card": 15
   },
   {
    "t": "mcq",
@@ -2713,7 +2745,8 @@
    ],
    "a": 0,
    "why": "An earthworm has no lungs and no gills. Oxygen passes through the damp skin, which is why an earthworm on a dry road is in danger.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 18
   },
   {
    "t": "mcq",
@@ -2725,7 +2758,8 @@
    ],
    "a": 2,
    "why": "A plant has no lungs. Gases drift in and out through the pores, called stomata, and guard cells open and close them.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 19
   }
  ],
  "worksheets": [

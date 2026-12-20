@@ -139,7 +139,8 @@
    "perspectives": [],
    "art": "Three small pictures in a row: a light bag pulling a cart slowly, a heavy bag pulling the same cart quickly, and the heavy bag pulling a loaded cart slowly.",
    "context": "This card gives the main idea of the unit, which is Isaac Newton's second law of motion.",
-   "how": "e1"
+   "how": "e1",
+   "tier": "req"
   },
   {
    "concept": "Acceleration: how quickly the speed changes",
@@ -154,7 +155,8 @@
    "perspectives": [],
    "art": "A cycle at three moments, one second apart, labelled 0, 1 and 2 metres per second, with an arrow showing the speed growing.",
    "context": "This card explains the word acceleration, which the second law uses for 'how much motion changes'.",
-   "how": "e2"
+   "how": "e2",
+   "tier": "req"
   },
   {
    "concept": "A bigger force changes motion more",
@@ -169,7 +171,8 @@
    "perspectives": [],
    "art": "Two carts side by side: one pulled by a short arrow with a speed meter reading 1, and one pulled by an arrow twice as long with a speed meter reading 2.",
    "context": "This card is about the pull test: what happens to a cart when only the size of the pull changes.",
-   "how": "e1"
+   "how": "e1",
+   "tier": "req"
   },
   {
    "concept": "A bigger mass changes motion less",
@@ -184,7 +187,8 @@
    "perspectives": [],
    "art": "A child pushing an empty gas cylinder easily and the same child pushing a full cylinder, which hardly moves.",
    "context": "This card is about the load test: what happens to a cart when only the load changes.",
-   "how": "e1"
+   "how": "e1",
+   "tier": "req"
   },
   {
    "concept": "Putting a number on a force: the newton",
@@ -199,7 +203,8 @@
    "perspectives": [],
    "art": "A cart of 3 kilograms with an arrow of 6 newtons and a label showing it gains 2 metres per second every second.",
    "context": "This card puts numbers on the second law and explains the unit of force, the newton.",
-   "how": "e1"
+   "how": "e1",
+   "tier": "rec"
   },
   {
    "concept": "Net force: pushes and pulls that add and cancel",
@@ -214,7 +219,8 @@
    "perspectives": [],
    "art": "A cyclist with two equal arrows, one forward and one back, beside a book on a table with two equal arrows, one down and one up.",
    "context": "This card explains why a push does not always make a thing speed up, because other forces may push back.",
-   "how": "a1"
+   "how": "a1",
+   "tier": "rec"
   },
   {
    "concept": "Why a heavy thing and a light thing fall together",
@@ -229,7 +235,8 @@
    "perspectives": [],
    "art": "A hammer and a feather falling side by side on the grey ground of the Moon, with the Earth in the black sky.",
    "context": "This card uses the second law to answer a puzzle: why heavy things do not fall faster.",
-   "how": "e2"
+   "how": "e2",
+   "tier": "rec"
   },
   {
    "concept": "Why heavy vehicles need longer to stop",
@@ -244,7 +251,8 @@
    "perspectives": [],
    "art": "Three vehicles braking on one road: a cycle, a car and a loaded lorry, with brake marks growing longer behind each one.",
    "context": "This card uses the second law to explain stopping distance and road safety.",
-   "how": "p1"
+   "how": "p1",
+   "tier": "rec"
   },
   {
    "concept": "Stopping gently: spreading a stop over more time",
@@ -259,7 +267,8 @@
    "perspectives": [],
    "art": "A cricket fielder with hands moving back as a ball arrives, with a long arrow showing the longer stop.",
    "context": "This card is about the time a stop takes, and why a slower stop is a gentler stop.",
-   "how": "a3"
+   "how": "a3",
+   "tier": "opt"
   },
   {
    "concept": "A rocket speeds up faster as it gets lighter",
@@ -273,7 +282,8 @@
    ],
    "perspectives": [],
    "art": "A rocket with three stages at launch, and the same rocket higher up with one stage left, with longer speed arrows as it gets lighter.",
-   "context": "This card shows the second law at work in a place where the mass keeps changing: a rocket."
+   "context": "This card shows the second law at work in a place where the mass keeps changing: a rocket.",
+   "tier": "rec"
   },
   {
    "concept": "What is a force, and does the law always hold?",
@@ -302,7 +312,8 @@
     }
    ],
    "art": "A child looking at a cart on a table, and behind the child a large galaxy in the night sky, with a faint question mark between the two.",
-   "context": "This card is about what scientists still argue about: what a force is, and whether the second law is always right."
+   "context": "This card is about what scientists still argue about: what a force is, and whether the second law is always right.",
+   "tier": "rec"
   }
  ],
  "agreed": [

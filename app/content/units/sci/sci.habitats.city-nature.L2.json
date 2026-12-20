@@ -71,7 +71,8 @@
    ],
    "perspectives": [],
    "context": "This card says that a town or a city is a habitat, for people and for many other beings.",
-   "art": "A cut-away picture of a city building and street, with labels showing who lives where: pigeons on ledges, ants under tiles, a gecko by a light, a crow in a tree, a dog under a parked car."
+   "art": "A cut-away picture of a city building and street, with labels showing who lives where: pigeons on ledges, ants under tiles, a gecko by a light, a crow in a tree, a dog under a parked car.",
+   "tier": "req"
   },
   {
    "concept": "What a street tree gives",
@@ -85,7 +86,8 @@
    ],
    "perspectives": [],
    "context": "This card says what one street tree gives to the living beings nearby.",
-   "art": "A big peepal tree by a road, with a crow's nest, a squirrel, a koel eating figs, bees at flowers, a caterpillar on a leaf and a dog asleep in the shade."
+   "art": "A big peepal tree by a road, with a crow's nest, a squirrel, a koel eating figs, bees at flowers, a caterpillar on a leaf and a dog asleep in the shade.",
+   "tier": "req"
   },
   {
    "concept": "Why some animals do well in cities",
@@ -99,7 +101,8 @@
    ],
    "perspectives": [],
    "context": "This card says why crows, pigeons and mynas do well in towns, and why some other beings find towns hard.",
-   "art": "Two pictures side by side: wild rock doves on a cliff ledge, and city pigeons on the ledges of a tall building."
+   "art": "Two pictures side by side: wild rock doves on a cliff ledge, and city pigeons on the ledges of a tall building.",
+   "tier": "rec"
   },
   {
    "concept": "How city noise changes bird songs",
@@ -126,7 +129,8 @@
     }
    ],
    "context": "This card says what many birds do about city noise, and what scientists still argue about.",
-   "art": "A bird on a lamp post singing, with her song drawn as small high notes floating above a band of low rumbling lines coming from traffic below."
+   "art": "A bird on a lamp post singing, with her song drawn as small high notes floating above a band of low rumbling lines coming from traffic below.",
+   "tier": "rec"
   },
   {
    "concept": "Night in the city",
@@ -149,7 +153,8 @@
     }
    ],
    "context": "This card is about the city at night: the lights, the insects and the animals who hunt them.",
-   "art": "A street light at night with moths circling it, a gecko on the wall below and a small bat swooping past."
+   "art": "A street light at night with moths circling it, a gecko on the wall below and a small bat swooping past.",
+   "tier": "opt"
   }
  ],
  "agreed": [

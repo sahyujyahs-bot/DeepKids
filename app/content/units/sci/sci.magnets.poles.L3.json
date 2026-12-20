@@ -110,7 +110,8 @@
     }
    ],
    "art": "A bar magnet with N and S labels, paper clips bunched at each end, and an arrow from N towards a compass rose.",
-   "context": "This card explains what the poles of a magnet are, and how to tell north from south."
+   "context": "This card explains what the poles of a magnet are, and how to tell north from south.",
+   "tier": "req"
   },
   {
    "concept": "Unlike poles attract, like poles repel",
@@ -132,7 +133,8 @@
     }
    ],
    "art": "Three pairs of bar magnets: N facing S with arrows together, N facing N and S facing S with arrows apart.",
-   "context": "This card gives the rule for when two magnets attract and when they repel."
+   "context": "This card gives the rule for when two magnets attract and when they repel.",
+   "tier": "req"
   },
   {
    "concept": "A magnet that is free to turn ends up attracting",
@@ -154,7 +156,8 @@
     }
    ],
    "art": "Two bar magnets on floating lids: first pushing apart, then one turning round, then stuck together north to south.",
-   "context": "This card explains what you saw in the Magnet Boats experiment: why a pushed-away magnet does not stay away."
+   "context": "This card explains what you saw in the Magnet Boats experiment: why a pushed-away magnet does not stay away.",
+   "tier": "rec"
   },
   {
    "concept": "Iron is attracted by both poles",
@@ -176,7 +179,8 @@
     }
    ],
    "art": "A paper clip stuck to the N end and another stuck to the S end of a bar magnet, with small S and N letters on the clips' touching ends.",
-   "context": "This card explains why repelling is the sure test of a magnet."
+   "context": "This card explains why repelling is the sure test of a magnet.",
+   "tier": "req"
   },
   {
    "concept": "Cut a magnet, and you get two magnets",
@@ -198,7 +202,8 @@
     }
    ],
    "art": "A bar magnet cut into two, then four, pieces, each piece with its own N and S labels and tiny arrows inside all pointing the same way.",
-   "context": "This card explains why you can never get a north pole on its own by cutting a magnet."
+   "context": "This card explains why you can never get a north pole on its own by cutting a magnet.",
+   "tier": "rec"
   },
   {
    "concept": "The Earth's far north is a magnetic south pole",
@@ -220,7 +225,8 @@
     }
    ],
    "art": "The Earth with a giant bar magnet drawn inside, its S end under the Arctic, and a small compass needle with its N end pointing up towards it.",
-   "context": "This card explains a puzzle about the names of the poles."
+   "context": "This card explains a puzzle about the names of the poles.",
+   "tier": "rec"
   },
   {
    "concept": "Bendy fridge magnets have many poles",
@@ -242,7 +248,8 @@
     }
    ],
    "art": "Close-up of a bendy fridge magnet's back, with thin stripes coloured red and blue in turn.",
-   "context": "This card explains what you feel when you slide two bendy fridge magnets over each other."
+   "context": "This card explains what you feel when you slide two bendy fridge magnets over each other.",
+   "tier": "rec"
   },
   {
    "concept": "Could a north pole exist on its own?",
@@ -264,7 +271,8 @@
     }
    ],
    "art": "A scientist in a 1980s laboratory watching a single spike on a long paper chart from a coil of wire.",
-   "context": "This card is about an open question: can a north pole exist without a south pole?"
+   "context": "This card is about an open question: can a north pole exist without a south pole?",
+   "tier": "opt"
   }
  ],
  "agreed": [

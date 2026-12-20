@@ -120,7 +120,8 @@
     "When children in Chennai eat lunch at noon, children in New York are fast asleep."
    ],
    "art": "The Earth seen from above the North Pole with an anticlockwise arrow, the day-night line drawn, and Dong, Guwahati and Mumbai marked on it.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The Sun is highest about 4 minutes later for every degree you go west",
@@ -134,7 +135,8 @@
     "A flagpole's shadow is longest just after sunrise and just before sunset, and shortest at solar noon."
    ],
    "art": "A row of five clocks above five cities from east to west, with a bracket between neighbours saying how many minutes later.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Clock time and Sun time: Indian Standard Time",
@@ -147,7 +149,8 @@
     "Many Assam tea gardens run on garden time, one hour ahead of Indian Standard Time."
    ],
    "art": "A map of India with a vertical line at 82.5 degrees east labelled 12 o'clock noon, and arrows to Guwahati and Mumbai showing the Sun's noon earlier and later.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "How fast you are carried: the same turn, a different circle",
@@ -160,7 +163,8 @@
     "A person at the North Pole is not carried anywhere. They turn once on the spot."
    ],
    "art": "A globe with three circles drawn at the equator, 30 degrees and 60 degrees north, each labelled with a speed in kilometres an hour.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Why we feel nothing, and two small things the spin does",
@@ -173,7 +177,8 @@
     "Spinning a ball of soft clay fast makes it bulge in the middle."
    ],
    "art": "A slightly squashed Earth beside a perfect circle, with a bathroom scale showing a slightly smaller number at the equator than at the pole.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "A day is 24 hours, but the Earth spins once in 23 hours 56 minutes",
@@ -186,7 +191,8 @@
     "The Earth turns 1 degree in 4 minutes. This one fact explains why noon comes 4 minutes later for each degree west, and why a star rises 4 minutes earlier each night."
    ],
    "art": "A top-down diagram of the Earth in two positions on its path round the Sun, with an arrow to a faraway star and a small extra angle marked after one spin.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Days on other planets",
@@ -199,7 +205,8 @@
     "On Venus, one spin takes longer than one trip round the Sun."
    ],
    "art": "Four planets in a row, Earth, Mars, Jupiter and Venus, each with a clock showing how long one spin takes.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "The Earth's day is slowly getting longer",
@@ -212,7 +219,8 @@
     "The 2011 Japan earthquake shortened the day by about 2 millionths of a second."
    ],
    "art": "A fossil coral with fine daily lines and thicker yearly bands, next to a clock showing a 22 hour day.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Why moths circle a lamp",
@@ -234,7 +242,8 @@
      "who": "The back-to-the-light idea (Samuel Fabian and colleagues, 2024)",
      "explanation": "High-speed cameras showed insects tilting so that their backs face the brightest light. Under an open sky, the brightest light is above them, so this keeps them upright. Near a lamp, the brightest light is close by, so they tilt, circle, and sometimes fly upside down."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "Night is full of life, and light can harm it",
@@ -247,7 +256,8 @@
     "Fireflies flash to find each other, and bright lights make this harder."
    ],
    "art": "A beach at night with baby turtles crawling in two directions, some to the sea and some towards the lights of a road.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   }
  ],
  "agreed": [

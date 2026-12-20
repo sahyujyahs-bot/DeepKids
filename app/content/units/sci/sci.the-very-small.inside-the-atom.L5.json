@@ -41,7 +41,8 @@
     }
    ],
    "art": "Five small drawings in a row: a solid ball, a ball with dots in it, a tiny Sun with planets, rings with fixed steps, and a fuzzy cloud, each with a small label of the evidence under it.",
-   "context": "This card says what a model is, and sets the question for the lesson: what could each picture of the atom not explain?"
+   "context": "This card says what a model is, and sets the question for the lesson: what could each picture of the atom not explain?",
+   "tier": "req"
   },
   {
    "concept": "Dalton's atom, about 1808: elements join in fixed weights, so matter comes in countable lumps",
@@ -63,7 +64,8 @@
     }
    ],
    "art": "A two-pan balance with one small weight marked hydrogen on one side and eight on the other marked oxygen, and two-and-one ball drawings of water above it.",
-   "context": "This card gives the first modern atom model and the evidence from weighing that it rests on."
+   "context": "This card gives the first modern atom model and the evidence from weighing that it rests on.",
+   "tier": "req"
   },
   {
    "concept": "Two rival pictures before the gold foil test: Thomson's soft ball and Nagaoka's Saturn",
@@ -85,7 +87,8 @@
     }
    ],
    "art": "Two drawings side by side: a soft pink ball with small dots inside it, and a heavy dot with a flat ring of small dots round it like Saturn.",
-   "context": "This card shows two reasonable pictures that competed, and that the one given up first was closer to the truth."
+   "context": "This card shows two reasonable pictures that competed, and that the one given up first was closer to the truth.",
+   "tier": "req"
   },
   {
    "concept": "The planet picture had a fatal flaw: a circling electron should fall into the nucleus",
@@ -99,7 +102,8 @@
    "perspectives": [],
    "one_view": "The sum is a plain result of the laws of electricity known since the 1860s, and no physicist disputes it. The disagreement was about what to do next, and it comes in the cards that follow.",
    "art": "A small ball spiralling inwards towards a dot, giving off wavy lines of light, with a stopwatch showing almost no time passed.",
-   "context": "This card shows why the tiny-Sun picture of the atom could not be the whole truth."
+   "context": "This card shows why the tiny-Sun picture of the atom could not be the whole truth.",
+   "tier": "req"
   },
   {
    "concept": "A clue from light: glowing hydrogen gives only a few exact colours, and a schoolteacher found their number rule",
@@ -113,7 +117,8 @@
    "perspectives": [],
    "one_view": "The lines and Balmer's rule are measurements, repeated in laboratories everywhere. What they mean is the subject of the next card.",
    "art": "A dark strip with four thin coloured lines, red, blue-green and two violets, each with its number below, and a small sum written beside the red line.",
-   "context": "This card gives the evidence that broke the planet picture: atoms give off only certain exact colours."
+   "context": "This card gives the evidence that broke the planet picture: atoms give off only certain exact colours.",
+   "tier": "rec"
   },
   {
    "concept": "Bohr, 1913: an electron in an atom can hold only certain energies, and a jump between two of them gives one colour",
@@ -135,7 +140,8 @@
     }
    ],
    "art": "A staircase of uneven steps beside a nucleus, with an electron dropping from the third step to the second and a red wavy arrow leaving.",
-   "context": "This card gives Bohr's fixed energy levels, what they explained and the two things they could not explain."
+   "context": "This card gives Bohr's fixed energy levels, what they explained and the two things they could not explain.",
+   "tier": "req"
   },
   {
    "concept": "The reason for fixed energies: an electron in an atom behaves as a wave, and a held wave fits only in whole-number patterns",
@@ -157,7 +163,8 @@
     }
    ],
    "art": "A veena string showing one, two and three loops, and beside it a round drum skin with ring-shaped and cross-shaped wave patterns.",
-   "context": "This card explains why only certain energies are allowed in an atom: an electron wave must fit, as a wave on a string must."
+   "context": "This card explains why only certain energies are allowed in an atom: an electron wave must fit, as a wave on a string must.",
+   "tier": "req"
   },
   {
    "concept": "An orbital is a map of where the electron is likely to be found, and it is different from a path",
@@ -179,7 +186,8 @@
     }
    ],
    "art": "A fuzzy ball of dots, dense in the middle and thin outside, beside a dumbbell of dots with a clear empty sheet between its two lobes.",
-   "context": "This card says what an orbital is, and that scientists disagree about calling it a real, visible thing."
+   "context": "This card says what an orbital is, and that scientists disagree about calling it a real, visible thing.",
+   "tier": "req"
   },
   {
    "concept": "Pauli's rule, 1925: one orbital holds at most two electrons, and the two must differ in spin",
@@ -201,7 +209,8 @@
     }
    ],
    "art": "A row of boxes, each holding one up arrow and one down arrow, with a third arrow turned away from a full box towards an empty box above.",
-   "context": "This card gives the rule that stops all electrons from crowding into the lowest orbital, and so makes shells."
+   "context": "This card gives the rule that stops all electrons from crowding into the lowest orbital, and so makes shells.",
+   "tier": "req"
   },
   {
    "concept": "Counting the orbitals gives the sizes of the shells: 2, 8, 18 and 32",
@@ -215,7 +224,8 @@
    "perspectives": [],
    "one_view": "The counts of orbitals follow from the mathematics of waves in three directions, and they match the measured energies of atoms. No rival account gives these numbers.",
    "art": "Four nested rings labelled 1 to 4, with small boxes on each ring: 1, 4, 9 and 16 boxes, each box holding two arrows.",
-   "context": "This card shows where the shell sizes 2, 8, 18 and 32 come from."
+   "context": "This card shows where the shell sizes 2, 8, 18 and 32 come from.",
+   "tier": "rec"
   },
   {
    "concept": "The school rule '2, 8, 8' is a short cut: shells overlap in energy, and some atoms break the filling order",
@@ -237,7 +247,8 @@
     }
    ],
    "art": "A ladder of energy steps where the first rung of shell 4 sits just below the top rungs of shell 3, with an electron choosing the lower rung.",
-   "context": "This card explains why the third shell seems to stop at 8, and admits that the filling rule has exceptions."
+   "context": "This card explains why the third shell seems to stop at 8, and admits that the filling rule has exceptions.",
+   "tier": "rec"
   },
   {
    "concept": "The outermost electrons decide how an atom behaves, and that is why the periodic table repeats",
@@ -256,7 +267,8 @@
    ],
    "art": "A strip of the periodic table with the first column and the seventh column coloured, and small ring drawings showing one outer dot and seven outer dots.",
    "context": "This card links shells to the repeating pattern of the periodic table.",
-   "one_view": "The link between outer electrons and the columns of the table is measured for every element, and chemists agree on it. The views above differ only about who deserves the credit."
+   "one_view": "The link between outer electrons and the columns of the table is measured for every element, and chemists agree on it. The views above differ only about who deserves the credit.",
+   "tier": "rec"
   },
   {
    "concept": "Why sodium gives an electron away easily: its outer electron is far out and shielded from the nucleus",
@@ -270,7 +282,8 @@
    "perspectives": [],
    "one_view": "Ionisation energies have been measured for every element to many decimal places, and the explanation from distance and shielding is agreed.",
    "art": "A sodium atom drawn as a nucleus marked 11+, two inner rings holding 10 electrons, and one lone electron far out with a thin weak arrow pointing in.",
-   "context": "This card explains what makes an atom a giver of electrons, with measured numbers."
+   "context": "This card explains what makes an atom a giver of electrons, with measured numbers.",
+   "tier": "opt"
   },
   {
    "concept": "Why chlorine takes an electron: there is one empty place close to a strongly pulling nucleus",
@@ -284,7 +297,8 @@
    "perspectives": [],
    "one_view": "The energy given out when chlorine gains an electron is measured. Pauling's scale is one of several scales in use, and they put the elements in nearly the same order.",
    "art": "A chlorine atom drawn as a nucleus marked 17+, with seven outer electrons and one dotted empty seat, and a thick strong arrow pulling a new electron in.",
-   "context": "This card explains what makes an atom a taker of electrons."
+   "context": "This card explains what makes an atom a taker of electrons.",
+   "tier": "opt"
   },
   {
    "concept": "'Atoms want a full shell' is a shorthand: the count of energy shows the trade pays only when the two ions pull together",
@@ -306,7 +320,8 @@
     }
    ],
    "art": "A balance sheet drawn on a slate: minus 5.1 for sodium, plus 3.6 for chlorine, then a large plus where two ions marked plus and minus move together.",
-   "context": "This card tests the rule 'atoms want a full shell' against measured energies and shows what the rule leaves out."
+   "context": "This card tests the rule 'atoms want a full shell' against measured energies and shows what the rule leaves out.",
+   "tier": "rec"
   },
   {
    "concept": "Between giving and taking lies sharing, and most joins are a mixture of the two",
@@ -320,7 +335,8 @@
    "perspectives": [],
    "one_view": "The difference in electronegativity between two atoms can be measured, and it predicts well where the electrons sit. Chemists agree that the kinds of bond shade into each other.",
    "art": "A line with three stops: two equal atoms with a pair of dots exactly between them, two unequal atoms with the dots nearer one, and two ions with the dots fully on one side.",
-   "context": "This card places giving and taking on one scale with sharing, and points to the lessons on molecules."
+   "context": "This card places giving and taking on one scale with sharing, and points to the lessons on molecules.",
+   "tier": "opt"
   },
   {
    "concept": "Noble gases were called unable to react, until Neil Bartlett made a compound of xenon in 1962",
@@ -334,7 +350,8 @@
    "perspectives": [],
    "one_view": "Xenon compounds can be made and weighed in any well-equipped laboratory. The lesson scientists draw is about method: Bartlett trusted measured energies over a rule of thumb.",
    "art": "A glass flask where a colourless gas and a red gas meet and an orange-yellow powder forms on the wall.",
-   "context": "This card shows a famous rule about full shells being overturned by a careful look at the energies."
+   "context": "This card shows a famous rule about full shells being overturned by a careful look at the energies.",
+   "tier": "rec"
   },
   {
    "concept": "Living cells run on handing electrons from one atom to another",
@@ -348,7 +365,8 @@
    "perspectives": [],
    "one_view": "The electron chains of respiration and photosynthesis have been mapped protein by protein, and biologists agree on the outline given here.",
    "art": "A row of round proteins in a cell membrane passing a small bright dot from one to the next like a relay, with an oxygen molecule waiting at the end.",
-   "context": "This card shows that the give and take of electrons is at work in every breath and every leaf."
+   "context": "This card shows that the give and take of electrons is at work in every breath and every leaf.",
+   "tier": "opt"
   },
   {
    "concept": "In heavy atoms the inner electrons move so fast that Einstein's relativity changes the chemistry, and nobody knows where the table ends",
@@ -370,7 +388,8 @@
     }
    ],
    "art": "A gold atom with its inner ring drawn pulled in tight and blurred with speed lines, and at the far corner of a periodic table a box marked 118 with a question mark after it.",
-   "context": "This card shows the simple shell picture bending in the heaviest atoms, and an open question about the end of the periodic table."
+   "context": "This card shows the simple shell picture bending in the heaviest atoms, and an open question about the end of the periodic table.",
+   "tier": "opt"
   },
   {
    "concept": "Is the quantum picture the last picture? It predicts everything measured, and still leaves open what an electron is",
@@ -396,7 +415,8 @@
     }
    ],
    "art": "A row of the five atom pictures fading towards a sixth frame that is empty except for a question mark, with a child looking at the empty frame.",
-   "context": "This card asks whether today's picture of the atom is final, and says plainly where the science runs out."
+   "context": "This card asks whether today's picture of the atom is final, and says plainly where the science runs out.",
+   "tier": "rec"
   }
  ],
  "agreed": [

@@ -90,7 +90,8 @@
     "A cockroach and a mosquito are insects too."
    ],
    "perspectives": [],
-   "art": "A big labelled drawing of an ant: head with two antennae, thorax with six legs, and abdomen."
+   "art": "A big labelled drawing of an ant: head with two antennae, thorax with six legs, and abdomen.",
+   "tier": "req"
   },
   {
    "concept": "A spider is not an insect",
@@ -104,7 +105,8 @@
     "A scorpion: eight legs, so a scorpion is in the spider group too."
    ],
    "perspectives": [],
-   "art": "An ant and a spider side by side, the same size, with their legs numbered: 6 on the ant and 8 on the spider, and their body parts outlined."
+   "art": "An ant and a spider side by side, the same size, with their legs numbered: 6 on the ant and 8 on the spider, and their body parts outlined.",
+   "tier": "req"
   },
   {
    "concept": "A worm has no legs",
@@ -118,7 +120,8 @@
     "Earthworms in a vermicompost bin, turning vegetable peels into soil."
    ],
    "perspectives": [],
-   "art": "Three drawings of one earthworm moving: front end stretched long and thin, then the body short and fat, then stretched again further along."
+   "art": "Three drawings of one earthworm moving: front end stretched long and thin, then the body short and fat, then stretched again further along.",
+   "tier": "rec"
   },
   {
    "concept": "Small bodies are strong for their size",
@@ -132,7 +135,8 @@
     "A person can carry a school bag, but not a load as big as the person."
    ],
    "perspectives": [],
-   "art": "On the left, an ant holding up a crumb bigger than her head. On the right, a girl trying to lift a sofa as big as herself, and not managing."
+   "art": "On the left, an ant holding up a crumb bigger than her head. On the right, a girl trying to lift a sofa as big as herself, and not managing.",
+   "tier": "rec"
   },
   {
    "concept": "Insects sense, learn and choose",
@@ -154,7 +158,8 @@
      "explanation": "We can see what insects do, but not what they feel. Many of their actions are built into their bodies from birth. We should be careful before saying that an insect enjoys something the way a child does."
     }
    ],
-   "art": "A fuzzy bumblebee pushing a small yellow ball across a floor, with two more bees watching."
+   "art": "A fuzzy bumblebee pushing a small yellow ball across a floor, with two more bees watching.",
+   "tier": "rec"
   }
  ],
  "agreed": [

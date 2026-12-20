@@ -131,7 +131,8 @@
      "explanation": "In 1999 Simons and Chabris asked people to watch a short film of players passing basketballs and count the passes made by one team. Partway through, a person in a gorilla suit walks into the middle, thumps their chest and walks off, and about half the viewers did not notice the gorilla at all. The result has been repeated many times and shows that attention is limited. It matters for road safety, because drivers busy with phones can miss people crossing."
     }
    ],
-   "art": "A child crossing a lane carefully, with dotted lines from her eyes and ears to her head, and from her head down to her legs."
+   "art": "A child crossing a lane carefully, with dotted lines from her eyes and ears to her head, and from her head down to her legs.",
+   "tier": "req"
   },
   {
    "concept": "Neurons: how the brain sends messages",
@@ -145,7 +146,8 @@
     "The longest neurons in your body run from the bottom of your back to your toes."
    ],
    "perspectives": [],
-   "art": "A web of neurons, each with a round middle, branches and a tail, joined to each other by tiny glowing gaps."
+   "art": "A web of neurons, each with a round middle, branches and a tail, joined to each other by tiny glowing gaps.",
+   "tier": "req"
   },
   {
    "concept": "How a memory is made",
@@ -159,7 +161,8 @@
     "You can still swim after a whole year without swimming, because skill memories last a long time."
    ],
    "perspectives": [],
-   "art": "Three steps drawn left to right: a child noticing a bright kite, the kite small inside a bubble, then the kite linked by lines to a rooftop and a festival in a bigger bubble."
+   "art": "Three steps drawn left to right: a child noticing a bright kite, the kite small inside a bubble, then the kite linked by lines to a rooftop and a festival in a bigger bubble.",
+   "tier": "req"
   },
   {
    "concept": "How practice changes the brain",
@@ -173,7 +176,8 @@
     "Practising a little every day works better than practising for a long time on one day."
    ],
    "perspectives": [],
-   "art": "Two drawings of the same path between two dots: on the left a faint dotted line labelled 'first try', on the right a thick bold line labelled 'after practice'."
+   "art": "Two drawings of the same path between two dots: on the left a faint dotted line labelled 'first try', on the right a thick bold line labelled 'after practice'.",
+   "tier": "rec"
   },
   {
    "concept": "Why we forget, and what helps us remember",
@@ -187,7 +191,8 @@
     "Trying to say a poem without looking, then checking, works better than reading it again and again."
    ],
    "perspectives": [],
-   "art": "A line that falls steeply then flattens, drawn as a slide in a park, with a child sliding down it, and a small ladder labelled 'recall again' going back up."
+   "art": "A line that falls steeply then flattens, drawn as a slide in a park, with a child sliding down it, and a small ladder labelled 'recall again' going back up.",
+   "tier": "rec"
   },
   {
    "concept": "Who else learns and remembers?",
@@ -201,7 +206,8 @@
     "Slime moulds, which are single-celled, find the shortest way through a maze to their food, and leave a trail that shows where they have already been."
    ],
    "perspectives": [],
-   "art": "A honeybee on a blue flower, a touch-me-not plant with half their leaves folded, and a girl writing in a notebook, side by side."
+   "art": "A honeybee on a blue flower, a touch-me-not plant with half their leaves folded, and a girl writing in a notebook, side by side.",
+   "tier": "rec"
   },
   {
    "concept": "Where is a memory kept?",
@@ -226,7 +232,8 @@
      "explanation": "Awareness comes first, and everything else rests on it. Memory is awareness holding on to what it has experienced. The brain is the way this happens in a human body."
     }
    ],
-   "art": "A girl lying on a mat looking up, with soft lines going from her head out to small pictures of a festival, a grandmother and a kite."
+   "art": "A girl lying on a mat looking up, with soft lines going from her head out to small pictures of a festival, a grandmother and a kite.",
+   "tier": "opt"
   }
  ],
  "agreed": [

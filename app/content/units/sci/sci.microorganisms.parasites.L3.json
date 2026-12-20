@@ -119,7 +119,8 @@
     "A koel chick grows up in a crow's nest, fed by the crow parents."
    ],
    "perspectives": [],
-   "art": "Three small pictures: a louse on a hair, yellow dodder threads wrapped round a green plant, and a crow feeding a dark koel chick in a nest."
+   "art": "Three small pictures: a louse on a hair, yellow dodder threads wrapped round a green plant, and a crow feeding a dark koel chick in a nest.",
+   "tier": "req"
   },
   {
    "concept": "Head lice: how a louse holds on",
@@ -133,7 +134,8 @@
     "Dogs and cats do not carry human head lice."
    ],
    "perspectives": [],
-   "art": "A louse drawn large, holding a hair with curved claws, and an egg glued to the same hair close to the scalp."
+   "art": "A louse drawn large, holding a hair with curved claws, and an egg glued to the same hair close to the scalp.",
+   "tier": "req"
   },
   {
    "concept": "Getting lice out: the fine-tooth comb",
@@ -146,7 +148,8 @@
     "Wiping the comb on a white tissue shows each louse clearly."
    ],
    "perspectives": [],
-   "art": "A grandmother combing a girl's wet hair on a doorstep in morning light, wiping a fine comb on a white cloth."
+   "art": "A grandmother combing a girl's wet hair on a doorstep in morning light, wiping a fine comb on a white cloth.",
+   "tier": "rec"
   },
   {
    "concept": "Fleas: how a tiny jumper finds a big host",
@@ -159,7 +162,8 @@
     "Fleas on rats once spread plague. In 1898 Paul-Louis Simond, working in Karachi and Bombay, found that rat fleas carry the plague germ."
    ],
    "perspectives": [],
-   "art": "A flea drawn large from the side, flat like a seed, with back legs folded ready to jump and backward spines along the body."
+   "art": "A flea drawn large from the side, flat like a seed, with back legs folded ready to jump and backward spines along the body.",
+   "tier": "req"
   },
   {
    "concept": "Ticks: wait, climb on and hold on",
@@ -172,7 +176,8 @@
     "In 1957, monkeys began dying in the Kyasanur forest in Shivamogga district, Karnataka. Scientists found that ticks there spread a virus, now called Kyasanur Forest Disease."
    ],
    "perspectives": [],
-   "art": "A tick on a blade of grass with front legs stretched out, and a dog walking past below."
+   "art": "A tick on a blade of grass with front legs stretched out, and a dog walking past below.",
+   "tier": "rec"
   },
   {
    "concept": "Worms that live inside us",
@@ -186,7 +191,8 @@
     "National Deworming Day is on 10 February and 10 August."
    ],
    "perspectives": [],
-   "art": "A cut-away picture of a child's tummy with a coiled worm inside, and around the tummy a chappal, a bar of soap, a nail cutter and washed vegetables."
+   "art": "A cut-away picture of a child's tummy with a coiled worm inside, and around the tummy a chappal, a bar of soap, a nail cutter and washed vegetables.",
+   "tier": "rec"
   },
   {
    "concept": "Mosquitoes: why she bites and how she finds you",
@@ -199,7 +205,8 @@
     "An Anopheles mosquito rests with her tail end tilted up, at an angle to the wall."
    ],
    "perspectives": [],
-   "art": "A female mosquito drawn large, with the cover of her proboscis bent back and six fine needles going into skin."
+   "art": "A female mosquito drawn large, with the cover of her proboscis bent back and six fine needles going into skin.",
+   "tier": "rec"
   },
   {
    "concept": "Malaria: a parasite with two hosts",
@@ -212,7 +219,8 @@
     "A mosquito only carries malaria if she has bitten a person with malaria at least one to two weeks earlier."
    ],
    "perspectives": [],
-   "art": "A circle of arrows: a mosquito biting a sleeping person, the parasite going to the liver and the blood, and a second mosquito picking the parasite up again."
+   "art": "A circle of arrows: a mosquito biting a sleeping person, the parasite going to the liver and the blood, and a second mosquito picking the parasite up again.",
+   "tier": "rec"
   },
   {
    "concept": "Keeping safe: close the path",
@@ -225,7 +233,8 @@
     "A lid on a water drum stops mosquitoes from laying eggs in it."
    ],
    "perspectives": [],
-   "art": "A flat at night with a net over the bed, a fan turning, a lid on a water drum and chappals by the door."
+   "art": "A flat at night with a net over the bed, a fan turning, a lid on a water drum and chappals by the door.",
+   "tier": "opt"
   },
   {
    "concept": "Do parasites sense and choose?",
@@ -246,7 +255,8 @@
      "explanation": "These are automatic responses to chemicals, built up over millions of years. They work without anything like thought, the way a thermostat switches on a heater."
     }
    ],
-   "art": "A thin yellow dodder seedling bending towards a tomato plant and away from a pot of wheat."
+   "art": "A thin yellow dodder seedling bending towards a tomato plant and away from a pot of wheat.",
+   "tier": "opt"
   }
  ],
  "agreed": [

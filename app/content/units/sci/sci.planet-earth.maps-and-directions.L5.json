@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "That a globe matches the Earth's shape and a flat sheet does not is plain geometry. The different views come when a mapmaker must choose what to give up, in the cards that follow.",
    "art": "A globe beside an open atlas, with a small arrow from India on the globe to India on the page.",
-   "context": "This card compares the globe and the atlas, and says what each is good and bad at."
+   "context": "This card compares the globe and the atlas, and says what each is good and bad at.",
+   "tier": "req"
   },
   {
    "concept": "Scale: how much ground one centimetre of map stands for",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "Scale is a matter of arithmetic, agreed by every mapmaker. What a mapmaker leaves out at a small scale is a choice, and later cards come back to it.",
    "art": "The same lake drawn three times at three scales, shrinking from a detailed shape to a single blue dot, with a scale bar under each.",
-   "context": "This card explains what a map's scale means, with Survey of India sheets as the example."
+   "context": "This card explains what a map's scale means, with Survey of India sheets as the example.",
+   "tier": "req"
   },
   {
    "concept": "Symbols are an agreement, and the agreement differs from country to country",
@@ -72,7 +74,8 @@
     }
    ],
    "art": "A strip of six map signs with their meanings, two of them shown with different meanings in two countries.",
-   "context": "This card says that map symbols are agreed signs, and that the choice of signs shows what a mapmaker cared about."
+   "context": "This card says that map symbols are agreed signs, and that the choice of signs shows what a mapmaker cared about.",
+   "tier": "req"
   },
   {
    "concept": "On a ball, a triangle's corners add up to more than they do on paper",
@@ -87,7 +90,8 @@
    "perspectives": [],
    "one_view": "This is a proved result of geometry that anyone can check on a ball. What it means for maps comes next.",
    "art": "A ball with a triangle from the top to the middle line, each of its three corners marked with a small square to show a right angle.",
-   "context": "This card shows, with a triangle of three right angles, that a ball's surface follows different rules from a flat page."
+   "context": "This card shows, with a triangle of three right angles, that a ball's surface follows different rules from a flat page.",
+   "tier": "req"
   },
   {
    "concept": "So no flat map can keep everything true",
@@ -102,7 +106,8 @@
    "perspectives": [],
    "one_view": "The impossibility is a proved theorem. People disagree only about which error is the best one to accept, and that argument has its own card below.",
    "art": "A globe covered in equal small circles, and beside it a flat map on which the same circles have become large near the top and oval at the sides.",
-   "context": "This card states that every flat map must be wrong somewhere, and that a projection is a choice of where."
+   "context": "This card states that every flat map must be wrong somewhere, and that a projection is a choice of where.",
+   "tier": "req"
   },
   {
    "concept": "Mercator's map keeps directions straight and pays for it in size",
@@ -129,7 +134,8 @@
     }
    ],
    "art": "A Mercator world map with Africa and Greenland outlined, and beside it the two outlines cut out and laid at their true sizes.",
-   "context": "This card explains what the Mercator map was made for, what it keeps true and what it stretches."
+   "context": "This card explains what the Mercator map was made for, what it keeps true and what it stretches.",
+   "tier": "req"
   },
   {
    "concept": "Which map should hang on the classroom wall? The argument is not over",
@@ -156,7 +162,11 @@
     }
    ],
    "art": "Three world maps in a row, Mercator, Gall-Peters and Equal Earth, with Africa shaded the same colour on each.",
-   "context": "This card sets out the argument between equal-area maps and compromise maps, and leaves the choice open."
+   "context": "This card sets out the argument between equal-area maps and compromise maps, and leaves the choice open.",
+   "tier": "opt",
+   "quiz": [
+    5
+   ]
   },
   {
    "concept": "North at the top is a habit, and the centre of the map is a choice too",
@@ -179,7 +189,8 @@
     }
    ],
    "art": "The same world map printed three ways: north at the top, south at the top, and centred on the Pacific Ocean.",
-   "context": "This card shows that the top and the centre of a map are customs that could have been different."
+   "context": "This card shows that the top and the centre of a map are customs that could have been different.",
+   "tier": "rec"
   },
   {
    "concept": "Measuring a country with one line and many angles",
@@ -206,7 +217,8 @@
     }
    ],
    "art": "A chain of triangles drawn up a map of India from the southern tip to the mountains, with one short side at the bottom marked 'baseline'.",
-   "context": "This card explains triangulation and how it was used to measure India from Madras northwards."
+   "context": "This card explains triangulation and how it was used to measure India from Madras northwards.",
+   "tier": "rec"
   },
   {
    "concept": "Peak XV: who found the highest mountain?",
@@ -233,7 +245,8 @@
     }
    ],
    "art": "A desk covered with pages of hand-written sums, and through the window a far line of snow peaks, one marked XV.",
-   "context": "This card tells how Peak XV was measured from far away, and gives three views on who should be credited."
+   "context": "This card tells how Peak XV was measured from far away, and gives three views on who should be credited.",
+   "tier": "rec"
   },
   {
    "concept": "A map made in secret: Nain Singh Rawat counts his steps to Lhasa",
@@ -260,7 +273,8 @@
     }
    ],
    "art": "A walker on a high mountain path with a string of beads in one hand, and a dotted line of his route behind him across a blank map.",
-   "context": "This card tells how Tibet was mapped by counted steps, and asks who a map belongs to."
+   "context": "This card tells how Tibet was mapped by counted steps, and asks who a map belongs to.",
+   "tier": "opt"
   },
   {
    "concept": "Finding the way across the sea with the map kept in memory",
@@ -283,7 +297,8 @@
     }
    ],
    "art": "A lattice of thin sticks with small shells tied at some crossings, and beside it a canoe rising on curved swell lines near an island.",
-   "context": "This card describes ways of crossing the sea with the map held in memory, from the Chola fleets to the Marshall Islands."
+   "context": "This card describes ways of crossing the sea with the map held in memory, from the Chola fleets to the Marshall Islands.",
+   "tier": "rec"
   },
   {
    "concept": "Songlines: can a song be a map?",
@@ -310,7 +325,8 @@
     }
    ],
    "art": "A winding dotted path across a red land with a waterhole, a hill and a tree beside the path, and a line of musical notes following the path.",
-   "context": "This card describes Aboriginal songlines and gives three views on whether a song can be called a map."
+   "context": "This card describes Aboriginal songlines and gives three views on whether a song can be called a map.",
+   "tier": "opt"
   },
   {
    "concept": "Other animals cross the world with no map we can see",
@@ -333,7 +349,8 @@
     }
    ],
    "art": "A small wading bird flying over a wide ocean, with a dotted line from Alaska to Tasmania on a globe below.",
-   "context": "This card shows that other animals find their way across the world, and says what is known and not known about how."
+   "context": "This card shows that other animals find their way across the world, and says what is known and not known about how.",
+   "tier": "rec"
   },
   {
    "concept": "Satellites find your place, and a projection still draws it",
@@ -348,7 +365,8 @@
    "perspectives": [],
    "one_view": "How satellite positioning works is settled engineering. What it changes about how people know a place is taken up in the big questions.",
    "art": "A phone showing a blue dot on a street map, with three satellites above sending thin lines down to it.",
-   "context": "This card says how satellites give a position, and why a phone map still needs a projection."
+   "context": "This card says how satellites give a position, and why a phone map still needs a projection.",
+   "tier": "opt"
   },
   {
    "concept": "Lines that are on the map and not on the ground",
@@ -371,7 +389,8 @@
     }
    ],
    "art": "A map of a river valley on which a dashed border line crosses hills and fields, and below it the same valley as a photograph with no line anywhere.",
-   "context": "This card explains that borders on a map record agreements and claims, and are often not marked on the land."
+   "context": "This card explains that borders on a map record agreements and claims, and are often not marked on the land.",
+   "tier": "rec"
   },
   {
    "concept": "Four questions to ask of any map",
@@ -386,7 +405,8 @@
    "perspectives": [],
    "one_view": "These questions are a habit of careful reading that mapmakers of every school agree on.",
    "art": "A child holding a world map at arm's length, with four small question marks at its centre, top, corner and key.",
-   "context": "This card gathers the lesson into four questions for reading any map."
+   "context": "This card gathers the lesson into four questions for reading any map.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -2597,7 +2617,8 @@
    ],
    "a": 0,
    "why": "Russia lies far from the equator, where a Mercator-style map stretches areas most. An equal-area map would show the real proportion.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 7
   },
   {
    "t": "mcq",

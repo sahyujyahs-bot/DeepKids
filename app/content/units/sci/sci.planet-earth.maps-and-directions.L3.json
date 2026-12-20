@@ -117,7 +117,8 @@
     }
    ],
    "art": "On the left, a photo-like drawing of a room from the side. On the right, the same room as a map from above.",
-   "context": "This card explains what makes a drawing a map, and why a map leaves so much out."
+   "context": "This card explains what makes a drawing a map, and why a map leaves so much out.",
+   "tier": "req"
   },
   {
    "concept": "North, south, east and west",
@@ -141,7 +142,8 @@
     }
    ],
    "art": "A globe with the North Pole at the top and an arrow from India pointing to it, and a small Sun rising on the eastern edge.",
-   "context": "This card explains what the four directions are, and why the Sun rises in the east."
+   "context": "This card explains what the four directions are, and why the Sun rises in the east.",
+   "tier": "req"
   },
   {
    "concept": "Finding the directions in your own home",
@@ -164,7 +166,8 @@
     }
    ],
    "art": "A child in a living room with the right arm pointing at a sunny window and facing a wall labelled N.",
-   "context": "This card tells you how to find north, south, east and west inside your flat, without going out."
+   "context": "This card tells you how to find north, south, east and west inside your flat, without going out.",
+   "tier": "rec"
   },
   {
    "concept": "Left and right, or north and south?",
@@ -187,7 +190,8 @@
     }
    ],
    "art": "Two girls on the same tile, facing different walls, with dotted arrows showing that 'forward then right' leads them to different places.",
-   "context": "This card explains why maps use north, south, east and west instead of left and right."
+   "context": "This card explains why maps use north, south, east and west instead of left and right.",
+   "tier": "rec"
   },
   {
    "concept": "Symbols, a key and a north arrow",
@@ -210,7 +214,8 @@
     }
    ],
    "art": "A hand-drawn map of a flat with a key box listing a door, a window, a bed and a tap, and an N arrow.",
-   "context": "This card is about the three things that make a map easy for anyone to read."
+   "context": "This card is about the three things that make a map easy for anyone to read.",
+   "tier": "rec"
   },
   {
    "concept": "Scale: keeping distances right",
@@ -233,7 +238,8 @@
     }
    ],
    "art": "A tiled floor with a bed and a cupboard, and next to it a squared-paper map where each tile is one square.",
-   "context": "This card explains scale, and why counting tiles makes a map that someone else can trust."
+   "context": "This card explains scale, and why counting tiles makes a map that someone else can trust.",
+   "tier": "rec"
   },
   {
    "concept": "How a desert ant finds her way home",
@@ -256,7 +262,8 @@
     }
    ],
    "art": "A desert ant running across pale sand under a bright Sun, with a dotted zigzag path out and a straight path back to a small nest hole.",
-   "context": "This card is about a desert ant, and how she finds her way home with no map at all."
+   "context": "This card is about a desert ant, and how she finds her way home with no map at all.",
+   "tier": "rec"
   }
  ],
  "agreed": [

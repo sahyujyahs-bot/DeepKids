@@ -33,7 +33,8 @@
    "perspectives": [],
    "one_view": "That a marble is in one place at each moment is plain to see and nobody disputes it for marbles. The cards further on ask if it is still true for very tiny things.",
    "art": "A marble on a floor with a dotted chalk line behind it and a finger pointing at the one place where the marble is now.",
-   "context": "This card says what a path is, so that later cards can ask which travellers have one."
+   "context": "This card says what a path is, so that later cards can ask which travellers have one.",
+   "tier": "req"
   },
   {
    "concept": "Balls come in whole numbers, and each one lands whole in one place",
@@ -48,7 +49,8 @@
    "perspectives": [],
    "one_view": "Counting grains and hearing taps is something every family can check, and there is no second view about it for things of this size.",
    "art": "A steel plate seen from above with ten rice grains on it, each with a small number, and a hand above it still dropping grains.",
-   "context": "This card gives the second clue of a ball: it can be counted and it arrives whole in one spot."
+   "context": "This card gives the second clue of a ball: it can be counted and it arrives whole in one spot.",
+   "tier": "req"
   },
   {
    "concept": "A ripple spreads out in every direction at once",
@@ -71,7 +73,8 @@
     }
    ],
    "art": "A stone temple tank seen from above with one growing ring of ripples reaching all four sides, and a lotus bobbing in the middle.",
-   "context": "This card says what a ripple is: something that spreads through water, rope or air while the water, rope or air stays behind."
+   "context": "This card says what a ripple is: something that spreads through water, rope or air while the water, rope or air stays behind.",
+   "tier": "req"
   },
   {
    "concept": "A ripple thins out as it spreads, but a ball arrives whole however far it goes",
@@ -86,7 +89,8 @@
    "perspectives": [],
    "one_view": "The weakening of a spreading ripple can be seen and measured in any tray of water, and there is no dispute about it.",
    "art": "A side view of a pond: a tall ripple near a splash and a very low ripple far away, with a marble below it that is the same size near and far.",
-   "context": "This card adds a clue: ripples get fainter as they spread, and balls do not."
+   "context": "This card adds a clue: ripples get fainter as they spread, and balls do not.",
+   "tier": "opt"
   },
   {
    "concept": "Two balls that meet bump, but two ripples that meet pass through each other",
@@ -101,7 +105,8 @@
    "perspectives": [],
    "one_view": "That waves pass through each other is seen for water, rope, sound and light alike, and scientists do not dispute it.",
    "art": "Two pictures side by side: two marbles bouncing apart with small spark lines, and a rope with two bumps that have just passed through each other and are moving apart.",
-   "context": "This card gives the clearest difference: balls collide, ripples cross."
+   "context": "This card gives the clearest difference: balls collide, ripples cross.",
+   "tier": "req"
   },
   {
    "concept": "Where two ripples cross, their heights add up",
@@ -116,7 +121,8 @@
    "perspectives": [],
    "one_view": "The adding of overlapping waves is measured for every kind of wave, and there is one agreed description of it.",
    "art": "Three small rope drawings: two bumps on the same side meeting to make one double bump, two bumps on opposite sides meeting to make a straight rope, and the two bumps moving apart afterwards.",
-   "context": "This card explains what happens at the crossing place: ripples add, and opposite ripples cancel."
+   "context": "This card explains what happens at the crossing place: ripples add, and opposite ripples cancel.",
+   "tier": "req"
   },
   {
    "concept": "Steady ripples from two places make a pattern of busy lines and calm lines",
@@ -131,7 +137,8 @@
    "perspectives": [],
    "one_view": "The pattern from two steady wave makers has been drawn, photographed and calculated for more than 200 years with the same result.",
    "art": "A tray of water seen from above with two fingertips touching it, rings spreading from each, and a fan of alternating busy lines and calm lines between them.",
-   "context": "This card shows the special mark of ripples: a pattern with calm lines where two ripples cancel."
+   "context": "This card shows the special mark of ripples: a pattern with calm lines where two ripples cancel.",
+   "tier": "rec"
   },
   {
    "concept": "Sound shows the same adding and cancelling",
@@ -146,7 +153,8 @@
    "perspectives": [],
    "one_view": "Beats between two notes and the cancelling of sound are measured facts used every day by musicians and engineers.",
    "art": "A woman tuning a veena with two wavy lines above the strings that line up, drift apart and line up again.",
-   "context": "This card shows that the adding of ripples is not only about water: sound does it too."
+   "context": "This card shows that the adding of ripples is not only about water: sound does it too.",
+   "tier": "rec"
   },
   {
    "concept": "A ripple bends round a corner and spreads out from a gap, but a ball does not",
@@ -161,7 +169,8 @@
    "perspectives": [],
    "one_view": "The spreading of waves behind a gap is easy to see in water and is described the same way by all physicists.",
    "art": "A view from above of a harbour wall with a gap: straight sea waves arrive and curved waves fan out behind the gap, while a row of marbles beside it goes straight through.",
-   "context": "This card names diffraction: ripples spread behind a gap, which sets up the two-gap test."
+   "context": "This card names diffraction: ripples spread behind a gap, which sets up the two-gap test.",
+   "tier": "req"
   },
   {
    "concept": "The two-gap test tells balls from ripples",
@@ -176,7 +185,8 @@
    "perspectives": [],
    "one_view": "What rice does and what water waves do in this test is not disputed. The surprise comes when the test is tried on light and on electrons.",
    "art": "Two drawings from above: rice falling through two gaps into two heaps, and water ripples passing two gaps and making a row of stripes on the far side.",
-   "context": "This card builds the one test the rest of the lesson uses: two heaps for balls, many stripes for ripples."
+   "context": "This card builds the one test the rest of the lesson uses: two heaps for balls, many stripes for ripples.",
+   "tier": "req"
   },
   {
    "concept": "Light makes stripes in the two-gap test, so light spreads like a ripple",
@@ -199,7 +209,8 @@
     }
    ],
    "art": "A beam of light passing through a card with two thin slits and landing on a wall as a row of bright and dark stripes.",
-   "context": "This card puts light through the two-gap test and reports stripes, the mark of a ripple."
+   "context": "This card puts light through the two-gap test and reports stripes, the mark of a ripple.",
+   "tier": "opt"
   },
   {
    "concept": "Yet light arrives in whole packets that can be counted, like balls",
@@ -214,7 +225,8 @@
    "perspectives": [],
    "one_view": "That light is always detected in whole packets has been tested since 1905 and is agreed. What a packet is before it lands is the open part, and it comes in the next cards.",
    "art": "A dark screen with scattered single white dots appearing one at a time, and a small counter beside it reading 1, 2, 3.",
-   "context": "This card gives the other half of the puzzle: light lands in whole packets, the mark of a ball."
+   "context": "This card gives the other half of the puzzle: light lands in whole packets, the mark of a ball.",
+   "tier": "opt"
   },
   {
    "concept": "Electrons, which were thought to be tiny balls, also make stripes",
@@ -229,7 +241,8 @@
    "perspectives": [],
    "one_view": "These results have been repeated in many laboratories and nobody disputes what was seen. What it means is disputed, and the next card says how.",
    "art": "Four panels of the same screen: a few scattered dots, more dots, many dots, and at last clear stripes made of dots.",
-   "context": "This card reports that electrons, counted like balls, build a stripe pattern like ripples."
+   "context": "This card reports that electrons, counted like balls, build a stripe pattern like ripples.",
+   "tier": "rec"
   },
   {
    "concept": "One at a time, and still stripes: what goes through the two gaps?",
@@ -255,7 +268,8 @@
     }
    ],
    "art": "A single small dot leaving a source, a wall with two gaps, a large question mark between the gaps, and a screen of striped dots beyond.",
-   "context": "This card states the central puzzle of the very small and gives the main views about it, none of them proven."
+   "context": "This card states the central puzzle of the very small and gives the main views about it, none of them proven.",
+   "tier": "rec"
   },
   {
    "concept": "Finding out which gap removes the stripes, and 'finding out' needs no mind",
@@ -277,7 +291,8 @@
     }
    ],
    "art": "A two-gap wall with a small detector box at one gap, two plain bands on the screen, and an empty chair in the room to show that nobody is watching.",
-   "context": "This card clears up a common myth: 'observing' in these experiments means a detector picking up a trace, not a person looking."
+   "context": "This card clears up a common myth: 'observing' in these experiments means a detector picking up a trace, not a person looking.",
+   "tier": "rec"
   },
   {
    "concept": "Why a cricket ball never shows stripes",
@@ -299,7 +314,8 @@
     }
    ],
    "art": "A row from left to right: an electron, an atom, a molecule shaped like a football and a cricket ball, with stripes drawn under the first three and a question mark between the molecule and the cricket ball.",
-   "context": "This card answers the natural question of why big things do not show the ripple behaviour, and says what is still unknown."
+   "context": "This card answers the natural question of why big things do not show the ripple behaviour, and says what is still unknown.",
+   "tier": "opt"
   },
   {
    "concept": "'Ball' and 'ripple' are pictures borrowed from big things, and neither fits tiny things fully",
@@ -321,7 +337,8 @@
     }
    ],
    "art": "A child holding a marble in one hand and looking at a pond ripple, with a small glowing dot between them labelled with a question mark.",
-   "context": "This card says where the science runs out: we can predict what tiny things do, and we cannot yet say what they are."
+   "context": "This card says where the science runs out: we can predict what tiny things do, and we cannot yet say what they are.",
+   "tier": "opt"
   },
   {
    "concept": "Living beings use both ways: they catch packets and they read ripples",
@@ -336,7 +353,8 @@
    "perspectives": [],
    "one_view": "That eyes and leaves take in light in single photons, and that spiders and bats sense waves, has been measured many times.",
    "art": "A spider at the centre of a web with ripples running along the threads from a caught fly, and above her a leaf with single dots of light landing on it.",
-   "context": "This card shows that packets and ripples are not only laboratory ideas: living beings sense both every day."
+   "context": "This card shows that packets and ripples are not only laboratory ideas: living beings sense both every day.",
+   "tier": "opt"
   },
   {
    "concept": "People build things that use the ripple side of light and of electrons",
@@ -351,7 +369,8 @@
    "perspectives": [],
    "one_view": "These are working machines and coatings, and their design follows agreed wave rules.",
    "art": "A pair of spectacles with two faint arrows of reflected light cancelling at the lens, and beside it an electron microscope with a picture of a virus on its screen.",
-   "context": "This card shows what engineers have built with the ripple behaviour of light and electrons."
+   "context": "This card shows what engineers have built with the ripple behaviour of light and electrons.",
+   "tier": "opt"
   }
  ],
  "agreed": [

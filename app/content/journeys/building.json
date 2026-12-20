@@ -1,0 +1,3630 @@
+{
+ "id": "building",
+ "name": "Building things",
+ "for": [
+  "Building Things"
+ ],
+ "match": [
+  "build",
+  "building",
+  "lego",
+  "blocks",
+  "construction",
+  "bridge",
+  "tower",
+  "engineer"
+ ],
+ "about": "A child who loves building things learns how towers, bridges, arches and shelters stand: the pushes and pulls inside them, the strong shapes, the maths of load and scale, and how builders across India and the world solved the same problems. Every session has something to build or test from paper, card, string and coins, and the last one ends with the child designing, building and load-testing their own bridge or shelter and writing the report.",
+ "sessions": [
+  {
+   "id": "tower",
+   "n": 1,
+   "title": "The tallest paper tower",
+   "question": "How tall can a tower made only of paper and tape stand, and what keeps it up?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look out of a window, or think of your street. A water tank sits high up on legs. A coconut palm is tall and slim. A phone tower is wide at the bottom and thin at the top. Every tall thing has the same trouble: Earth is pulling it down, and its own weight must be carried all the way to the ground without it bending, breaking or tipping. Builders call this problem the load. Today you meet it with your own hands.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M4 70L116 70"
+       ],
+       [
+        "fill",
+        "M10 20H34V34H10Z"
+       ],
+       [
+        "thin",
+        "M13 34L8 70M31 34L36 70M11 52L33 52"
+       ],
+       [
+        "thin",
+        "M62 70Q58 44 63 18"
+       ],
+       [
+        "thin",
+        "M63 18L48 26M63 18L78 26M63 18L56 8M63 18L72 8"
+       ],
+       [
+        "dark",
+        "M92 70L100 14L108 70Z"
+       ],
+       [
+        "paper",
+        "M96 56L104 56ZM97 42L103 42M98 30L102 30"
+       ]
+      ],
+      "text": [
+       [
+        22,
+        15,
+        "water tank"
+       ],
+       [
+        63,
+        78,
+        "palm"
+       ],
+       [
+        100,
+        9,
+        "phone tower"
+       ]
+      ],
+      "caption": "Three tall things: a water tank on legs, a coconut palm, and a phone tower. The tank and the tower are wider at the bottom than the top."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The paper tower challenge",
+     "need": "Six sheets of old newspaper or plain paper, sticky tape, a ruler or measuring tape, a small light thing for the top (an eraser or a bottle cap), and a flat table. A grown-up cuts with scissors if you need a cut.",
+     "steps": [
+      {
+       "t": "Look at your six sheets. Today you may use the six sheets and tape. Nothing else may hold the tower up: it must stand on the table by itself."
+      },
+      {
+       "t": "Take two minutes and draw your plan on paper. Where will the tape go? What will make it wide at the bottom?"
+      },
+      {
+       "t": "First try, the tube tower. Roll one sheet corner to corner into a thin tube and tape it. Roll four more the same way. Stand them as a bundle and tape them together at the bottom and the middle.",
+       "pic": {
+        "k": "draw",
+        "w": 110,
+        "h": 70,
+        "items": [
+         [
+          "paper",
+          "M10 18H50V52H10Z"
+         ],
+         [
+          "fold",
+          "M10 35L50 35"
+         ],
+         [
+          "red",
+          "M56 35L70 35M67.5 33.8L70 35L67.5 36.2"
+         ],
+         [
+          "dark",
+          "M79 35A13 13 0 1 0 105 35A13 13 0 1 0 79 35Z"
+         ],
+         [
+          "thin",
+          "M87 35A5 5 0 1 0 97 35A5 5 0 1 0 87 35Z"
+         ]
+        ],
+        "text": [
+         [
+          30,
+          12,
+          "flat sheet"
+         ],
+         [
+          92,
+          58,
+          "rolled tube"
+         ],
+         [
+          63,
+          28,
+          "roll"
+         ]
+        ],
+        "caption": "A flat sheet of paper, then the same sheet rolled into a tube and taped shut."
+       }
+      },
+      {
+       "t": "Second try, the flat tower. Fold the sixth sheet and the leftovers into a wide stack or a folded zig-zag wall, and tape it so it stands."
+      },
+      {
+       "t": "Put your small thing on top of each. Measure the height of each tower in centimetres. If it stands for ten slow counts, it counts as standing."
+      },
+      {
+       "t": "Push each tower gently with one finger at the top. Which one wobbles more? Which one falls first?"
+      }
+     ],
+     "record": [
+      {
+       "k": "heightTube",
+       "label": "Height of the tube tower",
+       "unit": "cm"
+      },
+      {
+       "k": "heightFlat",
+       "label": "Height of the flat tower",
+       "unit": "cm"
+      },
+      {
+       "k": "wobbled",
+       "label": "Which one wobbled more or fell first (tube or flat)",
+       "unit": ""
+      }
+     ],
+     "safety": "Keep the towers away from the edge of the table. Scissors are for the grown-up."
+    },
+    {
+     "type": "predict",
+     "q": "Two towers are the same height, made of the same paper. One is the same width all the way up. The other is wide at the bottom and narrow at the top. A small shove from the side: which tips over first?",
+     "options": [
+      "The one that is wide at the bottom",
+      "The one that is the same width all the way up",
+      "Both fall at the same time"
+     ],
+     "answer": 1,
+     "why": "The same-width one tips first. A tower tips when a line straight down from its middle weight falls outside its feet. A wide base gives that line much more room before it escapes. This is why a pyramid is so hard to topple and a pencil standing on its end is so easy."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How wide the base is (cm), for a tower 20 cm tall that is the same all the way up",
+      "min": 2,
+      "max": 30,
+      "start": 10,
+      "unit": "cm",
+      "show": [
+       {
+        "at": [
+         2,
+         4
+        ],
+        "say": "A very narrow base. A tilt of only about 6 to 11 degrees tips it over. A small shove and it falls."
+       },
+       {
+        "at": [
+         5,
+         9
+        ],
+        "say": "Tips at roughly 14 to 24 degrees of tilt. Better, but still touchy."
+       },
+       {
+        "at": [
+         10,
+         14
+        ],
+        "say": "Tips at roughly 27 to 35 degrees. It takes a firm shove."
+       },
+       {
+        "at": [
+         15,
+         20
+        ],
+        "say": "Tips at roughly 37 to 45 degrees. At 20 cm the tower is as wide as it is tall and needs a tilt of 45 degrees, half of a square corner."
+       },
+       {
+        "at": [
+         21,
+         30
+        ],
+        "say": "Tips at more than 46 degrees. A wide base gives a tower a lot of patience."
+       }
+      ]
+     },
+     "do": "Slide the base width from small to large. The numbers are for a tower that is the same all the way up, 20 cm tall.",
+     "see": "As the base gets wider, the tilt needed to tip the tower gets bigger. Your paper towers are not exactly like this one, but the idea is the same: wide at the bottom is steady. Look at your own towers. Which one has the wider feet?"
+    },
+    {
+     "type": "know",
+     "title": "The load goes down, the ground pushes up",
+     "text": "Earth pulls every part of a tower downwards. That pull is the tower's weight. The ground pushes back up, and between the top and the ground each part must carry the weight of all the parts above it. The lowest part carries the most.\n\nThis squeezing is called compression. Tall thin things can fail in two ways. They can tip over, as you saw with the base. Or they can buckle: a long thin strip of paper, squeezed from its ends, suddenly bows sideways and folds. Try it with a flat strip held upright and pressed on its top.\n\nA rolled tube resists buckling much better than a flat sheet of the same paper. The paper is the same, but its shape is different. Shape, not only material, makes things strong. You will see this again and again over the next twelve sessions.\n\nHere is what we know so far: engineers can calculate these things quite well today, but they still build a test version first, because real materials, real joints and real wind are never exactly like the sums.",
+     "unit": "sci.forces.balanced-forces"
+    },
+    {
+     "type": "math",
+     "title": "How tall compared with how wide?",
+     "text": "A tower's height compared with its base is one number that says a lot. Divide the height by the width of the base. The answer tells you how many times taller than wide it is.",
+     "worked": [
+      {
+       "t": "Kavya's tower is 54 cm tall with a base 18 cm wide.",
+       "eq": "54 ÷ 18 = 3"
+      },
+      {
+       "t": "So her tower is three times taller than it is wide. Pranav's is 60 cm tall with a base 12 cm wide.",
+       "eq": "60 ÷ 12 = 5"
+      },
+      {
+       "t": "Pranav's is five times taller than wide. Taller and narrower: it is the more wobbly of the two, even though it is the taller."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Measure the height and the width of the base of your tube tower. How many times taller than wide is it?",
+       "a": "Divide the height by the base width. A whole number is a nice answer; a number with a half is fine too.",
+       "hint": "Height ÷ width."
+      },
+      {
+       "q": "Your tube tower is {heightTube} cm tall. A friend's tower is double that height with the same base. How tall is your friend's tower, and how much more taller than wide is it than yours?",
+       "a": "Double {heightTube}. The height-to-width number is also doubled.",
+       "hint": "Doubling the height doubles the ratio."
+      },
+      {
+       "q": "Which is steadier: a tower 30 cm tall with a base 15 cm wide, or one 30 cm tall with a base 5 cm wide?",
+       "a": "The first: 30 ÷ 15 = 2, but 30 ÷ 5 = 6. The smaller number is the steadier tower.",
+       "hint": "Work out each tower's number."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "The unnamed masons of the Qutb Minar",
+     "when": "begun about 1199, finished in the next decades",
+     "where": "Delhi",
+     "text": "The Qutb Minar is a tower of stone about 72 metres high. It is wide at the bottom and narrower in each storey above, as you have just learned a tall tower should be. Its building was begun by Qutb ud-Din Aibak and carried on by Iltutmish. The stones carry carved bands of writing and flowers, cut by craftspeople who came from many parts of India and beyond.",
+     "credit": "We know the names of the rulers. We do not know the names of the hundreds of masons, carvers and labourers who cut, carried and set every stone, and women have long worked on building sites in India too. Whenever you see a great tower, ask who built it with their hands."
+    },
+    {
+     "type": "open",
+     "q": "Is it good to build very, very tall?",
+     "views": [
+      {
+       "who": "Many city planners",
+       "view": "A tall building saves land. Many families can live on a small piece of ground, and green space can be kept for everyone."
+      },
+      {
+       "who": "Laurie Baker (1917 to 2007), who built mostly low buildings in Kerala",
+       "view": "A building should be as low, as simple and as local as it can be. Tall buildings need lifts, cement and steel in huge amounts, and cost more than most families can pay."
+      },
+      {
+       "who": "Some old city dwellers",
+       "view": "Old courtyard houses, a few storeys high, kept rooms cool and neighbours close, with no lift at all. They ask what we lose when everything is tall."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your two towers side by side. Under each, write its height, its base width, and the number you got by dividing. Draw an arrow showing the path of the weight from the top to the ground.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "beam",
+   "n": 2,
+   "title": "Squeezed and stretched",
+   "question": "What is happening inside a bridge when something heavy stands on it?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A plank across a ditch bends when someone walks on it. A clothes line sags when a wet bucket-load of clothes hangs on it. Look at the picture. The plank's top edge is being squeezed together. Its bottom edge is being pulled apart. Nothing is broken, but every part is working. Builders have names for the two jobs: squeezing is compression, and pulling apart is tension.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "dark",
+        "M6 44H22V68H6Z"
+       ],
+       [
+        "dark",
+        "M98 44H114V68H98Z"
+       ],
+       [
+        "fold",
+        "M22 40Q60 56 98 40"
+       ],
+       [
+        "red",
+        "M60 12L60 30M61.2 27.5L60 30L58.8 27.5"
+       ],
+       [
+        "red",
+        "M40 35L48 37"
+       ],
+       [
+        "thin",
+        "M40 45L48 47"
+       ],
+       [
+        "cut",
+        "M36 28L48 28M45.5 26.8L48 28L45.5 29.2M84 28L72 28M74.5 29.2L72 28L74.5 26.8"
+       ],
+       [
+        "cut",
+        "M36 52L28 52M30.5 53.2L28 52L30.5 50.8M84 52L92 52M89.5 50.8L92 52L89.5 53.2"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        8,
+        "a heavy thing"
+       ],
+       [
+        60,
+        24,
+        "top: squeezed"
+       ],
+       [
+        60,
+        64,
+        "bottom: stretched"
+       ]
+      ],
+      "caption": "A plank resting on two supports with a heavy weight in the middle. It bends downwards. Its top edge is squeezed and its bottom edge is stretched."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Bend a sponge, then fold a bridge",
+     "need": "A dry kitchen sponge in a rectangle shape, a marker pen, a sheet of paper, two books, 20 coins (or small identical things), a ruler.",
+     "steps": [
+      {
+       "t": "Draw four straight lines across the thin side of the sponge, from the top edge to the bottom edge, about a thumb-width apart."
+      },
+      {
+       "t": "Hold the two ends of the sponge and let a helper press the middle down gently, so it bends like a bridge with a load. Look at the lines at the top edge and at the bottom edge. Do they get closer or further apart?"
+      },
+      {
+       "t": "Now the paper bridge. Lay the books 15 cm apart. Lay one flat sheet of paper across the gap. Place coins one at a time in the middle until the paper sags to the table. Count how many it held.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "dark",
+          "M4 48H24V70H4Z"
+         ],
+         [
+          "dark",
+          "M96 48H116V70H96Z"
+         ],
+         [
+          "paper",
+          "M20 44H100V47H20Z"
+         ],
+         [
+          "red",
+          "M60 18L60 40M61.2 37.5L60 40L58.8 37.5"
+         ],
+         [
+          "dark",
+          "M74 18H80V24H74Z"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          12,
+          "coins"
+         ],
+         [
+          12,
+          76,
+          "book"
+         ],
+         [
+          108,
+          76,
+          "book"
+         ],
+         [
+          60,
+          56,
+          "gap"
+         ]
+        ],
+        "caption": "A flat sheet of paper laid across a gap between two books with coins on top."
+       }
+      },
+      {
+       "t": "Take a second sheet of the same size. Fold it along the two long edges into a channel, like a shallow tray upside down. Lay it across the gap and add coins one at a time again.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "dark",
+          "M4 48H24V70H4Z"
+         ],
+         [
+          "dark",
+          "M96 48H116V70H96Z"
+         ],
+         [
+          "paper",
+          "M20 38V47H100V38"
+         ],
+         [
+          "paper",
+          "M20 44H100V47H20Z"
+         ],
+         [
+          "red",
+          "M60 12L60 34M61.2 31.5L60 34L58.8 31.5"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          8,
+          "the same paper, folded into a channel"
+         ]
+        ],
+        "caption": "The same sheet folded along both long edges into a channel and laid across the gap."
+       }
+      },
+      {
+       "t": "Compare the two counts."
+      }
+     ],
+     "record": [
+      {
+       "k": "topLines",
+       "label": "Top edge of the sponge: lines closer or further apart",
+       "unit": ""
+      },
+      {
+       "k": "bottomLines",
+       "label": "Bottom edge of the sponge: lines closer or further apart",
+       "unit": ""
+      },
+      {
+       "k": "coinsFlat",
+       "label": "Coins held by the flat paper",
+       "unit": "coins"
+      },
+      {
+       "k": "coinsFolded",
+       "label": "Coins held by the folded paper",
+       "unit": "coins"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "The folded paper uses exactly the same paper as the flat one. How many more coins will it hold?",
+     "options": [
+      "The same number, the paper is the same",
+      "A few more, maybe one or two",
+      "Many more, perhaps five or ten times as many"
+     ],
+     "answer": 2,
+     "why": "Many more. The fold puts some of the paper higher above the middle of the beam, and the material far from the middle does most of the work of fighting the bend. A fold costs nothing and the paper weighs the same. Your own numbers tell the truth: look at your {coinsFlat} and {coinsFolded} and see how many times as many."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Height of a beam (cm); width and material stay the same",
+      "min": 1,
+      "max": 8,
+      "start": 1,
+      "unit": "cm",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "The beam is 1 cm tall. Call its stiffness 1. This is your starting beam."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "Twice as tall: 2 × 2 × 2 = 8 times as stiff. The beam is made of twice the stuff, but it is eight times stiffer."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "Three times as tall: 3 × 3 × 3 = 27 times as stiff."
+       },
+       {
+        "at": [
+         4,
+         5
+        ],
+        "say": "Four times as tall is 64 times as stiff, and five times as tall 125 times as stiff."
+       },
+       {
+        "at": [
+         6,
+         8
+        ],
+        "say": "Six times as tall is 216 times as stiff and eight times as tall 512 times as stiff. Tall, narrow beams are why bridges have deep girders and floors have deep joists."
+       }
+      ]
+     },
+     "do": "Slide the height of the beam. Its width and material stay the same.",
+     "see": "The numbers go up very fast. Doubling the height gives eight times the stiffness. That is why builders make beams tall and thin, not square. It is the same reason your folded paper held so much more than the flat sheet."
+    },
+    {
+     "type": "know",
+     "title": "Tension, compression and the beam's secret",
+     "text": "When a beam bends, its top is squeezed (compression) and its bottom is stretched (tension). Somewhere in the middle the material is hardly squeezed or stretched at all. That middle does little work, so you can take material away from there and the beam is hardly weaker. This is why steel beams are made in the shape of the capital letter I: lots of metal at the top and bottom, a thin wall between them.\n\nA cable or a rope can only do tension. It cannot push. A stack of stones or bricks can do compression well, but not tension: stone is strong when squeezed and weak when pulled. Different materials suit different jobs. A good builder puts the right material where it will be squeezed or stretched.\n\nHere is what we know so far: engineers can work out these forces very exactly for a bridge drawn on paper. The real forces also come from wind, rain, heat that makes steel grow longer, and traffic that nobody can count in advance, so the builders leave extra strength in on purpose.",
+     "unit": "sci.forces.push-and-pull"
+    },
+    {
+     "type": "math",
+     "title": "How many times as many?",
+     "text": "To compare two counts, divide the bigger by the smaller. And when a number is multiplied by itself twice, that is called cubing it: 2 cubed is 2 × 2 × 2.",
+     "worked": [
+      {
+       "t": "Fathima's flat paper held 4 coins. Her folded paper held 36.",
+       "eq": "36 ÷ 4 = 9"
+      },
+      {
+       "t": "The fold made it nine times as strong, for no extra paper."
+      },
+      {
+       "t": "A beam twice as tall is stiffer by 2 cubed.",
+       "eq": "2 × 2 × 2 = 8"
+      },
+      {
+       "t": "A beam three times as tall is stiffer by 3 cubed.",
+       "eq": "3 × 3 × 3 = 27"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your flat paper held {coinsFlat} coins and your folded paper {coinsFolded}. How many times as many did the folded one hold?",
+       "a": "Divide the second number by the first. If it is not exact, say 'about'.",
+       "hint": "Bigger ÷ smaller."
+      },
+      {
+       "q": "How many times as stiff is a beam that is 4 times as tall?",
+       "a": "4 × 4 × 4 = 64 times as stiff.",
+       "hint": "Cube the 4."
+      },
+      {
+       "q": "A plank 2 cm thick is turned on its edge so it is 10 cm tall and 2 cm wide. It was 10 cm wide and 2 cm tall before. Which is stiffer? Cubes: 10 × 10 × 10 and 2 × 2 × 2.",
+       "a": "On its edge, 10 cubed is 1000, against 2 cubed is 8 lying flat. On its edge it is 125 times as stiff. (Width also matters a little, but height wins.)",
+       "hint": "Which way is the tall side?"
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Emily Warren Roebling",
+     "when": "1843 to 1903",
+     "where": "New York, USA",
+     "text": "The Brooklyn Bridge, which opened in 1883, hangs from thick steel cables that are pulled in tension. Its chief engineer, Washington Roebling, became very ill during the building. His wife, Emily, learned mathematics, how materials hold up and how cables are made. She spoke to the engineers and the officials, took his instructions to the site and brought their questions back. For years the daily work of the bridge ran through her. When the bridge opened she was the first to cross it.",
+     "credit": "For a long time the bridge was spoken of as the work of the Roebling men. A plaque on the bridge now names Emily Roebling. A great deal of building has been done by people whose names were left off."
+    },
+    {
+     "type": "history",
+     "title": "The bridge across the Hooghly",
+     "text": "The Howrah Bridge crosses the Hooghly river at Kolkata. It opened in 1943. Before it, people crossed on a floating bridge made of boats, which had to open for ships. The new bridge is a steel cantilever bridge, a structure made of many steel pieces joined together with rivets, a rivet being a metal pin whose end is hammered flat. It was renamed Rabindra Setu in 1965 after the poet Rabindranath Tagore, though most people still say Howrah Bridge.\n\nLook at pictures of it and find the long straight pieces and the diagonals. Each one is being squeezed or stretched, and none of them bends much, just as your paper channel did not bend much.",
+     "when": "opened 1943"
+    },
+    {
+     "type": "open",
+     "q": "Which came first, the craft or the science of building?",
+     "views": [
+      {
+       "who": "Master builders in India and elsewhere (sthapatis, masons, carpenters)",
+       "view": "Skills were learned by doing and teaching over generations. They built towers and bridges that still stand, and they knew by feel and by rule of thumb how thick to make a beam."
+      },
+      {
+       "who": "Galileo Galilei (1564 to 1642)",
+       "view": "In 1638 he wrote about how strong beams are and why, and he counted how a beam's size changes its strength. Later scientists corrected parts of his work, and we have gone on improving it."
+      },
+      {
+       "who": "Many engineers today",
+       "view": "Both matter. Written rules help us build in new materials. Old buildings that have survived earthquakes and centuries have lessons the written rules do not yet fully hold."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your paper bridge, flat and folded, with the coins on top. On each, mark with two colours which part is being squeezed and which part is being stretched. Write the two coin counts and 'how many times as many'.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "triangles",
+   "n": 3,
+   "title": "The shape that does not squash",
+   "question": "Why do bridges, cranes and cycle frames have triangles in them?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at a cycle frame, an electricity pylon, a crane, a ladder's brace or the iron roof of a station. Triangles, everywhere. Squares and rectangles are easy to draw and easy to use for rooms, so why do builders put diagonals across them? Here is a picture of a bridge frame, a truss. Count the triangles in it.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "dark",
+        "M8 56L104 56"
+       ],
+       [
+        "dark",
+        "M24 30L88 30"
+       ],
+       [
+        "thin",
+        "M8 56L24 30M24 30L40 56M40 56L56 30M56 30L72 56M72 56L88 30M88 30L104 56"
+       ],
+       [
+        "fill",
+        "M4 56H12V68H4Z"
+       ],
+       [
+        "fill",
+        "M100 56H108V68H100Z"
+       ]
+      ],
+      "text": [
+       [
+        56,
+        22,
+        "top beam"
+       ],
+       [
+        56,
+        66,
+        "bottom beam"
+       ],
+       [
+        100,
+        40,
+        "?"
+       ]
+      ],
+      "caption": "A bridge frame called a truss: a top beam, a bottom beam and zig-zag pieces between them. Count the smallest triangles in it. There are five."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Squash a square, then add a strip",
+     "need": "Strips cut from a cereal box or any thin cardboard (about 2 cm wide and 15 cm long, eight of them; a grown-up cuts them with scissors), sticky tape, a ruler.",
+     "steps": [
+      {
+       "t": "Tape four strips into a square, with a little tape at each corner so the corners can still turn like hinges.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M10 60L40 60L40 30L10 30Z"
+         ],
+         [
+          "red",
+          "M10 24L26 24M23.5 22.8L26 24L23.5 25.2"
+         ],
+         [
+          "fold",
+          "M70 60L100 60L112 30L82 30Z"
+         ],
+         [
+          "thin",
+          "M46 45L64 45"
+         ]
+        ],
+        "text": [
+         [
+          25,
+          70,
+          "square frame"
+         ],
+         [
+          91,
+          70,
+          "squashed sideways"
+         ]
+        ],
+        "caption": "A square frame of four strips with loose corners. Pushed from the side it squashes into a leaning diamond shape."
+       }
+      },
+      {
+       "t": "Stand it on the table and push the top sideways with one finger. What does it do?"
+      },
+      {
+       "t": "Now tape a fifth strip across from one corner to the opposite corner. Push the top sideways again. Then make a frame from three strips and push it from every side.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M10 60L40 60L40 30L10 30Z"
+         ],
+         [
+          "cut",
+          "M10 60L40 30"
+         ],
+         [
+          "red",
+          "M10 24L26 24M23.5 22.8L26 24L23.5 25.2"
+         ],
+         [
+          "fill",
+          "M76 60L106 60L91 32Z"
+         ]
+        ],
+        "text": [
+         [
+          25,
+          70,
+          "one diagonal added"
+         ],
+         [
+          91,
+          70,
+          "three strips"
+         ]
+        ],
+        "caption": "A square frame with one strip added across it from corner to corner, and a frame of just three strips. Neither can squash sideways."
+       }
+      },
+      {
+       "t": "Last, build any frame you like from the rest of your strips, as tall as you can make it, and test it by pushing. Keep adding diagonals only where it squashes."
+      }
+     ],
+     "record": [
+      {
+       "k": "squareSquash",
+       "label": "Did the plain square squash (yes or no)",
+       "unit": ""
+      },
+      {
+       "k": "diagSquash",
+       "label": "Did the square with a diagonal squash (yes or no)",
+       "unit": ""
+      },
+      {
+       "k": "triSquash",
+       "label": "Did the triangle frame squash (yes or no)",
+       "unit": ""
+      }
+     ],
+     "safety": "A grown-up does all the cutting."
+    },
+    {
+     "type": "predict",
+     "q": "A square frame with loose corners squashes easily. How many diagonal strips do you need to add to make it stop squashing?",
+     "options": [
+      "None: a stronger tape is enough",
+      "One",
+      "Two, one in each direction"
+     ],
+     "answer": 1,
+     "why": "One. A single diagonal splits the square into two triangles, and a triangle cannot change its shape unless one of its sides stretches or breaks. A second diagonal does help, because the wind can push from either side, but one is enough to stop the squashing."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "triangle",
+      "sides": [
+       [
+        1,
+        20,
+        3
+       ],
+       [
+        1,
+        20,
+        4
+       ],
+       [
+        1,
+        20,
+        5
+       ]
+      ],
+      "unit": "cm"
+     },
+     "do": "Drag the three sides to make a triangle. Fix the three sides, then try to make a different shape from the same three sides. Then try sides of 2, 3 and 9.",
+     "see": "With three fixed sides there is only one triangle shape, whichever way you try to bend it. With four sides there are many shapes, which is why the square squashes. And 2, 3 and 9 cannot meet at all: the two short sides are not long enough to reach each other."
+    },
+    {
+     "type": "know",
+     "title": "A triangle is locked by its sides",
+     "text": "Take any four sides and you can make many different shapes from them, because the corners can swing. Take any three sides and you can make only one triangle, because there is no way to swing a corner without making a side longer or shorter. That is why the triangle is called a rigid shape, and why builders cut up big frames into triangles.\n\nIn a truss, some of the pieces are squeezed and others are stretched. If you pushed down on the middle of the top beam, the top beam would be squeezed, the bottom beam would be stretched, and the zig-zag pieces would share the rest. Each piece is thin and straight, which suits it, since a thin piece pulled in tension is very strong, and a short piece squeezed is strong too. A long thin piece squeezed will buckle, which is why long squeezed pieces are made thicker or shorter.\n\nSome frames are not made of triangles but stay stiff in another way: a solid wall, or a joint that cannot turn. Triangles are a clever and cheap way to get the same result with little material.",
+     "unit": "math.shapes-2d.recognising-shapes"
+    },
+    {
+     "type": "math",
+     "title": "Triangles by numbers",
+     "text": "Two things are true for every triangle. The three corners always add up to 180 degrees. And any two sides together are always longer than the third side. Test each with your strips.",
+     "worked": [
+      {
+       "t": "Can 3, 4 and 5 make a triangle? Add the two shorter sides.",
+       "eq": "3 + 4 = 7, and 7 is more than 5, so yes"
+      },
+      {
+       "t": "Can 2, 3 and 6 make a triangle?",
+       "eq": "2 + 3 = 5, and 5 is less than 6, so no"
+      },
+      {
+       "t": "A triangle has a corner of 90 degrees and one of 45. What is the third?",
+       "eq": "180 − 90 − 45 = 45"
+      },
+      {
+       "t": "Count the triangles in your truss picture: 5 small ones. Each needs three pieces, but pieces are shared."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Can 5, 6 and 10 make a triangle?",
+       "a": "Yes: 5 + 6 = 11, which is more than 10.",
+       "hint": "Add the two shorter ones."
+      },
+      {
+       "q": "Can 4, 4 and 9 make a triangle?",
+       "a": "No: 4 + 4 = 8, which is less than 9.",
+       "hint": "Add the two shorter ones."
+      },
+      {
+       "q": "A triangle has corners of 60 and 80 degrees. What is the third corner?",
+       "a": "180 − 60 − 80 = 40 degrees.",
+       "hint": "They add up to 180."
+      },
+      {
+       "q": "Your square squashed into a diamond. Did its corners still add up to 360? A square has four corners of 90.",
+       "a": "Yes. A four-sided shape's corners add up to 360 whatever its lean. Two triangles make a square: 180 + 180.",
+       "hint": "4 × 90."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Mabel Hubbard Bell",
+     "when": "1857 to 1923",
+     "where": "Nova Scotia, Canada, and the USA",
+     "text": "Mabel Bell was deaf from the age of five. She was the one who pushed her husband Alexander Graham Bell to build a group of inventors in 1907, the Aerial Experiment Association, and she put her own money into it. Their kite called Cygnet was made of thousands of small triangular cells, because triangles make a frame that is light and stiff at the same time. It flew in December 1907 with a man on board.",
+     "credit": "Alexander Graham Bell is the name on most histories of the telephone and the kites. Mabel's money and her insistence made the work possible, and she is seldom named."
+    },
+    {
+     "type": "history",
+     "title": "The bridge to Rameswaram",
+     "text": "The Pamban Bridge, opened in 1914, carries the railway from the Indian mainland over the sea to Rameswaram island in Tamil Nadu. It is held up by a long row of piers and has girders made of triangles. In the middle is a part that can lift, so that ships can pass underneath. A newer bridge with a lifting section has been built beside it. Fishing families of the area have lived beside the sea there for many generations and know the wind and the waves better than any engineer's book.",
+     "when": "opened 1914"
+    },
+    {
+     "type": "open",
+     "q": "Honeycomb cells are six-sided, not triangles. Who decides that shape, the bees or the wax?",
+     "views": [
+      {
+       "who": "Researchers who study how warm wax behaves",
+       "view": "A 2013 study from Germany found that the wax can flow and settle into six-sided cells by itself, as soap bubbles pressed together do. The shape may come from the wax and the heat as much as from the bees."
+      },
+      {
+       "who": "Researchers who study how bees behave",
+       "view": "Bees make choices all through building: where to start, how thick to make the wall, when to stop. The bees are doing the building, and their choices matter even if the wax helps."
+      },
+      {
+       "who": "Open",
+       "view": "Both groups may be partly right. Nobody has yet shown exactly how much of the shape comes from the bees' choices and how much from the wax."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a bridge or a crane that you have seen, and mark every triangle you can find with a coloured pencil. Under it, write down the square-frame test: squashed or not, and what you added.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "arch",
+   "n": 4,
+   "title": "The arch that pushes sideways",
+   "question": "How can a curved shape carry a load, and what must hold its feet?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A doorway, a stone bridge, an upside-down bowl, a clay pot, the shell of an egg. Curves are everywhere in things that must hold weight. Look at the picture of an arch. The weight on top does not go straight down. It travels along the curve to the feet. And the feet are pushing outward as well as down, which matters a great deal.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "dark",
+        "M6 50H22V70H6Z"
+       ],
+       [
+        "dark",
+        "M98 50H114V70H98Z"
+       ],
+       [
+        "fold",
+        "M22 50Q60 -2 98 50"
+       ],
+       [
+        "red",
+        "M60 6L60 22M61.2 19.5L60 22L58.8 19.5"
+       ],
+       [
+        "cut",
+        "M22 56L12 56M14.5 57.2L12 56L14.5 54.8M98 56L108 56M105.5 54.8L108 56L105.5 57.2"
+       ],
+       [
+        "thin",
+        "M4 70L116 70"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        3,
+        "load"
+       ],
+       [
+        12,
+        62,
+        "push out"
+       ],
+       [
+        108,
+        62,
+        "push out"
+       ]
+      ],
+      "caption": "An arch with a load on top. The load travels along the curve to the feet, and the feet push outward on the supports."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Bend a strip into an arch",
+     "need": "A strip of thin card about 4 cm wide and 30 cm long (a cereal box, cut by a grown-up), two or three books, 30 coins or small identical things, a smooth tray.",
+     "steps": [
+      {
+       "t": "Lay two books 15 cm apart. Lay the flat strip across the gap and add coins in the middle one at a time. Count how many it holds before it sags down."
+      },
+      {
+       "t": "Now bend the strip into an arch, with each end resting against a book so the books stop the feet from sliding out. Add coins on top, one at a time, and count again.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "dark",
+          "M4 48H24V70H4Z"
+         ],
+         [
+          "dark",
+          "M96 48H116V70H96Z"
+         ],
+         [
+          "paper",
+          "M24 48Q60 8 96 48"
+         ],
+         [
+          "red",
+          "M60 6L60 22M61.2 19.5L60 22L58.8 19.5"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          3,
+          "coins"
+         ],
+         [
+          12,
+          76,
+          "book"
+         ],
+         [
+          108,
+          76,
+          "book"
+         ]
+        ],
+        "caption": "A bent strip of card standing as an arch with its feet pressed against two books that stop it spreading."
+       }
+      },
+      {
+       "t": "Last, put the same arch on a smooth tray with nothing to stop its feet, and add coins. Watch the feet closely."
+      }
+     ],
+     "record": [
+      {
+       "k": "coinsFlatStrip",
+       "label": "Coins held by the flat strip",
+       "unit": "coins"
+      },
+      {
+       "k": "coinsArchStrip",
+       "label": "Coins held by the arch with the books stopping its feet",
+       "unit": "coins"
+      },
+      {
+       "k": "feetSlid",
+       "label": "What the feet did on the smooth tray (slid out or stayed)",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A stone arch carries a heavy load. Where do its feet push on the ground?",
+     "options": [
+      "Straight down only",
+      "Down, and also outward to the sides",
+      "Only upward"
+     ],
+     "answer": 1,
+     "why": "Down, and also outward. That sideways push is called thrust. If the ground, a wall or a heavy pier does not hold the feet in, the arch spreads out and falls. You saw it on the smooth tray: the arch only worked when the books stopped its feet."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Height of the arch above its feet (cm), for an arch 20 cm across. Compare with a height of 10 cm",
+      "min": 2,
+      "max": 20,
+      "start": 10,
+      "unit": "cm",
+      "show": [
+       {
+        "at": [
+         2,
+         3
+        ],
+        "say": "A very flat arch. Its feet push outward about 3 to 5 times as hard as the 10 cm arch does. It needs enormous supports."
+       },
+       {
+        "at": [
+         4,
+         6
+        ],
+        "say": "Quite flat. The feet push outward about 1.7 to 2.5 times as hard."
+       },
+       {
+        "at": [
+         7,
+         12
+        ],
+        "say": "A good rounded arch. At 10 cm tall (half the width, a perfect half-circle) the push is the starting amount. A little less at 12."
+       },
+       {
+        "at": [
+         13,
+         20
+        ],
+        "say": "A tall, steep arch. The feet push outward only about half to three-quarters as much as the 10 cm arch. But a tall arch uses more stone and is harder to build."
+       }
+      ]
+     },
+     "do": "Slide the height of the arch. The width across stays 20 cm. Look at how the sideways push changes.",
+     "see": "The flatter the arch, the harder its feet push out. A very flat arch has a huge thrust, which is why flat arches need strong walls beside them. A tall arch pushes less. Builders balance this against how much stone a tall arch costs."
+    },
+    {
+     "type": "know",
+     "title": "Squeezing along a curve",
+     "text": "An arch changes a downward push into squeezing along the curve. Stone is strong when squeezed, so an arch of stones, each one cut like a wedge, can carry a huge load, and no stone has to be glued. The stone at the top, the keystone, locks the others in. This wedge-shaped stone design lets a bridge of small stones span a river.\n\nA dome is like an arch spun round. Its stones are squeezed from top to bottom, and around its lower part a ring of stone wants to spread outward. A dome needs a strong ring or thick walls to hold that spreading, just as an arch needs strong supports at its feet.\n\nBuilders in India used both beam-and-post and arch-and-dome building. Many great stone temples in the south were built with stone beams laid across stone posts, and with layers of stone each stepping out a little beyond the one below, a way called corbelling. True arches and large domes were built in many places too.\n\nHere is what we know so far: the sums for a simple arch under an even load are exact, as in your slider. Real arches carry uneven loads, so builders still test models and watch old arches for cracks.",
+     "unit": "math.shapes-3d.solid-shapes"
+    },
+    {
+     "type": "math",
+     "title": "Measuring a curve",
+     "text": "An arch has a span (how wide across) and a rise (how high). For a half-circle arch, the rise is half of the span. The length of the curve is half the circle's edge, which is the span multiplied by 3.14 and halved. (3.14 is a close value of the number called pi.)",
+     "worked": [
+      {
+       "t": "A half-circle arch has a span of 20 cm. Its rise is half of that.",
+       "eq": "20 ÷ 2 = 10 cm"
+      },
+      {
+       "t": "The curved length is the span times 3.14, halved.",
+       "eq": "20 × 3.14 ÷ 2 = 31.4 cm"
+      },
+      {
+       "t": "So the strip for this arch must be about 31 cm long, a lot longer than the 20 cm gap it crosses. A curve is longer than the straight line between its ends."
+      }
+     ],
+     "ask": [
+      {
+       "q": "A half-circle arch has a span of 30 cm. How long a strip do you need?",
+       "a": "30 × 3.14 ÷ 2 = 47.1 cm. About 47 cm.",
+       "hint": "Span × 3.14, then halve it."
+      },
+      {
+       "q": "What is the rise of that arch?",
+       "a": "Half the span: 15 cm.",
+       "hint": "Half the span."
+      },
+      {
+       "q": "Measure your own strip arch. How long is the strip, and how wide is the span between the books? Is the strip longer than the span?",
+       "a": "The strip must be longer. The difference is how much the curve needs.",
+       "hint": "Measure both."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Isidore of Miletus and Anthemius of Tralles, and Isidore the Younger",
+     "when": "532 to 537, and the rebuilding about 558 to 562",
+     "where": "Constantinople (now Istanbul, Turkey)",
+     "text": "The Hagia Sophia church was built in only about five years under the emperor Justinian. Its great dome was designed by two scholars of geometry and building. After earthquakes, part of the dome fell in, in 558. Isidore the Younger rebuilt it, higher and with stronger supports. A fall is a lesson, and builders learn by testing and repairing.",
+     "credit": "The designers' names are known only because a few writers of the time remembered them. Thousands of masons and workers, whose names we do not have, built it."
+    },
+    {
+     "type": "history",
+     "title": "The great dome of Vijayapura",
+     "text": "The Gol Gumbaz in Vijayapura (Bijapur), Karnataka, is the tomb of Muhammad Adil Shah, who ruled the Adil Shahi kingdom. It was finished around 1656. Its dome is one of the largest in the world. The dome sits on a huge square room, and arches cross the corners of the square to turn it into a ring that the round dome can stand on. People who visit stand in the gallery around the base, where a whisper is heard far across the hall.",
+     "when": "about 1656"
+    },
+    {
+     "type": "open",
+     "q": "Why did many Indian builders use stone beams and corbels for so long, when arches carry loads well?",
+     "views": [
+      {
+       "who": "Some historians of Indian architecture",
+       "view": "Builders in the south had superb granite and great skill in cutting stone beams. A beam on posts works well when there are no strong sideways pushes to worry about, and corbelled domes spread weight gently."
+      },
+      {
+       "who": "Other historians",
+       "view": "Arches need lime mortar or very exact stone cutting, and different traditions brought different methods at different times. The reasons differ from place to place."
+      },
+      {
+       "who": "Open",
+       "view": "There is no single answer. The question is still being studied, with temples and old records."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw an arch with its feet, the load on top, and an arrow showing where the weight goes. Label the span and the rise and write the length of your strip.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "body",
+   "n": 5,
+   "title": "Your body is a building",
+   "question": "How does my body carry itself, and everything I carry?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "You are a tower, a bridge and a building all at once. Stand up straight and feel the floor under your feet. Pick up a heavy bag and feel your whole body change. Women carry water pots on their heads across India and the weight goes straight down through the spine. Your bones carry the squeezing, and your muscles and tendons carry the pulling, so your body uses both the compression and the tension you have been learning about.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "dark",
+        "M10 54Q40 30 70 52L90 56"
+       ],
+       [
+        "fold",
+        "M10 56L90 58"
+       ],
+       [
+        "cut",
+        "M34 44L34 18"
+       ],
+       [
+        "red",
+        "M34 12L34 24M35.2 21.5L34 24L32.8 21.5"
+       ],
+       [
+        "fill",
+        "M91 40A9 9 0 1 0 109 40A9 9 0 1 0 91 40Z"
+       ],
+       [
+        "thin",
+        "M97 40A3 3 0 1 0 103 40A3 3 0 1 0 97 40Z"
+       ]
+      ],
+      "text": [
+       [
+        48,
+        24,
+        "body weight"
+       ],
+       [
+        50,
+        66,
+        "foot: an arch with a tie"
+       ],
+       [
+        100,
+        56,
+        "bone: hollow"
+       ]
+      ],
+      "caption": "The side of a foot with its curved arch and a tight band underneath that stops the arch spreading. And the cross-section of a bone, a ring of hard bone around a hollow middle."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Your footprint, two ways",
+     "need": "A bucket or tray of water, a dry floor or a piece of dark paper, a sheet of plain paper, a pencil, a ruler, squared paper with 1 cm squares (or draw a grid), a helper.",
+     "steps": [
+      {
+       "t": "Dip one foot in water and stand on the dry floor or dark paper. Step off and look at the print. Is there a gap on the inner side of the middle of your foot, where the arch lifted away from the floor?"
+      },
+      {
+       "t": "Now stand on the sheet of plain paper. A helper draws round your foot with the pencil held upright. Step off."
+      },
+      {
+       "t": "Lay the outline on squared paper and count the whole squares inside it. Count the part-squares too, and treat every two part-squares as one whole square."
+      },
+      {
+       "t": "Compare notes with a grown-up or a friend. Is their arch higher or flatter? Both are normal."
+      }
+     ],
+     "record": [
+      {
+       "k": "archPrint",
+       "label": "Your arch: high, middle or flat (words)",
+       "unit": ""
+      },
+      {
+       "k": "footSquares",
+       "label": "Your foot's area",
+       "unit": "squares"
+      }
+     ],
+     "safety": "Dry the floor after the water test so no one slips."
+    },
+    {
+     "type": "predict",
+     "q": "Your thigh bone is hollow in the middle, with a ring of hard bone and a soft centre. Why is that a good design?",
+     "options": [
+      "It is the cheapest way to make a bone",
+      "Hard material far from the middle resists bending well, and the bone is also light",
+      "Hollow bones are only for animals that fly"
+     ],
+     "answer": 1,
+     "why": "Hard material placed far from the middle makes a stiff, light tube, exactly as in the beam you folded from paper. A solid bone of the same weight would be thinner and bend more. Bones are not only for flying animals: all of us have hollow bones, and so do birds, though a bird's are especially thin-walled and light."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "balance",
+      "lean": [
+       -30,
+       30,
+       0
+      ]
+     },
+     "do": "Slide the lean from side to side. Watch the line from the middle of your weight, and watch for the moment it turns red.",
+     "see": "As you lean, the line from your middle of weight moves across. While it falls inside your foot you are steady. When it falls outside you must step, or fall. Carrying a heavy bag on one side moves the line the same way, and your body leans the other way without you thinking about it."
+    },
+    {
+     "type": "know",
+     "title": "Bones squeeze, muscles pull",
+     "text": "Your bones are living. They are hollow, with a hard outer layer and a spongy, honeycomb-like inside that holds the marrow where blood is made. They are light, which you need to move, and strong, which you need to stand. The thigh bone is the longest bone in the body and carries a great deal.\n\nYour spine is not straight: it curves gently like a bent spring, which spreads a load along its length. Your foot is an arch. A tight band under it acts like the string of a bow and stops the arch from spreading flat, which is the same work the books did for your paper arch. Your muscles and tendons hold you up by pulling, like the cables of a bridge.\n\nBones also grow stronger when they are used. Walking, jumping and running make your bones stronger. And they heal after a break, which no bridge can do.\n\nHere is what we know so far: the rules of bending and squeezing fit the body well. But the body also repairs, grows and adapts, and science is still learning how the cells that build and rebuild bone decide what to do.",
+     "unit": "sci.body.bones-and-joints"
+    },
+    {
+     "type": "math",
+     "title": "Sharing the weight",
+     "text": "The same weight pushes less when it is spread over a bigger area. We can work out how much by dividing weight by area. Here we use kilograms for the weight and square centimetres for the area.",
+     "worked": [
+      {
+       "t": "Deepthi's foot covers about 44 squares of 1 cm. That is 44 square centimetres.",
+       "eq": "44 cm²"
+      },
+      {
+       "t": "She weighs 25 kg. Standing on two feet, the area is double.",
+       "eq": "44 × 2 = 88 cm²"
+      },
+      {
+       "t": "Her weight shared out over two feet is how much on each square centimetre?",
+       "eq": "25 ÷ 88 = about 0.28 kg"
+      },
+      {
+       "t": "On one foot only:",
+       "eq": "25 ÷ 44 = about 0.57 kg"
+      },
+      {
+       "t": "Standing on one foot doubles the push on each square centimetre of the foot. This is why your foot feels the tiredness first."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your foot covers {footSquares} squares. If you stand on both feet, what is the total area?",
+       "a": "Double {footSquares}.",
+       "hint": "Two feet."
+      },
+      {
+       "q": "If a child weighs 30 kg and stands on two feet of 50 cm² each, how much weight on each square centimetre?",
+       "a": "50 × 2 = 100 cm². 30 ÷ 100 = 0.3 kg.",
+       "hint": "Total area first."
+      },
+      {
+       "q": "An elephant weighs about 4000 kg and each foot covers roughly 1000 cm². Four feet. How much on each square centimetre?",
+       "a": "4 × 1000 = 4000 cm². 4000 ÷ 4000 = about 1 kg on each square centimetre. Large animals have wide feet to share the weight out.",
+       "hint": "Four feet, 4000 cm²."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Mary Leakey",
+     "when": "1913 to 1996",
+     "where": "Laetoli and Olduvai, Tanzania",
+     "text": "In 1978 a team led by Mary Leakey uncovered a long trail of footprints at Laetoli, pressed into volcanic ash that had been rained on and then set hard. They were made more than three and a half million years ago, by beings who walked upright on two feet. It was some of the clearest early evidence of upright walking. Scientists still discuss many details, such as how well the foot's arch was formed.",
+     "credit": "For years Mary's husband Louis Leakey was the better known. Mary did much of the digging and the careful looking, and local Tanzanian helpers worked with her. The footprints are a good example of a discovery whose credit is shared more widely than the headlines said."
+    },
+    {
+     "type": "open",
+     "q": "Why did human beings start walking upright?",
+     "views": [
+      {
+       "who": "Charles Darwin and others",
+       "view": "Standing upright freed the hands to carry things and use tools, and that was a great advantage."
+      },
+      {
+       "who": "Peter Wheeler and other researchers",
+       "view": "Standing up in the hot sun exposes less of the body to the sun's heat and more to the cooling wind, so upright beings may have stayed cooler in open country."
+      },
+      {
+       "who": "Daniel Lieberman and others",
+       "view": "Walking upright is a cheap way to travel long distances, and walking or running over long distances may have helped our ancestors find food."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Trace your own footprint into your book. Mark your arch with a coloured pencil. Write the number of squares and, beside it, how a bridge builder would describe your foot (an arch with a tie).",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "load",
+   "n": 6,
+   "title": "Counting load: which bridge is really stronger?",
+   "question": "How can I be sure that one bridge is stronger than another, and by how much?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Three children made paper bridges. Bridge A held 12 coins, B held 9 and C held 15. Everyone said C was best. But C was tested on a gap of 8 cm and A on a gap of 12 cm. Is C really stronger? The answer is not in the numbers. It is in how they were found. Today you learn how to make numbers you can trust.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M14 66L108 66M14 66L14 6"
+       ],
+       [
+        "fill",
+        "M24 22H42V66H24Z"
+       ],
+       [
+        "fill",
+        "M52 33H70V66H52Z"
+       ],
+       [
+        "fill",
+        "M80 12H98V66H80Z"
+       ]
+      ],
+      "text": [
+       [
+        33,
+        18,
+        "12"
+       ],
+       [
+        61,
+        29,
+        "9"
+       ],
+       [
+        89,
+        8,
+        "15"
+       ],
+       [
+        33,
+        74,
+        "A"
+       ],
+       [
+        61,
+        74,
+        "B"
+       ],
+       [
+        89,
+        74,
+        "C"
+       ]
+      ],
+      "caption": "A bar graph. Three paper bridges held 12, 9 and 15 coins. Bridge C looks strongest, but the question is whether the three were tested the same way."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A fair test of the gap",
+     "need": "One sheet of paper cut into three equal strips about 6 cm wide (a grown-up uses scissors), two books, a ruler, 40 coins or small identical things, pencil and paper.",
+     "steps": [
+      {
+       "t": "Stand two books so that the gap between their inner edges is exactly 10 cm. Measure it with the ruler each time.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "dark",
+          "M4 48H24V70H4Z"
+         ],
+         [
+          "dark",
+          "M96 48H116V70H96Z"
+         ],
+         [
+          "paper",
+          "M20 44H100V47H20Z"
+         ],
+         [
+          "thin",
+          "M24 62L96 62"
+         ],
+         [
+          "cut",
+          "M24 62L24 62M21.5 60.8L24 62L21.5 63.2M24 59L24 65M96 59L96 65"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          58,
+          "gap: measure it every time"
+         ],
+         [
+          12,
+          76,
+          "book"
+         ],
+         [
+          108,
+          76,
+          "book"
+         ]
+        ],
+        "caption": "A paper bridge across a gap. The gap is measured the same way each time, between the inner edges of the books."
+       }
+      },
+      {
+       "t": "Before you start, guess how many coins a paper strip bridge will hold across a 15 cm gap. Write your guess down."
+      },
+      {
+       "t": "Lay one paper strip across the 10 cm gap. Add coins one at a time in the middle until it sags to the table. Count the coins it held. Do this three times with three fresh strips, and write all three numbers."
+      },
+      {
+       "t": "Do the same on a 15 cm gap, and then a 20 cm gap. Three tries each, using fresh strips of the same size."
+      },
+      {
+       "t": "For each gap, add the three numbers and divide by 3. That is your average."
+      }
+     ],
+     "record": [
+      {
+       "k": "guess15",
+       "label": "Your guess for the 15 cm gap",
+       "unit": "coins"
+      },
+      {
+       "k": "avg10",
+       "label": "Average for the 10 cm gap",
+       "unit": "coins"
+      },
+      {
+       "k": "avg15",
+       "label": "Average for the 15 cm gap",
+       "unit": "coins"
+      },
+      {
+       "k": "avg20",
+       "label": "Average for the 20 cm gap",
+       "unit": "coins"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "If you double the gap from 10 cm to 20 cm, the bridge will hold…",
+     "options": [
+      "About the same load",
+      "About half the load, or even less",
+      "About double the load"
+     ],
+     "answer": 1,
+     "why": "About half or less. In a simple model, a bridge's strength falls in step with how long it is, so twice as long means about half as strong. A real paper strip often does worse than the model, because a long thin strip also buckles. Compare your three averages with the half rule."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Gap between the supports (cm), for a paper bridge that held 12 coins across 10 cm. This is a simple model: the load falls as the gap grows.",
+      "min": 5,
+      "max": 30,
+      "start": 10,
+      "unit": "cm",
+      "show": [
+       {
+        "at": [
+         5,
+         9
+        ],
+        "say": "A short gap. In the model the bridge holds about 13 to 24 coins. The shorter the gap, the more it holds."
+       },
+       {
+        "at": [
+         10,
+         10
+        ],
+        "say": "10 cm: 12 coins. This is where the model starts."
+       },
+       {
+        "at": [
+         11,
+         15
+        ],
+        "say": "The model says about 11 down to 8 coins. A 15 cm gap holds two thirds of 12, which is 8."
+       },
+       {
+        "at": [
+         16,
+         20
+        ],
+        "say": "About 7 down to 6 coins. A 20 cm gap holds half of 12, which is 6."
+       },
+       {
+        "at": [
+         21,
+         30
+        ],
+        "say": "About 6 down to 4 coins. The longer the gap, the less it holds. Your real paper may fall even faster than this model."
+       }
+      ]
+     },
+     "do": "Slide the gap from short to long and watch how many coins the model says the bridge holds.",
+     "see": "As the gap grows, the load falls. The model is a guide only. Take your averages and see how well your real paper followed it. Where it fell faster than the model, something else was going on, and that is a good thing to find out."
+    },
+    {
+     "type": "know",
+     "title": "A fair test and a trustworthy number",
+     "text": "A fair test changes one thing only. Here the one thing is the gap. Everything else stays the same: the same paper, the same width, the same coins, the same way of adding them. If two things change at once you cannot tell which one made the difference.\n\nOne try can be a fluke. Three tries show whether the answer repeats. If the three numbers are close, you can trust them. If they are far apart, something in your test is changing, and you must find it.\n\nEngineers test things until they break, on purpose, in laboratories, to find out how strong a design really is. Then they build the real thing to be many times stronger than the biggest load it will meet, so a rare storm, a crowd or an old age will not break it. How much stronger depends on the material and how serious a failure would be.\n\nHere is what we know so far: testing never proves that something is safe forever. It shows that it held up under the tests we thought of. That is why good engineers keep watching bridges after they are built.",
+     "unit": "sci.how-we-know.fair-tests"
+    },
+    {
+     "type": "math",
+     "title": "Average, spread and ratio",
+     "text": "An average is the sum of the numbers divided by how many there are. The spread is the biggest minus the smallest. A ratio compares two numbers by dividing.",
+     "worked": [
+      {
+       "t": "Zeenat's three tries on the 10 cm gap held 11, 13 and 12 coins. Add them.",
+       "eq": "11 + 13 + 12 = 36"
+      },
+      {
+       "t": "Divide by the number of tries.",
+       "eq": "36 ÷ 3 = 12 coins"
+      },
+      {
+       "t": "The spread is the biggest minus the smallest.",
+       "eq": "13 − 11 = 2 coins"
+      },
+      {
+       "t": "On the 20 cm gap she got an average of 5. Compare the two averages.",
+       "eq": "12 ÷ 5 = 2.4"
+      },
+      {
+       "t": "The short gap held 2.4 times as much. The model said 2 times; paper strips often fall faster than the model."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Work out your own average for the 10 cm gap: it was {avg10} coins. And for the 20 cm gap it was {avg20}. How many times as much did the short gap hold?",
+       "a": "Divide {avg10} by {avg20}. 'About' is fine.",
+       "hint": "Short gap ÷ long gap."
+      },
+      {
+       "q": "Your guess for the 15 cm gap was {guess15}. The average came out {avg15}. How far off was your guess?",
+       "a": "Take the smaller from the bigger. Guessing gets better with practice.",
+       "hint": "Bigger minus smaller."
+      },
+      {
+       "q": "Three tries gave 8, 9 and 16. Is the 16 a fluke? What would you do?",
+       "a": "Probably. It is far from the others. Do two more tries and look. Do not throw it away without checking: sometimes a fluke tells you something.",
+       "hint": "Compare each to the others."
+      },
+      {
+       "q": "Draw a bar graph with three bars for 10, 15 and 20 cm. Which bar is tallest?",
+       "a": "The 10 cm gap is tallest if your tests were like most people's.",
+       "hint": "Height of a bar is the average."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Sir Mokshagundam Visvesvaraya",
+     "when": "1861 to 1962",
+     "where": "Karnataka, Maharashtra and elsewhere",
+     "text": "Visvesvaraya, born in Muddenahalli in what is now Karnataka, was an engineer who designed automatic gates for dams and tanks, such as those at Khadakwasla near Pune, and who led the building of the Krishnaraja Sagara dam across the Kaveri, which was built from 1911 onwards under Maharaja Krishnaraja Wadiyar IV. Engineers' Day in India is on his birthday, 15 September. He is remembered for planning and measuring before building.",
+     "credit": "Dams change the lives of the people who live where the water will rise. Villages and farmland were covered by the reservoir. Those families are part of the story of the dam too, though they are seldom named."
+    },
+    {
+     "type": "open",
+     "q": "Is it better to test one thing at a time, or to try many wild ideas at once?",
+     "views": [
+      {
+       "who": "Scientists and careful engineers, such as the Wright brothers (Wilbur 1867 to 1912, Orville 1871 to 1948)",
+       "view": "They tested wing shapes one at a time in a small wind tunnel of their own, and wrote the numbers down. They changed one thing and found what it did."
+      },
+      {
+       "who": "Many makers and tinkerers",
+       "view": "Wild trials show surprising things no plan expected. Some of the best inventions came by trying many odd things, and then testing the best ones carefully."
+      },
+      {
+       "who": "Open",
+       "view": "Most people use both: play first, test properly after. Which comes first may depend on the person."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a bar graph of your three averages (10, 15 and 20 cm). Under it, write one sentence about what you found and one thing you would change to make your test fairer.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "roots",
+   "n": 7,
+   "title": "The bridge that grows",
+   "question": "How can a bridge be alive, and why does it get stronger as it gets older?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In the hills of Meghalaya in the north-east of India, people cross rivers on bridges made from the living roots of trees. They are not carved or tied. They have been grown, over many years, by Khasi and Jaintia families. Look at the picture. Which parts of this bridge are in tension? Which are in compression? Today you try to make a twisted cord and see why a rope is stronger than its threads.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "dark",
+        "M2 44L28 44L28 72L2 72Z"
+       ],
+       [
+        "dark",
+        "M92 44L118 44L118 72L92 72Z"
+       ],
+       [
+        "thin",
+        "M26 38Q60 54 94 38"
+       ],
+       [
+        "thin",
+        "M26 42Q60 58 94 42"
+       ],
+       [
+        "fill",
+        "M3 28A11 11 0 1 0 25 28A11 11 0 1 0 3 28Z"
+       ],
+       [
+        "fill",
+        "M95 28A11 11 0 1 0 117 28A11 11 0 1 0 95 28Z"
+       ],
+       [
+        "thin",
+        "M14 39V44"
+       ],
+       [
+        "thin",
+        "M106 39V44"
+       ],
+       [
+        "fold",
+        "M30 76Q45 70 60 76T90 76"
+       ]
+      ],
+      "text": [
+       [
+        14,
+        16,
+        "tree"
+       ],
+       [
+        106,
+        16,
+        "tree"
+       ],
+       [
+        60,
+        66,
+        "river"
+       ],
+       [
+        60,
+        34,
+        "roots"
+       ]
+      ],
+      "caption": "A living root bridge: two rubber trees on opposite banks with their roots grown across the river and woven together to make the walkway."
+     }
+    },
+    {
+     "type": "try",
+     "title": "One thread, three threads, twisted",
+     "need": "Cotton thread or thin wool (about 50 cm), a small paper cup, 4 or 5 clean coins, a ruler or a long stick, a cushion, a grown-up for the scissors.",
+     "steps": [
+      {
+       "t": "Cut three pieces of thread, each about 40 cm long. Keep one single. Twist the other two together, then twist those with the third, to make a cord of three strands.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "thin",
+          "M8 24H52"
+         ],
+         [
+          "thin",
+          "M68 20q8 4 0 8t8 8t-8 8t8 8t-8 8"
+         ],
+         [
+          "dark",
+          "M8 22H52V26H8Z"
+         ]
+        ],
+        "text": [
+         [
+          30,
+          16,
+          "one strand"
+         ],
+         [
+          80,
+          12,
+          "twisted strands"
+         ]
+        ],
+        "caption": "One thread, and three threads twisted together into a cord."
+       }
+      },
+      {
+       "t": "Tape the end of the single thread to the edge of a table so the thread hangs down. Tie a paper cup on the other end. Put the cushion below the cup to catch it."
+      },
+      {
+       "t": "Add coins to the cup one at a time until the thread snaps. Count the coins that were in the cup when it snapped."
+      },
+      {
+       "t": "Do the same with the twisted cord. Count the coins when it snaps."
+      }
+     ],
+     "record": [
+      {
+       "k": "coinsOne",
+       "label": "Coins the single thread held",
+       "unit": "coins"
+      },
+      {
+       "k": "coinsCord",
+       "label": "Coins the twisted cord held",
+       "unit": "coins"
+      }
+     ],
+     "safety": "Keep the cushion under the cup, and keep faces away from the thread's snap. A grown-up does the cutting."
+    },
+    {
+     "type": "predict",
+     "q": "A cord twisted from three threads, each as strong as your single thread. How much more will the cord hold?",
+     "options": [
+      "The same, because the threads are the same",
+      "About three times as much, if they share the pull",
+      "Nine times as much"
+     ],
+     "answer": 1,
+     "why": "About three times, when the threads share the load and are twisted tightly. One strand alone carries all the pull. In a cord, the three share it. If one strand is a little shorter, it takes more of the load and breaks first, so a real cord holds slightly less than three times. Compare your numbers."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "morph",
+      "w": 120,
+      "h": 80,
+      "label": "Years since the young roots were first guided",
+      "min": 0,
+      "max": 30,
+      "start": 0,
+      "unit": "years",
+      "items": [
+       [
+        "soft",
+        "M0 40L24 40L24 78L0 78Z",
+        "M0 40L24 40L24 78L0 78Z"
+       ],
+       [
+        "soft",
+        "M96 40L120 40L120 78L96 78Z",
+        "M96 40L120 40L120 78L96 78Z"
+       ],
+       [
+        "thin",
+        "M26 52C34 49 42 55 50 52S66 49 74 52S86 55 94 52",
+        "M26 52C34 49 42 55 50 52S66 49 74 52S86 55 94 52"
+       ],
+       [
+        "thin",
+        "M30 60C38 57 46 63 54 60S70 57 78 60S90 63 90 60",
+        "M30 60C38 57 46 63 54 60S70 57 78 60S90 63 90 60"
+       ],
+       [
+        "dark",
+        "M12 12L18 12L18 40L12 40Z",
+        "M12 12L18 12L18 40L12 40Z"
+       ],
+       [
+        "dark",
+        "M102 12L108 12L108 40L102 40Z",
+        "M102 12L108 12L108 40L102 40Z"
+       ],
+       [
+        "fill",
+        "M24 10C24 15 20 19 15 19C10 19 6 15 6 10C6 5 10 1 15 1C20 1 24 5 24 10Z",
+        "M24 10C24 15 20 19 15 19C10 19 6 15 6 10C6 5 10 1 15 1C20 1 24 5 24 10Z"
+       ],
+       [
+        "fill",
+        "M114 10C114 15 110 19 105 19C100 19 96 15 96 10C96 5 100 1 105 1C110 1 114 5 114 10Z",
+        "M114 10C114 15 110 19 105 19C100 19 96 15 96 10C96 5 100 1 105 1C110 1 114 5 114 10Z"
+       ],
+       [
+        "dark",
+        "M18 35.9L19.3 36.2L20.7 36.5L22 36.7L23.3 37L24.7 37.2L26 37.5L26 38.5L24.7 38.4L23.3 38.3L22 38.2L20.7 38.1L19.3 38L18 37.9Z",
+        "M18 32.3L32.3 34.4L46.7 35.8L61 36.4L75.3 36.3L89.7 35.5L104 34L104 39.2L89.7 41.4L75.3 42.9L61 43.6L46.7 43.6L32.3 42.9L18 41.5Z"
+       ],
+       [
+        "dark",
+        "M102 35.9L100.7 36.2L99.3 36.5L98 36.7L96.7 37L95.3 37.2L94 37.5L94 38.5L95.3 38.4L96.7 38.3L98 38.2L99.3 38.1L100.7 38L102 37.9Z",
+        "M102 32.3L87.7 34.4L73.3 35.8L59 36.4L44.7 36.3L30.3 35.5L16 34L16 39.2L30.3 41.4L44.7 42.9L59 43.6L73.3 43.6L87.7 42.9L102 41.5Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        71,
+        "river"
+       ]
+      ],
+      "caption": "A river with a tree on each bank. The slider runs from year 0 to year 30. At the start each tree has a short thin root. As the years pass the roots grow longer and thicker, creep out over the water, meet in the middle and then knit together into one thick deck.",
+      "show": [
+       {
+        "at": [
+         0,
+         2
+        ],
+        "say": "Young roots are guided out across the river, along hollow trunks of areca palm that people have laid as channels. They are thin and soft. No one can cross yet."
+       },
+       {
+        "at": [
+         3,
+         9
+        ],
+        "say": "The roots grow longer and thicker and creep out over the water. People keep guiding and weaving them. There is a wide gap, and crossing is still not safe."
+       },
+       {
+        "at": [
+         10,
+         15
+        ],
+        "say": "The roots close the gap and meet near the middle. In many reports a real bridge becomes usable somewhere between ten and fifteen years. It varies with the tree, the soil and the care."
+       },
+       {
+        "at": [
+         16,
+         30
+        ],
+        "say": "The roots keep thickening and knit into each other and into the stones. The bridge can grow stronger for many more years, and people go on tending it."
+       }
+      ]
+     },
+     "do": "Slide the years from the start. Watch the roots grow out over the river, meet and thicken.",
+     "see": "A living bridge is a slow building. People start it and the roots do much of the work. It takes years to become strong, and the people who plan it may not be the only ones who use it. In this picture the roots grow out from a tree on each bank. In many real bridges they come from one bank only."
+    },
+    {
+     "type": "know",
+     "title": "Roots, ropes and living tension",
+     "text": "The trees are Indian rubber figs, Ficus elastica. These figs put out long hanging roots from their trunks and branches. People guide those roots, for years, along bamboo or hollowed areca (betel nut) palm trunks placed across the river, until a root touches the far bank and takes hold in the soil. More roots are added and woven together.\n\nThe roots are in tension, pulled between the two banks, a bit like the cables of a suspension bridge. They are also being squeezed by those who walk across. Unlike a steel cable, a living root grows thicker where the strain is greatest, and heals when it is hurt. A bridge made of live roots can become stronger with time.\n\nWhy build this way? Wooden bridges in the rainy hills rot. The area around Sohra (Cherrapunji) is among the rainiest places in the world. A living root bridge does not rot, as long as the tree lives.\n\nHere is what we know so far: the bridges have been looked after for a very long time, and many are thought to be hundreds of years old, though exact ages are hard to say. Scientists are only starting to measure how strong they are, and how the roots grow into each other.",
+     "unit": "sci.forces.stretching-springs"
+    },
+    {
+     "type": "math",
+     "title": "A bridge for the next generation",
+     "text": "It takes years to grow a root bridge. A person's age, the tree's years and the bridge's years all add together.",
+     "worked": [
+      {
+       "t": "A girl of 8 helps her grandmother start a root bridge. It will take about 15 years before it is usable.",
+       "eq": "8 + 15 = 23"
+      },
+      {
+       "t": "She will be 23 when the bridge is ready. If the bridge lasts a further 100 years:",
+       "eq": "23 + 100 = 123"
+      },
+      {
+       "t": "The bridge will still be in use when she would have been 123."
+      },
+      {
+       "t": "A cord of 3 strands, each holding 4 coins, holds about this much if they share the pull equally.",
+       "eq": "3 × 4 = 12 coins"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your single thread held {coinsOne} coins. Your cord held {coinsCord}. How many times as many did the cord hold?",
+       "a": "Divide {coinsCord} by {coinsOne}. About 3 is a good result.",
+       "hint": "Bigger ÷ smaller."
+      },
+      {
+       "q": "A rope has 6 strands that each hold 5 coins, shared equally. How many coins does it hold? And how many more than your 3-strand cord of the same strength?",
+       "a": "6 × 5 = 30. A 3-strand cord holds 15, so the 6-strand rope holds 15 more.",
+       "hint": "Strands × load."
+      },
+      {
+       "q": "A bridge is 20 years in the making. You are 9 now. How old will you be when it is finished?",
+       "a": "29.",
+       "hint": "Add."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Khasi and Jaintia families, and Morningstar Khongthaw",
+     "when": "bridges tended over generations; Khongthaw working today",
+     "where": "Meghalaya, North-East India",
+     "text": "The Khasi and Jaintia are peoples of Meghalaya, where families trace descent through the mother. Bridges are looked after by villages and families. Morningstar Khongthaw, a Khasi man, has been reported to spend years caring for old bridges and teaching others about them.",
+     "credit": "The builders of the older bridges are mostly unknown by name. The bridges were made by a whole village over generations, so no single person's name is on them."
+    },
+    {
+     "type": "open",
+     "q": "Can we build with living trees everywhere?",
+     "views": [
+      {
+       "who": "Ferdinand Ludwig and other architects who study building with living plants",
+       "view": "Living structures might make buildings that clean the air, give shade and repair themselves. They are working to learn the rules of how trees can be guided and joined."
+      },
+      {
+       "who": "Villagers who tend the bridges",
+       "view": "A bridge needs years of patient care by people who know that tree and that river. Some notices at the bridges ask visitors to cross a few at a time, so the roots are not overloaded."
+      },
+      {
+       "who": "Open",
+       "view": "We do not yet know how to measure and promise the strength of a living bridge as we can that of steel. Is that a fault, or a fair price?"
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a root bridge. Mark where the roots are pulled (tension) with one colour and where people's weight squeezes them (compression) with another. Write the coin numbers for your thread and your cord next to it.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "water",
+   "n": 8,
+   "title": "Stepwells, tanks and stone dams",
+   "question": "How did builders hold water, and how much water can a hole hold?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In Gujarat and Rajasthan there are great stone wells you walk down into. In Tamil Nadu there are huge tanks beside temples and village lakes called eris. In the Kaveri river there is a stone dam older than most towns. People in dry lands and in wet lands all had the same problem: keep the water when it comes, and have it ready when it is needed. Look at the picture of a stepwell. Why are there steps?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M4 16L116 16"
+       ],
+       [
+        "dark",
+        "M10 16V26H24V36H38V46H52V56H66"
+       ],
+       [
+        "thin",
+        "M10 26H0"
+       ],
+       [
+        "fill",
+        "M66 56H110V70H66Z"
+       ],
+       [
+        "fold",
+        "M66 56q7 3 14 0t14 0t14 0"
+       ],
+       [
+        "dark",
+        "M110 16L110 70"
+       ]
+      ],
+      "text": [
+       [
+        30,
+        10,
+        "ground"
+       ],
+       [
+        28,
+        30,
+        "steps down"
+       ],
+       [
+        88,
+        50,
+        "water"
+       ],
+       [
+        88,
+        66,
+        "changes with the seasons"
+       ]
+      ],
+      "caption": "A cross-section of a stepwell: stairs going down from the ground to the water, with the water lower or higher through the year."
+     }
+    },
+    {
+     "type": "try",
+     "title": "How much does a tub hold? And a wall of dough",
+     "need": "A plastic tub or box with straight sides, a ruler, a measuring jug (or a cup of known size), water, a sink or tray, play dough or clay, a baking tray.",
+     "steps": [
+      {
+       "t": "Measure the inside of the tub: its length, its width and its depth, in centimetres. Write them down."
+      },
+      {
+       "t": "Multiply the three numbers. This is the volume in cubic centimetres. 1 cubic centimetre holds 1 millilitre of water, so you can predict how many millilitres the tub holds."
+      },
+      {
+       "t": "Fill the tub to the top using the measuring jug, and count how much went in. Do this over the sink."
+      },
+      {
+       "t": "Now a dam. On the baking tray, make two walls of dough across the middle of the tray. One is thin and upright. The other is wide and sloping, like a long triangle. Press both well onto the tray. Pour water slowly behind each wall and see what happens.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "dark",
+          "M8 24H14V64H8Z"
+         ],
+         [
+          "fold",
+          "M16 64H46"
+         ],
+         [
+          "fill",
+          "M60 64L60 24L90 64Z"
+         ],
+         [
+          "fold",
+          "M8 50H16V64H8Z"
+         ],
+         [
+          "thin",
+          "M4 64L116 64"
+         ],
+         [
+          "red",
+          "M40 40L50 40M47.5 38.8L50 40L47.5 41.2"
+         ]
+        ],
+        "text": [
+         [
+          11,
+          18,
+          "thin wall"
+         ],
+         [
+          76,
+          18,
+          "wide, sloping wall"
+         ],
+         [
+          26,
+          76,
+          "water on this side"
+         ],
+         [
+          82,
+          76,
+          "water here"
+         ]
+        ],
+        "caption": "Two dough walls across a tray. The thin upright wall can be pushed over by water. The wide sloping wall is much steadier."
+       }
+      }
+     ],
+     "record": [
+      {
+       "k": "tubL",
+       "label": "Length",
+       "unit": "cm"
+      },
+      {
+       "k": "tubW",
+       "label": "Width",
+       "unit": "cm"
+      },
+      {
+       "k": "tubD",
+       "label": "Depth",
+       "unit": "cm"
+      },
+      {
+       "k": "tubMl",
+       "label": "How much water the tub held",
+       "unit": "ml"
+      },
+      {
+       "k": "wallHeld",
+       "label": "Which wall held better (thin or sloping)",
+       "unit": ""
+      }
+     ],
+     "safety": "Do this over a sink or outside so the water goes somewhere safe."
+    },
+    {
+     "type": "predict",
+     "q": "A tub is 20 cm long, 10 cm wide and 5 cm deep. How much water does it hold?",
+     "options": [
+      "About 100 millilitres",
+      "About 1000 millilitres, one litre",
+      "About 10 000 millilitres"
+     ],
+     "answer": 1,
+     "why": "One litre. 20 × 10 × 5 = 1000 cubic centimetres, and 1000 cubic centimetres of water is 1000 millilitres, which is a litre. Check how close your own tub's prediction was to what it really held. A small difference is normal: the tub's corners are not perfect, and a little water clings to the sides."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Depth of water behind a wall (metres)",
+      "min": 1,
+      "max": 10,
+      "start": 1,
+      "unit": "m",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "1 metre of water. Call the total push on the wall 1."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "2 metres of water. The push is 2 × 2 = 4 times as large, not 2 times."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "3 metres: 3 × 3 = 9 times as large."
+       },
+       {
+        "at": [
+         4,
+         5
+        ],
+        "say": "4 metres: 16 times. 5 metres: 25 times."
+       },
+       {
+        "at": [
+         6,
+         10
+        ],
+        "say": "6 metres: 36 times, 8 metres: 64 times, 10 metres: 100 times. That is why a dam is thick at the bottom, where the water pushes hardest."
+       }
+      ]
+     },
+     "do": "Slide the depth of the water behind a wall. The wall is the same width every time.",
+     "see": "Doubling the depth makes the push four times as big. So a dam must be built very thick at the bottom, where the water is deep. A thin wall that holds one metre of water may fall with three."
+    },
+    {
+     "type": "know",
+     "title": "Water pushes sideways, and harder lower down",
+     "text": "Water presses on everything it touches, in every direction, and the deeper the water, the harder it presses. That is why your ears feel the water at the bottom of a pool. A dam must hold back the pushing of all the water behind it, and the total push grows with the square of the depth.\n\nMany great dams are wide at the bottom and narrower at the top. Some, called gravity dams, simply use their huge weight to stay where they are.\n\nThe Kallanai, also called the Grand Anicut, is in the Kaveri river in Tamil Nadu. It was built about 1900 years ago, in the Chola times, and it is still in use. It was made of stones set into the riverbed, and the builders found ways to make the stone blocks stay. It does not store water. It lifts and spreads the river's flow into channels that water the farms of the Kaveri delta. It has been repaired and changed over the centuries. Later engineers, including Arthur Cotton in the 1800s, are said to have studied it.\n\nAcross Tamil Nadu, villages kept eris, big tanks that gather rain from the land around. The village repaired the banks and cleared the silt each year. The old Tamil name for the practice is kudimaramathu.\n\nHere is what we know so far: how to hold water is old knowledge. We know from records and from the buildings, but the names of the first builders of the Kallanai and the first stepwells have not come down to us.",
+     "unit": "sci.materials.using-materials"
+    },
+    {
+     "type": "math",
+     "title": "Volume, litres and steps",
+     "text": "Volume is how much space something takes. For a box shape, multiply length × width × height. 1000 cubic centimetres make one litre, and 1000 litres make one cubic metre.",
+     "worked": [
+      {
+       "t": "A tub is 30 cm × 20 cm × 10 cm. Its volume:",
+       "eq": "30 × 20 × 10 = 6000 cm³"
+      },
+      {
+       "t": "In litres: 1000 cm³ is a litre.",
+       "eq": "6000 ÷ 1000 = 6 litres"
+      },
+      {
+       "t": "A big hole shaped like a box is 20 m long, 10 m wide and 15 m deep.",
+       "eq": "20 × 10 × 15 = 3000 m³"
+      },
+      {
+       "t": "1 m³ holds 1000 litres.",
+       "eq": "3000 × 1000 = 3 000 000 litres"
+      },
+      {
+       "t": "If each step is 20 cm high, how many steps go down 15 m? Change 15 m to 1500 cm.",
+       "eq": "1500 ÷ 20 = 75 steps"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your tub was {tubL} cm × {tubW} cm × {tubD} cm. What is its volume in cm³? Does it match {tubMl} ml?",
+       "a": "Multiply the three. 1 cm³ is 1 ml, so the two should be close.",
+       "hint": "Length × width × depth."
+      },
+      {
+       "q": "A water tank is 2 m × 1 m × 1 m. How many litres?",
+       "a": "2 × 1 × 1 = 2 m³ = 2000 litres.",
+       "hint": "m³ to litres: × 1000."
+      },
+      {
+       "q": "A family needs 100 litres of water a day. For how many days does a full 2000-litre tank last?",
+       "a": "2000 ÷ 100 = 20 days.",
+       "hint": "Divide."
+      },
+      {
+       "q": "A stepwell has steps 25 cm high and goes down 10 m. How many steps?",
+       "a": "10 m = 1000 cm. 1000 ÷ 25 = 40 steps.",
+       "hint": "Change metres to centimetres first."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Queen Udayamati",
+     "when": "11th century",
+     "where": "Patan, Gujarat",
+     "text": "The stepwell at Patan is said to have been built by Queen Udayamati, to remember her husband, King Bhimdev I of the Solanki family. A queen paid for and planned a great public work. Its walls are carved with figures of gods and of women.",
+     "credit": "The craftspeople who carved the sculptures and cut the steps are not named in what survives. Women who carried water every day also knew these wells better than anyone."
+    },
+    {
+     "type": "history",
+     "title": "Rani ki Vav and Chand Baori",
+     "text": "Rani ki Vav at Patan in Gujarat was built in the 11th century. A stepwell is called a vav in Gujarat and a baori in Rajasthan. Its walls are carved with hundreds of sculptures, and the steps go down level after level to the water. It was filled with silt for centuries and dug out again in the last hundred years. Chand Baori, at Abhaneri in Rajasthan, is thought to date from about the 9th century. Its steps zigzag down in a great square pit, with the steps on three sides. The water was always lower in the dry season, and the steps let people reach it at every level. The steps also kept the water cool and gave shade to people who gathered there.",
+     "when": "11th century and about the 9th century"
+    },
+    {
+     "type": "open",
+     "q": "Big dams, or many small tanks and ponds?",
+     "views": [
+      {
+       "who": "Engineers who plan big dams",
+       "view": "Big dams store water for many years, make electricity and water huge areas of farmland."
+      },
+      {
+       "who": "Medha Patkar and the Narmada Bachao Andolan, a movement that began in the 1980s",
+       "view": "Big dams drown villages and forests, and move thousands of families. People who lose their homes are often those who benefit least."
+      },
+      {
+       "who": "Rajendra Singh and groups who revived johads (small earth dams) in Rajasthan",
+       "view": "Small local structures that catch rain and refill the ground water have brought rivers back in some places. They cost less and are looked after by the village."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a stepwell from the side, with steps, water level in dry season and in rainy season, and the person's path down. Write your tub's three measurements and its volume next to a small sketch of the tub.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "shake",
+   "n": 9,
+   "title": "When the ground shakes and the wind blows",
+   "question": "How do houses stay up in an earthquake or a storm, and why did some old houses do so well?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In many parts of India the ground can shake: in Kashmir, Assam and the Northeast, Uttarakhand, Gujarat, and the Andaman and Nicobar islands. Cyclones blow across the coasts of Odisha, Andhra Pradesh, Tamil Nadu and Gujarat. People who live there have always had to ask how to build so that homes stand. Shaking is a sideways push, the kind that squashed your square frame. Look at the three little houses in the picture. Which do you think will do best?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M4 64L116 64"
+       ],
+       [
+        "fill",
+        "M14 34H38V64H14Z"
+       ],
+       [
+        "dark",
+        "M10 34L26 20L42 34Z"
+       ],
+       [
+        "fill",
+        "M60 18H74V64H60Z"
+       ],
+       [
+        "dark",
+        "M58 18L67 10L76 18Z"
+       ],
+       [
+        "paper",
+        "M92 34H114V64H92Z"
+       ],
+       [
+        "thin",
+        "M92 34L114 64M114 34L92 64"
+       ],
+       [
+        "red",
+        "M4 70L18 70M15.5 68.8L18 70L15.5 71.2M116 70L102 70M104.5 71.2L102 70L104.5 68.8"
+       ]
+      ],
+      "text": [
+       [
+        26,
+        76,
+        "short, wide"
+       ],
+       [
+        67,
+        76,
+        "tall, thin"
+       ],
+       [
+        103,
+        28,
+        "braced"
+       ],
+       [
+        60,
+        6,
+        "the ground shakes sideways"
+       ]
+      ],
+      "caption": "Three small houses on ground that shakes from side to side: a short wide one, a tall thin one, and one with a cross brace in its wall."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The shaking tray",
+     "need": "A tray or a cardboard box lid, two frames made of card strips and tape as in session 3 (rebuild them if you need to), a few coins, sticky tape, a watch or clock with seconds.",
+     "steps": [
+      {
+       "t": "Make two square frames: one plain, one with a diagonal brace. Stand each on the tray. Shake the tray gently from side to side, once each second. Count the shakes until the frame leans over or falls.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M10 60L40 60L40 30L10 30Z"
+         ],
+         [
+          "thin",
+          "M10 30L40 60"
+         ],
+         [
+          "dark",
+          "M2 62H52V66H2Z"
+         ],
+         [
+          "red",
+          "M60 72L76 72M73.5 70.8L76 72L73.5 73.2M52 72L36 72M38.5 73.2L36 72L38.5 70.8"
+         ],
+         [
+          "paper",
+          "M70 60L100 60L100 30L70 30Z"
+         ],
+         [
+          "fill",
+          "M75 22H95V30H75Z"
+         ],
+         [
+          "dark",
+          "M62 62H110V66H62Z"
+         ]
+        ],
+        "text": [
+         [
+          25,
+          24,
+          "frame with a brace"
+         ],
+         [
+          85,
+          16,
+          "heavy roof (coins)"
+         ],
+         [
+          56,
+          78,
+          "shake the tray gently"
+         ]
+        ],
+        "caption": "Two paper frames standing on a tray. One has a diagonal brace. The other has a pile of coins taped on top as a heavy roof. The tray is shaken from side to side."
+       }
+      },
+      {
+       "t": "Take the braced frame. Tape a small pile of coins on top, like a heavy roof. Shake again, once each second. Count the shakes."
+      },
+      {
+       "t": "Take away the coins, shake once more to be sure the first count was fair."
+      },
+      {
+       "t": "Remember to keep each shake the same size and speed, so the test is fair."
+      }
+     ],
+     "record": [
+      {
+       "k": "shakesPlain",
+       "label": "Shakes before the plain frame fell",
+       "unit": "shakes"
+      },
+      {
+       "k": "shakesBrace",
+       "label": "Shakes before the braced frame fell",
+       "unit": "shakes"
+      },
+      {
+       "k": "shakesHeavy",
+       "label": "Shakes before the braced frame with the coin roof fell",
+       "unit": "shakes"
+      }
+     ],
+     "safety": "Do it on a table with a soft cloth below. A real earthquake is not a game. If you are ever in one, a grown-up will tell you the safe thing: drop to your hands and knees, cover your head and neck under a strong table, and hold on until the shaking stops."
+    },
+    {
+     "type": "predict",
+     "q": "Two houses have the same walls. One has a heavy stone-slab roof. The other has a light roof of thatch or sheet. In an earthquake, which is safer?",
+     "options": [
+      "The one with the heavy stone roof, because it is steady",
+      "The one with the light roof",
+      "They are the same"
+     ],
+     "answer": 1,
+     "why": "The one with the light roof. When the ground shakes, each part of a house is pushed sideways with a force that grows with how heavy it is. A heavy roof is high up, and it swings the walls beneath it. Many traditional houses in earthquake country have light roofs of wood, thatch or tin. Compare your braced frame with and without coins."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "morph",
+      "w": 120,
+      "h": 80,
+      "label": "How strong the shaking is",
+      "min": 0,
+      "max": 10,
+      "start": 0,
+      "unit": "",
+      "items": [
+       [
+        "thin",
+        "M4 62L12 62L20 62L28 62L36 62L44 62L52 62L60 62L68 62L76 62L84 62L92 62L100 62L108 62L116 62",
+        "M4 60.4L12 63.6L20 60.4L28 63.6L36 60.4L44 63.6L52 60.4L60 63.6L68 60.4L76 63.6L84 60.4L92 63.6L100 60.4L108 63.6L116 60.4"
+       ],
+       [
+        "soft",
+        "M7 62L33 62L33 46L20 40L7 46Z",
+        "M7 60.9L33 63.1L34.3 47.2L21.9 40.1L8.4 44.9Z"
+       ],
+       [
+        "soft",
+        "M51 62L61 62L61 22L56 16L51 22Z",
+        "M52.3 58.7L59.7 65.3L86.5 35.6L86.8 27.8L79 28.9Z"
+       ],
+       [
+        "soft",
+        "M92 62L108 62L108 22L100 16L92 22Z",
+        "M92.1 60.7L107.9 63.3L114.2 23.7L107.2 16.6L98.4 21.2Z"
+       ],
+       [
+        "cut",
+        "M92 62L108 22M108 62L92 22",
+        "M92.1 60.7L114.2 23.7M107.9 63.3L98.4 21.2"
+       ],
+       [
+        "dark",
+        "M56 44L56 44L56 44L56 44L56 44L56 44L56 44L56 44L56 44L56 44Z",
+        "M65.9 43.5L64.6 48.7L69.7 46.8L68.3 52.1L73.4 50.2L72.5 51.2L67.4 53L68.8 47.8L63.7 49.7L65.1 44.5Z"
+       ]
+      ],
+      "text": [
+       [
+        20,
+        75,
+        "low"
+       ],
+       [
+        56,
+        75,
+        "tall and thin"
+       ],
+       [
+        100,
+        75,
+        "tall, braced"
+       ]
+      ],
+      "caption": "Three little houses stand on ground that shakes more and more as the slider moves: a low wide one, a tall thin one and a tall one with crossed braces. The low house barely leans, the braced one leans a little, and the tall thin one leans further and further and cracks.",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "The ground is still. All three houses stand straight."
+       },
+       {
+        "at": [
+         1,
+         3
+        ],
+        "say": "A gentle shaking. The tall thin house starts to lean. The other two hardly move."
+       },
+       {
+        "at": [
+         4,
+         7
+        ],
+        "say": "A strong shaking. The tall thin house leans a long way and a crack opens in its wall. The braced house leans a little. The low house is hardly bothered."
+       },
+       {
+        "at": [
+         8,
+         10
+        ],
+        "say": "A violent shaking. The tall thin house is leaning too far to come back and would fall. The low house and the braced house are still standing."
+       }
+      ]
+     },
+     "do": "Slide the shaking from gentle to violent. Watch the three houses: a low one, a tall thin one and a tall one with crossed braces.",
+     "see": "The low house hardly leans. The tall thin one leans furthest and cracks. The braced one leans a little. This is one made-up shaking, to show that the shape of a house matters. Buildings also sway at their own rate: a tall building sways slowly and a low one quickly. If the ground shakes at the same rate as the building sways, the swaying builds up, like a push on a swing given at just the right moment. Engineers try to make sure the building's rate does not match the shaking."
+    },
+    {
+     "type": "know",
+     "title": "Shaking, weight and a box held together",
+     "text": "In an earthquake, the ground moves quickly in different directions. A building, whose base moves while its top lags, is pushed sideways again and again. Walls fall when they are not tied to each other, when the roof is heavy, when the building is tall and thin, or when it is built on soft ground that shakes more.\n\nThings that help: a light roof; walls tied to the roof and floor like a box with its lid; simple, balanced shapes with no weak corner; braces or frames that keep the walls square; and flexible materials, such as timber and bamboo, that can bend a little and come back. A stiff, heavy wall that cannot bend may crack.\n\nA wind pushes on walls and also lifts roofs from underneath. Roofs with four sloping sides, tied down to the walls, usually fare better in storms than roofs that stick out at the ends. A building that can sway a little can let the wind pass.\n\nHere is what we know so far: earthquakes cannot yet be predicted by day. So the best thing is to build well and to teach children what to do. Engineers can test models on shaking tables and learn what fails first.",
+     "unit": "sci.planet-earth.volcanoes-and-earthquakes"
+    },
+    {
+     "type": "math",
+     "title": "Rhythm of a building",
+     "text": "A building sways back and forth. The time for one sway is called its period. How many sways each second is its frequency. A common rule of thumb, which is only a rough guide, says a building sways about once for each tenth of a second times its number of floors.",
+     "worked": [
+      {
+       "t": "A 5-storey building: 5 × 0.1 =",
+       "eq": "0.5 seconds for one sway"
+      },
+      {
+       "t": "A 10-storey building:",
+       "eq": "10 × 0.1 = 1 second for one sway"
+      },
+      {
+       "t": "A 20-storey building:",
+       "eq": "20 × 0.1 = 2 seconds for one sway"
+      },
+      {
+       "t": "If the shaking comes every 2 seconds, which building is in rhythm with it? The 20-storey one. That is where the danger of a big sway lies."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your tray was shaken once each second. You counted {shakesPlain} shakes for the plain frame. How many seconds did it last?",
+       "a": "The same number of seconds as shakes, since there was one shake each second.",
+       "hint": "1 shake a second."
+      },
+      {
+       "q": "A 15-storey building: how long is one sway by the rule of thumb?",
+       "a": "15 × 0.1 = 1.5 seconds.",
+       "hint": "Floors × 0.1."
+      },
+      {
+       "q": "Your braced frame lasted {shakesBrace} shakes and the plain one {shakesPlain}. How many times as many shakes did the braced one last?",
+       "a": "Divide the bigger number by the smaller one. If the braced one lasted longer, you have your result.",
+       "hint": "Bigger ÷ smaller."
+      },
+      {
+       "q": "A frame with a heavy roof lasted {shakesHeavy} shakes. By how many shakes did the heavy roof shorten the life of the braced frame?",
+       "a": "{shakesBrace} minus {shakesHeavy}.",
+       "hint": "Subtract."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Inge Lehmann",
+     "when": "1888 to 1993",
+     "where": "Copenhagen, Denmark",
+     "text": "Inge Lehmann studied earthquake waves as they travelled through the whole Earth. In 1936 she showed that some of the waves could be explained only if there is a solid ball at the very centre of the Earth, inside the liquid outer core. That ball is the inner core. She worked for many years at the Danish geodetic institute and kept on working after she retired.",
+     "credit": "At first, many scientists did not accept her idea. It took years of other people's measurements to show that she was right. Her name is little known outside the world of Earth science."
+    },
+    {
+     "type": "history",
+     "title": "The houses that stood",
+     "text": "In Kashmir the traditional wall called taq is built of brick or stone with bands of timber laid through it, and the dhajji dewari (the name means a patchwork wall) is a wooden frame with small pieces of brick or stone packed in its squares. Engineers who studied damage after the earthquake of October 2005 reported that many well-kept houses of these kinds stood, where some modern concrete buildings fell. In Assam, the ikra house has a frame of timber with a wall of woven cane or bamboo plastered with mud, and a light roof. Many people say ikra houses became common after the great Assam earthquake of 1897, when heavy brick buildings fell. In Telangana, the Ramappa temple at Palampet, built in 1213 under the Kakatiya rulers, is said to stand on a bed of sand under its foundation that acts as a cushion against shaking. It is named after its sculptor, Ramappa, which is unusual for a temple.\n\nThe terrible Gujarat earthquake of 26 January 2001 taught many people that how a building is made matters more than how new it is.",
+     "when": "1213, 1897, 2001, 2005"
+    },
+    {
+     "type": "open",
+     "q": "Which are safer in an earthquake: old traditional houses or new concrete buildings?",
+     "views": [
+      {
+       "who": "Engineers who study traditional buildings",
+       "view": "Well-kept timber-framed and braced houses are light and flexible, and many stood when other buildings fell. We can learn from them, and use local materials that families can repair."
+      },
+      {
+       "who": "Engineers who write modern building codes, such as the Bureau of Indian Standards for earthquake-resistant design",
+       "view": "A concrete building designed to the code, with steel inside, well tied and well built, can be very safe, even a very tall one. Old buildings that are not repaired can become dangerous."
+      },
+      {
+       "who": "Open",
+       "view": "The honest answer depends on how each building was made, how well it is kept, and what shaking it meets. Many engineers say the best is to learn from both."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a table of your three tests (plain, braced, heavy roof) with the number of shakes each lasted. Draw each frame, and write one sentence on what you would change to make the strongest house.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "topple",
+   "n": 10,
+   "title": "Why tall things topple, and why some do not",
+   "question": "Where is the middle of my weight, and why does it decide whether a tower stands?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "An overloaded lorry piled high with sacks leans over at a bend. A stack of plates is easy to knock over. A pyramid is almost impossible. A bullock cart with a load on top is steady only while the load stays low. Every object has a point where all its weight seems to pull, called its centre of gravity. Where that point sits, and how wide the feet are, decide whether a thing stays up.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M4 70L116 70"
+       ],
+       [
+        "dark",
+        "M20 70L36 18L52 70Z"
+       ],
+       [
+        "paper",
+        "M36 18L36 70"
+       ],
+       [
+        "red",
+        "M36 18L36 28M37.2 25.5L36 28L34.8 25.5"
+       ],
+       [
+        "dark",
+        "M62 70L72 66L80 10L70 12Z"
+       ],
+       [
+        "red",
+        "M75 38L75 52M76.2 49.5L75 52L73.8 49.5"
+       ],
+       [
+        "thin",
+        "M75 38L75 70"
+       ],
+       [
+        "fill",
+        "M92 34H108V70H92Z"
+       ],
+       [
+        "dark",
+        "M100 34L100 70"
+       ],
+       [
+        "fold",
+        "M92 34L108 34"
+       ]
+      ],
+      "text": [
+       [
+        36,
+        76,
+        "low and wide: steady"
+       ],
+       [
+        75,
+        76,
+        "leaning"
+       ],
+       [
+        100,
+        76,
+        "tall and narrow"
+       ]
+      ],
+      "caption": "Three towers. A low wide one is steady. A leaning one has a line dropped straight down from its middle weight that falls inside its feet. A tall narrow one is easy to tip."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Finding the middle, and the overhang",
+     "need": "A ruler or a long stick, a lump of play dough, four identical books or blocks, a ruler for measuring, a table edge.",
+     "steps": [
+      {
+       "t": "Hold the ruler flat across your two index fingers, one near each end. Slowly slide your two fingers towards each other. Where do they meet? Write down how many centimetres from the end of the ruler."
+      },
+      {
+       "t": "Stick the lump of dough on one end of the ruler and do it again. Where do your fingers meet now?"
+      },
+      {
+       "t": "Now the overhang. Place one book at the edge of the table, and slowly push it out until it is just about to tip. Measure how much sticks out beyond the table edge, and compare with the length of the book.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "thin",
+          "M4 64L60 64"
+         ],
+         [
+          "dark",
+          "M4 50H60V64H4Z"
+         ],
+         [
+          "fill",
+          "M20 36H60V50H20Z"
+         ],
+         [
+          "fill",
+          "M32 22H72V36H32Z"
+         ],
+         [
+          "paper",
+          "M42 8H82V22H42Z"
+         ],
+         [
+          "red",
+          "M100 36L100 36M97.5 34.8L100 36L97.5 37.2"
+         ],
+         [
+          "cut",
+          "M60 64L60 6"
+         ]
+        ],
+        "text": [
+         [
+          96,
+          30,
+          "top block sticks out"
+         ],
+         [
+          96,
+          40,
+          "past the table edge"
+         ],
+         [
+          30,
+          76,
+          "table"
+         ],
+         [
+          63,
+          2,
+          "edge"
+         ]
+        ],
+        "caption": "A stack of blocks, each one pushed a little further than the one below, so the top sticks out past the edge of the table."
+       }
+      },
+      {
+       "t": "Stack four books, each one pushed out a little further than the one under it, so the top book sticks out beyond the edge. How far past the table edge can you get the top book without everything falling? Measure the overhang and the book's length."
+      }
+     ],
+     "record": [
+      {
+       "k": "rulerMid",
+       "label": "Where your fingers met on the plain ruler, from one end",
+       "unit": "cm"
+      },
+      {
+       "k": "blockLen",
+       "label": "Length of one book or block",
+       "unit": "cm"
+      },
+      {
+       "k": "overhang4",
+       "label": "Overhang of the top book of four, past the table edge",
+       "unit": "cm"
+      }
+     ],
+     "safety": "Keep your fingers clear when books may fall."
+    },
+    {
+     "type": "predict",
+     "q": "A single block lies on a table. How far can you slide it past the edge before it tips?",
+     "options": [
+      "Almost all of its length",
+      "Exactly half its length, no more",
+      "A quarter of its length"
+     ],
+     "answer": 1,
+     "why": "Half. The block stays on the table as long as its middle point is still over the table. At exactly half its length over the edge, the middle is right at the edge, and one more nudge sends it over. Your measure should be close to half the length of your book."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "morph",
+      "w": 120,
+      "h": 80,
+      "label": "How far the tower is tipped",
+      "min": 0,
+      "max": 38,
+      "start": 0,
+      "unit": "°",
+      "items": [
+       [
+        "thin",
+        "M4 64H116",
+        "M4 64H116"
+       ],
+       [
+        "soft",
+        "M18 64L32 64L32 18L18 18Z",
+        "M21 55.4L32 64L60.3 27.8L49.3 19.1Z"
+       ],
+       [
+        "soft",
+        "M58 64L88 64L88 18L58 18Z",
+        "M64.4 45.5L88 64L116.3 27.8L92.7 9.3Z"
+       ],
+       [
+        "red",
+        "M25 41L25 64",
+        "M40.6 41.6L40.6 64"
+       ],
+       [
+        "red",
+        "M26.6 41C26.6 41.9 25.9 42.6 25 42.6C24.1 42.6 23.4 41.9 23.4 41C23.4 40.1 24.1 39.4 25 39.4C25.9 39.4 26.6 40.1 26.6 41Z",
+        "M42.2 41.6C42.2 42.4 41.5 43.2 40.6 43.2C39.8 43.2 39 42.4 39 41.6C39 40.7 39.8 40 40.6 40C41.5 40 42.2 40.7 42.2 41.6Z"
+       ],
+       [
+        "red",
+        "M73 41L73 64",
+        "M90.3 36.6L90.3 64"
+       ],
+       [
+        "red",
+        "M74.6 41C74.6 41.9 73.9 42.6 73 42.6C72.1 42.6 71.4 41.9 71.4 41C71.4 40.1 72.1 39.4 73 39.4C73.9 39.4 74.6 40.1 74.6 41Z",
+        "M91.9 36.6C91.9 37.5 91.2 38.2 90.3 38.2C89.5 38.2 88.7 37.5 88.7 36.6C88.7 35.8 89.5 35 90.3 35C91.2 35 91.9 35.8 91.9 36.6Z"
+       ]
+      ],
+      "text": [
+       [
+        25,
+        75,
+        "narrow base"
+       ],
+       [
+        73,
+        75,
+        "wide base"
+       ]
+      ],
+      "caption": "Two towers of the same height, one with a narrow base and one with a wide base, each being tipped slowly on the corner of its base. A red dot marks the middle of weight of each tower, and a red line drops straight down from it to the table.",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "Both towers stand upright. The red line from the middle of weight drops straight down inside the base."
+       },
+       {
+        "at": [
+         1,
+         17
+        ],
+        "say": "Both towers are tipped, and both red lines still land inside the base. Let go now and each would rock back."
+       },
+       {
+        "at": [
+         18,
+         32
+        ],
+        "say": "The narrow tower's red line has just passed the corner it turns on. Let go now and it falls over. The wide tower's line is still inside its base, so it would still rock back."
+       },
+       {
+        "at": [
+         33,
+         38
+        ],
+        "say": "Both red lines have passed the turning corner. Both towers fall. The narrow one needed far less tipping to get there."
+       }
+      ]
+     },
+     "do": "Tip the two towers slowly. Watch the red line dropped from the middle of weight of each one, and where it lands compared with the corner the tower is turning on.",
+     "see": "A tower rocks back as long as the red line from its middle of weight lands inside its base. When the line passes the corner it is turning on, the tower falls. The narrow tower reaches that point after only a small tip. The wide one has to be tipped much further, which is why wide things are harder to knock over. The middle of weight of a ruler is where it would balance on a single finger. It is the same idea, wherever you find it."
+    },
+    {
+     "type": "know",
+     "title": "The middle of weight and the base",
+     "text": "The centre of gravity is the point where, for a standing object, you can think of all its weight as gathering. A line dropped straight down from it is the line along which the weight pushes on the ground. The object stays up as long as that line falls inside its feet, which is its base. When the object tilts so that the line falls outside the base, it topples.\n\nSo there are two ways to make a thing steadier: make the base wider, and make the middle of weight lower. A wide, heavy bottom and a lighter top does both. That is why pyramids and many temple towers are broad at the bottom and narrow at the top, and why a bus with luggage on its roof is more likely to tip than one with luggage underneath.\n\nThe Leaning Tower of Pisa began to lean while it was being built, because the soil under one side was soft. Building started in 1173. It still stands because its line of weight still falls inside its base. In the 1990s, engineers took soil from under the high side, and it leaned a little less.\n\nHere is what we know so far: the middle of weight of a simple shape can be found by a clear sum. For a real building of many materials, engineers must measure and estimate it carefully, and watch it as the years go by.",
+     "unit": "sci.forces.balanced-forces"
+    },
+    {
+     "type": "math",
+     "title": "The stack that goes further and further",
+     "text": "One block can stick out by half its length. Two blocks can do more, then three, four, and more. The extra block adds a smaller and smaller step each time: one half, one quarter, one sixth, one eighth, and so on. This pattern is real, and was worked out by mathematicians.",
+     "worked": [
+      {
+       "t": "One block: the top block alone, you push out half its length.",
+       "eq": "1/2"
+      },
+      {
+       "t": "Two blocks: half plus a quarter.",
+       "eq": "1/2 + 1/4 = 3/4 of a block"
+      },
+      {
+       "t": "Three blocks: add a sixth. Use twelfths.",
+       "eq": "6/12 + 3/12 + 2/12 = 11/12"
+      },
+      {
+       "t": "Four blocks: add an eighth. Use twenty-fourths.",
+       "eq": "12/24 + 6/24 + 4/24 + 3/24 = 25/24"
+      },
+      {
+       "t": "Twenty-four twenty-fourths make 1, so 25/24 is a little more than one whole block length. With only four blocks, the top one sticks out past the table by more than a whole block."
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your book is {blockLen} cm long. What does the rule say the four-book overhang should be? (Multiply by 25 and divide by 24.)",
+       "a": "Roughly {blockLen} × 25 ÷ 24, a little more than {blockLen}.",
+       "hint": "Block length × 25 ÷ 24."
+      },
+      {
+       "q": "How close was your measured overhang of {overhang4} cm to this?",
+       "a": "If it is a bit less, that is normal: it is hard to place real books with perfect accuracy, and the pile must not be pushed too far.",
+       "hint": "Compare."
+      },
+      {
+       "q": "Your ruler balanced at {rulerMid} cm from one end. What fraction of the ruler's length is that? Is it about half?",
+       "a": "If the ruler is 30 cm long, half is 15. For a plain ruler it should be close.",
+       "hint": "Distance ÷ length."
+      },
+      {
+       "q": "How big is the overhang for five blocks? Add 1/10 to 25/24. (Use 120ths: 125/120 + 12/120.)",
+       "a": "25/24 = 125/120, and 1/10 = 12/120. The total is 137/120, a bit more than 1 and a seventh.",
+       "hint": "Common bottom number: 120."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Rajaraja Chola I, a named builder, and the women of the temple",
+     "when": "about 1010 CE",
+     "where": "Thanjavur, Tamil Nadu",
+     "text": "The Brihadisvara temple was finished around 1010 under the Chola king Rajaraja I. Its tower rises in tiers, wide at the bottom and narrowing upwards, to a height of roughly 60 metres, and is made of stone, mostly granite. An inscription is understood to name the chief builder, Kunjara Mallan Rajaraja Perunthachchan. The same inscriptions list the gifts of many people and record that hundreds of dancing women were given homes and work at the temple.",
+     "credit": "The masons, the carvers and the workers who moved the stones had no names written on the walls. The women who danced and sang at the temple, and those who gave gifts, are named in the records more than any labourer."
+    },
+    {
+     "type": "history",
+     "title": "The tower and the stone at the top",
+     "text": "The huge stone at the top of the Brihadisvara tower is a famous puzzle. How did the builders lift it so high? A well-known story says they built a long ramp that rose gently from a village miles away. Some historians doubt the length of that ramp, and others think a spiral ramp or scaffold around the tower was used. The records do not tell us how. We know that building a gently rising ramp is a very good way to lift heavy stones, because the ramp turns a lift into a long, easier push.",
+     "when": "about 1010 CE"
+    },
+    {
+     "type": "open",
+     "q": "How did the Cholas raise the huge capstone to the top of the tower?",
+     "views": [
+      {
+       "who": "Those who tell the ramp story",
+       "view": "A long ramp rising slowly from far away, up which the stone was dragged by many people and perhaps elephants."
+      },
+      {
+       "who": "Some historians and engineers",
+       "view": "A shorter or spiral ramp around the tower itself, rising as the tower rose, is more likely and fits what is known elsewhere."
+      },
+      {
+       "who": "Open",
+       "view": "No written record of the method has been found. This is still a question people argue about, and your own ideas, tested with a small model and a ramp, count too."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the stack of four books with the overhang. Write your measured overhang, the rule's answer, and the difference. Draw one tall thing and mark the line from its middle of weight to the ground.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "scale",
+   "n": 11,
+   "title": "Small to big, and the people who build",
+   "question": "How do you make a small model of a big thing, and who are the people who build?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In Jaipur and Delhi stands a garden of huge stone instruments, the Jantar Mantar, built by Maharaja Sawai Jai Singh II. The largest, a great triangle of stone called the Samrat Yantra, is a sundial with a staircase up its slanting edge. Why make it so big? A bigger sundial can show the time more exactly. And how did the builders draw it first? They drew it small and made it large. This is called working to scale.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M4 70L116 70"
+       ],
+       [
+        "dark",
+        "M10 70L10 16L52 70Z"
+       ],
+       [
+        "paper",
+        "M10 16L10 70"
+       ],
+       [
+        "fold",
+        "M14 70L14 56M14 56L26 70"
+       ],
+       [
+        "thin",
+        "M56 70L56 40"
+       ],
+       [
+        "dark",
+        "M70 70L70 36L86 70Z"
+       ],
+       [
+        "thin",
+        "M88 70L88 64"
+       ]
+      ],
+      "text": [
+       [
+        30,
+        34,
+        "big triangle wall"
+       ],
+       [
+        78,
+        30,
+        "the same shape, smaller"
+       ],
+       [
+        60,
+        78,
+        "a tall stone wall that casts a shadow, and its model"
+       ]
+      ],
+      "caption": "A big stone wall in the shape of a right-angled triangle, like the walls of the great sundial at Jaipur, and a small model of the same shape."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Draw your room to scale",
+     "need": "Squared paper (or paper with a grid drawn on it, 1 cm squares), a pencil, a ruler, a measuring tape or a long piece of string and a ruler, a helper.",
+     "steps": [
+      {
+       "t": "Choose a room or a table. Measure its length and width in metres, with the helper holding the tape. Write both down.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "thin",
+          "M10 12H110V68H10Z"
+         ],
+         [
+          "thin",
+          "M30 12L30 68M50 12L50 68M70 12L70 68M90 12L90 68M10 26L110 26M10 40L110 40M10 54L110 54"
+         ],
+         [
+          "dark",
+          "M30 26H70V54H30Z"
+         ],
+         [
+          "fill",
+          "M70 26H78V40H70Z"
+         ]
+        ],
+        "text": [
+         [
+          50,
+          8,
+          "1 square = 50 cm"
+         ],
+         [
+          50,
+          76,
+          "a room drawn on squared paper"
+         ],
+         [
+          74,
+          24,
+          "door"
+         ]
+        ],
+        "caption": "A room drawn to scale on squared paper. Every square stands for 50 centimetres of the real room."
+       }
+      },
+      {
+       "t": "Choose a scale: one square on your paper stands for 50 cm in the room (half a metre). So 2 squares are 1 metre."
+      },
+      {
+       "t": "Work out how many squares long and wide your room will be on paper. Draw it. Mark the door and one large piece of furniture the same way."
+      },
+      {
+       "t": "Check: the drawing should look just like the room from above, only much smaller."
+      }
+     ],
+     "record": [
+      {
+       "k": "roomLen",
+       "label": "Real length of your room",
+       "unit": "m"
+      },
+      {
+       "k": "roomWid",
+       "label": "Real width of your room",
+       "unit": "m"
+      },
+      {
+       "k": "drawLen",
+       "label": "Length drawn on paper",
+       "unit": "squares"
+      },
+      {
+       "k": "drawWid",
+       "label": "Width drawn on paper",
+       "unit": "squares"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A cube is made twice as big in every direction (twice as long, wide and tall). How many times as much paper does it take to cover its outside?",
+     "options": [
+      "2 times as much",
+      "4 times as much",
+      "8 times as much"
+     ],
+     "answer": 1,
+     "why": "4 times as much. Each face is twice as long and twice as wide, so each face is 2 × 2 = 4 times as big. The inside space, the volume, grows more: 2 × 2 × 2 = 8 times. And weight goes with volume. This simple fact is why small things and big things cannot be made in the same shape."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How many times bigger a model is made, in every direction (length, width and height all multiplied)",
+      "min": 1,
+      "max": 6,
+      "start": 1,
+      "unit": "times",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "The model as it is. Its area, weight and strength are each 1 unit. Call them 1, 1 and 1."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "Twice as big in every direction. The outer skin (area) is 2 × 2 = 4 times as much. The weight and the amount of material (volume) are 2 × 2 × 2 = 8 times as much. The strength of a post goes with its cross-section, which is 4 times. So weight grew 8 times but strength only 4."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "Three times: area 9 times, weight 27 times, a post's strength 9 times. Weight is running away from strength."
+       },
+       {
+        "at": [
+         4,
+         5
+        ],
+        "say": "Four or five times: area 16 or 25 times, weight 64 or 125 times, a post's strength 16 or 25 times."
+       },
+       {
+        "at": [
+         6,
+         6
+        ],
+        "say": "Six times: area 36, weight 216, strength 36. Big things have to be built in different shapes, with thicker legs, to carry their own weight."
+       }
+      ]
+     },
+     "do": "Slide the scale from 1 up to 6, and read how the area, the weight and the strength of a post change.",
+     "see": "Weight grows as the cube of the size but the strength of a post grows only as the square. So when you make something bigger, the weight outgrows the strength. That is why a model bridge made from paper can seem so strong, and a real bridge of the same shape would fall. The big one needs a different shape, with thicker or more cleverly placed parts."
+    },
+    {
+     "type": "know",
+     "title": "Scale: drawing it small, building it large",
+     "text": "A scale is a number that says how much bigger the real thing is. A scale of 1 to 50 means that 1 unit in the drawing is 50 units in real life. One centimetre on the drawing is 50 centimetres in the room. A map or a model works the same way.\n\nThe Jantar Mantar in Jaipur was completed in 1734, and the one in Delhi in 1724. Sawai Jai Singh II built observatories at five places in all, between about 1724 and the late 1730s. He wanted exact measures of time and of the Sun, the Moon and the planets, better than the small brass instruments he had. A bigger instrument, with a longer scale, can be read to a smaller fraction. The largest Samrat Yantra in Jaipur stands about 27 metres high.\n\nModels are a way of thinking before building. But a model can mislead. Because weight grows faster than strength when a thing is made bigger, engineers test a model, then use their sums to say what will change on the real thing.\n\nHere is what we know so far: scale models work well for shape, for the flow of water, and for the way wind moves round a building. For the strength of the finished structure, the sums matter as much as the model.",
+     "unit": "math.length.comparing-length"
+    },
+    {
+     "type": "math",
+     "title": "Scale: the sum behind it",
+     "text": "To change from real to drawing, divide by the scale. To change from drawing to real, multiply by it.",
+     "worked": [
+      {
+       "t": "Zeenat's room is 4 m long. One square stands for 50 cm, which is half a metre. Two squares make a metre.",
+       "eq": "4 × 2 = 8 squares"
+      },
+      {
+       "t": "Its width is 3 m.",
+       "eq": "3 × 2 = 6 squares"
+      },
+      {
+       "t": "A model of a tower 30 cm tall is at a scale of 1 to 100. How tall is the real tower, in metres? First in centimetres.",
+       "eq": "30 × 100 = 3000 cm"
+      },
+      {
+       "t": "Then in metres.",
+       "eq": "3000 ÷ 100 = 30 m"
+      },
+      {
+       "t": "If a model's base is 4 cm and the scale is 1 to 100, the real base is 400 cm, or 4 m.",
+       "eq": "4 × 100 = 400 cm"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your room is {roomLen} m by {roomWid} m. At 2 squares to a metre, how many squares should each side be? Check against {drawLen} and {drawWid}.",
+       "a": "Multiply each side by 2.",
+       "hint": "Squares = metres × 2."
+      },
+      {
+       "q": "A model bridge is 40 cm long at a scale of 1 to 50. How long is the real bridge?",
+       "a": "40 × 50 = 2000 cm = 20 m.",
+       "hint": "Multiply by 50, then change to metres."
+      },
+      {
+       "q": "A real tower is 24 m tall. You make a model at 1 to 100. How tall is the model?",
+       "a": "24 m = 2400 cm. 2400 ÷ 100 = 24 cm.",
+       "hint": "Divide by 100."
+      },
+      {
+       "q": "A cube of side 3 cm is made 2 times bigger in every direction. What are its new side, area of one face and volume?",
+       "a": "Side 6 cm, one face 6 × 6 = 36 cm², volume 6 × 6 × 6 = 216 cm³. The face was 9 cm² and volume 27 cm³, so 4 times and 8 times as big.",
+       "hint": "Side, then multiply."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Zaha Hadid and Eulie Chowdhury",
+     "when": "Hadid 1950 to 2016; Chowdhury, 20th century",
+     "where": "Baghdad and London; Chandigarh and elsewhere in India",
+     "text": "Zaha Hadid, born in Baghdad, became an architect in London and designed buildings with curving, flowing shapes that no one had built before. In 2004 she became the first woman to win the Pritzker Prize, the highest prize in architecture. Eulie Chowdhury was one of the first women architects of independent India. She worked as an architect in the 1950s on the planning of Chandigarh, the city built for the new state of Punjab, in a team led by Le Corbusier.",
+     "credit": "Women architects were turned away from many offices and projects. Hadid spoke of the barriers she met as a woman and as someone who had left her home country. Eulie Chowdhury's work is much less known than the men who shared the project, and more of her story deserves to be told."
+    },
+    {
+     "type": "people",
+     "who": "Laurie Baker",
+     "when": "1917 to 2007",
+     "where": "Kerala, India",
+     "text": "Laurie Baker was born in England and came to India in the 1940s. He was deeply influenced by Mahatma Gandhi's ideas about simple living. He lived in Kerala from about 1970 and designed thousands of low-cost buildings that suited the heat and rain. He used local brick and tile, let sunlight and breeze in through patterned brick walls (jalis), and used the rat-trap bond, a way of laying bricks on their sides with a hollow inside the wall. It saves bricks and keeps rooms cooler. He taught that a house should be made for the people who live in it, with materials from nearby.",
+     "credit": "Baker said he learned a great deal from Kerala's own masons and carpenters, and from the families who told him what they needed."
+    },
+    {
+     "type": "open",
+     "q": "Mud and brick, bamboo and cane, or concrete and steel: what should we build with?",
+     "views": [
+      {
+       "who": "Laurie Baker and Anupama Kundoo, an architect who builds with earth, bamboo and recycled materials",
+       "view": "Local, light materials cost less, use less energy to make, keep rooms cool and can be mended by the people who live there."
+      },
+      {
+       "who": "Many engineers and city builders",
+       "view": "Concrete and steel are strong and last in storms and earthquakes if properly done, and are the only way to build very tall towers, long bridges and big dams."
+      },
+      {
+       "who": "Many traditional masons and carpenters",
+       "view": "Old materials and new can be used together, and the real danger is poor workmanship in any material, so everyone who builds should be trained well."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick or draw your scale plan of your room. Write the scale you used (1 square = 50 cm), the real size of the room, and the size of your plan.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "final",
+   "n": 12,
+   "title": "Build it, test it, write it up",
+   "question": "Can I design, build and load-test my own bridge or shelter, and write a report that tells the truth?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Today you are the engineer. Pick one job. Either build a bridge that crosses a gap of 25 cm between two books and carries as many coins as you can. Or build a shelter that stands on a tray, keeps its shape while the tray is shaken, and has a roof that can carry a small book. You may use only: ten sheets of paper, sticky tape, up to ten strips of card, and string. Use ideas from every session: shapes, folds, tubes, arches, triangles, a wide base, a light roof, and the roots of old buildings.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "dark",
+        "M4 50H24V72H4Z"
+       ],
+       [
+        "dark",
+        "M96 50H116V72H96Z"
+       ],
+       [
+        "fold",
+        "M24 50Q40 36 60 38Q80 36 96 50"
+       ],
+       [
+        "paper",
+        "M24 50L96 50"
+       ],
+       [
+        "red",
+        "M60 12L60 32M61.2 29.5L60 32L58.8 29.5"
+       ],
+       [
+        "cut",
+        "M24 56L96 56"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        8,
+        "load"
+       ],
+       [
+        60,
+        62,
+        "span"
+       ],
+       [
+        12,
+        78,
+        "support"
+       ],
+       [
+        108,
+        78,
+        "support"
+       ]
+      ],
+      "caption": "A plan for a bridge that crosses a gap between two supports. The span is the gap, and the load is placed in the middle."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Design, build, test, improve",
+     "need": "Ten sheets of paper, sticky tape, up to ten strips of card (a grown-up cuts them), string, two books, 40 coins or small identical things (for a bridge), a tray and a small book (for a shelter), a ruler, pencil and paper.",
+     "steps": [
+      {
+       "t": "Plan first. Draw your design on paper from the side and from the top. Write which shapes you will use and why: a tube, a triangle, an arch, a fold, a wide base."
+      },
+      {
+       "t": "Write your prediction before you build: how many coins (or how many shakes) will it carry?"
+      },
+      {
+       "t": "Build it. Use exactly the materials you wrote down. Count the sheets of paper you used."
+      },
+      {
+       "t": "Test it. For a bridge, add coins one at a time to the middle until it fails. For a shelter, shake the tray once a second and count the shakes, then place the small book on the roof."
+      },
+      {
+       "t": "Look at where it failed first. Was it squeezed, stretched, or did it twist or tip? Write it down."
+      },
+      {
+       "t": "Improve it. Change one thing only and test again. Write down what you changed and what happened."
+      }
+     ],
+     "record": [
+      {
+       "k": "sheetsUsed",
+       "label": "Sheets of paper you used",
+       "unit": "sheets"
+      },
+      {
+       "k": "predicted",
+       "label": "Your prediction (coins or shakes)",
+       "unit": ""
+      },
+      {
+       "k": "held1",
+       "label": "What your first design held (coins or shakes)",
+       "unit": ""
+      },
+      {
+       "k": "failedAt",
+       "label": "Where it failed first (words)",
+       "unit": ""
+      },
+      {
+       "k": "changed",
+       "label": "The one thing you changed",
+       "unit": ""
+      },
+      {
+       "k": "held2",
+       "label": "What the improved design held (coins or shakes)",
+       "unit": ""
+      }
+     ],
+     "safety": "A grown-up cuts the card. Build away from edges, and keep your face clear when something is likely to collapse."
+    },
+    {
+     "type": "predict",
+     "q": "After your first test, your bridge or shelter failed. What is the best next step for an engineer?",
+     "options": [
+      "Start again with a totally new idea",
+      "Change one thing and test again",
+      "Change five things at once, to be quick"
+     ],
+     "answer": 1,
+     "why": "Change one thing and test again. If you change five things and it gets better, you do not know which change helped. Changing one thing teaches you something real each time, even when it makes things worse."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "🪙",
+      "total": 30,
+      "pick": "Tap one coin for each coin you place on your bridge, and watch the total grow. Stop when it fails."
+     },
+     "do": "Tap a coin each time you add one to your bridge. When the bridge sags or breaks, stop tapping and read your total.",
+     "see": "The number you stop at is your load. Write it down. A number you counted yourself is worth more than one you guess."
+    },
+    {
+     "type": "know",
+     "title": "How engineers work, in six steps",
+     "text": "Engineers follow a cycle that you have just followed: ask what is needed, imagine different ideas, plan one, make it, test it, and improve it. Then they test again. It never stops with one try. Most bridges, houses and dams that stand today are the result of many people trying, failing, mending and learning, over a very long time.\n\nA good report tells the truth. It says what you tried, what you measured, what failed and why you think so. It is not hiding the failures. A failure that is honestly written down helps the next builder more than a success that is not explained.\n\nHere is what we know so far: none of the engineers who built the great bridges of the world were certain at the start. They learned, and many of the lessons came from things that went wrong. That is not shameful. It is how building gets safer.",
+     "unit": "sci.making-things.design-and-build"
+    },
+    {
+     "type": "math",
+     "title": "Writing your numbers for the report",
+     "text": "Put your numbers in the report in a way that someone else can follow. Show your sums.",
+     "worked": [
+      {
+       "t": "Fathima's first bridge held 14 coins and used 6 sheets. Her second held 21 coins and used 6 sheets. How many times as many?",
+       "eq": "21 ÷ 14 = 1.5"
+      },
+      {
+       "t": "She can also say how many coins each sheet of paper carried.",
+       "eq": "21 ÷ 6 = 3.5 coins for each sheet"
+      },
+      {
+       "t": "How many more coins did the improved design hold?",
+       "eq": "21 − 14 = 7 coins"
+      },
+      {
+       "t": "A prediction of 10 coins was 4 less than the first result.",
+       "eq": "14 − 10 = 4"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your first design held {held1}, and your improved one held {held2}. How many more, and how many times as many?",
+       "a": "Subtract for 'how many more'; divide for 'how many times as many'.",
+       "hint": "Subtract, then divide."
+      },
+      {
+       "q": "You used {sheetsUsed} sheets. How many coins for each sheet, for your improved design? (Divide {held2} by {sheetsUsed}.)",
+       "a": "The answer shows how well you used your paper.",
+       "hint": "Coins ÷ sheets."
+      },
+      {
+       "q": "Your prediction was {predicted}. How close was it to {held1}?",
+       "a": "Subtract the smaller from the bigger. A smaller gap means you are getting better at guessing.",
+       "hint": "Bigger − smaller."
+      },
+      {
+       "q": "Draw a bar graph with three bars: your prediction, your first result and your improved result. Which is tallest?",
+       "a": "Probably the improved result. Write one sentence on what the graph shows.",
+       "hint": "Same height scale for each bar."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "The rani mistris of Jharkhand, and the builders near you",
+     "when": "from about 2016, and every builder who has ever lived near you",
+     "where": "Jharkhand, India",
+     "text": "In Jharkhand, many thousands of women were trained as masons, and are called rani mistri, meaning 'queen masons' (a mistri is a skilled mason). They have built toilets and houses in their villages. Before that, women in India's building trade were mostly labourers carrying bricks and mortar while men were the masons. Ask a mason, carpenter, welder or a plumber near you what they have learned that is not in any book.",
+     "credit": "Women have always worked on building sites, carrying and mixing, and often have not been named or paid as skilled workers. The skills of every builder, whoever they are, were learned from a teacher, and that teacher is hardly ever written down."
+    },
+    {
+     "type": "open",
+     "q": "What makes a good bridge or shelter: the strongest, the lightest, the cheapest, or the one that lasts longest?",
+     "views": [
+      {
+       "who": "Many engineers",
+       "view": "A bridge must be safe first, then as light and cheap as it can be without losing safety."
+      },
+      {
+       "who": "Laurie Baker, and many who build for poor families",
+       "view": "A building that costs too much is a failure even if it is strong. Cost and local materials matter as much as strength."
+      },
+      {
+       "who": "Villagers who tend old bridges, such as the Khasi root bridges",
+       "view": "A good building is one that people can look after for many generations. That may matter more than being the strongest on the day it is tested."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write your report in your book. Include: your design drawing, your prediction, your measured results, where it failed, the one thing you changed, your improved result, your graph, and what you learned. End with one question you still have about building.",
+     "kind": "write"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Building Book",
+  "closing": "By the end your child has a book in their own hand: paper towers and their height-to-width numbers, a squeezed-and-stretched sponge and folded bridges, a triangle test, an arch with its span and rise, a footprint and a bone drawn as a tube, a fair test with averages and a bar graph, a twisted cord, a stepwell and a tub's volume, a shaking-tray table, a stack of books with its overhang, a room drawn to scale, and one real thing they made: a bridge or shelter that they designed, load-tested, improved and wrote a report about. They also have a list of questions that builders and scientists have not yet settled."
+ }
+}

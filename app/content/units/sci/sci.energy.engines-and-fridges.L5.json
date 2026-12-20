@@ -36,7 +36,8 @@
    "perspectives": [],
    "one_view": "What an engine is and how its parts move are matters of plain description, and are agreed.",
    "art": "A cylinder cut open to show gas inside and a piston joined by a rod to a wheel, drawn twice: piston in, and piston pushed out with the wheel turned half round.",
-   "context": "This card says what an engine, a cylinder, a piston and a cycle are. The rest of the lesson asks what a cycle costs."
+   "context": "This card says what an engine, a cylinder, a piston and a cycle are. The rest of the lesson asks what a cycle costs.",
+   "tier": "req"
   },
   {
    "concept": "The work of one cycle is what the gas gives on the way out, minus what the return costs",
@@ -51,7 +52,8 @@
    "perspectives": [],
    "one_view": "Work as force times distance is an agreed definition and is measured in every engine test.",
    "art": "A piston pushed out by a long arrow labelled 3,000 newtons, 150 joules, and the same piston pushed back by a shorter arrow labelled 1,000 newtons, 50 joules, with 100 joules written between.",
-   "context": "This card shows how to count what one cycle of an engine gives, in joules."
+   "context": "This card shows how to count what one cycle of an engine gives, in joules.",
+   "tier": "req"
   },
   {
    "concept": "Draw the push of the gas against the room it takes, and the cycle becomes a loop. The area inside the loop is the work",
@@ -74,7 +76,8 @@
     }
    ],
    "art": "A graph with volume along the bottom and pressure up the side, a rectangle with its inside shaded and labelled 100 joules, and a small piston drawn at each corner.",
-   "context": "This card gives the engineer's picture of a cycle, the loop, which later cards use to explain engines and fridges."
+   "context": "This card gives the engineer's picture of a cycle, the loop, which later cards use to explain engines and fridges.",
+   "tier": "rec"
   },
   {
    "concept": "The return stroke is the catch: unless the gas is cooled first, pushing it back costs as much as it gave",
@@ -89,7 +92,8 @@
    "perspectives": [],
    "one_view": "The need for a cold place is seen in every heat engine ever built and is agreed. Later cards put a number on it and give the deeper reason.",
    "art": "The loop drawn twice: once with a low return line labelled cooled first, with area inside, and once with the return line on top of the outward line labelled kept hot, with no area.",
-   "context": "This card gives the reason at the centre of the lesson: an engine must throw some heat away, because of the return stroke."
+   "context": "This card gives the reason at the centre of the lesson: an engine must throw some heat away, because of the return stroke.",
+   "tier": "req"
   },
   {
    "concept": "In a steam engine the boiler is the hot place and the condenser is the cold place",
@@ -112,7 +116,8 @@
     }
    ],
    "art": "A steam engine in three boxes joined by pipes: a boiler over a fire labelled hot place, a cylinder with a piston, and a condenser in a tank of cold water labelled cold place.",
-   "context": "This card shows the hot place and the cold place in a real engine, and how separating them saved fuel."
+   "context": "This card shows the hot place and the cold place in a real engine, and how separating them saved fuel.",
+   "tier": "req"
   },
   {
    "concept": "The best share of its heat that any engine can turn into work depends only on two temperatures",
@@ -135,7 +140,8 @@
     }
    ],
    "art": "A tall bar labelled 100 joules of heat at 813 kelvin, splitting into a part labelled 61 to work at most and a part labelled 39 to the cold place at 313 kelvin.",
-   "context": "This card gives the limit that no heat engine can pass, and the sum for it."
+   "context": "This card gives the limit that no heat engine can pass, and the sum for it.",
+   "tier": "req"
   },
   {
    "concept": "The best possible engine never lets heat cross a gap in temperature, and so it must run endlessly slowly",
@@ -150,7 +156,8 @@
    "perspectives": [],
    "one_view": "Carnot's cycle is a piece of reasoning that all physicists accept. No experiment has ever found an engine that beats it.",
    "art": "Four small pictures of one cylinder in a row: touching a hot block and expanding, alone and expanding, touching a cold block and being squeezed, alone and being squeezed.",
-   "context": "This card describes the ideal engine behind the limit, and why it could never be of practical use."
+   "context": "This card describes the ideal engine behind the limit, and why it could never be of practical use.",
+   "tier": "opt"
   },
   {
    "concept": "Work is particles moving together and heat is particles moving every which way. That is why some heat must be thrown away",
@@ -173,7 +180,8 @@
     }
    ],
    "art": "A strip of two pictures: a piston with arrows all pointing one way, and a hot gas with arrows pointing every way, joined by a wide arrow one way and a thin crossed arrow back.",
-   "context": "This card gives the reason in terms of particles for the cold place, so that the limit is understood and not only learnt."
+   "context": "This card gives the reason in terms of particles for the cold place, so that the limit is understood and not only learnt.",
+   "tier": "req"
   },
   {
    "concept": "Real engines fall below the best share, because heat leaks, parts rub, and heat needs a gap in temperature to flow",
@@ -188,7 +196,8 @@
    "perspectives": [],
    "one_view": "These three losses are measured in every engine test and are agreed. How they change with speed is the subject of the card on power.",
    "art": "A car engine seen from the side with three arrows leaving it: a wide one to the exhaust pipe, a wide one to the radiator and a narrower one to the wheels.",
-   "context": "This card says why real engines stay below the limit."
+   "context": "This card says why real engines stay below the limit.",
+   "tier": "req"
   },
   {
    "concept": "Speed has a price: the faster an engine must deliver its work, the smaller its share",
@@ -211,7 +220,8 @@
     }
    ],
    "art": "A graph with the engine's speed along the bottom: a power curve that rises to a peak and falls, and a share curve that slopes down all the way.",
-   "context": "This card shows that an engine's share is not one fixed number. It falls as the engine is run harder."
+   "context": "This card shows that an engine's share is not one fixed number. It falls as the engine is run harder.",
+   "tier": "opt"
   },
   {
    "concept": "Three hundred years of engines: from 1 joule of work in every 100 of heat to about 60",
@@ -226,7 +236,8 @@
    "perspectives": [],
    "one_view": "These shares are found by running the engine and measuring the fuel burned and the work delivered. The older figures are estimates from records of coal used.",
    "art": "A staircase of seven steps, each with a small picture of an engine and its share: mine pump, Watt engine, steam locomotive, petrol car, diesel lorry, coal station, gas and steam station.",
-   "context": "This card puts real numbers on real engines, so that the limit has a history."
+   "context": "This card puts real numbers on real engines, so that the limit has a history.",
+   "tier": "rec"
   },
   {
    "concept": "Engines differ in where the heat comes from, and all obey the same rule: Stirling's sealed air, Otto's four strokes, Diesel's squeeze",
@@ -249,7 +260,8 @@
     }
    ],
    "art": "Three small drawings: a Stirling engine with a hot end and a cold end, a cylinder shown at its four strokes, and a diesel cylinder with the air squeezed very small.",
-   "context": "This card shows that very different engines share the one rule of a hot place and a cold place."
+   "context": "This card shows that very different engines share the one rule of a hot place and a cold place.",
+   "tier": "opt"
   },
   {
    "concept": "A machine is proved by use: Bertha Benz's long drive of 1888 showed that the motor car worked",
@@ -272,7 +284,8 @@
     }
    ],
    "art": "A woman at the tiller of a three-wheeled motor car on a country road, with two boys pushing from behind on a hill.",
-   "context": "This card credits the person whose journey turned an engine on a workbench into a vehicle people believed in."
+   "context": "This card credits the person whose journey turned an engine on a workbench into a vehicle people believed in.",
+   "tier": "opt"
   },
   {
    "concept": "The heat an engine throws away can be used again: by a second engine, or by a job that needs heat",
@@ -287,7 +300,8 @@
    "perspectives": [],
    "one_view": "Both methods are standard engineering. Their shares are measured and published by the companies that run them.",
    "art": "A gas turbine with a hot exhaust pipe leading into a boiler and a steam turbine, and beside it a sugar mill with steam going from a turbine to a boiling pan.",
-   "context": "This card shows two ways to put thrown-away heat to work."
+   "context": "This card shows two ways to put thrown-away heat to work.",
+   "tier": "opt"
   },
   {
    "concept": "Heat has a quality as well as an amount: 100 joules of very hot heat can do far more work than 100 joules of mild heat",
@@ -310,7 +324,8 @@
     }
    ],
    "art": "Three bars of equal height labelled 100 joules at 600 kelvin, 400 kelvin and 330 kelvin, with a shaded part in each showing the work it can give: 50, 25 and 9.",
-   "context": "This card shows that equal amounts of heat can be worth very different amounts of work."
+   "context": "This card shows that equal amounts of heat can be worth very different amounts of work.",
+   "tier": "rec"
   },
   {
    "concept": "Even a small gap in temperature can run an engine, at a small share: the sunlit top of the sea over its cold depths",
@@ -333,7 +348,8 @@
     }
    ],
    "art": "A slice through the sea with warm water at the top, a long pipe down to cold water, and a small plant on the shore with a turbine and a tank of drinking water.",
-   "context": "This card shows that the rule holds for every gap, including small ones that need no fuel."
+   "context": "This card shows that the rule holds for every gap, including small ones that need no fuel.",
+   "tier": "opt"
   },
   {
    "concept": "A fridge is an engine run backwards: work goes in, and heat is carried from a cold place to a hotter one",
@@ -356,7 +372,8 @@
     }
    ],
    "art": "A fridge cut open: a loop of pipe with a compressor at the bottom, a hot coil at the back with arrows of heat going into the kitchen, a narrow valve, and a cold coil inside with arrows of heat coming from the food.",
-   "context": "This card explains how a fridge moves heat from cold to hot without breaking the rule that heat flows from hot to cold."
+   "context": "This card explains how a fridge moves heat from cold to hot without breaking the rule that heat flows from hot to cold.",
+   "tier": "req"
   },
   {
    "concept": "The best score of a fridge is the cold temperature divided by the gap. The wider the gap, the more each joule of heat costs",
@@ -371,7 +388,8 @@
    "perspectives": [],
    "one_view": "The best score follows from the same reasoning as the engine limit and is agreed. Real scores are measured in test rooms and printed on appliance labels.",
    "art": "The loop drawn running backwards, with a cold box at the bottom, a kitchen at the top, a motor feeding work in at the side, and the scores 10 and 5 beside two different gaps.",
-   "context": "This card puts a number on how well a fridge can work, and shows that the gap decides it."
+   "context": "This card puts a number on how well a fridge can work, and shows that the gap decides it.",
+   "tier": "opt"
   },
   {
    "concept": "A heat pump heats by moving heat in, and delivers three or four times as much heat as the electricity it uses",
@@ -394,7 +412,8 @@
     }
    ],
    "art": "A house with a box on its outside wall: a thin arrow of electricity going into the box, a wide arrow of heat entering it from the cold air, and a wider arrow of heat going into the room.",
-   "context": "This card shows that moving heat can deliver more than making it."
+   "context": "This card shows that moving heat can deliver more than making it.",
+   "tier": "rec"
   },
   {
    "concept": "An air conditioner uses less electricity when the gap is smaller: one degree higher on the remote saves about 6 units in every 100",
@@ -417,7 +436,8 @@
     }
    ],
    "art": "A remote control showing 22, 24, 26 and 28 degrees, with a small bar beside each setting showing the best score, and a star label at the side.",
-   "context": "This card uses the fridge's score to explain why a slightly higher setting saves electricity."
+   "context": "This card uses the fridge's score to explain why a slightly higher setting saves electricity.",
+   "tier": "opt"
   },
   {
    "concept": "The work a fridge needs can come without a motor: from a small heater, or from an electric current through two materials",
@@ -440,7 +460,8 @@
     }
    ],
    "art": "Three drawings side by side: a fridge back with a small heater under a loop of pipes, a plate made of two materials joined to a battery with one cold face and one hot face, and a pump with a coil round it.",
-   "context": "This card shows that the work a fridge needs can be supplied in several forms."
+   "context": "This card shows that the work a fridge needs can be supplied in several forms.",
+   "tier": "opt"
   },
   {
    "concept": "What keeps a living body hot? Old answers were a digestive fire and an inborn heat. Lavoisier showed a slow burning of food",
@@ -467,7 +488,8 @@
     }
    ],
    "art": "A cut-away figure of a person with a small golden flame drawn in the belly and arrows of heat leaving the skin, beside a laboratory bench where a woman is drawing the apparatus.",
-   "context": "This card sets old accounts of the body's heat beside the measured one, and marks where the body differs from an engine."
+   "context": "This card sets old accounts of the body's heat beside the measured one, and marks where the body differs from an engine.",
+   "tier": "opt"
   },
   {
    "concept": "How small can an engine be? Scientists have run one with a single atom, and are testing whether the rules still hold",
@@ -494,7 +516,8 @@
     }
    ],
    "art": "A single glowing atom held in a funnel-shaped trap with a laser beam at one side, and beside it a two-legged molecule stepping along a tube with a round load on its back.",
-   "context": "This card follows the rules of engines down to single atoms, where scientists are still finding out what holds."
+   "context": "This card follows the rules of engines down to single atoms, where scientists are still finding out what holds.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -156,7 +156,8 @@
    ],
    "perspectives": [],
    "art": "A Sun in the middle of the page with straight rays shooting out in all directions, some landing on a planet, a plant and a tumbler.",
-   "context": "This card explains the main idea of the whole unit: what light is."
+   "context": "This card explains the main idea of the whole unit: what light is.",
+   "tier": "req"
   },
   {
    "concept": "How fast light goes",
@@ -170,7 +171,8 @@
    ],
    "perspectives": [],
    "art": "A race track with a snail, a cyclist, a cricket ball, a jet plane and a beam of light, the beam already looping round a tiny Earth.",
-   "context": "Light seems to arrive instantly. This card is about how fast it really goes."
+   "context": "Light seems to arrive instantly. This card is about how fast it really goes.",
+   "tier": "req"
   },
   {
    "concept": "Sunlight is about 8 minutes old",
@@ -184,7 +186,8 @@
    ],
    "perspectives": [],
    "art": "A beam of light leaving the Sun with a clock showing 12:00, arriving at a child on Earth with a clock showing 12:08.",
-   "context": "Light is very fast, but space is very big. This card is about why the sunlight you see left the Sun a few minutes ago."
+   "context": "Light is very fast, but space is very big. This card is about why the sunlight you see left the Sun a few minutes ago.",
+   "tier": "req"
   },
   {
    "concept": "Light needs no air, sound does",
@@ -198,7 +201,8 @@
    ],
    "perspectives": [],
    "art": "Two panels: in one, sound passing through air as a row of particles bumping the next. In the other, a beam of light crossing a starry, empty space.",
-   "context": "Light and sound both carry news to us. This card is about how they are different."
+   "context": "Light and sound both carry news to us. This card is about how they are different.",
+   "tier": "req"
   },
   {
    "concept": "Counting the thunder",
@@ -212,7 +216,8 @@
    ],
    "perspectives": [],
    "art": "A child at a window counting on fingers between a flash and a 'BOOM', a map showing the storm 2 kilometres away.",
-   "context": "During a storm, you see the flash before you hear the thunder. This card shows how to use that gap."
+   "context": "During a storm, you see the flash before you hear the thunder. This card shows how to use that gap.",
+   "tier": "rec"
   },
   {
    "concept": "How people found out light is not instant",
@@ -243,7 +248,8 @@
    ],
    "art": "A timeline: Galileo with a lantern on a hill, Rømer at a telescope pointed at Jupiter, Fizeau with a spinning toothed wheel.",
    "context": "Light's speed was argued about for centuries. This card tells how people found out the answer.",
-   "definition": "Light takes time to travel. Ole Rømer first showed this in 1676, by timing one of Jupiter's moons."
+   "definition": "Light takes time to travel. Ole Rømer first showed this in 1676, by timing one of Jupiter's moons.",
+   "tier": "rec"
   },
   {
    "concept": "Nothing goes faster than light",
@@ -257,7 +263,8 @@
    ],
    "perspectives": [],
    "art": "A rocket straining to chase a beam of light, the beam far ahead with a sign 'speed limit 3 lakh km per second'.",
-   "context": "Light is very fast. This card is about why scientists think nothing can ever be faster."
+   "context": "Light is very fast. This card is about why scientists think nothing can ever be faster.",
+   "tier": "opt"
   },
   {
    "concept": "Light can slow down",
@@ -271,7 +278,8 @@
    ],
    "perspectives": [],
    "art": "Three lanes: light racing in space, a little slower in water, slower in glass, and a car overtaking a glowing beam inside a frosty cloud.",
-   "context": "Light is fastest in empty space. This card is about how it slows down inside things like water and glass."
+   "context": "Light is fastest in empty space. This card is about how it slows down inside things like water and glass.",
+   "tier": "opt"
   },
   {
    "concept": "Wave or particle?",
@@ -305,7 +313,8 @@
     }
    ],
    "art": "A split picture: on one side ripples spreading in water, on the other side tiny glowing dots flying like thrown sand, and in the middle a beam of light drawn as a wavy line made of dots.",
-   "context": "Scientists argued for 300 years about whether light is a wave or a stream of tiny particles. This card tells the story."
+   "context": "Scientists argued for 300 years about whether light is a wave or a stream of tiny particles. This card tells the story.",
+   "tier": "rec"
   },
   {
    "concept": "Photons: light comes in packets",
@@ -319,7 +328,8 @@
    ],
    "perspectives": [],
    "art": "A heap of sugar that looks smooth, and a magnifying glass showing it is made of grains, next to a torch beam magnified into separate glowing dots.",
-   "context": "Light looks smooth, like flowing water. This card is about how it is really made of tiny packets."
+   "context": "Light looks smooth, like flowing water. This card is about how it is really made of tiny packets.",
+   "tier": "rec"
   },
   {
    "concept": "Where light comes from",
@@ -333,7 +343,8 @@
    ],
    "perspectives": [],
    "art": "An atom with an electron dropping from an outer ring to an inner ring, a tiny glowing photon flying out, and a blacksmith's glowing rod in the background.",
-   "context": "Light has to start somewhere. This card is about where it comes from, deep inside atoms."
+   "context": "Light has to start somewhere. This card is about where it comes from, deep inside atoms.",
+   "tier": "req"
   },
   {
    "concept": "The long journey out of the Sun",
@@ -351,7 +362,8 @@
     }
    ],
    "art": "A cut-open Sun with a zigzag path wandering from the centre to the surface, labelled 'thousands of years', and a straight line from the surface to Earth labelled '8 minutes'.",
-   "context": "Sunlight takes 8 minutes to reach us. This card is about the much longer trip the energy took inside the Sun first."
+   "context": "Sunlight takes 8 minutes to reach us. This card is about the much longer trip the energy took inside the Sun first.",
+   "tier": "opt"
   },
   {
    "concept": "Light brings us news from space",
@@ -365,7 +377,8 @@
    ],
    "perspectives": [],
    "art": "A child looking up at the night sky, with labels on the Moon '1 second ago', a star '8 years ago' and a faint galaxy '25 lakh years ago'.",
-   "context": "We cannot visit the stars. This card is about how light brings us news of them, and why that news is always old."
+   "context": "We cannot visit the stars. This card is about how light brings us news of them, and why that news is always old.",
+   "tier": "rec"
   },
   {
    "concept": "Gravity can bend light",
@@ -379,7 +392,8 @@
    ],
    "perspectives": [],
    "art": "A heavy galaxy in the middle of space, with light from a far galaxy behind it curving around it into a glowing ring.",
-   "context": "Light goes in straight lines. This card is about how very heavy things in space can bend its path."
+   "context": "Light goes in straight lines. This card is about how very heavy things in space can bend its path.",
+   "tier": "opt"
   },
   {
    "concept": "What is light really?",
@@ -409,7 +423,8 @@
     }
    ],
    "art": "A screen slowly filling with single dots that gradually form bright and dark stripes, with a small detector box beside one slit.",
-   "context": "Light behaves like both a wave and packets. This card is about the puzzle of what it really is."
+   "context": "Light behaves like both a wave and packets. This card is about the puzzle of what it really is.",
+   "tier": "rec"
   }
  ],
  "agreed": [

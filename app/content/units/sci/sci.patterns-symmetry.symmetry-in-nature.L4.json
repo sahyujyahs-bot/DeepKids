@@ -150,7 +150,8 @@
     "The letter F: only the do-nothing move."
    ],
    "perspectives": [],
-   "art": "Four small drawings of the letter F with arrows: flipped, turned, slid and glided."
+   "art": "Four small drawings of the letter F with arrows: flipped, turned, slid and glided.",
+   "tier": "req"
   },
   {
    "concept": "Counting every way a shape fits back",
@@ -164,7 +165,8 @@
     "Regular hexagon, like a honeycomb cell: 12 ways."
    ],
    "perspectives": [],
-   "art": "A square, a triangle, a rectangle and a hexagon in a row, each with its number of fits written below."
+   "art": "A square, a triangle, a rectangle and a hexagon in a row, each with its number of fits written below.",
+   "tier": "req"
   },
   {
    "concept": "Borders and floors: seven and seventeen",
@@ -178,7 +180,8 @@
     "A tiled floor of squares or hexagons."
    ],
    "perspectives": [],
-   "art": "A saree border pattern, a temple carving band and a tiled floor, each with a small arrow showing how it repeats."
+   "art": "A saree border pattern, a temple carving band and a tiled floor, each with a small arrow showing how it repeats.",
+   "tier": "req"
   },
   {
    "concept": "Left and right: why a hand cannot be turned into its twin",
@@ -192,7 +195,8 @@
     "The letters F, R, G and S: no turning makes them match their mirror images."
    ],
    "perspectives": [],
-   "art": "A left and a right hand cut-out, side by side, with the right one flipped over and now matching."
+   "art": "A left and a right hand cut-out, side by side, with the right one flipped over and now matching.",
+   "tier": "req"
   },
   {
    "concept": "Life uses only one of the two forms of many molecules",
@@ -217,7 +221,8 @@
      "explanation": "Some meteorites, such as the one that fell near Murchison in Australia in 1969, hold amino acids. Some reports say these have slightly more of the left-handed form. The idea is that such rocks seeded the young Earth. Whether this is the cause is not known."
     }
    ],
-   "art": "Two molecule models that are mirror images of each other, like a pair of gloves, with one marked as used by life."
+   "art": "Two molecule models that are mirror images of each other, like a pair of gloves, with one marked as used by life.",
+   "tier": "opt"
   },
   {
    "concept": "Symmetry breaking: an even start, a lopsided end",
@@ -231,7 +236,8 @@
     "A drinking straw bent by squeezing its ends goes one way or the other."
    ],
    "perspectives": [],
-   "art": "A pencil standing on its tip, with a ring of equal arrows pointing round it, and the pencil lying down pointing one way."
+   "art": "A pencil standing on its tip, with a ring of equal arrows pointing round it, and the pencil lying down pointing one way.",
+   "tier": "rec"
   },
   {
    "concept": "How a body gets a left and a right",
@@ -252,7 +258,8 @@
      "explanation": "In some animals, such as frogs and chicks, an earlier difference may be set before the cilia start, perhaps by electrical signals between the first cells. How much this matters in humans is not known."
     }
    ],
-   "art": "A magnified pit in an embryo with tiny spinning hairs sweeping fluid to one side, and an arrow towards the left."
+   "art": "A magnified pit in an embryo with tiny spinning hairs sweeping fluid to one side, and an arrow towards the left.",
+   "tier": "rec"
   },
   {
    "concept": "Asymmetry that helps a living being",
@@ -266,7 +273,8 @@
     "The narwhal's spiral tusk."
    ],
    "perspectives": [],
-   "art": "A flounder lying on the sea floor with both eyes on top, next to a barn owl's face with the ears at different heights."
+   "art": "A flounder lying on the sea floor with both eyes on top, next to a barn owl's face with the ears at different heights.",
+   "tier": "rec"
   },
   {
    "concept": "Symmetry in the smallest things",
@@ -280,7 +288,8 @@
     "A pollen grain: often a round ball with a regular pattern of pores."
    ],
    "perspectives": [],
-   "art": "A grain of salt, a snowflake and a virus shell drawn side by side, each with matching parts marked."
+   "art": "A grain of salt, a snowflake and a virus shell drawn side by side, each with matching parts marked.",
+   "tier": "opt"
   },
   {
    "concept": "Patterns that never repeat: quasicrystals",
@@ -293,7 +302,8 @@
     "Girih tilings on old buildings in Iran and Central Asia, which some scientists say come close to quasicrystal patterns."
    ],
    "perspectives": [],
-   "art": "A Penrose tiling of two kinds of rhombus tile making a five-pointed star in the middle."
+   "art": "A Penrose tiling of two kinds of rhombus tile making a five-pointed star in the middle.",
+   "tier": "opt"
   },
   {
    "concept": "Why the laws of nature have symmetry: Emmy Noether",
@@ -306,7 +316,8 @@
     "The same experiment facing any direction: angular momentum is conserved."
    ],
    "perspectives": [],
-   "art": "A scientist doing the same swinging-weight experiment on a Monday calendar page and on a Tuesday calendar page, with the same result written below each."
+   "art": "A scientist doing the same swinging-weight experiment on a Monday calendar page and on a Tuesday calendar page, with the same result written below each.",
+   "tier": "rec"
   },
   {
    "concept": "Nature is not the same in a mirror: Chien-Shiung Wu",
@@ -319,7 +330,8 @@
     "Gravity, electricity and magnetism, in contrast, are the same in a mirror."
    ],
    "perspectives": [],
-   "art": "A cooled block of cobalt inside a magnet coil with a small counter above it and below it, one counting more than the other."
+   "art": "A cooled block of cobalt inside a magnet coil with a small counter above it and below it, one counting more than the other.",
+   "tier": "rec"
   }
  ],
  "agreed": [

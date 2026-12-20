@@ -92,7 +92,8 @@
      "explanation": "Measure many properties of a material in turn, such as strength, hardness and how it carries heat. Only the full list tells you what it will do."
     }
    ],
-   "art": "A steel tumbler, a polythene bag and a rubber band, each with a small list of property words beside it."
+   "art": "A steel tumbler, a polythene bag and a rubber band, each with a small list of property words beside it.",
+   "tier": "req"
   },
   {
    "concept": "Why some materials keep water out",
@@ -115,7 +116,8 @@
      "explanation": "Make rain jackets with holes smaller than a water drop but bigger than a puff of vapour. Water cannot get in, yet sweat can get out. A waterproof material may have gaps."
     }
    ],
-   "art": "A close-up drawing: water drops slipping through the gaps between cloth threads, and a drop sitting on a smooth sheet of polythene."
+   "art": "A close-up drawing: water drops slipping through the gaps between cloth threads, and a drop sitting on a smooth sheet of polythene.",
+   "tier": "req"
   },
   {
    "concept": "Transparent, translucent and opaque",
@@ -138,7 +140,8 @@
      "explanation": "See ultraviolet light, which we cannot. A flower that looks plain to us shows patterns to a bee, so what seems opaque or plain depends on the eyes."
     }
    ],
-   "art": "Three panels: a window seen clearly through polythene, a glowing blur through a hanky, and darkness behind foil."
+   "art": "Three panels: a window seen clearly through polythene, a glowing blur through a hanky, and darkness behind foil.",
+   "tier": "rec"
   },
   {
    "concept": "How light gets through solid plastic",
@@ -161,7 +164,8 @@
      "explanation": "Thought light is a stream of tiny particles. Einstein and quantum physics later showed light acts as a wave and as a particle, both."
     }
    ],
-   "art": "Two side-by-side drawings: water stopped on top of a sheet of plastic while light rays pass through it, and water and light both passing through the holes of a steel tea strainer."
+   "art": "Two side-by-side drawings: water stopped on top of a sheet of plastic while light rays pass through it, and water and light both passing through the holes of a steel tea strainer.",
+   "tier": "rec"
   },
   {
    "concept": "Strong and stretchy are different properties",
@@ -184,7 +188,8 @@
      "explanation": "Find that spider silk is both very strong and very stretchy, a rare mix. Spiders make it from protein at room temperature."
     }
    ],
-   "art": "A child pulling a toy car on a thread across the floor, and the same thread crumpled up when pushed."
+   "art": "A child pulling a toy car on a thread across the floor, and the same thread crumpled up when pushed.",
+   "tier": "rec"
   }
  ],
  "agreed": [

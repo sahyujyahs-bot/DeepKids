@@ -162,7 +162,8 @@
     "Wetlands: Pallikaranai marsh in Chennai, where more than 100 kinds of birds have been counted inside a big city."
    ],
    "perspectives": [],
-   "art": "Three small scenes in a row: a still lake with lotus leaves, a rocky stream with white water, and a marsh full of reeds and birds."
+   "art": "Three small scenes in a row: a still lake with lotus leaves, a rocky stream with white water, and a marsh full of reeds and birds.",
+   "tier": "req"
   },
   {
    "concept": "Light fades as it goes down through water",
@@ -175,7 +176,8 @@
     "Scientists lower a white disc to measure how clear a lake is. The depth at which the disc vanishes is called the Secchi depth."
    ],
    "perspectives": [],
-   "art": "A side view of water with a sunbeam entering at the top, drawn wide and bright at the surface and thinner and dimmer at each step down."
+   "art": "A side view of water with a sunbeam entering at the top, drawn wide and bright at the surface and thinner and dimmer at each step down.",
+   "tier": "req"
   },
   {
    "concept": "The sunlit layer feeds everything below it",
@@ -188,7 +190,8 @@
     "When soil washes into a lake from bare land, the water turns cloudy and the underwater plants at the edge die back."
    ],
    "perspectives": [],
-   "art": "A side view of a lake showing reeds and lotus at the shallow edge, green dots of plankton in the bright top water, and a catfish in the dark at the bottom."
+   "art": "A side view of a lake showing reeds and lotus at the shallow edge, green dots of plankton in the bright top water, and a catfish in the dark at the bottom.",
+   "tier": "req"
   },
   {
    "concept": "A deep lake in summer has two layers",
@@ -201,7 +204,8 @@
     "Fish farmers run paddle wheels in their ponds on hot still nights, to stir oxygen into the water."
    ],
    "perspectives": [],
-   "art": "A side view of a deep lake in summer with a warm layer full of small fish at the top, a thin middle band, and a cold dark layer with no fish at the bottom."
+   "art": "A side view of a deep lake in summer with a warm layer full of small fish at the top, a thin middle band, and a cold dark layer with no fish at the bottom.",
+   "tier": "req"
   },
   {
    "concept": "A river changes from source to sea, and so do those who live in the river",
@@ -214,7 +218,8 @@
     "The Ganga river dolphin lives in the deep, slow, muddy stretches of the Ganga and the Brahmaputra."
    ],
    "perspectives": [],
-   "art": "One river drawn from left to right in three parts: a shaded rocky stream with leaves in the water, a wide sunny stretch with a big fish, and a broad brown river with a dolphin and a turtle."
+   "art": "One river drawn from left to right in three parts: a shaded rocky stream with leaves in the water, a wide sunny stretch with a big fish, and a broad brown river with a dolphin and a turtle.",
+   "tier": "req"
   },
   {
    "concept": "Floods, floodplains and deltas: how a river feeds the land and the sea",
@@ -227,7 +232,8 @@
     "The paddy fields of Thanjavur stand on silt that the Kaveri brought down from the hills of Karnataka and Tamil Nadu."
    ],
    "perspectives": [],
-   "art": "A view from above of a brown river in flood spreading over green fields, with small fish drawn swimming out among the flooded grass."
+   "art": "A view from above of a brown river in flood spreading over green fields, with small fish drawn swimming out among the flooded grass.",
+   "tier": "rec"
   },
   {
    "concept": "Mangroves: forests in salty mud",
@@ -245,7 +251,8 @@
      "explanation": "The forest feeds us with fish, crabs and honey, and it stands between us and the storm. But it is also home to tigers, so we must enter with care and respect."
     }
    ],
-   "art": "The Sundarbans at low tide: stilt roots and pencil roots in grey mud, young fish and crabs among the roots, a fisher in a small boat and a tiger standing on a bank."
+   "art": "The Sundarbans at low tide: stilt roots and pencil roots in grey mud, young fish and crabs among the roots, a fisher in a small boat and a tiger standing on a bank.",
+   "tier": "rec"
   },
   {
    "concept": "Fish who travel between the sea and the river",
@@ -258,7 +265,8 @@
     "The Ganga river dolphin now lives in stretches cut apart by dams and barrages, and groups cannot easily meet."
    ],
    "perspectives": [],
-   "art": "A silver fish swimming up a brown river from the sea, stopped below a long wall with gates, and a narrow side channel of small pools beside the wall."
+   "art": "A silver fish swimming up a brown river from the sea, stopped below a long wall with gates, and a narrow side channel of small pools beside the wall.",
+   "tier": "rec"
   },
   {
    "concept": "Seeing with sound: the Ganga river dolphin",
@@ -271,7 +279,8 @@
     "Ravindra Kumar Sinha of Patna studied these dolphins for many years, and is known as the Dolphin Man of India."
    ],
    "perspectives": [],
-   "art": "A river dolphin swimming on her side near a sandy river bed in brown water, with curved sound lines going out from her head and coming back from a fish."
+   "art": "A river dolphin swimming on her side near a sandy river bed in brown water, with curved sound lines going out from her head and coming back from a fish.",
+   "tier": "opt"
   },
   {
    "concept": "The zones of the ocean",
@@ -284,7 +293,8 @@
     "Midnight zone and below: anglerfish, sea cucumbers, brittle stars and snailfish."
    ],
    "perspectives": [],
-   "art": "A tall side view of the ocean divided into five bands from pale blue at the top to black at the bottom, each band labelled with its depth and one animal."
+   "art": "A tall side view of the ocean divided into five bands from pale blue at the top to black at the bottom, each band labelled with its depth and one animal.",
+   "tier": "req"
   },
   {
    "concept": "Coral reefs: a city built by tiny animals",
@@ -303,7 +313,8 @@
      "explanation": "The reef is our field and our kitchen. We know where the fish gather, and we want it to stay healthy. We also need to fish to live, so we must be careful together."
     }
    ],
-   "art": "A cut-away of a warm shallow sea: coral polyps with tiny green algae inside, a reef with fish hiding in the branches, waves breaking against it, and a fishing boat above."
+   "art": "A cut-away of a warm shallow sea: coral polyps with tiny green algae inside, a reef with fish hiding in the branches, waves breaking against it, and a fishing boat above.",
+   "tier": "req"
   },
   {
    "concept": "Why the sea matters to the whole Earth",
@@ -316,7 +327,8 @@
     "A fishing family in Kerala eats and sells sardines every week."
    ],
    "perspectives": [],
-   "art": "The Earth seen from space, with arrows from the blue sea carrying oxygen up, heat and carbon dioxide into the sea, and fish to a fishing boat."
+   "art": "The Earth seen from space, with arrows from the blue sea carrying oxygen up, heat and carbon dioxide into the sea, and fish to a fishing boat.",
+   "tier": "opt"
   },
   {
    "concept": "Pressure in the deep sea, and why it does not crush those who live there",
@@ -329,7 +341,8 @@
     "India's National Institute of Ocean Technology in Chennai is building Matsya 6000, a vehicle meant to carry three people 6,000 metres down. It has not made that dive yet: a first test dive to 500 metres is planned for early 2027."
    ],
    "perspectives": [],
-   "art": "A soft pale snailfish swimming calmly above a dark sea floor, with a small crushed foam cup drawn beside a normal one for comparison."
+   "art": "A soft pale snailfish swimming calmly above a dark sea floor, with a small crushed foam cup drawn beside a normal one for comparison.",
+   "tier": "rec"
   },
   {
    "concept": "Food in the dark: marine snow",
@@ -342,7 +355,8 @@
     "A dead whale on the sea floor feeds sleeper sharks, hagfish, crabs and bone-eating worms."
    ],
    "perspectives": [],
-   "art": "Pale flakes drifting down through black water onto a muddy sea floor where a sea cucumber and a brittle star are feeding."
+   "art": "Pale flakes drifting down through black water onto a muddy sea floor where a sea cucumber and a brittle star are feeding.",
+   "tier": "rec"
   },
   {
    "concept": "Food without sunlight: hot springs on the sea floor",
@@ -355,7 +369,8 @@
     "Similar bacteria feed mussels and worms at cold places on the sea floor where gas seeps out of the mud."
    ],
    "perspectives": [],
-   "art": "A dark rock chimney on the sea floor pouring out black cloudy water, with a cluster of tall white tubes with red tips growing beside the chimney."
+   "art": "A dark rock chimney on the sea floor pouring out black cloudy water, with a cluster of tall white tubes with red tips growing beside the chimney.",
+   "tier": "opt"
   },
   {
    "concept": "Bodies and lights made for the dark",
@@ -368,7 +383,8 @@
     "Deep-sea prawns are bright red in a net at the surface and nearly invisible in their own dark water."
    ],
    "perspectives": [],
-   "art": "Three deep-sea animals in black water: a see-through squid, a red prawn drawn half faded into the dark, and an anglerfish with a small glowing lure."
+   "art": "Three deep-sea animals in black water: a see-through squid, a red prawn drawn half faded into the dark, and an anglerfish with a small glowing lure.",
+   "tier": "opt"
   },
   {
    "concept": "Should a river be dammed?",
@@ -394,7 +410,8 @@
      "explanation": "The water stored upstream grows someone else's crop. The fish and the silt that are lost were our living. If a dam is built, some water must be let through for the river all year, and those who lose must have a say."
     }
    ],
-   "art": "A high dam with a deep blue lake behind and green fields below on one side of the picture, and a thin stream among dry stones with an empty fishing boat on the other side."
+   "art": "A high dam with a deep blue lake behind and green fields below on one side of the picture, and a thin stream among dry stones with an empty fishing boat on the other side.",
+   "tier": "opt"
   },
   {
    "concept": "How deep can a fish live?",
@@ -406,7 +423,8 @@
     "Amphipods, who look like small pale shrimps, have been caught at the bottom of the deepest trenches."
    ],
    "perspectives": [],
-   "art": "A depth scale beside a dark trench, with a small snailfish marked at 8,336 metres and only tiny shrimp-like animals below that mark."
+   "art": "A depth scale beside a dark trench, with a small snailfish marked at 8,336 metres and only tiny shrimp-like animals below that mark.",
+   "tier": "opt"
   }
  ],
  "agreed": [

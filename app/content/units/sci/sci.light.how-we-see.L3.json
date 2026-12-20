@@ -145,7 +145,8 @@
     "A cave far underground is completely dark. People who explore caves always carry lamps."
    ],
    "perspectives": [],
-   "art": "Three panels of the same room: totally black, then dim with grey shapes, then bright with full colours."
+   "art": "Three panels of the same room: totally black, then dim with grey shapes, then bright with full colours.",
+   "tier": "req"
   },
   {
    "concept": "Light sources and lit objects",
@@ -159,7 +160,8 @@
     "The Sun is a light source. The Moon is a lit object."
    ],
    "perspectives": [],
-   "art": "A table with a lit diya (marked 'makes light') and a brass plate, a book and a cup beside it (marked 'bounces light')."
+   "art": "A table with a lit diya (marked 'makes light') and a brass plate, a book and a cup beside it (marked 'bounces light').",
+   "tier": "req"
   },
   {
    "concept": "Light bounces off things and into our eyes",
@@ -173,7 +175,8 @@
     "At night, a car's headlights land on a cow on the road. The light bounces off the cow into the driver's eyes, just in time."
    ],
    "perspectives": [],
-   "art": "Three arrows in a chain: the Sun to a mango, the mango to a child's eye, with a small 'X' showing what happens if a hand blocks the second arrow."
+   "art": "Three arrows in a chain: the Sun to a mango, the mango to a child's eye, with a small 'X' showing what happens if a hand blocks the second arrow.",
+   "tier": "req"
   },
   {
    "concept": "Light bounces off in every direction",
@@ -187,7 +190,8 @@
     "In a cinema, the light from the projector bounces off the white screen to every seat."
    ],
    "perspectives": [],
-   "art": "A school classroom seen from above, with dotted lines spraying from the blackboard to every child's eyes."
+   "art": "A school classroom seen from above, with dotted lines spraying from the blackboard to every child's eyes.",
+   "tier": "opt"
   },
   {
    "concept": "Do our eyes send out rays? The 2,000-year argument",
@@ -222,7 +226,8 @@
      "explanation": "Ibn al-Haytham was right about the direction. Light comes into the eye, lands on the retina at the back, and the retina sends signals to the brain. Nothing that helps us see comes out of the eye."
     }
    ],
-   "art": "Two pictures side by side: a Greek thinker with dotted rays coming out of his eyes, crossed out, and Ibn al-Haytham with arrows going into his eye from a lamp-lit vase."
+   "art": "Two pictures side by side: a Greek thinker with dotted rays coming out of his eyes, crossed out, and Ibn al-Haytham with arrows going into his eye from a lamp-lit vase.",
+   "tier": "rec"
   },
   {
    "concept": "The parts of the eye",
@@ -236,7 +241,8 @@
     "A cataract is a lens that has gone cloudy, so light cannot pass through clearly. Doctors can replace it with a clear plastic lens."
    ],
    "perspectives": [],
-   "art": "A labelled cut-open eye: eyelid, cornea, iris, pupil, lens, clear jelly, retina, optic nerve, with an arrow of light going in."
+   "art": "A labelled cut-open eye: eyelid, cornea, iris, pupil, lens, clear jelly, retina, optic nerve, with an arrow of light going in.",
+   "tier": "req"
   },
   {
    "concept": "The pupil gets bigger and smaller by itself",
@@ -250,7 +256,8 @@
     "A goat's pupil is a sideways rectangle. It helps the goat see all around the hillside."
    ],
    "perspectives": [],
-   "art": "Two close-ups of the same child's eye: one with a tiny pupil in sunshine, one with a huge pupil in a dim room."
+   "art": "Two close-ups of the same child's eye: one with a tiny pupil in sunshine, one with a huge pupil in a dim room.",
+   "tier": "rec"
   },
   {
    "concept": "Seeing in the dark: rods, cones and waiting",
@@ -264,7 +271,8 @@
     "Cats see in much less light than we do. But in a room with no light at all, cats cannot see either. They use their whiskers, ears and nose."
    ],
    "perspectives": [],
-   "art": "A child on a rooftop at night, with three moments: first seeing only a few stars, then more, then the whole sky full of stars after twenty minutes."
+   "art": "A child on a rooftop at night, with three moments: first seeing only a few stars, then more, then the whole sky full of stars after twenty minutes.",
+   "tier": "rec"
   },
   {
    "concept": "The brain helps make what we see",
@@ -277,7 +285,8 @@
     "When you look at clouds, your brain sometimes sees faces and animals that are not really there."
    ],
    "perspectives": [],
-   "art": "A see-through head: eyes sending a stream of dots back to the brain, where the dots join up into a picture of a cat."
+   "art": "A see-through head: eyes sending a stream of dots back to the brain, where the dots join up into a picture of a cat.",
+   "tier": "rec"
   },
   {
    "concept": "Light comes in tiny packets, and your eye can catch a few",
@@ -302,7 +311,8 @@
      "explanation": "They say the single-photon result was small, and needs to be repeated by other teams before everyone accepts it. Nobody doubts that rod cells can catch one photon. The question is whether the whole person notices."
     }
    ],
-   "art": "A single tiny glowing dot travelling into a giant eye and striking one curly molecule at the back, which straightens like a spring."
+   "art": "A single tiny glowing dot travelling into a giant eye and striking one curly molecule at the back, which straightens like a spring.",
+   "tier": "rec"
   },
   {
    "concept": "Many kinds of eyes, and seeing without eyes",
@@ -316,7 +326,8 @@
     "Earthworms have no eyes, but their skin can sense light. They wriggle away from it."
    ],
    "perspectives": [],
-   "art": "A circle of different eyes: a human eye, a spider's eight eyes, a scallop's row of blue dots, a dragonfly's bumpy eye, and a plant bending towards a window."
+   "art": "A circle of different eyes: a human eye, a spider's eight eyes, a scallop's row of blue dots, a dragonfly's bumpy eye, and a plant bending towards a window.",
+   "tier": "opt"
   },
   {
    "concept": "Do we see the world as it really is?",
@@ -341,7 +352,8 @@
      "explanation": "We do not need a picture inside the head. The light coming into our eyes already carries rich information about the world, and we pick it up directly as we move around."
     }
    ],
-   "art": "A tree outside a window, and a child looking at it, with a thought bubble showing a slightly different tree, and a question mark between them."
+   "art": "A tree outside a window, and a child looking at it, with a thought bubble showing a slightly different tree, and a question mark between them.",
+   "tier": "opt"
   }
  ],
  "agreed": [

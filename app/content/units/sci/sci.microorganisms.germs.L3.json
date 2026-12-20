@@ -118,7 +118,8 @@
    ],
    "perspectives": [],
    "art": "A big circle labelled 'all microbes', mostly filled with harmless ones in soil, curd and on skin, with a small slice of it shaded and labelled 'germs'.",
-   "context": "This card explains what a germ is, and why most microbes are not germs."
+   "context": "This card explains what a germ is, and why most microbes are not germs.",
+   "tier": "req"
   },
   {
    "concept": "A germ's own problem: getting to a new body",
@@ -132,7 +133,8 @@
    ],
    "perspectives": [],
    "art": "A cold virus drawn as a tiny round being in a nose, with an arrow out on a sneeze drop and into a second nose across the room.",
-   "context": "This card looks at germs from their own side: why they must keep moving from one body to the next."
+   "context": "This card looks at germs from their own side: why they must keep moving from one body to the next.",
+   "tier": "req"
   },
   {
    "concept": "The ways germs travel",
@@ -146,7 +148,8 @@
    ],
    "perspectives": [],
    "art": "Five small pictures in a ring around a child: a hand, a door handle, a sneeze, a glass of water, a fly, each with a dotted arrow pointing to the child's mouth or nose.",
-   "context": "This card lists the rides germs take from one person to another. The Glitter Trail experiment shows one of them: hands and the things hands touch."
+   "context": "This card lists the rides germs take from one person to another. The Glitter Trail experiment shows one of them: hands and the things hands touch.",
+   "tier": "req"
   },
   {
    "concept": "Diseases that travel through the air",
@@ -161,7 +164,8 @@
    "perspectives": [],
    "one_view": "Health workers agree that these germs travel in the air in droplets, so there is one view here. Ask a doctor about any child who is ill.",
    "context": "This card names illnesses that travel through the air, and what helps keep the air safer for everyone.",
-   "art": "A classroom with closed windows, a child coughing into her elbow, and a fan and an open window at the back letting air move through the room."
+   "art": "A classroom with closed windows, a child coughing into her elbow, and a fan and an open window at the back letting air move through the room.",
+   "tier": "rec"
   },
   {
    "concept": "What an infection is",
@@ -175,7 +179,8 @@
    ],
    "perspectives": [],
    "art": "Three panels: a few germs landing on a nose, the same germs multiplying inside, and a girl in bed with a fever two days later.",
-   "context": "This card explains the difference between germs landing on you and an infection."
+   "context": "This card explains the difference between germs landing on you and an infection.",
+   "tier": "rec"
   },
   {
    "concept": "Why one person gets ill and another does not",
@@ -189,7 +194,8 @@
    ],
    "perspectives": [],
    "art": "Two children at a table with an ill friend: one wiping her hands on a cloth and the other putting a hand to his mouth, with a few germs on each hand.",
-   "context": "This card explains why not everyone who meets a germ gets ill."
+   "context": "This card explains why not everyone who meets a germ gets ill.",
+   "tier": "opt"
   },
   {
    "concept": "Breaking the chain",
@@ -203,7 +209,8 @@
    ],
    "perspectives": [],
    "art": "A paper chain of five links labelled 'ill person', 'way out', 'ride', 'way in', 'next person', with one link cut open by scissors.",
-   "context": "This card explains why one small habit can stop a germ from reaching many people."
+   "context": "This card explains why one small habit can stop a germ from reaching many people.",
+   "tier": "rec"
   },
   {
    "concept": "Do colds spread more by hands or through the air?",
@@ -228,7 +235,8 @@
     }
    ],
    "art": "A card table with four men playing cards, one sneezing, and two others wearing stiff collars that stop their hands reaching their faces.",
-   "context": "This card is about a real argument between scientists: do colds travel more on hands or in the air?"
+   "context": "This card is about a real argument between scientists: do colds travel more on hands or in the air?",
+   "tier": "opt"
   }
  ],
  "agreed": [

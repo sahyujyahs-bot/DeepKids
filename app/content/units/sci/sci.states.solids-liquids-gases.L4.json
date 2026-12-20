@@ -33,7 +33,8 @@
    "perspectives": [],
    "one_view": "This is the working definition used in schools and by scientists for everyday solids. The cards further on show where it runs into trouble.",
    "art": "A steel spoon shown in a drawer, in a bowl and on a plate, the same shape each time.",
-   "context": "This card states how a solid behaves, so that grains and powders can be tested against it."
+   "context": "This card states how a solid behaves, so that grains and powders can be tested against it.",
+   "tier": "req"
   },
   {
    "concept": "A liquid keeps its volume, takes the shape of its container, and its top settles level",
@@ -47,7 +48,8 @@
    "perspectives": [],
    "one_view": "The level surface of a liquid at rest is used by builders and measured by surveyors. There is no second view of it.",
    "art": "A glass of water upright and the same glass tilted, with a dotted line showing the water's top level with the table both times.",
-   "context": "This card gives the behaviour of a liquid, and adds the level top, which is the test that will separate rice from water."
+   "context": "This card gives the behaviour of a liquid, and adds the level top, which is the test that will separate rice from water.",
+   "tier": "req"
   },
   {
    "concept": "A gas has no shape and no volume of its own, and can be squashed",
@@ -61,7 +63,8 @@
    "perspectives": [],
    "one_view": "That gases fill their containers and can be squeezed has been measured since Robert Boyle's work in the 1660s.",
    "art": "Two capped plastic bottles being squeezed by hands: the one with air is dented, the one full of water is not.",
-   "context": "This card gives the third everyday state, and the squeeze test that tells a gas from a liquid."
+   "context": "This card gives the third everyday state, and the squeeze test that tells a gas from a liquid.",
+   "tier": "req"
   },
   {
    "concept": "The three behaviours come from how firmly the particles hold each other",
@@ -75,7 +78,8 @@
    "perspectives": [],
    "one_view": "The particle picture is supported by more than a century of measurements, and microscopes can now show single atoms.",
    "art": "Three circles: dots packed in neat rows, dots touching in a jumble with small curved arrows, and a few dots far apart with long arrows.",
-   "context": "This card gives the reason behind the three behaviours in one picture, which later cards use for the in-between cases."
+   "context": "This card gives the reason behind the three behaviours in one picture, which later cards use for the in-between cases.",
+   "tier": "req"
   },
   {
    "concept": "Rice, sugar, sand and atta pour, yet every grain is a solid",
@@ -90,7 +94,8 @@
    "perspectives": [],
    "one_view": "That each grain is a solid can be checked with a magnifying glass. The question of what to call the whole pile is taken up three cards on.",
    "art": "A heap of rice on the left, and on the right one grain enlarged on a palm with its shape outlined.",
-   "context": "This card answers the lesson's opening puzzle in its simplest form: the pile pours, and the grain is a solid."
+   "context": "This card answers the lesson's opening puzzle in its simplest form: the pile pours, and the grain is a solid.",
+   "tier": "req"
   },
   {
    "concept": "Three tests tell a pile of grains from a liquid: the heap, the tilted top and the gaps",
@@ -104,7 +109,8 @@
    "perspectives": [],
    "one_view": "These three tests give the same result in any kitchen. They are the working tests engineers use for stored grain and sand.",
    "art": "Three pairs of small pictures, rice beside water: a heap beside a pool, a sloped top beside a level top, and a glass of rice taking in more water beside a glass of water that overflows.",
-   "context": "This card gives the tests that replace the too-simple rule 'a liquid is what pours'."
+   "context": "This card gives the tests that replace the too-simple rule 'a liquid is what pours'.",
+   "tier": "req"
   },
   {
    "concept": "Every dry heap has a steepest slope it can hold, called the angle of repose",
@@ -119,7 +125,8 @@
    "perspectives": [],
    "one_view": "The angle of repose is measured for each material and listed in engineering tables. It shifts with dampness and grain shape, which is why a range is given.",
    "art": "A cone of sugar on a plate with a protractor drawn against its side, and a few grains sliding down the slope.",
-   "context": "This card puts a number on the heap test, and brings in friction between grains as the cause."
+   "context": "This card puts a number on the heap test, and brings in friction between grains as the cause.",
+   "tier": "req"
   },
   {
    "concept": "A little water makes a heap stronger, and a lot of water makes it flow",
@@ -139,7 +146,8 @@
    ],
    "art": "Three jars of sand: dry and sloping, damp and standing as a small tower, soaked and slumped flat, with a zoomed circle showing a water bridge between two grains.",
    "context": "This card shows that a pile of grains can be made firmer or runnier without changing the grains at all.",
-   "one_view": "Tiny water bridges between grains are measured directly, and no rival explanation is argued today. What is still studied is how the effect changes with the shape of the grains and the exact amount of water."
+   "one_view": "Tiny water bridges between grains are measured directly, and no rival explanation is argued today. What is still studied is how the effect changes with the shape of the grains and the exact amount of water.",
+   "tier": "req"
   },
   {
    "concept": "A pile of grains can act as a solid, a liquid or a gas, and some physicists count it as its own kind of matter",
@@ -165,7 +173,8 @@
     }
    ],
    "art": "One strip in three parts: a foot standing on firm sand, sand pouring from a bucket, and sand grains flying apart in wind.",
-   "context": "This card asks what a pile of grains is as a whole, and shows that scientists answer in more than one way."
+   "context": "This card asks what a pile of grains is as a whole, and shows that scientists answer in more than one way.",
+   "tier": "opt"
   },
   {
    "concept": "Shake a mixed jar and the big pieces rise, which no liquid would allow",
@@ -187,7 +196,8 @@
     }
    ],
    "art": "A jar of rice shown three times after 0, 20 and 40 shakes, with a lemon at the bottom, in the middle and at the top.",
-   "context": "This card shows a behaviour of grains that is the opposite of what a liquid does, with two explanations for it."
+   "context": "This card shows a behaviour of grains that is the opposite of what a liquid does, with two explanations for it.",
+   "tier": "opt"
   },
   {
    "concept": "Sand runs through a hole at a steady rate, which is why sand timers work",
@@ -202,7 +212,8 @@
    "perspectives": [],
    "one_view": "The German engineer H. A. Janssen measured this in grain silos in 1895, and it has been confirmed many times since.",
    "art": "A bottle of water with a hole, shown full with a long jet and nearly empty with a short jet, beside a bottle of sand with the same thin stream both times.",
-   "context": "This card gives the third difference between grains and liquids, and the first engineering use of it."
+   "context": "This card gives the third difference between grains and liquids, and the first engineering use of it.",
+   "tier": "opt"
   },
   {
    "concept": "Even a true solid changes shape under a large enough force: springing back, staying bent, or snapping",
@@ -217,7 +228,8 @@
    "perspectives": [],
    "one_view": "These three behaviours are measured for every building material, and engineers design with the numbers.",
    "art": "Three small pictures in a row: a stretched rubber band springing back, a thumb dent in dough, and a snapped stick of chalk.",
-   "context": "This card loosens the first definition of a solid, which prepares for materials that sit between solid and liquid."
+   "context": "This card loosens the first definition of a solid, which prepares for materials that sit between solid and liquid.",
+   "tier": "rec"
   },
   {
    "concept": "Toothpaste, curd and wet clay stay put like solids until pushed hard enough, then flow",
@@ -240,7 +252,8 @@
     }
    ],
    "art": "A ridge of toothpaste standing on a brush, and beside it a pot of set curd turned on its side with the curd staying in place.",
-   "context": "This card introduces materials whose answer to 'solid or liquid?' depends on how hard they are pushed."
+   "context": "This card introduces materials whose answer to 'solid or liquid?' depends on how hard they are pushed.",
+   "tier": "rec"
   },
   {
    "concept": "Cornflour paste does the opposite: it flows when moved slowly and turns firm when hit",
@@ -262,7 +275,8 @@
     }
    ],
    "art": "A bowl of white paste shown twice: a finger sinking in slowly, and a fist bouncing off the surface with small lines showing a hard stop.",
-   "context": "This card shows that the speed of a push, and not only its size, can decide whether a material acts as a solid."
+   "context": "This card shows that the speed of a push, and not only its size, can decide whether a material acts as a solid.",
+   "tier": "rec"
   },
   {
    "concept": "How long you watch can change the answer: pitch shatters under a hammer and drips over years",
@@ -284,7 +298,8 @@
     }
    ],
    "art": "A glass funnel on a stand with a black drop hanging from its stem, a calendar beside it flipping from 2000 to 2014, and a small hammer with shards of pitch.",
-   "context": "This card adds time to the picture: the same material can be a solid in one stretch of time and a liquid in another."
+   "context": "This card adds time to the picture: the same material can be a solid in one stretch of time and a liquid in another.",
+   "tier": "opt"
   },
   {
    "concept": "Solid ice and solid rock flow too: glaciers and the inside of the Earth",
@@ -298,7 +313,8 @@
    "perspectives": [],
    "one_view": "Glacier flow is measured with stakes and satellites, and mantle flow by the movement of continents. Both are settled, though the details of how rock flows are still studied.",
    "art": "A mountain glacier with a row of stakes that has bent into a curve downhill, and below it a cut-away Earth with slow curved arrows in the mantle.",
-   "context": "This card carries the lesson of pitch out to the Earth, where very long times turn solids into things that flow."
+   "context": "This card carries the lesson of pitch out to the Earth, where very long times turn solids into things that flow.",
+   "tier": "opt"
   },
   {
    "concept": "Is glass a solid or a liquid? It is hard like a solid, with particles jumbled like a liquid's",
@@ -325,7 +341,8 @@
     }
    ],
    "art": "Two circles of dots side by side: neat rows labelled 'crystal' and a jumble labelled 'glass', with a window pane between them.",
-   "context": "This card takes a material every child knows and shows that scientists still argue about which state it is."
+   "context": "This card takes a material every child knows and shows that scientists still argue about which state it is.",
+   "tier": "rec"
   },
   {
    "concept": "Foam, gel and batter are two states mixed finely, and behave like neither",
@@ -340,7 +357,8 @@
    "perspectives": [],
    "one_view": "Chemists have a settled name, colloids, for mixtures with one state finely spread through another, and agree on how each kind is built.",
    "art": "A hand holding a peak of soap foam, a wobbling cube of jelly on a plate, and a zoomed circle showing a net of threads with water held in it.",
-   "context": "This card shows a second way to land between the states: mixing two of them very finely."
+   "context": "This card shows a second way to land between the states: mixing two of them very finely.",
+   "tier": "opt"
   },
   {
    "concept": "Liquid crystals flow like a liquid while their particles line up like a crystal's",
@@ -354,7 +372,11 @@
    "perspectives": [],
    "one_view": "Liquid crystals are measured, manufactured and classified. Their existence as a separate state is not disputed.",
    "art": "Three boxes of small rods: neat rows and columns (crystal), rods all pointing one way but scattered (liquid crystal), rods pointing every way (liquid).",
-   "context": "This card gives the first state that is truly a fourth kind, found by accident and now in every pocket."
+   "context": "This card gives the first state that is truly a fourth kind, found by accident and now in every pocket.",
+   "tier": "opt",
+   "quiz": [
+    11
+   ]
   },
   {
    "concept": "Plasma: a gas so energetic that its atoms are pulled apart, and the most common state among the stars",
@@ -376,7 +398,11 @@
     }
    ],
    "art": "A staircase of four steps labelled solid, liquid, gas, plasma, with a flame under it, and on the top step a small Sun and a lightning flash.",
-   "context": "This card follows heating beyond a gas and finds a state that is rare in a kitchen and common among the stars."
+   "context": "This card follows heating beyond a gas and finds a state that is rare in a kitchen and common among the stars.",
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "At the coldest end, atoms can merge into one shared state that Satyendra Nath Bose's work predicted",
@@ -390,7 +416,8 @@
    "perspectives": [],
    "one_view": "The condensate was predicted, then made, and has been made in hundreds of laboratories since. Its existence is settled.",
    "art": "Many separate fuzzy dots on the left, an arrow marked 'colder', and on the right one large smooth blob where the dots have merged.",
-   "context": "This card follows cooling to its end and credits an Indian physicist for the idea behind the coldest state known."
+   "context": "This card follows cooling to its end and credits an Indian physicist for the idea behind the coldest state known.",
+   "tier": "opt"
   },
   {
    "concept": "How many states of matter are there? Nobody has a final count",
@@ -420,7 +447,8 @@
     }
    ],
    "art": "A row of labelled jars on a kitchen shelf (rice, honey, ghee, jelly, foam, water, a balloon of air) with a child holding two cards marked 'solid' and 'liquid' and looking unsure.",
-   "context": "This card steps back from all the cases and asks what a 'state' is, with old and new answers side by side."
+   "context": "This card steps back from all the cases and asks what a 'state' is, with old and new answers side by side.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -2775,7 +2803,8 @@
    ],
    "a": 2,
    "why": "Hot air is a gas and cold water is a liquid. Plasma is a gas so energetic that its atoms lose electrons.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 20
   },
   {
    "t": "mcq",
@@ -2787,7 +2816,8 @@
    ],
    "a": 0,
    "why": "Some materials sit between the usual states, so the three are a useful start and not the whole list.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 19
   },
   {
    "t": "mcq",

@@ -130,7 +130,8 @@
    ],
    "perspectives": [],
    "art": "A plate of curd rice with six small arrows coming out of it, each labelled with one nutrient.",
-   "context": "This card explains what a nutrient is, and the six kinds of nutrient."
+   "context": "This card explains what a nutrient is, and the six kinds of nutrient.",
+   "tier": "req"
   },
   {
    "concept": "Food groups: boxes to sort food",
@@ -143,7 +144,8 @@
    ],
    "perspectives": [],
    "art": "Five baskets labelled carbohydrates, fruit and vegetables, protein, dairy, and fats and sugars, with a bowl of dal balanced on the edge between two of them.",
-   "context": "This card explains what food groups are, and why one food can fit in more than one group."
+   "context": "This card explains what food groups are, and why one food can fit in more than one group.",
+   "tier": "rec"
   },
   {
    "concept": "Most foods are a mix of nutrients",
@@ -156,7 +158,8 @@
    ],
    "perspectives": [],
    "art": "Two rows of ten spoons: one row for toor dal, coloured six yellow, two red, one green and one blue; one row for milk, nine blue and one striped.",
-   "context": "This card shows that most foods carry several nutrients at once, with numbers for everyday Indian foods."
+   "context": "This card shows that most foods carry several nutrients at once, with numbers for everyday Indian foods.",
+   "tier": "rec"
   },
   {
    "concept": "Carbohydrates: the body's main fuel",
@@ -169,7 +172,8 @@
    ],
    "perspectives": [],
    "art": "A grain of rice opened up to show a long chain of beads inside, with a few beads breaking off and floating into a drop of blood.",
-   "context": "This card explains carbohydrates, the nutrient the body uses most for energy."
+   "context": "This card explains carbohydrates, the nutrient the body uses most for energy.",
+   "tier": "req"
   },
   {
    "concept": "Proteins: building and mending the body",
@@ -182,7 +186,8 @@
    ],
    "perspectives": [],
    "art": "A chain of coloured beads being unpicked from a bowl of dal and rebuilt into the shape of a strong arm.",
-   "context": "This card explains proteins, the nutrient the body uses to build and mend itself."
+   "context": "This card explains proteins, the nutrient the body uses to build and mend itself.",
+   "tier": "req"
   },
   {
    "concept": "Fats: stored energy and the skin of every cell",
@@ -195,7 +200,8 @@
    ],
    "perspectives": [],
    "art": "A small steel bowl of ghee and a bottle of coconut oil next to a drawing of a round cell with a thin outer skin.",
-   "context": "This card explains fats: how they store energy and help build every cell."
+   "context": "This card explains fats: how they store energy and help build every cell.",
+   "tier": "req"
   },
   {
    "concept": "Vitamins: tiny amounts, big jobs",
@@ -208,7 +214,8 @@
    ],
    "perspectives": [],
    "art": "A row of foods with vitamin letters: a carrot and a mango (A), a bowl of dal (B), an amla (C), and a child playing in sunlight (D).",
-   "context": "This card explains vitamins, and what some of them do."
+   "context": "This card explains vitamins, and what some of them do.",
+   "tier": "rec"
   },
   {
    "concept": "Minerals: from rocks to your bones",
@@ -221,7 +228,8 @@
    ],
    "perspectives": [],
    "art": "A plant's roots in soil with tiny coloured dots climbing up into the leaves, and a child eating those leaves, the same dots drawn in their bones.",
-   "context": "This card explains minerals, where they come from and what some of them do."
+   "context": "This card explains minerals, where they come from and what some of them do.",
+   "tier": "rec"
   },
   {
    "concept": "Water: the nutrient you need most of",
@@ -234,7 +242,8 @@
    ],
    "perspectives": [],
    "art": "A child breathing a patch of mist onto a cold steel tumbler, with a jug of water and a slice of watermelon on the table.",
-   "context": "This card explains why water is a nutrient, and how the body uses and loses it."
+   "context": "This card explains why water is a nutrient, and how the body uses and loses it.",
+   "tier": "rec"
   },
   {
    "concept": "Is fat bad for you?",
@@ -255,7 +264,8 @@
     }
    ],
    "art": "A doctor and a scientist at a table, looking at a small bowl of ghee and a bottle of groundnut oil, with question marks between them.",
-   "context": "This card is about a question scientists still argue about: how much fat, and which fats, are good for us."
+   "context": "This card is about a question scientists still argue about: how much fat, and which fats, are good for us.",
+   "tier": "opt"
   }
  ],
  "agreed": [

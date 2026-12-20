@@ -688,14 +688,18 @@ const CODE_INK = {
   thin: "cdthread",
 };
 function codeDraw(p) {
+  const k = Math.min(2.6, 290 / p.w, 300 / p.h);
   return {
     w: p.w,
     h: p.h,
-    k: Math.min(2.6, 290 / p.w, 300 / p.h),
+    k,
     s:
       p.items.map(([ink, d]) => `<path class="${CODE_INK[ink]}" d="${d}"/>`).join("") +
       (p.text || [])
-        .map(([x, y, t]) => `<text class="cdlab" x="${x}" y="${y}" text-anchor="middle">${esc(t)}</text>`)
+        .map(
+          ([x, y, t]) =>
+            `<text class="cdlab" ${p.fit ? 'data-fit="1" ' : ""}x="${x}" y="${y}" text-anchor="middle">${esc(t)}</text>`,
+        )
         .join(""),
   };
 }
@@ -754,8 +758,62 @@ const CODE_PIC = {
   count: codeCount,
   sikku: codeSikku,
   draw: codeDraw,
+  anim: codeAnim,
   web: codeWeb,
 };
+/* After a picture is on screen, its words are made to fit it: text marked data-fit is kept at 13 px on the screen
+   whatever its size; a label wider than the picture wraps onto more lines (and the picture grows to hold them).
+   Run again when the screen changes size. */
+function codeFitText(root = document) {
+  const NS = "http://www.w3.org/2000/svg";
+  root.querySelectorAll("svg.cdsvg").forEach((svg) => {
+    const vb = svg.viewBox.baseVal,
+      scale = svg.getBoundingClientRect().width / vb.width;
+    if (!scale) return;
+    svg.dataset.vh ??= vb.height;
+    vb.height = +svg.dataset.vh;
+    let extra = 0;
+    svg.querySelectorAll("text").forEach((t) => {
+      if (t.closest("[transform]")) return;
+      t.dataset.t ??= t.textContent;
+      t.textContent = t.dataset.t;
+      if (t.dataset.fit) t.style.fontSize = (13 / scale).toFixed(2) + "px";
+      const x = +t.getAttribute("x"),
+        y = +t.getAttribute("y"),
+        anchor = t.getAttribute("text-anchor") || "start",
+        room =
+          (anchor === "middle"
+            ? 2 * Math.min(x - vb.x, vb.x + vb.width - x)
+            : anchor === "end"
+              ? x - vb.x
+              : vb.x + vb.width - x) - 1;
+      if (t.getComputedTextLength() <= room) return;
+      const lines = [];
+      let cur = "";
+      t.dataset.t.split(" ").forEach((w) => {
+        t.textContent = cur ? cur + " " + w : w;
+        if (t.getComputedTextLength() > room && cur) {
+          lines.push(cur);
+          cur = w;
+        } else cur = t.textContent;
+      });
+      lines.push(cur);
+      const lh = parseFloat(getComputedStyle(t).fontSize) * 1.15;
+      t.textContent = "";
+      lines.forEach((l, i) => {
+        const r = document.createElementNS(NS, "tspan");
+        r.setAttribute("x", x);
+        r.setAttribute("dy", i ? lh : 0);
+        r.textContent = l;
+        t.append(r);
+      });
+      const w = t.getComputedTextLength();
+      if (w > room) t.style.fontSize = (parseFloat(getComputedStyle(t).fontSize) * (room / w)).toFixed(2) + "px";
+      extra = Math.max(extra, y + (lines.length - 1) * lh + lh * 0.4 - (vb.y + vb.height));
+    });
+    if (extra > 0) vb.height += extra;
+  });
+}
 function codePic(p, says) {
   if (!p) return "";
   const d = CODE_PIC[p.k](p),
@@ -886,6 +944,36 @@ const STREAMS = [
     about:
       "Tell stories in pictures: a book from one sheet, comic strips, characters, a flip book, and your own comic and picture book.",
   },
+  {
+    k: "clay",
+    name: "Clay",
+    about:
+      "Pots, lamps, tiles, toys and a whistle, shaped by hand from clay. What the clay is made of, how it dries, and the potters of India.",
+  },
+  {
+    k: "cloth",
+    name: "Cloth and colour",
+    about:
+      "Cords, braids, weaving, printing, dyes from the kitchen and thread you spin yourself: how cloth is made, and the people who make it.",
+  },
+  {
+    k: "boardgames",
+    name: "Make and play games",
+    about:
+      "Snakes and ladders, pallanguzhi, pachisi, dice and a chess you can fit on sixteen squares: make them, play them, and find out how chance and strategy work.",
+  },
+  {
+    k: "maps",
+    name: "Maps and place",
+    about:
+      "Maps of your room, your street and a river, a compass you make, and whose map it is: finding your way, and where things come from.",
+  },
+  {
+    k: "kinetic",
+    name: "Kinetic sculpture",
+    about:
+      "Art that moves: spinners, mobiles, rocking birds and a drawing machine, made from paper, string and things from home.",
+  },
 ];
 const strmAll = (k) => DATA.stream?.[k] || [];
 // the stream a thing to make belongs to
@@ -991,15 +1079,23 @@ function strmIdea(B) {
 }
 // one thing to make, opened: what it is, then every step with its picture, then what to try next
 function strmPage(B, o) {
-  const n = B.steps.length,
-    name = strmOf(B).name;
+  const n = B.steps.length;
   return `<section class="sec pagetop"><h1>${esc(B.name)}</h1><p class="strmtag"><b>Activity: you do and make this</b> · ${n} steps · Level ${B.level}</p></section>
    <section class="sec"><div class="card"><span class="eyebrow">What you need</span><p>${esc(B.need)}</p></div>${strmTrackCard(B)}
    <div class="card">${o.first}</div>${o.key}
    ${B.steps.map((s, i) => `<div class="card"><span class="eyebrow">Step ${i + 1} of ${n}</span>${o.steps[i]}<p>${esc(s.t)}</p></div>`).join("")}
+   ${strmBehind(B)}
    <div class="card r-you tint">${o.last}<p>${esc(B.after)}</p>${triedRow("make:" + B.id, B.name)}</div>
    ${strmIdea(B)}
-   <div class="row">${o.more || ""}<button class="btn soft" data-act="strmback">Back to all ${name.toLowerCase()}</button></div></section>`;
+   <div class="col">${o.more || ""}<button class="btn soft" data-act="strmback">Back to the list</button></div></section>`;
+}
+/* What is behind a thing to make (format: content/JOURNEYS.md): its day-by-day plan when the craft takes days, then the
+   science, maths, history and people inside it. Drawn with the blocks of a journey. */
+const STRM_BEHIND = { science: JNYB.know, maths: JNYB.math, history: JNYB.history, people: JNYB.people };
+function strmBehind(B) {
+  const days = B.plan || [];
+  return `${days.length ? `<div class="card"><span class="eyebrow">Over ${days.length} days</span><ol class="jnysteps">${days.map((d) => `<li><b>${esc(d.t)}</b> ${esc(d.text)}${d.wait ? `<br><span class="sm muted">${esc(d.wait)}</span>` : ""}</li>`).join("")}</ol></div>` : ""}
+   ${(B.behind || []).map((x) => `<div class="card jnyb">${STRM_BEHIND[x.kind]({ ...x, title: x.t })}</div>`).join("")}`;
 }
 // the five levels to choose from, in a stream and in Trivia
 const strmLevelBar = (lv) =>

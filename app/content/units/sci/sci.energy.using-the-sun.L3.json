@@ -32,7 +32,8 @@
    "perspectives": [],
    "one_view": "Satellites and ground instruments measure every day how much energy sunlight carries across empty space. What energy itself is has no final answer, and a later card says so.",
    "art": "The Sun on the left, the Earth on the right, and a band of light crossing the dark space between them, labelled '15 crore kilometres, about 8 minutes'.",
-   "context": "This card says what sunlight brings to the Earth, before we look at how people and other beings use it."
+   "context": "This card says what sunlight brings to the Earth, before we look at how people and other beings use it.",
+   "tier": "req"
   },
   {
    "concept": "How much energy arrives: about 1,000 watts on every square metre at noon",
@@ -46,7 +47,8 @@
    "perspectives": [],
    "one_view": "This is a measured value. It changes with the hour, the season, the place and the cloud, and scientists agree on how to measure it.",
    "art": "A chalk square one metre wide on a sunny terrace with 100 small bulbs drawn inside it and the label '1,000 watts at noon'.",
-   "context": "This card gives the starting amount for every solar cooker, heater and cell: about 1,000 watts of sunlight on each square metre at noon."
+   "context": "This card gives the starting amount for every solar cooker, heater and cell: about 1,000 watts of sunlight on each square metre at noon.",
+   "tier": "req"
   },
   {
    "concept": "People have used the Sun's heat and light directly for thousands of years",
@@ -68,7 +70,8 @@
     }
    ],
    "art": "A terrace with white vadam drying on a cloth, red chillies on a mat, clothes on a line, and a salt pan with white heaps in the distance.",
-   "context": "This card shows that using the Sun is old and everyday, before we meet the machines made for it."
+   "context": "This card shows that using the Sun is old and everyday, before we meet the machines made for it.",
+   "tier": "opt"
   },
   {
    "concept": "Sunlight turns into heat only where it is absorbed",
@@ -90,7 +93,8 @@
     }
    ],
    "art": "Two squares in sunlight: a black one with light arrows going in and wavy heat lines rising, and a foil one with the light arrows bouncing away.",
-   "context": "This card explains why some parts of a solar cooker are black and some are shiny."
+   "context": "This card explains why some parts of a solar cooker are black and some are shiny.",
+   "tier": "req"
   },
   {
    "concept": "A thing gets hotter only while heat comes in faster than it leaves",
@@ -104,7 +108,8 @@
    "perspectives": [],
    "one_view": "This is the measured behaviour of every warm thing, from a tumbler to a planet, and scientists agree on it. It follows from energy never being lost, only moved.",
    "art": "A tumbler drawn like a bucket with a tap marked 'sunlight in' and a hole marked 'heat out', and the water level steady between them.",
-   "context": "This card gives the one idea that explains every solar heater: compare the heat coming in with the heat going out."
+   "context": "This card gives the one idea that explains every solar heater: compare the heat coming in with the heat going out.",
+   "tier": "rec"
   },
   {
    "concept": "A solar box cooker does three jobs: it gathers sunlight, absorbs it and keeps the heat in",
@@ -118,7 +123,8 @@
    "perspectives": [],
    "one_view": "How a box cooker works is ordinary, tested physics. What scientists have argued about is exactly how the clear lid helps, and the next card gives that argument.",
    "art": "A cut-away drawing of a box cooker with four labels: foil flap 'sends in more light', clear lid 'lets light in, keeps warm air in', black pot 'turns light into heat', packed walls 'slow the heat leaving'.",
-   "context": "This card names the parts of a solar box cooker and the single job each part does."
+   "context": "This card names the parts of a solar box cooker and the single job each part does.",
+   "tier": "req"
   },
   {
    "concept": "What the clear lid really does: it mostly stops the warm air from escaping",
@@ -144,7 +150,8 @@
     }
    ],
    "art": "Two identical hot boxes in sunlight with thermometers reading almost the same, one labelled 'glass lid' and one labelled 'rock salt lid'.",
-   "context": "This card corrects a common textbook line about why a glass lid keeps a solar cooker hot."
+   "context": "This card corrects a common textbook line about why a glass lid keeps a solar cooker hot.",
+   "tier": "rec"
   },
   {
    "concept": "A dish cooker uses a curved mirror to bring a wide area of sunlight to one spot",
@@ -170,7 +177,8 @@
     }
    ],
    "art": "A bowl-shaped mirror seen from the side with five parallel rays of sunlight reflecting to one point, where a black pot sits.",
-   "context": "This card explains the second kind of solar cooker, which gathers more light where a box cooker keeps heat in."
+   "context": "This card explains the second kind of solar cooker, which gathers more light where a box cooker keeps heat in.",
+   "tier": "opt"
   },
   {
    "concept": "A solar cooker has real limits, and people disagree about how useful it is",
@@ -196,7 +204,8 @@
     }
    ],
    "art": "A box cooker on a terrace at noon with the family away at work, and the same terrace at night with the family eating by a stove.",
-   "context": "This card gives the honest limits of solar cooking and the open argument about how well it works in real homes."
+   "context": "This card gives the honest limits of solar cooking and the open argument about how well it works in real homes.",
+   "tier": "rec"
   },
   {
    "concept": "A solar water heater: black tubes under glass, with a wrapped tank above",
@@ -210,7 +219,8 @@
    "perspectives": [],
    "one_view": "A solar water heater is a built machine and how it works is not in dispute. It uses the same absorbing and heat-keeping as the box cooker.",
    "art": "A rooftop solar water heater in cut-away: slanted black tubes under glass, a wrapped tank above them, a cold pipe entering at the bottom and a hot pipe leaving at the top.",
-   "context": "This card explains the parts of a solar water heater and how each one helps heat the water or keep it hot."
+   "context": "This card explains the parts of a solar water heater and how each one helps heat the water or keep it hot.",
+   "tier": "rec"
   },
   {
    "concept": "Why the tank sits above the tubes: warm water rises without a pump",
@@ -224,7 +234,8 @@
    "perspectives": [],
    "one_view": "That warm water is lighter and rises is measured and agreed. The same movement happens in a pot of heating water, in the sea and in the air.",
    "art": "A loop of pipe with a tank at the top and slanted tubes below, red arrows of warm water going up into the tank and blue arrows of cold water coming down.",
-   "context": "This card explains how water moves through a solar water heater when nothing is pumping it."
+   "context": "This card explains how water moves through a solar water heater when nothing is pumping it.",
+   "tier": "rec"
   },
   {
    "concept": "A solar cell turns light straight into electricity, with no heating and no moving part",
@@ -238,7 +249,8 @@
    "perspectives": [],
    "one_view": "That a solar cell gives a current in light is a plain measured fact. How it does so is the subject of the next card.",
    "art": "A solar panel on a roof with a wire running to a lit bulb and a fan, and a close-up circle showing one dark blue cell with thin silver lines across it.",
-   "context": "This card says what a solar cell is and how it differs from the two solar heaters."
+   "context": "This card says what a solar cell is and how it differs from the two solar heaters.",
+   "tier": "req"
   },
   {
    "concept": "Inside a solar cell: each packet of light knocks one electron loose",
@@ -264,7 +276,8 @@
     }
    ],
    "art": "A cross-section of a solar cell with two layers, a photon arriving as a small yellow dot, an electron popping free, and an arrow showing electrons going out through a wire to a bulb and back.",
-   "context": "This card explains what happens inside a solar cell when light falls on it."
+   "context": "This card explains what happens inside a solar cell when light falls on it.",
+   "tier": "req"
   },
   {
    "concept": "A solar cell uses the light and not the heat, and it turns about one fifth of the light into electricity",
@@ -278,7 +291,8 @@
    "perspectives": [],
    "one_view": "These are measured values that panel makers and laboratories agree on. How far the share can rise is an open research question, listed with the open questions.",
    "art": "A bar showing 100 squares of sunlight landing on a panel: 20 coloured as electricity, a few bouncing off as reflected light, and the rest rising as wavy heat.",
-   "context": "This card shows that a solar cell and a solar cooker want opposite things from the same sunlight."
+   "context": "This card shows that a solar cell and a solar cooker want opposite things from the same sunlight.",
+   "tier": "req"
   },
   {
    "concept": "Solar electricity in India, and the problem of the night",
@@ -292,7 +306,8 @@
    "perspectives": [],
    "one_view": "These are facts about places and about daylight. Whether large solar parks are the right way to use sunlight is argued, and the card on costs gives that argument.",
    "art": "A map of India with three marked places, Bhadla, Kochi and Modhera, each with a small picture of solar panels, and a moon with a battery beside it.",
-   "context": "This card shows where solar cells are used on a large scale in India and why the night is a problem."
+   "context": "This card shows where solar cells are used on a large scale in India and why the night is a problem.",
+   "tier": "opt"
   },
   {
    "concept": "Living beings used sunlight first: basking bodies, bowl-shaped flowers and leaves",
@@ -318,7 +333,8 @@
     }
    ],
    "art": "A garden lizard side-on to the morning Sun on a wall, a butterfly with open wings on a leaf, and a bowl-shaped flower facing the Sun with a small fly sitting in its middle.",
-   "context": "This card shows that other living beings gather and use the Sun's heat and light, and did so long before people built machines for it."
+   "context": "This card shows that other living beings gather and use the Sun's heat and light, and did so long before people built machines for it.",
+   "tier": "opt"
   },
   {
    "concept": "Is solar energy clean and free? It has costs, and people disagree about who should bear them",
@@ -344,7 +360,8 @@
     }
    ],
    "art": "A wide solar park in a desert with a great Indian bustard flying near power lines on one side and a herder with goats on the other, and in a corner a house with panels on its roof.",
-   "context": "This card looks honestly at what solar energy costs, and at the people and other beings who pay for it."
+   "context": "This card looks honestly at what solar energy costs, and at the people and other beings who pay for it.",
+   "tier": "opt"
   },
   {
    "concept": "Where the Sun's energy comes from: hydrogen joining into helium",
@@ -370,7 +387,8 @@
     }
    ],
    "art": "A cut-away Sun with a bright centre where four small hydrogen dots join into one helium dot and a flash of light sets off outward.",
-   "context": "This card traces the energy in every solar cooker, heater and cell back to where it starts."
+   "context": "This card traces the energy in every solar cooker, heater and cell back to where it starts.",
+   "tier": "opt"
   },
   {
    "concept": "What is energy? Science can count it and cannot yet say what it is",
@@ -396,7 +414,11 @@
     }
    ],
    "art": "A child holding a hand in sunlight with a large question mark drawn in the beam, and small labels 'light', 'heat', 'electricity', 'movement' around it.",
-   "context": "This card says honestly that energy, the main word of this lesson, has no final definition in science."
+   "context": "This card says honestly that energy, the main word of this lesson, has no final definition in science.",
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   },
   {
    "concept": "The Sun as the life of the world: what old texts in India, Egypt and China said",
@@ -426,7 +448,8 @@
     }
    ],
    "art": "A rising Sun over a river with birds lifting off, and three small panels below: a honeycomb hanging from a beam, a carved Egyptian Sun disc with rays ending in hands, and a bronze bowl mirror lighting a wick.",
-   "context": "This card gives what old traditions said about the Sun as the source of life, and where today's science agrees and stops."
+   "context": "This card gives what old traditions said about the Sun as the source of life, and where today's science agrees and stops.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -3172,7 +3195,8 @@
    ],
    "a": 3,
    "why": "With no air between the walls, very little heat can pass through. The water stays hot. The tubes are made to hold heat, not to cool.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 19
   },
   {
    "t": "mcq",

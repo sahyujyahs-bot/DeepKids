@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "This is the working meaning of 'model' that scientists and school boards share. Later cards ask the harder question of how a model relates to what is real.",
    "art": "A real mountain range in the background and, on a table in front, a small clay model of the same mountains with a child's finger tracing a valley.",
-   "context": "This card says what a model is and why people need one."
+   "context": "This card says what a model is and why people need one.",
+   "tier": "req"
   },
   {
    "concept": "Every model leaves things out on purpose",
@@ -50,7 +51,8 @@
    "perspectives": [],
    "one_view": "That a model shows only some features is part of what the word means. Nobody disputes it.",
    "art": "A globe beside a list in two columns, 'shown' with land, sea and countries, and 'left out' with rain, people, smells and mountains you can feel.",
-   "context": "This card shows that leaving things out is how a model works, with the numbers for a classroom globe."
+   "context": "This card shows that leaving things out is how a model works, with the numbers for a classroom globe.",
+   "tier": "req"
   },
   {
    "concept": "Physical models are things you can hold and turn",
@@ -66,7 +68,8 @@
    "perspectives": [],
    "one_view": "This is a plain description of one type of model, and there is nothing in it for scientists to disagree about.",
    "art": "A table holding a globe, a giant plastic flower split in half, and a small wire model of the Sun, Earth and Moon.",
-   "context": "This card describes the first type of model in science: the physical model."
+   "context": "This card describes the first type of model in science: the physical model.",
+   "tier": "req"
   },
   {
    "concept": "A diagram is a simple drawing that explains",
@@ -82,7 +85,8 @@
    "perspectives": [],
    "one_view": "This is a plain description of the second type of model, the diagram, and it is not in dispute.",
    "art": "A labelled line diagram of a bean plant, with straight label lines and an arrow showing water moving up from the roots.",
-   "context": "This card describes the second type of model in science: the diagram."
+   "context": "This card describes the second type of model in science: the diagram.",
+   "tier": "req"
   },
   {
    "concept": "How a diagram is different from a picture",
@@ -109,7 +113,8 @@
     }
    ],
    "art": "A photograph-style drawing of a hibiscus with an ant and a shadow on the left, and a clean labelled diagram of the same flower on the right.",
-   "context": "This card sets a picture and a diagram side by side and says what each is good for."
+   "context": "This card sets a picture and a diagram side by side and says what each is good for.",
+   "tier": "rec"
   },
   {
    "concept": "A map is a diagram of a place, and a flat map must stretch something",
@@ -144,7 +149,8 @@
     }
    ],
    "art": "An orange with a face of continents drawn on it, beside its peel flattened and torn, beside a rectangular world map with Greenland drawn huge.",
-   "context": "This card shows that a map is a model too. Even a trusted map bends the truth in one way to keep it in another."
+   "context": "This card shows that a map is a model too. Even a trusted map bends the truth in one way to keep it in another.",
+   "tier": "rec"
   },
   {
    "concept": "Some models are made of numbers and run inside computers",
@@ -159,7 +165,8 @@
    "perspectives": [],
    "one_view": "That such models exist and how they are built is plain fact. How far to trust any one of them is taken up in the card about models being true or useful.",
    "art": "A map of India covered by a grid of boxes, each holding a small arrow and a number, with a swirl of cloud over the Bay of Bengal.",
-   "context": "This card adds a third type of model, the kind made of numbers, with an Indian example of what it can do."
+   "context": "This card adds a third type of model, the kind made of numbers, with an Indian example of what it can do.",
+   "tier": "opt"
   },
   {
    "concept": "A model in words: 'this is like that'",
@@ -186,7 +193,8 @@
     }
    ],
    "art": "A heart drawn on the left and a hand pump at a village well on the right, with a ribbon between them marked 'like, in one way'.",
-   "context": "This card shows that a comparison is a model made of words, and that Indian philosophers studied it as a way of knowing."
+   "context": "This card shows that a comparison is a model made of words, and that Indian philosophers studied it as a way of knowing.",
+   "tier": "opt"
   },
   {
    "concept": "We use a model to explain what we see",
@@ -201,7 +209,8 @@
    "perspectives": [],
    "one_view": "Using a model to explain is a method that every science uses. The debates are about particular models, which later cards give.",
    "art": "A dark room with a torch shining on a ball held by a child, half the ball lit, and a pen dot on the edge of the light.",
-   "context": "This card shows the first job of a model: explaining something you have seen."
+   "context": "This card shows the first job of a model: explaining something you have seen.",
+   "tier": "opt"
   },
   {
    "concept": "A good model also predicts, and a prediction can show the model is wrong",
@@ -216,7 +225,8 @@
    "perspectives": [],
    "one_view": "That a model should be tested by its predictions is the shared rule of working scientists.",
    "art": "A tilted ball lit by a torch, with a small figure standing at the top of the ball in the light, and a dotted circle showing the figure staying lit as the ball turns.",
-   "context": "This card shows the second job of a model, predicting, which is how a model is tested."
+   "context": "This card shows the second job of a model, predicting, which is how a model is tested.",
+   "tier": "req"
   },
   {
    "concept": "One thing can have many models, each good for one job",
@@ -244,7 +254,8 @@
     }
    ],
    "art": "A straight-line metro map with coloured lines and round stations beside a street map of the same city with the wiggly true track drawn in.",
-   "context": "This card pushes against the idea that there is one correct model of each thing."
+   "context": "This card pushes against the idea that there is one correct model of each thing.",
+   "tier": "req"
   },
   {
    "concept": "Scale: when a model cannot be drawn to true size",
@@ -258,7 +269,8 @@
    "perspectives": [],
    "one_view": "These sizes and distances are measured, and the arithmetic of scaling them is not in dispute.",
    "art": "A football at one end of a long school corridor and, far down the corridor, a child crouching to point at a mustard seed on the floor.",
-   "context": "This card gives the numbers that show why some diagrams cannot be true to scale, and why they should say so."
+   "context": "This card gives the numbers that show why some diagrams cannot be true to scale, and why they should say so.",
+   "tier": "opt"
   },
   {
    "concept": "A wrong model can still predict well: the Earth-centred sky",
@@ -284,7 +296,8 @@
     }
    ],
    "art": "Two sky models side by side: one with the Earth at the centre and planets on small circles riding on big circles, and one with the Sun at the centre and plain oval paths.",
-   "context": "This card shows that predicting well is not the same as being right about what is really there."
+   "context": "This card shows that predicting well is not the same as being right about what is really there.",
+   "tier": "rec"
   },
   {
    "concept": "Models change when new evidence arrives: the atom",
@@ -310,7 +323,8 @@
     }
    ],
    "art": "Four small drawings in a row with dates: a solid ball (1803), a ball with dots in it (1904), a tiny centre with empty space around it (1911) and a fuzzy cloud (1926).",
-   "context": "This card follows one model through its changes, to show that changing a model is how science is supposed to work."
+   "context": "This card follows one model through its changes, to show that changing a model is how science is supposed to work.",
+   "tier": "rec"
   },
   {
    "concept": "A diagram can be wrong and still be copied for years",
@@ -324,7 +338,8 @@
    "perspectives": [],
    "one_view": "The tongue map has been tested and found wrong, and taste scientists agree. The card is about a risk that belongs to all diagrams.",
    "art": "An old textbook-style tongue with four coloured zones and a large red cross over it, beside a tongue covered evenly with small dots.",
-   "context": "This card warns that a clean diagram can carry a mistake, and tells of the woman who checked."
+   "context": "This card warns that a clean diagram can carry a mistake, and tells of the woman who checked.",
+   "tier": "opt"
   },
   {
    "concept": "Engineers test models before they build the real thing",
@@ -340,7 +355,8 @@
    "perspectives": [],
    "one_view": "This is how engineering is done everywhere, and it is described here as plain fact.",
    "art": "A small model aeroplane on a stand inside a clear tunnel with streamers of smoke flowing over its wings, and an engineer taking notes.",
-   "context": "This card shows how models are used in engineering to try an idea safely."
+   "context": "This card shows how models are used in engineering to try an idea safely.",
+   "tier": "rec"
   },
   {
    "concept": "Other living beings use models too",
@@ -366,7 +382,8 @@
     }
    ],
    "art": "A honeycomb seen from the front with one bee tracing a figure-of-eight, an arrow along her straight run, and a small Sun and flower drawn to show the matching angle outside.",
-   "context": "This card shows that making and reading a model is not something only people do."
+   "context": "This card shows that making and reading a model is not something only people do.",
+   "tier": "opt"
   },
   {
    "concept": "Is a good model true, or only useful?",
@@ -396,7 +413,8 @@
     }
    ],
    "art": "A scientist holding up a paper map in front of a real landscape, with the edges of the map lining up with the hills in some places and not in others.",
-   "context": "This card gives the open argument about what a successful model tells us about the real world."
+   "context": "This card gives the open argument about what a successful model tells us about the real world.",
+   "tier": "rec"
   },
   {
    "concept": "The world you see may be a model that your body builds",
@@ -423,7 +441,8 @@
     }
    ],
    "art": "A side view of an eye with the blind spot marked, and beside it a card with a cross and a dot for the blind-spot test.",
-   "context": "This card turns the idea of a model on the child's own seeing, and says plainly where science runs out."
+   "context": "This card turns the idea of a model on the child's own seeing, and says plainly where science runs out.",
+   "tier": "opt"
   },
   {
    "concept": "Three questions to ask of any model",
@@ -438,7 +457,8 @@
    "perspectives": [],
    "one_view": "These questions are a working method gathered from the earlier cards, and they carry no dispute of their own.",
    "art": "A magnifying glass held over a globe, with three speech bubbles: 'shows?', 'leaves out?' and 'breaks where?'.",
-   "context": "This card gives a short method for judging any model you meet."
+   "context": "This card gives a short method for judging any model you meet.",
+   "tier": "opt"
   }
  ],
  "agreed": [

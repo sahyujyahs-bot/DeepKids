@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "This is the working definition used by doctors and scientists everywhere. Whether the germ alone is the cause is argued in a later card.",
    "art": "Two children side by side, one with a bandaged knee and one sneezing, with a small arrow from the sneeze towards a third child.",
-   "context": "This card says what makes a disease infectious, so that the rest of the lesson can ask how such diseases are met with medicines."
+   "context": "This card says what makes a disease infectious, so that the rest of the lesson can ask how such diseases are met with medicines.",
+   "tier": "req"
   },
   {
    "concept": "Between catching a germ and feeling ill there is a quiet time, while the germs multiply",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "Incubation periods are measured by tracing when people met the germ and when they fell ill, and are well established for common diseases.",
    "art": "A calendar strip of seven days with a tiny dot on day one doubling each day, and a sneezing face appearing only on day three.",
-   "context": "This card explains the hidden first days of an infection, which is why germs spread before anyone feels ill."
+   "context": "This card explains the hidden first days of an infection, which is why germs spread before anyone feels ill.",
+   "tier": "req"
   },
   {
    "concept": "Whose idea is the cough? Some signs of illness help the body, and some help the germ",
@@ -72,7 +74,8 @@
     }
    ],
    "art": "A coughing child with two arrows from the cough: one arrow sweeping germs out of the chest, the other carrying germs towards another person.",
-   "context": "This card looks closely at the signs of an illness and asks which ones belong to the body's defence."
+   "context": "This card looks closely at the signs of an illness and asks which ones belong to the body's defence.",
+   "tier": "opt"
   },
   {
    "concept": "Four kinds of germ need four kinds of medicine",
@@ -87,7 +90,8 @@
    "perspectives": [],
    "one_view": "The match between the kind of germ and the kind of medicine is agreed and is the basis of prescribing everywhere.",
    "art": "Four doors, each with a different germ drawn on it, and four different keys, each fitting only one door.",
-   "context": "This card explains why there is no single 'germ medicine', and why the kind of germ decides the medicine."
+   "context": "This card explains why there is no single 'germ medicine', and why the kind of germ decides the medicine.",
+   "tier": "req"
   },
   {
    "concept": "Some medicines remove the cause, and others ease the illness while the body does the rest",
@@ -102,7 +106,8 @@
    "perspectives": [],
    "one_view": "The difference between treating a cause and easing a symptom is agreed. Which one a person needs is for a doctor to decide.",
    "art": "A house in the rain with one figure mending a roof tile and another mopping the floor inside.",
-   "context": "This card separates two jobs that medicines do, so that 'the medicine worked' is not taken to mean 'the germ is gone'."
+   "context": "This card separates two jobs that medicines do, so that 'the medicine worked' is not taken to mean 'the germ is gone'.",
+   "tier": "req"
   },
   {
    "concept": "The medicine that is sugar, salt and water: how oral rehydration solution was found in Bengal",
@@ -125,7 +130,8 @@
     }
    ],
    "art": "A camp tent with a large drum of water, a woman stirring it, and families holding cups, with rows of mats behind.",
-   "context": "This card tells how one of the world's most life-saving medicines was found, and who was slow to be credited."
+   "context": "This card tells how one of the world's most life-saving medicines was found, and who was slow to be credited.",
+   "tier": "rec"
   },
   {
    "concept": "Upendranath Brahmachari and kala-azar: a medicine made in a small Calcutta laboratory",
@@ -139,7 +145,8 @@
    "perspectives": [],
    "one_view": "Brahmachari's discovery and its effect are well recorded. Why the prize went elsewhere is not known, and historians only guess.",
    "art": "A doctor in a small plain room with a few flasks on a wooden table and a kerosene lamp, with a village in the window behind.",
-   "context": "This card credits an Indian scientist whose medicine saved lakhs of lives and who is missing from most textbooks."
+   "context": "This card credits an Indian scientist whose medicine saved lakhs of lives and who is missing from most textbooks.",
+   "tier": "opt"
   },
   {
    "concept": "Tu Youyou read a 1,600-year-old book, kept the heat away, and found a malaria medicine",
@@ -165,7 +172,8 @@
     }
    ],
    "art": "A woman scientist holding an open old book in one hand and a sprig of a feathery green plant in the other, with a cold flask on the bench.",
-   "context": "This card shows an old remedy becoming a tested medicine, and that heat can destroy a medicine, which the Fading Strip Test explores."
+   "context": "This card shows an old remedy becoming a tested medicine, and that heat can destroy a medicine, which the Fading Strip Test explores.",
+   "tier": "opt"
   },
   {
    "concept": "Penicillin needed many hands, and the best-known name did only the first step",
@@ -187,7 +195,8 @@
     }
    ],
    "art": "A long table with a line of people passing a flask along: a man at a dish of mould, a team with milk churns, a woman holding a melon, and a nurse at the end.",
-   "context": "This card shows that a medicine is the work of many people, most of whom are left out when the story is told."
+   "context": "This card shows that a medicine is the work of many people, most of whom are left out when the story is told.",
+   "tier": "rec"
   },
   {
    "concept": "Who gets a medicine made for them? Diseases of poor regions are studied least",
@@ -214,7 +223,8 @@
     }
    ],
    "art": "Two shelves: one crowded with medicine boxes under a sign showing coins, the other nearly empty under a map of villages.",
-   "context": "This card asks who decides which diseases get medicines, and shows India's part in making medicines affordable."
+   "context": "This card asks who decides which diseases get medicines, and shows India's part in making medicines affordable.",
+   "tier": "opt"
   },
   {
    "concept": "Every line on a medicine label has a job",
@@ -229,7 +239,8 @@
    "perspectives": [],
    "one_view": "Label rules are set by law, in India under the Drugs and Cosmetics Rules. The details differ a little between countries.",
    "art": "The back of a tablet strip drawn large, with arrows naming the generic name, brand name, 500 mg, batch number, Mfg date, Exp date, storage line and a red line.",
-   "context": "This card teaches how to read a medicine label, which is the first step in using any medicine safely."
+   "context": "This card teaches how to read a medicine label, which is the first step in using any medicine safely.",
+   "tier": "req"
   },
   {
    "concept": "Why medicines expire: light, heat and damp break the molecules",
@@ -252,7 +263,8 @@
     }
    ],
    "art": "A tablet drawn as a chain of beads, with a sunbeam, a flame and a water drop each snapping a link, and beside it a brown bottle and a foil strip.",
-   "context": "This card explains the science behind the expiry date and the storage line, which the Fading Strip Test lets you see."
+   "context": "This card explains the science behind the expiry date and the storage line, which the Fading Strip Test lets you see.",
+   "tier": "rec"
   },
   {
    "concept": "Rules for using medicines safely, with the reason for each",
@@ -267,7 +279,8 @@
    "perspectives": [],
    "one_view": "These rules are the same in the guidance of doctors, pharmacists and health agencies across the world.",
    "art": "A high shelf with a closed medicine box, a grown-up measuring syrup in a marked cap at eye level, and a kitchen spoon crossed out beside it.",
-   "context": "This card gives the safety rules and the reason for each, so that they make sense and are not just orders."
+   "context": "This card gives the safety rules and the reason for each, so that they make sense and are not just orders.",
+   "tier": "req"
   },
   {
    "concept": "A medicine can be fake or poorly made, and the system that checks them can fail",
@@ -281,7 +294,8 @@
    "perspectives": [],
    "one_view": "That fake and poor-quality medicines exist is measured by testing samples. The exact share is uncertain, because only a small part of what is sold is ever tested.",
    "art": "Two identical-looking tablet strips side by side, one with a tick and a bill beside it, the other with a question mark and no bill.",
-   "context": "This card explains why where you buy a medicine matters, and credits a woman who fought fake medicines."
+   "context": "This card explains why where you buy a medicine matters, and credits a woman who fought fake medicines.",
+   "tier": "opt"
   },
   {
    "concept": "Some infectious diseases have been ended for good, and only certain diseases can be",
@@ -296,7 +310,8 @@
    "perspectives": [],
    "one_view": "The dates and the reasons are well documented. Whether polio or malaria can be fully ended is still being argued by health planners.",
    "art": "A world map with two crossed-out symbols, one for smallpox and one for a cattle disease, and a health worker at a village doorway giving drops to a small child.",
-   "context": "This card shows the greatest success against infectious disease, and explains why it cannot be repeated for every germ."
+   "context": "This card shows the greatest success against infectious disease, and explains why it cannot be repeated for every germ.",
+   "tier": "rec"
   },
   {
    "concept": "Germs cross between animals, including humans, in both directions",
@@ -319,7 +334,8 @@
     }
    ],
    "art": "A forest edge in the Western Ghats with a monkey, a tick on a leaf, a villager collecting firewood and a vet and a doctor talking together.",
-   "context": "This card places human illness among the illnesses of all animals, with an example from Karnataka."
+   "context": "This card places human illness among the illnesses of all animals, with an example from Karnataka.",
+   "tier": "opt"
   },
   {
    "concept": "Is the germ the whole cause? A scientist drank cholera germs to argue that it is not",
@@ -345,7 +361,8 @@
     }
    ],
    "art": "An elderly man in an old-fashioned coat lifting a small flask to his lips, with a worried assistant behind him.",
-   "context": "This card tells of a famous argument about cause, and shows that a wrong side of a debate can still hold a true point."
+   "context": "This card tells of a famous argument about cause, and shows that a wrong side of a debate can still hold a true point.",
+   "tier": "opt"
   },
   {
    "concept": "Before germs were seen: bad air, the balance of the body, and old Indian ideas about catching illness",
@@ -372,7 +389,8 @@
     }
    ],
    "art": "A physician of long ago seated on a mat examining a patient's wrist, with a palm-leaf manuscript open beside them and a window showing a village pond.",
-   "context": "This card shows how people understood infection before germs could be seen, with India's own texts first."
+   "context": "This card shows how people understood infection before germs could be seen, with India's own texts first.",
+   "tier": "opt"
   },
   {
    "concept": "What counts as 'health' or 'disease'? Science has no final definition of either word",
@@ -398,7 +416,8 @@
     }
    ],
    "art": "A long line drawn across the page with 'well' at one end and 'ill' at the other, and several people standing at different points along it.",
-   "context": "This card admits that the two main words of the lesson are not settled, and invites the reader to question them."
+   "context": "This card admits that the two main words of the lesson are not settled, and invites the reader to question them.",
+   "tier": "opt"
   }
  ],
  "agreed": [

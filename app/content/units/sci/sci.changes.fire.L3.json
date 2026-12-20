@@ -156,7 +156,8 @@
    ],
    "perspectives": [],
    "art": "A log burning in a small fire, with arrows showing oxygen going in and carbon dioxide, water vapour, heat and light coming out, and a small heap of ash below.",
-   "context": "This card says what fire is: a fast change in which a fuel joins with oxygen."
+   "context": "This card says what fire is: a fast change in which a fuel joins with oxygen.",
+   "tier": "req"
   },
   {
    "concept": "The fire triangle: fuel, oxygen and heat",
@@ -170,7 +171,8 @@
    ],
    "perspectives": [],
    "art": "A big triangle drawn on a notebook page, with a candle for fuel on one side, wavy lines of air for oxygen on another, and a red heat sign on the third.",
-   "context": "This card is about the three things every fire needs at the same time."
+   "context": "This card is about the three things every fire needs at the same time.",
+   "tier": "req"
   },
   {
    "concept": "A flame burns gas",
@@ -184,7 +186,8 @@
    ],
    "perspectives": [],
    "art": "A cut-away drawing of a candle: a pool of melted wax around the wick, arrows showing wax climbing the wick, and the wax turning into a faint gas just below the flame.",
-   "context": "In The Jumping Flame, a flame ran down the white smoke of a blown-out candle to the wick. This card explains what was burning."
+   "context": "In The Jumping Flame, a flame ran down the white smoke of a blown-out candle to the wick. This card explains what was burning.",
+   "tier": "req"
   },
   {
    "concept": "Why a flame keeps going on its own",
@@ -198,7 +201,8 @@
    ],
    "perspectives": [],
    "art": "A circle of arrows around a candle flame: heat goes down to melt the wax, melted wax goes up the wick, wax turns to gas, the gas burns and makes heat.",
-   "context": "This card explains why a candle needs a match only once."
+   "context": "This card explains why a candle needs a match only once.",
+   "tier": "req"
   },
   {
    "concept": "How to put a fire out",
@@ -212,7 +216,8 @@
    ],
    "perspectives": [],
    "art": "Three small pictures side by side: a tap of water over burning paper, a lid on a kadai, and a hand turning off a gas regulator, each labelled heat, oxygen or fuel.",
-   "context": "This card shows how each way of putting out a fire works."
+   "context": "This card shows how each way of putting out a fire works.",
+   "tier": "req"
   },
   {
    "concept": "Flame colours",
@@ -226,7 +231,8 @@
    ],
    "perspectives": [],
    "art": "A yellow candle flame next to a blue gas stove ring, with a magnified circle showing tiny glowing soot specks in the candle flame.",
-   "context": "This card explains why a candle flame is yellow but a gas stove flame is blue."
+   "context": "This card explains why a candle flame is yellow but a gas stove flame is blue.",
+   "tier": "opt"
   },
   {
    "concept": "How a safety match lights",
@@ -240,7 +246,8 @@
    ],
    "perspectives": [],
    "art": "A close-up of a matchstick being struck on the brown strip of a matchbox, a tiny flash at the head.",
-   "context": "This card explains how a match gets its first heat."
+   "context": "This card explains how a match gets its first heat.",
+   "tier": "opt"
   },
   {
    "concept": "How people learned to use fire",
@@ -267,7 +274,8 @@
     }
    ],
    "art": "Early people sitting round a small fire at the mouth of a cave at night, one carrying a glowing ember on a piece of bark.",
-   "context": "This card is about how people first used fire, and what scientists still argue about."
+   "context": "This card is about how people first used fire, and what scientists still argue about.",
+   "tier": "rec"
   },
   {
    "concept": "Did cooking change our bodies?",
@@ -290,7 +298,8 @@
     }
    ],
    "art": "A boiled potato squashed under a spoon next to a hard raw potato, and a chimpanzee chewing a leaf.",
-   "context": "This card is about a debate: did learning to cook change how human bodies grew?"
+   "context": "This card is about a debate: did learning to cook change how human bodies grew?",
+   "tier": "opt"
   },
   {
    "concept": "Davy's lamp: cooling stops a flame",
@@ -304,7 +313,8 @@
    ],
    "perspectives": [],
    "art": "An old brass miner's lamp with a small flame inside a tall cylinder of fine wire mesh, and a blue tint around the flame.",
-   "context": "This card explains how a metal mesh can stop a flame, and how Davy used it."
+   "context": "This card explains how a metal mesh can stop a flame, and how Davy used it.",
+   "tier": "rec"
   },
   {
    "concept": "Fire safety at home",
@@ -318,7 +328,8 @@
    ],
    "perspectives": [],
    "art": "A safe kitchen: a grown-up cooking with her davani tied back, the matchbox on a high shelf, a pooja lamp on a steel plate far from a curtain, and 101 written on a note on the fridge.",
-   "context": "This card gives the fire safety rules for a home, and the reason behind each one."
+   "context": "This card gives the fire safety rules for a home, and the reason behind each one.",
+   "tier": "rec"
   },
   {
    "concept": "Getting out in a fire: the fire drill",
@@ -331,7 +342,8 @@
     "A family picks the gate of the building, or the neem tree across the road, as their meeting place."
    ],
    "perspectives": [],
-   "art": "A class of children walking in a line out of a school door while a teacher counts them in the playground, one child at the back crawling low under a thin grey cloud."
+   "art": "A class of children walking in a line out of a school door while a teacher counts them in the playground, one child at the back crawling low under a thin grey cloud.",
+   "tier": "rec"
   },
   {
    "concept": "Staying safe in any practical work",
@@ -345,7 +357,11 @@
     "After a candle test: blow out the flame, wipe the wax, put the matches back with a grown-up."
    ],
    "perspectives": [],
-   "art": "A neat table with a candle on a steel plate, a bowl of water, a pair of scissors with the handle turned towards a child, and a girl with her hair tied back."
+   "art": "A neat table with a candle on a steel plate, a bowl of water, a pair of scissors with the handle turned towards a child, and a girl with her hair tied back.",
+   "tier": "opt",
+   "quiz": [
+    15
+   ]
   }
  ],
  "agreed": [
@@ -2117,7 +2133,8 @@
    ],
    "a": 0,
    "why": "Hot water can scald, so go slowly, keep your hands free for the cup, and let a grown-up pour. Running and carrying two things are how spills happen.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 13
   }
  ],
  "worksheets": [

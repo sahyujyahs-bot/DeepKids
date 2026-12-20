@@ -1,0 +1,30 @@
+{
+  "sci.plants.plant-parts": [
+    {
+      "id": "whole-plant",
+      "title": "Meet a whole plant",
+      "why": "Turn a tomato plant, tap its roots, stem, leaves, flower, fruit and seeds, and slice the stem to see the tubes for water and sugar."
+    }
+  ],
+  "sci.plants.flower-parts-and-sexes": [
+    {
+      "id": "flower-parts",
+      "title": "Take a flower apart",
+      "why": "Cut a flower open, tap each part for its job, and switch between flowers with both parts and flowers with only one kind."
+    }
+  ],
+  "sci.seeds-and-life-cycles.pollination": [
+    {
+      "id": "pollination-journey",
+      "title": "A bee, a pollen grain and a seed",
+      "why": "Follow a bee carrying pollen between flowers, then slide through time as a pollen tube grows and a seed and fruit form."
+    }
+  ],
+  "sci.seeds-and-life-cycles.seeds-and-germination": [
+    {
+      "id": "seed-wakes-up",
+      "title": "A bean seed wakes up",
+      "why": "Slide through the days as a bean sprouts root first, and take away water, warmth or air to see why it does not."
+    }
+  ]
+}

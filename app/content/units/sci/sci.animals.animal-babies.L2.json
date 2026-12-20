@@ -78,7 +78,8 @@
     "A tadpole grows legs and becomes a frog."
    ],
    "perspectives": [],
-   "art": "A row of human stages: a baby lying down, a toddler walking, a child of 7, a teenager, an adult and a grandmother."
+   "art": "A row of human stages: a baby lying down, a toddler walking, a child of 7, a teenager, an adult and a grandmother.",
+   "tier": "req"
   },
   {
    "concept": "Born ready, or born needing care",
@@ -91,7 +92,8 @@
     "A kitten, a puppy, a sparrow chick, a crow chick, a baby mouse and a human baby are all born needing care."
    ],
    "perspectives": [],
-   "art": "Two groups: on the left a calf standing and a chick pecking, on the right a bare sparrow chick in a nest and a human baby in a cradle."
+   "art": "Two groups: on the left a calf standing and a chick pecking, on the right a bare sparrow chick in a nest and a human baby in a cradle.",
+   "tier": "req"
   },
   {
    "concept": "How young animals are cared for",
@@ -106,7 +108,8 @@
     "A grandmother feeds a baby ragi porridge."
    ],
    "perspectives": [],
-   "art": "A langur mother sitting on a temple wall while another female langur holds her baby, and a third langur reaches out to the baby."
+   "art": "A langur mother sitting on a temple wall while another female langur holds her baby, and a third langur reaches out to the baby.",
+   "tier": "rec"
   },
   {
    "concept": "Babies help their own care",
@@ -121,7 +124,8 @@
     "A baby langur clings to fur."
    ],
    "perspectives": [],
-   "art": "A grandmother holding a smiling baby who is gripping her finger tightly."
+   "art": "A grandmother holding a smiling baby who is gripping her finger tightly.",
+   "tier": "rec"
   },
   {
    "concept": "Why are chick mouths so bright?",
@@ -143,7 +147,8 @@
      "explanation": "The colour of the mouth tells the parent something about the chick, such as how hungry or how healthy they are. In some of these birds, parents feed chicks with redder mouths more."
     }
    ],
-   "art": "Two nests side by side: a dark hole in a wall with chicks showing yellow-edged mouths, and an open stick nest in a tree with crow chicks showing red mouths."
+   "art": "Two nests side by side: a dark hole in a wall with chicks showing yellow-edged mouths, and an open stick nest in a tree with crow chicks showing red mouths.",
+   "tier": "rec"
   }
  ],
  "agreed": [

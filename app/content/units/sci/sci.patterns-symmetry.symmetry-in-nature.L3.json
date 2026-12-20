@@ -134,7 +134,8 @@
    ],
    "perspectives": [],
    "art": "Four boxes: a butterfly with one dotted line, the letter S with a half-turn arrow, a square kolam with both, and a hand with a question mark.",
-   "context": "This card explains the two kinds of symmetry you test in this lesson: the fold test and the turn test."
+   "context": "This card explains the two kinds of symmetry you test in this lesson: the fold test and the turn test.",
+   "tier": "req"
   },
   {
    "concept": "Counting rotational symmetry: the order",
@@ -149,7 +150,8 @@
    ],
    "perspectives": [],
    "art": "A paper star with a bindi on one point, shown five times as it turns, with the numbers 1 to 5.",
-   "context": "This card shows how to count rotational symmetry. You need it for the turn test and the fruit experiment."
+   "context": "This card shows how to count rotational symmetry. You need it for the turn test and the fruit experiment.",
+   "tier": "req"
   },
   {
    "concept": "Why bubbles in a raft become six-sided",
@@ -163,7 +165,8 @@
    ],
    "perspectives": [],
    "art": "A plate of squashed bubbles seen from above: neat hexagons in the middle, lopsided cells at the edge, and one meeting point circled to show three walls.",
-   "context": "This card explains what you saw in the bubble raft experiment. Do the experiment first, then read this."
+   "context": "This card explains what you saw in the bubble raft experiment. Do the experiment first, then read this.",
+   "tier": "req"
   },
   {
    "concept": "Why a snowflake has six matching arms",
@@ -177,7 +180,8 @@
    ],
    "perspectives": [],
    "art": "One snowflake falling through bands of air drawn in different colours, with all six arms growing the same branch at the same band.",
-   "context": "This card explains why a snowflake has six matching arms. In most of India, you will meet snowflakes only in pictures or in the hills."
+   "context": "This card explains why a snowflake has six matching arms. In most of India, you will meet snowflakes only in pictures or in the hills.",
+   "tier": "rec"
   },
   {
    "concept": "Why many flowers are symmetrical",
@@ -200,7 +204,8 @@
     }
    ],
    "art": "A bee landing on the lower lip of a tulsi flower, next to a round hibiscus flower with a bee coming in from the side.",
-   "context": "This card is about why flowers have even shapes. It starts with the plant's own problem: she needs bees to visit."
+   "context": "This card is about why flowers have even shapes. It starts with the plant's own problem: she needs bees to visit.",
+   "tier": "rec"
   },
   {
    "concept": "Why animals that move have a left side and a right side",
@@ -214,7 +219,8 @@
    ],
    "perspectives": [],
    "art": "A fish swimming forward with a dotted line along her middle, and a jellyfish from above with spoke lines.",
-   "context": "This card explains why most animals have a left and a right side that match."
+   "context": "This card explains why most animals have a left and a right side that match.",
+   "tier": "rec"
   },
   {
    "concept": "Nothing in nature is perfectly even",
@@ -228,7 +234,8 @@
    ],
    "perspectives": [],
    "art": "A potted plant on a windowsill leaning towards the window, with more leaves on the light side.",
-   "context": "This card is about where symmetry breaks, and what that tells you."
+   "context": "This card is about where symmetry breaks, and what that tells you.",
+   "tier": "rec"
   },
   {
    "concept": "Symmetry in kolams and rangolis",
@@ -242,7 +249,8 @@
    ],
    "perspectives": [],
    "art": "Four stages of a kolam being drawn: dots, one quarter, two quarters, all four quarters.",
-   "context": "This card shows how people make symmetrical art by flipping and turning one part."
+   "context": "This card shows how people make symmetrical art by flipping and turning one part.",
+   "tier": "rec"
   }
  ],
  "agreed": [

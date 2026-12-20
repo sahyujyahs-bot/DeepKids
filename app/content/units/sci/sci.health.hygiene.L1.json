@@ -72,7 +72,8 @@
    ],
    "perspectives": [],
    "context": "This card says why we wash our hands, and when.",
-   "art": "Six small pictures of hands being washed: palms together, backs of the hands, between the fingers, backs of the fingers, thumbs, and fingertips rubbing in a palm."
+   "art": "Six small pictures of hands being washed: palms together, backs of the hands, between the fingers, backs of the fingers, thumbs, and fingertips rubbing in a palm.",
+   "tier": "req"
   },
   {
    "concept": "What lives in your mouth, and why we brush",
@@ -86,7 +87,8 @@
    ],
    "perspectives": [],
    "context": "This card is about the tiny living beings in our mouths, and why we brush our teeth. It goes with the biscuit test.",
-   "art": "A big friendly drawing of a back tooth with grooves, a few crumbs in the grooves, tiny round bacteria beside them, and a toothbrush coming in."
+   "art": "A big friendly drawing of a back tooth with grooves, a few crumbs in the grooves, tiny round bacteria beside them, and a toothbrush coming in.",
+   "tier": "req"
   },
   {
    "concept": "Why we take a bath",
@@ -100,7 +102,8 @@
    ],
    "perspectives": [],
    "context": "This card says why we take a bath. It goes with the white cloth test.",
-   "art": "A child pouring a mug of water from a bucket over their shoulders in a bathroom, with soap on a dish nearby."
+   "art": "A child pouring a mug of water from a bucket over their shoulders in a bathroom, with soap on a dish nearby.",
+   "tier": "rec"
   },
   {
    "concept": "Clean clothes, washed and dried well",
@@ -114,7 +117,8 @@
    ],
    "perspectives": [],
    "context": "This card says how to wash and dry clothes, so they stay clean and fresh.",
-   "art": "A child hanging a small white shirt on a balcony line in the sun, with a bucket of soapy water beside them."
+   "art": "A child hanging a small white shirt on a balcony line in the sun, with a bucket of soapy water beside them.",
+   "tier": "rec"
   },
   {
    "concept": "Are the tiny beings on us friends or enemies?",
@@ -140,7 +144,8 @@
     }
    ],
    "context": "This card asks whether the tiny living beings on our bodies are friends or enemies. Scientists see it in different ways.",
-   "art": "A child's smiling face with a magnifying circle on the cheek and one on a tooth, each showing many small, friendly round beings and one or two spiky ones."
+   "art": "A child's smiling face with a magnifying circle on the cheek and one on a tooth, each showing many small, friendly round beings and one or two spiky ones.",
+   "tier": "rec"
   },
   {
    "concept": "Humans and other animals keep clean",
@@ -154,7 +159,8 @@
    ],
    "perspectives": [],
    "context": "This card says that many animals, humans among them, keep their bodies clean.",
-   "art": "Five small pictures in a row: a cat licking her paw, a crow splashing in a dish of water, a sparrow in a dust bath, an elephant spraying water, and a child brushing their teeth."
+   "art": "Five small pictures in a row: a cat licking her paw, a crow splashing in a dish of water, a sparrow in a dust bath, an elephant spraying water, and a child brushing their teeth.",
+   "tier": "opt"
   }
  ],
  "agreed": [

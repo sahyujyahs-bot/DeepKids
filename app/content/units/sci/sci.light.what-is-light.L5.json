@@ -42,7 +42,8 @@
     }
    ],
    "art": "Two panels: a blower shooting grains in straight lines through a gap, and ripples spreading through a gap in a tank wall.",
-   "context": "This card sets up the question for the whole lesson and says what each answer would predict."
+   "context": "This card sets up the question for the whole lesson and says what each answer would predict.",
+   "tier": "req"
   },
   {
    "concept": "The particle picture: why Newton and the Vaisheshika thinkers chose it",
@@ -68,7 +69,8 @@
     }
    ],
    "art": "A lamp with tiny dots flying outward in straight lines, some bouncing off a mirror like balls.",
-   "context": "This card gives the particle side of the argument at its strongest."
+   "context": "This card gives the particle side of the argument at its strongest.",
+   "tier": "req"
   },
   {
    "concept": "The wave picture: a pattern travels while the material stays where it is",
@@ -90,7 +92,8 @@
     }
    ],
    "art": "A tank of water seen from above with circular ripples, a floating leaf, and arrows marking one wavelength.",
-   "context": "This card says what a wave is and gives the wave side of the argument, with its weak point."
+   "context": "This card says what a wave is and gives the wave side of the argument, with its weak point.",
+   "tier": "req"
   },
   {
    "concept": "Light added to light can make darkness, which only waves can do",
@@ -104,7 +107,8 @@
    "perspectives": [],
    "one_view": "The bright and dark bands can be made and measured by anyone with the right slits, and every measurement since Young has agreed with his.",
    "art": "A light source, a card with two narrow slits, and a screen with many bright and dark bands, with overlapping ripples drawn between the slits and the screen.",
-   "context": "This card gives the first strong evidence that light is a wave: two beams of light can cancel."
+   "context": "This card gives the first strong evidence that light is a wave: two beams of light can cancel.",
+   "tier": "req"
   },
   {
    "concept": "Light does bend round edges, by a very small amount: the bright spot in the middle of a shadow",
@@ -118,7 +122,8 @@
    "perspectives": [],
    "one_view": "Diffraction of light has been measured since Francesco Grimaldi described it in a book printed in 1665, and the wave sums predict it exactly.",
    "art": "A round disc's dark shadow on a screen with one small bright dot exactly at its centre, and faint rings around the edge.",
-   "context": "This card answers the wave picture's weak point and explains what the cloth test shows."
+   "context": "This card answers the wave picture's weak point and explains what the cloth test shows.",
+   "tier": "rec"
   },
   {
    "concept": "A wave of what? James Clerk Maxwell found that light is a wave of electric and magnetic fields",
@@ -132,7 +137,8 @@
    "perspectives": [],
    "one_view": "Maxwell's rules have been tested for more than 150 years, from power stations to phones, and they describe every case where light acts as a wave.",
    "art": "A wave drawn as two ribbons at right angles, one labelled electric and one labelled magnetic, moving together away from a wire.",
-   "context": "This card says what kind of wave light is, and how the answer came from the study of electricity and magnets."
+   "context": "This card says what kind of wave light is, and how the answer came from the study of electricity and magnets.",
+   "tier": "req"
   },
   {
    "concept": "Heinrich Hertz and Jagadish Chandra Bose made Maxwell's waves and showed that they behave like light",
@@ -147,7 +153,8 @@
    "perspectives": [],
    "one_view": "Bose's and Hertz's results were repeated by many others, and all radio and phone engineering rests on them.",
    "art": "A table with a small spark box, a prism and a metal sheet, with a short wavy beam bending through the prism to a detector.",
-   "context": "This card shows how Maxwell's idea was tested, and credits the work done in Kolkata."
+   "context": "This card shows how Maxwell's idea was tested, and credits the work done in Kolkata.",
+   "tier": "opt"
   },
   {
    "concept": "Light waves cross empty space, and nobody can say what a field is made of",
@@ -169,7 +176,8 @@
     }
    ],
    "art": "The Sun and the Earth with a wavy line crossing a black gap between them, and a small jar with a silent bell inside.",
-   "context": "This card says plainly that light's wave needs no material, and that what a field is remains unknown."
+   "context": "This card says plainly that light's wave needs no material, and that what a field is remains unknown.",
+   "tier": "opt"
   },
   {
    "concept": "Light's speed in empty space is the limit for every thing and every message",
@@ -192,7 +200,8 @@
     }
    ],
    "art": "A line of light leaving the Sun with a clock showing 8 minutes 20 seconds at the Earth, and a rocket far behind with a fuel gauge that never reaches the top.",
-   "context": "This card explains where the speed limit comes from and how well it has been tested."
+   "context": "This card explains where the speed limit comes from and how well it has been tested.",
+   "tier": "rec"
   },
   {
    "concept": "The test the wave picture fails: light knocking electrons out of metal",
@@ -206,7 +215,8 @@
    "perspectives": [],
    "one_view": "Lenard's results were repeated many times and are not in doubt. The next card gives the explanation.",
    "art": "A metal plate with violet light knocking out small dots and bright red light beside it knocking out none.",
-   "context": "This card brings the evidence that sent scientists back to the particle picture."
+   "context": "This card brings the evidence that sent scientists back to the particle picture.",
+   "tier": "req"
   },
   {
    "concept": "The photon: light's energy comes in packets, and each packet's size is set by its colour",
@@ -220,7 +230,8 @@
    "perspectives": [],
    "one_view": "That light gives and takes energy in whole photons is confirmed by every detector that counts them. What a photon is between the lamp and the detector is a separate question, taken up later.",
    "art": "A row of small red packets and a row of larger violet packets arriving at a metal plate, with only the violet ones knocking out dots.",
-   "context": "This card gives Einstein's answer to the metal puzzle and names the photon."
+   "context": "This card gives Einstein's answer to the metal puzzle and names the photon.",
+   "tier": "req"
   },
   {
    "concept": "A torch sends out about a billion billion photons each second, and your eye can catch a few",
@@ -234,7 +245,8 @@
    "perspectives": [],
    "one_view": "Photon counts from lamps and the response of eye cells have been measured directly.",
    "art": "A torch pouring out a dense spray of tiny dots, and beside it a dark room where a few separate dots drift towards an eye.",
-   "context": "This card gives the numbers that explain why light seems smooth although it arrives in packets."
+   "context": "This card gives the numbers that explain why light seems smooth although it arrives in packets.",
+   "tier": "opt"
   },
   {
    "concept": "Satyendra Nath Bose showed that photons of one kind cannot be told apart",
@@ -248,7 +260,8 @@
    "perspectives": [],
    "one_view": "Bose's counting is confirmed by the glow of hot objects and by lasers. Bose never received a Nobel Prize, though several were given for work built on his.",
    "art": "Two rows of coins: one row with coins marked A and B in four arrangements, one row with unmarked coins in three.",
-   "context": "This card credits the Indian physicist whose idea about photons is used across modern physics."
+   "context": "This card credits the Indian physicist whose idea about photons is used across modern physics.",
+   "tier": "opt"
   },
   {
    "concept": "Sent one photon at a time through two slits, light lands as dots that build up wave bands",
@@ -262,7 +275,8 @@
    "perspectives": [],
    "one_view": "The dots and the bands are recorded by cameras and are not disputed. What they mean is disputed, and two cards from now give the views.",
    "art": "Four pictures of a screen in a row: 10 dots, 100 dots, 1,000 dots and 100,000 dots, with stripes becoming clear only in the last two.",
-   "context": "This card shows the experiment in which light behaves as a particle and as a wave in the same test."
+   "context": "This card shows the experiment in which light behaves as a particle and as a wave in the same test.",
+   "tier": "rec"
   },
   {
    "concept": "If a detector records which slit each photon used, the bands disappear",
@@ -276,7 +290,8 @@
    "perspectives": [],
    "one_view": "The result has been repeated with many kinds of equipment. This card gives only what is measured. The views on why it happens are on the next card.",
    "art": "Two versions of the two-slit set-up: one with a small detector at the slits and two plain patches on the screen, one without a detector and striped bands on the screen.",
-   "context": "This card gives the strangest result in the lesson and clears up what 'observer' means."
+   "context": "This card gives the strangest result in the lesson and clears up what 'observer' means.",
+   "tier": "rec"
   },
   {
    "concept": "So what is light? Science has no agreed answer",
@@ -305,7 +320,8 @@
     }
    ],
    "art": "A lamp on the left and a detector on the right with a blank gap between them, and four small thought-bubbles above the gap showing a ball, a wave, a ball riding a wave, and a branching tree.",
-   "context": "This card says plainly where the science of light runs out, and gives the main views fairly."
+   "context": "This card says plainly where the science of light runs out, and gives the main views fairly.",
+   "tier": "rec"
   },
   {
    "concept": "Electrons, atoms and large molecules also make wave bands",
@@ -319,7 +335,8 @@
    "perspectives": [],
    "one_view": "These patterns have been photographed and measured. Whether there is an upper size limit is an open question listed later in this lesson.",
    "art": "A row of things of growing size, an electron, an atom, a football-shaped molecule, each above the same striped pattern.",
-   "context": "This card shows that the wave and particle puzzle is not special to light."
+   "context": "This card shows that the wave and particle puzzle is not special to light.",
+   "tier": "opt"
   },
   {
    "concept": "Living cells catch light one photon at a time",
@@ -333,7 +350,8 @@
    "perspectives": [],
    "one_view": "The single-photon steps in eyes and leaves have been measured directly with very fast flashes of light.",
    "art": "A zoom-in from a leaf to a single chlorophyll molecule with one small packet of light arriving, and beside it an eye with a bent molecule straightening.",
-   "context": "This card connects photons to living beings, whose seeing and feeding begin with one photon and one molecule."
+   "context": "This card connects photons to living beings, whose seeing and feeding begin with one photon and one molecule.",
+   "tier": "opt"
   },
   {
    "concept": "Engineers use the wave picture for some machines and the photon picture for others",
@@ -347,7 +365,8 @@
    "perspectives": [],
    "one_view": "These are working technologies. Engineers choose whichever set of sums fits the job, and both sets come from the same deeper theory.",
    "art": "A split picture: a phone tower sending curved wave fronts over rooftops, and a field of solar panels with small packets of light landing on them.",
-   "context": "This card shows both pictures of light earning their keep in machines a family uses."
+   "context": "This card shows both pictures of light earning their keep in machines a family uses.",
+   "tier": "opt"
   }
  ],
  "agreed": [

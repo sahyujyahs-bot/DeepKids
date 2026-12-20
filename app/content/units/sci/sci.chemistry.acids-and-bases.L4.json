@@ -111,6 +111,36 @@
    "meaning": "A sore patch in the stomach wall or the first part of the small intestine, where the protective layer has worn away.",
    "example": "Some painkillers, taken often on an empty stomach, can thin the mucus until an ulcer forms.",
    "art": "A cut-away of the stomach wall with a small crater-shaped sore in the lining."
+  },
+  {
+   "term": "Atom",
+   "meaning": "The smallest piece of an element. It has a middle called the nucleus, with electrons moving around it.",
+   "example": "One atom of hydrogen has 1 proton and 1 electron.",
+   "art": "An atom drawn as a small dot in the middle with rings around it and tiny dots on the rings."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A tiny particle with a minus charge that moves around the middle of an atom.",
+   "example": "A chlorine atom has 17 electrons. An atom has as many electrons as protons.",
+   "art": "A nucleus with rings, and tiny dots marked minus on the rings."
+  },
+  {
+   "term": "Shell",
+   "meaning": "A layer around an atom's middle where electrons are. The first shell holds 2 electrons, the second 8, and the third up to 8 in the first 20 elements.",
+   "example": "Oxygen has 8 electrons: 2 in the first shell and 6 in the second.",
+   "art": "Three rings around a nucleus with 2, 8 and 1 dots, for sodium."
+  },
+  {
+   "term": "Ion",
+   "meaning": "An atom or group of atoms that has gained or lost electrons, so it carries a charge.",
+   "example": "Chlorine gains 1 electron and becomes the chloride ion, Cl−. A hydrogen atom that loses its electron is a hydrogen ion, H+.",
+   "art": "A chlorine atom with 17 dots, next to chloride with 18 dots and a small minus sign."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "Atoms joined by sharing electrons, so that they move as one piece.",
+   "example": "A water molecule is 1 oxygen and 2 hydrogens, sharing 2 pairs of electrons.",
+   "art": "A water particle drawn as a big circle with two small circles on it and dots in between."
   }
  ],
  "explanations": [
@@ -126,7 +156,356 @@
     "Soapy water has a pH of about 9 or 10. It holds very few hydrogen ions and many hydroxide ions."
    ],
    "perspectives": [],
-   "art": "Three zoomed-in glasses: lemon juice with many red dots, water with a few red dots and a few blue dots in equal numbers, and soapy water with mostly blue dots."
+   "art": "Three zoomed-in glasses: lemon juice with many red dots, water with a few red dots and a few blue dots in equal numbers, and soapy water with mostly blue dots.",
+   "tier": "req",
+   "more": [
+    "Here is what is inside a particle first. Every atom has a middle called the nucleus. It holds protons, which carry a plus charge. Electrons, which carry a minus charge, move around it in layers called shells.",
+    "An atom has as many electrons as protons, so the plus and minus cancel. The first shell holds 2 electrons. The second holds 8. The third holds up to 8 more in the first 20 elements. Electrons fill the inner shells first.",
+    {
+     "type": "atom",
+     "title": "Three atoms, with every electron counted",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "note": "1 proton, so 1 electron, alone in the first shell."
+      },
+      {
+       "el": "O",
+       "z": 8,
+       "note": "8 electrons: 2 in the first shell and 6 in the second."
+      },
+      {
+       "el": "Cl",
+       "z": 17,
+       "note": "17 electrons: 2, then 8, then 7 in the third shell. Room for 1 more."
+      }
+     ]
+    },
+    "A hydrogen atom has 1 proton and 1 electron. Take that electron away, and only the proton is left. That bare proton is the hydrogen ion, H+. It has no shell at all.",
+    "An atom that gains an electron becomes a minus ion. Chlorine has room for 1 more, so it can take one and become chloride, Cl−. Its outer shell is then full with 8.",
+    {
+     "type": "atom",
+     "title": "Chlorine and its ion, chloride",
+     "atoms": [
+      {
+       "el": "Cl",
+       "z": 17,
+       "note": "17 plus and 17 minus. No charge."
+      },
+      {
+       "el": "Cl",
+       "z": 17,
+       "charge": -1,
+       "note": "17 plus and 18 minus: 2, 8, 8. The extra electron makes it minus 1."
+      }
+     ]
+    },
+    "Hydrochloric acid, HCl, is a hydrogen atom sharing one pair of electrons with chlorine. In water, the hydrogen leaves as an ion and does not take the shared electron. The chlorine keeps it and becomes Cl−. The ion lands on a water particle, and together they are H3O+.",
+    {
+     "type": "molecule",
+     "title": "Hydrochloric acid",
+     "formula": "HCl",
+     "atoms": [
+      {
+       "el": "H",
+       "z": 1,
+       "x": 0,
+       "y": 0
+      },
+      {
+       "el": "Cl",
+       "z": 17,
+       "x": 1.2,
+       "y": 0
+      }
+     ],
+     "bonds": [
+      [
+       0,
+       1,
+       1
+      ]
+     ],
+     "say": "One shared pair joins hydrogen and chlorine. Chlorine keeps 6 more outer electrons, in 3 pairs."
+    },
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "HCl + H2O → H3O^+ + Cl^−",
+       "say": "The acid gives its hydrogen ion to a water particle. The water becomes H3O+, and the chlorine becomes the chloride ion. Each side has 1 chlorine, 3 hydrogens and 1 oxygen.",
+       "pic": [
+        {
+         "formula": "HCl",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "H3O^+",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.58,
+           "y": 1.0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.58,
+           "y": -1.0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        }
+       ]
+      },
+      {
+       "eq": "2 H2O ⇌ H3O^+ + OH^−",
+       "say": "In pure water, one water particle gives a hydrogen ion to another. This makes H3O+ and hydroxide, OH−, in equal numbers. Each side has 4 hydrogens and 2 oxygens.",
+       "pic": [
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "⇌",
+        {
+         "formula": "H3O^+",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.58,
+           "y": 1.0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.58,
+           "y": -1.0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "OH^−",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.1,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Each pH step is ten times",
@@ -140,7 +519,8 @@
     "pH 4 holds 1,000 times as many hydrogen ions as pH 7, because it is three steps lower."
    ],
    "perspectives": [],
-   "art": "A ladder with rungs numbered 2 to 7 and a pile of dots beside each rung, each pile ten times bigger than the one above it."
+   "art": "A ladder with rungs numbered 2 to 7 and a pile of dots beside each rung, each pile ten times bigger than the one above it.",
+   "tier": "req"
   },
   {
    "concept": "Indicators: dyes that show hydrogen ions",
@@ -154,7 +534,39 @@
     "Butterfly pea flower tea is blue, turns purple in lemon juice and turns green in soapy water."
    ],
    "perspectives": [],
-   "art": "A dye particle drawn in two shapes with a hydrogen ion attached to one, and two glasses beside them in different colours."
+   "art": "A dye particle drawn in two shapes with a hydrogen ion attached to one, and two glasses beside them in different colours.",
+   "tier": "req",
+   "more": [
+    "A dye particle is far too big to draw atom by atom here, so we call it HIn. The picture below is the change of its hydrogen ion, H+, going on and coming off.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "HIn ⇌ H^+ + In^−",
+       "say": "The dye can hold on to a hydrogen ion or let it go, and the change goes both ways. More hydrogen ions around it push it to HIn. Fewer let it become In−. The two shapes have different colours.",
+       "pic": [
+        "HIn",
+        "⇌",
+        {
+         "formula": "H^+",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0,
+           "valence": 0
+          }
+         ],
+         "bonds": []
+        },
+        "+",
+        "In−"
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "pH paper and pH meters",
@@ -168,7 +580,166 @@
     "Cabbage water can tell pink from purple from green, but it cannot tell pH 4 from pH 5."
    ],
    "perspectives": [],
-   "art": "A pH strip dipped in a glass beside its colour chart, and a pH meter with a thin glass probe in a second glass."
+   "art": "A pH strip dipped in a glass beside its colour chart, and a pH meter with a thin glass probe in a second glass.",
+   "tier": "rec",
+   "more": [
+    "The drop in the open glass comes from carbon dioxide, CO2. It is one carbon atom sharing two pairs of electrons with each of two oxygen atoms. In water, a little of it makes a hydrogen ion and a bicarbonate ion.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CO2 + H2O ⇌ H^+ + HCO3^−",
+       "say": "Carbon dioxide and water join, then split into a hydrogen ion and bicarbonate. Bicarbonate has 1 hydrogen, 1 carbon and 3 oxygens, and one extra electron, so it is minus 1. Each side has 1 carbon, 2 hydrogens and 3 oxygens.",
+       "pic": [
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "⇌",
+        {
+         "formula": "H^+",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0,
+           "valence": 0
+          }
+         ],
+         "bonds": []
+        },
+        "+",
+        {
+         "formula": "HCO3^−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.05,
+           "y": 0.65,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.05,
+           "y": 0.65
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.05,
+           "y": 1.8
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Stomach acid: an acid made on purpose",
@@ -182,7 +753,136 @@
     "The sight and smell of food can start the stomach making acid, a few minutes before the first bite."
    ],
    "perspectives": [],
-   "art": "A cut-open stomach with a plate of dal and rice approaching, pump cells in the wall pushing hydrogen ions in, and pepsin scissors cutting a protein chain."
+   "art": "A cut-open stomach with a plate of dal and rice approaching, pump cells in the wall pushing hydrogen ions in, and pepsin scissors cutting a protein chain.",
+   "tier": "req",
+   "more": [
+    "The stomach wall pumps out hydrogen ions and chloride ions. Together they are hydrochloric acid in water. Chloride is a chlorine atom with one extra electron, and a hydrogen ion is a hydrogen atom with its electron gone.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "HCl + H2O → H3O^+ + Cl^−",
+       "say": "Hydrochloric acid gives its hydrogen ion to water. The water becomes H3O+ and the chlorine becomes chloride, Cl−.",
+       "pic": [
+        {
+         "formula": "HCl",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "H3O^+",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.58,
+           "y": 1.0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.58,
+           "y": -1.0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Why the stomach does not burn itself",
@@ -196,7 +896,236 @@
     "The mucus coat is a thin gel layer, less than a millimetre thick."
    ],
    "perspectives": [],
-   "art": "A slice of stomach wall: acid at the top at pH 2, a mucus layer with bubbles of bicarbonate in the middle, and the wall at the bottom at pH 7."
+   "art": "A slice of stomach wall: acid at the top at pH 2, a mucus layer with bubbles of bicarbonate in the middle, and the wall at the bottom at pH 7.",
+   "tier": "rec",
+   "more": [
+    "Bicarbonate is a group of atoms with one extra electron, so it is a minus ion. A hydrogen ion joins it, and then a second hydrogen ion joins in the form of H3O+. The pieces then rearrange into two waters and carbon dioxide.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "HCO3^− + H3O^+ → 2 H2O + CO2",
+       "say": "Bicarbonate takes a hydrogen ion from the acid. The minus and plus charges cancel. Each side has 4 hydrogens, 4 oxygens and 1 carbon.",
+       "pic": [
+        {
+         "formula": "HCO3^−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.05,
+           "y": 0.65,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.05,
+           "y": 0.65
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.05,
+           "y": 1.8
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H3O^+",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.58,
+           "y": 1.0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.58,
+           "y": -1.0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Heartburn and antacids",
@@ -210,7 +1139,1215 @@
     "Lying down straight after a big meal makes it easier for acid to splash up."
    ],
    "perspectives": [],
-   "art": "A stomach with its top door slightly open and a few drops of acid rising into the food pipe, and a white tablet dissolving in the acid below."
+   "art": "A stomach with its top door slightly open and a few drops of acid rising into the food pipe, and a white tablet dissolving in the acid below.",
+   "tier": "rec",
+   "more": [
+    "Many antacids are salts or bases made of ions. A sodium atom has 11 electrons: 2, 8 and 1. Sodium gives its 1 outer electron to chlorine, which had 7 and now has 8. Sodium becomes Na+ and chlorine becomes Cl−. The two ions pull together and make the salt, sodium chloride.",
+    {
+     "type": "transfer",
+     "title": "Making the salt in an antacid reaction",
+     "from": {
+      "el": "Na",
+      "z": 11
+     },
+     "to": {
+      "el": "Cl",
+      "z": 17
+     },
+     "n": 1
+    },
+    "Calcium has 20 electrons: 2, 8, 8 and 2. It gives 2 and becomes Ca2+. Magnesium has 12: 2, 8 and 2. It gives 2 and becomes Mg2+. Aluminium has 13: 2, 8 and 3. It gives 3 and becomes Al3+. Then each has a full shell of 8 below.",
+    {
+     "type": "atom",
+     "title": "Three metal ions in the antacids",
+     "atoms": [
+      {
+       "el": "Ca",
+       "z": 20,
+       "charge": 2,
+       "note": "Lost 2 of its 20. Now 18 electrons: 2, 8, 8."
+      },
+      {
+       "el": "Mg",
+       "z": 12,
+       "charge": 2,
+       "note": "Lost 2 of its 12. Now 10 electrons: 2, 8."
+      },
+      {
+       "el": "Al",
+       "z": 13,
+       "charge": 3,
+       "note": "Lost 3 of its 13. Now 10 electrons: 2, 8."
+      }
+     ]
+    },
+    "Here is each reaction, drawn with the ions it makes. The salt is shown as its separate ions, as it is in water. Each equation has the same atoms on both sides.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "NaHCO3 + HCl → NaCl + H2O + CO2",
+       "say": "Sodium bicarbonate gives a bicarbonate ion to the acid. Sodium becomes Na+ with chloride, Cl−, as salt. The rest is water and carbon dioxide gas.",
+       "pic": [
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        {
+         "formula": "HCO3^−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.05,
+           "y": 0.65,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.05,
+           "y": 0.65
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.05,
+           "y": 1.8
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "HCl",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Na",
+         "z": 11,
+         "charge": 1
+        },
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "CaCO3 + 2 HCl → CaCl2 + H2O + CO2",
+       "say": "Calcium carbonate gives its 2 minus carbonate ion to two acids. Calcium becomes Ca2+ and meets two chlorides. The carbonate ends as water and carbon dioxide.",
+       "pic": [
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        {
+         "formula": "CO3^2−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.05,
+           "y": 0.65,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.05,
+           "y": 0.65,
+           "valence": 7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "HCl",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        {
+         "formula": "HCl",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        },
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "Mg(OH)2 + 2 HCl → MgCl2 + 2 H2O",
+       "say": "Magnesium hydroxide is Mg2+ with two hydroxide ions, OH−. Each hydroxide takes a hydrogen from an acid and makes a water. Magnesium meets two chlorides.",
+       "pic": [
+        {
+         "el": "Mg",
+         "z": 12,
+         "charge": 2
+        },
+        {
+         "formula": "OH^−",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.1,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        {
+         "formula": "OH^−",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.1,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "HCl",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        {
+         "formula": "HCl",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Mg",
+         "z": 12,
+         "charge": 2
+        },
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        },
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "Al(OH)3 + 3 HCl → AlCl3 + 3 H2O",
+       "say": "Aluminium hydroxide is Al3+ with three hydroxide ions. Each makes a water with a hydrogen from an acid. Aluminium meets three chlorides.",
+       "pic": [
+        {
+         "el": "Al",
+         "z": 13,
+         "charge": 3
+        },
+        {
+         "formula": "OH^−",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.1,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        {
+         "formula": "OH^−",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.1,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        {
+         "formula": "OH^−",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.1,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "HCl",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        {
+         "formula": "HCl",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        {
+         "formula": "HCl",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "Cl",
+           "z": 17,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Al",
+         "z": 13,
+         "charge": 3
+        },
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        },
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        },
+        {
+         "el": "Cl",
+         "z": 17,
+         "charge": -1
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "H3O^+ + OH^− → 2 H2O",
+       "say": "This is the real change in every hydroxide base. A hydrogen ion from H3O+ joins the hydroxide and both become water. The charges cancel.",
+       "pic": [
+        {
+         "formula": "H3O^+",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.58,
+           "y": 1.0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.58,
+           "y": -1.0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "OH^−",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.1,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "H^+ + HCO3^− → H2O + CO2",
+       "say": "This is the change in Eno fruit salt when it fizzes. The hydrogen ion joins bicarbonate, and the pieces make water and carbon dioxide gas.",
+       "pic": [
+        {
+         "formula": "H^+",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0,
+           "valence": 0
+          }
+         ],
+         "bonds": []
+        },
+        "+",
+        {
+         "formula": "HCO3^−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.05,
+           "y": 0.65,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.05,
+           "y": 0.65
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.05,
+           "y": 1.8
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Different places, different pH",
@@ -224,7 +2361,385 @@
     "The pancreas releases bicarbonate into the first part of the small intestine. It is the body's own antacid."
    ],
    "perspectives": [],
-   "art": "A body outline with labelled rooms: mouth near 7, stomach near 2, small intestine near 7 to 8, blood 7.4 and skin near 5, each with a colour."
+   "art": "A body outline with labelled rooms: mouth near 7, stomach near 2, small intestine near 7 to 8, blood 7.4 and skin near 5, each with a colour.",
+   "tier": "rec",
+   "more": [
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "HCO3^− + H3O^+ → 2 H2O + CO2",
+       "say": "In the gut, bicarbonate takes a hydrogen ion from the stomach acid. They end as water and carbon dioxide. Each side has 4 hydrogens, 4 oxygens and 1 carbon.",
+       "pic": [
+        {
+         "formula": "HCO3^−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.05,
+           "y": 0.65,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.05,
+           "y": 0.65
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.05,
+           "y": 1.8
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H3O^+",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 5
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.58,
+           "y": 1.0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.58,
+           "y": -1.0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "CO2 + H2O ⇌ H^+ + HCO3^−",
+       "say": "In blood, carbon dioxide and water make a hydrogen ion and bicarbonate, and the change runs both ways. Breathing out more carbon dioxide pulls this to the left, so there are fewer hydrogen ions.",
+       "pic": [
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "⇌",
+        {
+         "formula": "H^+",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0,
+           "valence": 0
+          }
+         ],
+         "bonds": []
+        },
+        "+",
+        {
+         "formula": "HCO3^−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.05,
+           "y": 0.65,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.05,
+           "y": 0.65
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.05,
+           "y": 1.8
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           3,
+           4,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "A bacterium with an antacid of her own",
@@ -238,7 +2753,403 @@
     "Picrophilus, a microbe from hot volcanic soil in Japan, grows best at a pH of about 0.7."
    ],
    "perspectives": [],
-   "art": "A spiral-shaped bacterium inside a layer of mucus with a small bubble of ammonia around her and the acid kept outside."
+   "art": "A spiral-shaped bacterium inside a layer of mucus with a small bubble of ammonia around her and the acid kept outside.",
+   "tier": "rec",
+   "more": [
+    "Urea is one carbon with a double bond to oxygen and a single bond to each of two NH2 groups. Her urease cuts it with water. Ammonia, NH3, is one nitrogen sharing a pair with each of 3 hydrogens. It keeps one pair to itself, and that pair can grab a hydrogen ion.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "(NH2)2CO + H2O → 2 NH3 + CO2",
+       "say": "Urea and water become two ammonias and carbon dioxide. Each side has 2 nitrogens, 6 hydrogens, 1 carbon and 2 oxygens.",
+       "pic": [
+        {
+         "formula": "(NH2)2CO",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "N",
+           "z": 7,
+           "x": -1.05,
+           "y": 0.6
+          },
+          {
+           "el": "N",
+           "z": 7,
+           "x": 1.05,
+           "y": 0.6
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -2.0,
+           "y": 1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.05,
+           "y": 1.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 2.0,
+           "y": 1.2
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.05,
+           "y": 1.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           2,
+           4,
+           1
+          ],
+          [
+           2,
+           5,
+           1
+          ],
+          [
+           3,
+           6,
+           1
+          ],
+          [
+           3,
+           7,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "formula": "NH3",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": -1.15
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.0,
+           "y": 0.6
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.0,
+           "y": 0.6
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "NH3",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": -1.15
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.0,
+           "y": 0.6
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.0,
+           "y": 0.6
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "eq": "NH3 + H^+ → NH4^+",
+       "say": "Ammonia takes a hydrogen ion onto its spare pair and becomes ammonium, NH4+. The acid has lost a hydrogen ion, so it is less sour around her.",
+       "pic": [
+        {
+         "formula": "NH3",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": -1.15
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.0,
+           "y": 0.6
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.0,
+           "y": 0.6
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H^+",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0,
+           "valence": 0
+          }
+         ],
+         "bonds": []
+        },
+        "→",
+        {
+         "formula": "NH4^+",
+         "atoms": [
+          {
+           "el": "N",
+           "z": 7,
+           "x": 0,
+           "y": 0,
+           "valence": 4
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -1.15,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 1.15
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": -1.15
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ],
+          [
+           0,
+           4,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Why is human stomach acid so strong?",
@@ -261,7 +3172,8 @@
      "explanation": "The acid may be more about digesting protein and protecting against the many microbes on all food, and not about eating old meat."
     }
    ],
-   "art": "A vulture beside a human at a table, each with a drawing of a very acidic stomach, and a question mark between them."
+   "art": "A vulture beside a human at a table, each with a drawing of a very acidic stomach, and a question mark between them.",
+   "tier": "opt"
   },
   {
    "concept": "Hydrogen ions power every living cell",
@@ -275,7 +3187,20 @@
     "Plants use a hydrogen ion difference in their leaves to turn sunlight into stored energy."
    ],
    "perspectives": [],
-   "art": "A tiny cell with a mitochondrion, a wall with many red dots on one side, and a small water wheel turning as dots pour through it."
+   "art": "A tiny cell with a mitochondrion, a wall with many red dots on one side, and a small water wheel turning as dots pour through it.",
+   "tier": "opt",
+   "more": [
+    "ADP and ATP are large molecules made of many atoms, so this equation is written as words and letters only. The energy to build ATP comes from the hydrogen ions rushing back through the machine.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "ADP + phosphate → ATP + H2O",
+       "say": "ADP takes up one phosphate group and gives out one water. The result is ATP, the energy packet of the cell."
+      }
+     ]
+    }
+   ]
   },
   {
    "concept": "Soil and dye vats",
@@ -289,7 +3214,305 @@
     "A dyer adds lime to an indigo vat when its pH has fallen."
    ],
    "perspectives": [],
-   "art": "A tea garden on a hill with a pH ruler stuck into the soil, a blue hydrangea beside a pink one, and an indigo vat with a lime bag next to it."
+   "art": "A tea garden on a hill with a pH ruler stuck into the soil, a blue hydrangea beside a pink one, and an indigo vat with a lime bag next to it.",
+   "tier": "opt",
+   "more": [
+    "Lime in soil is calcium carbonate. Calcium has given away 2 electrons, and carbonate has gained 2, so the two ions hold together. Hydrogen ions from the acid soil react with the carbonate, and the lime is used up.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "CaCO3 + 2 H^+ → Ca^2+ + H2O + CO2",
+       "say": "Lime meets two hydrogen ions of the acid soil. The carbonate becomes water and carbon dioxide, and Ca2+ is left. Each side has 1 calcium, 1 carbon, 3 oxygens and 2 hydrogens, and the charge is plus 2.",
+       "pic": [
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        {
+         "formula": "CO3^2−",
+         "atoms": [
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": -1.2
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.05,
+           "y": 0.65,
+           "valence": 7
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.05,
+           "y": 0.65,
+           "valence": 7
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           0,
+           2,
+           1
+          ],
+          [
+           0,
+           3,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "H^+",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0,
+           "valence": 0
+          }
+         ],
+         "bonds": []
+        },
+        {
+         "formula": "H^+",
+         "atoms": [
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0,
+           "y": 0,
+           "valence": 0
+          }
+         ],
+         "bonds": []
+        },
+        "→",
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        "+",
+        {
+         "formula": "H2O",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": -0.9,
+           "y": 0.75
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 0.9,
+           "y": 0.75
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ],
+          [
+           0,
+           2,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "CO2",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": -1.2,
+           "y": 0
+          },
+          {
+           "el": "C",
+           "z": 6,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "el": "O",
+           "z": 8,
+           "x": 1.2,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           2
+          ],
+          [
+           1,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "Slaked lime is Ca(OH)2. It is already made of Ca2+ and two OH−. In water, the ions come apart and float free. The free hydroxide ions make the vat basic.",
+    {
+     "type": "equation",
+     "rows": [
+      {
+       "eq": "Ca(OH)2 → Ca^2+ + 2 OH^−",
+       "say": "The solid lime comes apart in water. One Ca2+ and two OH− float free, so the plus 2 and the two minus 1s add up to no charge, as before.",
+       "pic": [
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        {
+         "formula": "OH^−",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.1,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        {
+         "formula": "OH^−",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.1,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "→",
+        {
+         "el": "Ca",
+         "z": 20,
+         "charge": 2
+        },
+        "+",
+        {
+         "formula": "OH^−",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.1,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        },
+        "+",
+        {
+         "formula": "OH^−",
+         "atoms": [
+          {
+           "el": "O",
+           "z": 8,
+           "x": 0,
+           "y": 0,
+           "valence": 7
+          },
+          {
+           "el": "H",
+           "z": 1,
+           "x": 1.1,
+           "y": 0
+          }
+         ],
+         "bonds": [
+          [
+           0,
+           1,
+           1
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "agreed": [

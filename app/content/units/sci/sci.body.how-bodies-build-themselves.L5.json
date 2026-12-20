@@ -138,7 +138,8 @@
     "The 8 cells of a human embryo on day 3 fit inside the same thin coat that held the one egg cell."
    ],
    "perspectives": [],
-   "art": "The same-sized circle drawn five times in a row, holding 1 cell, 2 cells, 4 cells, a solid ball of 16 cells, and a hollow ball with a small clump of cells inside."
+   "art": "The same-sized circle drawn five times in a row, holding 1 cell, 2 cells, 4 cells, a solid ball of 16 cells, and a hollow ball with a small clump of cells inside.",
+   "tier": "req"
   },
   {
    "concept": "Gastrulation: the embryo becomes three layers",
@@ -151,7 +152,8 @@
     "At the end of gastrulation a human embryo is about 2 millimetres long. Most mothers do not yet know that they are pregnant."
    ],
    "perspectives": [],
-   "art": "A flat oval disc seen from above with a groove running from one end to the middle, and beside it a cut-through view showing cells diving through the groove and forming a middle and a bottom layer."
+   "art": "A flat oval disc seen from above with a groove running from one end to the middle, and beside it a cut-through view showing cells diving through the groove and forming a middle and a bottom layer.",
+   "tier": "req"
   },
   {
    "concept": "The three germ layers and what each one makes",
@@ -164,7 +166,8 @@
     "A group of ectoderm cells called the neural crest leaves the back of the embryo and travels far. These cells make much of the face, the colour cells of the skin and the nerves of the gut. Some scientists call them a fourth layer."
    ],
    "perspectives": [],
-   "art": "An outline of a child's body with parts coloured in three colours: blue for skin, brain and nerves, red for bones, muscles and heart, yellow for the food tube, liver and lungs."
+   "art": "An outline of a child's body with parts coloured in three colours: blue for skin, brain and nerves, red for bones, muscles and heart, yellow for the food tube, liver and lungs.",
+   "tier": "req"
   },
   {
    "concept": "Folding: how flat sheets become tubes",
@@ -177,7 +180,8 @@
     "The neural tube closes like two zips, starting in the middle around day 22. The head end closes at about day 25 and the tail end by about day 28."
    ],
    "perspectives": [],
-   "art": "Four cross-sections in a row showing a flat sheet of tall cells, the middle cells turning wedge-shaped, the sheet bent into a deep groove, and a closed tube lying under a new flat covering sheet."
+   "art": "Four cross-sections in a row showing a flat sheet of tall cells, the middle cells turning wedge-shaped, the sheet bent into a deep groove, and a closed tube lying under a new flat covering sheet.",
+   "tier": "req"
   },
   {
    "concept": "Organs begin: the heart works while it is still being built",
@@ -190,7 +194,8 @@
     "A chick embryo's heart can be seen beating through a window cut in the eggshell after about two days of warming. This is how many of these facts were first found."
    ],
    "perspectives": [],
-   "art": "Four small drawings of a heart in a row: two side-by-side tubes, one straight tube, a tube bent into an S-shaped loop, and a four-chambered heart."
+   "art": "Four small drawings of a heart in a row: two side-by-side tubes, one straight tube, a tube bent into an S-shaped loop, and a four-chambered heart.",
+   "tier": "opt"
   },
   {
    "concept": "How cells know where they are: signals from their neighbours",
@@ -208,7 +213,8 @@
      "explanation": "The signal locks onto a receptor, a chain of chemical steps follows, and certain genes switch on. On this view, 'the cell works out where they are' is only a short way of describing that chain of chemistry."
     }
    ],
-   "art": "A paddle-shaped hand bud with a small patch of cells at the little-finger edge, dots spreading from the patch and thinning out, and faint outlines of five fingers with the little finger nearest the patch."
+   "art": "A paddle-shaped hand bud with a small patch of cells at the little-finger edge, dots spreading from the patch and thinning out, and faint outlines of five fingers with the little finger nearest the patch.",
+   "tier": "req"
   },
   {
    "concept": "Hox genes mark each place from head to tail",
@@ -221,7 +227,8 @@
     "A giraffe has seven neck bones, the same number as you and as a mouse. Each bone is just very long."
    ],
    "perspectives": [],
-   "art": "A side view of a mouse embryo with coloured bands along the back from neck to tail, and below it a row of coloured blocks on a strand of DNA in the same order as the bands."
+   "art": "A side view of a mouse embryo with coloured bands along the back from neck to tail, and below it a row of coloured blocks on a strand of DNA in the same order as the bands.",
+   "tier": "rec"
   },
   {
    "concept": "A changed Hox gene: the right part in the wrong place",
@@ -234,7 +241,8 @@
     "The English scientist William Bateson collected hundreds of such cases in animals and plants, and in 1894 he gave them the name 'homeosis'."
    ],
    "perspectives": [],
-   "art": "Two fruit flies side by side seen from above: an ordinary fly with two wings and two tiny knobs behind them, and a fly with four full wings."
+   "art": "Two fruit flies side by side seen from above: an ordinary fly with two wings and two tiny knobs behind them, and a fly with four full wings.",
+   "tier": "rec"
   },
   {
    "concept": "The same switch genes build a fly and you",
@@ -247,7 +255,8 @@
     "A jellyfish, who has no head end or tail end of this kind, has only a few Hox-like genes."
    ],
    "perspectives": [],
-   "art": "A fruit fly above and a human embryo below, each with coloured bands along the body, and between them two rows of coloured blocks in the same colour order."
+   "art": "A fruit fly above and a human embryo below, each with coloured bands along the body, and between them two rows of coloured blocks in the same colour order.",
+   "tier": "rec"
   },
   {
    "concept": "Pax6: one switch that says 'build an eye here'",
@@ -260,7 +269,8 @@
     "A fly's eye has hundreds of tiny lenses and a mouse's eye has one. The same switch gene starts both."
    ],
    "perspectives": [],
-   "art": "A fruit fly seen from the side with one small red eye growing on a leg and another on a wing, as well as the normal eyes on the head."
+   "art": "A fruit fly seen from the side with one small red eye growing on a leg and another on a wing, as well as the normal eyes on the head.",
+   "tier": "opt"
   },
   {
    "concept": "Patterns that nobody draws: how five fingers may be spaced",
@@ -273,7 +283,8 @@
     "Ripples of sand on a beach are evenly spaced too, and nobody places them. Their cause is different, but they also show a pattern with no drawing behind it."
    ],
    "perspectives": [],
-   "art": "A paddle-shaped paw bud with five evenly spaced dark stripes fanning out from the wrist, and beside it a small square showing evenly spaced spots."
+   "art": "A paddle-shaped paw bud with five evenly spaced dark stripes fanning out from the wrist, and beside it a small square showing evenly spaced spots.",
+   "tier": "opt"
   },
   {
    "concept": "Regrowing: how an axolotl replaces a lost leg",
@@ -286,7 +297,8 @@
     "Wild axolotls are close to dying out, because their lakes have been drained and polluted. Many thousands live in laboratories and aquariums."
    ],
    "perspectives": [],
-   "art": "Four small drawings of an axolotl's front leg in a row: just cut at the elbow, covered with skin, tipped with a cone-shaped bud, and regrown with four small toes."
+   "art": "Four small drawings of an axolotl's front leg in a row: just cut at the elbow, covered with skin, tipped with a cone-shaped bud, and regrown with four small toes.",
+   "tier": "rec"
   },
   {
    "concept": "Vitamin A and the legs that grew from a tail",
@@ -299,7 +311,8 @@
     "The right amount of vitamin A, from foods such as carrot, papaya, drumstick leaves and milk, is needed for healthy eyes and for an embryo's normal growth."
    ],
    "perspectives": [],
-   "art": "A frog tadpole seen from above with a cluster of small extra back legs growing from the stump where the tail was cut."
+   "art": "A frog tadpole seen from above with a cluster of small extra back legs growing from the stump where the tail was cut.",
+   "tier": "opt"
   },
   {
    "concept": "Why can an axolotl regrow a leg when a human cannot?",
@@ -325,7 +338,11 @@
      "explanation": "Humans have nearly all the genes that an axolotl uses, and a child's fingertip shows the method still works in us. The ability may be switched off rather than lost, and might be switched on again one day."
     }
    ],
-   "art": "A child's hand with a small plaster on one fingertip next to an axolotl's hand with a regrowing bud, and a question mark between them."
+   "art": "A child's hand with a small plaster on one fingertip next to an axolotl's hand with a regrowing bud, and a question mark between them.",
+   "tier": "opt",
+   "quiz": [
+    12
+   ]
   },
   {
    "concept": "Is the plan of the body written in the DNA?",
@@ -351,7 +368,8 @@
      "explanation": "Much of the shape comes from plain mechanics. Sheets buckle, tubes loop and buds branch because of how they are squeezed and stretched. Genes set the conditions, and physics does the shaping."
     }
    ],
-   "art": "A strand of DNA on the left, a simple recipe card in the middle and a drawn plan of a house on the right, with a tick over the recipe card and a question mark over the house plan."
+   "art": "A strand of DNA on the left, a simple recipe card in the middle and a drawn plan of a house on the right, with a tick over the recipe card and a question mark over the house plan.",
+   "tier": "req"
   },
   {
    "concept": "The building never stops",
@@ -364,7 +382,8 @@
     "The lining of your small intestine is replaced about every five days."
    ],
    "perspectives": [],
-   "art": "A child's hand with a small dot of nail polish halfway up one nail, and a dotted outline near the base of the nail showing where the dot was three weeks earlier."
+   "art": "A child's hand with a small dot of nail polish halfway up one nail, and a dotted outline near the base of the nail showing where the dot was three weeks earlier.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -2828,7 +2847,8 @@
    ],
    "a": 0,
    "why": "One idea is that mammals close wounds fast with a scar, and scar tissue blocks the signals a blastema needs. Humans do have stem cells and nearly all the genes an axolotl uses.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 14
   }
  ],
  "videos": [

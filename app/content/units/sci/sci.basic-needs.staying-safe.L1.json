@@ -42,7 +42,8 @@
     }
    ],
    "art": "A child's knee with a small scab, and beside it a tree trunk with new bark curling over an old cut.",
-   "context": "This card says what an injury is and shows that the body mends small ones, which is why safety habits aim to keep injuries small."
+   "context": "This card says what an injury is and shows that the body mends small ones, which is why safety habits aim to keep injuries small.",
+   "tier": "opt"
   },
   {
    "concept": "A sharp edge cuts because it is very thin",
@@ -57,7 +58,8 @@
    "one_view": "How a thin edge cuts is measured and agreed, so one view is given here.",
    "art": "A hand pressed by the round back of a spoon beside a hand touched lightly by a pencil tip, with a small arrow showing the same push on a tiny spot.",
    "context": "This card explains why sharp things cut, so that the habits for knives, scissors and broken glass make sense.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Heat moves from a hot thing into your skin, and your eyes cannot see heat",
@@ -80,7 +82,8 @@
     }
    ],
    "art": "Two steel tumblers that look the same, with wavy red arrows showing heat moving from one tumbler into a hand held near it.",
-   "context": "This card explains what a burn is and why you cannot tell by looking whether a vessel is hot."
+   "context": "This card explains what a burn is and why you cannot tell by looking whether a vessel is hot.",
+   "tier": "req"
   },
   {
    "concept": "Things fall down, and so can you: heavy things, high places and stairs",
@@ -104,7 +107,8 @@
     }
    ],
    "art": "A shelf with heavy pots on the bottom and light baskets on top, and a child holding a stair railing with one foot on each step.",
-   "context": "This card names gravity and uses it to explain the habits for heavy things, high places and stairs."
+   "context": "This card names gravity and uses it to explain the habits for heavy things, high places and stairs.",
+   "tier": "rec"
   },
   {
    "concept": "Medicines and cleaners can look like sweets and drinks, so only a grown-up gives them",
@@ -127,7 +131,8 @@
     }
    ],
    "art": "A strip of tablets beside a few round sweets, and a bottle of syrup beside a bottle of juice, each pair looking alike, on a high shelf.",
-   "context": "This card explains why medicines and cleaners are given and opened only by grown-ups."
+   "context": "This card explains why medicines and cleaners are given and opened only by grown-ups.",
+   "tier": "rec"
   },
   {
    "concept": "Water makes floors slippery, and deep water needs a grown-up within arm's reach",
@@ -142,7 +147,8 @@
    "one_view": "How water lowers grip, and why a body needs air, are measured and agreed.",
    "art": "A wet bathroom floor with a child walking slowly and holding a grown-up's hand, and a covered bucket in the corner.",
    "context": "This card explains slipping with the idea of friction, and gives the habit for buckets, tanks, ponds and the sea.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "On the road, a moving vehicle cannot stop at once, and a driver cannot always see you",
@@ -165,7 +171,8 @@
     }
    ],
    "art": "A child and a grown-up at a zebra crossing, looking right, with a bus stopped behind the line.",
-   "context": "This card explains why walkers wait for vehicles to stop, and gives the habits for crossing a road."
+   "context": "This card explains why walkers wait for vehicles to stop, and gives the habits for crossing a road.",
+   "tier": "req"
   },
   {
    "concept": "If you cannot see your grown-up in a crowd, stay where you are and ask a safe helper",
@@ -188,7 +195,8 @@
     }
    ],
    "art": "A crowded mela with a child standing still beside a ticket counter, and a counter worker bending down to listen.",
-   "context": "This card explains why staying in one place helps a lost child to be found, and who a safe helper is."
+   "context": "This card explains why staying in one place helps a lost child to be found, and who a safe helper is.",
+   "tier": "rec"
   },
   {
    "concept": "A trusted grown-up listens, helps, and never asks you to keep a secret that worries you",
@@ -210,7 +218,8 @@
     }
    ],
    "art": "A child's hand drawn on paper with a name space on each finger, and three or four friendly grown-ups of different ages standing around.",
-   "context": "This card says what a trusted grown-up is, and that a child is never in trouble for telling."
+   "context": "This card says what a trusted grown-up is, and that a child is never in trouble for telling.",
+   "tier": "req"
   },
   {
    "concept": "Your body gives an alarm signal when something seems wrong",
@@ -233,7 +242,8 @@
     }
    ],
    "art": "A child with a small bell drawn over the chest, a squirrel frozen on a wall, and a touch-me-not plant with folded leaves.",
-   "context": "This card explains the feeling of fear as the body's alarm, and what to do when it rings."
+   "context": "This card explains the feeling of fear as the body's alarm, and what to do when it rings.",
+   "tier": "opt"
   },
   {
    "concept": "112 is the number to call when someone is badly hurt or in danger",
@@ -248,7 +258,8 @@
    "one_view": "These numbers are set by the Government of India, so there is one view here.",
    "art": "A phone screen showing the digits 1, 1 and 2, with small pictures of a police officer, an ambulance and a fire engine beside it.",
    "context": "This card says what an emergency is, how to call 112 and what to say.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Public places are shared, so your habits change other people's safety",
@@ -271,7 +282,11 @@
     }
    ],
    "art": "A bus stop with people in a queue, a child putting a banana peel in a bin, and a street dog resting undisturbed nearby.",
-   "context": "This card explains why kind behaviour in shared places is also a safety habit."
+   "context": "This card explains why kind behaviour in shared places is also a safety habit.",
+   "tier": "opt",
+   "quiz": [
+    12
+   ]
   },
   {
    "concept": "Everyone makes mistakes, so engineers build safety into things",
@@ -294,7 +309,11 @@
     }
    ],
    "art": "A row of safety designs: round-tipped scissors, a press-and-turn cap, a stair railing, a pressure cooker valve and a speed breaker.",
-   "context": "This card shows that safety is also built into things, and that after an accident we ask what to change and do not blame."
+   "context": "This card shows that safety is also built into things, and that after an accident we ask what to change and do not blame.",
+   "tier": "opt",
+   "quiz": [
+    14
+   ]
   },
   {
    "concept": "How much risk should a child meet? People who study children disagree",
@@ -319,7 +338,8 @@
     }
    ],
    "art": "A child on a low climbing frame with a grown-up standing near, and on the other side a child holding a grown-up's hand beside a busy road.",
-   "context": "This card gives the honest disagreement about how much risk helps a child, and leaves the question open."
+   "context": "This card gives the honest disagreement about how much risk helps a child, and leaves the question open.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -2337,7 +2357,8 @@
    ],
    "a": 0,
    "why": "In a shared place, what you do reaches other people. Letting people off first keeps the doorway clear and keeps everyone safe.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 12
   },
   {
    "t": "mcq",
@@ -2361,7 +2382,8 @@
    ],
    "a": 2,
    "why": "An accident is nobody's plan. A question about what to change can lead to something useful, such as a firm mat. Blame mends nothing.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 13
   }
  ],
  "applications": [

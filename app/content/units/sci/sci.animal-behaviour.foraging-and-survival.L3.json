@@ -125,7 +125,8 @@
    ],
    "perspectives": [],
    "art": "A wheel of foragers: a sunbird at a flower, a flamingo with her head upside down in water, a goat at a bush, a gecko at a tube light, and a woman gathering greens.",
-   "context": "This card says what foraging means. Every animal, including you, forages every day."
+   "context": "This card says what foraging means. Every animal, including you, forages every day.",
+   "tier": "req"
   },
   {
    "concept": "Grazers and browsers eat for most of the day",
@@ -139,7 +140,8 @@
    ],
    "perspectives": [],
    "art": "An elephant pulling a bunch of grass with her trunk, and a sun moving across the sky above her from morning to night.",
-   "context": "This card explains why plant eaters such as cows and elephants spend so much of the day eating."
+   "context": "This card explains why plant eaters such as cows and elephants spend so much of the day eating.",
+   "tier": "req"
   },
   {
    "concept": "Three ways to hunt: chase, ambush and trap",
@@ -153,7 +155,8 @@
    ],
    "perspectives": [],
    "art": "Three small pictures side by side: a pack of dholes running after a deer; a tiger crouched low in grass; a spider waiting in the middle of a web.",
-   "context": "This card is about how predators catch their food. There are three main ways."
+   "context": "This card is about how predators catch their food. There are three main ways.",
+   "tier": "req"
   },
   {
    "concept": "Scavengers and omnivores eat what they find",
@@ -167,7 +170,8 @@
    ],
    "perspectives": [],
    "art": "A kite swooping low over a busy fish market, a crow on the roof edge watching.",
-   "context": "This card is about animals who eat what they find, instead of hunting or grazing."
+   "context": "This card is about animals who eat what they find, instead of hunting or grazing.",
+   "tier": "rec"
   },
   {
    "concept": "Camouflage: a match between a body and a place",
@@ -181,7 +185,8 @@
    ],
    "perspectives": [],
    "art": "A grey moth on a tree trunk, half-hidden, next to the same moth on a white wall, where she is easy to see.",
-   "context": "This card explains camouflage, which you test in the Paper Caterpillars experiment. Hiding depends on the place as well as the body."
+   "context": "This card explains camouflage, which you test in the Paper Caterpillars experiment. Hiding depends on the place as well as the body.",
+   "tier": "rec"
   },
   {
    "concept": "What does a deer see when a tiger is near?",
@@ -193,7 +198,8 @@
    ],
    "perspectives": [],
    "art": "The same tiger in grass drawn twice: on the left in bright orange as people see her, on the right in dull greens as a deer might see her.",
-   "context": "This card asks whether other animals see a hunter the way we do. Scientists have ideas, but nobody can look through a deer's eyes."
+   "context": "This card asks whether other animals see a hunter the way we do. Scientists have ideas, but nobody can look through a deer's eyes.",
+   "tier": "opt"
   },
   {
    "concept": "Staying alive: watch, keep still, run and stay together",
@@ -207,7 +213,8 @@
    ],
    "perspectives": [],
    "art": "A flock of pigeons bursting up from a road all at once, a hawk shape high above them.",
-   "context": "This card is about how prey animals stay alive. Hiding is only one of their ways."
+   "context": "This card is about how prey animals stay alive. Hiding is only one of their ways.",
+   "tier": "rec"
   },
   {
    "concept": "Hunters and prey shape each other",
@@ -220,7 +227,8 @@
    ],
    "perspectives": [],
    "art": "A long ribbon of time showing a tiger and a deer changing side by side over many generations, each one turned towards the other.",
-   "context": "This card explains how hunters and prey change each other, very slowly, over many generations."
+   "context": "This card explains how hunters and prey change each other, very slowly, over many generations.",
+   "tier": "rec"
   },
   {
    "concept": "Do animals think and feel while they hunt and hide?",
@@ -241,7 +249,8 @@
     }
    ],
    "art": "A tiger lying in grass with a thought bubble showing a herd of deer, and a deer with raised head and a thought bubble showing the tall grass.",
-   "context": "This card asks what goes on inside a hunter and a hunted animal. Scientists do not all agree."
+   "context": "This card asks what goes on inside a hunter and a hunted animal. Scientists do not all agree.",
+   "tier": "rec"
   }
  ],
  "agreed": [

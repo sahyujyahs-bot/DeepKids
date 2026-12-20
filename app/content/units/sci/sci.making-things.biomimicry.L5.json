@@ -43,7 +43,8 @@
     }
    ],
    "art": "Two robots beside a real beetle: one painted to look like a beetle and standing still, the other plain but walking with the beetle's leg pattern.",
-   "context": "This card says what biomimicry is, and which part of a living being is worth copying."
+   "context": "This card says what biomimicry is, and which part of a living being is worth copying.",
+   "tier": "req"
   },
   {
    "concept": "Wheels fail on rough ground, so engineers who need to cross rubble study legs",
@@ -59,7 +60,8 @@
    "perspectives": [],
    "one_view": "That wheels suit smooth ground and legs suit rough ground is measured and agreed. Why no large animal has wheels is a separate question taken up in its own card.",
    "art": "A toy car stopped by a pencil, a beetle walking over the same pencil, and a heap of rubble behind them.",
-   "context": "This card sets the problem that walking robots try to solve."
+   "context": "This card sets the problem that walking robots try to solve.",
+   "tier": "req"
   },
   {
    "concept": "Three feet always stand firm, and four feet can rock",
@@ -75,7 +77,8 @@
    "perspectives": [],
    "one_view": "This is a result of geometry, known since at least the time of Euclid about 2,300 years ago. Nobody disputes it.",
    "art": "A three-legged stool with all feet touching a bumpy floor, beside a four-legged chair with one foot in the air, and a flat sheet resting on three dots.",
-   "context": "This card gives the result of the Wobble Test: three points of support never rock."
+   "context": "This card gives the result of the Wobble Test: three points of support never rock.",
+   "tier": "req"
   },
   {
    "concept": "An insect walks on two sets of three legs, so a steady triangle of feet is always on the ground",
@@ -98,7 +101,8 @@
     }
    ],
    "art": "A cockroach seen from above in two pictures, with three feet shaded on the ground forming a triangle in each and the other three lifted.",
-   "context": "This card shows how an insect's six legs keep a three-point stand on the ground while running."
+   "context": "This card shows how an insect's six legs keep a three-point stand on the ground while running.",
+   "tier": "req"
   },
   {
    "concept": "A robot with six springy legs and a simple timer can cross rubble without planning any step",
@@ -121,7 +125,8 @@
     }
    ],
    "art": "A robot with six C-shaped springy legs crossing sand, with the two sets of three legs drawn in two colours.",
-   "context": "This card shows engineers copying the idea in an insect's legs, and not the insect's shape or brain."
+   "context": "This card shows engineers copying the idea in an insect's legs, and not the insect's shape or brain.",
+   "tier": "req"
   },
   {
    "concept": "Make a body bigger and it becomes weaker for its weight, so a small design cannot simply be enlarged",
@@ -144,7 +149,8 @@
     }
    ],
    "art": "Two cubes, 1 and 2 centimetres, labelled 'weight 1' and 'weight 8', each on a leg whose cut end is labelled 'area 1' and 'area 4', with an ant beside an elephant.",
-   "context": "This card explains why copying a living design at a different size needs fresh work."
+   "context": "This card explains why copying a living design at a different size needs fresh work.",
+   "tier": "req"
   },
   {
    "concept": "Termites build a mound with no one in charge, and small robots have been taught to build the same way",
@@ -167,7 +173,8 @@
     }
    ],
    "art": "A row of small wheeled robots stacking bricks into a staircase, with a termite carrying a mud pellet up a half-built pillar in one corner.",
-   "context": "This card shows engineers copying how a group of insects works together, and what remains uncertain."
+   "context": "This card shows engineers copying how a group of insects works together, and what remains uncertain.",
+   "tier": "opt"
   },
   {
    "concept": "A fish moves forward by pushing water backward, and different fish do this with different parts of the body",
@@ -182,7 +189,8 @@
    "perspectives": [],
    "one_view": "These swimming patterns have been filmed and measured for many kinds of fish and are agreed. Real fish fall along a range between the eel and the tuna.",
    "art": "Three fish seen from above, an eel, a mackerel and a tuna, each with the part of the body that swings shaded, and arrows showing water pushed backward.",
-   "context": "This card explains how fish swim, so that the robot fish built by engineers make sense."
+   "context": "This card explains how fish swim, so that the robot fish built by engineers make sense.",
+   "tier": "req"
   },
   {
    "concept": "A robot fish swims with a soft swinging tail where a ship would use a propeller",
@@ -197,7 +205,8 @@
    "perspectives": [],
    "one_view": "Both robots are described in published reports. How far soft robot fish will prove useful for studying the sea is still being found out.",
    "art": "A soft robot fish with a tail of two chambers and a small pump, swimming beside a coral reef with reef fish close by.",
-   "context": "This card shows how engineers turned the way a fish swims into a machine."
+   "context": "This card shows how engineers turned the way a fish swims into a machine.",
+   "tier": "rec"
   },
   {
    "concept": "A fish senses the movement of the water along her sides, and can ride the swirls behind a rock",
@@ -212,7 +221,8 @@
    "perspectives": [],
    "one_view": "The lateral line and the trout experiment are measured and published. How much wild fish save by riding swirls is still being studied.",
    "art": "A trout behind a post in a stream with swirls curling off left and right, the fish weaving between them, and a row of small dots along her side.",
-   "context": "This card adds the fish's sense of the water, which a good robot swimmer would also need."
+   "context": "This card adds the fish's sense of the water, which a good robot swimmer would also need.",
+   "tier": "opt"
   },
   {
    "concept": "An octopus arm has no bones and can bend at any point, and soft robot arms copy that",
@@ -235,7 +245,8 @@
     }
    ],
    "art": "An octopus arm curling round a pot, and beside it a rubber robot arm of the same shape gently holding a tomato.",
-   "context": "This card gives another living design, a limb with no bones, and the soft robots that copy the idea."
+   "context": "This card gives another living design, a limb with no bones, and the soft robots that copy the idea.",
+   "tier": "opt"
   },
   {
    "concept": "Silk is a thread made of protein, and one spider makes several different silks for different jobs",
@@ -250,7 +261,8 @@
    "perspectives": [],
    "one_view": "That one spider makes several silks from separate glands is observed and agreed. Cheryl Hayashi and her colleagues in the United States have shown that each silk has its own genes.",
    "art": "A web with the frame, spokes, sticky spiral and a wrapped insect, each labelled with the silk used, and a spider at the centre with her silk glands drawn faintly.",
-   "context": "This card explains what silk is and names dragline, the silk engineers most want to copy."
+   "context": "This card explains what silk is and names dragline, the silk engineers most want to copy.",
+   "tier": "opt"
   },
   {
    "concept": "Dragline silk is as strong as steel wire of the same thickness, far stretchier, and about six times lighter",
@@ -265,7 +277,8 @@
    "perspectives": [],
    "one_view": "The figures given are typical measured values, and researchers agree on the overall picture. Exact numbers vary with the spider and the method of testing.",
    "art": "Three threads being pulled on a simple chart: steel reaching high and breaking early, rubber staying low and going far, silk reaching high and going far.",
-   "context": "This card gives the measurements behind spider silk's fame."
+   "context": "This card gives the measurements behind spider silk's fame.",
+   "tier": "req"
   },
   {
    "concept": "A spider spins her silk in water at body temperature, and factories need great heat or strong acid",
@@ -288,7 +301,8 @@
     }
    ],
    "art": "A cut-open silk gland with thick liquid at one end, a narrowing tube in which tangled chains become lined up, and a solid thread leaving the spinneret.",
-   "context": "This card explains why spider silk is a model for clean manufacturing, and why it is hard to copy."
+   "context": "This card explains why spider silk is a model for clean manufacturing, and why it is hard to copy.",
+   "tier": "opt"
   },
   {
    "concept": "Spiders cannot be farmed as silkworms are, and one golden cloth shows what collecting their silk takes",
@@ -303,7 +317,8 @@
    "perspectives": [],
    "one_view": "That most spiders cannot be kept together is observed and agreed, and the making of the Madagascar cloth is well recorded.",
    "art": "A tray crowded with silkworms on mulberry leaves beside a single spider alone on her web, and a golden cloth on a stand.",
-   "context": "This card explains why engineers had to look for a way of making spider silk without spiders."
+   "context": "This card explains why engineers had to look for a way of making spider silk without spiders.",
+   "tier": "rec"
   },
   {
    "concept": "Scientists have put a spider's silk gene into bacteria, and the bacteria make silk protein in a tank",
@@ -330,7 +345,8 @@
     }
    ],
    "art": "A steel tank of bacteria labelled 'spider silk gene', a tube of protein liquid pushed through a fine nozzle into water, and a pale thread winding onto a spool.",
-   "context": "This card describes the main modern attempt to make spider silk, and says plainly that made silk has not yet matched the spider."
+   "context": "This card describes the main modern attempt to make spider silk, and says plainly that made silk has not yet matched the spider.",
+   "tier": "opt"
   },
   {
    "concept": "India has raised silk moths for many centuries and makes four kinds of silk, and people hold different views on how silk should be made",
@@ -353,7 +369,8 @@
     }
    ],
    "art": "A silkworm on a mulberry leaf, a cocoon being unwound into a thread, and a woman at a handloom in Assam weaving golden muga cloth.",
-   "context": "This card places silk in India's own long history, and gives the differing views about how silk is made."
+   "context": "This card places silk in India's own long history, and gives the differing views about how silk is made.",
+   "tier": "opt"
   },
   {
    "concept": "An oyster's shell is almost all chalk and far tougher than chalk, because the chalk is laid as tiny bricks with soft protein between",
@@ -368,7 +385,8 @@
    "perspectives": [],
    "one_view": "The brick-and-mortar structure of nacre has been photographed with powerful microscopes and is agreed. How many times tougher nacre is than plain chalk depends on the test, with reports from tens to about 3,000 times.",
    "art": "A cut-open shell enlarged to show flat chalk bricks in staggered layers with thin dark lines of protein between, and a crack stopped at a soft layer.",
-   "context": "This card widens the lesson from silk to the general way living beings build strong materials from common ingredients."
+   "context": "This card widens the lesson from silk to the general way living beings build strong materials from common ingredients.",
+   "tier": "opt"
   },
   {
    "concept": "No one designed the spider's web: living designs come about through natural selection, over a great many generations",
@@ -391,7 +409,8 @@
     }
    ],
    "art": "A row of spider webs across a long time line, each slightly different, with the webs that caught more insects leading on to the next generation.",
-   "context": "This card explains how living designs arise without a designer, which the question about 'nature the engineer' depends on."
+   "context": "This card explains how living designs arise without a designer, which the question about 'nature the engineer' depends on.",
+   "tier": "rec"
   },
   {
    "concept": "Unrelated living beings, and engineers too, often arrive separately at the same answer",
@@ -414,7 +433,8 @@
     }
    ],
    "art": "A bird wing, a bat wing and an insect wing in a row. A dolphin and a shark side by side. A stool, a cockroach and a robot each standing on a triangle.",
-   "context": "This card shows that many good designs are found again and again, which changes what 'copying nature' means."
+   "context": "This card shows that many good designs are found again and again, which changes what 'copying nature' means.",
+   "tier": "rec"
   },
   {
    "concept": "Is nature a great engineer? Designers, biologists and old traditions answer differently",
@@ -445,7 +465,8 @@
     }
    ],
    "art": "A balance with a termite mound and a spider web in one pan and a wheel and a steel bridge in the other, and a notebook open at the words 'model, measure, mentor'.",
-   "context": "This card asks whether the phrase 'nature the engineer' is fair, and gives four answers."
+   "context": "This card asks whether the phrase 'nature the engineer' is fair, and gives four answers.",
+   "tier": "opt"
   },
   {
    "concept": "No large animal has wheels, and nobody is sure why",
@@ -468,7 +489,8 @@
     }
    ],
    "art": "A bacterium with a spinning thread driven by a small round motor, a spider cartwheeling down a sand dune, and a bullock cart wheel on a road.",
-   "context": "This card shows that living beings have not tried everything, so copying nature cannot be the whole of engineering."
+   "context": "This card shows that living beings have not tried everything, so copying nature cannot be the whole of engineering.",
+   "tier": "opt"
   },
   {
    "concept": "Behind every borrowed idea are the people who studied and built, and the living beings who were studied",
@@ -491,7 +513,8 @@
     }
    ],
    "art": "A row of portraits, a robot engineer, a spider biologist, a craftsman holding a rubber foot and a weaver, with a cockroach, a spider and a fish drawn beside them.",
-   "context": "This card names the people behind the designs and asks how the living beings who were studied were treated."
+   "context": "This card names the people behind the designs and asks how the living beings who were studied were treated.",
+   "tier": "rec"
   }
  ],
  "agreed": [

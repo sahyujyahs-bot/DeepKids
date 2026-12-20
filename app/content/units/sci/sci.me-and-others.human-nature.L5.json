@@ -33,7 +33,8 @@
    "perspectives": [],
    "one_view": "Tinbergen's four questions are a tool for sorting explanations, used by nearly all scientists of behaviour.",
    "art": "A child leaping back from a snake, with four small picture panels around the scene: a brain with a spark, a grown-up gasping, a family tree, and a monkey doing the same leap.",
-   "context": "This card gives the tool for the whole lesson: there are four kinds of 'why', and they do not compete."
+   "context": "This card gives the tool for the whole lesson: there are four kinds of 'why', and they do not compete.",
+   "tier": "req"
   },
   {
    "concept": "Evolution shapes how animals behave, and people are animals",
@@ -48,7 +49,8 @@
    "perspectives": [],
    "one_view": "That behaviour has evolved is agreed among biologists. How far this explains any one human behaviour is argued, and two later cards give that argument.",
    "art": "Two screens side by side: a young monkey watching a film of a snake and crouching, and the same monkey watching a film of a flower and sitting calmly.",
-   "context": "This card gives the evidence that leanings to behave are inherited, using a test that separates learning from readiness to learn."
+   "context": "This card gives the evidence that leanings to behave are inherited, using a test that separates learning from readiness to learn.",
+   "tier": "req"
   },
   {
    "concept": "'It evolved' never means 'it is fixed', 'it is good' or 'it is an excuse'",
@@ -63,7 +65,8 @@
    "perspectives": [],
    "one_view": "These three points are matters of logic and of measured facts, and both biologists and philosophers accept them.",
    "art": "A signpost with three crossed-out arms reading 'cannot change', 'must be good' and 'not my fault', and a growing sapling tied to a stake beside it.",
-   "context": "This card guards against the three commonest wrong conclusions people draw from evolution."
+   "context": "This card guards against the three commonest wrong conclusions people draw from evolution.",
+   "tier": "req"
   },
   {
    "concept": "Stories about evolved behaviour are easy to invent and hard to test, and some have done great harm",
@@ -88,7 +91,8 @@
     }
    ],
    "art": "An open storybook with a too-neat picture of ancient people on a lawn, and beside it a checklist: 'prediction? other cultures? other animals?'",
-   "context": "This card gives the caution that must go with every evolutionary explanation of people."
+   "context": "This card gives the caution that must go with every evolutionary explanation of people.",
+   "tier": "req"
   },
   {
    "concept": "Genes and surroundings work together, and 'half inherited' does not mean half of you",
@@ -111,7 +115,8 @@
     }
    ],
    "art": "Two pots holding seeds from the same plant, one in rich soil with a tall plant and one in poor soil with a short plant.",
-   "context": "This card explains what twin studies measure, and the mistake nearly everyone makes in reading them."
+   "context": "This card explains what twin studies measure, and the mistake nearly everyone makes in reading them.",
+   "tier": "req"
   },
   {
    "concept": "Empathy has at least three parts: catching a feeling, understanding a view, and wanting to help",
@@ -134,7 +139,8 @@
     }
    ],
    "art": "Three nested dolls in a row, labelled from smallest to largest: 'catch the feeling', 'see their view', 'want to help'.",
-   "context": "This card takes the word empathy apart, because the next card depends on the parts being different."
+   "context": "This card takes the word empathy apart, because the next card depends on the parts being different.",
+   "tier": "req"
   },
   {
    "concept": "Empathy is strongest for those who seem like 'us', and it can be widened",
@@ -159,7 +165,8 @@
     }
    ],
    "art": "A circle of light around one child's face, and outside it a large crowd of faces in shadow, with an arrow widening the circle.",
-   "context": "This card shows the weakness built into empathy and the argument over what to do about it."
+   "context": "This card shows the weakness built into empathy and the argument over what to do about it.",
+   "tier": "opt"
   },
   {
    "concept": "Aggression is two different things: hot and planned",
@@ -180,7 +187,8 @@
     }
    ],
    "art": "Two panels: a child's hot shove in a quarrel with jagged lines around it, and a calm figure drawing a plan of an ambush on the ground.",
-   "context": "This card splits aggression into two kinds, which makes the old question 'are people violent?' answerable in two parts."
+   "context": "This card splits aggression into two kinds, which makes the old question 'are people violent?' answerable in two parts.",
+   "tier": "req"
   },
   {
    "concept": "Were our ancestors peaceful or warlike? What the bones say, and how they are argued over",
@@ -205,7 +213,8 @@
     }
    ],
    "art": "An archaeologist's trench with two skeletons, one whole and one with an arrowhead among the ribs, and a notebook page with a large question mark.",
-   "context": "This card gives the physical evidence in a debate usually carried on with opinions."
+   "context": "This card gives the physical evidence in a debate usually carried on with opinions.",
+   "tier": "rec"
   },
   {
    "concept": "Our two closest relatives live in two different ways",
@@ -227,7 +236,8 @@
     }
    ],
    "art": "A river down the middle of the page, with a tense line of chimpanzees on one bank and two groups of bonobos sharing fruit on the other.",
-   "context": "This card removes a common shortcut: pointing at one ape to say what people 'really' are."
+   "context": "This card removes a common shortcut: pointing at one ape to say what people 'really' are.",
+   "tier": "opt"
   },
   {
    "concept": "People will pay to punish a cheat, and in some places they punish the generous too",
@@ -249,7 +259,8 @@
     }
    ],
    "art": "Four players round a shared pot of coins, one holding back her coins and another handing over a coin to have a fine slip given to her.",
-   "context": "This card adds a new piece of evidence about fairness, and shows that the result changes from city to city."
+   "context": "This card adds a new piece of evidence about fairness, and shows that the result changes from city to city.",
+   "tier": "opt"
   },
   {
    "concept": "The prison experiment that 'proved' ordinary people turn cruel was partly staged",
@@ -270,7 +281,8 @@
     }
    ],
    "art": "A basement corridor with a tape recorder and a box of papers in front, and faint figures of guards and prisoners behind.",
-   "context": "This card re-examines one of the most quoted studies of human nature, using its own records."
+   "context": "This card re-examines one of the most quoted studies of human nature, using its own records.",
+   "tier": "rec"
   },
   {
    "concept": "The obedience experiments: what repeats, and what the famous story leaves out",
@@ -291,7 +303,8 @@
     }
    ],
    "art": "A row of switches on a machine with a hand hovering, and behind the volunteer a man in a grey coat holding a clipboard.",
-   "context": "This card shows that a real, repeated finding can still be given the wrong meaning."
+   "context": "This card shows that a real, repeated finding can still be given the wrong meaning.",
+   "tier": "rec"
   },
   {
    "concept": "Bystanders help far more often than the famous story says",
@@ -305,7 +318,8 @@
    "perspectives": [],
    "one_view": "The corrected record of the 1964 case and the camera study are both published and checked. How much they show about human nature in general is argued in other cards.",
    "art": "A street seen from a high camera, with two people quarrelling and three others stepping between them.",
-   "context": "This card corrects another textbook story with records and with direct counting."
+   "context": "This card corrects another textbook story with records and with direct counting.",
+   "tier": "rec"
   },
   {
    "concept": "Thinking traps: quick thinking uses shortcuts, and a number you have just heard pulls your guess",
@@ -320,7 +334,8 @@
    "perspectives": [],
    "one_view": "Anchoring is one of the most often repeated results in psychology. Why it happens is still being worked out.",
    "art": "A wheel of numbers stopped at 65, and a person beside it writing '45' on a slip of paper.",
-   "context": "This card introduces thinking traps with the one the main investigation tests."
+   "context": "This card introduces thinking traps with the one the main investigation tests.",
+   "tier": "opt"
   },
   {
    "concept": "What comes to mind easily seems more common than it is",
@@ -335,7 +350,8 @@
    "perspectives": [],
    "one_view": "The shortcut and its errors have been measured many times. The numbers for sharks and snakebite come from counts and estimates by health researchers.",
    "art": "A large television showing a shark, and beside it, small and unnoticed, a snake in a paddy field at the edge of the frame.",
-   "context": "This card gives a second trap, one that shapes what people fear."
+   "context": "This card gives a second trap, one that shapes what people fear.",
+   "tier": "opt"
   },
   {
    "concept": "Everyone sees the traps more easily in others than in themselves",
@@ -350,7 +366,8 @@
    "perspectives": [],
    "one_view": "The blind spot has been found in many groups, including people trained in reasoning. No rival account denies it.",
    "art": "A girl holding a magnifying glass up to a friend's head, with a larger magnifying glass behind her own head that she cannot see.",
-   "context": "This card explains why learning about traps is not enough, and what does help."
+   "context": "This card explains why learning about traps is not enough, and what does help.",
+   "tier": "opt"
   },
   {
    "concept": "Are the shortcuts mistakes, or are they clever? Two schools argue",
@@ -371,7 +388,8 @@
     }
    ],
    "art": "A cricket fielder running with her eyes on a ball, a dotted line showing the constant angle of her gaze, and a blackboard of equations crossed out behind her.",
-   "context": "This card gives the strongest challenge to the idea that people are simply bad at thinking."
+   "context": "This card gives the strongest challenge to the idea that people are simply bad at thinking.",
+   "tier": "rec"
   },
   {
    "concept": "Kind or selfish by nature? More answers from India and China",
@@ -397,7 +415,8 @@
     }
    ],
    "art": "Water in a channel with two small gates, one opening east and one west, and a child's hand resting on one gate.",
-   "context": "This card adds old answers that refuse the choice between 'kind' and 'selfish'."
+   "context": "This card adds old answers that refuse the choice between 'kind' and 'selfish'.",
+   "tier": "rec"
   },
   {
    "concept": "Does non-violence work? An old claim was counted",
@@ -418,7 +437,8 @@
     }
    ],
    "art": "A long line of walkers of every age on a dusty road to the sea, with a tally chart in the corner showing two bars of different heights.",
-   "context": "This card shows a claim about human nature, long treated as faith, being put to a count."
+   "context": "This card shows a claim about human nature, long treated as faith, being put to a count.",
+   "tier": "opt"
   }
  ],
  "agreed": [

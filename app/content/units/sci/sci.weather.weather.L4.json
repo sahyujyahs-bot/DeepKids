@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "That air is made of molecules, and what these three numbers measure, has been tested for more than a hundred years. The older views come in the next cards.",
    "art": "A sugar-cube-sized box of air drawn large, full of tiny dots flying in all directions, with three labels: how fast, how much water, how hard a push.",
-   "context": "This card says what weather is and names the three measurements the lesson is about."
+   "context": "This card says what weather is and names the three measurements the lesson is about.",
+   "tier": "req"
   },
   {
    "concept": "Temperature tells how fast the molecules are moving",
@@ -58,7 +59,8 @@
     }
    ],
    "art": "Two boxes of dots with motion trails: short trails marked 'cooler', long trails marked 'hotter', and a thermometer in each.",
-   "context": "This card explains what a temperature really measures, down at the size of molecules."
+   "context": "This card explains what a temperature really measures, down at the size of molecules.",
+   "tier": "req"
   },
   {
    "concept": "Heat and temperature are two different things",
@@ -73,7 +75,8 @@
    "perspectives": [],
    "one_view": "Physicists agree on the difference between heat and temperature. In everyday speech 'hot' is used for both, which is where the muddle comes from.",
    "art": "A tiny bright spark labelled '1,000 degrees, very little heat' beside a steaming bucket labelled '60 degrees, a lot of heat'.",
-   "context": "This card separates heat from temperature, because the two words are often used as if they meant the same."
+   "context": "This card separates heat from temperature, because the two words are often used as if they meant the same.",
+   "tier": "rec"
   },
   {
    "concept": "Temperature scales are agreements, but the coldest possible temperature is a fact",
@@ -89,7 +92,8 @@
    "perspectives": [],
    "one_view": "Which numbers to use is an agreement, and absolute zero is measured. Nobody argues for a different lowest temperature.",
    "art": "A tall thermometer with marks at minus 273 (absolute zero), minus 89 (Vostok), 0 (ice), 37 (body), 51 (Phalodi) and 100 (boiling water).",
-   "context": "This card shows which part of a temperature reading people chose, and which part nature fixed."
+   "context": "This card shows which part of a temperature reading people chose, and which part nature fixed.",
+   "tier": "opt"
   },
   {
    "concept": "Temperature belongs to a crowd of molecules, and one molecule has none",
@@ -111,7 +115,8 @@
     }
    ],
    "art": "A crowd of dots with arrows of different lengths, and one bracket over all of them labelled 'one temperature'. Beside it a single dot with one arrow labelled 'a speed, but no temperature'.",
-   "context": "This card shows that temperature is an average, and what odd things follow from that."
+   "context": "This card shows that temperature is an average, and what odd things follow from that.",
+   "tier": "opt"
   },
   {
    "concept": "Humidity: the air always has water in it, as a gas you cannot see",
@@ -126,7 +131,8 @@
    "perspectives": [],
    "one_view": "That water vapour is an invisible gas mixed into the air is measured and agreed.",
    "art": "A room cut open to show blue water molecules scattered among grey air molecules, with a one-litre bottle beside it marked 'this much water is in the air'.",
-   "context": "This card says what humidity is and where the water from a drying cloth goes."
+   "context": "This card says what humidity is and where the water from a drying cloth goes.",
+   "tier": "req"
   },
   {
    "concept": "Hot air can have much more water vapour in it than cold air, and relative humidity says how near the limit it is",
@@ -149,7 +155,8 @@
     }
    ],
    "art": "Four equal boxes marked 10, 20, 30 and 40 degrees, with 9, 17, 30 and 51 blue dots, and one box at 30 degrees half full marked '50 per cent'.",
-   "context": "This card explains the humidity percentage in a weather report, and questions the phrase 'air holds water'."
+   "context": "This card explains the humidity percentage in a weather report, and questions the phrase 'air holds water'.",
+   "tier": "req"
   },
   {
    "concept": "Cool the air enough and the vapour turns back into drops: the dew point",
@@ -164,7 +171,8 @@
    "perspectives": [],
    "one_view": "Condensation at the dew point is measured every day at weather stations, and scientists do not disagree about it.",
    "art": "A cold steel tumbler with drops on the outside and arrows showing water molecules arriving from the air around.",
-   "context": "This card explains why cold things get wet on the outside, and prepares for how clouds form."
+   "context": "This card explains why cold things get wet on the outside, and prepares for how clouds form.",
+   "tier": "req"
   },
   {
    "concept": "Humid air is lighter than dry air",
@@ -186,7 +194,8 @@
     }
    ],
    "art": "A balance with a box of dry air on one side and a box of humid air on the other, the humid side slightly higher, with small molecule pictures marked 18, 28 and 32.",
-   "context": "This card corrects a common guess about humid air and shows how the idea is tested in cricket."
+   "context": "This card corrects a common guess about humid air and shows how the idea is tested in cricket.",
+   "tier": "opt"
   },
   {
    "concept": "Evaporation takes heat away, and that is how sweat cools a body",
@@ -202,7 +211,8 @@
    "perspectives": [],
    "one_view": "Cooling by evaporation is measured and agreed. How much heat and humidity a body can bear is argued over, and has its own card next.",
    "art": "An arm with sweat drops: on the left, in dry air, arrows of vapour leaving and a 'cooler' label. On the right, in humid air, drops running down and no arrows.",
-   "context": "This card connects humidity to how hot a day feels, through sweat."
+   "context": "This card connects humidity to how hot a day feels, through sweat.",
+   "tier": "opt"
   },
   {
    "concept": "How much heat and humidity can a human body bear? Scientists disagree on the number",
@@ -228,7 +238,8 @@
     }
    ],
    "art": "Two thermometers side by side, one with a wet cloth on its bulb, shown in dry air (readings far apart) and in humid air (readings close together).",
-   "context": "This card takes sweat and humidity to their limit and shows a real disagreement among scientists."
+   "context": "This card takes sweat and humidity to their limit and shows a real disagreement among scientists.",
+   "tier": "rec"
   },
   {
    "concept": "Air has weight, and air pressure is the push of all the air above us",
@@ -243,7 +254,8 @@
    "perspectives": [],
    "one_view": "That air has weight and presses on everything has been measured since the 1640s. The older view is told in the next card.",
    "art": "A child standing at the bottom of a tall see-through column of air reaching far up, with a fingernail-sized square on the shoulder marked '1 kilogram'.",
-   "context": "This card says what air pressure is and how large it is."
+   "context": "This card says what air pressure is and how large it is.",
+   "tier": "req"
   },
   {
    "concept": "The air pushes from every side, which is why we are not crushed and why a straw works",
@@ -266,7 +278,8 @@
     }
    ],
    "art": "A notebook page with equal arrows pushing down from above and up from below, and beside it a tumbler with a straw showing the outside air pushing the drink up.",
-   "context": "This card answers the question a sharp child asks next: if the air presses so hard, why do we not feel it?"
+   "context": "This card answers the question a sharp child asks next: if the air presses so hard, why do we not feel it?",
+   "tier": "rec"
   },
   {
    "concept": "A barometer measures air pressure, and India makes its own",
@@ -281,7 +294,8 @@
    "perspectives": [],
    "one_view": "How a barometer works is agreed. The card shows the instrument and the people who made it for India.",
    "art": "A glass tube of mercury standing in a dish with a ruler showing 76 centimetres, beside a small round dial barometer and a phone.",
-   "context": "This card shows how air pressure is measured and who built India's instruments."
+   "context": "This card shows how air pressure is measured and who built India's instruments.",
+   "tier": "opt"
   },
   {
    "concept": "The higher you climb, the less air is above you, so the pressure falls",
@@ -297,7 +311,8 @@
    "perspectives": [],
    "one_view": "The fall of pressure with height is measured everywhere and agreed. It was first shown in 1648, as the discovery story in this lesson tells.",
    "art": "A mountain side with four heights marked, sea level, Ooty, Leh and Everest, each with a column of air above it getting shorter, and a chips packet that is flat at the bottom and puffed at the top.",
-   "context": "This card shows how pressure changes with height, with examples from Indian hill towns."
+   "context": "This card shows how pressure changes with height, with examples from Indian hill towns.",
+   "tier": "rec"
   },
   {
    "concept": "Air that spreads out cools, and that is why hill towns are cool",
@@ -312,7 +327,8 @@
    "perspectives": [],
    "one_view": "Cooling of rising air is measured by weather balloons every day. The misconception about being nearer the Sun is common, but no scientist holds it.",
    "art": "A parcel of air drawn as a small circle at the foot of a hill and a larger, bluer circle higher up, with thermometers showing 30 degrees below and 18 degrees above.",
-   "context": "This card joins pressure to temperature and explains why high places are cold."
+   "context": "This card joins pressure to temperature and explains why high places are cold.",
+   "tier": "rec"
   },
   {
    "concept": "Air flows from high pressure towards low pressure, and the turning Earth bends its path",
@@ -335,7 +351,8 @@
     }
    ],
    "art": "A weather map of India with an 'H' and an 'L', arrows curving from the high and spiralling anticlockwise into the low, and clouds over the low.",
-   "context": "This card shows how pressure differences make wind and storms, and credits a self-taught scientist."
+   "context": "This card shows how pressure differences make wind and storms, and credits a self-taught scientist.",
+   "tier": "opt"
   },
   {
    "concept": "The three numbers work together: how rising air makes a cloud",
@@ -350,7 +367,8 @@
    "perspectives": [],
    "one_view": "The way rising air cools and forms cloud is measured and agreed. What happens to clouds as the Earth heats up is still an open question.",
    "art": "A side view of the ground, a rising bubble of air growing larger as it goes up, and a flat-bottomed cloud starting at a dotted line marked '1,000 metres: temperature meets dew point'.",
-   "context": "This card joins temperature, humidity and pressure in one story: the making of a cloud."
+   "context": "This card joins temperature, humidity and pressure in one story: the making of a cloud.",
+   "tier": "req"
   },
   {
    "concept": "Bodies, plants and old calendars read the same air without instruments",
@@ -373,7 +391,8 @@
     }
    ],
    "art": "A strip of everyday humidity signs: a long hair on a small frame with a pointer, a damp salt dish, a swollen wooden door and a page of an old calendar.",
-   "context": "This card shows how hair, salt, wood and old calendars respond to the same three measurements."
+   "context": "This card shows how hair, salt, wood and old calendars respond to the same three measurements.",
+   "tier": "rec"
   }
  ],
  "agreed": [

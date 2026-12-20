@@ -131,7 +131,8 @@
    ],
    "art": "A single cell becoming two, then four, then eight, drawn as a family tree that grows downward.",
    "perspectives": [],
-   "definition": "Cell division is when one cell copies her instructions and then splits into two daughter cells, each with a full set of the instructions."
+   "definition": "Cell division is when one cell copies her instructions and then splits into two daughter cells, each with a full set of the instructions.",
+   "tier": "req"
   },
   {
    "concept": "Copying the instructions first: DNA",
@@ -144,7 +145,8 @@
    ],
    "art": "A twisted DNA ladder unzipping down the middle, with new matching pieces joining each half to make two full ladders.",
    "perspectives": [],
-   "definition": "DNA is the long molecule inside a cell that holds her instructions. Before a cell divides, she copies all of it."
+   "definition": "DNA is the long molecule inside a cell that holds her instructions. Before a cell divides, she copies all of it.",
+   "tier": "req"
   },
   {
    "concept": "Chromosomes: the instruction book in 46 volumes",
@@ -157,7 +159,8 @@
    ],
    "art": "A cell with 46 chromosomes in pairs, and a few animals shown beside the number of chromosomes each has.",
    "perspectives": [],
-   "definition": "A chromosome is one long piece of DNA wound tightly around proteins. Humans have 46 chromosomes in most cells, which is 23 pairs."
+   "definition": "A chromosome is one long piece of DNA wound tightly around proteins. Humans have 46 chromosomes in most cells, which is 23 pairs.",
+   "tier": "req"
   },
   {
    "concept": "Mitosis: sharing the copies equally",
@@ -170,7 +173,8 @@
    ],
    "art": "Four drawings in a row: chromosomes winding tight, lining up in the middle, being pulled apart by threads, and the cell pinching into two.",
    "perspectives": [],
-   "definition": "Mitosis is how a cell with a nucleus shares her copied chromosomes so that each daughter cell gets exactly one full set."
+   "definition": "Mitosis is how a cell with a nucleus shares her copied chromosomes so that each daughter cell gets exactly one full set.",
+   "tier": "req"
   },
   {
    "concept": "How plant cells and animal cells finish dividing",
@@ -183,7 +187,8 @@
    ],
    "art": "An animal cell pinching in two beside a plant cell building a new wall across her middle.",
    "perspectives": [],
-   "definition": "An animal cell finishes by pinching in the middle. A plant cell finishes by building a new wall across the middle."
+   "definition": "An animal cell finishes by pinching in the middle. A plant cell finishes by building a new wall across the middle.",
+   "tier": "opt"
   },
   {
    "concept": "Why a root grows only at the tip",
@@ -196,7 +201,8 @@
    ],
    "art": "A root drawn in four zones: a cap at the very end, a dividing zone, a stretching zone, and an older zone with root hairs.",
    "perspectives": [],
-   "definition": "A root grows longer at its tip. Cells divide in a small zone at the very end, and the new cells stretch a little just behind it."
+   "definition": "A root grows longer at its tip. Cells divide in a small zone at the very end, and the new cells stretch a little just behind it.",
+   "tier": "rec"
   },
   {
    "concept": "From one cell to you: a fertilised egg divides",
@@ -209,7 +215,8 @@
    ],
    "art": "A fertilised egg dividing into 2, 4, 8 and a hollow ball of cells, then a baby, with the number of doublings written under each.",
    "perspectives": [],
-   "definition": "A new person starts as a fertilised egg, one cell. She divides many times, and the daughter cells take on different jobs."
+   "definition": "A new person starts as a fertilised egg, one cell. She divides many times, and the daughter cells take on different jobs.",
+   "tier": "rec"
   },
   {
    "concept": "Same instructions, different jobs: specialised cells",
@@ -222,7 +229,8 @@
    ],
    "art": "One book icon in the middle with arrows to a long muscle cell, a flat skin cell and a branching nerve cell, each with a different page highlighted.",
    "perspectives": [],
-   "definition": "Specialised cells use different parts of the same instructions. Nearly every cell in your body holds the full set."
+   "definition": "Specialised cells use different parts of the same instructions. Nearly every cell in your body holds the full set.",
+   "tier": "rec"
   },
   {
    "concept": "Replacement: cells wear out and are rebuilt",
@@ -235,7 +243,8 @@
    ],
    "art": "A body outline with labels showing how long different parts last: gut lining days, skin weeks, blood months, fat and bone years, nerve cells a lifetime.",
    "perspectives": [],
-   "definition": "Most cells wear out. New cells from dividing stem cells take the place of the old ones."
+   "definition": "Most cells wear out. New cells from dividing stem cells take the place of the old ones.",
+   "tier": "rec"
   },
   {
    "concept": "What happens when cells divide too much",
@@ -248,7 +257,8 @@
    ],
    "art": "A normal cell with a stop sign beside a damaged cell with the stop sign missing, and a growing cluster of cells.",
    "perspectives": [],
-   "definition": "Cancer is a disease in which some cells in a body ignore the stop signals and divide when they should not."
+   "definition": "Cancer is a disease in which some cells in a body ignore the stop signals and divide when they should not.",
+   "tier": "opt"
   },
   {
    "concept": "How many times can a cell divide?",
@@ -274,7 +284,8 @@
      "explanation": "Nobody yet knows how much of ageing comes from the limit on division. Studies in animals and in people keep giving mixed results."
     }
    ],
-   "definition": "Most normal human cells, grown in a dish, divide about 40 to 60 times and then stop. This is called the Hayflick limit."
+   "definition": "Most normal human cells, grown in a dish, divide about 40 to 60 times and then stop. This is called the Hayflick limit.",
+   "tier": "opt"
   }
  ],
  "agreed": [

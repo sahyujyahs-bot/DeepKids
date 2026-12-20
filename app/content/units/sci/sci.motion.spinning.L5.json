@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "That a force through the pivot cannot turn a thing is checked with any door, and nobody holds another view.",
    "art": "A door seen from above with its hinge marked as a dot, and three arrows: one at the hinge, one pushing along the door towards the hinge, and one pushing across the door at the handle, with only the last one marked 'turns'.",
-   "context": "This card says what a force needs in order to turn something: a distance from the pivot and a direction across it."
+   "context": "This card says what a force needs in order to turn something: a distance from the pivot and a direction across it.",
+   "tier": "req"
   },
   {
    "concept": "The farther from the pivot you push, the more the same force turns",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "This is a matter of plain measurement, and the next card gives the exact rule.",
    "art": "Two hands turning the same nut: one with a short spanner and a large force arrow, one with a long spanner and a small force arrow.",
-   "context": "This card shows with a door and a spanner that distance from the pivot multiplies what a force can do."
+   "context": "This card shows with a door and a spanner that distance from the pivot multiplies what a force can do.",
+   "tier": "req"
   },
   {
    "concept": "The rule: turning effect equals force multiplied by distance from the pivot",
@@ -64,7 +66,8 @@
    "perspectives": [],
    "one_view": "The rule of force times distance is confirmed by every balance and every machine with a turning part, and no rival rule exists.",
    "art": "A hanger with marks every 4 centimetres from the centre, one peg at 16 on the left and two pegs at 8 on the right, with '1 x 16 = 16' and '2 x 8 = 16' written beneath each side.",
-   "context": "This card states the rule for turning effect in words and numbers, using the pegs from the investigation."
+   "context": "This card states the rule for turning effect in words and numbers, using the pegs from the investigation.",
+   "tier": "req"
   },
   {
    "concept": "A thing balances when the turning effects on its two sides are equal",
@@ -87,7 +90,8 @@
     }
    ],
    "art": "A see-saw with a small child far from the pivot on one side and a grown-up close to the pivot on the other, the plank level, with the distances and weights marked.",
-   "context": "This card applies the rule to balancing, with a see-saw and the weighing balances used in Indian markets."
+   "context": "This card applies the rule to balancing, with a see-saw and the weighing balances used in Indian markets.",
+   "tier": "req"
   },
   {
    "concept": "A long lever makes the force smaller but the path longer, so nothing is got for free",
@@ -110,7 +114,8 @@
     }
    ],
    "art": "A long bar on a small rock pivot lifting a boulder at its short end, with a person pushing the long end down a large distance while the boulder rises a small distance, both distances marked.",
-   "context": "This card shows what a lever costs: the force is smaller but the hand must move farther."
+   "context": "This card shows what a lever costs: the force is smaller but the hand must move farther.",
+   "tier": "rec"
   },
   {
    "concept": "A wheel with a handle is a lever that goes all the way round",
@@ -125,7 +130,8 @@
    "perspectives": [],
    "one_view": "Wheels with handles and gears follow the same rule of force times distance, as engineers confirm with every machine they design.",
    "art": "A cycle's pedal, crank, toothed wheel and chain drawn large, with the length of the crank marked, beside a screwdriver with a fat handle seen from the end.",
-   "context": "This card shows the lever rule at work in engineering: taps, screwdrivers, steering wheels and cycle gears."
+   "context": "This card shows the lever rule at work in engineering: taps, screwdrivers, steering wheels and cycle gears.",
+   "tier": "opt"
   },
   {
    "concept": "The levers in your body work the other way: muscles pull hard over a short distance so the hand moves far and fast",
@@ -145,7 +151,8 @@
    ],
    "art": "A bent arm holding a book, drawn with the bones visible, the elbow marked 'pivot', the muscle attached close to the elbow with a large arrow, and the book far out with a small arrow.",
    "context": "This card finds levers inside the body and shows that they are built for speed and reach, not for saving force.",
-   "one_view": "That body muscles pull much harder than the load they hold, in return for reach and speed, is measured in many bodies, and Borelli's finding stands."
+   "one_view": "That body muscles pull much harder than the load they hold, in return for reach and speed, is measured in many bodies, and Borelli's finding stands.",
+   "tier": "opt"
   },
   {
    "concept": "A thing's own weight can turn it, which is why tall and top-heavy things topple",
@@ -160,7 +167,8 @@
    "perspectives": [],
    "one_view": "Toppling follows directly from the rule for turning effect, with weight as the force, and is used in the design of every vehicle and building.",
    "art": "A matchbox on end shown three times: upright, tilted a little with a dot inside still above the base, and tilted further with the dot outside the base and the box falling.",
-   "context": "This card applies turning effect to weight, and explains why some things fall over easily and others do not."
+   "context": "This card applies turning effect to weight, and explains why some things fall over easily and others do not.",
+   "tier": "opt"
   },
   {
    "concept": "A spinning thing keeps spinning at the same rate unless a turning force acts on it",
@@ -180,7 +188,8 @@
    ],
    "art": "A ceiling fan with its switch off and the blades still blurred, with small arrows showing air pushing against the blades and rubbing at the centre.",
    "context": "This card states the basic law of spinning: it continues unless a turning force changes it.",
-   "one_view": "That a spinning thing keeps spinning unless a turning force acts is tested in every laboratory. Aristotle's older view has been replaced."
+   "one_view": "That a spinning thing keeps spinning unless a turning force acts is tested in every laboratory. Aristotle's older view has been replaced.",
+   "tier": "req"
   },
   {
    "concept": "How hard a thing is to spin depends on how much mass it has and how far that mass is from the axis",
@@ -195,7 +204,8 @@
    "perspectives": [],
    "one_view": "This is measured in every laboratory and built into every engine, and there is no other account of it.",
    "art": "Two rulers held at the centre by a hand: one with coins taped near the middle and a small 'easy to twist' arrow, one with coins at the ends and a 'hard to twist' arrow, and a potter's wheel with a thick rim beside them.",
-   "context": "This card explains why the spread of mass matters for spinning, and how flywheels and potter's wheels use it."
+   "context": "This card explains why the spread of mass matters for spinning, and how flywheels and potter's wheels use it.",
+   "tier": "req"
   },
   {
    "concept": "The amount of spin stays the same, so a skater who pulls her arms in must spin faster",
@@ -216,7 +226,8 @@
    ],
    "art": "An ice skater drawn twice: with arms and one leg out and a slow curved arrow, and with arms crossed on her chest and a fast curved arrow.",
    "context": "This card explains the skater's speed-up as the amount of spin staying fixed while her shape changes.",
-   "one_view": "That the amount of spin stays the same when no outside turning force acts is among the best tested laws in physics. No other account is held."
+   "one_view": "That the amount of spin stays the same when no outside turning force acts is among the best tested laws in physics. No other account is held.",
+   "tier": "req"
   },
   {
    "concept": "The skater's spin stays the same but her energy of motion goes up, and her muscles supply it",
@@ -235,7 +246,8 @@
    ],
    "art": "A child on a swivel chair pulling two water bottles in towards the chest, with small arrows on the arms labelled 'muscles do work' and a faster curved arrow round the chair.",
    "context": "This card answers where the skater's extra speed comes from, and separates two things that are counted: spin and energy.",
-   "one_view": "That pulling in raises the energy of motion, and the muscles supply it, is measured, and scientists agree on it. What energy is remains open."
+   "one_view": "That pulling in raises the energy of motion, and the muscles supply it, is measured, and scientists agree on it. What energy is remains open.",
+   "tier": "opt"
   },
   {
    "concept": "A spinning thing's axis keeps pointing the same way",
@@ -251,7 +263,8 @@
    "perspectives": [],
    "one_view": "That a spin axis holds its direction is measured to great accuracy and used to steer ships, aircraft and spacecraft.",
    "art": "A spinning wheel in a set of rings held in a tilted hand, its axis still pointing straight up, beside a small Earth whose axis points to the same star at four places on its path round the Sun.",
-   "context": "This card adds direction to spin: the axis stays pointed the same way, which is how gyroscopes and the Earth's axis behave."
+   "context": "This card adds direction to spin: the axis stays pointed the same way, which is how gyroscopes and the Earth's axis behave.",
+   "tier": "opt"
   },
   {
    "concept": "What keeps a moving bicycle upright? The spinning wheels help, but they are not the whole answer",
@@ -277,7 +290,8 @@
     }
    ],
    "art": "A riderless bicycle rolling along a path and leaning slightly left, with its front wheel turned left, and a small inset of an odd two-wheeled test frame with extra wheels spinning backwards.",
-   "context": "This card shows an everyday machine whose balance scientists still do not fully explain."
+   "context": "This card shows an everyday machine whose balance scientists still do not fully explain.",
+   "tier": "opt"
   },
   {
    "concept": "Almost everything in space spins, because clouds that shrink spin faster, as the skater does",
@@ -300,7 +314,8 @@
     }
    ],
    "art": "The eight planets in a row, each with a curved arrow showing its spin, Venus with an arrow going the opposite way and Uranus lying on its side, with the length of each day written below.",
-   "context": "This card uses the skater's rule to explain why planets and stars spin, and notes two planets that do not fit the pattern."
+   "context": "This card uses the skater's rule to explain why planets and stars spin, and notes two planets that do not fit the pattern.",
+   "tier": "opt"
   },
   {
    "concept": "The Earth's spin makes it bulge at the Equator by about 21 kilometres",
@@ -320,7 +335,8 @@
    ],
    "art": "The Earth drawn with its flattening greatly exaggerated, a dotted perfect circle over it, the equatorial and polar radii marked, and a small rocket leaving the east coast of India heading east.",
    "context": "This card describes the Earth's bulge, the first of three effects of the Earth's spin, and how India's rockets use the spin.",
-   "one_view": "That the Earth bulges at the Equator is measured by surveys and satellites, and the size is agreed. The old argument between Newton and Cassini was settled by the expeditions."
+   "one_view": "That the Earth bulges at the Equator is measured by surveys and satellites, and the size is agreed. The old argument between Newton and Cassini was settled by the expeditions.",
+   "tier": "rec"
   },
   {
    "concept": "A long pendulum slowly changes the direction of its swing, and that shows the Earth turning under it",
@@ -334,7 +350,8 @@
    "perspectives": [],
    "one_view": "The pendulum's turning matches the calculation for each latitude, and it has been repeated in hundreds of places. Nobody today doubts what it shows.",
    "art": "A long pendulum swinging above a circular floor marked with hours, with a row of small pegs, some already knocked over, showing that the line of swing has moved round.",
-   "context": "This card gives a way to see the Earth's spin from inside a room, the second effect of the Earth's spin."
+   "context": "This card gives a way to see the Earth's spin from inside a room, the second effect of the Earth's spin.",
+   "tier": "rec"
   },
   {
    "concept": "The Earth's spin makes moving air curve, so cyclones turn one way in the north and the other way in the south",
@@ -354,7 +371,8 @@
    ],
    "art": "A globe with two cyclones, one above the Equator spiralling anticlockwise near India's east coast and one below it spiralling clockwise, with curved wind arrows.",
    "context": "This card explains the third effect of the Earth's spin: the curving of winds and the turning of cyclones.",
-   "one_view": "That the Coriolis effect curves winds and sets the turn of cyclones is shown in weather records, and meteorologists agree on it."
+   "one_view": "That the Coriolis effect curves winds and sets the turn of cyclones is shown in weather records, and meteorologists agree on it.",
+   "tier": "opt"
   },
   {
    "concept": "The Earth's spin is slowing, and the Moon is carrying that spin away",
@@ -377,7 +395,8 @@
     }
    ],
    "art": "The Earth with two tidal bulges tilted slightly ahead of the line to the Moon, an arrow showing the Moon tugging back on the nearer bulge, and a dotted line showing the Moon's path widening.",
-   "context": "This card shows the skater's rule working between the Earth and the Moon, and gives the evidence that days were once shorter."
+   "context": "This card shows the skater's rule working between the Earth and the Moon, and gives the evidence that days were once shorter.",
+   "tier": "rec"
   },
   {
    "concept": "When a giant star's core collapses, it spins up to many turns each second",
@@ -397,7 +416,8 @@
    ],
    "art": "A large dim star core beside a tiny bright ball, with a slow curved arrow round the first and a fast one round the second, and two beams sweeping out from the tiny ball past a small radio dish.",
    "context": "This card takes the rule that shrinking things spin faster to a collapsing star, and credits the student who found the first pulsar.",
-   "one_view": "That a giant star's core collapses and keeps its spin, becoming a fast pulsar, is seen in thousands of pulsars, and astronomers agree on it. Who deserved the prize is a question of fairness, not of science."
+   "one_view": "That a giant star's core collapses and keeps its spin, becoming a fast pulsar, is seen in thousands of pulsars, and astronomers agree on it. Who deserved the prize is a question of fairness, not of science.",
+   "tier": "opt"
   },
   {
    "concept": "Spinning compared with what? You can feel a spin from inside, and scientists still argue about why",
@@ -423,7 +443,11 @@
     }
    ],
    "art": "A bucket of water hanging on a twisted rope and spinning, its water surface curved up at the sides, with a ring of faint stars drawn round the whole scene.",
-   "context": "This card raises a deep unsettled question: what a spin is measured against."
+   "context": "This card raises a deep unsettled question: what a spin is measured against.",
+   "tier": "opt",
+   "quiz": [
+    12
+   ]
   },
   {
    "concept": "Electrons and particles of light have a 'spin' that is not a little ball turning, and nobody can picture what it is",
@@ -450,7 +474,8 @@
     }
    ],
    "art": "A spinning top on the left with a clear curved arrow, and on the right a fuzzy dot labelled 'electron' with a dotted arrow and a question mark where the curved arrow would be.",
-   "context": "This card follows spin down to electrons and light and says honestly that science can measure this spin but cannot picture it."
+   "context": "This card follows spin down to electrons and light and says honestly that science can measure this spin but cannot picture it.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -2653,7 +2678,8 @@
    ],
    "a": 1,
    "why": "Newton said absolute space, and Mach said all the other matter in the universe. The question is still argued. The other three are settled.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 21
   }
  ],
  "applications": [

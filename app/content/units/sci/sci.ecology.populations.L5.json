@@ -155,7 +155,8 @@
     "India's tiger numbers are worked out one forest at a time, because each forest holds its own population."
    ],
    "perspectives": [],
-   "art": "A circle of forest with four arrows: young born inside, old animals fading inside, one animal walking in and one walking out."
+   "art": "A circle of forest with four arrows: young born inside, old animals fading inside, one animal walking in and one walking out.",
+   "tier": "req"
   },
   {
    "concept": "Doubling: why growth by multiplying is so fast",
@@ -168,7 +169,8 @@
     "Milk left out on a warm day turns sour within hours, because the bacteria in it double again and again."
    ],
    "perspectives": [],
-   "art": "A row of squares with rice heaps doubling from one grain to a heap spilling over its square."
+   "art": "A row of squares with rice heaps doubling from one grain to a heap spilling over its square.",
+   "tier": "req"
   },
   {
    "concept": "Limiting factors: what holds a number down",
@@ -181,7 +183,8 @@
     "Under a thick banyan, almost no seedlings grow, because the limiting factor there is light."
    ],
    "perspectives": [],
-   "art": "A potted plant with a full watering can and bright sun beside it, but pale small leaves, and an empty bag labelled 'nitrogen'."
+   "art": "A potted plant with a full watering can and bright sun beside it, but pale small leaves, and an empty bag labelled 'nitrogen'.",
+   "tier": "req"
   },
   {
    "concept": "Carrying capacity and the S-shaped curve",
@@ -194,7 +197,8 @@
     "On the half island, the forest levelled off near 18 trees, because there were only 18 squares."
    ],
    "perspectives": [],
-   "art": "A line graph shaped like a stretched S that flattens under a dotted line labelled K, beside a grid of 36 squares full of beans."
+   "art": "A line graph shaped like a stretched S that flattens under a dotted line labelled K, beside a grid of 36 squares full of beans.",
+   "tier": "req"
   },
   {
    "concept": "Why growth is fastest in the middle",
@@ -207,7 +211,8 @@
     "A bamboo clump spreads fastest after it is well grown but before the clumps touch each other."
    ],
    "perspectives": [],
-   "art": "A hill-shaped graph of 'new trees added' against 'trees on the island', with the top of the hill above the number 18."
+   "art": "A hill-shaped graph of 'new trees added' against 'trees on the island', with the top of the hill above the number 18.",
+   "tier": "opt"
   },
   {
    "concept": "Limits that press harder in a crowd",
@@ -220,7 +225,8 @@
     "In the Meadow Game, disease struck only herds of nine or more."
    ],
    "perspectives": [],
-   "art": "Two pens of hens, one crowded and one with few hens, with wavy lines showing an illness spreading quickly through the crowded pen."
+   "art": "Two pens of hens, one crowded and one with few hens, with wavy lines showing an illness spreading quickly through the crowded pen.",
+   "tier": "req"
   },
   {
    "concept": "Overshoot and crash",
@@ -242,7 +248,8 @@
      "explanation": "The winter was one of the worst on record, with deep snow and strong winds. They argue that the weather was the main cause, and that many reindeer would have died even with more lichen."
     }
    ],
-   "art": "A line graph climbing steeply past a dotted limit line and then dropping almost to zero, above a bare island with a few reindeer."
+   "art": "A line graph climbing steeply past a dotted limit line and then dropping almost to zero, above a bare island with a few reindeer.",
+   "tier": "rec"
   },
   {
    "concept": "Carrying capacity is not one fixed number",
@@ -255,7 +262,8 @@
     "On the half island, the capacity fell from 36 to 18 when half the squares were taken away."
    ],
    "perspectives": [],
-   "art": "The same hillside drawn twice, green and thick in the monsoon with many deer, and brown and thin in the dry season with few."
+   "art": "The same hillside drawn twice, green and thick in the monsoon with many deer, and brown and thin in the dry season with few.",
+   "tier": "rec"
   },
   {
    "concept": "Predator and prey: why the numbers rise and fall",
@@ -268,7 +276,8 @@
     "Ladybird beetles arrive on a rose bush after the aphids have multiplied, and leave after the aphids are eaten."
    ],
    "perspectives": [],
-   "art": "Two wavy lines on one graph, a taller one for rats and a lower one for snakes, with each snake peak a little to the right of a rat peak."
+   "art": "Two wavy lines on one graph, a taller one for rats and a lower one for snakes, with each snake peak a little to the right of a rat peak.",
+   "tier": "rec"
   },
   {
    "concept": "What really causes the waves?",
@@ -294,7 +303,8 @@
      "explanation": "Neither alone explains it. Food and predators together had a much bigger effect than either one. The cycle comes from three levels acting on each other: plants, hares and predators."
     }
    ],
-   "art": "A fenced square of snowy forest with hares inside and a lynx outside the fence looking in."
+   "art": "A fenced square of snowy forest with hares inside and a lynx outside the fence looking in.",
+   "tier": "opt"
   },
   {
    "concept": "Why hunter and hunted do not wipe each other out",
@@ -307,7 +317,8 @@
     "A tank with one big fish and a few small ones needs plants, or the small fish are all eaten."
    ],
    "perspectives": [],
-   "art": "A tray of oranges with tiny mites on some of them and thin lines of petroleum jelly between the oranges."
+   "art": "A tray of oranges with tiny mites on some of them and thin lines of petroleum jelly between the oranges.",
+   "tier": "rec"
   },
   {
    "concept": "Counting a population you cannot see all at once",
@@ -320,7 +331,8 @@
     "To estimate the ants of a nest, scientists mark some with a dot of paint and count the share of marked ants later."
    ],
    "perspectives": [],
-   "art": "A camera strapped to a tree on a forest path taking a picture of a passing tiger, with two photos beside it showing the same stripe pattern."
+   "art": "A camera strapped to a tree on a forest path taking a picture of a passing tiger, with two photos beside it showing the same stripe pattern.",
+   "tier": "rec"
   },
   {
    "concept": "How many people can the Earth carry?",
@@ -350,7 +362,8 @@
      "explanation": "There is no single number. It depends on what people eat, what they throw away, and how fairly they share. Those are choices, so science alone cannot answer the question."
     }
    ],
-   "art": "A world map with a rising line graph across it that begins to flatten at its right-hand end."
+   "art": "A world map with a rising line graph across it that begins to flatten at its right-hand end.",
+   "tier": "opt"
   },
   {
    "concept": "Under every limit: energy and atoms",
@@ -363,7 +376,8 @@
     "The open ocean far from land holds little life, because the water there has very little iron and nitrogen."
    ],
    "perspectives": [],
-   "art": "Sunlight falling on a patch of grass, with a wide band of grass, a narrower band of deer and one tiger drawn as steps of a pyramid."
+   "art": "Sunlight falling on a patch of grass, with a wide band of grass, a narrower band of deer and one tiger drawn as steps of a pyramid.",
+   "tier": "opt"
   },
   {
    "concept": "Bacteria sense how crowded they are",
@@ -376,7 +390,8 @@
     "Bacteria on your teeth build a slimy coat together, and signals between them help them do it."
    ],
    "perspectives": [],
-   "art": "A flask of sea water drawn twice, dark with a few bacteria in it and glowing blue-green when crowded with many."
+   "art": "A flask of sea water drawn twice, dark with a few bacteria in it and glowing blue-green when crowded with many.",
+   "tier": "opt"
   }
  ],
  "agreed": [

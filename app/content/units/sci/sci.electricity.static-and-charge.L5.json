@@ -34,7 +34,8 @@
    ],
    "perspectives": [],
    "one_view": "That atoms hold positive protons and negative electrons has been measured in many ways and is agreed. The older ways of thinking about the two kinds come in the next card.",
-   "art": "A zoom-in from a plastic comb to one atom, with a small centre marked plus and tiny dots marked minus around it."
+   "art": "A zoom-in from a plastic comb to one atom, with a small centre marked plus and tiny dots marked minus around it.",
+   "tier": "req"
   },
   {
    "concept": "There are exactly two kinds of charge: every charged thing ever tested behaves like one tape or the other",
@@ -57,7 +58,8 @@
      "explanation": "Franklin said there is only one electric fluid. A thing with too much of it is 'plus' and a thing with too little is 'minus'. His names stayed. Today we know there really are two kinds of charged particle, so Du Fay and Franklin were each partly right."
     }
    ],
-   "art": "Four hanging tape strips marked T, T, B and B: the two T strips bend apart, and a T and a B strip bend together."
+   "art": "Four hanging tape strips marked T, T, B and B: the two T strips bend apart, and a T and a B strip bend together.",
+   "tier": "req"
   },
   {
    "concept": "Unlike charges attract, like charges repel, and the force on each of the two is the same size",
@@ -72,7 +74,8 @@
    ],
    "perspectives": [],
    "one_view": "This rule has been tested since the 1700s with no exception found. It is one case of the general rule that forces come in equal pairs.",
-   "art": "Two tapes on threads swinging towards each other with two arrows of equal length, one on each tape."
+   "art": "Two tapes on threads swinging towards each other with two arrows of equal length, one on each tape.",
+   "tier": "req"
   },
   {
    "concept": "Charge comes in whole amounts, and the smallest amount is the charge of one electron",
@@ -91,7 +94,8 @@
      "explanation": "Protons are built of smaller particles called quarks, which carry one-third or two-thirds of the electron's charge. But a quark has never been found alone. Every particle that travels freely still carries a whole number of smallest amounts."
     }
    ],
-   "art": "A row of boxes marked 1, 2, 3 electrons, and a small oil drop floating between two plates beside it."
+   "art": "A row of boxes marked 1, 2, 3 electrons, and a small oil drop floating between two plates beside it.",
+   "tier": "req"
   },
   {
    "concept": "Coulomb's rule: more charge gives more force, and twice the distance gives a quarter of the force",
@@ -106,7 +110,8 @@
    ],
    "perspectives": [],
    "one_view": "Coulomb's rule has been checked over a very wide range of distances, from inside the atom to large laboratory and planetary scales, and no exception has been found. What the force is carried by is taken up in the next card.",
-   "art": "Two charged balls shown at 1, 2 and 3 centimetres apart, with force arrows of length 36, 9 and 4."
+   "art": "Two charged balls shown at 1, 2 and 3 centimetres apart, with force arrows of length 36, 9 and 4.",
+   "tier": "req"
   },
   {
    "concept": "The electric field: a charge changes the space around it, and other charges respond to the field where they are",
@@ -129,7 +134,8 @@
      "explanation": "The space between is not empty of action. It is filled with lines of force, and the force is handed on from place to place. James Clerk Maxwell turned this picture into mathematics in the 1860s, and it predicted radio waves."
     }
    ],
-   "art": "A positive ball with arrows pointing outwards in every direction, crowded near the ball and spread out far from it, and a small tape leaning in the field."
+   "art": "A positive ball with arrows pointing outwards in every direction, crowded near the ball and spread out far from it, and a small tape leaning in the field.",
+   "tier": "req"
   },
   {
    "concept": "A charged thing held near a metal object rearranges the charge inside the metal without touching it",
@@ -144,7 +150,8 @@
    ],
    "perspectives": [],
    "one_view": "Induction follows directly from the rule of attraction and repulsion and the fact that electrons move freely in metals. No other account is in use.",
-   "art": "A comb marked minus near one end of a spoon on a plastic plate, with plus signs at the near end of the spoon and minus signs at the far end."
+   "art": "A comb marked minus near one end of a spoon on a plastic plate, with plus signs at the near end of the spoon and minus signs at the far end.",
+   "tier": "rec"
   },
   {
    "concept": "Inside a closed metal box the electric field is zero: the Faraday cage",
@@ -159,7 +166,8 @@
    ],
    "perspectives": [],
    "one_view": "The cancelling of the field inside a closed conductor is measured and agreed. Henry Cavendish used it to test the rule of force.",
-   "art": "A person sitting calmly inside a mesh cage while a spark strikes the outside, with the charge shown running round the mesh."
+   "art": "A person sitting calmly inside a mesh cage while a spark strikes the outside, with the charge shown running round the mesh.",
+   "tier": "rec"
   },
   {
    "concept": "A static spark can be thousands of volts and still harmless, because the amount of charge is tiny",
@@ -174,7 +182,8 @@
    ],
    "perspectives": [],
    "one_view": "These are measured facts about air, sparks and the human body, and safety rules everywhere are built on them.",
-   "art": "A tiny spark between a fingertip and a door handle marked 'thousands of volts, very little charge', beside a wall socket marked '230 volts, charge keeps coming' with a red warning cross."
+   "art": "A tiny spark between a fingertip and a door handle marked 'thousands of volts, very little charge', beside a wall socket marked '230 volts, charge keeps coming' with a red warning cross.",
+   "tier": "rec"
   },
   {
    "concept": "Charge can be stored on two metal sheets with a gap between them: the capacitor",
@@ -189,7 +198,8 @@
    ],
    "perspectives": [],
    "one_view": "How a capacitor stores charge is agreed and used in every electronic device.",
-   "art": "Two metal plates with plus signs on one and minus signs on the other and field arrows across the gap, beside a fingertip touching a phone screen grid."
+   "art": "Two metal plates with plus signs on one and minus signs on the other and field arrows across the gap, beside a fingertip touching a phone screen grid.",
+   "tier": "opt"
   },
   {
    "concept": "A spark is charge on the move, so static electricity and the electricity from a cell are the same thing",
@@ -212,7 +222,8 @@
      "explanation": "Every effect of one kind can be got from the others if the push and the amount are matched. So there is one electricity. Later work showed that a frog's nerves do make electricity, and that this electricity is the ordinary kind."
     }
    ],
-   "art": "Five small pictures joined by lines to one word 'charge': a rubbed comb, a cell, a lightning flash, an electric fish and a nerve cell."
+   "art": "Five small pictures joined by lines to one word 'charge': a rubbed comb, a cell, a lightning flash, an electric fish and a nerve cell.",
+   "tier": "opt"
   },
   {
    "concept": "A charge that is shaken sends a wave through the field, and that wave is radio or light",
@@ -227,7 +238,8 @@
    ],
    "perspectives": [],
    "one_view": "Electromagnetic waves are measured and used every day. Who should be credited with radio is a real debate, and has its own card below.",
-   "art": "A charge moving up and down on a small aerial with ripples spreading out to a second aerial, where small dots move up and down in step."
+   "art": "A charge moving up and down on a small aerial with ripples spreading out to a second aerial, where small dots move up and down in step.",
+   "tier": "opt"
   },
   {
    "concept": "Nikola Tesla's real work: a motor and a system that run on current that swings back and forth",
@@ -254,7 +266,8 @@
      "explanation": "For the very longest lines, high-voltage direct current now loses less than AC, because electronics can change DC voltage. India runs such lines for more than a thousand kilometres. So neither side was simply right for all time."
     }
    ],
-   "art": "A waterfall power station on the left, tall pylons crossing a long distance in the middle, and a house with a ceiling fan on the right, with a wavy line marked AC above the wires."
+   "art": "A waterfall power station on the left, tall pylons crossing a long distance in the middle, and a house with a ceiling fan on the right, with a wavy line marked AC above the wires.",
+   "tier": "opt"
   },
   {
    "concept": "The Tesla coil makes a very high voltage that changes direction very fast, and lights a tube with no wire joined to it",
@@ -269,7 +282,8 @@
    ],
    "perspectives": [],
    "one_view": "What a Tesla coil does is well understood and repeated in museums. The disputed claims about what Tesla did with his coils are in the next two cards.",
-   "art": "A tall coil with a round top throwing branching sparks, and a demonstrator at a safe distance holding a glowing tube with no wire."
+   "art": "A tall coil with a round top throwing branching sparks, and a demonstrator at a safe distance holding a glowing tube with no wire.",
+   "tier": "opt"
   },
   {
    "concept": "The Tesla legends, and three questions that sort a legend from a finding",
@@ -292,7 +306,8 @@
      "explanation": "Tesla was a great inventor who also made claims he could not back up, more and more as he grew older. A missing record is not proof of a hidden success. Both his real work and his mistakes deserve to be told."
     }
    ],
-   "art": "A sorting table with two trays marked 'seen, written, repeated' and 'told but not tested', and cards showing a motor, a glowing tube, a row of far-off lamps and a ray."
+   "art": "A sorting table with two trays marked 'seen, written, repeated' and 'told but not tested', and cards showing a motor, a glowing tube, a row of far-off lamps and a ray.",
+   "tier": "rec"
   },
   {
    "concept": "Could power be sent to the whole world without wires? Tesla's unfinished tower",
@@ -315,7 +330,8 @@
      "explanation": "Tesla never tested the plan at full size, and what is known about how fields spread says nearly all the energy would be wasted. Careful, focused beams might one day send power across space, but that is a different method."
     }
    ],
-   "art": "A tall tower with a mushroom-shaped top beside the sea, with faint rings spreading out and growing paler, and a tiny lamp far away."
+   "art": "A tall tower with a mushroom-shaped top beside the sea, with faint rings spreading out and growing paler, and a tiny lamp far away.",
+   "tier": "opt"
   },
   {
    "concept": "Who invented radio? Tesla, Marconi, Bose and others each have a claim",
@@ -342,7 +358,8 @@
      "explanation": "Bose showed wireless signalling early, with better detectors than anyone, and published openly. Some of them argue that he was left out of the story because he worked in colonial India and did not patent."
     }
    ],
-   "art": "Four portraits in a row labelled Bose 1895, Popov 1895, Tesla 1897 and Marconi 1901, each holding a different part of a radio."
+   "art": "Four portraits in a row labelled Bose 1895, Popov 1895, Tesla 1897 and Marconi 1901, each holding a different part of a radio.",
+   "tier": "opt"
   },
   {
    "concept": "The same attraction between plus and minus holds atoms, tables and bodies together",
@@ -357,7 +374,8 @@
    ],
    "perspectives": [],
    "one_view": "That chemical bonds and the solidity of matter come from electric forces, working under the rules of quantum physics, is agreed among chemists and physicists.",
-   "art": "A zoom-in on a fingertip pressing a table, showing two layers of small minus signs facing each other across a tiny gap with arrows pushing apart."
+   "art": "A zoom-in on a fingertip pressing a table, showing two layers of small minus signs facing each other across a tiny gap with arrows pushing apart.",
+   "tier": "opt"
   },
   {
    "concept": "Why are there two kinds of charge, in whole amounts, and exactly equal? Nobody knows",
@@ -380,7 +398,8 @@
      "explanation": "The proton's and the electron's charges match because, at very high energies, the particles belong to one family. These theories predict that protons slowly fall apart, and no proton has yet been seen to do so."
     }
    ],
-   "art": "A balance scale with one heavy ball marked plus and one tiny ball marked minus, perfectly level, and a large question mark above."
+   "art": "A balance scale with one heavy ball marked plus and one tiny ball marked minus, perfectly level, and a large question mark above.",
+   "tier": "rec"
   }
  ],
  "agreed": [

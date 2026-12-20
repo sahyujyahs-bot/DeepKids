@@ -129,7 +129,8 @@
      "who": "Soil physicists",
      "explanation": "Say soil that looks wet may hold its water so tightly that roots cannot get it. Clay holds on harder than sand, so a plant can wilt in damp clay."
     }
-   ]
+   ],
+   "tier": "req"
   },
   {
    "concept": "Osmosis: water crosses a thin skin toward the tighter grip",
@@ -151,7 +152,8 @@
      "who": "Jacobus van 't Hoff",
      "explanation": "In 1887 showed that the push of osmosis follows the same rules as the pressure of a gas. He received the first Nobel Prize in Chemistry in 1901."
     }
-   ]
+   ],
+   "tier": "req"
   },
   {
    "concept": "How a root takes water in",
@@ -173,7 +175,8 @@
      "who": "Henry Dixon and John Joly",
      "explanation": "In 1894 they explained that water is pulled up from the leaves as it evaporates, in a chain held by sticking together. Today most scientists say the pull, not the push, does most of the work."
     }
-   ]
+   ],
+   "tier": "req"
   },
   {
    "concept": "Fungus helpers: reaching water a root cannot reach",
@@ -198,7 +201,8 @@
      "who": "Careful critics",
      "explanation": "In 2023 a review argued that some claims about a wood wide web are not yet proved. The fungi's role is real, but how much it moves between trees is still being argued."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "The slope from soil to sky",
@@ -220,7 +224,8 @@
      "who": "Some later scientists",
      "explanation": "Questioned whether a thin thread of water could be pulled so far without breaking. Experiments mostly support Dixon and Joly's view."
     }
-   ]
+   ],
+   "tier": "rec"
   },
   {
    "concept": "Leaves let water out: transpiration",
@@ -242,7 +247,8 @@
      "who": "Plant biologists today",
      "explanation": "It also cools the leaf, pulls water and minerals up from the roots, and carries the plant's water up on the slope."
     }
-   ]
+   ],
+   "tier": "req"
   },
   {
    "concept": "Guard cells: how the holes in a leaf open and shut",
@@ -264,7 +270,8 @@
      "who": "Scientists who prefer 'automatic response'",
      "explanation": "Say it is a chemical chain in the cell that needs no choice. J. C. Bose, in the early 1900s, built instruments that showed plants responding, and the argument still goes on."
     }
-   ]
+   ],
+   "tier": "rec"
   },
   {
    "concept": "Why salt makes plants thirsty",
@@ -286,7 +293,8 @@
      "who": "Salt-stress researchers",
      "explanation": "Say that, after hours or days, the salt itself also harms the plant, as it builds up in leaves. The water problem comes first and the poison comes later."
     }
-   ]
+   ],
+   "tier": "rec"
   },
   {
    "concept": "Mangroves and other plants that can live with salt",
@@ -308,7 +316,8 @@
      "who": "Red mangrove (Rhizophora)",
      "explanation": "Keeps most of the salt out at the root, as a filter. Two kinds of mangrove, two answers to the same problem."
     }
-   ]
+   ],
+   "tier": "rec"
   },
   {
    "concept": "A second set of tubes: sugar travels in the phloem",
@@ -330,7 +339,8 @@
      "who": "Some researchers",
      "explanation": "Think extra ways may help in very tall trees. The pressure flow idea is still the main one."
     }
-   ]
+   ],
+   "tier": "rec"
   }
  ],
  "agreed": [

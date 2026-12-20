@@ -41,7 +41,8 @@
     }
    ],
    "art": "Three test tubes in a row showing a heavy band low down, then one band in the middle, then two bands, one in the middle and one higher up.",
-   "context": "This card shows how an idea about copying DNA was tested against two rival ideas and chosen by the result."
+   "context": "This card shows how an idea about copying DNA was tested against two rival ideas and chosen by the result.",
+   "tier": "req"
   },
   {
    "concept": "The two strands of DNA run in opposite directions",
@@ -55,7 +56,8 @@
    "perspectives": [],
    "one_view": "The opposite directions of the strands were shown by chemistry and X-ray work in the 1950s and 1960s. There is one honest view.",
    "art": "A ladder with a row of small arrows on the left rail pointing up and a row on the right rail pointing down, the ends labelled 5' and 3'.",
-   "context": "This card adds one fact about the ladder, the direction of each strand, that the rest of copying depends on."
+   "context": "This card adds one fact about the ladder, the direction of each strand, that the rest of copying depends on.",
+   "tier": "req"
   },
   {
    "concept": "Copying is done by a team of enzymes, starting at thousands of places at once",
@@ -69,7 +71,8 @@
    "perspectives": [],
    "one_view": "The members of the team have been separated and studied one by one. Their speeds are measured, and are given as rough figures.",
    "art": "A long DNA strand with several open bubbles along the strand, each bubble growing outwards in both directions with small enzymes at its two ends.",
-   "context": "This card introduces the enzymes who copy DNA and explains why copying starts in many places."
+   "context": "This card introduces the enzymes who copy DNA and explains why copying starts in many places.",
+   "tier": "req"
   },
   {
    "concept": "DNA polymerase can build in only one direction, and only by adding to a starter",
@@ -83,7 +86,8 @@
    "perspectives": [],
    "one_view": "These two limits hold for every DNA polymerase studied, in every kind of living being. Why they hold is part of an open question about how copying first arose.",
    "art": "A single old strand with a short red RNA starter on the strand and a blue DNA strand growing from the end of the starter, with an arrow showing one direction.",
-   "context": "This card gives the two limits of the copying enzyme, which lead to a puzzle in the next card."
+   "context": "This card gives the two limits of the copying enzyme, which lead to a puzzle in the next card.",
+   "tier": "req"
   },
   {
    "concept": "So one new strand is made in one smooth run and the other in short pieces: the Okazaki fragments",
@@ -97,7 +101,8 @@
    "perspectives": [],
    "one_view": "The short pieces have been caught and measured in many kinds of cell. There is one honest account.",
    "art": "A Y-shaped opening ladder with one new strand drawn as a long unbroken arrow and the other as a row of short arrows pointing the opposite way.",
-   "context": "This card solves the puzzle of the two directions: one strand is made smoothly and the other in short stitched pieces."
+   "context": "This card solves the puzzle of the two directions: one strand is made smoothly and the other in short stitched pieces.",
+   "tier": "req"
   },
   {
    "concept": "The copying team checks its own work",
@@ -111,7 +116,8 @@
    "perspectives": [],
    "one_view": "These rates have been measured in bacteria and in human cells and are given as rough figures.",
    "art": "A polymerase on a strand with a small red wrong letter being snipped off behind it, and a green correct letter waiting.",
-   "context": "This card explains how copying can be both fast and nearly exact."
+   "context": "This card explains how copying can be both fast and nearly exact.",
+   "tier": "opt"
   },
   {
    "concept": "The very end of a chromosome cannot be copied fully, so chromosomes have caps called telomeres",
@@ -133,7 +139,8 @@
     }
    ],
    "art": "A chromosome shaped like an X with bright caps on its four tips, and a zoom showing the letters TTAGGG repeating.",
-   "context": "This card shows a weak point in the copying method, and the caps and enzyme that deal with it."
+   "context": "This card shows a weak point in the copying method, and the caps and enzyme that deal with it.",
+   "tier": "rec"
   },
   {
    "concept": "PCR: people borrowed the cell's copying method to copy DNA in a tube",
@@ -147,7 +154,8 @@
    "perspectives": [],
    "one_view": "PCR is a method in daily use.",
    "art": "A tube with one DNA piece, then arrows through a thermometer going up and down, with the pieces doubling: 1, 2, 4, 8.",
-   "context": "This card shows an engineering use: the cell's own way of copying DNA, run by people in a tube."
+   "context": "This card shows an engineering use: the cell's own way of copying DNA, run by people in a tube.",
+   "tier": "opt"
   },
   {
    "concept": "To use a gene, a cell copies that one stretch into RNA",
@@ -161,7 +169,8 @@
    "perspectives": [],
    "one_view": "Transcription has been watched one enzyme at a time. There is one honest view of the steps.",
    "art": "A DNA ladder with a small open bubble, an enzyme inside it, and a single wavy RNA strand trailing out behind the enzyme.",
-   "context": "This card moves from copying all the DNA to copying one gene as an RNA message."
+   "context": "This card moves from copying all the DNA to copying one gene as an RNA message.",
+   "tier": "req"
   },
   {
    "concept": "Genes have switches, and a cell turns a gene on only when the product is needed",
@@ -183,7 +192,8 @@
     }
    ],
    "art": "A gene with a blocking protein sitting in front of it, then the same gene with a sugar pulling the protein off and an enzyme rolling forward.",
-   "context": "This card explains how a cell starts copying a gene at the right place and only at the right time."
+   "context": "This card explains how a cell starts copying a gene at the right place and only at the right time.",
+   "tier": "rec"
   },
   {
    "concept": "In cells with a nucleus, the RNA message is cut and joined before use",
@@ -197,7 +207,8 @@
    "perspectives": [],
    "one_view": "Splicing is seen in every cell with a nucleus. Why genes came to be split in this way is not known, and is listed among the open questions.",
    "art": "A long RNA strip with coloured and grey sections, scissors removing the grey ones, and the coloured ones joined in two different orders below.",
-   "context": "This card shows that the message is edited after copying, which lets one gene serve more than one purpose."
+   "context": "This card shows that the message is edited after copying, which lets one gene serve more than one purpose.",
+   "tier": "rec"
   },
   {
    "concept": "The message is read in groups of three letters, from a fixed starting point",
@@ -211,7 +222,8 @@
    "perspectives": [],
    "one_view": "The reading in threes from a fixed start has been confirmed in every kind of living being tested.",
    "art": "A strip of letters with brackets under each three, and below it the same strip with the brackets shifted one place to the right.",
-   "context": "This card explains what a reading frame is, which the hands-on test of this lesson explores."
+   "context": "This card explains what a reading frame is, which the hands-on test of this lesson explores.",
+   "tier": "req"
   },
   {
    "concept": "The code table: 64 codons for 20 amino acids, read by Nirenberg, Matthaei and Khorana",
@@ -233,7 +245,8 @@
     }
    ],
    "art": "A round or square codon table with the three stop codons and the start codon AUG picked out in colour.",
-   "context": "This card looks closely at the code table: how it was read, and why many slips do no harm."
+   "context": "This card looks closely at the code table: how it was read, and why many slips do no harm.",
+   "tier": "req"
   },
   {
    "concept": "tRNA is the adaptor: one end reads a codon and the other end carries the amino acid",
@@ -247,7 +260,8 @@
    "perspectives": [],
    "one_view": "The structure and job of tRNA are agreed. Where the pairing of amino acid to tRNA comes from is the subject of the next card.",
    "art": "An L-shaped tRNA with three letters at the bottom tip paired to a codon on a strand, and a coloured bead at the top tip.",
-   "context": "This card introduces the adaptor that connects the world of letters to the world of amino acids."
+   "context": "This card introduces the adaptor that connects the world of letters to the world of amino acids.",
+   "tier": "rec"
   },
   {
    "concept": "The meaning of the code is kept by twenty loading enzymes",
@@ -269,7 +283,8 @@
     }
    ],
    "art": "An enzyme with two pockets, one holding an amino acid and the other gripping the end of a tRNA, joining the two.",
-   "context": "This card shows where the meaning of the code is kept: in the enzymes that load each tRNA."
+   "context": "This card shows where the meaning of the code is kept: in the enzymes that load each tRNA.",
+   "tier": "rec"
   },
   {
    "concept": "The ribosome joins the amino acids, and the working centre of the ribosome is RNA",
@@ -291,7 +306,8 @@
     }
    ],
    "art": "A ribosome drawn as two rounded parts on a message strand with three numbered seats, a tRNA in each, and a bead chain rising out of the top.",
-   "context": "This card shows the last step, where the chain of amino acids is built, and what the builder is made of."
+   "context": "This card shows the last step, where the chain of amino acids is built, and what the builder is made of.",
+   "tier": "opt"
   },
   {
    "concept": "Information passes from DNA to RNA to protein, sometimes from RNA back to DNA, and never from protein back",
@@ -313,7 +329,8 @@
     }
    ],
    "art": "Three boxes marked DNA, RNA and protein with solid arrows from DNA to RNA and RNA to protein, a dotted arrow from RNA back to DNA, and a crossed-out arrow from protein backwards.",
-   "context": "This card states the rule about which way sequence information passes, and the exception that surprised people."
+   "context": "This card states the rule about which way sequence information passes, and the exception that surprised people.",
+   "tier": "opt"
   },
   {
    "concept": "Most RNA is never translated, and scientists disagree about how much of our DNA does anything",
@@ -335,7 +352,8 @@
     }
    ],
    "art": "A long bar representing the genome with a very thin slice coloured for protein-coding, a wider slice shaded with question marks, and an onion beside it.",
-   "context": "This card gives a live disagreement: how much of DNA has a job, and what 'having a job' should mean."
+   "context": "This card gives a live disagreement: how much of DNA has a job, and what 'having a job' should mean.",
+   "tier": "opt"
   },
   {
    "concept": "Cells copy chemical marks on DNA as well as the letters",
@@ -357,7 +375,8 @@
     }
    ],
    "art": "A DNA ladder being copied, with small flags on the old strand and an enzyme adding matching flags to the new strand.",
-   "context": "This card adds a second layer of copying, the tags on DNA, and an argument about how far it reaches."
+   "context": "This card adds a second layer of copying, the tags on DNA, and an argument about how far it reaches.",
+   "tier": "opt"
   },
   {
    "concept": "Bija and its parts: how Charaka's school of medicine in ancient India thought about what is passed on",
@@ -379,7 +398,8 @@
     }
    ],
    "art": "A palm-leaf page with a drawing of a seed divided into small sections, each joined by a thin line to a part of a sprouting plant.",
-   "context": "This card gives an Indian view of heredity from about two thousand years ago, and says what it did and did not know."
+   "context": "This card gives an Indian view of heredity from about two thousand years ago, and says what it did and did not know.",
+   "tier": "opt"
   },
   {
    "concept": "People can write a whole genome, and still do not know what a third of the simplest cell's genes do",
@@ -401,7 +421,8 @@
     }
    ],
    "art": "A circular genome drawn as a ring of 473 small blocks, about a third of them left blank with question marks.",
-   "context": "This card shows where knowledge stops: even the simplest working genome contains many genes whose jobs are unknown."
+   "context": "This card shows where knowledge stops: even the simplest working genome contains many genes whose jobs are unknown.",
+   "tier": "opt"
   }
  ],
  "agreed": [

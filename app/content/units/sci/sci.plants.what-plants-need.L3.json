@@ -180,7 +180,8 @@
    ],
    "perspectives": [],
    "art": "A happy plant in a pot surrounded by five small pictures: the Sun, a watering can, a breeze, a thermometer and a handful of soil.",
-   "context": "This card gives the main idea of the whole unit: the list of things a plant needs."
+   "context": "This card gives the main idea of the whole unit: the list of things a plant needs.",
+   "tier": "req"
   },
   {
    "concept": "A fair test changes only one thing",
@@ -194,7 +195,8 @@
    ],
    "perspectives": [],
    "art": "Two identical paper cups of seedlings side by side with matching labels, the same spoon, the same soil bag, and one cardboard box over just one of them.",
-   "context": "Scientists find out what a plant needs by testing. This card explains what makes a test fair, so its answer can be trusted."
+   "context": "Scientists find out what a plant needs by testing. This card explains what makes a test fair, so its answer can be trusted.",
+   "tier": "req"
   },
   {
    "concept": "Light: why the dark seedling grows tall and yellow",
@@ -228,7 +230,8 @@
      }
     ]
    },
-   "how": "e1"
+   "how": "e1",
+   "tier": "req"
   },
   {
    "concept": "Water: just right, not as much as possible",
@@ -242,7 +245,8 @@
    ],
    "perspectives": [],
    "art": "Three pots, a dry drooping plant, a happy green plant in damp soil and a yellow plant in soggy soil, with a zoom-in showing air spaces between soil grains in the middle pot.",
-   "context": "People often think that more water is always better for a plant. This card explains why water must be just right."
+   "context": "People often think that more water is always better for a plant. This card explains why water must be just right.",
+   "tier": "req"
   },
   {
    "concept": "Warmth: growing faster, slower, or not at all",
@@ -294,7 +298,8 @@
      }
     ]
    },
-   "how": "e3"
+   "how": "e3",
+   "tier": "req"
   },
   {
    "concept": "Each kind of plant has their own just right",
@@ -309,7 +314,8 @@
    ],
    "perspectives": [],
    "art": "A row of plants each in their own home: a cactus in a desert, a fern by a waterfall, a wheat field in winter mist, rice in a flooded monsoon field.",
-   "context": "Do all plants need the same things? This card explains that each kind of plant has their own just right."
+   "context": "Do all plants need the same things? This card explains that each kind of plant has their own just right.",
+   "tier": "rec"
   },
   {
    "concept": "The shortest plank: the need in shortest supply",
@@ -330,7 +336,8 @@
     }
    ],
    "art": "A wooden bucket with planks labelled light, water, warmth, air and minerals, with water spilling out over the shortest plank, labelled light.",
-   "context": "Which need matters most? This card is about an old idea: that a plant grows only as well as their scarcest need allows."
+   "context": "Which need matters most? This card is about an old idea: that a plant grows only as well as their scarcest need allows.",
+   "tier": "rec"
   },
   {
    "concept": "Measuring growth: watching a plant grow minute by minute",
@@ -344,7 +351,8 @@
    ],
    "perspectives": [],
    "art": "Jagadish Chandra Bose in a Kolkata laboratory beside a brass crescograph, a needle tracing a wavy line on a smoked glass plate as a potted plant grows.",
-   "context": "How do we see something that is too slow to see? This card is about measuring a plant's growth, from a school ruler to Jagadish Chandra Bose's growth machine."
+   "context": "How do we see something that is too slow to see? This card is about measuring a plant's growth, from a school ruler to Jagadish Chandra Bose's growth machine.",
+   "tier": "rec"
   },
   {
    "concept": "Warmth deep down: moving molecules",
@@ -357,7 +365,8 @@
    ],
    "perspectives": [],
    "art": "A zoom from a moong sprout into a cell, then to tiny moving balls bumping into a folded ribbon-shaped enzyme, slow and blue in the cold, fast and red in the warm.",
-   "context": "This card zooms in, far past anything a microscope can show, to see why warmth makes plants grow faster."
+   "context": "This card zooms in, far past anything a microscope can show, to see why warmth makes plants grow faster.",
+   "tier": "opt"
   },
   {
    "concept": "How does a plant know they are in the dark, or the warm?",
@@ -378,7 +387,8 @@
     }
    ],
    "art": "A tiny cartoon switch inside a leaf cell: a red sunbeam flips it ON, a dark night slowly flips it OFF, and a little thermometer beside it shows that warmth speeds up the flip back.",
-   "context": "Plants sense light and warmth without eyes or a brain like ours. This card is about how they still notice light and warmth, and what scientists are still finding out."
+   "context": "Plants sense light and warmth without eyes or a brain like ours. This card is about how they still notice light and warmth, and what scientists are still finding out.",
+   "tier": "rec"
   },
   {
    "concept": "Do plants need soil?",
@@ -392,7 +402,11 @@
    ],
    "perspectives": [],
    "art": "A money plant in a glass jar of water beside a plant in soil, with arrows showing that both get water, air, minerals and support.",
-   "context": "Most plants grow in soil. This card asks whether soil itself is a need, or only what soil gives."
+   "context": "Most plants grow in soil. This card asks whether soil itself is a need, or only what soil gives.",
+   "tier": "opt",
+   "quiz": [
+    13
+   ]
   },
   {
    "concept": "Light comes from a star",
@@ -405,7 +419,8 @@
    ],
    "perspectives": [],
    "art": "A beam of light travelling from the glowing Sun across black space to a moong seedling on an Indian windowsill, a clock showing 8 minutes along the way.",
-   "context": "This card follows the light that a plant needs all the way back to the Sun."
+   "context": "This card follows the light that a plant needs all the way back to the Sun.",
+   "tier": "opt"
   },
   {
    "concept": "Plants in space and on the Moon",
@@ -419,7 +434,8 @@
    ],
    "perspectives": [],
    "art": "Inside a space station, an astronaut holding a small leaf of red lettuce growing under pink-purple lamps, Earth in the window behind.",
-   "context": "Could plants grow in space? This card is about what happened when people tried, which shows very clearly what plants need."
+   "context": "Could plants grow in space? This card is about what happened when people tried, which shows very clearly what plants need.",
+   "tier": "rec"
   },
   {
    "concept": "Do plants grow better with music or talking?",
@@ -444,7 +460,8 @@
     }
    ],
    "art": "A child singing to a tulsi plant, with small question marks floating above: music? care? water? breath?",
-   "context": "Many people believe plants like music. This card looks at what scientists have found, and why it is hard to test fairly."
+   "context": "Many people believe plants like music. This card looks at what scientists have found, and why it is hard to test fairly.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -4005,7 +4022,8 @@
    ],
    "a": 2,
    "why": "The lamps give light, mostly red and blue, the colours leaves use most. Water and minerals come from a pillow of soil-like material. Picking 'water' mixes up what a lamp gives with what a watering can gives.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 11
   },
   {
    "t": "mcq",

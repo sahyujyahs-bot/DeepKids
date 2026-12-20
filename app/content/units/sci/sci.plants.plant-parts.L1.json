@@ -70,7 +70,8 @@
    ],
    "perspectives": [],
    "context": "This card is about the sprout test, where moong sprouts grew on a cloth and on a steel plate.",
-   "art": "The soil under a small plant drawn cut away, showing roots branching into thinner and thinner roots, wrapped round small grains of soil."
+   "art": "The soil under a small plant drawn cut away, showing roots branching into thinner and thinner roots, wrapped round small grains of soil.",
+   "tier": "req"
   },
   {
    "concept": "The stem holds the plant up and carries water",
@@ -84,7 +85,8 @@
    ],
    "perspectives": [],
    "context": "This card is about the stem, the part between the roots and the leaves.",
-   "art": "A plant with a see-through stem, showing blue arrows of water going up and orange arrows of food going down to the roots."
+   "art": "A plant with a see-through stem, showing blue arrows of water going up and orange arrows of food going down to the roots.",
+   "tier": "req"
   },
   {
    "concept": "Leaves make food from sunlight",
@@ -98,7 +100,8 @@
    ],
    "perspectives": [],
    "context": "This card is about leaves, and how a plant makes food.",
-   "art": "A green leaf in sunlight with a soft arrow of air going in and a little heap of sugar drawn beside it."
+   "art": "A green leaf in sunlight with a soft arrow of air going in and a little heap of sugar drawn beside it.",
+   "tier": "rec"
   },
   {
    "concept": "Flowers, fruits and seeds make new plants",
@@ -112,7 +115,8 @@
    ],
    "perspectives": [],
    "context": "This card is about the top part of a plant: flowers, the fruits they grow into, and the seeds inside.",
-   "art": "Four small pictures in a row: a purple brinjal flower, a bee on the flower, a small green brinjal with the flower's cap, and a cut brinjal full of seeds."
+   "art": "Four small pictures in a row: a purple brinjal flower, a bee on the flower, a small green brinjal with the flower's cap, and a cut brinjal full of seeds.",
+   "tier": "rec"
   },
   {
    "concept": "The parts work for the whole plant",
@@ -126,7 +130,8 @@
    ],
    "perspectives": [],
    "context": "This card is about how the six parts of a plant help each other.",
-   "art": "A plant drawn with a blue arrow going up from the roots to the leaves and an orange arrow going down from the leaves to the roots."
+   "art": "A plant drawn with a blue arrow going up from the roots to the leaves and an orange arrow going down from the leaves to the roots.",
+   "tier": "rec"
   },
   {
    "concept": "Do roots feel and choose?",
@@ -148,7 +153,8 @@
     }
    ],
    "context": "This card is about whether roots feel the soil and choose where to grow.",
-   "art": "A root tip under the soil turning round a small stone, with a wet patch of soil nearby that the root is growing towards."
+   "art": "A root tip under the soil turning round a small stone, with a wet patch of soil nearby that the root is growing towards.",
+   "tier": "opt"
   }
  ],
  "agreed": [

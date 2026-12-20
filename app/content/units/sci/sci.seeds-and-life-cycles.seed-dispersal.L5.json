@@ -156,7 +156,8 @@
     "A groundnut plant is an exception. The plant pushes the young pods into the soil right beside the parent."
    ],
    "perspectives": [],
-   "art": "A big tree with a crowd of small weak seedlings in the shade below, insects on their leaves, and one healthy seedling growing in a sunny gap far to the side."
+   "art": "A big tree with a crowd of small weak seedlings in the shade below, insects on their leaves, and one healthy seedling growing in a sunny gap far to the side.",
+   "tier": "req"
   },
   {
    "concept": "Reading a fruit: the shape shows how the seeds travel",
@@ -170,7 +171,8 @@
     "A ripe tomato is soft, red and juicy, with small slippery seeds that pass through an animal unharmed."
    ],
    "perspectives": [],
-   "art": "Six small pictures in a grid: a winged seed in the wind, a husked coconut on water, a bird eating a berry, a hooked burr on a sock, a pod bursting, and an ant carrying a seed."
+   "art": "Six small pictures in a grid: a winged seed in the wind, a husked coconut on water, a bird eating a berry, a hooked burr on a sock, a pod bursting, and an ant carrying a seed.",
+   "tier": "req"
   },
   {
    "concept": "How a wing slows a fall",
@@ -183,7 +185,8 @@
     "A person under an open parachute falls at about 5 metres each second, slow enough to land safely."
    ],
    "perspectives": [],
-   "art": "Two falling seeds side by side: a packed one with a long down arrow for weight and a short up arrow for drag, and a winged one with the two arrows equal."
+   "art": "Two falling seeds side by side: a packed one with a long down arrow for weight and a short up arrow for drag, and a winged one with the two arrows equal.",
+   "tier": "req"
   },
   {
    "concept": "The spinning seed: a wing that makes a small whirl of air",
@@ -196,7 +199,8 @@
     "The fruit of the vine called hiptage, or madhavi lata, has three wings and spins as it falls."
    ],
    "perspectives": [],
-   "art": "A one-winged mahogany seed spinning, drawn from the side, with a small swirl of air above the front edge of the wing and an arrow marked lift pointing up."
+   "art": "A one-winged mahogany seed spinning, drawn from the side, with a small swirl of air above the front edge of the wing and an arrow marked lift pointing up.",
+   "tier": "opt"
   },
   {
    "concept": "The parachute of hairs",
@@ -209,7 +213,8 @@
     "The floss of the silk cotton tree drifts across towns in the hot weeks before the monsoon, carrying the seeds."
    ],
    "perspectives": [],
-   "art": "A single dandelion fruit drawn large, falling, with a ring-shaped swirl of air drawn just above the tuft of hairs."
+   "art": "A single dandelion fruit drawn large, falling, with a ring-shaped swirl of air drawn just above the tuft of hairs.",
+   "tier": "rec"
   },
   {
    "concept": "The wind does the carrying",
@@ -222,7 +227,8 @@
     "Many trees with winged seeds drop them in the dry, windy season, when the leaves are off and the wind passes through."
    ],
    "perspectives": [],
-   "art": "A tall tree and a short bush in the same wind, each letting go one winged seed, with a long slanting path from the tree and a short one from the bush."
+   "art": "A tall tree and a short bush in the same wind, each letting go one winged seed, with a long slanting path from the tree and a short one from the bush.",
+   "tier": "req"
   },
   {
    "concept": "The seed shadow: most land near, a few go far",
@@ -235,7 +241,8 @@
     "Peepal seedlings sprout on high walls and temple towers, far from any peepal tree."
    ],
    "perspectives": [],
-   "art": "A bar chart drawn as columns of seeds: a tall column close to a tree, shorter and shorter columns farther away, and one single seed very far to the right."
+   "art": "A bar chart drawn as columns of seeds: a tall column close to a tree, shorter and shorter columns farther away, and one single seed very far to the right.",
+   "tier": "rec"
   },
   {
    "concept": "Carried by water",
@@ -248,7 +255,8 @@
     "The Indian almond tree, common on beaches and city roads, has a corky fruit that floats in the sea."
    ],
    "perspectives": [],
-   "art": "A coconut cut in half to show the skin, the thick fibre husk, the shell and the seed inside, floating on sea water."
+   "art": "A coconut cut in half to show the skin, the thick fibre husk, the shell and the seed inside, floating on sea water.",
+   "tier": "req"
   },
   {
    "concept": "Carried by animals",
@@ -262,7 +270,8 @@
     "A squirrel buries nuts to eat later and forgets some. The forgotten ones can sprout."
    ],
    "perspectives": [],
-   "art": "A great hornbill in flight over a forest with a fruit in the beak, and below, a seedling growing from a dropped seed far from a large fruiting tree."
+   "art": "A great hornbill in flight over a forest with a fruit in the beak, and below, a seedling growing from a dropped seed far from a large fruiting tree.",
+   "tier": "rec"
   },
   {
    "concept": "Thrown by the plant",
@@ -275,7 +284,8 @@
     "Castor capsules dry and snap open in the sun, and the seeds fly out."
    ],
    "perspectives": [],
-   "art": "A balsam pod in three stages: closed and fat, splitting along the seams, and with the five strips curled into tight coils as seeds fly away."
+   "art": "A balsam pod in three stages: closed and fat, splitting along the seams, and with the five strips curled into tight coils as seeds fly away.",
+   "tier": "rec"
   },
   {
    "concept": "Big seed or far seed: a plant has one budget",
@@ -288,7 +298,8 @@
     "A mango seedling can live for weeks in deep shade on the food in the large seed."
    ],
    "perspectives": [],
-   "art": "A balance scale with one huge double-lobed coco de mer seed on one pan and a heap of dust-fine orchid seeds on the other."
+   "art": "A balance scale with one huge double-lobed coco de mer seed on one pan and a heap of dust-fine orchid seeds on the other.",
+   "tier": "opt"
   },
   {
    "concept": "People as seed carriers",
@@ -301,7 +312,8 @@
     "A maize cob is wrapped so tightly in leaves that the kernels have no way out unless someone opens the cob."
    ],
    "perspectives": [],
-   "art": "An old sailing ship on the sea between two coasts, with a line of small pictures above it going one way (chilli, tomato, potato, maize) and another line going the other way (pepper, mango, sugarcane)."
+   "art": "An old sailing ship on the sea between two coasts, with a line of small pictures above it going one way (chilli, tomato, potato, maize) and another line going the other way (pepper, mango, sugarcane).",
+   "tier": "rec"
   },
   {
    "concept": "People as seed savers",
@@ -314,7 +326,8 @@
     "In Telangana, women of the Deccan Development Society keep village seed banks of millets and pulses in clay pots."
    ],
    "perspectives": [],
-   "art": "A woman sitting on a veranda among clay pots and cloth bundles of seeds, each with a label, holding out a handful of seeds to a child."
+   "art": "A woman sitting on a veranda among clay pots and cloth bundles of seeds, each with a label, holding out a handful of seeds to a child.",
+   "tier": "rec"
   },
   {
    "concept": "Does a plant decide when to let a seed go?",
@@ -340,7 +353,8 @@
      "explanation": "The timing was shaped over a very long time, because plants that let go in good winds left more young. Whether you call the result a decision depends on what you mean by the word."
     }
    ],
-   "art": "The same dandelion seed head drawn twice: wide open under a sun with seeds leaving on the wind, and closed tight under a rain cloud."
+   "art": "The same dandelion seed head drawn twice: wide open under a sun with seeds leaving on the wind, and closed tight under a rain cloud.",
+   "tier": "opt"
   }
  ],
  "agreed": [

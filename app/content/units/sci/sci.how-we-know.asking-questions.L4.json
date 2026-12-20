@@ -150,7 +150,8 @@
     "The fan blades turn slowly. That is an observation. 'The fan is about to break' is an inference."
    ],
    "art": "A page split in two columns headed I saw and I think, with sentences about a wet tumbler sorted into them.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Rival explanations: many stories for one thing you saw",
@@ -163,7 +164,8 @@
     "A crow keeps visiting the balcony: for the water pot, for the dry rice, or because someone feeds them."
    ],
    "art": "Three arrows from one wet wall patch to three drawings of possible causes: a pipe, rain and a cold pipe.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "A deciding question tells two ideas apart",
@@ -176,7 +178,8 @@
     "Is a wet patch on the wall from a pipe or from rain? Ask: does the patch grow on a dry day?"
    ],
    "art": "A signpost at a fork in a path, each arm pointing to one idea, with a question on the post.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "If-then predictions",
@@ -189,7 +192,8 @@
     "If arm span is the same as height, then the difference between the two will be close to zero for everyone."
    ],
    "art": "A notebook page with two if-then sentences written side by side and a blank space for the result.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "An idea you can test must be able to fail",
@@ -202,7 +206,8 @@
     "'Mangoes taste best because that is how mangoes are' cannot be tested, because no result could ever show it wrong."
    ],
    "art": "A boxer's head sticking out of a box labelled testable idea, next to a closed box labelled can never be wrong.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Five ways of finding out",
@@ -215,7 +220,8 @@
     "How far away is the Moon? Look it up, because we cannot test it at home."
    ],
    "art": "Five small pictures in a row: a balance for a fair test, a row of people for a pattern, a clock for a long watch, a book for looking it up, and a toy model.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Why drops form on the outside of a cold tumbler",
@@ -228,7 +234,8 @@
     "On a very dry winter day a cold tumbler may stay almost dry for a long time, because there is little vapour to collect."
    ],
    "art": "A cross-section of a cold steel tumbler with tiny dots of water vapour in the air landing on its outer wall and growing into drops, and clear water on the inside.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Looking for a pattern in many cases",
@@ -241,7 +248,8 @@
     "Note the time each school bus arrives on twenty mornings and look for the usual time and the wobble."
    ],
    "art": "A table of eight people with two columns, height and arm span, next to a dotted graph with the dots lying close to a rising line.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "A pattern is not the same as a cause",
@@ -254,7 +262,8 @@
     "Tall people have long arms because one growing body makes both, not because one causes the other."
    ],
    "art": "Three circles: age, shoe size and reading level, with arrows from age to the other two and none between shoe size and reading.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "When the result is a surprise",
@@ -267,7 +276,8 @@
     "A pigeon stays on the tank after the usual time. Write it down. It may be just one odd pigeon, or it may be a clue."
    ],
    "art": "A hand holding a strange squiggle on a paper chart with a magnifying glass over it, and a note: check, repeat, write it down.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Why we see what we expect",
@@ -280,7 +290,8 @@
     "Francis Bacon, an English thinker, wrote in 1620 that a mind that has taken up an idea draws everything else in to support it."
    ],
    "art": "Two people looking through different coloured glasses at the same drawing and seeing different things.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Signal or noise? Jocelyn Bell's star-time test",
@@ -293,7 +304,8 @@
     "Astronomers still check strange signals by asking if they come back at star time."
    ],
    "art": "A paper chart with a small repeating bump marked with an arrow, and a clock face beside a star map showing the bump coming four minutes earlier each day.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "How do pigeons tell that evening is coming?",
@@ -306,7 +318,8 @@
     "A very dark rain cloud in the afternoon can make birds settle for the night early."
    ],
    "art": "Pigeons settling along a rooftop edge under an orange evening sky with a faint streetlight beginning to glow.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Can every question be answered by a test?",
@@ -327,7 +340,8 @@
      "who": "Many philosophers and some scientists",
      "explanation": "Science and values meet all the time. What scientists choose to ask, which tests are allowed, and what we do with the results all depend on what people care about. Evidence helps us argue about fairness, even if it cannot settle it alone."
     }
-   ]
+   ],
+   "tier": "opt"
   }
  ],
  "agreed": [

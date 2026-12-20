@@ -226,6 +226,7 @@ function mergeIn(a, b) {
     snz: { ...(b.snz || {}), ...(a.snz || {}) },
     rem: { ...(b.rem || {}), ...(a.rem || {}) },
     parent: { ...keep(b.parent), ...keep(a.parent) },
+    tutor: mergeTutor(a.tutor, b.tutor),
   };
 }
 // wipes this log-in's family (plan, progress, classes, notes), so the welcome slides, sign-in and set-up can be tried afresh

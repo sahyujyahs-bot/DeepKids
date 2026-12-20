@@ -145,7 +145,8 @@
    ],
    "perspectives": [],
    "art": "A pair of eyes sending the same small shape to a brain, which has two thought bubbles, a small near ball and a big far ball, with a tick on one.",
-   "context": "This card explains why a picture can have two readings, and why the brain shows only one."
+   "context": "This card explains why a picture can have two readings, and why the brain shows only one.",
+   "tier": "req"
   },
   {
    "concept": "Pictures with two readings: the cube, the vase and the duck-rabbit",
@@ -159,7 +160,8 @@
    ],
    "perspectives": [],
    "art": "Three ambiguous drawings in a row, the cube, the vase and faces, and the duck-rabbit, each with two small arrows showing the two readings.",
-   "context": "This card explains the Count the Flips test and the other drawings that can be read in two ways."
+   "context": "This card explains the Count the Flips test and the other drawings that can be read in two ways.",
+   "tier": "req"
   },
   {
    "concept": "Attention: you see in detail only what you attend to",
@@ -173,7 +175,8 @@
    ],
    "perspectives": [],
    "art": "A video screen showing players in white shirts passing a ball, a gorilla in the middle of the screen, and a viewer with a pencil counting and not looking at the gorilla.",
-   "context": "This card explains the Blink Tray test and why you can miss big changes right in front of you."
+   "context": "This card explains the Blink Tray test and why you can miss big changes right in front of you.",
+   "tier": "req"
   },
   {
    "concept": "Expectation and search images: you find what you look for",
@@ -187,7 +190,8 @@
    ],
    "perspectives": [],
    "art": "A bush full of green leaves with one leaf insect in the middle, circled faintly, and a man's eyes looking at a bug-shaped thought bubble.",
-   "context": "This card explains the F test and why you can overlook what you are not looking for."
+   "context": "This card explains the F test and why you can overlook what you are not looking for.",
+   "tier": "req"
   },
   {
    "concept": "Grouping and ghost shapes: the brain joins bits into wholes",
@@ -201,7 +205,8 @@
    ],
    "perspectives": [],
    "art": "Three black circles with wedges removed, arranged so that a white triangle seems to float in front, with its faint edges shown as dotted lines.",
-   "context": "This card explains the Ghost Triangle activity and how the brain completes shapes."
+   "context": "This card explains the Ghost Triangle activity and how the brain completes shapes.",
+   "tier": "rec"
   },
   {
    "concept": "Faces: a special skill, and faces everywhere",
@@ -215,7 +220,8 @@
    ],
    "perspectives": [],
    "art": "A face photo upright with a changed mouth that looks horrible, and the same photo turned upside down looking almost normal.",
-   "context": "This card explains the Upside-Down Faces test and why you see faces in objects."
+   "context": "This card explains the Upside-Down Faces test and why you see faces in objects.",
+   "tier": "rec"
   },
   {
    "concept": "Camouflage works by fooling how the brain reads",
@@ -229,7 +235,8 @@
    ],
    "perspectives": [],
    "art": "A tiger half hidden in tall grass, a leaf butterfly folded like a dead leaf, and a stick insect on a twig, each with a faint outline drawn.",
-   "context": "This card explains the Hide the Beetle challenge and how camouflage fools the brain."
+   "context": "This card explains the Hide the Beetle challenge and how camouflage fools the brain.",
+   "tier": "rec"
   },
   {
    "concept": "Every animal lives in a world of their own: the umwelt",
@@ -243,7 +250,8 @@
    ],
    "perspectives": [],
    "art": "A flower shown twice, once plain yellow as a child sees it, and once with a dark ultraviolet target pattern as a bee sees the flower.",
-   "context": "This card explains why other animals do not sense the same world as we do, and what that tells us."
+   "context": "This card explains why other animals do not sense the same world as we do, and what that tells us.",
+   "tier": "rec"
   },
   {
    "concept": "The dress: the same photo, different colours",
@@ -265,7 +273,8 @@
     }
    ],
    "art": "A dress shown in a middle strip with blue-and-black on one side and white-and-gold on the other, and two children looking at it with different thought bubbles.",
-   "context": "This card is about a photo that people still argue about, and what it shows about colour and the brain."
+   "context": "This card is about a photo that people still argue about, and what it shows about colour and the brain.",
+   "tier": "opt"
   },
   {
    "concept": "Seeing differently, or seeing different things?",
@@ -287,7 +296,8 @@
     }
    ],
    "art": "Two children looking at the same red apple, each with a thought bubble that is blank, and a question mark between them.",
-   "context": "This card is about a question nobody can yet answer: whether we all see the same thing."
+   "context": "This card is about a question nobody can yet answer: whether we all see the same thing.",
+   "tier": "opt"
   },
   {
    "concept": "Time in your head: a minute is not always a minute",
@@ -301,7 +311,8 @@
    ],
    "perspectives": [],
    "art": "Two clocks side by side with the same time, one drawn stretched long for a child waiting, and one drawn short for a child playing.",
-   "context": "This card is about whether the time we feel is the same as the time on the clock."
+   "context": "This card is about whether the time we feel is the same as the time on the clock.",
+   "tier": "opt"
   }
  ],
  "agreed": [

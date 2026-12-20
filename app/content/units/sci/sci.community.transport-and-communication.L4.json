@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "These are the working definitions used by engineers and historians, and they are not in dispute.",
    "art": "A sack of rice on a lorry with a long road ahead, and above it the words 'rice sent' shown three ways: on a paper slip, on a telephone wire and as flashes from a lamp.",
-   "context": "This card defines transport and communication and gives the difference between a thing and a pattern, which the whole lesson builds on."
+   "context": "This card defines transport and communication and gives the difference between a thing and a pattern, which the whole lesson builds on.",
+   "tier": "req"
   },
   {
    "concept": "For most of history, a message could travel only as fast as whoever carried it",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "The speeds of runners, horses and relay posts are well recorded and agreed.",
    "art": "A chain of runners along a road, each handing a bag to the next at a small roadside hut, with a rod of bells in the hand of the one arriving.",
-   "context": "This card shows the old limit: a message was a carried thing, so news moved at the speed of runners, riders, ships and birds."
+   "context": "This card shows the old limit: a message was a carried thing, so news moved at the speed of runners, riders, ships and birds.",
+   "tier": "req"
   },
   {
    "concept": "Muscles set the first limits on speed and load",
@@ -64,7 +66,8 @@
    "perspectives": [],
    "one_view": "The power of people and working animals has been measured and is agreed.",
    "art": "Three figures with their power written beside them in watts: a person carrying a headload, a bullock cart and a horse rider.",
-   "context": "This card explains why early transport was slow: its power came only from the muscles of people and other animals."
+   "context": "This card explains why early transport was slow: its power came only from the muscles of people and other animals.",
+   "tier": "req"
   },
   {
    "concept": "Water carries heavy loads cheaply",
@@ -86,7 +89,8 @@
     }
    ],
    "art": "A horse on a towpath pulling a loaded barge along a canal, beside the same horse pulling a much smaller cart on a road, with the loads labelled thirty tonnes and one tonne.",
-   "context": "This card explains why boats and ships have always carried the heaviest loads: water holds the weight and resists slow motion very little."
+   "context": "This card explains why boats and ships have always carried the heaviest loads: water holds the weight and resists slow motion very little.",
+   "tier": "req"
   },
   {
    "concept": "Wind was the first engine that needed no food, and the monsoon was a timetable",
@@ -100,7 +104,8 @@
    "perspectives": [],
    "one_view": "The pattern of the monsoon winds and its use by sailors is recorded in many old sources and agreed.",
    "art": "A map of the Arabian Sea with a curved arrow from Arabia to Kerala marked June to September, a return arrow marked November to February, and a sailing ship on each.",
-   "context": "This card adds wind to muscle as a source of power, and shows how the monsoon set the timetable of sea trade to India."
+   "context": "This card adds wind to muscle as a source of power, and shows how the monsoon set the timetable of sea trade to India.",
+   "tier": "opt"
   },
   {
    "concept": "A traveller has to know where they are: finding the way with the sky, and with instruments",
@@ -122,7 +127,8 @@
     }
    ],
    "art": "A double-hulled canoe at night under a sky of stars, with one sailor pointing to a star near the horizon and long swells drawn as curved lines crossing the sea.",
-   "context": "This card covers the knowledge side of transport: how travellers found their way across open sea, with and without instruments."
+   "context": "This card covers the knowledge side of transport: how travellers found their way across open sea, with and without instruments.",
+   "tier": "opt"
   },
   {
    "concept": "Engines turn heat into motion, and railways joined the engine to a smooth steel track",
@@ -148,7 +154,8 @@
     }
    ],
    "art": "A steam locomotive of the 1850s pulling carriages out of an Indian station, and beside it a modern electric goods locomotive under an overhead wire, with their power written in kilowatts.",
-   "context": "This card explains the two ideas behind the railway, an engine and a low-resistance track, and gives three views on what railways did for India."
+   "context": "This card explains the two ideas behind the railway, an engine and a low-resistance track, and gives three views on what railways did for India.",
+   "tier": "req"
   },
   {
    "concept": "Agreed standards let journeys join up: one gauge, one box, one time",
@@ -162,7 +169,8 @@
    "perspectives": [],
    "one_view": "That shared standards speed up transport is plain from the records of ports and railways.",
    "art": "Three small pictures: two railway tracks of different widths meeting at a platform piled with goods, a crane lifting a container from a ship to a train, and two station clocks showing the same time.",
-   "context": "This card shows that agreements, and not only engines, made transport fast: one track width, one size of box and one shared time."
+   "context": "This card shows that agreements, and not only engines, made transport fast: one track width, one size of box and one shared time.",
+   "tier": "opt"
   },
   {
    "concept": "One journey in five ages: Chennai to Delhi",
@@ -176,7 +184,8 @@
    "perspectives": [],
    "one_view": "These are worked figures from distance and speed. The exact times vary with the route and the train.",
    "art": "A bar chart of one journey with five bars of very different lengths labelled on foot, bullock cart, horse relay, train and aeroplane, with the times written on each.",
-   "context": "This card compares one long Indian journey across five ages of travel, to show how much and how recently travel time has shrunk."
+   "context": "This card compares one long Indian journey across five ages of travel, to show how much and how recently travel time has shrunk.",
+   "tier": "rec"
   },
   {
    "concept": "Speed has a price in energy",
@@ -190,7 +199,8 @@
    "perspectives": [],
    "one_view": "The growth of air resistance with speed and the energy figures for vehicles are measured and agreed.",
    "art": "A row of travellers, a cyclist, a full bus, a train, a car with one person and an aeroplane, each with a fuel gauge showing the energy used for one passenger over one kilometre.",
-   "context": "This card gives the cost of fast travel: energy use climbs steeply with speed and with empty seats, and the bicycle uses least."
+   "context": "This card gives the cost of fast travel: energy use climbs steeply with speed and with empty seats, and the bicycle uses least.",
+   "tier": "rec"
   },
   {
    "concept": "Does faster travel save time? People seem to travel for about an hour a day in every age",
@@ -212,7 +222,8 @@
     }
    ],
    "art": "Three maps of a city at the same scale, a small walking city, a larger tram city and a very wide car city, each with a clock showing one hour.",
-   "context": "This card questions the idea that faster transport saves time, and gives the evidence for and against a constant daily travel time."
+   "context": "This card questions the idea that faster transport saves time, and gives the evidence for and against a constant daily travel time.",
+   "tier": "rec"
   },
   {
    "concept": "Signals faster than any runner: drums, fires and flags need a code and a clear path",
@@ -226,7 +237,8 @@
    "perspectives": [],
    "one_view": "How drum, fire and tower signals worked is well recorded and agreed.",
    "art": "A line of hilltop towers with jointed wooden arms set in different positions, a watcher with a telescope on each, and rain clouds hiding one tower in the middle of the line.",
-   "context": "This card shows the first ways a message outran a messenger, using sound and light with an agreed code, and their limits."
+   "context": "This card shows the first ways a message outran a messenger, using sound and light with an agreed code, and their limits.",
+   "tier": "opt"
   },
   {
    "concept": "The electric telegraph separated the message from the messenger",
@@ -240,7 +252,8 @@
    "perspectives": [],
    "one_view": "The working of the telegraph and these dates are recorded history.",
    "art": "A telegraph key on a desk with a wire leading out of a window, across poles and under the sea to a second desk far away where a paper strip shows dots and dashes.",
-   "context": "This card marks the moment communication left transport behind: electric pulses in a wire carried a message with no messenger."
+   "context": "This card marks the moment communication left transport behind: electric pulses in a wire carried a message with no messenger.",
+   "tier": "req"
   },
   {
    "concept": "Radio waves carry messages with no wire at all",
@@ -262,7 +275,8 @@
     }
    ],
    "art": "A man in 1890s Calcutta beside a small spark device, with rings of waves passing through a wall to ring a bell in the next room, and beside it a modern phone and a tower joined by the same kind of rings.",
-   "context": "This card explains radio, which freed messages from wires, and gives the argument over who deserves the credit."
+   "context": "This card explains radio, which freed messages from wires, and gives the argument over who deserves the credit.",
+   "tier": "req"
   },
   {
    "concept": "A network needs addresses and relays, from the PIN code to the internet",
@@ -276,7 +290,8 @@
    "perspectives": [],
    "one_view": "How postal codes and packet networks work is an engineering design and is not in dispute.",
    "art": "A six-digit PIN code with brackets under the first digit, the next two and the last three, labelled zone, district and post office, beside a photo cut into four numbered pieces taking different paths to one phone.",
-   "context": "This card explains how a message finds one receiver among crores: an address read in parts, and relays that pass it on."
+   "context": "This card explains how a message finds one receiver among crores: an address read in parts, and relays that pass it on.",
+   "tier": "rec"
   },
   {
    "concept": "Satellites relay messages, and they tell vehicles where they are",
@@ -290,7 +305,8 @@
    "perspectives": [],
    "one_view": "The orbits and working of these satellites are measured and agreed.",
    "art": "A satellite high above India sending a wide cone of signal down to several villages with dish aerials, and in a corner a small photograph-style drawing of a satellite aerial standing on a bullock cart.",
-   "context": "This card explains what satellites do for both communication and transport: they relay signals over the curve of the Earth and let vehicles find their position."
+   "context": "This card explains what satellites do for both communication and transport: they relay signals over the curve of the Earth and let vehicles find their position.",
+   "tier": "opt"
   },
   {
    "concept": "Messages have a speed limit, which is the speed of light",
@@ -304,7 +320,8 @@
    "perspectives": [],
    "one_view": "The speed of light and these delays are measured and agreed.",
    "art": "The Earth with three dotted lines going out to a satellite, the Moon and Mars, each labelled with a stopwatch showing a quarter of a second, 1.3 seconds and 4 to 24 minutes.",
-   "context": "This card shows that even the fastest message takes time, and gives the delays to a satellite, the Moon and Mars."
+   "context": "This card shows that even the fastest message takes time, and gives the delays to a satellite, the Moon and Mars.",
+   "tier": "rec"
   },
   {
    "concept": "A slow carrier can beat a fast signal, because 'fast' has two meanings",
@@ -318,7 +335,8 @@
    "perspectives": [],
    "one_view": "Delay and rate are measured quantities, and engineers plan every network with both.",
    "art": "A split picture: a child knocking on a wall with letters appearing one by one on the far side, and a runner arriving with a whole written page, each with a stopwatch.",
-   "context": "This card explains the result of the Runner and the Knock Test: how soon a message starts to arrive and how much arrives each second are different things."
+   "context": "This card explains the result of the Runner and the Knock Test: how soon a message starts to arrive and how much arrives each second are different things.",
+   "tier": "rec"
   },
   {
    "concept": "Messages also travel across time, and old carriers can outlast new ones",
@@ -340,7 +358,8 @@
     }
    ],
    "art": "A stone pillar with cut letters, a bundle of palm leaves tied with string, a paper book and a computer disk in a row, each with a bar beneath showing how long it usually lasts.",
-   "context": "This card looks at messages sent across time, and shows that a newer carrier does not always last longer than an older one."
+   "context": "This card looks at messages sent across time, and shows that a newer carrier does not always last longer than an older one.",
+   "tier": "opt"
   },
   {
    "concept": "Living bodies run both systems too: blood transports, and nerves and chemicals carry messages",
@@ -362,7 +381,8 @@
     }
    ],
    "art": "An outline of a child's body with blood vessels in one colour and nerves in another, beside a tree with its two sets of tubes drawn in the trunk and fine threads joining its roots to a neighbour's.",
-   "context": "This card finds transport and communication inside living bodies, and gives both sides of a debate about messages between trees."
+   "context": "This card finds transport and communication inside living bodies, and gives both sides of a debate about messages between trees.",
+   "tier": "opt"
   },
   {
    "concept": "Electric vehicles are an old idea returning, and how clean they are is argued over",
@@ -384,7 +404,8 @@
     }
    ],
    "art": "An electric car of about 1900 with large spoked wheels beside a modern electric scooter at a charging point, with a faint line leading from the charger to a distant power station and a solar farm.",
-   "context": "This card looks at one answer to the pollution caused by transport, shows that it is an old idea, and gives both sides on how much it helps."
+   "context": "This card looks at one answer to the pollution caused by transport, shows that it is an old idea, and gives both sides on how much it helps.",
+   "tier": "opt"
   }
  ],
  "agreed": [

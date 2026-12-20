@@ -34,7 +34,8 @@
    "one_view": "That a range depends on both the place and the history of arrival is agreed by scientists who study where life lives. What they argue about is how the arrivals happened, which comes in later cards.",
    "art": "Two tick boxes over a map: 'Does the place suit them?' and 'Could they get there?', with a penguin looking north across a warm sea.",
    "context": "This card gives the main idea of the lesson: a place and a journey together decide where a living being is found.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Kangaroos are marsupials: mammals whose tiny newborn finishes growing in a pouch",
@@ -49,7 +50,8 @@
    "one_view": "How marsupial babies are born and raised has been watched and measured many times, and scientists agree on it.",
    "art": "A red kangaroo mother with a cut-away pouch showing a groundnut-sized newborn on a teat, and a real groundnut drawn beside for size.",
    "context": "This card says what a marsupial is, so that the puzzle of where marsupials live makes sense.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Wild kangaroos live only in Australia and New Guinea, though other lands would suit them",
@@ -64,7 +66,8 @@
    "one_view": "Where kangaroos live wild, and that carried wallabies survive elsewhere, are recorded facts. The explanation follows in the next cards.",
    "art": "A map with Australia and New Guinea shaded, and a small arrow carrying a wallaby by ship to New Zealand.",
    "context": "This card shows that other lands suit kangaroos, so the place alone cannot explain why they live only in one part of the world.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "The continents move a few centimetres a year, and Australia was once joined to Antarctica and South America",
@@ -79,7 +82,8 @@
    "one_view": "The movement of the plates is now measured directly by satellites, and geologists agree on it. The dates of each split are estimates from rocks and may shift a little.",
    "art": "Three small globes in a row showing the southern lands joined, then partly split, then as today, with Australia marked in one colour.",
    "context": "This card explains that land itself moves, which is how land animals could once walk to Australia.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Marsupials walked to Australia before the sea opened, and then changed there for about 4 crore years",
@@ -106,7 +110,8 @@
     }
    ],
    "art": "A line of small marsupials walking across a land bridge from South America through a green Antarctica into Australia, with the sea starting to open behind them.",
-   "context": "This card answers the kangaroo puzzle: their ancestors walked in before Australia was cut off, and the family grew up there."
+   "context": "This card answers the kangaroo puzzle: their ancestors walked in before Australia was cut off, and the family grew up there.",
+   "tier": "rec"
   },
   {
    "concept": "India was an island for crores of years, and some South Indian animals still carry that story",
@@ -121,7 +126,8 @@
    "one_view": "India's drift is agreed from rocks, fossils and satellite measurements. How many of India's living beings date from the island years, and how many arrived later, is still being worked out family by family.",
    "art": "India as an island in mid-ocean with a round purple frog on the southern tip, and a dotted line back to the small Seychelles islands.",
    "context": "This card shows that the kangaroo story has an Indian twin: India also drifted alone, and a frog in Kerala is evidence.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "An island is any place cut off by something its living beings cannot cross",
@@ -136,7 +142,8 @@
    "one_view": "That barriers other than sea cut living beings off is measured from the DNA of beings on each side. Scientists agree on it.",
    "art": "A row of mountain peaks with green forest caps above a line marked 1,500 metres, a small bird on each cap and hot brown valleys between.",
    "context": "This card widens the word island, so the child can find islands on a mountain, in a city and on a balcony.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Living beings cross barriers in four main ways: they fly, swim, float or ride",
@@ -151,7 +158,8 @@
    "one_view": "Each of these crossings has been watched or recorded. How often the rare ones, such as rafting, have happened in the past is argued, and that comes in a later card.",
    "art": "Four small scenes side by side: a bat flying, a spider on a silk thread in the wind, a coconut floating, and iguanas on a raft of logs.",
    "context": "This card lists the ways living beings reach a cut-off place, which you test with seeds in the Far Island Test.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "A far island gets only the good travellers, so whole groups are missing",
@@ -166,7 +174,8 @@
    "one_view": "Which groups are missing from far islands has been counted on hundreds of islands, and the pattern is agreed.",
    "art": "A mainland on the left with a crowd of different animals, a near island with half of them and a far island with only a bat, a bird and an insect.",
    "context": "This card explains the result of the Far Island Test: distance lets only some kinds through.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Small islands and far islands hold fewer kinds of living beings, and this has been tested",
@@ -189,7 +198,8 @@
     }
    ],
    "art": "Four islands on a grid: big and near with many dots, small and near with fewer, big and far with fewer, small and far with fewest.",
-   "context": "This card adds size to distance and tells how two scientists tested the idea on tiny mangrove islands."
+   "context": "This card adds size to distance and tells how two scientists tested the idea on tiny mangrove islands.",
+   "tier": "req"
   },
   {
    "concept": "Cut off for a long time, island beings become kinds found nowhere else",
@@ -204,7 +214,8 @@
    "one_view": "That long separation produces new kinds is supported by DNA from many islands. How new kinds form is taught in the lessons on natural selection.",
    "art": "One bird flying from a mainland to an island, then three panels of the island birds changing over time into a kind with a different beak and colour.",
    "context": "This card explains why islands are full of plants and animals that exist nowhere else.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Many island birds have lost flight and their fear of hunters",
@@ -219,7 +230,8 @@
    "one_view": "Flightless birds on hunter-free islands have been recorded all over the world, and the pattern is agreed.",
    "art": "A dodo standing calmly on a beach while a ship's boat lands, with a small Nicobar pigeon drawn in a corner labelled 'closest living relative'.",
    "context": "This card shows what island life removes, and why island beings are in danger when new animals arrive.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Do big animals shrink and small animals grow on islands? Scientists disagree",
@@ -242,7 +254,8 @@
     }
    ],
    "art": "A balance with a dwarf elephant beside a full-size one on the left and a giant island rat beside a small mainland rat on the right, with a question mark above.",
-   "context": "This card gives an island pattern that many books state as fact, and shows why scientists still argue about it."
+   "context": "This card gives an island pattern that many books state as fact, and shows why scientists still argue about it.",
+   "tier": "opt"
   },
   {
    "concept": "People now carry living beings across every barrier: native, introduced and invasive",
@@ -257,7 +270,8 @@
    "one_view": "That people have moved thousands of species is recorded history. Where to draw the line between introduced and invasive is argued, and that comes in a later card.",
    "art": "A steel plate of sambar and rice with small flags on the chilli, tomato and potato pointing across the sea to the Americas, and on the pepper pointing to Kerala.",
    "context": "This card gives the three words for who belongs where, and shows that much of an Indian meal is made of travellers.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Some newcomers take over because their enemies were left behind",
@@ -280,7 +294,8 @@
     }
    ],
    "art": "Two panels: lantana at home in America covered in caterpillars and beetles, and lantana in an Indian forest with clean leaves, spreading under trees.",
-   "context": "This card explains why a plant that is ordinary in her home can cover whole forests in a new land."
+   "context": "This card explains why a plant that is ordinary in her home can cover whole forests in a new land.",
+   "tier": "rec"
   },
   {
    "concept": "Islands are hurt most by newcomers, and India's own animals are invaders elsewhere",
@@ -295,7 +310,8 @@
    "one_view": "The losses on Guam, Hawaii and other islands are counted and agreed. No species is an invader by nature: the same animal is native in one land and invasive in another.",
    "art": "A world map with arrows leaving India: a mongoose to Hawaii and Jamaica, a myna to Australia, and an arrow arriving on Guam with a snake in a crate.",
    "context": "This card shows why islands lose the most, and that 'invasive' describes a situation and not a kind of animal.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Is every newcomer harmful? Scientists and communities disagree",
@@ -322,7 +338,8 @@
     }
    ],
    "art": "A thorny tree in dry land with three people looking at it: a botanist with a notebook, a charcoal maker with a sack, and a farmer beside a dry tank.",
-   "context": "This card gives the real argument about newcomer species, with a Tamil Nadu tree at the centre of it."
+   "context": "This card gives the real argument about newcomer species, with a Tamil Nadu tree at the centre of it.",
+   "tier": "rec"
   },
   {
    "concept": "People try to stop invasions by checking what travels and by bringing in a natural enemy with great care",
@@ -337,7 +354,8 @@
    "one_view": "These methods and their results are recorded. Which method to use in a given place is a decision that needs local knowledge and is often argued.",
    "art": "A ship letting out ballast water through a filter, an airport officer checking a potted plant, and a tiny weevil on a salvinia leaf.",
    "context": "This card shows the engineering side: how people try to block the journeys they themselves created.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Did beings spread by crossing the sea, or did the land move under them? Both, and the share is argued",
@@ -360,7 +378,8 @@
     }
    ],
    "art": "Two panels: a population of frogs split as land cracks apart, and a troop of monkeys on a floating mat of trees in mid-ocean.",
-   "context": "This card gives the long debate among scientists about how related beings came to live on separated lands."
+   "context": "This card gives the long debate among scientists about how related beings came to live on separated lands.",
+   "tier": "opt"
   },
   {
    "concept": "Ranges are moving now, because the Earth is heating",
@@ -375,7 +394,8 @@
    "one_view": "The shifts are measured from old and new records and are agreed. How fast each kind can move, and who will be left behind, is still being studied.",
    "art": "A mountain with coloured bands of forest, each band shifted a little upward compared with a faint outline of its old place, and a bird at the very top.",
    "context": "This card brings the idea into the present: where life lives is changing in the child's own lifetime.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "Old Tamil poets sorted the land into five tinai, each with their own plants and animals",
@@ -401,7 +421,8 @@
     }
    ],
    "art": "Five small landscape tiles in a row, mountain, forest, field, shore and dry land, each with one flower and one animal.",
-   "context": "This card gives an old South Indian way of matching beings to their land, beside two later views from Europe."
+   "context": "This card gives an old South Indian way of matching beings to their land, beside two later views from Europe.",
+   "tier": "opt"
   }
  ],
  "agreed": [

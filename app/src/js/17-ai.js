@@ -111,7 +111,7 @@ function billingBody() {
   const hist = (P.history || [])
     .map(
       (h) =>
-        `<div class="row" style="justify-content:space-between"><span class="xs">${dayOf(h.paid_at)} · ${h.kind === "ai" ? `${h.credits} AI credits` : h.months === 12 ? "Yearly membership" : "Monthly membership"}</span><span class="xs">${rupees(h.amount)}</span></div>`,
+        `<div class="row" style="justify-content:space-between"><span class="xs">${dayOf(h.paid_at)} · ${h.kind === "ai" ? `${h.credits} AI credits` : h.kind === "tutor" ? `${h.credits} AI Tutor credits` : h.months === 12 ? "Yearly membership" : "Monthly membership"}</span><span class="xs">${rupees(h.amount)}</span></div>`,
     )
     .join("");
   const email = window.DK_PLATFORM?.user?.()?.email;
@@ -123,8 +123,83 @@ function billingBody() {
     ${switches ? `<div class="col" style="gap:8px">${switches}</div><p class="xs muted">Nothing extra is charged today. You confirm auto-pay once more (₹5, refunded), and the new plan starts on ${dayOf(sub.current_end || P.trial)}, when your ${sub.current_end ? "current period" : "free trial period"} ends. Until then you keep your current plan.</p>` : ""}
     ${live && !ending ? "" : `${chargeNote}<div class="col" style="gap:8px">${plans || `<p class="sm">Plans open soon.</p>`}</div>`}
     <p class="xs muted">${cancellable ? "A subscription renews by itself until you cancel it here, any time, and you keep what you paid for until the period ends." : "A subscription renews by itself (card or UPI AutoPay) and you can cancel it here, any time."} Payments are taken by Razorpay. <a href="/terms.html" target="_blank" rel="noopener">Terms</a> · <a href="/privacy.html" target="_blank" rel="noopener">Privacy</a></p>${ui.bill?.err ? `<p class="sm err">${esc(ui.bill.err)}</p>` : ""}</section>
-  <section class="card"><span class="eyebrow">AI credits</span><b class="h4">${P.credits > 0 ? `${P.credits} left` : "None yet"}</b><p class="xs muted">The lessons, plans and worksheets never need credits. Only the AI helpers do, one credit each time.</p><button class="btn soft sm self-start" data-act="plus" data-r="chat">Top up AI credits</button></section>
+  <section class="card"><span class="eyebrow">AI credits · for everyday help</span><b class="h4">${P.credits > 0 ? `${P.credits} left` : "None yet"}</b><p class="xs muted">For clearing doubts with IAm, checking notes and photos of work, and the like. The lessons, plans and worksheets never need credits. A short answer takes one credit, a long one a few.</p><button class="btn soft sm self-start" data-act="plus" data-r="chat">Top up AI credits</button></section>
+  ${tutorCard(P)}
+  <section class="card"><span class="eyebrow">Where your credits went · last 30 days</span>${usageBody()}</section>
   ${hist ? `<section class="card"><span class="eyebrow">Payments</span><div class="col" style="gap:6px">${hist}</div></section>` : ""}`;
+}
+// the phone's voice: a woman's or a man's, or any English voice the phone has, by name
+function phoneVoiceChoice() {
+  const g = S.phoneGender || "f",
+    now = pickVoice()?.name;
+  return `<div class="row wrap">${[
+    ["f", "Woman"],
+    ["m", "Man"],
+  ]
+    .map(
+      ([id, name]) =>
+        `<button class="chip" data-act="tutgender" data-g="${id}" aria-pressed="${g === id}">${name}</button>`,
+    )
+    .join("")}</div>
+    <div class="field"><label for="tutVoice">Or pick any voice on this phone</label><select class="inp" id="tutVoice"><option value="">Let DeepKids choose</option>${voxAllVoices()
+      .map(
+        (v) =>
+          `<option value="${esc(voxKey(v))}" ${voxKey(v) === S.phoneVoice ? "selected" : ""}>${esc(v.name)} · ${esc(voxKey(v) === v.name ? v.lang : voxKey(v))}</option>`,
+      )
+      .join("")}</select></div>
+    ${[
+      ["Pitch", "tutPitch", 0.5, 1.5, voxPitch()],
+      ["Speed", "tutRate", 0.5, 1.3, voxRate()],
+    ]
+      .map(
+        ([name, id, lo, hi, now]) =>
+          `<label class="morow"><span>${name}</span><input type="range" id="${id}" min="${lo}" max="${hi}" step="0.05" value="${now}"><b>${now.toFixed(2)}</b></label>`,
+      )
+      .join("")}${now ? "" : `<p class="xs muted">This phone has no English voice yet.</p>`}`;
+}
+// IAm teaching a whole unit by talking has its own credits: the family picks the phone's voice or IAm's deep voice, hears each, sees what a unit costs, and tops up once for either
+function tutorCard(P) {
+  const first = P.tutorPacks?.[0],
+    rs = (v) => (first ? ` (about ₹${Math.round((TUT_UNIT_CREDITS[v] * first.inr) / first.credits)})` : ""),
+    opt = (v, title, blurb) =>
+      `<div class="tutopt${!!S.tutorPhone === (v === "phone") ? " on" : ""}"><b>${title}</b><p class="xs muted">${blurb}</p><p class="sm">A whole unit takes about <b>${TUT_UNIT_CREDITS[v]} credits</b>${rs(v)}.</p>${v === "phone" ? phoneVoiceChoice() : ""}${v === "iam" ? `<div class="row wrap">${TUT_STYLES.map((x) => `<button class="chip" data-act="tutstyle" data-s="${x.id}" aria-pressed="${tutStyle() === x}">${x.name}</button>`).join("")}</div><p class="xs muted">Tap one to hear it and choose it.</p>` : ""}<div class="row"><button class="btn line sm" data-act="tutsample" data-v="${v}">▶ Hear it</button>${v === "phone" ? '<button class="btn line sm" data-act="tutnextvoice">Try another voice</button>' : ""}<button class="btn soft sm" data-act="tutchoose" data-v="${v}">${!!S.tutorPhone === (v === "phone") ? "Chosen ✓" : "Choose"}</button></div></div>`;
+  return `<section class="card"><span class="eyebrow">AI Tutor credits · IAm teaching a unit</span><b class="h4">${P.tutorCredits > 0 ? `${P.tutorCredits} left` : "None yet"}</b><p class="xs muted">When IAm teaches a whole unit by talking, he thinks, answers and speaks. This uses its own credits, apart from the ones above. Pick how he sounds:</p>
+    ${opt("phone", "The phone's voice", "IAm thinks and answers, and your phone's own voice reads it out. Cheapest.")}
+    ${opt("iam", "IAm's deep voice", "The same, in IAm's own deep, steady voice. It costs more because the voice is made as he speaks. Only the words he says are used, never your child's name.")}
+    <button class="btn accent self-start" data-act="tutorup" ${ui.bill?.busy ? "disabled" : ""}>Top up AI Tutor credits</button></section>`;
+}
+// what the family's credits paid for, by lesson, by IAm chat and by everything else; only what and how much, never the words
+function usageBody() {
+  const rows = ui.usage;
+  if (!rows) return `<button class="btn soft sm self-start" data-act="usage">Show where they went</button>`;
+  if (rows === "err") return `<p class="sm">Couldn't load this just now. Try again in a moment.</p>`;
+  if (!rows.length) return `<p class="sm muted">No AI used yet.</p>`;
+  const by = {};
+  for (const r of rows) {
+    const k = r.kind === "tutor" ? r.place : r.kind,
+      g = (by[k] ||= { kind: r.kind, place: r.place, credits: 0, n: 0 });
+    g.credits += Number(r.credits);
+    g.n++;
+  }
+  const name = (g) =>
+      g.kind === "tutor"
+        ? "IAm teaching: " + (DATA.units[g.place.slice(6)]?.title || "a lesson")
+        : g.kind === "iam"
+          ? "Chatting with IAm"
+          : g.kind === "voice"
+            ? "IAm's deep voice"
+            : "Other AI helpers",
+    one = (n) => Math.round(n * 10) / 10,
+    tutorKind = (r) => r.kind === "tutor" || r.kind === "voice",
+    sum = (f) => one(rows.filter(f).reduce((a, r) => a + Number(r.credits), 0)),
+    total = `${sum(tutorKind)} AI Tutor credits and ${sum((r) => !tutorKind(r))} AI credits`;
+  return `<b class="h4">${total} used</b><div class="col" style="gap:6px">${Object.values(by)
+    .sort((a, b) => b.credits - a.credits)
+    .map(
+      (g) =>
+        `<div class="row" style="justify-content:space-between"><span class="xs">${esc(name(g))} · ${g.n} ${g.kind === "voice" ? "sentences" : g.n > 1 ? "answers" : "answer"}</span><span class="xs"><b>${one(g.credits)}</b></span></div>`,
+    )
+    .join("")}</div>`;
 }
 async function billingDo(fn, m) {
   ui.bill = { busy: true, m };
@@ -610,7 +685,7 @@ async function fxSend() {
   const hits = q ? topicHits(q).slice(0, 3) : [];
   const input = `You are IAm, the Guru in DeepKids Gurukul, a homeschool app for an Indian family. IAm is a calm, kind lion-man from a world beyond ours where everyone is called IAm; he asks as much as he tells, and never pretends: if asked, say you are an AI speaking as IAm. Be a warm, honest science and learning guide. ${IAM_VOICE}
 Reply to ${F.mode === "child" ? `a child aged about ${age}: short sentences, simple words, one idea at a time, end with a question back to them` : "the parent who is teaching: clear, accurate, practical, with one way to explain it to a child"}. Say plainly when scientists don't know or disagree. Lead step by step: give one small step, one idea or one question at a time and wait for their reply before the next. Never write a whole lesson, plan, worksheet or long explanation in one reply; if they ask for one, give the first step and say what the next steps will be. Keep every reply under 120 words. Hold yourself to the rigour of a DeepKids unit: no simplification that is false, no talking down, and the same values as above.
-${u ? `They are studying: ${u.title} (${u.id}). Unit summary: ${u.summary.text}${u.roots?.deep_truth ? `\nThe deep truth of this unit: ${u.roots.deep_truth.truth}` : ""}${u.open_questions?.length ? `\nStill unknown: ${u.open_questions.map((o) => o.q).join(" ")}` : ""}${u.challenging?.length ? `\nStill argued about: ${u.challenging.map((c) => c.claim).join("; ")}` : ""}` : ""}${d.dataset.where ? `\nThey opened you from ${d.dataset.where} in the app.` : ""}${d.dataset.about ? `\nThe card on their screen says: ${d.dataset.about.slice(0, 1500)}` : ""}${d.dataset.think ? `\nThey tapped "Think it through" on this big question: "${d.dataset.think}". Do not give the answer. Guide them to it in their own words: ask ONE short, concrete question that makes them look at something they know (the beans, the chappals, what they did in the unit). When they reply, respond to exactly what they said, then ask the next small question. If they are stuck, give a smaller step, not the answer. When they reach the idea, say it back in one plain sentence and ask one deeper question.` : ""}${hits.length ? `\nDeepKids has units on this: ${hits.map((h) => h.title).join("; ")}. Name one when it fits, and offer to start it.` : ""}${pic ? "\nThey sent a photo of finished work. Mark it kindly: say what is right, what to fix, and why." : ""}
+${u ? `They are studying: ${u.title} (${u.id}). Unit summary: ${u.summary.text}${u.roots?.deep_truth ? `\nThe deep truth of this unit: ${u.roots.deep_truth.truth}` : ""}${u.open_questions?.length ? `\nStill unknown: ${u.open_questions.map((o) => o.q).join(" ")}` : ""}${u.challenging?.length ? `\nStill argued about: ${u.challenging.map((c) => c.claim).join("; ")}` : ""}` : ""}${tutRecent()}${d.dataset.where ? `\nThey opened you from ${d.dataset.where} in the app.` : ""}${d.dataset.about ? `\nThe card on their screen says: ${d.dataset.about.slice(0, 1500)}` : ""}${d.dataset.think ? `\nThey tapped "Think it through" on this big question: "${d.dataset.think}". Do not give the answer. Guide them to it in their own words: ask ONE short, concrete question that makes them look at something they know (the beans, the chappals, what they did in the unit). When they reply, respond to exactly what they said, then ask the next small question. If they are stuck, give a smaller step, not the answer. When they reach the idea, say it back in one plain sentence and ask one deeper question.` : ""}${hits.length ? `\nDeepKids has units on this: ${hits.map((h) => h.title).join("; ")}. Name one when it fits, and offer to start it.` : ""}${pic ? "\nThey sent a photo of finished work. Mark it kindly: say what is right, what to fix, and why." : ""}
 Conversation so far:\n${FXCHAT.slice(-8)
     .map((m) => (m.r === "me" ? "Them: " : "You: ") + m.t)
     .join("\n")}`;
@@ -714,8 +789,42 @@ Object.assign(ACT, {
   plusgo(b, e, a, k) {
     plusGo();
   },
+  async usage(b, e, a, k) {
+    try {
+      ui.usage = await window.DK_PLATFORM.usage();
+    } catch (x) {
+      ui.usage = "err";
+    }
+    renderSheet();
+  },
   billing(b, e, a, k) {
     openSheet({ mode: "billing" });
+  },
+  tutsample(b) {
+    tutSample(b.dataset.v);
+  },
+  tutstyle(b) {
+    S.tutorStyle = b.dataset.s;
+    commit();
+    renderSheet();
+    tutSample("iam");
+  },
+  tutgender(b) {
+    voxSetGender(b.dataset.g);
+    renderSheet();
+    tutSample("phone");
+  },
+  tutnextvoice() {
+    voxNextVoice();
+    tutSample("phone");
+  },
+  tutchoose(b) {
+    S.tutorPhone = b.dataset.v === "phone";
+    commit();
+    renderSheet();
+  },
+  tutorup() {
+    billingDo(() => window.DK_PLATFORM.upgrade({ kind: "tutor" }));
   },
   subscribe(b, e, a, k) {
     billingDo(() => window.DK_PLATFORM.subscribe(+b.dataset.m), +b.dataset.m);

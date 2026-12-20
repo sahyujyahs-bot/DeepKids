@@ -22,12 +22,17 @@ const MODELS: Record<string, string> = {
 const USD_INR = Number(Deno.env.get("USD_INR") ?? "90");
 const INR_PER_CREDIT = Number(Deno.env.get("INR_PER_CREDIT") ?? "2");
 const PRICE: Record<string, [number, number]> = { "claude-haiku-5-5": [0.1, 0.5], "claude-sonnet-5-5": [2, 10], "claude-sonnet-5": [2, 10], "claude-opus-5-5": [4, 20] };
-export function creditsFor(model: string, inTok: number, outTok: number) {
+// what a call really costs, in credits (a part of one is fine: the tutor is charged this)
+function costIn(model: string, inTok: number, outTok: number) {
   let [i, o] = PRICE[model] ?? [2, 10];
   if (model === "claude-haiku-5-5" && inTok > 100000) [i, o] = [0.5, 2.5];
-  return Math.max(1, Math.ceil(((inTok * i + outTok * o) / 1e6 * USD_INR) / INR_PER_CREDIT));
+  return ((inTok * i + outTok * o) / 1e6 * USD_INR) / INR_PER_CREDIT;
 }
+// other AI is sold in whole credits, at least one
+export const creditsFor = (model: string, inTok: number, outTok: number) => Math.max(1, Math.ceil(costIn(model, inTok, outTok)));
 const DAILY_CALLS = Number(Deno.env.get("DAILY_CALLS") ?? "80");
+// IAm teaching a unit by talking is many short turns, so it has its own daily count and never uses up the 80 above
+const TUTOR_DAILY_CALLS = Number(Deno.env.get("TUTOR_DAILY_CALLS") ?? "400");
 const ORIGINS = (Deno.env.get("ALLOWED_ORIGINS") ?? "https://app.deepkids.in,https://deepkids.in,http://localhost:8788").split(",").map((s) => s.trim());
 const INVITE_ONLY = Deno.env.get("INVITE_ONLY") === "true";
 const REQUIRE_PLUS = Deno.env.get("REQUIRE_PLUS") !== "false";
@@ -83,18 +88,24 @@ Deno.serve(async (req) => {
     if (!inv) return reply(req, 403, { code: "not_granted", message: "DeepKids is invite-only for now." });
   }
 
-  // Daily limit per family
+  let body: { input?: string | Turn[]; context?: string; purpose?: string; stream?: boolean; images?: Img[]; docs?: Img[]; tier?: string; log?: { kind?: string; question?: string; place?: string } };
+  try { body = await req.json(); } catch { return reply(req, 400, { code: "bad_request", message: "Bad JSON" }); }
+  const tutor = body.log?.kind === "tutor";
+
+  // Daily limit per family: the tutor's turns are counted from its own saved talks (place "tutor:<unit>"), apart from the rest
   const day = new Date().toISOString().slice(0, 10);
   const { data: use } = await admin.from("ai_usage").select("calls,in_tokens,out_tokens").eq("user_id", user.id).eq("day", day).maybeSingle();
-  if ((use?.calls ?? 0) >= DAILY_CALLS) return reply(req, 429, { code: "rate_limited", message: "That's a lot for one day. Try again tomorrow." });
-
-  let body: { input?: string | Turn[]; images?: Img[]; docs?: Img[]; tier?: string; log?: { kind?: string; question?: string; place?: string } };
-  try { body = await req.json(); } catch { return reply(req, 400, { code: "bad_request", message: "Bad JSON" }); }
+  if (tutor) {
+    const { count } = await admin.from("iam_chats").select("id", { count: "exact", head: true }).eq("user_id", user.id).like("place", "tutor:%").gte("created_at", day + "T00:00:00Z");
+    if ((count ?? 0) >= TUTOR_DAILY_CALLS) return reply(req, 429, { code: "rate_limited", message: "That's a lot of learning for one day. IAm will be back tomorrow." });
+  } else if ((use?.calls ?? 0) >= DAILY_CALLS) return reply(req, 429, { code: "rate_limited", message: "That's a lot for one day. Try again tomorrow." });
   const imgs = (body.images ?? []).slice(0, 8).filter((i) => /^image\/(jpeg|png|webp|gif)$/.test(i.media_type) && typeof i.data === "string");
   const docs = (body.docs ?? []).slice(0, 2).filter((d) => d.media_type === "application/pdf" && typeof d.data === "string" && d.data.length <= MAX_DOC_B64);
   const turns: Turn[] = typeof body.input === "string" ? [{ role: "user", content: body.input }] : (body.input ?? []);
   if (!turns.length || turns[turns.length - 1].role !== "user") return reply(req, 400, { code: "bad_request", message: "Nothing to answer" });
-  const total = turns.reduce((a, t) => a + String(t.content).length, 0);
+  // text that is the same on every call of a conversation (the tutor's unit) goes first and is kept, so it is read once
+  const context = typeof body.context === "string" ? body.context.slice(0, 60000) : "";
+  const total = turns.reduce((a, t) => a + String(t.content).length, context.length);
   if (total > 60000) return reply(req, 413, { code: "too_large", message: "Message too long" });
 
   const messages = turns.map((t, i) => {
@@ -109,46 +120,88 @@ Deno.serve(async (req) => {
       ],
     };
   });
-  const tier = body.tier ?? "default",
+  if (context) {
+    const last = messages[messages.length - 1] as unknown as { content: unknown };
+    const rest = typeof last.content === "string" ? [{ type: "text", text: last.content }] : (last.content as unknown[]);
+    last.content = [{ type: "text", text: context, cache_control: { type: "ephemeral" } }, ...rest];
+  }
+  // the tutor may use the quick or default model only, never the costliest
+  const tier = tutor && body.tier === "complex" ? "default" : body.tier ?? "default",
     model = MODELS[tier] ?? MODELS.default;
 
-  // one credit per call, taken now and given back if Claude could not answer
+  // one credit per call, taken now and given back if Claude could not answer. IAm's lessons are paid from the AI Tutor wallet
+  // instead, by what each reply really costs after it is written, so they only need the wallet not to be empty.
   let credits: number | null = null;
-  if (REQUIRE_PLUS) {
+  if (tutor) {
+    const { data: tc } = await admin.from("tutor_credits").select("credits").eq("user_id", user.id).maybeSingle();
+    if (REQUIRE_PLUS && (!tc || tc.credits <= 0)) return reply(req, 402, { code: "needs_plan", message: "AI Tutor needs credits. Top up to use it." });
+  } else if (REQUIRE_PLUS) {
     const { data: left } = await admin.rpc("use_ai_credit", { p_user: user.id });
     if (left === null || left < 0) return reply(req, 402, { code: "needs_plan", message: "AI needs credits. Top up to use it." });
     credits = left;
   }
-  const giveBack = async () => { if (credits !== null) await admin.rpc("add_ai_credits", { p_user: user.id, p_n: 1 }); };
+  const giveBack = async () => { if (!tutor && credits !== null) await admin.rpc("add_ai_credits", { p_user: user.id, p_n: 1 }); };
 
   try {
     const stream = anthropic.beta.messages.stream({
       model,
       max_tokens: tier === "complex" || docs.length ? 32000 : 16000,
-      output_config: { effort: EFFORT[tier] ?? "medium" },
+      // the tutor thinks a little harder than the other quick jobs
+      output_config: { effort: tutor && tier === "quick" ? "medium" : EFFORT[tier] ?? "medium" },
       // Sonnet and Opus can hand a refused or overloaded request to a fallback model; Haiku has no fallback
       ...(model.includes("haiku") ? {} : { betas: ["server-side-fallback-2026-07-01"], fallbacks: "default" }),
       messages,
     });
-    const msg = await stream.finalMessage();
-    const inTok = msg.usage?.input_tokens ?? 0, outTok = msg.usage?.output_tokens ?? 0;
-    await admin.from("ai_usage").upsert({
-      user_id: user.id, day,
-      calls: (use?.calls ?? 0) + 1,
-      in_tokens: (use?.in_tokens ?? 0) + inTok,
-      out_tokens: (use?.out_tokens ?? 0) + outTok,
-    });
-    // the credit taken up front covers a typical answer; a costlier one takes the rest now
-    if (credits !== null) {
-      const more = creditsFor(msg.model, inTok, outTok) - 1;
-      if (more > 0) { const { data: left } = await admin.rpc("take_ai_credits", { p_user: user.id, p_n: more }); if (typeof left === "number") credits = left; }
+    // everything that happens once Claude has finished: totals, credits, the family's record, the saved talk
+    const settle = async (msg: Awaited<ReturnType<typeof stream.finalMessage>>) => {
+      // text read from the keep costs a tenth, and text put into it a quarter more, than ordinary input
+      const u = msg.usage as unknown as { input_tokens?: number; output_tokens?: number; cache_read_input_tokens?: number; cache_creation_input_tokens?: number } | undefined;
+      const inTok = Math.round((u?.input_tokens ?? 0) + (u?.cache_creation_input_tokens ?? 0) * 1.25 + (u?.cache_read_input_tokens ?? 0) * 0.1), outTok = u?.output_tokens ?? 0;
+      await admin.from("ai_usage").upsert({
+        user_id: user.id, day,
+        calls: (use?.calls ?? 0) + (tutor ? 0 : 1),
+        in_tokens: (use?.in_tokens ?? 0) + inTok,
+        out_tokens: (use?.out_tokens ?? 0) + outTok,
+      });
+      // the credit taken up front covers a typical answer; a costlier one takes the rest now
+      if (tutor) {
+        const { data: left } = await admin.rpc("charge_tutor", { p_user: user.id, p_amt: costIn(msg.model, inTok, outTok) });
+        if (typeof left === "number") credits = left;
+      } else if (credits !== null) {
+        const more = creditsFor(msg.model, inTok, outTok) - 1;
+        if (more > 0) { const { data: left } = await admin.rpc("take_ai_credits", { p_user: user.id, p_n: more }); if (typeof left === "number") credits = left; }
+      }
+      // the family's own record of where credits went: what it was for and what it cost, never the words
+      const used = tutor ? Math.round(costIn(msg.model, inTok, outTok) * 1000) / 1000 : creditsFor(msg.model, inTok, outTok);
+      await admin.from("ai_ledger").insert({ user_id: user.id, kind: tutor ? "tutor" : body.log?.kind === "iam" ? "iam" : "other", place: String(body.log?.place || body.purpose || "").slice(0, 120), credits: used, in_tokens: inTok, out_tokens: outTok, model: String(msg.model) }).then(() => {}, () => {});
+      if (msg.stop_reason === "refusal") return { refused: true as const };
+      const text = msg.content.filter((b) => b.type === "text").map((b) => (b as { text: string }).text).join("\n").trim();
+      // IAm conversations are kept for the family (and as totals for DeepKids); a failure to save never stops the answer
+      if ((body.log?.kind === "iam" || tutor) && body.log?.question && text)
+        await admin.from("iam_chats").insert({ user_id: user.id, place: String(body.log.place ?? "").slice(0, 200), question: String(body.log.question).slice(0, 2000), answer: text.slice(0, 8000) }).then(() => {}, () => {});
+      return { refused: false as const, text, truncated: msg.stop_reason === "max_tokens", model: msg.model, credits };
+    };
+    // IAm's lessons ask for a stream: the words go out as they are written, so he can start talking at once
+    if (body.stream && tutor) {
+      const enc = new TextEncoder(), line = (o: unknown) => enc.encode(JSON.stringify(o) + "\n");
+      return new Response(new ReadableStream({
+        async start(ctl) {
+          try {
+            stream.on("text", (d: string) => ctl.enqueue(line({ d })));
+            const r = await settle(await stream.finalMessage());
+            if (r.refused) { await giveBack(); ctl.enqueue(line({ error: { code: "refused", message: "Claude couldn't help with that one. Try wording it differently." } })); }
+            else ctl.enqueue(line({ done: true, text: r.text, truncated: r.truncated, credits: r.credits }));
+          } catch (_e) {
+            await giveBack();
+            ctl.enqueue(line({ error: { code: "unavailable", message: "Claude didn't answer. Try again." } }));
+          }
+          ctl.close();
+        },
+      }), { headers: { ...cors(req), "content-type": "application/x-ndjson", "cache-control": "no-store" } });
     }
-    if (msg.stop_reason === "refusal") return reply(req, 422, { code: "refused", message: "Claude couldn't help with that one. Try wording it differently." });
-    const text = msg.content.filter((b) => b.type === "text").map((b) => (b as { text: string }).text).join("\n").trim();
-    // IAm conversations are kept for the family (and as totals for DeepKids); a failure to save never stops the answer
-    if (body.log?.kind === "iam" && body.log.question && text)
-      await admin.from("iam_chats").insert({ user_id: user.id, place: String(body.log.place ?? "").slice(0, 200), question: String(body.log.question).slice(0, 2000), answer: text.slice(0, 8000) }).then(() => {}, () => {});
-    return reply(req, 200, { text, json: extractJson(text), truncated: msg.stop_reason === "max_tokens", model: msg.model, credits });
+    const r = await settle(await stream.finalMessage());
+    if (r.refused) return reply(req, 422, { code: "refused", message: "Claude couldn't help with that one. Try wording it differently." });
+    return reply(req, 200, { text: r.text, json: extractJson(r.text), truncated: r.truncated, model: r.model, credits: r.credits });
   } catch (e) {
     await giveBack();
     if (e instanceof Anthropic.RateLimitError) return reply(req, 429, { code: "rate_limited", message: "Busy right now. Try again in a minute." });

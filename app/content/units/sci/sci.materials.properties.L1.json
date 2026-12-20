@@ -67,7 +67,8 @@
     }
    ],
    "context": "This card says what a property is, and how you find one.",
-   "art": "A steel spoon and a folded cotton towel side by side, with four small hands around them: one pressing, one stroking, one bending, and an eye looking."
+   "art": "A steel spoon and a folded cotton towel side by side, with four small hands around them: one pressing, one stroking, one bending, and an eye looking.",
+   "tier": "req"
   },
   {
    "concept": "Hard and soft, rough and smooth",
@@ -90,7 +91,8 @@
     }
    ],
    "context": "This card is about what your thumb and fingers found in the Touch Hunt.",
-   "art": "A thumb pressing into a fluffy pillow, a thumb on a steel tumbler, a finger on a hairy coconut shell and a finger on a glass bottle."
+   "art": "A thumb pressing into a fluffy pillow, a thumb on a steel tumbler, a finger on a hairy coconut shell and a finger on a glass bottle.",
+   "tier": "req"
   },
   {
    "concept": "Bendy and stiff: shape matters too",
@@ -113,7 +115,8 @@
     }
    ],
    "context": "This card is about the paper bridge test, where you folded paper to make it stiff.",
-   "art": "Two paper bridges between two stacks of books: a flat sheet sagging under one coin, and a zigzag-folded sheet holding a pile of coins."
+   "art": "Two paper bridges between two stacks of books: a flat sheet sagging under one coin, and a zigzag-folded sheet holding a pile of coins.",
+   "tier": "rec"
   },
   {
    "concept": "Why a smooth thing shines",
@@ -136,7 +139,8 @@
     }
    ],
    "context": "This card says why some things shine. It is what you found in the Torch Spot Test.",
-   "art": "Two side-by-side pictures: torch light hitting a smooth plate and bouncing off as one neat beam, and torch light hitting a bumpy cloth and scattering in many little arrows."
+   "art": "Two side-by-side pictures: torch light hitting a smooth plate and bouncing off as one neat beam, and torch light hitting a bumpy cloth and scattering in many little arrows.",
+   "tier": "rec"
   }
  ],
  "agreed": [

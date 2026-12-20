@@ -170,7 +170,8 @@
     }
    ],
    "art": "A small Earth with a curved arrow round itself labelled 24 hours, travelling on a large dotted circle round the Sun labelled 1 year.",
-   "context": "This card sorts out the Earth's two motions, because the seasons need both of them."
+   "context": "This card sorts out the Earth's two motions, because the seasons need both of them.",
+   "tier": "req"
   },
   {
    "concept": "The orbit is almost a circle, and the Earth is nearest the Sun in January",
@@ -185,7 +186,8 @@
    "perspectives": [],
    "art": "A view from above of a nearly perfect circle with the Sun a tiny step off the centre, the nearest point marked January and the farthest marked July.",
    "context": "This card gives the real shape of the Earth's path and the real dates of nearest and farthest. They are the facts that the distance idea of seasons has to face.",
-   "one_view": "The distances are measured by radar and by spacecraft to within a few metres, and no scientist disputes the dates of nearest and farthest."
+   "one_view": "The distances are measured by radar and by spacecraft to within a few metres, and no scientist disputes the dates of nearest and farthest.",
+   "tier": "rec"
   },
   {
    "concept": "Slant matters more than distance",
@@ -208,7 +210,8 @@
     }
    ],
    "art": "Two equal beams of sunlight: one hitting the ground straight and lighting a small bright patch, the other hitting at a slant and lighting a long pale patch.",
-   "context": "This card explains the result of Lean or Distance. It is the heart of why seasons happen."
+   "context": "This card explains the result of Lean or Distance. It is the heart of why seasons happen.",
+   "tier": "req"
   },
   {
    "concept": "The axis leans, and keeps pointing the same way",
@@ -231,7 +234,8 @@
     }
    ],
    "art": "The Sun in the middle and the Earth drawn at four points of its orbit, with the axis leaning the same way, towards the right, in all four.",
-   "context": "This card explains what you saw in The Leaning Ball: one steady lean gives opposite seasons on opposite sides of the Sun."
+   "context": "This card explains what you saw in The Leaning Ball: one steady lean gives opposite seasons on opposite sides of the Sun.",
+   "tier": "req"
   },
   {
    "concept": "Four marker days: two solstices and two equinoxes",
@@ -258,7 +262,8 @@
     }
    ],
    "art": "The Earth at four points of its orbit labelled 21 June, 23 September, 21 December and 20 March, with a small arrow showing where the noon Sun is overhead at each.",
-   "context": "This card names the four days that mark the Earth's place on its orbit. Calendars and festivals all over the world are built on them."
+   "context": "This card names the four days that mark the Earth's place on its orbit. Calendars and festivals all over the world are built on them.",
+   "tier": "req"
   },
   {
    "concept": "Day length: a small change at Kanyakumari, a large one at Delhi, six months at the poles",
@@ -282,7 +287,8 @@
     }
    ],
    "art": "A leaning globe with one half lit, and three rings drawn round it at different heights, each showing how much of the ring is in the light.",
-   "context": "This card explains why days grow and shrink through the year, and why they change more in the north of India than in the south."
+   "context": "This card explains why days grow and shrink through the year, and why they change more in the north of India than in the south.",
+   "tier": "req"
   },
   {
    "concept": "Opposite seasons in the two hemispheres, and a different year near the equator",
@@ -297,7 +303,8 @@
    "perspectives": [],
    "art": "A leaning Earth with the Sun's rays coming from the left: the top half labelled summer and the bottom half winter, with a small picture of India above and Australia below.",
    "context": "This card follows the leaning ball to the other half of the world, and to the places near the equator where 'summer and winter' hardly fit.",
-   "one_view": "This follows straight from the lean of the axis, and weather records from both hemispheres match it every year."
+   "one_view": "This follows straight from the lean of the axis, and weather records from both hemispheres match it every year.",
+   "tier": "rec"
   },
   {
    "concept": "The hottest days come after the longest day",
@@ -312,7 +319,8 @@
    "perspectives": [],
    "art": "A graph with two wavy lines over a year: one for hours of daylight peaking in June, and one for temperature peaking a few weeks later.",
    "context": "This card explains a puzzle in the dates: why the hottest and coldest weeks do not fall on the solstices.",
-   "one_view": "Seasonal lag is measured at every weather station on Earth. Scientists differ only about its exact size from place to place."
+   "one_view": "Seasonal lag is measured at every weather station on Earth. Scientists differ only about its exact size from place to place.",
+   "tier": "opt"
   },
   {
    "concept": "The seasons drive the monsoon",
@@ -339,7 +347,8 @@
     }
    ],
    "art": "Two small maps of India side by side: in the first, arrows sweep in from the south-west sea in June, and in the second, arrows come from the north-east in November.",
-   "context": "This card connects the tilt of the Earth to the rains that India lives by, and shows that the link is still being worked out."
+   "context": "This card connects the tilt of the Earth to the rains that India lives by, and shows that the link is still being worked out.",
+   "tier": "rec"
   },
   {
    "concept": "How many seasons are there?",
@@ -374,7 +383,8 @@
     }
    ],
    "art": "Five wheels of the year side by side, cut into two, three, four, six and twenty-four parts, each with small drawings of rain, flowers, floods, dew and harvest.",
-   "context": "This card shows that the number of seasons is something people decide by watching their own land. It is here so that you can question any count, including the one in your schoolbook."
+   "context": "This card shows that the number of seasons is something people decide by watching their own land. It is here so that you can question any count, including the one in your schoolbook.",
+   "tier": "rec"
   },
   {
    "concept": "Festivals follow the Sun: Pongal, Sankranti, Vishu and Onam",
@@ -397,7 +407,8 @@
     }
    ],
    "art": "A line for the year with 21 December and 14 January marked, a small pot of pongal boiling over at 14 January, and a curved arrow showing the gap of 24 days.",
-   "context": "This card joins the science of the orbit to dates your family already keeps, and shows why a calendar tied to the stars slowly slips against the seasons."
+   "context": "This card joins the science of the orbit to dates your family already keeps, and shows why a calendar tied to the stars slowly slips against the seasons.",
+   "tier": "rec"
   },
   {
    "concept": "Living beings read the year",
@@ -420,7 +431,11 @@
     }
    ],
    "art": "A flock of small falcons over a reservoir in green hills at dusk, with a faint dotted route leading away over the sea.",
-   "context": "This card asks how living beings know what time of year it is. It builds on what you may know about plants measuring the length of the day."
+   "context": "This card asks how living beings know what time of year it is. It builds on what you may know about plants measuring the length of the day.",
+   "tier": "opt",
+   "quiz": [
+    5
+   ]
   },
   {
    "concept": "Other planets, other seasons",
@@ -443,7 +458,8 @@
     }
    ],
    "art": "Four planets in a row with their axes drawn: Earth leaning a little, Mars leaning the same, Uranus lying on its side and Jupiter standing straight.",
-   "context": "This card tests the idea of this lesson on other worlds. If lean makes seasons, then planets with other leans must have other seasons, and they do."
+   "context": "This card tests the idea of this lesson on other worlds. If lean makes seasons, then planets with other leans must have other seasons, and they do.",
+   "tier": "opt"
   },
   {
    "concept": "Why does the Earth lean at all?",
@@ -466,7 +482,8 @@
     }
    ],
    "art": "The young Earth being struck a glancing blow by a smaller glowing body, with rock spraying out into a ring.",
-   "context": "This card goes to the edge of what is known: where the lean came from and what holds it steady. It is marked as an idea because nobody can go back and look."
+   "context": "This card goes to the edge of what is known: where the lean came from and what holds it steady. It is marked as an idea because nobody can go back and look.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -3057,7 +3074,8 @@
    ],
    "a": 3,
    "why": "When the northern end of the axis leans away from the Sun, the southern end leans towards it. If you chose winter, picture the leaning ball at place 3.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 12
   },
   {
    "t": "mcq",

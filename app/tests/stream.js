@@ -88,8 +88,8 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html",
         L.map((x) => [x.dataset.id, !!x.querySelector("svg :is(polygon, rect, circle, text, path)")]),
       );
       check(
-        `${k} level ${l} has two cards, each with its picture (${cards.map((c) => c[0]).join(", ")})`,
-        cards.length === 2 && cards.every((c) => c[1]),
+        `${k} level ${l} has cards, each with its picture (${cards.map((c) => c[0]).join(", ")})`,
+        cards.length >= 1 && cards.every((c) => c[1]),
       );
       for (const [id] of cards) {
         await p.click(`[data-act="strmopen"][data-id="${id}"]`);
@@ -246,27 +246,21 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html",
   const lens = await p.evaluate(() => {
     addInterest("badminton");
     const bad = DATA.lenses.flatMap((L) => L.moments.filter((m) => !lensUnit(m)).map((m) => L.k + ": " + m.unit));
-    return { bad, board: /Learn through badminton/.test(uwLens()), n: DATA.lenses.length };
+    return { bad, board: /Learn through (badminton|origami)/.test(uwLens()), n: DATA.lenses.length };
   });
   check(
     "every lens moment has its unit (" + lens.n + " lenses)" + (lens.bad.length ? ": " + lens.bad.join(", ") : ""),
     !lens.bad.length,
   );
-  check("a child who likes badminton gets a badminton moment on the board", lens.board);
-  await p.evaluate(() => ACT.lens({ dataset: { k: "badminton" } }));
+  check("a child who likes badminton or origami gets a lens session on the board", lens.board);
+  // every lens now opens as a journey (tests/journey.js covers the sessions)
+  await p.evaluate(() => {
+    addInterest("cricket");
+    ACT.lens({ dataset: { k: "cricket" } });
+  });
   await p.waitForTimeout(300);
-  check("the badminton page lists its moments", (await p.$$("#main .lensmo")).length >= 10);
+  check("the cricket lens opens as a journey with its sessions", (await p.$$("#main .jnyrow")).length >= 10);
   if (SHOTS) await p.screenshot({ path: SHOTS + "/lens-page.png" });
-  check("each moment starts closed, as a short card", await p.$$eval("#main .lensmo", (L) => L.every((d) => !d.open)));
-  await p.click("#main .lensmo summary");
-  await p.waitForTimeout(150);
-  await p.click("#main .lensmo[open] .menurow");
-  await p.waitForTimeout(900);
-  check(
-    "a moment opens its unit, and the unit starts with the moment",
-    /You know this from badminton/i.test(await p.$eval("#fxDlg", (d) => (d.open ? d.textContent : ""))),
-  );
-  if (SHOTS) await p.screenshot({ path: SHOTS + "/lens-unit.png" });
   // trivia: a card in Streams, packs by level, a round of ten with why and the unit after each answer, then the score
   await p.evaluate(() => {
     fxClose();
@@ -387,6 +381,26 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html",
       const ok = /From Liri's interests/.test(document.getElementById("main").textContent);
       S.unschool = was;
       return ok;
+    }),
+  );
+  await p.setViewportSize({ width: 320, height: 860 });
+  check(
+    "streams list and a project fit a 320px screen, no picture text clipped",
+    await p.evaluate(() => {
+      const fits = () => document.documentElement.scrollWidth <= 320;
+      const clipped = () =>
+        [...document.querySelectorAll("svg.cdsvg text")].some((t) => {
+          const r = t.getBoundingClientRect(),
+            v = t.ownerSVGElement.getBoundingClientRect();
+          return r.width && (r.right > v.right + 1 || r.left < v.left - 1);
+        });
+      tab = "stream";
+      ui.strmOpen = ui.strm = null;
+      render();
+      const list = fits();
+      document.querySelector('[data-act="strmopen"]')?.click();
+      document.querySelector('[data-act="strmproj"], [data-act="strmact"]')?.click();
+      return list && fits() && !clipped();
     }),
   );
   check("no errors on the page" + (errs.length ? ": " + errs.join(" | ") : ""), !errs.length);

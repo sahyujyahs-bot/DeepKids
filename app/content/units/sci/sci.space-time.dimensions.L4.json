@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "This is the standard meaning of dimension in mathematics and physics. Other meanings of the word come in later cards.",
    "art": "Three panels: a train on a straight track with one number, a ship on a grid of sea with two numbers, and a plane in the sky with three numbers.",
-   "context": "This card gives the working meaning of a dimension, with a test anyone can use: count the numbers needed to say where something is."
+   "context": "This card gives the working meaning of a dimension, with a test anyone can use: count the numbers needed to say where something is.",
+   "tier": "req"
   },
   {
    "concept": "Indian tradition names ten directions, and three numbers are enough to reach all of them",
@@ -56,7 +57,8 @@
     }
    ],
    "art": "A compass of eight directions on the ground with up and down arrows, and beside it the same picture reduced to just three arrows at right angles.",
-   "context": "This card shows why space has three dimensions even though we can name many more directions."
+   "context": "This card shows why space has three dimensions even though we can name many more directions.",
+   "tier": "rec"
   },
   {
    "concept": "Zero, one, two and three dimensions: the point, the line, the flat surface and the solid",
@@ -82,7 +84,8 @@
     }
    ],
    "art": "A dot, a line, a square and a cube in a row, and beneath each a magnified real version: a blob of ink, a strip of pencil grains, a sheet of paper seen edge-on, and a brick.",
-   "context": "This card names the shapes of zero to three dimensions and points out that only the three-dimensional ones can be held."
+   "context": "This card names the shapes of zero to three dimensions and points out that only the three-dimensional ones can be held.",
+   "tier": "req"
   },
   {
    "concept": "Each new dimension is made by sliding the last shape in a brand-new direction",
@@ -96,7 +99,8 @@
    "perspectives": [],
    "one_view": "This is a construction in geometry, and it gives the same result however it is carried out.",
    "art": "Four steps with motion trails: a dot sliding into a line, a line sliding into a square, a square lifting into a cube, each new direction drawn as a bold arrow.",
-   "context": "This card gives the sliding recipe that turns a point into a line, a square and a cube."
+   "context": "This card gives the sliding recipe that turns a point into a line, a square and a cube.",
+   "tier": "req"
   },
   {
    "concept": "The corners double at every step, and the edges follow a rule too",
@@ -111,7 +115,8 @@
    "perspectives": [],
    "one_view": "These are counts that anyone can check on a model.",
    "art": "A table of shapes with columns for corners and edges, and little arrows showing 'double' between the corner numbers and 'twice plus corners' between the edge numbers.",
-   "context": "This card finds the counting rule that links the point, line, square and cube, which the next step will stretch further."
+   "context": "This card finds the counting rule that links the point, line, square and cube, which the next step will stretch further.",
+   "tier": "req"
   },
   {
    "concept": "The rule does not stop at the cube: the next shape is the tesseract",
@@ -133,7 +138,8 @@
     }
    ],
    "art": "A small cube nested inside a large cube with the eight pairs of corners joined by slanting edges, drawn as a stick-and-ball model.",
-   "context": "This card uses the counting rule to predict a four-dimensional cube and explains how its shadow can be modelled."
+   "context": "This card uses the counting rule to predict a four-dimensional cube and explains how its shadow can be modelled.",
+   "tier": "req"
   },
   {
    "concept": "Alicia Boole Stott saw four-dimensional shapes in her mind and built their slices in cardboard",
@@ -147,7 +153,8 @@
    "perspectives": [],
    "one_view": "Her results are proved mathematics, and the record of her work is well documented.",
    "art": "A woman at a table in the 1890s cutting and gluing a row of small cardboard solids, each a little different from the last, like frames of a film.",
-   "context": "This card credits a self-taught woman who explored four-dimensional shapes by imagining their slices."
+   "context": "This card credits a self-taught woman who explored four-dimensional shapes by imagining their slices.",
+   "tier": "opt"
   },
   {
    "concept": "From circle to sphere: one rule in different numbers of dimensions",
@@ -161,7 +168,8 @@
    "perspectives": [],
    "one_view": "These are definitions in geometry and hold in every number of dimensions.",
    "art": "Three pictures in a row: two dots either side of a centre on a line, a circle round a centre on a page, and a sphere round a centre in space, each with the same arrow marked '5 cm'.",
-   "context": "This card shows that two points, a circle and a sphere are the same idea in one, two and three dimensions."
+   "context": "This card shows that two points, a circle and a sphere are the same idea in one, two and three dimensions.",
+   "tier": "req"
   },
   {
    "concept": "A shadow drops one dimension, and information goes with it",
@@ -175,7 +183,8 @@
    "perspectives": [],
    "one_view": "That flattening loses information is a fact of geometry.",
    "art": "A torch shining on a tilted cube with a six-sided shadow on the wall, and beside it a ball, a coin and a tumbler all casting the same round shadow.",
-   "context": "This card shows what is lost when three dimensions are flattened to two, which is how we must picture four."
+   "context": "This card shows what is lost when three dimensions are flattened to two, which is how we must picture four.",
+   "tier": "rec"
   },
   {
    "concept": "Each of your eyes receives a flat picture, and your brain builds the depth",
@@ -197,7 +206,8 @@
     }
    ],
    "art": "A side view of a head with two eyes, each receiving a slightly different flat picture of a cup, and the two pictures merging into a solid cup in a thought bubble.",
-   "context": "This card shows that even our own seeing starts from two-dimensional pictures."
+   "context": "This card shows that even our own seeing starts from two-dimensional pictures.",
+   "tier": "req"
   },
   {
    "concept": "Flatland: what a flat being would make of a ball",
@@ -223,7 +233,8 @@
     }
    ],
    "art": "A flat sheet with a square-shaped being on it, and a sphere passing down through the sheet shown at four moments, leaving a dot, a small circle, a large circle and a small circle.",
-   "context": "This card retells the central scene of Flatland and gives three views on the book."
+   "context": "This card retells the central scene of Flatland and gives three views on the book.",
+   "tier": "rec"
   },
   {
    "concept": "By the same reasoning, what would a visitor from a fourth dimension look like to us?",
@@ -245,7 +256,8 @@
     }
    ],
    "art": "A room where a small glowing ball appears in mid-air, drawn at three sizes to show it growing, and a left glove on a table beside a faint turned-over copy that is a right glove.",
-   "context": "This card works out what a fourth dimension of space would allow, and says plainly that none of it has been seen."
+   "context": "This card works out what a fourth dimension of space would allow, and says plainly that none of it has been seen.",
+   "tier": "opt"
   },
   {
    "concept": "Time is counted as a fourth dimension, of a different kind from the three of space",
@@ -267,7 +279,8 @@
     }
    ],
    "art": "A calendar page pinned to a map with a building marked, three arrows for the position and a clock for the fourth number.",
-   "context": "This card explains in what sense time is called the fourth dimension, and how it differs from the three of space."
+   "context": "This card explains in what sense time is called the fourth dimension, and how it differs from the three of space.",
+   "tier": "opt"
   },
   {
    "concept": "Engineers work in many dimensions every day",
@@ -281,7 +294,8 @@
    "perspectives": [],
    "one_view": "This wider use of the word is standard across mathematics, computing and engineering.",
    "art": "A robot arm with six numbered joints, a phone pixel split into red, green and blue bars, and a weather map dotted with numbers.",
-   "context": "This card shows the everyday engineering use of spaces with more than three dimensions."
+   "context": "This card shows the everyday engineering use of spaces with more than three dimensions.",
+   "tier": "opt"
   },
   {
    "concept": "How we know space has three large dimensions: the way light and gravity fade",
@@ -295,7 +309,8 @@
    "perspectives": [],
    "one_view": "The four-times rule has been measured over a huge range of distances. What happens at distances smaller than those tested is taken up in the next two cards.",
    "art": "A lamp at the centre of two nested spheres, the outer at twice the distance with a patch four times as large receiving the same light as a small patch on the inner one.",
-   "context": "This card gives the evidence that space has three dimensions, from how light and gravity weaken with distance."
+   "context": "This card gives the evidence that space has three dimensions, from how light and gravity weaken with distance.",
+   "tier": "rec"
   },
   {
    "concept": "A dimension could be hidden if it is curled up very small",
@@ -317,7 +332,8 @@
     }
    ],
    "art": "A clothesline seen from far away as a thin line, and a close-up showing an ant walking round the rope's curved surface.",
-   "context": "This card explains how an extra dimension of space could exist and still escape every test so far."
+   "context": "This card explains how an extra dimension of space could exist and still escape every test so far.",
+   "tier": "opt"
   },
   {
    "concept": "String theory needs nine or ten dimensions of space, and physicists disagree about it",
@@ -339,7 +355,8 @@
     }
    ],
    "art": "A zoom from an atom down to a tiny vibrating loop, with a small knotted, many-folded shape beside it labelled 'curled-up dimensions?'.",
-   "context": "This card presents the best-known theory that needs extra dimensions, with the case for it and the case against."
+   "context": "This card presents the best-known theory that needs extra dimensions, with the case for it and the case against.",
+   "tier": "opt"
   },
   {
    "concept": "Some shapes have dimensions that are not whole numbers",
@@ -361,7 +378,8 @@
     }
    ],
    "art": "A stretch of crinkled coastline measured three times with rulers of different lengths, the measured path growing longer as the ruler shrinks.",
-   "context": "This card shows a second meaning of dimension, under which a coastline has a dimension between 1 and 2."
+   "context": "This card shows a second meaning of dimension, under which a coastline has a dimension between 1 and 2.",
+   "tier": "opt"
   },
   {
    "concept": "Living beings write in one dimension, spread in two and live in three",
@@ -375,7 +393,8 @@
    "perspectives": [],
    "one_view": "The measurements of DNA length and lung surface are well established.",
    "art": "A strand of DNA drawn as a long line that coils and folds into a tiny ball, beside a pair of lungs unfolded into a flat sheet the size of a badminton court.",
-   "context": "This card shows how living bodies fold threads and sheets into solids."
+   "context": "This card shows how living bodies fold threads and sheets into solids.",
+   "tier": "opt"
   },
   {
    "concept": "Why three? Nobody knows",
@@ -401,7 +420,8 @@
     }
    ],
    "art": "Three arrows at right angles with a large question mark where they meet, and faint sketches of a planet path and an atom beside them.",
-   "context": "This card says honestly that the number of dimensions of space is measured and not explained."
+   "context": "This card says honestly that the number of dimensions of space is measured and not explained.",
+   "tier": "opt"
   }
  ],
  "agreed": [

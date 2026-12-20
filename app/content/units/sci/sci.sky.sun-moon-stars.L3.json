@@ -163,7 +163,8 @@
    ],
    "perspectives": [],
    "art": "Two columns: light-makers (the Sun, a star, a candle, a firefly) and light-bouncers (the Moon, a planet, a steel plate, a face), with arrows showing light coming from the Sun to the bouncers.",
-   "context": "This card explains the main idea of the whole unit: some lights in the sky make their own light, and some only reflect it."
+   "context": "This card explains the main idea of the whole unit: some lights in the sky make their own light, and some only reflect it.",
+   "tier": "req"
   },
   {
    "concept": "The Sun is a star, the nearest one",
@@ -177,7 +178,8 @@
    ],
    "perspectives": [],
    "art": "A football-sized Sun and a mustard seed Earth on a long path, with a measuring tape between them.",
-   "context": "Is the Sun a different kind of thing from the stars, or the same kind of thing, just much closer? This card answers that question."
+   "context": "Is the Sun a different kind of thing from the stars, or the same kind of thing, just much closer? This card answers that question.",
+   "tier": "req"
   },
   {
    "concept": "Why stars look tiny: distance",
@@ -225,7 +227,8 @@
       "2 and a half million years"
      ]
     ]
-   }
+   },
+   "tier": "req"
   },
   {
    "concept": "Why stars twinkle and planets mostly don't",
@@ -239,7 +242,8 @@
    ],
    "perspectives": [],
    "art": "Two beams coming down through wavy layers of air: a thin one from a star, zig-zagging, and a thicker one from a planet, staying steady.",
-   "context": "This card explains a trick for telling a planet from a star: watch whether it twinkles."
+   "context": "This card explains a trick for telling a planet from a star: watch whether it twinkles.",
+   "tier": "req"
   },
   {
    "concept": "Planets wander among the stars",
@@ -253,7 +257,8 @@
    ],
    "perspectives": [],
    "art": "Five nights of the same star pattern drawn side by side, with one bright dot moving a little further along each night.",
-   "context": "This card explains a second way to find a planet: it moves among the stars over many nights."
+   "context": "This card explains a second way to find a planet: it moves among the stars over many nights.",
+   "tier": "req"
   },
   {
    "concept": "The Moon: the Earth's companion with borrowed light",
@@ -267,7 +272,8 @@
    ],
    "perspectives": [],
    "art": "The Moon half lit by sunlight arrows, with a patch of its grey dusty ground shown next to a strip of old tar road for comparison.",
-   "context": "This card is about the brightest light in the night sky, the Moon, and where its light really comes from."
+   "context": "This card is about the brightest light in the night sky, the Moon, and where its light really comes from.",
+   "tier": "rec"
   },
   {
    "concept": "The Sun and its planets",
@@ -281,7 +287,8 @@
    ],
    "perspectives": [],
    "art": "The Sun with eight planets on their orbits, the Earth highlighted with its Moon, and a faint dotted line from the Sun to each planet to show gravity.",
-   "context": "This card is about the Sun's family: the planets that go round it, with the Earth among them."
+   "context": "This card is about the Sun's family: the planets that go round it, with the Earth among them.",
+   "tier": "rec"
   },
   {
    "concept": "What makes the Sun shine",
@@ -295,7 +302,8 @@
    ],
    "perspectives": [],
    "art": "A cut-open Sun with a glowing core where small hydrogen balls join into helium balls, and arrows of light working their way out to the surface.",
-   "context": "The Sun has been shining for billions of years. This card explains what keeps it going."
+   "context": "The Sun has been shining for billions of years. This card explains what keeps it going.",
+   "tier": "rec"
   },
   {
    "concept": "What stars are made of, and who found out",
@@ -309,7 +317,8 @@
    ],
    "perspectives": [],
    "art": "Starlight going through a prism into a rainbow with thin dark lines, a young woman at a desk of glass photo plates, and a young Indian man writing equations.",
-   "context": "How can we know what a star is made of, when nobody can ever go there? This card tells how, and who worked it out."
+   "context": "How can we know what a star is made of, when nobody can ever go there? This card tells how, and who worked it out.",
+   "tier": "rec"
   },
   {
    "concept": "Star colours tell how hot they are",
@@ -323,7 +332,8 @@
    ],
    "perspectives": [],
    "art": "A row of stars from blue-white to yellow-white to orange-red, with a glowing iron rod beside them going from red to white.",
-   "context": "Look closely at the brightest stars and you will see different colours. This card explains what their colours mean."
+   "context": "Look closely at the brightest stars and you will see different colours. This card explains what their colours mean.",
+   "tier": "opt"
   },
   {
    "concept": "Stars are born and die, and the atoms in us were made in stars",
@@ -337,7 +347,8 @@
    ],
    "perspectives": [],
    "art": "A star exploding and scattering glowing dust, which drifts into a new solar system, and finally into a child holding a glass of milk and a spinach leaf.",
-   "context": "Stars are not forever. This card follows a star from birth to death, and finds out what that has to do with you."
+   "context": "Stars are not forever. This card follows a star from birth to death, and finds out what that has to do with you.",
+   "tier": "rec"
   },
   {
    "concept": "Other suns have planets too",
@@ -351,7 +362,8 @@
    ],
    "perspectives": [],
    "art": "A faraway star wobbling slightly as a planet goes round it, with a scientist's graph line going up and down beside it.",
-   "context": "If the stars are suns, do they have planets too? This card is about the answer, found only about 30 years ago."
+   "context": "If the stars are suns, do they have planets too? This card is about the answer, found only about 30 years ago.",
+   "tier": "rec"
   },
   {
    "concept": "How was the Moon born?",
@@ -376,7 +388,8 @@
     }
    ],
    "art": "A young glowing Earth being hit by a smaller planet, with a ring of hot rock spreading out that slowly gathers into a Moon.",
-   "context": "The Moon has always been there for every human who ever lived. This card asks how it got there, a question scientists still argue about."
+   "context": "The Moon has always been there for every human who ever lived. This card asks how it got there, a question scientists still argue about.",
+   "tier": "rec"
   },
   {
    "concept": "What we can see is only a small part",
@@ -397,7 +410,8 @@
     }
    ],
    "art": "A spiral galaxy drawn in bright dots, wrapped in a much bigger faint dotted cloud labelled 'unseen?'.",
-   "context": "We have been learning about the lights we can see. This card is about a surprise: what we see may be only a small part of what is there."
+   "context": "We have been learning about the lights we can see. This card is about a surprise: what we see may be only a small part of what is there.",
+   "tier": "opt"
   }
  ],
  "agreed": [

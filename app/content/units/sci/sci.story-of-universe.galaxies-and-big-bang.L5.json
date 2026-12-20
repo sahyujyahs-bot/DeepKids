@@ -34,7 +34,8 @@
    "perspectives": [],
    "one_view": "That distance is the key unknown in astronomy is agreed by all astronomers.",
    "art": "A telescope view of two identical dots of light, with a side view revealing one as a small nearby star and the other as a huge distant galaxy.",
-   "context": "This card says why a lesson that links the Big Bang, galaxies and dark matter begins with measuring distance."
+   "context": "This card says why a lesson that links the Big Bang, galaxies and dark matter begins with measuring distance.",
+   "tier": "req"
   },
   {
    "concept": "Rung one: the size of the Earth's orbit, timed with a radar echo",
@@ -49,7 +50,8 @@
    "perspectives": [],
    "one_view": "The radar measurement is direct and agreed. The details of Le Gentil's return come from accounts written at the time.",
    "art": "The Earth and Venus with a radio pulse going out and an echo coming back, a stopwatch beside them, and in a corner a small sailing ship off the coast of India under a cloud.",
-   "context": "This card gives the first rung, which every other distance in astronomy is built on."
+   "context": "This card gives the first rung, which every other distance in astronomy is built on.",
+   "tier": "req"
   },
   {
    "concept": "Rung two: parallax, the shift of a near star as the Earth goes round the Sun",
@@ -64,7 +66,8 @@
    "perspectives": [],
    "one_view": "Parallax is plain geometry and its results are agreed.",
    "art": "The Earth at two opposite points of its orbit, sight lines from each to a nearby star, and the star appearing at two slightly different places against a field of far stars.",
-   "context": "This card gives the second rung, the only one that measures a star's distance by geometry alone."
+   "context": "This card gives the second rung, the only one that measures a star's distance by geometry alone.",
+   "tier": "req"
   },
   {
    "concept": "Rung three: Henrietta Leavitt's stars, which tell their true brightness by how slowly they pulse",
@@ -79,7 +82,8 @@
    "perspectives": [],
    "one_view": "Leavitt's law is confirmed by a century of observations. It is fine-tuned from time to time as nearby distances improve.",
    "art": "A woman at a desk with a magnifier over a glass photographic plate of stars, and beside her a graph of dots rising along a line from 'quick pulse, dim' to 'slow pulse, bright'.",
-   "context": "This card gives the third rung and credits the woman who found it, and says what the rule still needed."
+   "context": "This card gives the third rung and credits the woman who found it, and says what the rule still needed.",
+   "tier": "req"
   },
   {
    "concept": "Higher rungs: whole galaxies and exploding stars, each checked against the rung below",
@@ -94,7 +98,8 @@
    "perspectives": [],
    "one_view": "The methods are agreed. How large the remaining errors are is exactly what the disagreement described later is about.",
    "art": "A ladder standing on the Earth with rungs labelled radar, parallax, pulsing stars and exploding stars, each rung tied to the one below by a small knot.",
-   "context": "This card completes the distance ladder and shows its weakness: every rung leans on the one beneath."
+   "context": "This card completes the distance ladder and shows its weakness: every rung leans on the one beneath.",
+   "tier": "req"
   },
   {
    "concept": "The expansion law needs two columns, and different people filled them",
@@ -109,7 +114,8 @@
    "perspectives": [],
    "one_view": "Who measured what is on record. The lessons on the Big Bang give the argument over credit.",
    "art": "A table with two columns, 'how fast' and 'how far', with small portraits of Slipher and Humason beside the first column and Leavitt and Hubble beside the second.",
-   "context": "This card shows that the famous law of the expanding universe was assembled from the work of several people."
+   "context": "This card shows that the famous law of the expanding universe was assembled from the work of several people.",
+   "tier": "req"
   },
   {
    "concept": "A second road with no ladder: the oldest light gives a ruler of known length",
@@ -124,7 +130,8 @@
    "perspectives": [],
    "one_view": "The pattern is measured in several surveys and agreed. Turning it into today's expansion rate assumes that the standard account of the universe's contents is right.",
    "art": "A hot early universe with rings of sound waves frozen in place, and below it a later map of galaxies with a faint preference for one spacing marked by a ruler.",
-   "context": "This card gives a second, separate way to measure the universe, so that the ladder can be checked."
+   "context": "This card gives a second, separate way to measure the universe, so that the ladder can be checked.",
+   "tier": "rec"
   },
   {
    "concept": "The two roads disagree: the Hubble tension",
@@ -151,7 +158,8 @@
     }
    ],
    "art": "Two roads climbing the same hill to two flags planted a little apart, one flag marked 73 and one marked 67, with a small flag marked 70 between them.",
-   "context": "This card gives the main unsettled measurement in cosmology today and the three kinds of explanation on offer."
+   "context": "This card gives the main unsettled measurement in cosmology today and the three kinds of explanation on offer.",
+   "tier": "rec"
   },
   {
    "concept": "A third road: colliding dead stars announce their own distance",
@@ -166,7 +174,8 @@
    "perspectives": [],
    "one_view": "The method is agreed and has been shown to work once with a located galaxy. It is not yet exact enough to decide between 67 and 73.",
    "art": "Two small stars spiralling together and sending out ripples, a detector on the Earth receiving them, and a dial reading '70, give or take 10'.",
-   "context": "This card gives a new, separate measurement that may one day settle the disagreement between the first two."
+   "context": "This card gives a new, separate measurement that may one day settle the disagreement between the first two.",
+   "tier": "opt"
   },
   {
    "concept": "Vera Rubin's flat curves, and why they too depend on distance",
@@ -181,7 +190,8 @@
    "perspectives": [],
    "one_view": "The flat rotation curves are measured in thousands of galaxies. What causes them is the debate told in the lesson on dark matter.",
    "art": "A spiral galaxy with arrows of equal length on stars near the centre and at the edge, and a woman at a telescope's eyepiece beside it.",
-   "context": "This card connects dark matter to the distance ladder, and credits Vera Rubin."
+   "context": "This card connects dark matter to the distance ladder, and credits Vera Rubin.",
+   "tier": "rec"
   },
   {
    "concept": "Do the clues fit one story? The standard account of the universe uses six numbers",
@@ -204,7 +214,8 @@
     }
    ],
    "art": "A round chart divided into three unequal parts labelled 5, 27 and 68, surrounded by four small pictures: spotted old light, a helium atom, a web of galaxies and a stretching grid.",
-   "context": "This card says why astronomers trust the Big Bang account, and what an honest critic says about it."
+   "context": "This card says why astronomers trust the Big Bang account, and what an honest critic says about it.",
+   "tier": "rec"
   },
   {
    "concept": "Where the clues do not fit: lithium, early giant galaxies, and the two expansion rates",
@@ -227,7 +238,8 @@
     }
    ],
    "art": "A jigsaw puzzle of the sky almost complete, with three pieces that do not quite fit lying beside it, labelled lithium, early galaxies and expansion rate.",
-   "context": "This card lists the places where the standard account does not match what is seen, so that the picture is honest."
+   "context": "This card lists the places where the standard account does not match what is seen, so that the picture is honest.",
+   "tier": "rec"
   },
   {
    "concept": "Is the universe the same in every direction? An assumption that is being tested",
@@ -250,7 +262,8 @@
     }
    ],
    "art": "A sphere of sky around a small Earth, evenly dotted with galaxies except for one long arc of dots and one slightly denser side.",
-   "context": "This card names the main assumption under the whole account of the universe and shows that it is being checked, not just trusted."
+   "context": "This card names the main assumption under the whole account of the universe and shows that it is being checked, not just trusted.",
+   "tier": "rec"
   },
   {
    "concept": "How the universe might end has been answered three different ways in a hundred years",
@@ -273,7 +286,8 @@
     }
    ],
    "art": "A timeline with four markers, 1917, 1960, 1998 and 2025, each showing a different small sketch of the universe's future: still, slowing, speeding up, and a question mark.",
-   "context": "This card teaches how the universe might end by showing that the answer has followed the measurements."
+   "context": "This card teaches how the universe might end by showing that the answer has followed the measurements.",
+   "tier": "rec"
   },
   {
    "concept": "What came before is unknown, and one way to test it gave a false alarm",
@@ -296,7 +310,8 @@
     }
    ],
    "art": "A map of the old light with a faint swirling pattern over it, a telescope on ice pointing up, and a cloud of dust drifting across the view.",
-   "context": "This card says honestly that the earliest question has no answer, and tells how one attempt to answer it went wrong and was corrected."
+   "context": "This card says honestly that the earliest question has no answer, and tells how one attempt to answer it went wrong and was corrected.",
+   "tier": "opt"
   },
   {
    "concept": "Other knowers of the sky: beetles that steer by the Milky Way, and peoples who read its dark patches",
@@ -311,7 +326,8 @@
    "perspectives": [],
    "one_view": "The beetle experiments have been repeated and are accepted. The sky knowledge of Aboriginal peoples is recorded by their own communities and by astronomers who work with them.",
    "art": "A dung beetle rolling a ball in a straight line under a night sky with the band of the Milky Way overhead, and the outline of an emu traced in the band's dark patches.",
-   "context": "This card shows that people with telescopes are not the only ones who know and use the galaxy."
+   "context": "This card shows that people with telescopes are not the only ones who know and use the galaxy.",
+   "tier": "opt"
   },
   {
    "concept": "Can we know what we cannot visit? Old Indian thinkers argued about exactly this",
@@ -334,7 +350,8 @@
     }
    ],
    "art": "Two seated thinkers facing each other, one pointing at smoke rising from a distant hill and one pointing at their own eye, with a star-filled sky above both.",
-   "context": "This card asks what kind of knowledge the whole lesson gives, using an argument that Indian philosophers set out long ago."
+   "context": "This card asks what kind of knowledge the whole lesson gives, using an argument that Indian philosophers set out long ago.",
+   "tier": "rec"
   }
  ],
  "agreed": [

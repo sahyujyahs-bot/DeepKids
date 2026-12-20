@@ -133,7 +133,8 @@
    ],
    "perspectives": [],
    "art": "A winding path through a village with the same person shown at five stages along it, from crawling baby to grandmother with a walking stick.",
-   "context": "This card gives the big picture of the whole unit: the stages of a human life."
+   "context": "This card gives the big picture of the whole unit: the stages of a human life.",
+   "tier": "req"
   },
   {
    "concept": "A baby's body is different",
@@ -147,7 +148,8 @@
    ],
    "perspectives": [],
    "art": "A baby and an adult drawn side by side, scaled to the same height, showing the baby's much bigger head.",
-   "context": "This card explains how a baby's body differs from a grown-up's body."
+   "context": "This card explains how a baby's body differs from a grown-up's body.",
+   "tier": "req"
   },
   {
    "concept": "Childhood and the teenage growth spurt",
@@ -161,7 +163,8 @@
    ],
    "perspectives": [],
    "art": "A door frame with pencil marks and ages written beside them, the marks close together low down and then a big jump higher up.",
-   "context": "This card explains how bodies grow during childhood and the teenage years."
+   "context": "This card explains how bodies grow during childhood and the teenage years.",
+   "tier": "req"
   },
   {
    "concept": "The grown-up years",
@@ -175,7 +178,8 @@
    ],
    "perspectives": [],
    "art": "An adult woman jogging in a park in the morning, with an older man doing yoga on the grass behind her.",
-   "context": "This card explains what happens to bodies in the grown-up years, between the teenage years and old age."
+   "context": "This card explains what happens to bodies in the grown-up years, between the teenage years and old age.",
+   "tier": "req"
   },
   {
    "concept": "Why hair turns grey",
@@ -189,7 +193,8 @@
    ],
    "perspectives": [],
    "art": "A zoomed-in drawing of one hair root under the skin, with small pigment cells colouring a dark hair, beside an empty root growing a white hair.",
-   "context": "This card explains why many older people have grey or white hair."
+   "context": "This card explains why many older people have grey or white hair.",
+   "tier": "opt"
   },
   {
    "concept": "Why skin wrinkles",
@@ -203,7 +208,11 @@
    ],
    "perspectives": [],
    "art": "Two drawings of skin cut open: young skin with tight, springy coils, and older skin with thinner, looser coils and soft folds on top.",
-   "context": "This card explains why skin gets wrinkles as people grow old."
+   "context": "This card explains why skin gets wrinkles as people grow old.",
+   "tier": "opt",
+   "quiz": [
+    5
+   ]
   },
   {
    "concept": "Why older eyes hold books far away",
@@ -217,7 +226,8 @@
    ],
    "perspectives": [],
    "art": "Two eyes drawn from the side: a child's eye with a round, soft lens, and an older eye with a flatter, stiffer lens and blurred letters in front.",
-   "context": "This card explains why many older people need reading glasses or hold small print far away."
+   "context": "This card explains why many older people need reading glasses or hold small print far away.",
+   "tier": "rec"
   },
   {
    "concept": "Ears, bones, muscles and joints",
@@ -231,7 +241,8 @@
    ],
    "perspectives": [],
    "art": "An elderly woman lifting a small water bottle like a weight while her grandson counts, both smiling.",
-   "context": "This card explains how ears, bones, muscles and joints change in old age, and what helps."
+   "context": "This card explains how ears, bones, muscles and joints change in old age, and what helps.",
+   "tier": "rec"
   },
   {
    "concept": "What keeps growing as we get older",
@@ -253,7 +264,8 @@
     }
    ],
    "art": "An elderly woman at a kitchen table teaching a child a song from a notebook full of handwritten recipes and songs.",
-   "context": "This card is about the things that can keep growing as people get older, not only the things that get harder."
+   "context": "This card is about the things that can keep growing as people get older, not only the things that get harder.",
+   "tier": "opt"
   },
   {
    "concept": "Your body is always rebuilding itself",
@@ -267,7 +279,8 @@
    ],
    "perspectives": [],
    "art": "A child's body outline filled with tiny dots, some glowing new and some staying old, with labels: skin new each month, blood new every four months, eye lens as old as you.",
-   "context": "This card explains that your body is always making new cells, even though you feel like the same person."
+   "context": "This card explains that your body is always making new cells, even though you feel like the same person.",
+   "tier": "req"
   },
   {
    "concept": "Why do bodies age at all?",
@@ -293,7 +306,8 @@
     }
    ],
    "art": "A shoelace with a plastic tip, drawn next to a long gene thread with glowing caps at both ends that get shorter in three steps.",
-   "context": "This card is about one of the big open questions of this lesson: why bodies get old at all."
+   "context": "This card is about one of the big open questions of this lesson: why bodies get old at all.",
+   "tier": "rec"
   },
   {
    "concept": "The end of a life",
@@ -307,7 +321,8 @@
    ],
    "perspectives": [],
    "art": "A family sitting together looking through an old photo album, one child pointing at a smiling old man in a photo.",
-   "context": "This card talks gently about the end of a life, the last stage of every life cycle. A grown-up may want to read it with the child."
+   "context": "This card talks gently about the end of a life, the last stage of every life cycle. A grown-up may want to read it with the child.",
+   "tier": "rec"
   },
   {
    "concept": "Why do humans live long after they stop having babies? The grandmother idea",
@@ -329,7 +344,8 @@
     }
    ],
    "art": "A grandmother killer whale leading a small family of whales through blue water towards a shoal of silver salmon.",
-   "context": "This card is about a big question: why women live for so many years after they stop having babies."
+   "context": "This card is about a big question: why women live for so many years after they stop having babies.",
+   "tier": "rec"
   },
   {
    "concept": "People are living longer than ever before",
@@ -343,7 +359,8 @@
    ],
    "perspectives": [],
    "art": "Two bars side by side, a short bar labelled India 1951 about 32 years and a tall bar labelled India today about 70 years, with a water tap and a vaccine bottle beside the tall bar.",
-   "context": "This card explains why people in India and the world live longer than people did long ago."
+   "context": "This card explains why people in India and the world live longer than people did long ago.",
+   "tier": "rec"
   },
   {
    "concept": "Can ageing be slowed? What scientists are still finding out",
@@ -365,7 +382,8 @@
     }
    ],
    "art": "A tiny see-through hydra with waving arms beside a huge slow Greenland shark in dark icy water.",
-   "context": "This card is about what scientists are still finding out: whether ageing could be slowed down."
+   "context": "This card is about what scientists are still finding out: whether ageing could be slowed down.",
+   "tier": "rec"
   }
  ],
  "agreed": [
@@ -2790,7 +2808,8 @@
    "a": 1,
    "why": "In a fair test you change only the thing you are testing, here the age. Everything else, like the place and time of the pinch, stays the same.",
    "outcome": 2,
-   "how": "e1"
+   "how": "e1",
+   "card": 6
   },
   {
    "t": "mcq",

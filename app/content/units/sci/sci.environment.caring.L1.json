@@ -65,7 +65,8 @@
    ],
    "perspectives": [],
    "context": "This card says what the word environment means.",
-   "art": "A cut-away picture of a city building with a family inside, a neem tree outside with a squirrel, a crow on the roof, rain falling and a drain at the bottom."
+   "art": "A cut-away picture of a city building with a family inside, a neem tree outside with a squirrel, a crow on the roof, rain falling and a drain at the bottom.",
+   "tier": "req"
   },
   {
    "concept": "Why there is litter around us",
@@ -78,7 +79,8 @@
     "A bin by the lane in Indore is full by morning, so the extra rubbish piles up beside it, and a crow pulls a bag open."
    ],
    "perspectives": [],
-   "art": "A lane with a full bin, a dropped wrapper, a crow tearing a bag open, and a sweeper with a broom clearing it all."
+   "art": "A lane with a full bin, a dropped wrapper, a crow tearing a bag open, and a sweeper with a broom clearing it all.",
+   "tier": "req"
   },
   {
    "concept": "Litter does not stay where it is dropped",
@@ -92,7 +94,8 @@
    ],
    "perspectives": [],
    "context": "This card explains what we saw in the Bathroom Rain Test: where rain and wind take litter.",
-   "art": "A wrapper's path drawn as a dotted line: from a hand on a road, along a rainy gutter, into a drain, and out to a river with a fish."
+   "art": "A wrapper's path drawn as a dotted line: from a hand on a road, along a rainy gutter, into a drain, and out to a river with a fish.",
+   "tier": "rec"
   },
   {
    "concept": "How litter hurts living beings and drains",
@@ -106,7 +109,8 @@
    ],
    "perspectives": [],
    "context": "This card explains why litter matters: who it can hurt.",
-   "art": "Three small pictures: a cow sniffing a plastic bag, a drain grill covered in wrappers with water pooling above it, and an old cup holding rainwater."
+   "art": "Three small pictures: a cow sniffing a plastic bag, a drain grill covered in wrappers with water pooling above it, and an old cup holding rainwater.",
+   "tier": "rec"
   },
   {
    "concept": "Plants and small animals near us feel and choose",
@@ -129,7 +133,8 @@
     }
    ],
    "context": "This card is about the plants and small animals who share our home.",
-   "art": "A drooping tulsi plant next to a lifted one after watering, a line of ants walking to a few grains of sugar, and a crow with an open beak in the shade."
+   "art": "A drooping tulsi plant next to a lifted one after watering, a line of ants walking to a few grains of sugar, and a crow with an open beak in the shade.",
+   "tier": "rec"
   },
   {
    "concept": "Planting trees and looking after plants",
@@ -147,7 +152,8 @@
      "explanation": "In 1973, village women in the hills of Uttarakhand hugged trees to stop them being cut down. They knew their forest gave them water, fuel and fodder. Many people now say they showed the world how to care for trees."
     }
    ],
-   "art": "A child watering a small mango sapling at the edge of a school yard, with a big neem tree behind it giving shade, a crow in its branches and arrows of fresh air coming from the leaves."
+   "art": "A child watering a small mango sapling at the edge of a school yard, with a big neem tree behind it giving shade, a crow in its branches and arrows of fresh air coming from the leaves.",
+   "tier": "rec"
   }
  ],
  "agreed": [

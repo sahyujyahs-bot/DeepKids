@@ -151,7 +151,8 @@
     "A classroom where a wrong answer is met with 'good try', and nobody laughs."
    ],
    "perspectives": [],
-   "art": "A school courtyard with a neem tree, children washing hands in a line at a row of taps, and a teacher greeting a child at the gate."
+   "art": "A school courtyard with a neem tree, children washing hands in a line at a row of taps, and a teacher greeting a child at the gate.",
+   "tier": "req"
   },
   {
    "concept": "Feelings pass from person to person",
@@ -165,7 +166,8 @@
     "A teacher who comes in calm and smiling gets a calmer class."
    ],
    "perspectives": [],
-   "art": "Two faces looking at each other, with thin lines showing the cheek muscles of the second face beginning to lift like the first."
+   "art": "Two faces looking at each other, with thin lines showing the cheek muscles of the second face beginning to lift like the first.",
+   "tier": "req"
   },
   {
    "concept": "People copy what they see others do",
@@ -179,7 +181,8 @@
     "When three people start to clap, a whole hall claps."
    ],
    "perspectives": [],
-   "art": "An alley with bicycles parked along a wall, shown twice: with a clean wall and no paper on the ground, and with a scribbled wall and paper scattered below."
+   "art": "An alley with bicycles parked along a wall, shown twice: with a clean wall and no paper on the ground, and with a scribbled wall and paper scattered below.",
+   "tier": "req"
   },
   {
    "concept": "How one person's words change another person's body",
@@ -193,7 +196,8 @@
     "A learner threads a needle more easily when the teacher says 'take your time'."
    ],
    "perspectives": [],
-   "art": "A child's hand above a bottle, drawn twice: steady with a loose wrist, and tense with small shake lines around the fingers and a quick heartbeat line above."
+   "art": "A child's hand above a bottle, drawn twice: steady with a loose wrist, and tense with small shake lines around the fingers and a quick heartbeat line above.",
+   "tier": "req"
   },
   {
    "concept": "Respect, and the dignity of labour",
@@ -207,7 +211,8 @@
     "A child offers water to the worker who repairs the lift."
    ],
    "perspectives": [],
-   "art": "A woman in a sanitation worker's uniform and gloves collecting two separate bins, while a child hands her a wrapped parcel marked GLASS."
+   "art": "A woman in a sanitation worker's uniform and gloves collecting two separate bins, while a child hands her a wrapped parcel marked GLASS.",
+   "tier": "rec"
   },
   {
    "concept": "Seeing a place from another person's point of view",
@@ -221,7 +226,8 @@
     "Raised dots in Braille beside the numbers in a lift."
    ],
    "perspectives": [],
-   "art": "A building entrance with three steps and a long gentle ramp beside them, used by a girl in a wheelchair, a man with a trolley and a grandmother with a stick."
+   "art": "A building entrance with three steps and a long gentle ramp beside them, used by a girl in a wheelchair, a man with a trolley and a grandmother with a stick.",
+   "tier": "rec"
   },
   {
    "concept": "Teasing, bullying and the children who watch",
@@ -235,7 +241,8 @@
     "Two friends tease each other about a missed goal, and both are laughing."
    ],
    "perspectives": [],
-   "art": "A playground where one girl has stepped out of a ring of watching children to stand beside a boy who is being teased, her hand held out to him."
+   "art": "A playground where one girl has stepped out of a ring of watching children to stand beside a boy who is being teased, her hand held out to him.",
+   "tier": "rec"
   },
   {
    "concept": "Why a cared-for place stays cared for",
@@ -249,7 +256,8 @@
     "In Keep the Lane Clean, a lane that starts with 4 wrappers is much harder to save than a lane that starts with 2."
    ],
    "perspectives": [],
-   "art": "A lane between houses drawn twice: swept, with one child putting a wrapper in a bin, and littered, with a passer-by letting a wrapper fall."
+   "art": "A lane between houses drawn twice: swept, with one child putting a wrapper in a bin, and littered, with a passer-by letting a wrapper fall.",
+   "tier": "rec"
   },
   {
    "concept": "Calming a big feeling, and asking for help",
@@ -263,7 +271,8 @@
     "A child tells her teacher about a worry that has kept her awake for a week."
    ],
    "perspectives": [],
-   "art": "A child sitting on a step breathing out slowly with eyes closed, and the same child a moment later talking to a woman who sits beside her."
+   "art": "A child sitting on a step breathing out slowly with eyes closed, and the same child a moment later talking to a woman who sits beside her.",
+   "tier": "rec"
   },
   {
    "concept": "Other animals comfort and help each other",
@@ -277,7 +286,8 @@
     "A dog comes and sits against a person who is crying."
    ],
    "perspectives": [],
-   "art": "Two Asian elephants standing close together in a forest clearing, one resting her trunk gently against the other's face."
+   "art": "Two Asian elephants standing close together in a forest clearing, one resting her trunk gently against the other's face.",
+   "tier": "opt"
   },
   {
    "concept": "Are we born kind, or do we learn to be kind?",
@@ -302,7 +312,8 @@
      "explanation": "They tested children in six societies, from cities to small forest villages. Young children shared in much the same way everywhere. From about the age of seven, children began to share the way the grown-ups of their own society shared. So a community shapes the kindness a child is born with."
     }
    ],
-   "art": "A toddler holding up a clothes peg to a grown-up whose hands are full of washing."
+   "art": "A toddler holding up a clothes peg to a grown-up whose hands are full of washing.",
+   "tier": "opt"
   }
  ],
  "agreed": [

@@ -35,7 +35,8 @@
    "perspectives": [],
    "one_view": "That such changes go one way is everyday experience and nobody disputes it. Why they do is the subject of the lesson.",
    "art": "Four small before-and-after pairs with one-way arrows: sugar heap to clear water, steaming dosa to cold dosa, whole egg to broken egg, thin line of smoke to a hazy room.",
-   "context": "This card collects the one-way changes of daily life that the lesson sets out to explain."
+   "context": "This card collects the one-way changes of daily life that the lesson sets out to explain.",
+   "tier": "req"
   },
   {
    "concept": "Yet the rules for single molecules work equally well backwards",
@@ -58,7 +59,11 @@
     }
    ],
    "art": "A strip of film showing two carrom coins meeting and parting, with arrows under it pointing both ways and a tick under each arrow.",
-   "context": "This card states the puzzle exactly: two-way rules for molecules, one-way behaviour for cups of tea."
+   "context": "This card states the puzzle exactly: two-way rules for molecules, one-way behaviour for cups of tea.",
+   "tier": "opt",
+   "quiz": [
+    1
+   ]
   },
   {
    "concept": "Count the arrangements: mixed rows are far more common than neat ones",
@@ -73,7 +78,8 @@
    "perspectives": [],
    "one_view": "This is counting, and anyone can check it by writing out the rows.",
    "art": "All 16 rows of four coins set out in five piles by number of heads, with the pile sizes 1, 4, 6, 4, 1 written underneath.",
-   "context": "This card does the counting that the whole idea of entropy rests on."
+   "context": "This card does the counting that the whole idea of entropy rests on.",
+   "tier": "req"
   },
   {
    "concept": "With many things, the neat arrangements become so rare that you would never meet one",
@@ -88,7 +94,8 @@
    "perspectives": [],
    "one_view": "These are sums that follow from multiplying by 2 for each coin. They are not disputed.",
    "art": "Three jars: 10 coins labelled '1 in 1,024', 20 coins labelled '1 in about 10 lakh', 100 coins labelled '1 in 1 followed by 30 zeros'.",
-   "context": "This card shows what happens to the counting when the numbers get as big as the numbers of molecules."
+   "context": "This card shows what happens to the counting when the numbers get as big as the numbers of molecules.",
+   "tier": "req"
   },
   {
    "concept": "How you count depends on whether the things can be told apart: Satyendra Nath Bose's discovery",
@@ -102,7 +109,8 @@
    "perspectives": [],
    "one_view": "Bose's way of counting has been confirmed by a century of experiments and is part of standard physics.",
    "art": "Two coins shown as four rows with the middle two bracketed and labelled 'the same, if the coins cannot be told apart', and a letter addressed from Dhaka to Berlin.",
-   "context": "This card shows that even counting has to be done with care, and credits an Indian physicist."
+   "context": "This card shows that even counting has to be done with care, and credits an Indian physicist.",
+   "tier": "opt"
   },
   {
    "concept": "Entropy is a number for how many hidden arrangements look the same from outside",
@@ -129,7 +137,8 @@
     }
    ],
    "art": "A plain tumbler of water on the left, and on the right many small copies of the same tumbler, each with its molecules drawn in a different arrangement, joined by a bracket labelled 'all look the same from outside'.",
-   "context": "This card finally says what entropy is, using the counting from the earlier cards."
+   "context": "This card finally says what entropy is, using the counting from the earlier cards.",
+   "tier": "req"
   },
   {
    "concept": "Mixing happens by itself because 'mixed' covers almost all the arrangements",
@@ -144,7 +153,8 @@
    "perspectives": [],
    "one_view": "The explanation of mixing by counting arrangements is standard physics and is not disputed.",
    "art": "Three tumblers in a row: an ink drop at the top, the ink half spread, the ink fully spread, with a small label under the last: 'nearly every arrangement looks like this'.",
-   "context": "This card applies the counting to the board point: mixing is easy, unmixing is hard."
+   "context": "This card applies the counting to the board point: mixing is easy, unmixing is hard.",
+   "tier": "req"
   },
   {
    "concept": "Heat spreads from hot to cold for the same reason",
@@ -159,7 +169,8 @@
    "perspectives": [],
    "one_view": "That heat flows by itself only from hot to cold has been tested in every engine and fridge ever built.",
    "art": "A hot tumbler with fast red dots inside and slow blue dots outside, and at the boundary a red dot hitting a blue one and both leaving at a medium speed.",
-   "context": "This card shows that cooling is the same kind of event as mixing: energy spreading among more molecules."
+   "context": "This card shows that cooling is the same kind of event as mixing: energy spreading among more molecules.",
+   "tier": "req"
   },
   {
    "concept": "The second law: total entropy does not go down, and this is a law of overwhelming chance",
@@ -181,7 +192,8 @@
     }
    ],
    "art": "A staircase going up labelled 'total entropy' with a figure of the whole world on it, and on one step a tiny dip visible only under a magnifying glass.",
-   "context": "This card states the second law and makes clear what kind of law it is."
+   "context": "This card states the second law and makes clear what kind of law it is.",
+   "tier": "req"
   },
   {
    "concept": "Is entropy 'disorder'? The word helps a little and misleads a lot",
@@ -207,7 +219,8 @@
     }
    ],
    "art": "A jar of oil and water in two neat layers with a label 'looks tidy, entropy went up', next to a tidy pack of cards with a label 'tidy to whom?'.",
-   "context": "This card warns that 'messier' is only a rough picture of entropy, and gives the three main ways scientists put it into words."
+   "context": "This card warns that 'messier' is only a rough picture of entropy, and gives the three main ways scientists put it into words.",
+   "tier": "rec"
   },
   {
    "concept": "Order can be made in one place, but only by spreading more heat somewhere else",
@@ -222,7 +235,8 @@
    "perspectives": [],
    "one_view": "This follows directly from the second law and is checked in the design of every fridge and engine.",
    "art": "A fridge drawn in cut-away with ice cubes inside and large wavy heat arrows leaving from the back, the arrows clearly bigger than the ice tray.",
-   "context": "This card covers the board point that every bit of order made somewhere makes more mess around it."
+   "context": "This card covers the board point that every bit of order made somewhere makes more mess around it.",
+   "tier": "rec"
   },
   {
    "concept": "Living beings keep their order by passing entropy to their surroundings",
@@ -249,7 +263,8 @@
     }
    ],
    "art": "A banana plant with a wide arrow of sunlight coming in from the top and many small wavy arrows of heat and vapour leaving from the leaves.",
-   "context": "This card applies the idea to living beings, and gives three views of how life and the second law fit together."
+   "context": "This card applies the idea to living beings, and gives three views of how life and the second law fit together.",
+   "tier": "rec"
   },
   {
    "concept": "The Earth's order is paid for by sunlight: one packet of light in, about twenty out",
@@ -263,7 +278,8 @@
    "perspectives": [],
    "one_view": "The energy balance of the Earth is measured by satellites, and the count of photons follows from the two temperatures.",
    "art": "The Earth with one thick yellow arrow arriving from the Sun on one side and about twenty thin red arrows leaving into dark space on the other.",
-   "context": "This card answers a deep question: if the Earth gives back all the Sun's energy, what does it keep?"
+   "context": "This card answers a deep question: if the Earth gives back all the Sun's energy, what does it keep?",
+   "tier": "opt"
   },
   {
    "concept": "Maxwell's demon: could a clever being sort molecules and beat the law?",
@@ -290,7 +306,8 @@
     }
    ],
    "art": "A box split by a wall with a tiny trapdoor, a small watchful figure at the door holding a notebook full of ticks, fast red dots on one side and slow blue dots on the other.",
-   "context": "This card tells the most famous challenge to the second law and what was learned from it."
+   "context": "This card tells the most famous challenge to the second law and what was learned from it.",
+   "tier": "rec"
   },
   {
    "concept": "Entropy gives time a direction",
@@ -316,7 +333,8 @@
     }
    ],
    "art": "A footprint in wet sand with a long arrow labelled 'entropy rises' pointing away from it, and two film strips above: an orbiting planet marked 'either way' and milk in tea marked 'one way'.",
-   "context": "This card covers the board point that time has a direction, and gives three different views of why."
+   "context": "This card covers the board point that time has a direction, and gives three different views of why.",
+   "tier": "rec"
   },
   {
    "concept": "The deepest puzzle: why did the universe start with such low entropy?",
@@ -342,7 +360,8 @@
     }
    ],
    "art": "A long slope with a ball rolling down it labelled 'entropy rising', the top of the slope hidden in cloud with a question mark.",
-   "context": "This card follows the arrow of time back to its source and reaches an open question."
+   "context": "This card follows the arrow of time back to its source and reaches an open question.",
+   "tier": "rec"
   },
   {
    "concept": "Where gravity rules, clumping raises entropy, and black holes have the most",
@@ -357,7 +376,8 @@
    "perspectives": [],
    "one_view": "That self-gravitating clouds gain entropy by clumping, and that black holes have entropy, is accepted physics. What the hidden arrangements of a black hole actually are is an open question.",
    "art": "On the left a jar of gas spreading out evenly with an 'entropy up' arrow. On the right a huge gas cloud drawing together into a bright star with rays of light streaming away and the same arrow.",
-   "context": "This card corrects the idea that high entropy always means 'spread out', and credits a student who was right against a famous critic."
+   "context": "This card corrects the idea that high entropy always means 'spread out', and credits a student who was right against a famous critic.",
+   "tier": "opt"
   },
   {
    "concept": "No engine can turn all of its heat into useful work",
@@ -372,7 +392,8 @@
    "perspectives": [],
    "one_view": "Carnot's limit has been confirmed by two centuries of engine building and is not disputed.",
    "art": "A simple engine drawn as a box between a hot red block and a cold blue block, with a large arrow of heat coming in, a medium arrow of work turning a wheel, and a medium arrow of waste heat leaving.",
-   "context": "This card shows the second law at work in engineering."
+   "context": "This card shows the second law at work in engineering.",
+   "tier": "opt"
   },
   {
    "concept": "Thinkers in India and elsewhere made decay and renewal central long before the word entropy",
@@ -399,7 +420,8 @@
     }
    ],
    "art": "A threshold with a fresh white kolam on the left half and the same kolam scattered, with ants carrying grains, on the right half.",
-   "context": "This card sets old teachings on impermanence beside the physics, and is careful about what the likeness means."
+   "context": "This card sets old teachings on impermanence beside the physics, and is careful about what the likeness means.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -1892,7 +1914,8 @@
    ],
    "a": 1,
    "why": "Each single bump could run backwards. But with so many molecules, nearly every arrangement is mixed and almost none is unmixed. If you chose different rules, remember that the rules for single molecules work both ways.",
-   "outcome": 0
+   "outcome": 0,
+   "card": 2
   },
   {
    "t": "mcq",

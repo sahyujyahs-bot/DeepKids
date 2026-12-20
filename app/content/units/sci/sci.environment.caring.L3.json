@@ -108,7 +108,8 @@
    ],
    "perspectives": [],
    "art": "A girl standing at a window in a Madurai flat, with the view labelled: sun, air, neem tree, crow, auto-rickshaw, temple tower.",
-   "context": "This card says what the word 'environment' means, with examples from a home in India."
+   "context": "This card says what the word 'environment' means, with examples from a home in India.",
+   "tier": "req"
   },
   {
    "concept": "Living and non-living parts",
@@ -122,7 +123,8 @@
    ],
    "perspectives": [],
    "art": "A page split down the middle: on one side a plant, an ant, a bird and a person, on the other side the sun, a glass of water, a stone and a fan.",
-   "context": "This card is about the two parts of the environment: the living part and the non-living, or physical, part."
+   "context": "This card is about the two parts of the environment: the living part and the non-living, or physical, part.",
+   "tier": "req"
   },
   {
    "concept": "Natural, made by people, or both",
@@ -136,7 +138,8 @@
    ],
    "perspectives": [],
    "art": "Three boxes: Natural (a cloud, a coconut, a rock), Made by people (a bus, a steel plate, a bucket), Both (a bowl of curd, a potted tulsi, a temple tank with fish).",
-   "context": "This card is about telling natural things from things made by people, and about the things that are a bit of both."
+   "context": "This card is about telling natural things from things made by people, and about the things that are a bit of both.",
+   "tier": "rec"
   },
   {
    "concept": "The parts change each other",
@@ -150,7 +153,8 @@
    ],
    "perspectives": [],
    "art": "A peepal sapling growing out of a crack in an old brick wall, with roots spreading into the cracks.",
-   "context": "This card is about how living things and non-living things around us keep changing each other."
+   "context": "This card is about how living things and non-living things around us keep changing each other.",
+   "tier": "req"
   },
   {
    "concept": "Earth is like a closed box",
@@ -164,7 +168,8 @@
    ],
    "perspectives": [],
    "art": "Earth seen from space, with a thin blue layer of air, sunlight arriving from one side and small arrows showing water going round between sea, cloud, rain and river.",
-   "context": "This card explains why Earth is like the closed box in the Closed Box Test: sunlight comes in, but the water and air go round and round."
+   "context": "This card explains why Earth is like the closed box in the Closed Box Test: sunlight comes in, but the water and air go round and round.",
+   "tier": "rec"
   },
   {
    "concept": "Where is 'away'?",
@@ -178,7 +183,8 @@
    ],
    "perspectives": [],
    "art": "A kitchen sink with its pipe followed down the side of a building, into a street drain, and on to a lake with froth on it.",
-   "context": "This card follows our rubbish and kitchen water to where they really go."
+   "context": "This card follows our rubbish and kitchen water to where they really go.",
+   "tier": "rec"
   },
   {
    "concept": "What helps most when we care for the environment?",
@@ -205,7 +211,8 @@
     }
    ],
    "art": "A family sorting waste into two bins in their kitchen, and behind them, through the window, a city sewage plant and a green hill.",
-   "context": "This card is about a real disagreement: does caring for the environment depend most on what each family does, or on what cities and companies do?"
+   "context": "This card is about a real disagreement: does caring for the environment depend most on what each family does, or on what cities and companies do?",
+   "tier": "rec"
   }
  ],
  "agreed": [

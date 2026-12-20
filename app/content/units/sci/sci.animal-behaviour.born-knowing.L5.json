@@ -40,7 +40,8 @@
    ],
    "one_view": "Scientists who study behaviour all use these four questions today. They disagree about the answers for a given behaviour, never about the need to ask all four.",
    "art": "A kitten pouncing at a string, with four arrows leading to four small pictures: eyes and muscles, kittens playing, a cat catching a mouse, and a line of ancestor cats.",
-   "context": "This card uses one kitten to show the four separate questions that scientists ask about any behaviour."
+   "context": "This card uses one kitten to show the four separate questions that scientists ask about any behaviour.",
+   "tier": "req"
   },
   {
    "concept": "The four questions come in two pairs: the cause right now, and the cause over many generations",
@@ -63,7 +64,8 @@
     }
    ],
    "art": "The same kitten with her four small pictures sorted into two boxes: 'right now, in her own life' holding eyes and play, and 'over many generations' holding the hunt and the ancestors.",
-   "context": "This card sorts the kitten's four questions into two pairs, and gives the plain meaning of immediate cause and long-term cause."
+   "context": "This card sorts the kitten's four questions into two pairs, and gives the plain meaning of immediate cause and long-term cause.",
+   "tier": "req"
   },
   {
    "concept": "'Inborn' and 'learned' are two answers to question two only",
@@ -94,7 +96,8 @@
     }
    ],
    "art": "A baby's hand gripping a finger on one side and a child on a bicycle on the other, with the label 'question two: how did it grow in one life?'.",
-   "context": "This card explains the words inborn and learned, and shows that they answer only the second of the kitten's four questions."
+   "context": "This card explains the words inborn and learned, and shows that they answer only the second of the kitten's four questions.",
+   "tier": "req"
   },
   {
    "concept": "What a being is born with is built with the help of genes, passed on from parents",
@@ -109,7 +112,8 @@
    "perspectives": [],
    "one_view": "That genes are stretches of DNA passed from parents to young is agreed. How genes and experience work together on behaviour is the subject of the cards that follow.",
    "art": "A cell drawn large with a coiled thread inside, one short stretch of the thread coloured and labelled 'one gene', and arrows from two parent dogs to a puppy.",
-   "context": "This card explains genes and the word inherited, which later cards need."
+   "context": "This card explains genes and the word inherited, which later cards need.",
+   "tier": "req"
   },
   {
    "concept": "A behaviour cannot be cut into a share from genes and a share from experience",
@@ -132,7 +136,8 @@
     }
    ],
    "art": "A rectangle field labelled 10 metres and 6 metres with its area, beside a small pot of dosa batter with rice, dal and a sun marking a warm spot.",
-   "context": "This card shows why scientists do not give one percentage of a behaviour to genes and another to experience."
+   "context": "This card shows why scientists do not give one percentage of a behaviour to genes and another to experience.",
+   "tier": "req"
   },
   {
    "concept": "First test: breed animals for a behaviour and see whether their young change",
@@ -155,7 +160,8 @@
     }
    ],
    "art": "Two lines of rats in separate mazes, one line taking short routes and the other long routes, with a row of generation numbers between them.",
-   "context": "This card gives the first way to test whether genes help shape a behaviour: choose the parents and watch the young."
+   "context": "This card gives the first way to test whether genes help shape a behaviour: choose the parents and watch the young.",
+   "tier": "req"
   },
   {
    "concept": "Foxes bred only for calm near people became friendly in a few generations",
@@ -178,7 +184,8 @@
     }
    ],
    "art": "A row of fox faces over many generations, from a wary fox on the left to a tail-wagging fox with one floppy ear on the right.",
-   "context": "This card follows one long breeding experiment in which a whole behaviour, calm near people, changed with the generations."
+   "context": "This card follows one long breeding experiment in which a whole behaviour, calm near people, changed with the generations.",
+   "tier": "opt"
   },
   {
    "concept": "Second test: compare newborns of one kind from two different places",
@@ -193,7 +200,8 @@
    "perspectives": [],
    "one_view": "The test was run in the same way on newborns from both places, and the differences were measured. How genes build a liking for one smell is still an open question.",
    "art": "Two garter snakes, one on a green coast with slugs and one on dry inland ground with a pond, each newborn flicking a tongue towards a cotton swab.",
-   "context": "This card gives the second way to test for genes: compare newborns of one kind whose ancestors lived in different places."
+   "context": "This card gives the second way to test for genes: compare newborns of one kind whose ancestors lived in different places.",
+   "tier": "rec"
   },
   {
    "concept": "Third test: ask a newborn who has had no experience yet",
@@ -208,7 +216,8 @@
    "perspectives": [],
    "one_view": "These tests have been repeated by other teams and are agreed. How such a liking is built into a growing body is not yet known.",
    "art": "A honeybee flying to a violet paper flower first and then to a yellow one, beside a chick walking towards a screen of moving dots.",
-   "context": "This card gives the third way to test for genes: test newborns before they have had any experience."
+   "context": "This card gives the third way to test for genes: test newborns before they have had any experience.",
+   "tier": "req"
   },
   {
    "concept": "Are monkeys born afraid of snakes, or born ready to learn that fear fast?",
@@ -235,7 +244,8 @@
     }
    ],
    "art": "A young monkey watching a screen on which another monkey backs away from a snake, with a faded flower beside the snake.",
-   "context": "This card asks whether a fear of snakes is inborn or learned, and finds that scientists still argue."
+   "context": "This card asks whether a fear of snakes is inborn or learned, and finds that scientists still argue.",
+   "tier": "opt"
   },
   {
    "concept": "What does a baby look at in her first minutes: faces, or a pattern faces happen to have?",
@@ -258,7 +268,8 @@
     }
    ],
    "art": "A newborn baby looking at a card with a face-like pattern and a card with the same marks jumbled, with an arrow towards the face card.",
-   "context": "This card follows a debate about what a human newborn is born ready to look at."
+   "context": "This card follows a debate about what a human newborn is born ready to look at.",
+   "tier": "opt"
   },
   {
    "concept": "Learning starts before birth: a baby already knows the tune of the language around her",
@@ -281,7 +292,8 @@
     }
    ],
    "art": "A baby inside a womb, drawn gently, with sound waves reaching her from outside, and beside it a newborn sucking on a pacifier joined to a small speaker.",
-   "context": "This card shows that experience begins before birth, so even a newborn has already learned something."
+   "context": "This card shows that experience begins before birth, so even a newborn has already learned something.",
+   "tier": "rec"
   },
   {
    "concept": "Children are born ready to learn a language, though no child is born knowing one",
@@ -304,7 +316,8 @@
     }
    ],
    "art": "Children in a school courtyard signing to one another with their hands, with a younger child joining in.",
-   "context": "This card follows children who made a new language, and the debate about what they were born ready to do."
+   "context": "This card follows children who made a new language, and the debate about what they were born ready to do.",
+   "tier": "opt"
   },
   {
    "concept": "Some things are learned best in an early stretch of life",
@@ -319,7 +332,8 @@
    "perspectives": [],
    "one_view": "Sensitive periods have been found for sight, for hearing and for birdsong. Whether such a period ever closes completely is argued, and appears under the challenging views.",
    "art": "A child with a soft patch over one eye looking at a picture book, with a small drawing of the path from eye to brain.",
-   "context": "This card shows that a body born ready still needs the right experience at the right time."
+   "context": "This card shows that a body born ready still needs the right experience at the right time.",
+   "tier": "rec"
   },
   {
    "concept": "Getting used to something is the simplest kind of learning",
@@ -346,7 +360,8 @@
     }
    ],
    "art": "A child's wrist with a soft cloth band, and a line chart beside it of 'how much I feel it' falling from 3 to 0 over ten minutes.",
-   "context": "This card explains habituation, the getting used to things that the Wristband Test measures."
+   "context": "This card explains habituation, the getting used to things that the Wristband Test measures.",
+   "tier": "rec"
   },
   {
    "concept": "Getting used to one thing is not tiredness: a change brings the reaction back at once",
@@ -361,7 +376,11 @@
    "perspectives": [],
    "one_view": "These features of habituation have been measured in many kinds of animals and are agreed.",
    "art": "The same falling line chart, with the line jumping back up at the point marked 'band moved to the other wrist', and a flat dotted line marked 'control'.",
-   "context": "This card shows how to tell habituation from tiredness, which the Repeat-and-Change Test uses."
+   "context": "This card shows how to tell habituation from tiredness, which the Repeat-and-Change Test uses.",
+   "tier": "opt",
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "Getting used to things lets scientists ask a baby what she can tell apart",
@@ -384,7 +403,8 @@
     }
    ],
    "art": "A baby with a pacifier joined to a small box, and a line chart of sucking speed falling slowly, then jumping up at the point marked 'sound changes'.",
-   "context": "This card shows habituation used as a tool for asking babies and other animals what they can tell apart."
+   "context": "This card shows habituation used as a tool for asking babies and other animals what they can tell apart.",
+   "tier": "rec"
   },
   {
    "concept": "Individuals differ in how soon a new thing becomes ordinary, and part of that is inherited",
@@ -407,7 +427,8 @@
     }
    ],
    "art": "Two great tits near a small new object, one close to it and one on a far perch, with a small family tree of two lines below.",
-   "context": "This card shows that individuals differ in how fast they accept a new thing, and that the difference is partly inherited."
+   "context": "This card shows that individuals differ in how fast they accept a new thing, and that the difference is partly inherited.",
+   "tier": "opt"
   },
   {
    "concept": "City birds who stay calm near people: used to us, or born calmer?",
@@ -434,7 +455,8 @@
     }
    ],
    "art": "A pigeon between people's feet on a city street on one side and a pigeon lifting off in a quiet field on the other, with two arrows labelled 'learned in one life' and 'inherited'.",
-   "context": "This card asks whether a city bird's calm is learned in one life or passed on over generations, and finds that both are likely."
+   "context": "This card asks whether a city bird's calm is learned in one life or passed on over generations, and finds that both are likely.",
+   "tier": "opt"
   },
   {
    "concept": "Getting used to common shapes can look like an inborn fear of a rare one",
@@ -461,7 +483,8 @@
     }
    ],
    "art": "A chick looking up at one cardboard shape on a wire, drawn twice: moving one way as a hawk and the other way as a goose.",
-   "context": "This card shows how getting used to common things can look like an inborn fear, and why scientists still argue."
+   "context": "This card shows how getting used to common things can look like an inborn fear, and why scientists still argue.",
+   "tier": "opt"
   },
   {
    "concept": "When wild animals get used to people, they can come to harm",
@@ -476,7 +499,8 @@
    "perspectives": [],
    "one_view": "Wildlife officers in India and many other countries give the same advice: never feed, follow or touch a wild animal, and watch from a distance.",
    "art": "A macaque beside a hill road looking at a car, a 'Do not feed' board, and a child watching from far away with binoculars.",
-   "context": "This card shows why watching wild animals from a distance, with no feeding and no following, protects them and us."
+   "context": "This card shows why watching wild animals from a distance, with no feeding and no following, protects them and us.",
+   "tier": "rec"
   },
   {
    "concept": "What being born knowing is like, for the one who is born, science cannot yet say",
@@ -499,7 +523,8 @@
     }
    ],
    "art": "A calf standing on shaky legs in a shed, with a small question mark above her head and a notebook beside her.",
-   "context": "This card says honestly that science cannot yet tell what being born knowing is like for the one who knows."
+   "context": "This card says honestly that science cannot yet tell what being born knowing is like for the one who knows.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -2455,7 +2480,8 @@
    ],
    "a": 0,
    "why": "The change brought the feeling back. So her body had got used to the old touch. It was not tired.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 16
   },
   {
    "t": "mcq",

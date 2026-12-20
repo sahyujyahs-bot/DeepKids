@@ -180,7 +180,8 @@
     "The same full plate every day, with two packets of chips added, is unbalanced the other way."
    ],
    "perspectives": [],
-   "art": "A steel plate divided into parts for a cereal, a pulse, vegetables, curd and fruit, with a tumbler of water beside it."
+   "art": "A steel plate divided into parts for a cereal, a pulse, vegetables, curd and fruit, with a tumbler of water beside it.",
+   "tier": "req"
   },
   {
    "concept": "Grams, milligrams and micrograms: why tiny amounts matter",
@@ -193,7 +194,8 @@
     "India's health survey of 2019 to 2021 found anaemia in more than half of the women tested."
    ],
    "perspectives": [],
-   "art": "A dark plate with four heaps in a row, from a spoonful of sugar down to a speck of chalk dust, each with a label."
+   "art": "A dark plate with four heaps in a row, from a spoonful of sugar down to a speck of chalk dust, each with a label.",
+   "tier": "req"
   },
   {
    "concept": "Vitamins: what goes wrong when one is missing",
@@ -207,7 +209,8 @@
     "Fish oil, such as cod liver oil, holds vitamin D, and so does milk that has vitamin D added. Both help to prevent rickets, along with sunlight."
    ],
    "perspectives": [],
-   "art": "Four small pictures in a row: an eye at dusk, a leg with wavy nerve lines, a mouth with red gums, and a bent leg bone."
+   "art": "Four small pictures in a row: an eye at dusk, a leg with wavy nerve lines, a mouth with red gums, and a bent leg bone.",
+   "tier": "req"
   },
   {
    "concept": "Minerals: iron, iodine and calcium",
@@ -221,7 +224,8 @@
     "Calcium-rich foods that keep bones strong include milk, curd, ragi, sesame seeds, drumstick leaves and small fish eaten whole with their bones."
    ],
    "perspectives": [],
-   "art": "A red blood cell, a butterfly-shaped gland on a neck and a leg bone, each joined by a line to a food: kala chana, a salt packet and a ragi ball."
+   "art": "A red blood cell, a butterfly-shaped gland on a neck and a leg bone, each joined by a line to a food: kala chana, a salt packet and a ragi ball.",
+   "tier": "req"
   },
   {
    "concept": "Reading the signs on the body",
@@ -234,7 +238,8 @@
    ],
    "perspectives": [],
    "art": "Three faces: one with pale gums and nails, one with sores at the corners of the mouth, and one with bleeding gums.",
-   "context": "This card links signs on the body to the nutrients that may be missing."
+   "context": "This card links signs on the body to the nutrients that may be missing.",
+   "tier": "req"
   },
   {
    "concept": "Protein, energy and the most serious malnutrition",
@@ -247,7 +252,8 @@
     "After a long bout of loose motions, a small child needs extra food for two weeks to catch up."
    ],
    "perspectives": [],
-   "art": "An anganwadi worker reading a hanging weighing scale with a small child in a cloth sling, and a growth chart on the wall."
+   "art": "An anganwadi worker reading a hanging weighing scale with a small child in a cloth sling, and a growth chart on the wall.",
+   "tier": "rec"
   },
   {
    "concept": "A baby's first foods",
@@ -260,7 +266,8 @@
    ],
    "perspectives": [],
    "art": "A mother feeding a baby from a small bowl of soft rice and dal, with fruit and milk beside.",
-   "context": "This card tells what to feed a baby, from birth to the first year."
+   "context": "This card tells what to feed a baby, from birth to the first year.",
+   "tier": "rec"
   },
   {
    "concept": "Why your eyes need vitamin A",
@@ -273,7 +280,8 @@
     "Vitamin A drops are given to young children in India twice a year to protect their eyes."
    ],
    "perspectives": [],
-   "art": "A side view of an eye with the back layer drawn large, showing thin rod cells and fatter cone cells."
+   "art": "A side view of an eye with the back layer drawn large, showing thin rod cells and fatter cone cells.",
+   "tier": "opt"
   },
   {
    "concept": "Different people need different plates",
@@ -286,7 +294,8 @@
     "Pregnant women in India are given iron and folic acid tablets at the health centre."
    ],
    "perspectives": [],
-   "art": "Six different plates in a row, each a different size and with different foods, with a small figure beside each: a toddler, a girl, a teenage girl, a pregnant woman, a worker and a grandmother."
+   "art": "Six different plates in a row, each a different size and with different foods, with a small figure beside each: a toddler, a girl, a teenage girl, a pregnant woman, a worker and a grandmother.",
+   "tier": "rec"
   },
   {
    "concept": "Cheap ways to make food more nourishing",
@@ -300,7 +309,8 @@
     "In Mexico, people have long soaked maize in lime water before cooking it. This sets free the vitamin niacin, also called vitamin B3, which is otherwise locked in the grain, and it adds calcium."
    ],
    "perspectives": [],
-   "art": "A kitchen counter with soaked moong sprouting in a cloth, a pot of risen idli batter, a bunch of drumstick leaves and a black iron kadai."
+   "art": "A kitchen counter with soaked moong sprouting in a cloth, a pot of risen idli batter, a bunch of drumstick leaves and a black iron kadai.",
+   "tier": "rec"
   },
   {
    "concept": "Seasonal and local food",
@@ -313,7 +323,8 @@
    ],
    "perspectives": [],
    "art": "A year wheel with a mango in summer, a lychee in early summer and a guava and an orange in winter.",
-   "context": "This card tells why seasonal and local food is a good choice."
+   "context": "This card tells why seasonal and local food is a good choice.",
+   "tier": "rec"
   },
   {
    "concept": "Preventing deficiency: food, fortified food, sunlight and tablets",
@@ -326,7 +337,8 @@
     "Polar explorers have been poisoned by the vitamin A in a polar bear's liver."
    ],
    "perspectives": [],
-   "art": "A salt packet marked 'iodised', a child playing in midday sun, and a health worker handing a strip of red tablets to a pregnant woman."
+   "art": "A salt packet marked 'iodised', a child playing in midday sun, and a health worker handing a strip of red tablets to a pregnant woman.",
+   "tier": "rec"
   },
   {
    "concept": "Fibre, water and too much of a good thing",
@@ -339,7 +351,8 @@
     "A child who drinks too little water on a hot day gets a headache and dark yellow urine."
    ],
    "perspectives": [],
-   "art": "A sieve of bran flakes, a tumbler of water and a small heap of six sugar cubes beside a fizzy drink bottle."
+   "art": "A sieve of bran flakes, a tumbler of water and a small heap of six sugar cubes beside a fizzy drink bottle.",
+   "tier": "rec"
   },
   {
    "concept": "What causes kwashiorkor?",
@@ -364,7 +377,8 @@
      "explanation": "They studied 317 pairs of twins in Malawi. In some pairs only one twin got kwashiorkor on the same food. The ill twin's gut microbes were different. Mice given those microbes and the same poor diet lost weight. So gut microbes may be one of the causes."
     }
    ],
-   "art": "Two small twin children side by side, one with swollen feet and one without, eating from the same bowl."
+   "art": "Two small twin children side by side, one with swollen feet and one without, eating from the same bowl.",
+   "tier": "opt"
   }
  ],
  "agreed": [

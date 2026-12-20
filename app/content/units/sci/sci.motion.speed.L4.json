@@ -324,7 +324,8 @@
     }
    ],
    "art": "A toy car on a track with four equal 50-centimetre jumps drawn as arches, and a stopwatch tick above each arch.",
-   "context": "This card says what speed is and how to work it out from a distance and a time."
+   "context": "This card says what speed is and how to work it out from a distance and a time.",
+   "tier": "req"
   },
   {
    "concept": "Average speed over a whole trip, and speed at one moment",
@@ -351,7 +352,8 @@
     }
    ],
    "art": "A distance line for a toy car cut into two unequal time pieces, with a magnifying glass over one very short piece near the start.",
-   "context": "This card explains why one trip can have many speeds, and what the single number you worked out really means."
+   "context": "This card explains why one trip can have many speeds, and what the single number you worked out really means.",
+   "tier": "req"
   },
   {
    "concept": "Every speed is measured against something, so one mover has many speeds",
@@ -384,7 +386,8 @@
     }
    ],
    "art": "A girl walking in a train aisle with three arrows: to the seat (4), to the platform (104) and to a small Sun (more than 1 lakh), each in kilometres per hour.",
-   "context": "This card asks 'compared with what?' and shows that sitting still is also a kind of moving."
+   "context": "This card asks 'compared with what?' and shows that sitting still is also a kind of moving.",
+   "tier": "req"
   },
   {
    "concept": "Distance divided by time works for everything: sound, thunder and the drifting ground of India",
@@ -398,7 +401,8 @@
    "perspectives": [],
    "art": "A ladder of speeds from bottom to top: a continent, a fingernail, a snail, a walker, sound, a space station, the Earth in orbit, and light.",
    "context": "This card carries the sum from the toy car out to thunder and to the slow drift of continents.",
-   "one_view": "These are measured values that scientists agree on, and the sum is the same for all of them. Any disagreements about why some speeds are what they are come in the later cards."
+   "one_view": "These are measured values that scientists agree on, and the sum is the same for all of them. Any disagreements about why some speeds are what they are come in the later cards.",
+   "tier": "req"
   },
   {
    "concept": "Living beings move at speeds that fit their bodies, and who is fastest depends on the ruler",
@@ -427,7 +431,8 @@
     }
    ],
    "art": "A curve shaped like a hill, with a beetle and a mouse on the rising side, a cheetah at the top, and an elephant and a whale on the falling side.",
-   "context": "This card looks at how fast living beings go, inside and outside their bodies, and why the biggest are not the fastest."
+   "context": "This card looks at how fast living beings go, inside and outside their bodies, and why the biggest are not the fastest.",
+   "tier": "rec"
   },
   {
    "concept": "Messages inside living things travel at very different speeds: nerves, plant signals, diffusion and gene switches",
@@ -454,7 +459,8 @@
     }
    ],
    "art": "A ladder of five rungs from slowest to fastest: gene switch, plant hormone, spreading molecules in a cell, plant electrical signal, nerve signal.",
-   "context": "This card follows the one before it: living things move at their own speeds, and so do the messages inside them. It is here to compare how a nerve, a plant and a single cell each send a message."
+   "context": "This card follows the one before it: living things move at their own speeds, and so do the messages inside them. It is here to compare how a nerve, a plant and a single cell each send a message.",
+   "tier": "rec"
   },
   {
    "concept": "A ladder of speeds from a walker to a spacecraft, each as a part of the speed of light",
@@ -471,7 +477,11 @@
    "perspectives": [],
    "art": "A tall ladder of speeds: a walker, a car, a jet, sound, the Earth's spin, escape from Earth, Earth round the Sun, the Parker Solar Probe, and at the very top a beam of light, each with its fraction of light's speed.",
    "context": "This card puts the speeds from daily life and the sky in one line, and shows how far light is above all of them.",
-   "one_view": "These are measured values that scientists agree on, so there is no rival view of the numbers themselves."
+   "one_view": "These are measured values that scientists agree on, so there is no rival view of the numbers themselves.",
+   "tier": "opt",
+   "quiz": [
+    11
+   ]
   },
   {
    "concept": "Light is the fastest thing we know, and 'light' includes light we cannot see",
@@ -488,7 +498,8 @@
    "perspectives": [],
    "art": "A rainbow-like strip of waves from long radio waves to short X-rays, with the small visible part marked, and a phone, a tower and a satellite joined by a dotted beam.",
    "context": "This card gives light's speed and shows that radio waves, which carry phone calls, are light our eyes cannot see.",
-   "one_view": "The speed of light and the family of electromagnetic waves are measured and agreed. The different ways of thinking about what the speed means come in the next cards."
+   "one_view": "The speed of light and the family of electromagnetic waves are measured and agreed. The different ways of thinking about what the speed means come in the next cards.",
+   "tier": "req"
   },
   {
    "concept": "Light's speed is the same for everyone, which breaks the rule that speeds add up",
@@ -501,7 +512,8 @@
    ],
    "perspectives": [],
    "art": "A train with a ball thrown forward (arrows adding up) and a headlamp beam beside it (one arrow that stays the same length).",
-   "context": "This card explains why light does not obey the rule that speeds add up, and what that does to time."
+   "context": "This card explains why light does not obey the rule that speeds add up, and what that does to time.",
+   "tier": "req"
   },
   {
    "concept": "If light's speed is the same for everyone, then time and length are not",
@@ -526,7 +538,8 @@
     }
    ],
    "art": "A train with a ball thrown forward (arrows adding up) and a headlamp beam beside it (one arrow that stays the same length).",
-   "context": "This card follows from the one before: if everyone measures the same speed for light, something else has to give. It is here to show what Einstein concluded, and which older ideas he and others set against."
+   "context": "This card follows from the one before: if everyone measures the same speed for light, something else has to give. It is here to show what Einstein concluded, and which older ideas he and others set against.",
+   "tier": "req"
   },
   {
    "concept": "Nothing with mass can reach the speed of light, and the Large Hadron Collider shows how close it gets",
@@ -552,7 +565,8 @@
     }
    ],
    "art": "A rocket and a proton drawn as racers near a finish line marked 'speed of light', with a bar of 'energy needed' growing taller as they come closer.",
-   "context": "This card explains why things with mass can get close to the speed of light but never reach it."
+   "context": "This card explains why things with mass can get close to the speed of light but never reach it.",
+   "tier": "rec"
   },
   {
    "concept": "Why does light have this one speed? Nobody knows",
@@ -573,7 +587,8 @@
     }
    ],
    "art": "A beam of light with a large question mark at its start, and a dial that shows one fixed number.",
-   "context": "This card says plainly what science can tell about light's speed and where it has no answer."
+   "context": "This card says plainly what science can tell about light's speed and where it has no answer.",
+   "tier": "opt"
   },
   {
    "concept": "Can anything go faster than light?",
@@ -599,7 +614,8 @@
     }
    ],
    "art": "A finish line marked 'speed of light' with a rocket slowing as it nears the line, and behind it a row of galaxies on a stretching rubber sheet.",
-   "context": "This card tells how the speed limit of the universe has been tested, and which questions about it are still open."
+   "context": "This card tells how the speed limit of the universe has been tested, and which questions about it are still open.",
+   "tier": "opt"
   },
   {
    "concept": "Entangled photons seem to answer at once, but they cannot carry a message",
@@ -626,7 +642,11 @@
     }
    ],
    "art": "Two photons leaving a glowing source in opposite directions, each reaching a detector, with two lists of ups and downs that match when laid side by side.",
-   "context": "This card is here because entanglement looks like instant communication, which would break the speed limit of light. It shows why it does not."
+   "context": "This card is here because entanglement looks like instant communication, which would break the speed limit of light. It shows why it does not.",
+   "tier": "opt",
+   "quiz": [
+    9
+   ]
   },
   {
    "concept": "Is time a basic part of the world, or does it come from something deeper?",
@@ -656,7 +676,8 @@
     }
    ],
    "art": "A clock face made of many tiny linked dots, with a space and time grid bending around a heavy ball.",
-   "context": "This card answers the open question about time. It is here to show that time may be basic, or may come from something deeper, and that nobody knows."
+   "context": "This card answers the open question about time. It is here to show that time may be basic, or may come from something deeper, and that nobody knows.",
+   "tier": "opt"
   },
   {
    "concept": "Is empty space really empty? The ether that was guessed to carry light",
@@ -681,7 +702,8 @@
     }
    ],
    "art": "A light wave crossing a dark space, with a ghostly wind of dots drawn behind it and a crossed-out label 'ether wind'.",
-   "context": "This card tells the story of the ether, the invisible substance once guessed to carry light, and what became of it."
+   "context": "This card tells the story of the ether, the invisible substance once guessed to carry light, and what became of it.",
+   "tier": "opt"
   },
   {
    "concept": "Could the ether and dark matter be the same? Probably not, but nobody has proved it",
@@ -710,7 +732,8 @@
     }
    ],
    "art": "A galaxy with a faint ring of cloud around it labelled 'dark matter', and beside it a smooth sheet labelled 'ether', with a question mark between them.",
-   "context": "This card sets the ether beside dark matter and says fairly why they are probably different and why the question is still a good one."
+   "context": "This card sets the ether beside dark matter and says fairly why they are probably different and why the question is still a good one.",
+   "tier": "opt"
   },
   {
    "concept": "Guesses about hidden things sometimes turn out right and sometimes wrong",
@@ -726,7 +749,8 @@
    "perspectives": [],
    "art": "Four stepping stones in a row: Neptune and the neutrino marked with ticks, Vulcan and the ether marked with crosses, and a fifth stone with a question mark for dark matter.",
    "context": "This card shows from history that a guess at hidden stuff can turn out right or wrong, so no guess should be taken as settled.",
-   "one_view": "These are historical facts that historians of science agree on, and the lesson drawn from them is simply that a guess has to be tested."
+   "one_view": "These are historical facts that historians of science agree on, and the lesson drawn from them is simply that a guess has to be tested.",
+   "tier": "opt"
   },
   {
    "concept": "Ākāśa: more than the sky, the space that old Indian thinkers said sound and all beings come from",
@@ -755,7 +779,8 @@
     }
    ],
    "art": "An Indian courtyard drawing: a tapped bell, rings of sound spreading out, and a wide open sky above, with the word ākāśa.",
-   "context": "This card tells what Indian thinkers meant by ākāśa and says honestly how far the comparison with the ether and dark matter goes."
+   "context": "This card tells what Indian thinkers meant by ākāśa and says honestly how far the comparison with the ether and dark matter goes.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -2089,7 +2114,8 @@
    ],
    "a": 0,
    "why": "A speed always needs 'compared with what'. She is still compared with the seat, and she is moving compared with the ground. Being asleep changes nothing about the numbers.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 14
   },
   {
    "t": "mcq",
@@ -2113,7 +2139,8 @@
    ],
    "a": 0,
    "why": "The sum is the same for all of them. Only the size of the distance and the time changes, which is why we use millimetres per second for one and kilometres per second for another.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 7
   },
   {
    "t": "mcq",

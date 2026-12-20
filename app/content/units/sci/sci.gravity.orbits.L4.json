@@ -33,7 +33,8 @@
    "perspectives": [],
    "one_view": "The direction of gravity is measured everywhere on Earth and is agreed. It differs very slightly from the exact centre because the Earth spins and is not evenly dense.",
    "art": "A round Earth with small people standing all the way round it, each with a dropped key and an arrow pointing to the centre.",
-   "context": "This card fixes what 'falling' means before the lesson uses the word for the Moon."
+   "context": "This card fixes what 'falling' means before the lesson uses the word for the Moon.",
+   "tier": "opt"
   },
   {
    "concept": "A thing thrown sideways falls just as fast as a thing dropped",
@@ -55,7 +56,8 @@
     }
    ],
    "art": "A side view of a table with two coin paths, one straight down and one curving out, with dotted level lines showing that both coins are at the same height at each moment.",
-   "context": "This card gives the one fact that the whole idea of an orbit is built on."
+   "context": "This card gives the one fact that the whole idea of an orbit is built on.",
+   "tier": "req"
   },
   {
    "concept": "Newton's mountain: throw fast enough and the ground curves away as fast as you fall",
@@ -69,7 +71,8 @@
    "perspectives": [],
    "one_view": "Every satellite launched since 1957 has confirmed this reasoning.",
    "art": "A small round Earth with a mountain at the top and five cannonball paths, each longer than the last, the fifth going all the way round.",
-   "context": "This card joins the two-coin fact to the round Earth and reaches the idea of an orbit."
+   "context": "This card joins the two-coin fact to the round Earth and reaches the idea of an orbit.",
+   "tier": "req"
   },
   {
    "concept": "Why a satellite must be above the air, and how near that is",
@@ -83,7 +86,8 @@
    "perspectives": [],
    "one_view": "These are engineering facts on which every space agency works.",
    "art": "A cut-away of the Earth's edge with a thin blue skin of air and the space station just above it, drawn to scale so the gap looks small.",
-   "context": "This card corrects the common picture that satellites are very far away."
+   "context": "This card corrects the common picture that satellites are very far away.",
+   "tier": "req"
   },
   {
    "concept": "Gravity at the space station is nearly nine-tenths as strong as on the ground",
@@ -97,7 +101,8 @@
    "perspectives": [],
    "one_view": "The strength of gravity at each height is measured and agreed.",
    "art": "A tall thin tower from the ground to the height of the space station, with a person on a weighing scale at the bottom reading 600 and a person on a scale at the top reading 530.",
-   "context": "This card removes the idea that astronauts float because gravity is missing."
+   "context": "This card removes the idea that astronauts float because gravity is missing.",
+   "tier": "rec"
   },
   {
    "concept": "Astronauts float because they and their spacecraft are falling together",
@@ -119,7 +124,8 @@
     }
    ],
    "art": "An astronaut, a spoon and a ball of water all floating inside a cabin, with small equal arrows on each and on the cabin wall, all pointing towards the Earth below.",
-   "context": "This card answers the lesson's second question: floating is falling, with nothing to land on."
+   "context": "This card answers the lesson's second question: floating is falling, with nothing to land on.",
+   "tier": "req"
   },
   {
    "concept": "What months of free fall do to a body",
@@ -134,7 +140,8 @@
    "perspectives": [],
    "one_view": "These effects are measured on every long flight. How a body would cope with a journey of years is not yet known.",
    "art": "An astronaut exercising on a machine with elastic straps holding her down, beside a small round blue candle flame in a box.",
-   "context": "This card shows that the body treats weight as something to be used, and changes when weight is not felt."
+   "context": "This card shows that the body treats weight as something to be used, and changes when weight is not felt.",
+   "tier": "rec"
   },
   {
    "concept": "A seed in orbit still sprouts, and shows how plants sense which way is down",
@@ -148,7 +155,8 @@
    "perspectives": [],
    "one_view": "That plants sense gravity through settling grains is well supported. How the cell passes on the message is still being worked out.",
    "art": "A sprouting cowpea seed floating in a small clear box, with the root curling sideways and the shoot bending towards a lamp.",
-   "context": "This card looks at free fall from the side of a plant, who also lives by the direction of gravity."
+   "context": "This card looks at free fall from the side of a plant, who also lives by the direction of gravity.",
+   "tier": "opt"
   },
   {
    "concept": "The Moon is falling too: about 1.4 millimetres each second",
@@ -162,7 +170,8 @@
    "perspectives": [],
    "one_view": "The Moon's distance and speed are measured to within centimetres, and the size of its fall follows from them.",
    "art": "A long straight dotted line past the Earth, and the Moon's real curved path dipping a tiny marked distance below the line.",
-   "context": "This card gives the Moon's fall as a real number, ready for Newton's test."
+   "context": "This card gives the Moon's fall as a real number, ready for Newton's test.",
+   "tier": "req"
   },
   {
    "concept": "Newton's Moon test: the same gravity that pulls an apple holds the Moon",
@@ -184,7 +193,8 @@
     }
    ],
    "art": "An apple falling from a tree with '4.9 metres' beside it, the Moon far off with '1.4 millimetres' beside it, and '÷ 3,600' written between.",
-   "context": "This card shows the calculation that joined the sky and the ground under one rule."
+   "context": "This card shows the calculation that joined the sky and the ground under one rule.",
+   "tier": "req"
   },
   {
    "concept": "An orbit is an oval, and the Moon's distance changes every month",
@@ -198,7 +208,8 @@
    "perspectives": [],
    "one_view": "That orbits are ellipses is measured for every planet, moon and satellite. Small extra wobbles come from the pulls of other bodies.",
    "art": "An ellipse with the Earth off-centre inside it, the Moon drawn large and fast at the near end and small and slow at the far end.",
-   "context": "This card corrects the picture of an orbit as a circle."
+   "context": "This card corrects the picture of an orbit as a circle.",
+   "tier": "rec"
   },
   {
    "concept": "Nilakantha of Kerala had five planets going round the Sun before Europe did",
@@ -220,7 +231,8 @@
     }
    ],
    "art": "A palm-leaf diagram with the Earth at the centre, the Sun circling it, and five small planets circling the Sun.",
-   "context": "This card credits a Kerala astronomer in the long argument over what goes round what."
+   "context": "This card credits a Kerala astronomer in the long argument over what goes round what.",
+   "tier": "opt"
   },
   {
    "concept": "The Earth and the Moon both go round a shared balance point",
@@ -234,7 +246,8 @@
    "perspectives": [],
    "one_view": "The balance point and the Earth's monthly wobble are measured facts.",
    "art": "The Earth and the Moon joined by a line with a cross marked inside the Earth near its edge, and a small circle showing the Earth's own wobble round the cross.",
-   "context": "This card looks again at 'the Moon goes round the Earth' and gives the fuller statement."
+   "context": "This card looks again at 'the Moon goes round the Earth' and gives the fuller statement.",
+   "tier": "rec"
   },
   {
    "concept": "The Moon is slowly moving away, and the Earth's day is growing longer",
@@ -248,7 +261,8 @@
    "perspectives": [],
    "one_view": "The laser measurements and the coral counts agree on the direction of the change. The exact rate in the far past is still studied.",
    "art": "A laser beam from an observatory on the Earth to a small mirror on the Moon, with a ruler in the corner marked 3.8 cm.",
-   "context": "This card shows that an orbit can change slowly, and that falling does not always bring a thing closer."
+   "context": "This card shows that an orbit can change slowly, and that falling does not always bring a thing closer.",
+   "tier": "opt"
   },
   {
    "concept": "A bigger orbit takes longer, by a fixed pattern",
@@ -262,7 +276,8 @@
    "perspectives": [],
    "one_view": "Kepler's pattern is confirmed by every satellite, and Newton's rule explains it.",
    "art": "The Earth with three orbits drawn to show increasing size, labelled 93 minutes, 24 hours and 27 days.",
-   "context": "This card gives the rule that links the size of an orbit to the time it takes."
+   "context": "This card gives the rule that links the size of an orbit to the time it takes.",
+   "tier": "req"
   },
   {
    "concept": "An orbit needs no engine, but a low one slowly decays",
@@ -276,7 +291,8 @@
    "perspectives": [],
    "one_view": "The decay of low orbits is tracked daily by space agencies.",
    "art": "The space station on a slightly spiralling path that sinks, with a small cargo craft docked and firing to lift it.",
-   "context": "This card answers why satellites do not need fuel to stay up, and why some come down anyway."
+   "context": "This card answers why satellites do not need fuel to stay up, and why some come down anyway.",
+   "tier": "opt"
   },
   {
    "concept": "Where two pulls balance: Aditya-L1 and the Lagrange points",
@@ -290,7 +306,8 @@
    "perspectives": [],
    "one_view": "Lagrange points follow from Newton's rule and are used by many spacecraft.",
    "art": "The Sun, the Earth and a small spacecraft on the line between them, with the Moon's orbit drawn small around the Earth for scale.",
-   "context": "This card shows an orbit that depends on two pulls at once, and an Indian mission that uses it."
+   "context": "This card shows an orbit that depends on two pulls at once, and an Indian mission that uses it.",
+   "tier": "opt"
   },
   {
    "concept": "Three bodies pulling on each other: a problem with no general formula",
@@ -312,7 +329,8 @@
     }
    ],
    "art": "Three stars with tangled, looping paths around one another, beside a tidy single ellipse for two bodies.",
-   "context": "This card shows where the clear rule for orbits stops giving clear answers."
+   "context": "This card shows where the clear rule for orbits stops giving clear answers.",
+   "tier": "opt"
   },
   {
    "concept": "Einstein's picture: an orbit is the straightest path through bent space and time",
@@ -338,7 +356,8 @@
     }
    ],
    "art": "A curved grid around the Earth with the Moon rolling along one of the curved grid lines.",
-   "context": "This card gives the second great picture of an orbit and says plainly that the nature of gravity is open."
+   "context": "This card gives the second great picture of an orbit and says plainly that the nature of gravity is open.",
+   "tier": "opt"
   },
   {
    "concept": "Where did the Moon come from? The giant impact and its problems",
@@ -364,7 +383,8 @@
     }
    ],
    "art": "A glowing young Earth struck by a smaller body, with a spray of molten rock curving into orbit.",
-   "context": "This card shows that even the origin of the nearest orbiting body is not settled."
+   "context": "This card shows that even the origin of the nearest orbiting body is not settled.",
+   "tier": "rec"
   },
   {
    "concept": "Living beings keep time by the Moon's orbit",
@@ -378,7 +398,8 @@
    "perspectives": [],
    "one_view": "That these beings follow the Moon is well recorded. How a coral senses the night of the month is still being studied.",
    "art": "A coral reef at night under a nearly full Moon, with clouds of tiny pink egg bundles rising through the water.",
-   "context": "This card shows the Moon's orbit as a clock that much of life reads."
+   "context": "This card shows the Moon's orbit as a clock that much of life reads.",
+   "tier": "opt"
   }
  ],
  "agreed": [

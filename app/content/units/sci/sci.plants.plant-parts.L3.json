@@ -210,7 +210,8 @@
    ],
    "perspectives": [],
    "art": "A coriander plant laid on white paper, with roots, stem and leaves labelled and arrows showing water going up and food going down.",
-   "context": "A plant has parts, and each part has a job. This card explains what each part does and why the parts need each other."
+   "context": "A plant has parts, and each part has a job. This card explains what each part does and why the parts need each other.",
+   "tier": "req"
   },
   {
    "concept": "Shape suits the job",
@@ -224,7 +225,8 @@
    ],
    "perspectives": [],
    "art": "Two look-alike spiny green plants side by side, one labelled America, one labelled Africa, with different family trees behind them.",
-   "context": "This card is the big idea of the whole unit. Every shape in a plant is there for a reason."
+   "context": "This card is the big idea of the whole unit. Every shape in a plant is there for a reason.",
+   "tier": "req"
   },
   {
    "concept": "Roots: holding on and soaking up water",
@@ -238,7 +240,8 @@
    ],
    "perspectives": [],
    "art": "Two plants with the soil cut away: a mustard plant with one deep tap root, and a grass tuft with a wide beard of fibrous roots, with a magnified circle showing root hairs between soil grains.",
-   "context": "Roots are hidden, so we forget about them. This card shows why roots are shaped the way they are."
+   "context": "Roots are hidden, so we forget about them. This card shows why roots are shaped the way they are.",
+   "tier": "req"
   },
   {
    "concept": "Roots that store food",
@@ -252,7 +255,8 @@
    ],
    "perspectives": [],
    "art": "A carrot plant in two panels: first, leafy with a fat orange root, and later, a tall stalk of white umbrella flowers and a thin woody root.",
-   "context": "Why are carrots and radishes so fat? This card explains what a fat root is for, and who it is really for."
+   "context": "Why are carrots and radishes so fat? This card explains what a fat root is for, and who it is really for.",
+   "tier": "rec"
   },
   {
    "concept": "Roots with surprising jobs",
@@ -266,7 +270,8 @@
    ],
    "perspectives": [],
    "art": "Four small scenes: a banyan's pillar roots, mangrove breathing roots in mud, a money plant gripping a wall, and a living root bridge over a stream in a misty forest.",
-   "context": "Roots are not always underground. This card shows roots that hold up trees, breathe, climb and even make bridges."
+   "context": "Roots are not always underground. This card shows roots that hold up trees, breathe, climb and even make bridges.",
+   "tier": "opt"
   },
   {
    "concept": "Stems: holding the plant up and carrying water and food",
@@ -280,7 +285,8 @@
    ],
    "perspectives": [],
    "art": "A bamboo pole cut open to show it is hollow, next to a bicycle frame made of tubes, with a coriander stalk for comparison.",
-   "context": "This card is about the stem, the part that holds a plant up. It shows why so many stems are shaped like tubes."
+   "context": "This card is about the stem, the part that holds a plant up. It shows why so many stems are shaped like tubes.",
+   "tier": "req"
   },
   {
    "concept": "Stems that store food",
@@ -294,7 +300,8 @@
    ],
    "perspectives": [],
    "art": "A kitchen board with a potato showing its eyes in a spiral, a ginger piece with its rings, a sugarcane piece with nodes, and a halved onion with its layers.",
-   "context": "Some of the food we eat is stored in stems. This card shows which ones, and how to spot a stem when it looks like a root."
+   "context": "Some of the food we eat is stored in stems. This card shows which ones, and how to spot a stem when it looks like a root.",
+   "tier": "rec"
   },
   {
    "concept": "Stems that climb",
@@ -308,7 +315,8 @@
    ],
    "perspectives": [],
    "art": "A bean twining up a stick, a gourd tendril coiled round a string, bougainvillea thorns hooked on a wall and money-plant roots gripping a pole.",
-   "context": "Why do some plants climb instead of standing up by themselves? This card explains how climbers reach the light without building a trunk."
+   "context": "Why do some plants climb instead of standing up by themselves? This card explains how climbers reach the light without building a trunk.",
+   "tier": "rec"
   },
   {
    "concept": "The tendril's double twist",
@@ -321,7 +329,8 @@
    ],
    "perspectives": [],
    "art": "A close-up of a coiled gourd tendril, with arrows showing the twist going one way, a switch point in the middle, then the twist going the other way.",
-   "context": "Tendrils are the curly threads that climbing plants use to grab things. This card is about a strange twist in every coiled tendril."
+   "context": "Tendrils are the curly threads that climbing plants use to grab things. This card is about a strange twist in every coiled tendril.",
+   "tier": "opt"
   },
   {
    "concept": "Leaves: shaped to catch light",
@@ -356,7 +365,8 @@
      }
     ]
    },
-   "how": "e3"
+   "how": "e3",
+   "tier": "req"
   },
   {
    "concept": "Leaves in hard places",
@@ -370,7 +380,8 @@
    ],
    "perspectives": [],
    "art": "Five panels: a cactus with spines, a lotus leaf with water beads, a giant water lily leaf with a small child sitting on it, a pitcher plant jug, and a pine needle.",
-   "context": "Not every leaf is thin and flat. This card shows leaves that changed shape to live in deserts, ponds and poor soil."
+   "context": "Not every leaf is thin and flat. This card shows leaves that changed shape to live in deserts, ponds and poor soil.",
+   "tier": "rec"
   },
   {
    "concept": "Is every part secretly a leaf?",
@@ -396,7 +407,8 @@
     }
    ],
    "art": "A row of plant parts, petal, tendril, spine and pitcher, each with a dotted line leading back to an ordinary leaf, and a question mark over a gourd tendril.",
-   "context": "Plants have many strange parts: spines, tendrils, petals, pitchers. This card is about an old question. Are they all leaves in disguise?"
+   "context": "Plants have many strange parts: spines, tendrils, petals, pitchers. This card is about an old question. Are they all leaves in disguise?",
+   "tier": "opt"
   },
   {
    "concept": "Inside a leaf: cells, chlorophyll and packets of light",
@@ -417,7 +429,8 @@
     }
    ],
    "art": "A zoom in four steps: a leaf, cells like green bricks, green blobs inside a cell, and a ring-shaped chlorophyll molecule catching a tiny glowing photon.",
-   "context": "This card zooms far inside a leaf, down to atoms and packets of light. It shows how a leaf really catches sunlight."
+   "context": "This card zooms far inside a leaf, down to atoms and packets of light. It shows how a leaf really catches sunlight.",
+   "tier": "req"
   },
   {
    "concept": "Why are leaves green and not black?",
@@ -438,7 +451,8 @@
     }
    ],
    "art": "A green leaf and an imaginary black leaf side by side under the Sun, with rainbow arrows bouncing off the green leaf.",
-   "context": "Nearly every leaf in the world is green. This card is about a surprise: scientists are still not sure why."
+   "context": "Nearly every leaf in the world is green. This card is about a surprise: scientists are still not sure why.",
+   "tier": "opt"
   },
   {
    "concept": "Plant parts feed and house other living beings",
@@ -452,7 +466,8 @@
    ],
    "perspectives": [],
    "art": "A khejri tree in the desert with a camel eating its leaves, a bee on a yellow mustard flower, and a spotted owlet looking out of a hollow in a trunk.",
-   "context": "Plant parts do jobs for the plant, and also for animals. This card shows how camels, bees and owls use leaves, flowers and trunks."
+   "context": "Plant parts do jobs for the plant, and also for animals. This card shows how camels, bees and owls use leaves, flowers and trunks.",
+   "tier": "rec"
   },
   {
    "concept": "How plants grew their parts: a story 470 million years long",
@@ -465,7 +480,8 @@
    ],
    "perspectives": [],
    "art": "A timeline from left to right: a tiny forked stem with no leaves, a plant with roots, a first forest of tall trees, wide leaves, and finally a flower.",
-   "context": "Plants did not always have roots, stems and leaves. This card tells how plants built their parts, one at a time, over hundreds of millions of years."
+   "context": "Plants did not always have roots, stems and leaves. This card tells how plants built their parts, one at a time, over hundreds of millions of years.",
+   "tier": "rec"
   },
   {
    "concept": "Plants on other worlds",
@@ -477,7 +493,8 @@
    ],
    "perspectives": [],
    "art": "Three imaginary planets with different coloured stars in their skies: one with green plants, one with nearly black plants under a red star, one with orange plants under a blue-white star.",
-   "context": "Leaves are shaped by the light they catch. This card imagines what plants might look like on planets around other stars."
+   "context": "Leaves are shaped by the light they catch. This card imagines what plants might look like on planets around other stars.",
+   "tier": "opt"
   }
  ],
  "agreed": [

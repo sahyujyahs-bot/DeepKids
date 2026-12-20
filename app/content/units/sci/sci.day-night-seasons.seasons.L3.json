@@ -138,7 +138,8 @@
    ],
    "perspectives": [],
    "art": "A wheel of twelve months with summer, the rains and the cool months coloured round it, and small pictures of a mango, an umbrella and a shawl.",
-   "context": "This card says what a season is, and why the seasons come back every year in the same order."
+   "context": "This card says what a season is, and why the seasons come back every year in the same order.",
+   "tier": "req"
   },
   {
    "concept": "India's seasons",
@@ -152,7 +153,8 @@
    ],
    "perspectives": [],
    "art": "A map of India with small weather pictures: snow in Kashmir, fog over Delhi, rain clouds over Kerala in June, and rain clouds over Chennai in November.",
-   "context": "How many seasons does India have? This card shows that people count them in different ways, and that each place has its own pattern."
+   "context": "How many seasons does India have? This card shows that people count them in different ways, and that each place has its own pattern.",
+   "tier": "rec"
   },
   {
    "concept": "Why summer is hotter than winter",
@@ -166,7 +168,8 @@
    ],
    "perspectives": [],
    "art": "Two pictures of the same street at noon: in May, the Sun high overhead and short shadows. In December, the Sun lower in the south and longer shadows.",
-   "context": "Why is May so hot and December so cool, when it is the same Sun? This card explains, using the Straight or Slanting torch test."
+   "context": "Why is May so hot and December so cool, when it is the same Sun? This card explains, using the Straight or Slanting torch test.",
+   "tier": "req"
   },
   {
    "concept": "Why many trees drop their leaves in the dry months",
@@ -180,7 +183,8 @@
    ],
    "perspectives": [],
    "art": "A teak tree in three stages: green in the rains, yellow and dropping leaves in the dry season, and bare with a few new leaves just before the monsoon.",
-   "context": "Why does a tree drop leaves in the hottest, driest months? And why do the leaves turn yellow first? This card explains, using the Hidden Colours test."
+   "context": "Why does a tree drop leaves in the hottest, driest months? And why do the leaves turn yellow first? This card explains, using the Hidden Colours test.",
+   "tier": "req"
   },
   {
    "concept": "How plants know the season",
@@ -203,7 +207,8 @@
     }
    ],
    "art": "A sevanthi plant in a pot with a moon and a long dark night drawn above, and a bunch of yellow sevanthi flowers in a market basket.",
-   "context": "How does a plant know when to flower? This card explains how plants use the length of the night."
+   "context": "How does a plant know when to flower? This card explains how plants use the length of the night.",
+   "tier": "rec"
   },
   {
    "concept": "How animals change with the seasons",
@@ -217,7 +222,8 @@
    ],
    "perspectives": [],
    "art": "A season wheel of animals: a koel calling on a mango tree in summer, frogs in a monsoon puddle, ducks landing on a lake in winter, and a buffalo lying in mud.",
-   "context": "Why does the koel call in summer, and why do ducks fly to India in winter? This card is about how animals change with the seasons."
+   "context": "Why does the koel call in summer, and why do ducks fly to India in winter? This card is about how animals change with the seasons.",
+   "tier": "rec"
   },
   {
    "concept": "How people change with the seasons",
@@ -232,7 +238,8 @@
    ],
    "perspectives": [],
    "art": "A family in three seasons: drinking buttermilk under a fan in summer, a girl with an umbrella and her mother sowing rice in the rains, and the family cooking Pongal in a pot outside on a cool January morning.",
-   "context": "How does your family change through the year? This card is about how people change with the seasons."
+   "context": "How does your family change through the year? This card is about how people change with the seasons.",
+   "tier": "rec"
   },
   {
    "concept": "Are the seasons changing?",
@@ -245,7 +252,8 @@
    ],
    "perspectives": [],
    "art": "An older woman and a girl on a balcony looking at an old diary of flowering dates, with a mango tree in flower below.",
-   "context": "Are the seasons the same as when older people were small? This card says what scientists know and what they are still finding out."
+   "context": "Are the seasons the same as when older people were small? This card says what scientists know and what they are still finding out.",
+   "tier": "opt"
   }
  ],
  "agreed": [

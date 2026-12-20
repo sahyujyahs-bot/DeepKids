@@ -126,7 +126,8 @@
    ],
    "perspectives": [],
    "art": "Three circles side by side: the Earth spinning, the Moon's shapes in a ring, and the Earth going round the Sun.",
-   "context": "This card is about the three repeats in the sky that every calendar is built from."
+   "context": "This card is about the three repeats in the sky that every calendar is built from.",
+   "tier": "req"
   },
   {
    "concept": "Calendars from the Sun and from the Moon",
@@ -141,7 +142,8 @@
    ],
    "perspectives": [],
    "art": "Two wheels side by side, one with a Sun in the middle and 12 seasons, one with a Moon in the middle and 12 Moon shapes, with a small extra slice added to the Moon wheel.",
-   "context": "This card is about the two kinds of calendar, and why Moon months need an extra month added now and then."
+   "context": "This card is about the two kinds of calendar, and why Moon months need an extra month added now and then.",
+   "tier": "req"
   },
   {
    "concept": "Clocks before machines",
@@ -155,7 +157,8 @@
    ],
    "perspectives": [],
    "art": "A copper bowl floating in a large brass pot of water, beside a sundial stick on a stone, under a half-day, half-night sky.",
-   "context": "This card is about how people told the time before clocks with gears: sundials by day and water clocks by night."
+   "context": "This card is about how people told the time before clocks with gears: sundials by day and water clocks by night.",
+   "tier": "rec"
   },
   {
    "concept": "The Babylonians: writing the sky down",
@@ -169,7 +172,8 @@
    ],
    "perspectives": [],
    "art": "A woman pressing a reed into a wet clay tablet by lamplight, with the Moon and a bright planet outside a doorway.",
-   "context": "This card is about the Babylonians, who kept written records of the sky for centuries."
+   "context": "This card is about the Babylonians, who kept written records of the sky for centuries.",
+   "tier": "req"
   },
   {
    "concept": "The Greeks: asking why, and measuring the Earth",
@@ -183,7 +187,8 @@
    ],
    "perspectives": [],
    "art": "A stick casting a short shadow in Alexandria and a well with sunlight going straight down in Syene, with a curved Earth drawn between them.",
-   "context": "This card is about the Greek sky-watchers, who asked why the sky moves and measured the Earth with a shadow."
+   "context": "This card is about the Greek sky-watchers, who asked why the sky moves and measured the Earth with a shadow.",
+   "tier": "req"
   },
   {
    "concept": "India: Jyotisha, nakshatras and the Kerala astronomers",
@@ -197,7 +202,8 @@
    ],
    "perspectives": [],
    "art": "A palm-leaf manuscript with star diagrams beside an oil lamp, and behind it the outline of the Jaipur Jantar Mantar under stars.",
-   "context": "This card is about sky-watching in India: the nakshatras, Aryabhata, the Kerala astronomers and Jantar Mantar."
+   "context": "This card is about sky-watching in India: the nakshatras, Aryabhata, the Kerala astronomers and Jantar Mantar.",
+   "tier": "rec"
   },
   {
    "concept": "China: the longest records of the sky",
@@ -211,7 +217,8 @@
    ],
    "perspectives": [],
    "art": "A Chinese astronomer at night on a tiled roof, brush in hand, looking up at an unusually bright new star.",
-   "context": "This card is about Chinese astronomers, who kept records of the sky for over 2,000 years."
+   "context": "This card is about Chinese astronomers, who kept records of the sky for over 2,000 years.",
+   "tier": "rec"
   },
   {
    "concept": "The Maya: counting Venus",
@@ -225,7 +232,8 @@
    ],
    "perspectives": [],
    "art": "A painted Maya book page with dots and bars for numbers, and a bright Venus low over a stone pyramid at dawn.",
-   "context": "This card is about the Maya, who counted the cycles of the planet Venus."
+   "context": "This card is about the Maya, who counted the cycles of the planet Venus.",
+   "tier": "rec"
   },
   {
    "concept": "Why people checked their clocks and calendars against the sky",
@@ -239,7 +247,8 @@
    ],
    "perspectives": [],
    "art": "A copper water bowl next to a night sky with the Moon partly in shadow, and an astronomer comparing a palm-leaf table with the eclipse.",
-   "context": "This card explains why clocks and calendars were always corrected by watching the sky."
+   "context": "This card explains why clocks and calendars were always corrected by watching the sky.",
+   "tier": "rec"
   },
   {
    "concept": "Why do we count minutes in sixties?",
@@ -265,7 +274,8 @@
     }
    ],
    "art": "A child's two hands, the right thumb touching the joints of the right fingers, and the left hand holding up fingers to keep count.",
-   "context": "This card is about why we count 60 minutes in an hour. Nobody knows for sure, so here are the main ideas."
+   "context": "This card is about why we count 60 minutes in an hour. Nobody knows for sure, so here are the main ideas.",
+   "tier": "opt"
   },
   {
    "concept": "Did sky-watchers learn from each other?",
@@ -291,7 +301,8 @@
     }
    ],
    "art": "A map with arrows between Babylon, Greece, India, China and Baghdad, and the Maya lands far away across the ocean with no arrow.",
-   "context": "This card is about whether sky-watchers in different lands learned from each other. Historians argue, and here are the sides."
+   "context": "This card is about whether sky-watchers in different lands learned from each other. Historians argue, and here are the sides.",
+   "tier": "opt"
   }
  ],
  "agreed": [

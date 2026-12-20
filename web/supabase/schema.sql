@@ -301,3 +301,69 @@ revoke all on public.visits from anon;
 grant insert on public.visits to authenticated;
 -- One family's stay: select at, kind, name, seconds from public.visits
 --   where user_id = (select id from auth.users where email = '<their email>') order by at;
+
+-- 12. Where each family's AI credits went: one row per AI call, written by the claude edge function (what it was for and what it cost,
+-- never the words); a family can read its own rows.
+create table if not exists public.ai_ledger (
+  id         bigint generated always as identity primary key,
+  user_id    uuid not null references auth.users(id) on delete cascade,
+  at         timestamptz not null default now(),
+  kind       text not null,           -- tutor, iam, or other
+  place      text not null default '', -- the unit for a lesson, or what the call was for
+  credits    int  not null,
+  in_tokens  int  not null default 0,
+  out_tokens int  not null default 0,
+  model      text not null default ''
+);
+create index if not exists ai_ledger_user_at on public.ai_ledger (user_id, at desc);
+alter table public.ai_ledger enable row level security;
+create policy "own ledger is readable" on public.ai_ledger for select using (auth.uid() = user_id);
+revoke all on public.ai_ledger from anon;
+revoke insert, update, delete on public.ai_ledger from authenticated;
+
+-- 13. AI Tutor credits: their own wallet, apart from the AI credits for doubts, notes checking and the like.
+-- IAm's replies and his voice are charged by what they really cost, so a part of a credit not yet charged is kept in tutor_owed.
+create table if not exists public.tutor_credits (
+  user_id uuid primary key references auth.users(id) on delete cascade,
+  credits int not null default 0,
+  updated_at timestamptz not null default now()
+);
+create table if not exists public.tutor_owed (
+  user_id uuid primary key references auth.users(id) on delete cascade,
+  part real not null default 0
+);
+alter table public.tutor_credits enable row level security;
+alter table public.tutor_owed enable row level security;
+create policy "own tutor credits are readable" on public.tutor_credits for select using (auth.uid() = user_id);
+revoke all on public.tutor_credits from anon;
+revoke insert, update, delete on public.tutor_credits from authenticated;
+revoke all on public.tutor_owed from anon, authenticated;
+alter table public.ai_ledger alter column credits type numeric(10,2);
+
+create or replace function public.add_tutor_credits(p_user uuid, p_n integer)
+returns integer language plpgsql security definer set search_path to 'public' as $$
+declare total int;
+begin
+  insert into public.tutor_credits (user_id, credits) values (p_user, p_n)
+  on conflict (user_id) do update set credits = public.tutor_credits.credits + p_n, updated_at = now() returning credits into total;
+  return total;
+end $$;
+
+-- charge p_amt credits (a part of one is fine): whole credits are taken, the rest is kept for next time; returns the credits left
+create or replace function public.charge_tutor(p_user uuid, p_amt real)
+returns integer language plpgsql security definer set search_path to 'public' as $$
+declare owed real; due int; left_ int;
+begin
+  insert into public.tutor_owed (user_id, part) values (p_user, p_amt)
+  on conflict (user_id) do update set part = public.tutor_owed.part + p_amt returning part into owed;
+  due := floor(owed);
+  if due > 0 then
+    update public.tutor_owed set part = part - due where user_id = p_user;
+    update public.tutor_credits set credits = greatest(credits - due, 0), updated_at = now() where user_id = p_user returning credits into left_;
+  else
+    select credits into left_ from public.tutor_credits where user_id = p_user;
+  end if;
+  return coalesce(left_, 0);
+end $$;
+revoke all on function public.add_tutor_credits(uuid, integer) from public, anon, authenticated;
+revoke all on function public.charge_tutor(uuid, real) from public, anon, authenticated;

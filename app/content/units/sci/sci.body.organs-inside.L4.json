@@ -132,7 +132,8 @@
     "A grown-up's resting pulse is usually lower, about 60 to 90."
    ],
    "art": "A wrist with two fingers on it, a stopwatch, and the sum 21 times 4 equals 84.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The heart has its own pacemaker",
@@ -145,7 +146,8 @@
     "Heart cells grown in a dish beat by themselves, and cells that touch fall into the same rhythm."
    ],
    "art": "A heart in a salty dish with ripples spreading out from a glowing patch at the top.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "The brake: why a resting heart is slower than its own speed",
@@ -158,7 +160,8 @@
     "A transplanted heart has no vagus signals, so it beats at its own faster speed at rest."
    ],
    "art": "A heart on a bicycle wheel, with a hand holding a brake lever on the left and a foot on a pedal on the right.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Why the pulse rises fast at first and then more slowly",
@@ -171,7 +174,8 @@
     "In the first minute of rest, it may fall by 30 or more beats, and then fall only a little each minute."
    ],
    "art": "A line graph that climbs steeply and then flattens, with the steep part labelled brake lets go and the flat part labelled gas pedal.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "The pulse is a wave, not the blood itself",
@@ -184,7 +188,8 @@
     "A doctor can feel a pulse at the ankle almost as soon as at the neck."
    ],
    "art": "A rope being flicked at one end with a ripple travelling along it, and below it an artery with a stretch wave moving along the wall.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "opt"
   },
   {
    "concept": "How you breathe: muscles change the size of your chest",
@@ -197,7 +202,8 @@
     "A frog breathes in a different way and gulps air down with its throat."
    ],
    "art": "Two side views of a chest, one breathing in with a flat diaphragm and lifted ribs, and one breathing out with a domed diaphragm.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Rate and depth: two ways to breathe more",
@@ -210,7 +216,8 @@
     "Running hard: more than 40 breaths a minute, each one deep."
    ],
    "art": "Three children from sitting to running, each with a balloon in front of her getting bigger and a tally of breaths getting longer.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "req"
   },
   {
    "concept": "Automatic, but you can take over: who runs your breathing?",
@@ -223,7 +230,8 @@
     "A swimmer holds her breath for a few seconds, and then the urge to breathe forces her to come up."
    ],
    "art": "A brainstem with a small drum-like rhythm maker, with one signal path to the breathing muscles from the base and another from the top of the brain.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Your pulse speeds up and slows down with your breath. Nobody agrees on why.",
@@ -249,7 +257,8 @@
      "who": "A sign of a flexible body",
      "explanation": "A heart that can speed up and slow down quickly is a heart with good control. Perhaps the speed-up and slow-down does no job of its own, but it shows that the brake and the gas are working well."
     }
-   ]
+   ],
+   "tier": "opt"
   },
   {
    "concept": "The dive reflex: cold water on the face slows the heart",
@@ -262,7 +271,8 @@
     "A swimmer's pulse often drops a little when her face goes into cool water."
    ],
    "art": "A blue whale diving with a slow heartbeat line beside it, next to a child holding a cool cloth to her face.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   },
   {
    "concept": "Heart rates in other animals",
@@ -276,7 +286,8 @@
     "A hummingbird in flight: more than 1,000 beats a minute."
    ],
    "art": "A row of animals from elephant to mouse to hummingbird with a heart and a number above each.",
-   "perspectives": []
+   "perspectives": [],
+   "tier": "rec"
   }
  ],
  "agreed": [
