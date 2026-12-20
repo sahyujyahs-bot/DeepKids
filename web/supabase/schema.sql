@@ -53,9 +53,10 @@ create table if not exists public.invites (
 alter table public.invites enable row level security;    -- no policies: manage it in the dashboard
 
 -- 5. Photos and files: a private bucket; each family can only reach its own folder (<user id>/...).
-insert into storage.buckets (id, name, public, file_size_limit)
-values ('uploads', 'uploads', false, 20971520)
-on conflict (id) do update set public = false, file_size_limit = 20971520;
+insert into storage.buckets (id, name, public, file_size_limit, allowed_mime_types)
+values ('uploads', 'uploads', false, 20971520, array['image/jpeg','image/png','image/webp','image/gif','image/heic','image/heif','application/pdf'])
+on conflict (id) do update set public = false, file_size_limit = 20971520,
+  allowed_mime_types = array['image/jpeg','image/png','image/webp','image/gif','image/heic','image/heif','application/pdf'];
 drop policy if exists "own uploads read" on storage.objects;
 drop policy if exists "own uploads add" on storage.objects;
 drop policy if exists "own uploads remove" on storage.objects;
