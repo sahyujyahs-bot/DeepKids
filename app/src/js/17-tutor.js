@@ -566,8 +566,8 @@ function tutDraw() {
   box.innerHTML =
     T.chat.map((m, i) => `<p class="fxm ${m.r}" data-i="${i}">${esc(tutShown(m, i))}</p>`).join("") +
     (T.busy && !T.live ? '<p class="fxm ai fxwait">…</p>' : "");
-  box.dataset.up === "1" ? (box.scrollTop = was) : tutFollow(box);
   tutBoardDraw();
+  box.dataset.up === "1" ? (box.scrollTop = was) : tutFollow(box);
   d.classList.toggle("iamthink", T.busy);
   tutCredits();
   tutPauseDraw();
