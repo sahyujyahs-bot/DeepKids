@@ -22,6 +22,7 @@ function mergeTutor(a, b) {
   return {
     kid: { likes: join("likes"), hard: join("hard"), notes: join("notes"), style: a.kid?.style || b.kid?.style || "" },
     units,
+    intro: Math.max(a.intro || 0, b.intro || 0),
   };
 }
 // what a section holds, as plain talk-able text (the same words the cards say aloud), without the page's own labels
@@ -1028,9 +1029,14 @@ function fxTutor(u) {
   d.querySelector(".tutboard").hidden = true;
   delete d.querySelector(".tutboard").dataset.key;
   d.querySelector(".fxmsgs").dataset.up = "0";
+  // the long notice is shown twice; after that, one line
+  const T0 = tutSt(),
+    full = (T0.intro || 0) < 2;
+  T0.intro = (T0.intro || 0) + 1;
+  save();
   d.querySelector(".fxmsgs").innerHTML =
     `<div class="fxm ai tutok"><b>${M?.ts ? "Welcome back!" : "IAm will teach this unit by talking with your child."}</b>
-    <br>A reply takes a credit or so; the count at the top shows what is left. What your child says and types is sent to Claude, an AI model made by Anthropic, through DeepKids, and is saved so you can read it. IAm speaks aloud in a voice made by Google: the words he says, including your child's first name when he greets them, are sent to Google to be spoken. If you use the microphone, your phone's browser turns the voice into words (Chrome sends the sound to Google to do this). We don't tell Claude your child's name: it is filled in on your phone. Nothing is kept by Claude for training.
+    ${full ? `<br>A reply takes a credit or so; the count at the top shows what is left. What your child says and types is sent to Claude, an AI model made by Anthropic, through DeepKids, and is saved so you can read it. IAm speaks aloud in a voice made by Google: the words he says, including your child's first name when he greets them, are sent to Google to be spoken. If you use the microphone, your phone's browser turns the voice into words (Chrome sends the sound to Google to do this). We don't tell Claude your child's name: it is filled in on your phone. Nothing is kept by Claude for training.` : "<br>A reply takes a credit or so."}
     <br><button class="btn big" data-tut="go">${M?.ts ? "Carry on" : "Start"}</button>
     <br><button class="link sm" data-tut="hear">🔊 Test IAm's voice</button>
     ${tutVoiceHtml()}</div>`;

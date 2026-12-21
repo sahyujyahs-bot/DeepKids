@@ -7532,6 +7532,10 @@ header.top #backTop {
 .fxstart {
   width: 100%;
 }
+.fxtutor {
+  margin: 0;
+  text-align: center;
+}
 .fxnext {
   display: grid;
   gap: 6px;
