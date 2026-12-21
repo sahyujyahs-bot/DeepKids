@@ -1615,7 +1615,8 @@
     "sci.materials.sorting-materials.L4",
     "sci.materials.testing-materials.L4",
     "sci.materials.using-materials.L4",
-    "sci.materials.separating-mixtures.L4"
+    "sci.materials.separating-mixtures.L4",
+    "sci.materials.magnetic-materials.L4"
    ],
    "chapters": []
   },
@@ -2450,7 +2451,9 @@
     "sci.how-we-know.science-and-right-wrong.L4",
     "sci.how-we-know.asking-questions.L4",
     "sci.how-we-know.measuring-things.L4",
-    "sci.how-we-know.safe-practical-work.L4"
+    "sci.how-we-know.safe-practical-work.L4",
+    "sci.how-we-know.questioning-evidence.L4",
+    "sci.how-we-know.stories-of-discovery.L4"
    ],
    "chapters": []
   },
@@ -2491,7 +2494,8 @@
     "sci.light.what-is-light.L4",
     "sci.light.colour.L4",
     "sci.light.refraction.L4",
-    "sci.light.transparent-opaque.L4"
+    "sci.light.transparent-opaque.L4",
+    "sci.light.living-light.L4"
    ],
    "chapters": [
     "C4-5.1",
@@ -2516,7 +2520,8 @@
     "sci.magnets.compass-and-earth.L4",
     "sci.magnets.electromagnets.L4",
     "sci.magnets.electricity-from-magnets.L4",
-    "sci.magnets.poles.L4"
+    "sci.magnets.poles.L4",
+    "sci.magnets.magnets-and-materials.L4"
    ],
    "chapters": []
   },
@@ -2716,7 +2721,8 @@
     "sci.sky.moon-phases.L4",
     "sci.sky.stargazing.L4",
     "sci.sky.exploring-space.L4",
-    "sci.sky.history-of-astronomy.L4"
+    "sci.sky.history-of-astronomy.L4",
+    "sci.sky.life-beyond-earth.L4"
    ],
    "chapters": [
     "N4-10",
@@ -35065,6 +35071,132 @@
     4
    ],
    "covers": "The evidence that light spreads like a wave (shadow edges, colours, two sets of ripples crossing) and the evidence that it comes in packets (a phone camera or solar cell counting light, the glow star needing blue not red); how scientists argued for centuries; why the answer is 'both, and neither exactly'; gentle step to the quantum units.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [],
+   "go_deep": [],
+   "go_wide": [],
+   "maths": []
+  },
+  {
+   "id": "sci.how-we-know.questioning-evidence.L4",
+   "subject": "sci",
+   "topic": "how-we-know",
+   "topic_name": "How we know: thinking and working scientifically",
+   "strand": "Nature of science",
+   "topic_level": "sci.how-we-know.L4",
+   "subtopic": "questioning-evidence",
+   "name": "Luck or cause: when two things happen together, what does it show?",
+   "level": 4,
+   "classes": [
+    4
+   ],
+   "covers": "Longer okra pods have more seeds, but does one cause the other? In this lesson you will look for a hidden third thing in a table, toss a coin to see how often chance alone looks special, and play a card game that sorts cause from chance.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [],
+   "go_deep": [],
+   "go_wide": [],
+   "maths": []
+  },
+  {
+   "id": "sci.how-we-know.stories-of-discovery.L4",
+   "subject": "sci",
+   "topic": "how-we-know",
+   "topic_name": "How we know: thinking and working scientifically",
+   "strand": "Nature of science",
+   "topic_level": "sci.how-we-know.L4",
+   "subtopic": "stories-of-discovery",
+   "name": "From 'I saw it' to 'we know it': how a discovery wins belief",
+   "level": 4,
+   "classes": [
+    4
+   ],
+   "covers": "A discovery is not finished until someone else can repeat it. How can you write steps that a stranger can follow? In this lesson you will make a water-drop lens, test your steps on someone else, repeat Redi's jar test with a banana, and put discoveries in order.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [],
+   "go_deep": [],
+   "go_wide": [],
+   "maths": []
+  },
+  {
+   "id": "sci.light.living-light.L4",
+   "subject": "sci",
+   "topic": "light",
+   "topic_name": "Light, seeing and shadows",
+   "strand": "Physics",
+   "topic_level": "sci.light.L4",
+   "subtopic": "living-light",
+   "name": "Living light: how a glow is made, how it is read, and why eyes need the dark",
+   "level": 4,
+   "classes": [
+    4
+   ],
+   "covers": "How does a firefly make light with no heat and no flame? In this lesson you will watch your pupils change, test how much you can see in the dark after waiting, use raw and boiled potato to see how heat stops a helper chemical, and play a game of fireflies flashing together.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [],
+   "go_deep": [],
+   "go_wide": [],
+   "maths": []
+  },
+  {
+   "id": "sci.magnets.magnets-and-materials.L4",
+   "subject": "sci",
+   "topic": "magnets",
+   "topic_name": "Magnets",
+   "strand": "Physics",
+   "topic_level": "sci.magnets.L4",
+   "subtopic": "magnets-and-materials",
+   "name": "Magnets and magnetic materials: the magnet pulls the nail, but does the nail pull back?",
+   "level": 4,
+   "classes": [
+    4
+   ],
+   "covers": "A magnet pulls a nail, so does the nail pull the magnet back? In this lesson you will float a magnet on a small raft to find out, see why two nails hanging from one magnet spread into a V, and test which steels keep their magnetism.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [],
+   "go_deep": [],
+   "go_wide": [],
+   "maths": []
+  },
+  {
+   "id": "sci.materials.magnetic-materials.L4",
+   "subject": "sci",
+   "topic": "materials",
+   "topic_name": "Materials and their properties",
+   "strand": "Matter",
+   "topic_level": "sci.materials.L4",
+   "subtopic": "magnetic-materials",
+   "name": "Magnetic materials: the magnet that sorts metals, even the ones it does not attract",
+   "level": 4,
+   "classes": [
+    4
+   ],
+   "covers": "A magnet ignores an aluminium can on the table, yet the can rolls after a magnet swished quickly past it. Why? In this lesson you will test where a magnet sticks on kitchen steel, make a can follow a magnet, and swing a magnet over four plates to see which one stops it.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [],
+   "go_deep": [],
+   "go_wide": [],
+   "maths": []
+  },
+  {
+   "id": "sci.sky.life-beyond-earth.L4",
+   "subject": "sci",
+   "topic": "sky",
+   "topic_name": "Sun, Moon, stars and planets",
+   "strand": "Earth and space",
+   "topic_level": "sci.sky.L4",
+   "subtopic": "life-beyond-earth",
+   "name": "Life beyond Earth: how scientists look for signs of life on faraway worlds",
+   "level": 4,
+   "classes": [
+    4
+   ],
+   "covers": "No telescope can see a creature on a planet trillions of kilometres away. So how do scientists look for life there? In this lesson you will tell which bottles hold living yeast from the gas they make, test how warm curd bacteria need it, and find planets from dips in starlight.",
    "chapters": [],
    "verify": [],
    "prerequisites": [],
